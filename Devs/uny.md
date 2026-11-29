@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-28T07:04:07.003610+00:00"
+generated_at: "2026-11-29T07:04:44.914068+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [1, 9, 15, 55, 7, 4, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 13, 29, 38, 5, 3, 0, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 92
+    pushes: 91
     distinct_repos: 10
-    active_days: 26
+    active_days: 25
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.5385
-  repo_per_active_day: 0.3846
+  push_per_day: 3.6400
+  repo_per_active_day: 0.4000
   not_owned_ratio: 0.0000
   basename_concentration: 0.1000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 92
+    pushes: 91
     distinct_repos: 10
-    pushes_per_repo: 9.2000
-    active_days: 26
+    pushes_per_repo: 9.1000
+    active_days: 25
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "a2ui-compose"
@@ -179,6 +179,6 @@ repos:
 
 # uny
 
-92 pushes across 10 repositories on 26 active days in the last 90 days of public GitHub push activity.
+91 pushes across 10 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/uny

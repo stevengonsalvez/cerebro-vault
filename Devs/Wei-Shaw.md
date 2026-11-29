@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-28T07:04:07.003610+00:00"
+generated_at: "2026-11-29T07:04:44.914068+00:00"
 provenance:
   - "91526b8597b5b63d"
-pushes_per_week: [2, 6, 5, 11, 12, 3, 3, 2, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 6, 7, 9, 12, 3, 3, 2, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 44
+    pushes: 43
     distinct_repos: 4
-    active_days: 20
+    active_days: 19
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.2000
-  repo_per_active_day: 0.2000
+  push_per_day: 2.2632
+  repo_per_active_day: 0.2105
   not_owned_ratio: 0.7500
   basename_concentration: 1.0000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 44
+    pushes: 43
     distinct_repos: 4
-    pushes_per_repo: 11.0000
-    active_days: 20
+    pushes_per_repo: 10.7500
+    active_days: 19
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "sub2api"
@@ -149,6 +149,6 @@ repos:
 
 # Wei-Shaw
 
-44 pushes across 4 repositories on 20 active days in the last 90 days of public GitHub push activity.
+43 pushes across 4 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Wei-Shaw

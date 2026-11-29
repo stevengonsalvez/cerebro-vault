@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-28T07:04:07.003610+00:00"
+generated_at: "2026-11-29T07:04:44.914068+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
   - "ec2b8bd43eefd65f"
-pushes_per_week: [5, 34, 239, 213, 109, 106, 60, 47, 55, 7, 4, 3, 18]
+pushes_per_week: [5, 67, 299, 152, 107, 88, 49, 63, 37, 7, 4, 19, 2]
 windows:
   "7d":
     pushes: 18
@@ -32,7 +32,7 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 8
   "90d":
-    pushes: 900
+    pushes: 899
     distinct_repos: 96
     active_days: 55
     repos_not_owned: 94
@@ -40,7 +40,7 @@ windows:
     not_owned_owners: 87
 automation:
   state: "clear"
-  push_per_day: 16.3636
+  push_per_day: 16.3455
   repo_per_active_day: 1.7455
   not_owned_ratio: 0.9792
   basename_concentration: 0.8125
@@ -48,7 +48,7 @@ automation:
     - "high_push_rate"
     - "fork_farm_third_party"
   shape_evidence:
-    - "16.36 pushes per active day over 90d (900 pushes / 55 active days), above the 15 review line"
+    - "16.35 pushes per active day over 90d (899 pushes / 55 active days), above the 15 review line"
     - "basename concentration 0.8125 (78 of 96 repos share one basename), 94 not owned across 11 basenames — 5 of 5 sampled repos resolved; 5 fork somebody else's repo; upstreams: NousResearch/hermes-agent"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
@@ -61,10 +61,10 @@ automation:
     truncated: false
     sampled:
       - "0x7s0lt1/hermes-agent"
-      - "1nc0gn30/hermes-agent"
       - "Adolanium/hermes-agent"
-      - "aidatatools-dev/hermes-agent"
-      - "AlphaPerseii3000/hermes-agent"
+      - "aean0x/hermes-agent"
+      - "ajensenwaud/hermes-agent"
+      - "anpicasso/hermes-agent"
     upstreams:
       - "NousResearch/hermes-agent"
   prefilter: "rest_verified"
@@ -86,9 +86,9 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 8
   "90d":
-    pushes: 900
+    pushes: 899
     distinct_repos: 96
-    pushes_per_repo: 9.3750
+    pushes_per_repo: 9.3646
     active_days: 55
     repos_not_owned: 94
     not_owned_basenames: 11
@@ -150,6 +150,6 @@ repos:
 
 # teknium1
 
-900 pushes across 96 repositories on 55 active days in the last 90 days of public GitHub push activity.
+899 pushes across 96 repositories on 55 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/teknium1

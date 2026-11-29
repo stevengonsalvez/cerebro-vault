@@ -9,18 +9,18 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-28T07:04:07.003610+00:00"
+generated_at: "2026-11-29T07:04:44.914068+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [2, 7, 11, 22, 62, 28, 32, 4, 2, 0, 1, 2, 1]
+pushes_per_week: [2, 8, 11, 29, 69, 21, 24, 4, 1, 0, 1, 3, 0]
 windows:
   "7d":
-    pushes: 2
-    distinct_repos: 2
-    active_days: 2
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
     pushes: 4
     distinct_repos: 3
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 174
-    distinct_repos: 42
-    active_days: 45
+    pushes: 173
+    distinct_repos: 41
+    active_days: 44
     repos_not_owned: 13
     not_owned_basenames: 9
     not_owned_owners: 10
 automation:
   state: "clear"
-  push_per_day: 3.8667
-  repo_per_active_day: 0.9333
-  not_owned_ratio: 0.3095
-  basename_concentration: 0.0952
+  push_per_day: 3.9318
+  repo_per_active_day: 0.9318
+  not_owned_ratio: 0.3171
+  basename_concentration: 0.0976
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,13 +49,13 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
-    distinct_repos: 2
+    pushes: 1
+    distinct_repos: 1
     pushes_per_repo: 1.0000
-    active_days: 2
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
     pushes: 4
     distinct_repos: 3
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 174
-    distinct_repos: 42
-    pushes_per_repo: 4.1429
-    active_days: 45
+    pushes: 173
+    distinct_repos: 41
+    pushes_per_repo: 4.2195
+    active_days: 44
     repos_not_owned: 13
     not_owned_basenames: 9
     not_owned_owners: 10
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 45 active days in 90d — pass"
+  - "activity: 44 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "algoclerk"
@@ -129,6 +129,6 @@ repos:
 
 # ericcurtin
 
-174 pushes across 42 repositories on 45 active days in the last 90 days of public GitHub push activity.
+173 pushes across 41 repositories on 44 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ericcurtin

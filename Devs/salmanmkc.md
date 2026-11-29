@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-28T07:04:07.003610+00:00"
+generated_at: "2026-11-29T07:04:44.914068+00:00"
 provenance:
   - "1f49d0119cedbc84"
-pushes_per_week: [1, 5, 10, 11, 9, 3, 5, 8, 2, 0, 0, 0, 0]
+pushes_per_week: [0, 7, 8, 13, 7, 3, 5, 10, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 54
+    pushes: 53
     distinct_repos: 6
-    active_days: 27
+    active_days: 26
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.0000
-  repo_per_active_day: 0.2222
+  push_per_day: 2.0385
+  repo_per_active_day: 0.2308
   not_owned_ratio: 0.3333
   basename_concentration: 0.1667
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 54
+    pushes: 53
     distinct_repos: 6
-    pushes_per_repo: 9.0000
-    active_days: 27
+    pushes_per_repo: 8.8333
+    active_days: 26
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 27 active days in 90d — pass"
+  - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "salmanmkc"
@@ -121,6 +121,6 @@ repos:
 
 # salmanmkc
 
-54 pushes across 6 repositories on 27 active days in the last 90 days of public GitHub push activity.
+53 pushes across 6 repositories on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/salmanmkc

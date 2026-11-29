@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-28T07:04:07.003610+00:00"
+generated_at: "2026-11-29T07:04:44.914068+00:00"
 provenance:
   - "c1af6b58492f9bf4"
   - "ddd7486148a91958"
-pushes_per_week: [1, 3, 3, 4, 6, 6, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 4, 2, 5, 5, 6, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -32,18 +32,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 23
-    distinct_repos: 14
-    active_days: 9
-    repos_not_owned: 10
+    pushes: 22
+    distinct_repos: 13
+    active_days: 8
+    repos_not_owned: 9
     not_owned_basenames: 4
-    not_owned_owners: 7
+    not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 2.5556
-  repo_per_active_day: 1.5556
-  not_owned_ratio: 0.7143
-  basename_concentration: 0.3571
+  push_per_day: 2.7500
+  repo_per_active_day: 1.6250
+  not_owned_ratio: 0.6923
+  basename_concentration: 0.3077
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -68,16 +68,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 23
-    distinct_repos: 14
-    pushes_per_repo: 1.6429
-    active_days: 9
-    repos_not_owned: 10
+    pushes: 22
+    distinct_repos: 13
+    pushes_per_repo: 1.6923
+    active_days: 8
+    repos_not_owned: 9
     not_owned_basenames: 4
-    not_owned_owners: 7
+    not_owned_owners: 6
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 9 active days in 90d — pass"
+  - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "sensor-calibration"
@@ -132,6 +132,6 @@ repos:
 
 # MagMueller
 
-23 pushes across 14 repositories on 9 active days in the last 90 days of public GitHub push activity.
+22 pushes across 13 repositories on 8 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/MagMueller

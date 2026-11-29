@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-28T07:04:07.003610+00:00"
+generated_at: "2026-11-29T07:04:44.914068+00:00"
 provenance:
   - "0388a4f55f4206c8"
   - "0577669e18ed3998"
@@ -45,12 +45,12 @@ provenance:
   - "e26852201e6f38fc"
   - "f4325bf458dce49e"
   - "f8edf485bd740dbb"
-pushes_per_week: [2, 1, 15, 19, 79, 44, 47, 87, 34, 3, 0, 10, 2]
+pushes_per_week: [0, 2, 14, 24, 74, 68, 32, 105, 7, 3, 0, 12, 0]
 windows:
   "7d":
-    pushes: 10
+    pushes: 2
     distinct_repos: 2
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -62,18 +62,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 343
-    distinct_repos: 29
-    active_days: 43
+    pushes: 341
+    distinct_repos: 28
+    active_days: 42
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 7.9767
-  repo_per_active_day: 0.6744
-  not_owned_ratio: 0.1724
-  basename_concentration: 0.0690
+  push_per_day: 8.1190
+  repo_per_active_day: 0.6667
+  not_owned_ratio: 0.1786
+  basename_concentration: 0.0714
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -82,10 +82,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 10
+    pushes: 2
     distinct_repos: 2
-    pushes_per_repo: 5.0000
-    active_days: 2
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -98,16 +98,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 343
-    distinct_repos: 29
-    pushes_per_repo: 11.8276
-    active_days: 43
+    pushes: 341
+    distinct_repos: 28
+    pushes_per_repo: 12.1786
+    active_days: 42
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 3
 reasons:
   - "provenance: 34 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "public-inbox"
@@ -130,6 +130,6 @@ repos:
 
 # tamird
 
-343 pushes across 29 repositories on 43 active days in the last 90 days of public GitHub push activity.
+341 pushes across 28 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tamird

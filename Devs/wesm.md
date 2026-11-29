@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-28T07:04:07.003610+00:00"
+generated_at: "2026-11-29T07:04:44.914068+00:00"
 provenance:
   - "68551dc8cb2a5ed6"
-pushes_per_week: [2, 24, 43, 50, 103, 53, 101, 13, 12, 0, 0, 2, 2]
+pushes_per_week: [2, 27, 49, 60, 95, 68, 75, 23, 0, 0, 0, 4, 0]
 windows:
   "7d":
-    pushes: 3
+    pushes: 1
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 405
+    pushes: 403
     distinct_repos: 36
-    active_days: 46
+    active_days: 45
     repos_not_owned: 35
     not_owned_basenames: 14
     not_owned_owners: 15
 automation:
   state: "clear"
-  push_per_day: 8.8043
-  repo_per_active_day: 0.7826
+  push_per_day: 8.9556
+  repo_per_active_day: 0.8000
   not_owned_ratio: 0.9722
   basename_concentration: 0.2222
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
+    pushes: 1
     distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 2
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 405
+    pushes: 403
     distinct_repos: 36
-    pushes_per_repo: 11.2500
-    active_days: 46
+    pushes_per_repo: 11.1944
+    active_days: 45
     repos_not_owned: 35
     not_owned_basenames: 14
     not_owned_owners: 15
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 46 active days in 90d — pass"
+  - "activity: 45 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pydata-book"
@@ -129,6 +129,6 @@ repos:
 
 # wesm
 
-405 pushes across 36 repositories on 46 active days in the last 90 days of public GitHub push activity.
+403 pushes across 36 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/wesm

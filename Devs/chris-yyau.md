@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-28T07:04:07.003610+00:00"
+generated_at: "2026-11-29T07:04:44.914068+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [2, 3, 5, 5, 10, 3, 8, 8, 1, 0, 0, 0, 0]
+pushes_per_week: [1, 3, 6, 8, 6, 3, 8, 9, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -30,7 +30,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 45
+    pushes: 44
     distinct_repos: 3
     active_days: 24
     repos_not_owned: 0
@@ -38,7 +38,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.8750
+  push_per_day: 1.8333
   repo_per_active_day: 0.1250
   not_owned_ratio: 0.0000
   basename_concentration: 0.3333
@@ -66,9 +66,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 45
+    pushes: 44
     distinct_repos: 3
-    pushes_per_repo: 15.0000
+    pushes_per_repo: 14.6667
     active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -114,6 +114,6 @@ repos:
 
 # chris-yyau
 
-45 pushes across 3 repositories on 24 active days in the last 90 days of public GitHub push activity.
+44 pushes across 3 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/chris-yyau

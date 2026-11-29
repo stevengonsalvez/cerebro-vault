@@ -9,17 +9,17 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-28T07:04:07.003610+00:00"
+generated_at: "2026-11-29T07:04:44.914068+00:00"
 provenance:
   - "51d6155061d60774"
-pushes_per_week: [3, 8, 20, 59, 90, 65, 58, 25, 9, 0, 3, 5, 4]
+pushes_per_week: [1, 13, 32, 82, 66, 79, 30, 29, 3, 0, 4, 8, 0]
 windows:
   "7d":
-    pushes: 7
-    distinct_repos: 2
-    active_days: 2
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 4
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
     pushes: 12
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 349
+    pushes: 347
     distinct_repos: 5
-    active_days: 49
+    active_days: 48
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 7.1224
-  repo_per_active_day: 0.1020
+  push_per_day: 7.2292
+  repo_per_active_day: 0.1042
   not_owned_ratio: 1.0000
   basename_concentration: 0.4000
   shapes: []
@@ -49,12 +49,12 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 7
-    distinct_repos: 2
-    pushes_per_repo: 3.5000
-    active_days: 2
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 4
+    distinct_repos: 1
+    pushes_per_repo: 4.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
     pushes: 12
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 349
+    pushes: 347
     distinct_repos: 5
-    pushes_per_repo: 69.8000
-    active_days: 49
+    pushes_per_repo: 69.4000
+    active_days: 48
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 49 active days in 90d — pass"
+  - "activity: 48 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "zotero-engine-list"
@@ -141,6 +141,6 @@ repos:
 
 # arvinxx
 
-349 pushes across 5 repositories on 49 active days in the last 90 days of public GitHub push activity.
+347 pushes across 5 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/arvinxx

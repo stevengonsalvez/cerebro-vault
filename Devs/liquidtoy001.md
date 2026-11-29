@@ -1,18 +1,18 @@
 ---
-login: "moritalous"
+login: "liquidtoy001"
 name: null
 discovered_via: "fanout"
 discovered_via_all:
   - "fanout"
 provenance_repos:
-  - "anthropics/anthropic-sdk-python"
+  - "AstrBotDevs/AstrBot"
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-27T07:03:22.901956+00:00"
+generated_at: "2026-11-29T07:04:44.914068+00:00"
 provenance:
-  - "1be978947e68d1f2"
-pushes_per_week: [1, 0, 2, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+  - "78a5846a75cc0fbb"
+pushes_per_week: [1, 0, 4, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 5
-    distinct_repos: 4
+    pushes: 7
+    distinct_repos: 3
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.0000
-  repo_per_active_day: 0.8000
+  push_per_day: 1.4000
+  repo_per_active_day: 0.6000
   not_owned_ratio: 0.0000
-  basename_concentration: 0.2500
+  basename_concentration: 0.3333
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 5
-    distinct_repos: 4
-    pushes_per_repo: 1.2500
+    pushes: 7
+    distinct_repos: 3
+    pushes_per_repo: 2.3333
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -77,58 +77,54 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "lumaqr"
-    title: "lumaqr"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
+  - name: "astrbot_plugin_deepdeep"
+    title: "astrbot_plugin_deepdeep"
+    description: "DeepDeep：AstrBot 搜索管理器 · 搜索分工、自动降级、费用上限、用量统计与调用日志 | Search manager for AstrBot"
+    language: "Python"
+    topics:
+      - "astrbot"
+      - "astrbot-plugin"
+      - "deepseek"
+      - "web-search"
+    stars_fact: 3
     first_seen: null
-    last_push: "2026-11-26"
-  - name: "qr-drop"
-    title: "qr-drop"
-    description: null
-    language: "TypeScript"
+    last_push: "2026-11-23"
+  - name: "PRN"
+    title: "PRN"
+    description: "Agent Skills for source-grounded course notes: printable PDFs and offline HTML, with coverage tracking and optional revision practice."
+    language: "Python"
     topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-22"
-  - name: "gacha-kuji"
-    title: "gacha-kuji"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
+    stars_fact: 5
     first_seen: null
     last_push: "2026-11-21"
-  - name: "cardputer-zero-muse-gadgets"
-    title: "cardputer-zero-muse-gadgets"
+  - name: "liquidtoy001"
+    title: "liquidtoy001"
+    description: "Welcome!"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-28"
+  - name: "STS2026"
+    title: "STS2026"
     description: null
     language: "Python"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-20"
-  - name: "gacha"
-    title: "gacha"
+    last_push: "2026-11-08"
+  - name: "astrbot-meme-pack-marisa"
+    title: "astrbot-meme-pack-marisa"
     description: null
-    language: "TypeScript"
+    language: null
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-15"
-  - name: "cost-widget"
-    title: "cost-widget"
-    description: null
-    language: "C#"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-11-03"
 ---
 
-# moritalous
+# liquidtoy001
 
-5 pushes across 4 repositories on 5 active days in the last 90 days of public GitHub push activity.
+7 pushes across 3 repositories on 5 active days in the last 90 days of public GitHub push activity.
 
-https://github.com/moritalous
+https://github.com/liquidtoy001

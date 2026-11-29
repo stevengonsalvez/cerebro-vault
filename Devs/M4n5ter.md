@@ -10,13 +10,13 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-28T07:04:07.003610+00:00"
+generated_at: "2026-11-29T07:04:44.914068+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [2, 2, 9, 14, 11, 0, 5, 19, 9, 1, 2, 1, 2]
+pushes_per_week: [1, 1, 9, 17, 8, 0, 5, 25, 3, 1, 3, 2, 0]
 windows:
   "7d":
-    pushes: 2
+    pushes: 1
     distinct_repos: 1
     active_days: 1
     repos_not_owned: 1
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 77
+    pushes: 75
     distinct_repos: 7
-    active_days: 27
+    active_days: 26
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.8519
-  repo_per_active_day: 0.2593
+  push_per_day: 2.8846
+  repo_per_active_day: 0.2692
   not_owned_ratio: 0.2857
   basename_concentration: 0.2857
   shapes: []
@@ -50,9 +50,9 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
+    pushes: 1
     distinct_repos: 1
-    pushes_per_repo: 2.0000
+    pushes_per_repo: 1.0000
     active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 77
+    pushes: 75
     distinct_repos: 7
-    pushes_per_repo: 11.0000
-    active_days: 27
+    pushes_per_repo: 10.7143
+    active_days: 26
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 27 active days in 90d — pass"
+  - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "rigs"
@@ -147,6 +147,6 @@ repos:
 
 # M4n5ter
 
-77 pushes across 7 repositories on 27 active days in the last 90 days of public GitHub push activity.
+75 pushes across 7 repositories on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/M4n5ter

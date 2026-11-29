@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-28T07:04:07.003610+00:00"
+generated_at: "2026-11-29T07:04:44.914068+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [2, 3, 23, 4, 5, 0, 0, 0, 0, 0, 0, 1, 1]
+pushes_per_week: [0, 14, 12, 4, 5, 0, 0, 0, 0, 0, 0, 2, 0]
 windows:
   "7d":
-    pushes: 2
+    pushes: 1
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 39
+    pushes: 37
     distinct_repos: 6
-    active_days: 15
+    active_days: 14
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.6000
-  repo_per_active_day: 0.4000
+  push_per_day: 2.6429
+  repo_per_active_day: 0.4286
   not_owned_ratio: 0.3333
   basename_concentration: 0.3333
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
+    pushes: 1
     distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 2
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 39
+    pushes: 37
     distinct_repos: 6
-    pushes_per_repo: 6.5000
-    active_days: 15
+    pushes_per_repo: 6.1667
+    active_days: 14
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "semantic-router-pr-7268-full-ci"
@@ -129,6 +129,6 @@ repos:
 
 # liuxiaocs7
 
-39 pushes across 6 repositories on 15 active days in the last 90 days of public GitHub push activity.
+37 pushes across 6 repositories on 14 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/liuxiaocs7

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-28T07:04:07.003610+00:00"
+generated_at: "2026-11-29T07:04:44.914068+00:00"
 provenance:
   - "d46d1480c37c463a"
-pushes_per_week: [1, 1, 3, 3, 2, 5, 3, 3, 2, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 3, 4, 3, 4, 2, 4, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 23
+    pushes: 22
     distinct_repos: 3
-    active_days: 19
+    active_days: 18
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.2105
-  repo_per_active_day: 0.1579
+  push_per_day: 1.2222
+  repo_per_active_day: 0.1667
   not_owned_ratio: 0.3333
   basename_concentration: 0.3333
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 23
+    pushes: 22
     distinct_repos: 3
-    pushes_per_repo: 7.6667
-    active_days: 19
+    pushes_per_repo: 7.3333
+    active_days: 18
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "crawl4ai"
@@ -149,6 +149,6 @@ repos:
 
 # unclecode
 
-23 pushes across 3 repositories on 19 active days in the last 90 days of public GitHub push activity.
+22 pushes across 3 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/unclecode

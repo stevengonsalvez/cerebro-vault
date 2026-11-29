@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-28T07:04:07.003610+00:00"
+generated_at: "2026-11-29T07:04:44.914068+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [5, 10, 22, 27, 29, 21, 13, 14, 13, 1, 1, 1, 0]
+pushes_per_week: [6, 11, 22, 23, 35, 19, 9, 23, 4, 1, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 157
+    pushes: 155
     distinct_repos: 10
     active_days: 44
     repos_not_owned: 8
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.5682
+  push_per_day: 3.5227
   repo_per_active_day: 0.2273
   not_owned_ratio: 0.8000
   basename_concentration: 0.1000
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 157
+    pushes: 155
     distinct_repos: 10
-    pushes_per_repo: 15.7000
+    pushes_per_repo: 15.5000
     active_days: 44
     repos_not_owned: 8
     not_owned_basenames: 8
@@ -132,6 +132,6 @@ repos:
 
 # blove
 
-157 pushes across 10 repositories on 44 active days in the last 90 days of public GitHub push activity.
+155 pushes across 10 repositories on 44 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/blove

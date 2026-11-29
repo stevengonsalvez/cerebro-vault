@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-28T07:04:07.003610+00:00"
+generated_at: "2026-11-29T07:04:44.914068+00:00"
 provenance:
   - "8ed2cce02536b2fa"
-pushes_per_week: [2, 27, 123, 124, 190, 103, 251, 196, 23, 0, 2, 0, 7]
+pushes_per_week: [2, 38, 138, 128, 180, 217, 127, 197, 10, 0, 2, 4, 3]
 windows:
   "7d":
     pushes: 7
@@ -29,22 +29,22 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 1048
-    distinct_repos: 102
-    active_days: 52
+    pushes: 1046
+    distinct_repos: 101
+    active_days: 50
     repos_not_owned: 66
     not_owned_basenames: 45
     not_owned_owners: 22
 automation:
   state: "clear"
-  push_per_day: 20.1538
-  repo_per_active_day: 1.9615
-  not_owned_ratio: 0.6471
-  basename_concentration: 0.1667
+  push_per_day: 20.9200
+  repo_per_active_day: 2.0200
+  not_owned_ratio: 0.6535
+  basename_concentration: 0.1683
   shapes:
     - "high_push_rate"
   shape_evidence:
-    - "20.15 pushes per active day over 90d (1048 pushes / 52 active days), above the 15 review line"
+    - "20.92 pushes per active day over 90d (1046 pushes / 50 active days), above the 15 review line"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance: null
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 1048
-    distinct_repos: 102
-    pushes_per_repo: 10.2745
-    active_days: 52
+    pushes: 1046
+    distinct_repos: 101
+    pushes_per_repo: 10.3564
+    active_days: 50
     repos_not_owned: 66
     not_owned_basenames: 45
     not_owned_owners: 22
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 52 active days in 90d — pass"
+  - "activity: 50 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "abelian-erh"
@@ -131,6 +131,6 @@ repos:
 
 # senamakel
 
-1048 pushes across 102 repositories on 52 active days in the last 90 days of public GitHub push activity.
+1046 pushes across 101 repositories on 50 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/senamakel

@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-28T07:04:07.003610+00:00"
+generated_at: "2026-11-29T07:04:44.914068+00:00"
 provenance:
   - "c1af6b58492f9bf4"
-pushes_per_week: [1, 3, 75, 169, 67, 69, 87, 16, 21, 0, 2, 11, 12]
+pushes_per_week: [0, 4, 139, 133, 82, 30, 86, 26, 7, 0, 9, 10, 6]
 windows:
   "7d":
-    pushes: 16
+    pushes: 10
     distinct_repos: 4
-    active_days: 4
+    active_days: 3
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 533
+    pushes: 532
     distinct_repos: 23
-    active_days: 39
+    active_days: 38
     repos_not_owned: 18
     not_owned_basenames: 18
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 13.6667
-  repo_per_active_day: 0.5897
+  push_per_day: 14.0000
+  repo_per_active_day: 0.6053
   not_owned_ratio: 0.7826
   basename_concentration: 0.0435
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 16
+    pushes: 10
     distinct_repos: 4
-    pushes_per_repo: 4.0000
-    active_days: 4
+    pushes_per_repo: 2.5000
+    active_days: 3
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 533
+    pushes: 532
     distinct_repos: 23
-    pushes_per_repo: 23.1739
-    active_days: 39
+    pushes_per_repo: 23.1304
+    active_days: 38
     repos_not_owned: 18
     not_owned_basenames: 18
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 39 active days in 90d — pass"
+  - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "mac-hardware-toys"
@@ -200,6 +200,6 @@ repos:
 
 # pirate
 
-533 pushes across 23 repositories on 39 active days in the last 90 days of public GitHub push activity.
+532 pushes across 23 repositories on 38 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/pirate

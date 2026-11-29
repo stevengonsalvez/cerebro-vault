@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-28T07:04:07.003610+00:00"
+generated_at: "2026-11-29T07:04:44.914068+00:00"
 provenance:
   - "0b5c4741d1c147be"
-pushes_per_week: [61, 357, 915, 1139, 1179, 468, 1068, 590, 335, 10, 7, 9, 5]
+pushes_per_week: [95, 525, 923, 1181, 1032, 586, 843, 797, 109, 10, 8, 12, 1]
 windows:
   "7d":
-    pushes: 7
+    pushes: 3
     distinct_repos: 1
-    active_days: 3
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -29,32 +29,32 @@ windows:
     not_owned_basenames: 4
     not_owned_owners: 4
   "90d":
-    pushes: 6143
+    pushes: 6122
     distinct_repos: 241
-    active_days: 62
+    active_days: 61
     repos_not_owned: 205
     not_owned_basenames: 75
     not_owned_owners: 127
 automation:
   state: "clear"
-  push_per_day: 99.0806
-  repo_per_active_day: 3.8871
+  push_per_day: 100.3607
+  repo_per_active_day: 3.9508
   not_owned_ratio: 0.8506
   basename_concentration: 0.2573
   shapes:
     - "high_push_rate"
   shape_evidence:
-    - "99.08 pushes per active day over 90d (6143 pushes / 62 active days), above the 15 review line"
+    - "100.36 pushes per active day over 90d (6122 pushes / 61 active days), above the 15 review line"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance: null
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 7
+    pushes: 3
     distinct_repos: 1
-    pushes_per_repo: 7.0000
-    active_days: 3
+    pushes_per_repo: 3.0000
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 4
     not_owned_owners: 4
   "90d":
-    pushes: 6143
+    pushes: 6122
     distinct_repos: 241
-    pushes_per_repo: 25.4896
-    active_days: 62
+    pushes_per_repo: 25.4025
+    active_days: 61
     repos_not_owned: 205
     not_owned_basenames: 75
     not_owned_owners: 127
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 62 active days in 90d — pass"
+  - "activity: 61 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "CodexBar"
@@ -144,6 +144,6 @@ repos:
 
 # steipete
 
-6143 pushes across 241 repositories on 62 active days in the last 90 days of public GitHub push activity.
+6122 pushes across 241 repositories on 61 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/steipete

@@ -12,13 +12,13 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-28T07:04:07.003610+00:00"
+generated_at: "2026-11-29T07:04:44.914068+00:00"
 provenance:
   - "4138778ebbc75ba6"
   - "4f795faf4eede06c"
   - "c489e6fb5febf2ab"
   - "dae9f02535f7c22f"
-pushes_per_week: [2, 1, 42, 10, 6, 2, 0, 8, 3, 1, 0, 0, 0]
+pushes_per_week: [1, 36, 9, 7, 8, 0, 0, 10, 1, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -35,18 +35,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 75
-    distinct_repos: 27
-    active_days: 20
+    pushes: 73
+    distinct_repos: 25
+    active_days: 19
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.7500
-  repo_per_active_day: 1.3500
+  push_per_day: 3.8421
+  repo_per_active_day: 1.3158
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0370
+  basename_concentration: 0.0400
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -71,16 +71,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 75
-    distinct_repos: 27
-    pushes_per_repo: 2.7778
-    active_days: 20
+    pushes: 73
+    distinct_repos: 25
+    pushes_per_repo: 2.9200
+    active_days: 19
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 4 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "kevin9327"
@@ -145,6 +145,6 @@ repos:
 
 # kevin9327
 
-75 pushes across 27 repositories on 20 active days in the last 90 days of public GitHub push activity.
+73 pushes across 25 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kevin9327

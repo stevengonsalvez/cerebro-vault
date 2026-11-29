@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-28T07:04:07.003610+00:00"
+generated_at: "2026-11-29T07:04:44.914068+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [11, 60, 61, 94, 268, 111, 116, 133, 66, 18, 12, 21, 30]
+pushes_per_week: [9, 73, 54, 143, 258, 95, 90, 164, 29, 19, 16, 37, 9]
 windows:
   "7d":
-    pushes: 33
-    distinct_repos: 4
-    active_days: 5
+    pushes: 27
+    distinct_repos: 3
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 1001
+    pushes: 996
     distinct_repos: 37
-    active_days: 68
+    active_days: 67
     repos_not_owned: 23
     not_owned_basenames: 7
     not_owned_owners: 17
 automation:
   state: "clear"
-  push_per_day: 14.7206
-  repo_per_active_day: 0.5441
+  push_per_day: 14.8657
+  repo_per_active_day: 0.5522
   not_owned_ratio: 0.6216
   basename_concentration: 0.2703
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 33
-    distinct_repos: 4
-    pushes_per_repo: 8.2500
-    active_days: 5
+    pushes: 27
+    distinct_repos: 3
+    pushes_per_repo: 9.0000
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 1001
+    pushes: 996
     distinct_repos: 37
-    pushes_per_repo: 27.0541
-    active_days: 68
+    pushes_per_repo: 26.9189
+    active_days: 67
     repos_not_owned: 23
     not_owned_basenames: 7
     not_owned_owners: 17
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 68 active days in 90d — pass"
+  - "activity: 67 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "oh-my-openagent"
@@ -164,6 +164,6 @@ repos:
 
 # code-yeongyu
 
-1001 pushes across 37 repositories on 68 active days in the last 90 days of public GitHub push activity.
+996 pushes across 37 repositories on 67 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/code-yeongyu
