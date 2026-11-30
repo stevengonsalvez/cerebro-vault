@@ -9,17 +9,17 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-29T07:04:44.914068+00:00"
+generated_at: "2026-11-30T07:04:11.061122+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [6, 28, 92, 262, 82, 85, 69, 63, 2, 6, 3, 6, 1]
+pushes_per_week: [12, 24, 107, 247, 94, 90, 55, 57, 0, 6, 3, 7, 0]
 windows:
   "7d":
-    pushes: 3
-    distinct_repos: 2
-    active_days: 2
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
     pushes: 16
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 705
+    pushes: 702
     distinct_repos: 59
-    active_days: 57
+    active_days: 55
     repos_not_owned: 31
     not_owned_basenames: 31
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 12.3684
-  repo_per_active_day: 1.0351
+  push_per_day: 12.7636
+  repo_per_active_day: 1.0727
   not_owned_ratio: 0.5254
   basename_concentration: 0.0169
   shapes: []
@@ -49,12 +49,12 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
-    distinct_repos: 2
-    pushes_per_repo: 1.5000
-    active_days: 2
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
     pushes: 16
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 705
+    pushes: 702
     distinct_repos: 59
-    pushes_per_repo: 11.9492
-    active_days: 57
+    pushes_per_repo: 11.8983
+    active_days: 55
     repos_not_owned: 31
     not_owned_basenames: 31
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 57 active days in 90d — pass"
+  - "activity: 55 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "norch"
@@ -184,6 +184,6 @@ repos:
 
 # avifenesh
 
-705 pushes across 59 repositories on 57 active days in the last 90 days of public GitHub push activity.
+702 pushes across 59 repositories on 55 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/avifenesh

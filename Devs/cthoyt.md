@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-29T07:04:44.914068+00:00"
+generated_at: "2026-11-30T07:04:11.061122+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [1, 4, 13, 31, 14, 24, 9, 2, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 6, 13, 32, 16, 20, 10, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 98
-    distinct_repos: 28
-    active_days: 31
+    pushes: 97
+    distinct_repos: 27
+    active_days: 30
     repos_not_owned: 14
     not_owned_basenames: 12
     not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 3.1613
-  repo_per_active_day: 0.9032
-  not_owned_ratio: 0.5000
-  basename_concentration: 0.0714
+  push_per_day: 3.2333
+  repo_per_active_day: 0.9000
+  not_owned_ratio: 0.5185
+  basename_concentration: 0.0741
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 98
-    distinct_repos: 28
-    pushes_per_repo: 3.5000
-    active_days: 31
+    pushes: 97
+    distinct_repos: 27
+    pushes_per_repo: 3.5926
+    active_days: 30
     repos_not_owned: 14
     not_owned_basenames: 12
     not_owned_owners: 8
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 31 active days in 90d — pass"
+  - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "rorio"
@@ -171,6 +171,6 @@ repos:
 
 # cthoyt
 
-98 pushes across 28 repositories on 31 active days in the last 90 days of public GitHub push activity.
+97 pushes across 27 repositories on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cthoyt

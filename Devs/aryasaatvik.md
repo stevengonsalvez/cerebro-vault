@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-29T07:04:44.914068+00:00"
+generated_at: "2026-11-30T07:04:11.061122+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [4, 3, 19, 12, 29, 7, 4, 7, 2, 0, 0, 0, 0]
+pushes_per_week: [4, 2, 21, 13, 30, 4, 6, 6, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 87
+    pushes: 86
     distinct_repos: 19
-    active_days: 31
+    active_days: 30
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.8065
-  repo_per_active_day: 0.6129
+  push_per_day: 2.8667
+  repo_per_active_day: 0.6333
   not_owned_ratio: 0.2632
   basename_concentration: 0.0526
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 87
+    pushes: 86
     distinct_repos: 19
-    pushes_per_repo: 4.5789
-    active_days: 31
+    pushes_per_repo: 4.5263
+    active_days: 30
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 31 active days in 90d — pass"
+  - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "cloud-code-ai-provider"
@@ -168,6 +168,6 @@ repos:
 
 # aryasaatvik
 
-87 pushes across 19 repositories on 31 active days in the last 90 days of public GitHub push activity.
+86 pushes across 19 repositories on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/aryasaatvik

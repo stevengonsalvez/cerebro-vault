@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-29T07:04:44.914068+00:00"
+generated_at: "2026-11-30T07:04:11.061122+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [3, 10, 77, 57, 57, 23, 13, 40, 7, 2, 5, 7, 5]
+pushes_per_week: [3, 17, 89, 43, 59, 19, 11, 45, 0, 3, 4, 7, 5]
 windows:
   "7d":
-    pushes: 8
+    pushes: 5
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 306
+    pushes: 305
     distinct_repos: 2
-    active_days: 51
+    active_days: 50
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.0000
-  repo_per_active_day: 0.0392
+  push_per_day: 6.1000
+  repo_per_active_day: 0.0400
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 8
+    pushes: 5
     distinct_repos: 1
-    pushes_per_repo: 8.0000
-    active_days: 2
+    pushes_per_repo: 5.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 306
+    pushes: 305
     distinct_repos: 2
-    pushes_per_repo: 153.0000
-    active_days: 51
+    pushes_per_repo: 152.5000
+    active_days: 50
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 51 active days in 90d — pass"
+  - "activity: 50 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "homesodamachine"
@@ -129,6 +129,6 @@ repos:
 
 # derekbreden
 
-306 pushes across 2 repositories on 51 active days in the last 90 days of public GitHub push activity.
+305 pushes across 2 repositories on 50 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/derekbreden

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-29T07:04:44.914068+00:00"
+generated_at: "2026-11-30T07:04:11.061122+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [6, 11, 22, 23, 35, 19, 9, 23, 4, 1, 1, 1, 0]
+pushes_per_week: [6, 12, 20, 25, 35, 23, 2, 27, 0, 1, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 155
-    distinct_repos: 10
-    active_days: 44
-    repos_not_owned: 8
-    not_owned_basenames: 8
+    pushes: 153
+    distinct_repos: 9
+    active_days: 42
+    repos_not_owned: 7
+    not_owned_basenames: 7
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.5227
-  repo_per_active_day: 0.2273
-  not_owned_ratio: 0.8000
-  basename_concentration: 0.1000
+  push_per_day: 3.6429
+  repo_per_active_day: 0.2143
+  not_owned_ratio: 0.7778
+  basename_concentration: 0.1111
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 155
-    distinct_repos: 10
-    pushes_per_repo: 15.5000
-    active_days: 44
-    repos_not_owned: 8
-    not_owned_basenames: 8
+    pushes: 153
+    distinct_repos: 9
+    pushes_per_repo: 17.0000
+    active_days: 42
+    repos_not_owned: 7
+    not_owned_basenames: 7
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 44 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "b4"
@@ -132,6 +132,6 @@ repos:
 
 # blove
 
-155 pushes across 10 repositories on 44 active days in the last 90 days of public GitHub push activity.
+153 pushes across 9 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/blove

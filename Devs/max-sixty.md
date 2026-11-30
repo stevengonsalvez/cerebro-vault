@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-29T07:04:44.914068+00:00"
+generated_at: "2026-11-30T07:04:11.061122+00:00"
 provenance:
   - "d2a13eb5e04b724b"
-pushes_per_week: [8, 45, 69, 178, 108, 110, 117, 108, 13, 1, 7, 9, 9]
+pushes_per_week: [23, 32, 77, 174, 125, 159, 47, 118, 0, 1, 8, 16, 1]
 windows:
   "7d":
-    pushes: 14
-    distinct_repos: 4
-    active_days: 3
+    pushes: 2
+    distinct_repos: 1
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 782
+    pushes: 781
     distinct_repos: 12
-    active_days: 54
+    active_days: 53
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 14.4815
-  repo_per_active_day: 0.2222
+  push_per_day: 14.7358
+  repo_per_active_day: 0.2264
   not_owned_ratio: 0.3333
   basename_concentration: 0.1667
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 14
-    distinct_repos: 4
-    pushes_per_repo: 3.5000
-    active_days: 3
+    pushes: 2
+    distinct_repos: 1
+    pushes_per_repo: 2.0000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 782
+    pushes: 781
     distinct_repos: 12
-    pushes_per_repo: 65.1667
-    active_days: 54
+    pushes_per_repo: 65.0833
+    active_days: 53
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 54 active days in 90d — pass"
+  - "activity: 53 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "worktrunk"
@@ -135,6 +135,6 @@ repos:
 
 # max-sixty
 
-782 pushes across 12 repositories on 54 active days in the last 90 days of public GitHub push activity.
+781 pushes across 12 repositories on 53 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/max-sixty

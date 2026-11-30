@@ -9,18 +9,18 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-29T07:04:44.914068+00:00"
+generated_at: "2026-11-30T07:04:11.061122+00:00"
 provenance:
   - "b68d90c0788819fd"
-pushes_per_week: [3, 1, 20, 18, 17, 13, 11, 1, 1, 0, 0, 2, 0]
+pushes_per_week: [1, 1, 20, 25, 12, 12, 10, 2, 0, 0, 0, 2, 0]
 windows:
   "7d":
-    pushes: 2
-    distinct_repos: 2
-    active_days: 1
-    repos_not_owned: 2
-    not_owned_basenames: 1
-    not_owned_owners: 2
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 2
     distinct_repos: 2
@@ -29,22 +29,22 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 2
   "90d":
-    pushes: 87
-    distinct_repos: 27
-    active_days: 28
+    pushes: 85
+    distinct_repos: 26
+    active_days: 27
     repos_not_owned: 24
     not_owned_basenames: 4
     not_owned_owners: 21
 automation:
   state: "clear"
-  push_per_day: 3.1071
-  repo_per_active_day: 0.9643
-  not_owned_ratio: 0.8889
-  basename_concentration: 0.7037
+  push_per_day: 3.1481
+  repo_per_active_day: 0.9630
+  not_owned_ratio: 0.9231
+  basename_concentration: 0.6923
   shapes:
     - "fork_farm_third_party"
   shape_evidence:
-    - "basename concentration 0.7037 (19 of 27 repos share one basename), 24 not owned across 4 basenames — 5 of 5 sampled repos resolved; 4 fork somebody else's repo; 1 are not forks at all; upstreams: career-ops-hq/career-ops"
+    - "basename concentration 0.6923 (18 of 26 repos share one basename), 24 not owned across 4 basenames — 5 of 5 sampled repos resolved; 4 fork somebody else's repo; 1 are not forks at all; upstreams: career-ops-hq/career-ops"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance:
@@ -65,13 +65,13 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
-    distinct_repos: 2
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 2
-    not_owned_basenames: 1
-    not_owned_owners: 2
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 2
     distinct_repos: 2
@@ -81,16 +81,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 2
   "90d":
-    pushes: 87
-    distinct_repos: 27
-    pushes_per_repo: 3.2222
-    active_days: 28
+    pushes: 85
+    distinct_repos: 26
+    pushes_per_repo: 3.2692
+    active_days: 27
     repos_not_owned: 24
     not_owned_basenames: 4
     not_owned_owners: 21
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 28 active days in 90d — pass"
+  - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "cv-santiago"
@@ -188,6 +188,6 @@ repos:
 
 # santifer
 
-87 pushes across 27 repositories on 28 active days in the last 90 days of public GitHub push activity.
+85 pushes across 26 repositories on 27 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/santifer

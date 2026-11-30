@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-29T07:04:44.914068+00:00"
+generated_at: "2026-11-30T07:04:11.061122+00:00"
 provenance:
   - "c954be1eb1223fa4"
   - "eb166180687b6629"
-pushes_per_week: [9, 10, 24, 33, 19, 17, 10, 5, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 12, 25, 33, 21, 12, 11, 4, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -31,18 +31,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 127
-    distinct_repos: 38
-    active_days: 38
+    pushes: 120
+    distinct_repos: 35
+    active_days: 36
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.3421
-  repo_per_active_day: 1.0000
-  not_owned_ratio: 0.0526
-  basename_concentration: 0.0263
+  push_per_day: 3.3333
+  repo_per_active_day: 0.9722
+  not_owned_ratio: 0.0571
+  basename_concentration: 0.0286
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 127
-    distinct_repos: 38
-    pushes_per_repo: 3.3421
-    active_days: 38
+    pushes: 120
+    distinct_repos: 35
+    pushes_per_repo: 3.4286
+    active_days: 36
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 38 active days in 90d — pass"
+  - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "omarchy-plugin-orb"
@@ -131,6 +131,6 @@ repos:
 
 # tcballard
 
-127 pushes across 38 repositories on 38 active days in the last 90 days of public GitHub push activity.
+120 pushes across 35 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tcballard

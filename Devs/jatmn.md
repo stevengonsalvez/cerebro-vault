@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-29T07:04:44.914068+00:00"
+generated_at: "2026-11-30T07:04:11.061122+00:00"
 provenance:
   - "3876228ad226052b"
-pushes_per_week: [1, 1, 4, 4, 4, 12, 28, 15, 6, 1, 2, 11, 7]
+pushes_per_week: [0, 1, 4, 5, 4, 13, 26, 21, 0, 1, 2, 16, 2]
 windows:
   "7d":
-    pushes: 15
-    distinct_repos: 5
-    active_days: 3
+    pushes: 2
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 96
-    distinct_repos: 25
-    active_days: 30
+    pushes: 95
+    distinct_repos: 24
+    active_days: 29
     repos_not_owned: 7
     not_owned_basenames: 1
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 3.2000
-  repo_per_active_day: 0.8333
-  not_owned_ratio: 0.2800
-  basename_concentration: 0.3200
+  push_per_day: 3.2759
+  repo_per_active_day: 0.8276
+  not_owned_ratio: 0.2917
+  basename_concentration: 0.3333
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 15
-    distinct_repos: 5
-    pushes_per_repo: 3.0000
-    active_days: 3
+    pushes: 2
+    distinct_repos: 1
+    pushes_per_repo: 2.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 96
-    distinct_repos: 25
-    pushes_per_repo: 3.8400
-    active_days: 30
+    pushes: 95
+    distinct_repos: 24
+    pushes_per_repo: 3.9583
+    active_days: 29
     repos_not_owned: 7
     not_owned_basenames: 1
     not_owned_owners: 7
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 30 active days in 90d — pass"
+  - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "JiStats"
@@ -142,6 +142,6 @@ repos:
 
 # jatmn
 
-96 pushes across 25 repositories on 30 active days in the last 90 days of public GitHub push activity.
+95 pushes across 24 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jatmn

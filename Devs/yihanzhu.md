@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-29T07:04:44.914068+00:00"
+generated_at: "2026-11-30T07:04:11.061122+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [8, 11, 38, 19, 21, 5, 7, 8, 1, 0, 0, 0, 1]
+pushes_per_week: [12, 9, 37, 26, 12, 8, 7, 6, 0, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 119
+    pushes: 118
     distinct_repos: 3
-    active_days: 32
+    active_days: 31
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.7188
-  repo_per_active_day: 0.0938
+  push_per_day: 3.8065
+  repo_per_active_day: 0.0968
   not_owned_ratio: 0.0000
   basename_concentration: 0.3333
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 119
+    pushes: 118
     distinct_repos: 3
-    pushes_per_repo: 39.6667
-    active_days: 32
+    pushes_per_repo: 39.3333
+    active_days: 31
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 32 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ystack"
@@ -136,6 +136,6 @@ repos:
 
 # yihanzhu
 
-119 pushes across 3 repositories on 32 active days in the last 90 days of public GitHub push activity.
+118 pushes across 3 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/yihanzhu

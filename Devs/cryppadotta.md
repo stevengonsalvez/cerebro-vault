@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-29T07:04:44.914068+00:00"
+generated_at: "2026-11-30T07:04:11.061122+00:00"
 provenance:
   - "a5e43b1572bfaf36"
-pushes_per_week: [5, 33, 30, 31, 97, 73, 97, 75, 1, 11, 5, 3, 0]
+pushes_per_week: [9, 29, 28, 58, 83, 98, 77, 58, 0, 11, 5, 3, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 461
+    pushes: 459
     distinct_repos: 4
-    active_days: 54
+    active_days: 53
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 8.5370
-  repo_per_active_day: 0.0741
+  push_per_day: 8.6604
+  repo_per_active_day: 0.0755
   not_owned_ratio: 0.7500
   basename_concentration: 0.2500
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 461
+    pushes: 459
     distinct_repos: 4
-    pushes_per_repo: 115.2500
-    active_days: 54
+    pushes_per_repo: 114.7500
+    active_days: 53
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 54 active days in 90d — pass"
+  - "activity: 53 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "scryfall-mcp"
@@ -129,6 +129,6 @@ repos:
 
 # cryppadotta
 
-461 pushes across 4 repositories on 54 active days in the last 90 days of public GitHub push activity.
+459 pushes across 4 repositories on 53 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cryppadotta

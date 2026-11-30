@@ -11,19 +11,19 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-29T07:04:44.914068+00:00"
+generated_at: "2026-11-30T07:04:11.061122+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
   - "ec2b8bd43eefd65f"
-pushes_per_week: [5, 67, 299, 152, 107, 88, 49, 63, 37, 7, 4, 19, 2]
+pushes_per_week: [20, 52, 324, 161, 107, 60, 51, 88, 0, 7, 5, 18, 2]
 windows:
   "7d":
-    pushes: 18
-    distinct_repos: 7
-    active_days: 3
-    repos_not_owned: 7
+    pushes: 2
+    distinct_repos: 1
+    active_days: 2
+    repos_not_owned: 1
     not_owned_basenames: 1
-    not_owned_owners: 7
+    not_owned_owners: 1
   "30d":
     pushes: 32
     distinct_repos: 9
@@ -32,23 +32,23 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 8
   "90d":
-    pushes: 899
+    pushes: 895
     distinct_repos: 96
-    active_days: 55
+    active_days: 54
     repos_not_owned: 94
     not_owned_basenames: 11
     not_owned_owners: 87
 automation:
   state: "clear"
-  push_per_day: 16.3455
-  repo_per_active_day: 1.7455
+  push_per_day: 16.5741
+  repo_per_active_day: 1.7778
   not_owned_ratio: 0.9792
   basename_concentration: 0.8125
   shapes:
     - "high_push_rate"
     - "fork_farm_third_party"
   shape_evidence:
-    - "16.35 pushes per active day over 90d (899 pushes / 55 active days), above the 15 review line"
+    - "16.57 pushes per active day over 90d (895 pushes / 54 active days), above the 15 review line"
     - "basename concentration 0.8125 (78 of 96 repos share one basename), 94 not owned across 11 basenames — 5 of 5 sampled repos resolved; 5 fork somebody else's repo; upstreams: NousResearch/hermes-agent"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
@@ -61,22 +61,22 @@ automation:
     truncated: false
     sampled:
       - "0x7s0lt1/hermes-agent"
-      - "Adolanium/hermes-agent"
       - "aean0x/hermes-agent"
       - "ajensenwaud/hermes-agent"
-      - "anpicasso/hermes-agent"
+      - "amekala/hermes-agent"
+      - "badiyee85/hermes-agent"
     upstreams:
       - "NousResearch/hermes-agent"
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 18
-    distinct_repos: 7
-    pushes_per_repo: 2.5714
-    active_days: 3
-    repos_not_owned: 7
+    pushes: 2
+    distinct_repos: 1
+    pushes_per_repo: 2.0000
+    active_days: 2
+    repos_not_owned: 1
     not_owned_basenames: 1
-    not_owned_owners: 7
+    not_owned_owners: 1
   "30d":
     pushes: 32
     distinct_repos: 9
@@ -86,16 +86,16 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 8
   "90d":
-    pushes: 899
+    pushes: 895
     distinct_repos: 96
-    pushes_per_repo: 9.3646
-    active_days: 55
+    pushes_per_repo: 9.3229
+    active_days: 54
     repos_not_owned: 94
     not_owned_basenames: 11
     not_owned_owners: 87
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 55 active days in 90d — pass"
+  - "activity: 54 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "GPTeacher"
@@ -150,6 +150,6 @@ repos:
 
 # teknium1
 
-899 pushes across 96 repositories on 55 active days in the last 90 days of public GitHub push activity.
+895 pushes across 96 repositories on 54 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/teknium1

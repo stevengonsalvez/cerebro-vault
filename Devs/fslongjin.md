@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-29T07:04:44.914068+00:00"
+generated_at: "2026-11-30T07:04:11.061122+00:00"
 provenance:
   - "022c4327710cbfe7"
   - "b599dd2f1ad43e10"
-pushes_per_week: [1, 2, 3, 6, 5, 4, 6, 12, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 2, 7, 3, 4, 8, 4, 10, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -31,16 +31,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 39
+    pushes: 38
     distinct_repos: 8
-    active_days: 22
+    active_days: 21
     repos_not_owned: 6
     not_owned_basenames: 2
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 1.7727
-  repo_per_active_day: 0.3636
+  push_per_day: 1.8095
+  repo_per_active_day: 0.3810
   not_owned_ratio: 0.7500
   basename_concentration: 0.5000
   shapes: []
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 39
+    pushes: 38
     distinct_repos: 8
-    pushes_per_repo: 4.8750
-    active_days: 22
+    pushes_per_repo: 4.7500
+    active_days: 21
     repos_not_owned: 6
     not_owned_basenames: 2
     not_owned_owners: 6
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "This-repo-has-1426-stars"
@@ -131,6 +131,6 @@ repos:
 
 # fslongjin
 
-39 pushes across 8 repositories on 22 active days in the last 90 days of public GitHub push activity.
+38 pushes across 8 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/fslongjin

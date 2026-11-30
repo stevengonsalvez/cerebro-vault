@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-29T07:04:44.914068+00:00"
+generated_at: "2026-11-30T07:04:11.061122+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [2, 6, 25, 39, 82, 45, 35, 36, 1, 6, 10, 24, 5]
+pushes_per_week: [3, 4, 25, 53, 77, 45, 36, 27, 3, 3, 11, 27, 1]
 windows:
   "7d":
-    pushes: 16
-    distinct_repos: 5
-    active_days: 3
+    pushes: 3
+    distinct_repos: 2
+    active_days: 2
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 5
     not_owned_owners: 4
   "90d":
-    pushes: 316
+    pushes: 315
     distinct_repos: 26
-    active_days: 53
+    active_days: 52
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 5.9623
-  repo_per_active_day: 0.4906
+  push_per_day: 6.0577
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.3846
   basename_concentration: 0.0769
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 16
-    distinct_repos: 5
-    pushes_per_repo: 3.2000
-    active_days: 3
+    pushes: 3
+    distinct_repos: 2
+    pushes_per_repo: 1.5000
+    active_days: 2
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 5
     not_owned_owners: 4
   "90d":
-    pushes: 316
+    pushes: 315
     distinct_repos: 26
-    pushes_per_repo: 12.1538
-    active_days: 53
+    pushes_per_repo: 12.1154
+    active_days: 52
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 53 active days in 90d — pass"
+  - "activity: 52 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "lg510s-firmware-lab"
@@ -129,6 +129,6 @@ repos:
 
 # andrebrait
 
-316 pushes across 26 repositories on 53 active days in the last 90 days of public GitHub push activity.
+315 pushes across 26 repositories on 52 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/andrebrait

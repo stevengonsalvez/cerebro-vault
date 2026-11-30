@@ -9,18 +9,18 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-29T07:04:44.914068+00:00"
+generated_at: "2026-11-30T07:04:11.061122+00:00"
 provenance:
   - "335e94a0914635a1"
-pushes_per_week: [2, 1, 13, 12, 8, 3, 13, 8, 0, 0, 0, 4, 0]
+pushes_per_week: [0, 2, 15, 9, 8, 6, 10, 8, 0, 0, 0, 4, 0]
 windows:
   "7d":
-    pushes: 2
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 4
     distinct_repos: 2
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 64
+    pushes: 62
     distinct_repos: 10
-    active_days: 21
+    active_days: 20
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.0476
-  repo_per_active_day: 0.4762
+  push_per_day: 3.1000
+  repo_per_active_day: 0.5000
   not_owned_ratio: 1.0000
   basename_concentration: 0.1000
   shapes: []
@@ -49,13 +49,13 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
-    distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 4
     distinct_repos: 2
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 64
+    pushes: 62
     distinct_repos: 10
-    pushes_per_repo: 6.4000
-    active_days: 21
+    pushes_per_repo: 6.2000
+    active_days: 20
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "VisualProgrammingLanguage"
@@ -137,6 +137,6 @@ repos:
 
 # NathanFlurry
 
-64 pushes across 10 repositories on 21 active days in the last 90 days of public GitHub push activity.
+62 pushes across 10 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/NathanFlurry
