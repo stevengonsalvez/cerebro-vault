@@ -9,71 +9,71 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-01T07:05:36.119326+00:00"
 provenance:
   - "0b5c4741d1c147be"
-pushes_per_week: [209, 466, 1003, 1227, 974, 765, 656, 774, 1, 9, 10, 10, 1]
+pushes_per_week: [240, 478, 1096, 1204, 917, 1018, 462, 655, 1, 9, 10, 10, 2]
 windows:
   "7d":
-    pushes: 1
+    pushes: 2
     distinct_repos: 1
-    active_days: 1
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 31
+    pushes: 32
     distinct_repos: 7
-    active_days: 11
+    active_days: 12
     repos_not_owned: 6
     not_owned_basenames: 4
     not_owned_owners: 4
   "90d":
-    pushes: 6105
-    distinct_repos: 238
+    pushes: 6102
+    distinct_repos: 237
     active_days: 60
-    repos_not_owned: 203
+    repos_not_owned: 202
     not_owned_basenames: 74
-    not_owned_owners: 127
+    not_owned_owners: 126
 automation:
   state: "clear"
-  push_per_day: 101.7500
-  repo_per_active_day: 3.9667
-  not_owned_ratio: 0.8529
-  basename_concentration: 0.2605
+  push_per_day: 101.7000
+  repo_per_active_day: 3.9500
+  not_owned_ratio: 0.8523
+  basename_concentration: 0.2574
   shapes:
     - "high_push_rate"
   shape_evidence:
-    - "101.75 pushes per active day over 90d (6105 pushes / 60 active days), above the 15 review line"
+    - "101.70 pushes per active day over 90d (6102 pushes / 60 active days), above the 15 review line"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance: null
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
+    pushes: 2
     distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes_per_repo: 2.0000
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 31
+    pushes: 32
     distinct_repos: 7
-    pushes_per_repo: 4.4286
-    active_days: 11
+    pushes_per_repo: 4.5714
+    active_days: 12
     repos_not_owned: 6
     not_owned_basenames: 4
     not_owned_owners: 4
   "90d":
-    pushes: 6105
-    distinct_repos: 238
-    pushes_per_repo: 25.6513
+    pushes: 6102
+    distinct_repos: 237
+    pushes_per_repo: 25.7468
     active_days: 60
-    repos_not_owned: 203
+    repos_not_owned: 202
     not_owned_basenames: 74
-    not_owned_owners: 127
+    not_owned_owners: 126
 reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 60 active days in 90d — pass"
@@ -144,6 +144,6 @@ repos:
 
 # steipete
 
-6105 pushes across 238 repositories on 60 active days in the last 90 days of public GitHub push activity.
+6102 pushes across 237 repositories on 60 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/steipete

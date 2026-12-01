@@ -5,16 +5,14 @@ discovered_via: "fanout"
 discovered_via_all:
   - "fanout"
 provenance_repos:
-  - "akitaonrails/ai-memory"
   - "ayghri/i-have-adhd"
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-01T07:05:36.119326+00:00"
 provenance:
-  - "4138778ebbc75ba6"
   - "46f3c1d6124190bd"
-pushes_per_week: [0, 0, 3, 5, 3, 0, 2, 1, 0, 0, 0, 1, 0]
+pushes_per_week: [0, 0, 3, 5, 3, 1, 1, 1, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -75,7 +73,7 @@ facets:
     not_owned_basenames: 4
     not_owned_owners: 1
 reasons:
-  - "provenance: 2 vault signal(s) — pass"
+  - "provenance: 1 vault signal(s) — pass"
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:

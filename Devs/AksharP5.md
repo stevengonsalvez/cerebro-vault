@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-01T07:05:36.119326+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [0, 1, 3, 10, 28, 4, 4, 16, 0, 0, 7, 15, 0]
+pushes_per_week: [0, 1, 3, 12, 26, 7, 1, 16, 0, 0, 7, 15, 3]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 3
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 22
-    distinct_repos: 2
-    active_days: 5
+    pushes: 25
+    distinct_repos: 3
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 88
+    pushes: 91
     distinct_repos: 15
-    active_days: 24
+    active_days: 25
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.6667
-  repo_per_active_day: 0.6250
+  push_per_day: 3.6400
+  repo_per_active_day: 0.6000
   not_owned_ratio: 0.1333
   basename_concentration: 0.2000
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 3
+    distinct_repos: 1
+    pushes_per_repo: 3.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 22
-    distinct_repos: 2
-    pushes_per_repo: 11.0000
-    active_days: 5
+    pushes: 25
+    distinct_repos: 3
+    pushes_per_repo: 8.3333
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 88
+    pushes: 91
     distinct_repos: 15
-    pushes_per_repo: 5.8667
-    active_days: 24
+    pushes_per_repo: 6.0667
+    active_days: 25
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 24 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "omarchy-litra-glow"
@@ -143,6 +143,6 @@ repos:
 
 # AksharP5
 
-88 pushes across 15 repositories on 24 active days in the last 90 days of public GitHub push activity.
+91 pushes across 15 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AksharP5

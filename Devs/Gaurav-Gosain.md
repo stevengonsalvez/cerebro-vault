@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-01T07:05:36.119326+00:00"
 provenance:
   - "a8880d67c967e370"
-pushes_per_week: [0, 3, 10, 24, 63, 35, 23, 60, 0, 3, 4, 6, 1]
+pushes_per_week: [0, 5, 8, 31, 66, 29, 29, 50, 0, 3, 4, 6, 2]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 14
-    distinct_repos: 3
-    active_days: 8
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 232
-    distinct_repos: 13
-    active_days: 40
-    repos_not_owned: 2
+    pushes: 2
+    distinct_repos: 2
+    active_days: 2
+    repos_not_owned: 1
     not_owned_basenames: 1
-    not_owned_owners: 2
+    not_owned_owners: 1
+  "30d":
+    pushes: 15
+    distinct_repos: 4
+    active_days: 9
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "90d":
+    pushes: 233
+    distinct_repos: 14
+    active_days: 41
+    repos_not_owned: 3
+    not_owned_basenames: 1
+    not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 5.8000
-  repo_per_active_day: 0.3250
-  not_owned_ratio: 0.1538
-  basename_concentration: 0.2308
+  push_per_day: 5.6829
+  repo_per_active_day: 0.3415
+  not_owned_ratio: 0.2143
+  basename_concentration: 0.2857
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
+    pushes: 2
+    distinct_repos: 2
     pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 14
-    distinct_repos: 3
-    pushes_per_repo: 4.6667
-    active_days: 8
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 232
-    distinct_repos: 13
-    pushes_per_repo: 17.8462
-    active_days: 40
-    repos_not_owned: 2
+    active_days: 2
+    repos_not_owned: 1
     not_owned_basenames: 1
-    not_owned_owners: 2
+    not_owned_owners: 1
+  "30d":
+    pushes: 15
+    distinct_repos: 4
+    pushes_per_repo: 3.7500
+    active_days: 9
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "90d":
+    pushes: 233
+    distinct_repos: 14
+    pushes_per_repo: 16.6429
+    active_days: 41
+    repos_not_owned: 3
+    not_owned_basenames: 1
+    not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 40 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "tuios"
@@ -168,6 +168,6 @@ repos:
 
 # Gaurav-Gosain
 
-232 pushes across 13 repositories on 40 active days in the last 90 days of public GitHub push activity.
+233 pushes across 14 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Gaurav-Gosain

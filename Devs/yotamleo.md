@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-01T07:05:36.119326+00:00"
 provenance:
   - "dc9094c987231bcf"
-pushes_per_week: [1, 22, 74, 125, 148, 116, 68, 141, 0, 3, 3, 8, 1]
+pushes_per_week: [1, 23, 92, 123, 144, 134, 65, 113, 0, 3, 3, 8, 4]
 windows:
   "7d":
-    pushes: 1
+    pushes: 4
     distinct_repos: 1
-    active_days: 1
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 15
+    pushes: 18
     distinct_repos: 1
-    active_days: 8
+    active_days: 10
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 710
+    pushes: 713
     distinct_repos: 5
-    active_days: 50
+    active_days: 52
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 14.2000
-  repo_per_active_day: 0.1000
+  push_per_day: 13.7115
+  repo_per_active_day: 0.0962
   not_owned_ratio: 0.4000
   basename_concentration: 0.4000
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
+    pushes: 4
     distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes_per_repo: 4.0000
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 15
+    pushes: 18
     distinct_repos: 1
-    pushes_per_repo: 15.0000
-    active_days: 8
+    pushes_per_repo: 18.0000
+    active_days: 10
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 710
+    pushes: 713
     distinct_repos: 5
-    pushes_per_repo: 142.0000
-    active_days: 50
+    pushes_per_repo: 142.6000
+    active_days: 52
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 50 active days in 90d — pass"
+  - "activity: 52 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "nvidia-steam-shader-cache"
@@ -89,6 +89,6 @@ repos:
 
 # yotamleo
 
-710 pushes across 5 repositories on 50 active days in the last 90 days of public GitHub push activity.
+713 pushes across 5 repositories on 52 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/yotamleo

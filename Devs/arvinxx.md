@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-01T07:05:36.119326+00:00"
 provenance:
   - "51d6155061d60774"
-pushes_per_week: [4, 10, 37, 106, 56, 80, 20, 22, 0, 0, 5, 7, 0]
+pushes_per_week: [3, 14, 41, 102, 66, 69, 21, 18, 0, 0, 5, 7, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 347
+    pushes: 346
     distinct_repos: 5
-    active_days: 48
+    active_days: 47
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 7.2292
-  repo_per_active_day: 0.1042
+  push_per_day: 7.3617
+  repo_per_active_day: 0.1064
   not_owned_ratio: 1.0000
   basename_concentration: 0.4000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 347
+    pushes: 346
     distinct_repos: 5
-    pushes_per_repo: 69.4000
-    active_days: 48
+    pushes_per_repo: 69.2000
+    active_days: 47
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 48 active days in 90d — pass"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "zotero-engine-list"
@@ -141,6 +141,6 @@ repos:
 
 # arvinxx
 
-347 pushes across 5 repositories on 48 active days in the last 90 days of public GitHub push activity.
+346 pushes across 5 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/arvinxx

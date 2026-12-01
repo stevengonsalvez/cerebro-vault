@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-01T07:05:36.119326+00:00"
 provenance:
   - "c1af6b58492f9bf4"
-pushes_per_week: [2, 2, 151, 152, 61, 59, 47, 33, 0, 0, 9, 15, 1]
+pushes_per_week: [3, 2, 160, 142, 65, 97, 17, 21, 0, 0, 9, 16, 1]
 windows:
   "7d":
-    pushes: 4
+    pushes: 1
     distinct_repos: 1
-    active_days: 2
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    active_days: 1
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 25
-    distinct_repos: 5
-    active_days: 6
+    pushes: 26
+    distinct_repos: 6
+    active_days: 7
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 532
-    distinct_repos: 23
-    active_days: 38
+    pushes: 533
+    distinct_repos: 24
+    active_days: 39
     repos_not_owned: 18
     not_owned_basenames: 18
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 14.0000
-  repo_per_active_day: 0.6053
-  not_owned_ratio: 0.7826
-  basename_concentration: 0.0435
+  push_per_day: 13.6667
+  repo_per_active_day: 0.6154
+  not_owned_ratio: 0.7500
+  basename_concentration: 0.0417
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 4
+    pushes: 1
     distinct_repos: 1
-    pushes_per_repo: 4.0000
-    active_days: 2
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 25
-    distinct_repos: 5
-    pushes_per_repo: 5.0000
-    active_days: 6
+    pushes: 26
+    distinct_repos: 6
+    pushes_per_repo: 4.3333
+    active_days: 7
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 532
-    distinct_repos: 23
-    pushes_per_repo: 23.1304
-    active_days: 38
+    pushes: 533
+    distinct_repos: 24
+    pushes_per_repo: 22.2083
+    active_days: 39
     repos_not_owned: 18
     not_owned_basenames: 18
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 38 active days in 90d — pass"
+  - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "mac-hardware-toys"
@@ -200,6 +200,6 @@ repos:
 
 # pirate
 
-532 pushes across 23 repositories on 38 active days in the last 90 days of public GitHub push activity.
+533 pushes across 24 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/pirate

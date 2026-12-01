@@ -11,12 +11,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-01T07:05:36.119326+00:00"
 provenance:
   - "0dadaefdea9260e5"
   - "23746973c38c4e68"
   - "401c6af5b51d16a5"
-pushes_per_week: [0, 3, 8, 46, 29, 46, 30, 103, 0, 2, 6, 9, 4]
+pushes_per_week: [1, 2, 8, 49, 27, 51, 51, 76, 0, 2, 6, 9, 6]
 windows:
   "7d":
     pushes: 6
@@ -26,23 +26,23 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 21
+    pushes: 23
     distinct_repos: 1
-    active_days: 9
+    active_days: 10
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 286
+    pushes: 288
     distinct_repos: 9
-    active_days: 46
+    active_days: 47
     repos_not_owned: 9
     not_owned_basenames: 9
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.2174
-  repo_per_active_day: 0.1957
+  push_per_day: 6.1277
+  repo_per_active_day: 0.1915
   not_owned_ratio: 1.0000
   basename_concentration: 0.1111
   shapes: []
@@ -61,24 +61,24 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 21
+    pushes: 23
     distinct_repos: 1
-    pushes_per_repo: 21.0000
-    active_days: 9
+    pushes_per_repo: 23.0000
+    active_days: 10
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 286
+    pushes: 288
     distinct_repos: 9
-    pushes_per_repo: 31.7778
-    active_days: 46
+    pushes_per_repo: 32.0000
+    active_days: 47
     repos_not_owned: 9
     not_owned_basenames: 9
     not_owned_owners: 1
 reasons:
   - "provenance: 3 vault signal(s) — pass"
-  - "activity: 46 active days in 90d — pass"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "3d-model-generator"
@@ -142,6 +142,6 @@ repos:
 
 # ctate
 
-286 pushes across 9 repositories on 46 active days in the last 90 days of public GitHub push activity.
+288 pushes across 9 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ctate

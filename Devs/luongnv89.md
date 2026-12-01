@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-01T07:05:36.119326+00:00"
 provenance:
   - "98a99d0df7599b35"
-pushes_per_week: [10, 22, 69, 38, 11, 24, 14, 13, 0, 2, 3, 7, 0]
+pushes_per_week: [14, 24, 68, 34, 20, 21, 15, 5, 2, 0, 4, 6, 1]
 windows:
   "7d":
     pushes: 1
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 12
+    pushes: 13
     distinct_repos: 11
-    active_days: 9
+    active_days: 10
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 213
+    pushes: 214
     distinct_repos: 44
-    active_days: 48
+    active_days: 49
     repos_not_owned: 9
     not_owned_basenames: 9
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 4.4375
-  repo_per_active_day: 0.9167
+  push_per_day: 4.3673
+  repo_per_active_day: 0.8980
   not_owned_ratio: 0.2045
   basename_concentration: 0.0455
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 12
+    pushes: 13
     distinct_repos: 11
-    pushes_per_repo: 1.0909
-    active_days: 9
+    pushes_per_repo: 1.1818
+    active_days: 10
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 213
+    pushes: 214
     distinct_repos: 44
-    pushes_per_repo: 4.8409
-    active_days: 48
+    pushes_per_repo: 4.8636
+    active_days: 49
     repos_not_owned: 9
     not_owned_basenames: 9
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 48 active days in 90d — pass"
+  - "activity: 49 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "claude-howto"
@@ -158,6 +158,6 @@ repos:
 
 # luongnv89
 
-213 pushes across 44 repositories on 48 active days in the last 90 days of public GitHub push activity.
+214 pushes across 44 repositories on 49 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/luongnv89

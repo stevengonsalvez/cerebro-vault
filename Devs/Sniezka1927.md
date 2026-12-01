@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-01T07:05:36.119326+00:00"
 provenance:
   - "59f086ad2f833f7e"
-pushes_per_week: [2, 3, 5, 16, 22, 16, 15, 14, 0, 1, 3, 18, 1]
+pushes_per_week: [3, 2, 8, 18, 20, 20, 10, 12, 1, 0, 4, 17, 3]
 windows:
   "7d":
-    pushes: 1
+    pushes: 3
     distinct_repos: 1
-    active_days: 1
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 23
+    pushes: 25
     distinct_repos: 1
-    active_days: 10
+    active_days: 11
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 116
+    pushes: 118
     distinct_repos: 4
-    active_days: 38
+    active_days: 39
     repos_not_owned: 4
     not_owned_basenames: 2
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 3.0526
-  repo_per_active_day: 0.1053
+  push_per_day: 3.0256
+  repo_per_active_day: 0.1026
   not_owned_ratio: 1.0000
   basename_concentration: 0.7500
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
+    pushes: 3
     distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes_per_repo: 3.0000
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 23
+    pushes: 25
     distinct_repos: 1
-    pushes_per_repo: 23.0000
-    active_days: 10
+    pushes_per_repo: 25.0000
+    active_days: 11
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 116
+    pushes: 118
     distinct_repos: 4
-    pushes_per_repo: 29.0000
-    active_days: 38
+    pushes_per_repo: 29.5000
+    active_days: 39
     repos_not_owned: 4
     not_owned_basenames: 2
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 38 active days in 90d — pass"
+  - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "agentic-marketplace"
@@ -121,6 +121,6 @@ repos:
 
 # Sniezka1927
 
-116 pushes across 4 repositories on 38 active days in the last 90 days of public GitHub push activity.
+118 pushes across 4 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Sniezka1927

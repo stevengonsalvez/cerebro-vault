@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-01T07:05:36.119326+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [5, 8, 4, 9, 9, 3, 6, 12, 0, 0, 0, 0, 1]
+pushes_per_week: [5, 8, 4, 9, 11, 4, 9, 6, 0, 0, 0, 0, 2]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 2
+    distinct_repos: 2
+    active_days: 2
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 2
+    distinct_repos: 2
+    active_days: 2
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
   "90d":
-    pushes: 57
-    distinct_repos: 11
-    active_days: 25
-    repos_not_owned: 10
-    not_owned_basenames: 10
-    not_owned_owners: 3
+    pushes: 58
+    distinct_repos: 12
+    active_days: 26
+    repos_not_owned: 11
+    not_owned_basenames: 11
+    not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 2.2800
-  repo_per_active_day: 0.4400
-  not_owned_ratio: 0.9091
-  basename_concentration: 0.1818
+  push_per_day: 2.2308
+  repo_per_active_day: 0.4615
+  not_owned_ratio: 0.9167
+  basename_concentration: 0.1667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
+    pushes: 2
+    distinct_repos: 2
     pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    active_days: 2
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
   "30d":
-    pushes: 1
-    distinct_repos: 1
+    pushes: 2
+    distinct_repos: 2
     pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    active_days: 2
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
   "90d":
-    pushes: 57
-    distinct_repos: 11
-    pushes_per_repo: 5.1818
-    active_days: 25
-    repos_not_owned: 10
-    not_owned_basenames: 10
-    not_owned_owners: 3
+    pushes: 58
+    distinct_repos: 12
+    pushes_per_repo: 4.8333
+    active_days: 26
+    repos_not_owned: 11
+    not_owned_basenames: 11
+    not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "typeshed-stats"
@@ -133,6 +133,6 @@ repos:
 
 # AlexWaygood
 
-57 pushes across 11 repositories on 25 active days in the last 90 days of public GitHub push activity.
+58 pushes across 12 repositories on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AlexWaygood

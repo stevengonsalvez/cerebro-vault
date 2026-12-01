@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-01T07:05:36.119326+00:00"
 provenance:
   - "d2a13eb5e04b724b"
-pushes_per_week: [23, 32, 77, 174, 125, 159, 47, 118, 0, 1, 8, 16, 1]
+pushes_per_week: [26, 33, 91, 166, 135, 168, 51, 85, 0, 1, 8, 16, 2]
 windows:
   "7d":
     pushes: 2
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 26
+    pushes: 27
     distinct_repos: 5
-    active_days: 9
+    active_days: 10
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 781
+    pushes: 782
     distinct_repos: 12
-    active_days: 53
+    active_days: 54
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 14.7358
-  repo_per_active_day: 0.2264
+  push_per_day: 14.4815
+  repo_per_active_day: 0.2222
   not_owned_ratio: 0.3333
   basename_concentration: 0.1667
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 26
+    pushes: 27
     distinct_repos: 5
-    pushes_per_repo: 5.2000
-    active_days: 9
+    pushes_per_repo: 5.4000
+    active_days: 10
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 781
+    pushes: 782
     distinct_repos: 12
-    pushes_per_repo: 65.0833
-    active_days: 53
+    pushes_per_repo: 65.1667
+    active_days: 54
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 53 active days in 90d — pass"
+  - "activity: 54 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "worktrunk"
@@ -135,6 +135,6 @@ repos:
 
 # max-sixty
 
-781 pushes across 12 repositories on 53 active days in the last 90 days of public GitHub push activity.
+782 pushes across 12 repositories on 54 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/max-sixty

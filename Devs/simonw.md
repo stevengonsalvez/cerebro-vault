@@ -19,12 +19,13 @@ provenance_repos:
   - "simonw/llm-openrouter"
   - "simonw/python-lib-template-repository"
   - "simonw/research"
+  - "simonw/sqlite-utils"
   - "simonw/tools"
   - "simonw/ttok"
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-01T07:05:36.119326+00:00"
 provenance:
   - "0726bc457d4dcf89"
   - "0eec722f11509f67"
@@ -33,6 +34,7 @@ provenance:
   - "481b19745d66d642"
   - "4d3291c25d56323b"
   - "669c695badc4b0d0"
+  - "77cb894640df695f"
   - "8fb5759dbc71eb5a"
   - "97c4e9cb8b163ddb"
   - "98a2deac3e2f9725"
@@ -48,7 +50,7 @@ provenance:
   - "e9879ff70aa53e1e"
   - "f37003b32e1952f4"
   - "f5034dade94eb802"
-pushes_per_week: [0, 5, 10, 2, 4, 10, 5, 3, 0, 0, 0, 6, 0]
+pushes_per_week: [1, 7, 7, 3, 4, 12, 4, 1, 0, 0, 0, 6, 0]
 windows:
   "7d":
     pushes: 0
@@ -109,7 +111,7 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
-  - "provenance: 22 vault signal(s) — pass"
+  - "provenance: 23 vault signal(s) — pass"
   - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
@@ -143,7 +145,7 @@ repos:
       - "sqlite"
       - "sqlite-database"
     stars_fact: 2226
-    first_seen: null
+    first_seen: "2026-12-01T07:01:25.962598+00:00"
     last_push: "2026-11-12"
   - name: "llm"
     title: "llm"

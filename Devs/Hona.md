@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-01T07:05:36.119326+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [8, 2, 22, 8, 22, 3, 19, 11, 0, 7, 3, 14, 1]
+pushes_per_week: [8, 4, 21, 8, 22, 9, 13, 10, 0, 7, 3, 14, 2]
 windows:
   "7d":
-    pushes: 4
-    distinct_repos: 1
+    pushes: 2
+    distinct_repos: 2
     active_days: 2
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 25
-    distinct_repos: 4
-    active_days: 7
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 1
-  "90d":
-    pushes: 120
-    distinct_repos: 14
-    active_days: 37
+    pushes: 26
+    distinct_repos: 5
+    active_days: 8
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
+  "90d":
+    pushes: 121
+    distinct_repos: 15
+    active_days: 38
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.2432
-  repo_per_active_day: 0.3784
-  not_owned_ratio: 0.2857
-  basename_concentration: 0.1429
+  push_per_day: 3.1842
+  repo_per_active_day: 0.3947
+  not_owned_ratio: 0.3333
+  basename_concentration: 0.1333
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 4
-    distinct_repos: 1
-    pushes_per_repo: 4.0000
+    pushes: 2
+    distinct_repos: 2
+    pushes_per_repo: 1.0000
     active_days: 2
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 25
-    distinct_repos: 4
-    pushes_per_repo: 6.2500
-    active_days: 7
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 1
-  "90d":
-    pushes: 120
-    distinct_repos: 14
-    pushes_per_repo: 8.5714
-    active_days: 37
+    pushes: 26
+    distinct_repos: 5
+    pushes_per_repo: 5.2000
+    active_days: 8
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
+  "90d":
+    pushes: 121
+    distinct_repos: 15
+    pushes_per_repo: 8.0667
+    active_days: 38
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 37 active days in 90d — pass"
+  - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "playsrc"
@@ -129,6 +129,6 @@ repos:
 
 # Hona
 
-120 pushes across 14 repositories on 37 active days in the last 90 days of public GitHub push activity.
+121 pushes across 15 repositories on 38 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Hona
