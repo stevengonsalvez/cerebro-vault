@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [1, 0, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 0, 5, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 10
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-11-26"
   - name: "astrbot_plugin_video_analysis"
     title: "astrbot_plugin_video_analysis"
     description: "一款为 AstrBot 设计的多平台分享链接解析插件。"
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 10
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-11-28"
   - name: "astrbot_plugin_magnet_preview"
     title: "astrbot_plugin_magnet_preview"
     description: "一款为 AstrBot 设计的磁链预览插件。"
@@ -116,7 +116,7 @@ repos:
     topics: []
     stars_fact: 6
     first_seen: null
-    last_push: "2026-11-02"
+    last_push: "2026-11-30"
   - name: "astrbot_plugin_keywords_reply"
     title: "astrbot_plugin_keywords_reply"
     description: "一款为 AstrBot 设计的关键词回复插件。"

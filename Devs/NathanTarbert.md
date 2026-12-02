@@ -8,11 +8,11 @@ provenance_repos:
   - "ag-ui-protocol/ag-ui"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [2, 2, 4, 1, 13, 4, 3, 6, 0, 0, 0, 3, 1]
+pushes_per_week: [2, 3, 3, 2, 12, 6, 3, 4, 0, 0, 0, 4, 0]
 windows:
   "7d":
     pushes: 1
@@ -76,96 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "NathanTarbert"
-    title: "NathanTarbert"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "agent-skills-that-boost-productivity"
-    title: "agent-skills-that-boost-productivity"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-08-18"
-  - name: "nates-blockchain-memory-game"
-    title: "nates-blockchain-memory-game"
-    description: "This app is a memory game that connects to a Metamask wallet using Ganache or Hardhat as the local node. The smart contract was written in Solidity and React for the frontend framework."
-    language: "Solidity"
-    topics:
-      - "blockchain"
-      - "game"
-      - "ganache"
-      - "reactjs"
-      - "solidity"
-      - "wallet"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2022-01-29"
-  - name: "intake-copilot"
-    title: "intake-copilot"
-    description: "🔥Voice-first patient intake demo with CopilotKit headless + Mastra — collects identity by voice, triages symptoms by tap, and recommends a specialist with a clinical summary."
-    language: "TypeScript"
-    topics:
-      - "ag-ui"
-      - "agentic-ui"
-      - "ai-agent"
-      - "copilotkit"
-      - "healthcare"
-      - "llm"
-      - "mapbox"
-      - "mapbox-gl"
-      - "mastra"
-      - "patient-intake"
-      - "react"
-      - "tailwindcss"
-      - "typescript"
-      - "vite"
-      - "voice-ai"
-      - "whisper"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-06-13"
-  - name: "incident-copilot"
-    title: "incident-copilot"
-    description: "🔐 AI-powered incident-response dashboard built with CopilotKit + Custom Agent — natural-language triage, human-in-the-loop actions, and live charts over a decade of global cybersecurity threats."
-    language: "TypeScript"
-    topics:
-      - "agentic-ai"
-      - "ai-agent"
-      - "copilotkit"
-      - "cybersecurity"
-      - "express"
-      - "human-in-the-loop"
-      - "incident-response"
-      - "llm"
-      - "openai"
-      - "react"
-      - "recharts"
-      - "secops"
-      - "typescript"
-      - "vite"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-05-14"
-  - name: "pac-chat-ai-powered-pacman"
-    title: "pac-chat-ai-powered-pacman"
-    description: "Retro app showcasing the CopilotKit Headless UI and Generative UI"
-    language: "TypeScript"
-    topics:
-      - "copilotkit"
-      - "generative-ui"
-      - "headless-ui"
-      - "nextjs"
-      - "react"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-04-01"
+repos: []
 ---
 
 # NathanTarbert

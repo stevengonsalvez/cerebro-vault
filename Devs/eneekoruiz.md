@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
@@ -84,9 +84,18 @@ repos:
     language: "JavaScript"
     topics:
       - "webaudio"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "gallery-organizer"
+    title: "gallery-organizer"
+    description: "Visor y organizador local de fotos y vídeos con FastAPI, OpenCV, extracción EXIF y agrupación facial."
+    language: "Python"
+    topics:
+      - "fastapi"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-01"
   - name: "portfolio"
     title: "portfolio"
     description: "Portfolio personal web desarrollado con Next.js (App Router), TypeScript, Tailwind CSS y animaciones GSAP."
@@ -95,7 +104,7 @@ repos:
       - "nextjs"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-01"
   - name: "revista"
     title: "revista"
     description: "Revista y plataforma digital para la marca de eventos RAK$ desarrollada con Next.js, React Three Fiber (3D) y Sanity CMS."
@@ -104,7 +113,7 @@ repos:
       - "nextjs"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-01"
   - name: "regla"
     title: "regla"
     description: "PWA y app móvil con Capacitor para registro del ciclo y bienestar con almacenamiento local privado."
@@ -122,16 +131,7 @@ repos:
       - "offline-first"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
-  - name: "LoginJSF"
-    title: "LoginJSF"
-    description: "Aplicación web académica de gestión de viajes compartidos con Java, JSF y base de datos ObjectDB."
-    language: "Java"
-    topics:
-      - "java"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-01"
 ---
 
 # eneekoruiz

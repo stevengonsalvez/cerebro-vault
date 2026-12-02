@@ -8,8 +8,8 @@ provenance_repos:
   - "anthropics/claude-code-action"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "0b22ca37fd3884c9"
 pushes_per_week: [0, 0, 4, 0, 2, 4, 0, 0, 0, 0, 0, 1, 0]
@@ -76,87 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "agent-hq"
-    title: "agent-hq"
-    description: "Local-first visual control plane and animated office simulator for AI coding agents (Google Antigravity, Claude Code, OpenAI Codex)"
-    language: "JavaScript"
-    topics:
-      - "ai-agents"
-      - "antigravity"
-      - "claude-code"
-      - "codex"
-      - "developer-tools"
-      - "multi-agent"
-      - "orchestrator"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "gmail-mcp"
-    title: "gmail-mcp"
-    description: "The Gmail MCP connector Anthropic refused to build."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-15"
-  - name: "room-radar"
-    title: "room-radar"
-    description: "ESP32 room presence experiments: Wi-Fi CSI nodes and an HLK-LD2450 mmWave reader, with the numpy/scipy processing side"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-12"
-  - name: "switchyard"
-    title: "switchyard"
-    description: "Run many AI coding agents on one repo. Each gets its own git worktree, and Switchyard detects collisions between agents before you merge."
-    language: "TypeScript"
-    topics:
-      - "agentic-ai"
-      - "ai-agents"
-      - "claude-code"
-      - "cli"
-      - "developer-tools"
-      - "git-worktree"
-      - "nodejs"
-      - "npm-package"
-      - "orchestration"
-      - "typescript"
-      - "worktree"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-17"
-  - name: "alkindix"
-    title: "alkindix"
-    description: "Personal portfolio and engineering site: systems, numerical correctness, and open source."
-    language: "HTML"
-    topics:
-      - "html"
-      - "personal-website"
-      - "portfolio"
-      - "static-site"
-      - "typescript"
-      - "vercel"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-17"
-  - name: "ieee-balance-bot"
-    title: "ieee-balance-bot"
-    description: "Two-wheeled self-balancing robot with ESP32-S3 firmware, physics simulator, and Python speech telemetry bridge"
-    language: "C"
-    topics:
-      - "control-systems"
-      - "embedded"
-      - "esp32-s3"
-      - "firmware"
-      - "physics-simulation"
-      - "pid-controller"
-      - "python"
-      - "robotics"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-21"
+repos: []
 ---
 
 # MohammedAlkindi

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "e5b23adc376a62a9"
-pushes_per_week: [1, 1, 0, 2, 8, 9, 2, 2, 0, 0, 1, 0, 0]
+pushes_per_week: [1, 1, 0, 2, 8, 11, 0, 2, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,20 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "launch-video-skill"
+    title: "launch-video-skill"
+    description: "Agent skill for Claude Code and Codex: make a product launch video end to end with HyperFrames, then iterate on it from notes."
+    language: "Shell"
+    topics:
+      - "agent-skills"
+      - "claude-code"
+      - "codex"
+      - "hyperframes"
+      - "launch-video"
+      - "video"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-25"
   - name: "Tweetit"
     title: "Tweetit"
     description: "Tweetit is a twitter bot with amazing features."
@@ -120,14 +134,6 @@ repos:
     stars_fact: 46
     first_seen: null
     last_push: "2022-01-10"
-  - name: "theRxAssignment"
-    title: "theRxAssignment"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-03-09"
 ---
 
 # chaitanyagiri

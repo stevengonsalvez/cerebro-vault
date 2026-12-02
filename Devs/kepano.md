@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "83e0e833f0504fcd"
-pushes_per_week: [1, 0, 4, 6, 1, 2, 2, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 1, 3, 6, 1, 3, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,31 +77,6 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "defuddle"
-    title: "defuddle"
-    description: "Get the main content of any page as Markdown."
-    language: "TypeScript"
-    topics:
-      - "cli"
-      - "defuddle"
-      - "html"
-      - "markdown"
-      - "md"
-      - "obsidian"
-      - "readability"
-    stars_fact: 10177
-    first_seen: null
-    last_push: "2026-11-21"
-  - name: "clipper-templates"
-    title: "clipper-templates"
-    description: "Obsidian Web Clipper templates for various sites."
-    language: null
-    topics:
-      - "markdown"
-      - "obsidian"
-    stars_fact: 1580
-    first_seen: null
-    last_push: "2026-03-13"
   - name: "kepano-obsidian"
     title: "kepano-obsidian"
     description: "My personal Obsidian vault template. A bottom-up approach to note-taking and organizing things I am interested in."
@@ -111,7 +86,7 @@ repos:
       - "obsidian"
       - "obsidian-md"
       - "obsidian-vault"
-    stars_fact: 6371
+    stars_fact: 6754
     first_seen: null
     last_push: "2026-01-09"
   - name: "obsidian-minimal"
@@ -126,9 +101,34 @@ repos:
       - "obsidian-md"
       - "obsidian-theme"
       - "theme"
-    stars_fact: 5750
+    stars_fact: 5862
     first_seen: null
     last_push: "2026-11-12"
+  - name: "clipper-templates"
+    title: "clipper-templates"
+    description: "Obsidian Web Clipper templates for various sites."
+    language: null
+    topics:
+      - "markdown"
+      - "obsidian"
+    stars_fact: 1597
+    first_seen: null
+    last_push: "2026-03-13"
+  - name: "defuddle"
+    title: "defuddle"
+    description: "Get the main content of any page as Markdown."
+    language: "TypeScript"
+    topics:
+      - "cli"
+      - "defuddle"
+      - "html"
+      - "markdown"
+      - "md"
+      - "obsidian"
+      - "readability"
+    stars_fact: 10254
+    first_seen: null
+    last_push: "2026-11-21"
   - name: "flexoki"
     title: "flexoki"
     description: "An inky color scheme for prose and code."
@@ -153,7 +153,7 @@ repos:
       - "vscode-theme"
       - "wezterm"
       - "xresources"
-    stars_fact: 3866
+    stars_fact: 3883
     first_seen: null
     last_push: "2026-03-07"
   - name: "40-questions"
@@ -161,7 +161,7 @@ repos:
     description: "Questions that I ask myself at the end of each year and each decade."
     language: null
     topics: []
-    stars_fact: 1952
+    stars_fact: 1958
     first_seen: null
     last_push: "2026-03-09"
 ---

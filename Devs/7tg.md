@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "e6357f1e7e944cc8"
-pushes_per_week: [0, 0, 1, 1, 1, 2, 1, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 1, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "cs16-macos-arm64"
+    title: "cs16-macos-arm64"
+    description: "Counter-Strike 1.6 running natively on Apple Silicon (Xash3D FWGS + CS16Client)"
+    language: "Shell"
+    topics: []
+    stars_fact: 20
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "sahin"
     title: "sahin"
     description: "Run your own PC copy of Blur on a jailbroken PS5, through prospero-win"
@@ -93,14 +101,6 @@ repos:
     stars_fact: 4
     first_seen: null
     last_push: "2026-11-03"
-  - name: "cs16-macos-arm64"
-    title: "cs16-macos-arm64"
-    description: "Counter-Strike 1.6 running natively on Apple Silicon (Xash3D FWGS + CS16Client)"
-    language: "Shell"
-    topics: []
-    stars_fact: 19
-    first_seen: null
-    last_push: "2026-10-31"
   - name: "django-admin-mcp"
     title: "django-admin-mcp"
     description: "Expose Django admin models to MCP (Model Context Protocol) clients. Add a mixin to your ModelAdmin classes and let AI assistants like Claude perform CRUD operations, execute admin actions, and explore relationships—all respecting Django's permission system."
@@ -118,7 +118,7 @@ repos:
       - "python"
     stars_fact: 33
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-02"
   - name: "7tg"
     title: "7tg"
     description: null
@@ -126,7 +126,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "futbol13"
     title: "futbol13"
     description: "Run your own PC copy of Pro Evolution Soccer 2013 on a jailbroken PS5, through prospero-win"

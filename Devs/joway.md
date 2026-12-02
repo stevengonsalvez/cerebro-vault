@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "dbbcb182b33b2dd8"
 pushes_per_week: [0, 1, 2, 2, 0, 3, 1, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "fonts"
+    title: "fonts"
+    description: "https://fonts.joway.io/"
+    language: "CSS"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2019-01-13"
   - name: "gardener"
     title: "gardener"
     description: null
@@ -112,7 +120,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-02"
   - name: "sheetsql"
     title: "sheetsql"
     description: "Google Spreadsheet as a Database"
@@ -121,14 +129,6 @@ repos:
     stars_fact: 196
     first_seen: null
     last_push: "2022-06-25"
-  - name: "hugo-theme-yinyang"
-    title: "hugo-theme-yinyang"
-    description: "A black-white theme for Hugo."
-    language: "HTML"
-    topics: []
-    stars_fact: 560
-    first_seen: null
-    last_push: "2026-09-12"
 ---
 
 # joway

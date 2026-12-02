@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [2, 0, 1, 3, 0, 1, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 0, 3, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -130,18 +130,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-14"
-  - name: "factories"
-    title: "factories"
-    description: "The factory pattern: repeatable pipelines that turn a fuzzy idea into a finished, quality-assured artifact. Registry for the family (code, research, landing-page) and the method: research generates the standards."
-    language: null
-    topics:
-      - "ai-agents"
-      - "automation"
-      - "claude-code"
-      - "methodology"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-04"
   - name: "recon"
     title: "recon"
     description: "Explainable transaction reconciliation. A five-tier matching ladder where every match carries a receipt: which rule, which fields, how much tolerance it consumed. Integer money, property-tested invariants."
@@ -155,6 +143,18 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-07"
+  - name: "factories"
+    title: "factories"
+    description: "The factory pattern: repeatable pipelines that turn a fuzzy idea into a finished, quality-assured artifact. Registry for the family (code, research, landing-page) and the method: research generates the standards."
+    language: null
+    topics:
+      - "ai-agents"
+      - "automation"
+      - "claude-code"
+      - "methodology"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-04"
   - name: "claude-skills"
     title: "claude-skills"
     description: "Battle-tested Claude Code skills I run every day. 20 skills in 5 installable plugins: session continuity, shipping, thinking tools, launch, and skills governance"

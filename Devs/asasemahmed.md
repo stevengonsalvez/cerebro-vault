@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [0, 0, 1, 8, 1, 2, 1, 6, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 1, 8, 1, 3, 0, 6, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -92,7 +92,7 @@ repos:
       - "typescript"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-11-18"
+    last_push: "2026-11-28"
   - name: "openboard"
     title: "openboard"
     description: "A shared canvas your AI agent can read, edit, and be steered from. Works with any MCP client."
@@ -118,9 +118,9 @@ repos:
       - "react"
       - "typescript"
       - "whiteboard"
-    stars_fact: 1
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-11-19"
+    last_push: "2026-11-28"
   - name: "MasrKit"
     title: "MasrKit"
     description: "Open-source skills for AI coding agents to build digital products that feel truly Egyptian, covering Arabic UX, Egyptian content, RTL design, frontend, backend, local integrations, and product best practices."
@@ -136,7 +136,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-02"
   - name: "git-cheatsheet"
     title: "git-cheatsheet"
     description: "One-page git, GitHub CLI and GitHub Actions cheatsheet with diagrams"

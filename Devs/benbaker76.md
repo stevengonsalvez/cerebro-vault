@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [0, 0, 2, 4, 1, 0, 0, 4, 0, 2, 0, 0, 0]
+pushes_per_week: [0, 0, 4, 2, 1, 0, 0, 4, 0, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,28 +77,44 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "OpenSWOS"
-    title: "OpenSWOS"
-    description: "An open-source C port of Sensible World of Soccer (Amiga), for Windows, macOS, Linux, Amiga and the web, with online multiplayer."
-    language: "C"
-    topics: []
-    stars_fact: 93
-    first_seen: null
-    last_push: "2026-11-24"
   - name: "Hackintool"
     title: "Hackintool"
     description: "The Swiss army knife of vanilla Hackintoshing"
     language: "Swift"
     topics: []
-    stars_fact: 3560
+    stars_fact: 3571
     first_seen: null
-    last_push: "2026-11-14"
+    last_push: "2026-11-29"
+  - name: "OpenSWOS"
+    title: "OpenSWOS"
+    description: "An open-source C port of Sensible World of Soccer (Amiga), for Windows, macOS, Linux, Amiga and the web, with online multiplayer."
+    language: "C"
+    topics: []
+    stars_fact: 96
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "SWOS-RE"
+    title: "SWOS-RE"
+    description: "Reverse engineering of Sensible World of Soccer (Amiga): IDA/Ghidra scripts, annotated disassembly and docs."
+    language: "Assembly"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-10-20"
+  - name: "stspeech"
+    title: "stspeech"
+    description: "C port of the stspeech.exe based on the STSPEECH.TOS speech synthesizer for the Atari ST"
+    language: "Assembly"
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-08-25"
   - name: "Pigtail"
     title: "Pigtail"
     description: "Anti-stalker and surveillance detection software"
     language: "C++"
     topics: []
-    stars_fact: 61
+    stars_fact: 62
     first_seen: null
     last_push: "2026-05-14"
   - name: "EFI-Agent"
@@ -109,22 +125,6 @@ repos:
     stars_fact: 130
     first_seen: null
     last_push: "2023-06-06"
-  - name: "WarhawkDS"
-    title: "WarhawkDS"
-    description: "Warhawk DS remake of the C64 game Warhawk to the Nintendo DS in native assembler."
-    language: "Assembly"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-01-30"
-  - name: "femto8"
-    title: "femto8"
-    description: "femto8 is an open-source reimplementation of the PICO-8 fantasy console, designed specifically for embedded systems."
-    language: "C"
-    topics: []
-    stars_fact: 55
-    first_seen: null
-    last_push: "2026-10-21"
 ---
 
 # benbaker76

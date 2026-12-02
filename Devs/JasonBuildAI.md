@@ -11,12 +11,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4d1450729e6ff44d"
   - "541318303a272608"
   - "c489e6fb5febf2ab"
-pushes_per_week: [0, 0, 3, 2, 4, 30, 7, 4, 0, 1, 0, 0, 0]
+pushes_per_week: [0, 0, 3, 4, 2, 34, 3, 4, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -86,9 +86,9 @@ repos:
     description: "AI-powered gold market analysis platform. 基于 LangChain Multi-Agent 架构 的黄金市场智能分析平台"
     language: "Python"
     topics: []
-    stars_fact: 71
+    stars_fact: 73
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-11-30"
   - name: "JasonBuildAI.github.io"
     title: "JasonBuildAI.github.io"
     description: null
@@ -96,7 +96,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-04"
+    last_push: "2026-11-26"
   - name: "cairn-notes"
     title: "cairn-notes"
     description: "我学习 AI Agent 时整理的 Pi、OpenSandbox 与 AI 工程笔记。"
@@ -123,7 +123,7 @@ repos:
       - "profile"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "agents-md-playbook"
     title: "agents-md-playbook"
     description: "AGENTS.md playbook: a general-purpose how-to-work charter for AI coding agents (Codex, Claude Code, etc.) - single source of truth, commit only when green, gates and a staged process. Bilingual: Chinese and English."

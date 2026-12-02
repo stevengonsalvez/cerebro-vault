@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "0b22ca37fd3884c9"
   - "c489e6fb5febf2ab"
-pushes_per_week: [9, 32, 21, 8, 26, 3, 9, 20, 0, 0, 0, 6, 0]
+pushes_per_week: [9, 36, 21, 5, 25, 7, 11, 14, 0, 0, 0, 6, 0]
 windows:
   "7d":
     pushes: 0
@@ -90,17 +90,9 @@ repos:
       - "humanize"
       - "korean"
       - "llm-detection"
-    stars_fact: 21
+    stars_fact: 22
     first_seen: null
     last_push: "2026-09-11"
-  - name: "amondnet"
-    title: "amondnet"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-09"
   - name: "vercel-action"
     title: "vercel-action"
     description: "This action make a deployment with github actions instead of Vercel builder."
@@ -112,6 +104,14 @@ repos:
     stars_fact: 764
     first_seen: null
     last_push: "2026-07-20"
+  - name: "amondnet"
+    title: "amondnet"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-09"
   - name: "dns_client"
     title: "dns_client"
     description: null

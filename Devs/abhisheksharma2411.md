@@ -11,12 +11,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4138778ebbc75ba6"
   - "c489e6fb5febf2ab"
   - "dae9f02535f7c22f"
-pushes_per_week: [0, 1, 6, 3, 3, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 2, 6, 5, 0, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -81,6 +81,48 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "justonce"
+    title: "justonce"
+    description: "Make side effects happen exactly once. Idempotency keys, atomic claims, and an effect ledger for code that charges money, sends messages, or mutates state."
+    language: "Python"
+    topics:
+      - "deduplication"
+      - "distributed-systems"
+      - "exactly-once"
+      - "fintech"
+      - "idempotency"
+      - "payments"
+      - "postgres"
+      - "python"
+      - "reconciliation"
+      - "reliability"
+      - "retry"
+      - "sqlite"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "fininvariant"
+    title: "fininvariant"
+    description: "Specification-guided testing and counterexample-driven repair of billing and payment code: financial-invariant DSL, provider emulators, gated repair loop, and benchmark (pre-release)"
+    language: "Python"
+    topics:
+      - "benchmark"
+      - "billing"
+      - "coding-agents"
+      - "payments"
+      - "program-repair"
+      - "property-based-testing"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "railsem"
+    title: "railsem"
+    description: "Refinement-checked semantics for payment-rail adapters: what one interface over many rails can honestly promise"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-29"
   - name: "streamcheck"
     title: "streamcheck"
     description: "Static detection of exactly-once violations in payment stream pipelines, with executable witnesses"
@@ -105,7 +147,7 @@ repos:
       - "skills"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-18"
+    last_push: "2026-12-01"
   - name: "finality-aware-planning"
     title: "finality-aware-planning"
     description: "A planner that prices its options under uncertain payment finality, and a negative result about expected-value safety shields"
@@ -114,42 +156,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-20"
-  - name: "justonce"
-    title: "justonce"
-    description: "Make side effects happen exactly once. Idempotency keys, atomic claims, and an effect ledger for code that charges money, sends messages, or mutates state."
-    language: "Python"
-    topics:
-      - "deduplication"
-      - "distributed-systems"
-      - "exactly-once"
-      - "fintech"
-      - "idempotency"
-      - "payments"
-      - "postgres"
-      - "python"
-      - "reconciliation"
-      - "reliability"
-      - "retry"
-      - "sqlite"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-18"
-  - name: "abhisheksharma2411.github.io"
-    title: "abhisheksharma2411.github.io"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-15"
-  - name: "article-diagrams"
-    title: "article-diagrams"
-    description: "Figures for the Production Systems on Google Cloud article series. Published so Medium can fetch and rehost them on paste; disposable once that is done."
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-15"
 ---
 
 # abhisheksharma2411

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [3, 2, 13, 15, 12, 3, 3, 2, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 2, 14, 16, 10, 5, 1, 2, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 15
     first_seen: null
-    last_push: "2026-11-18"
+    last_push: "2026-12-02"
   - name: "dsh-music"
     title: "dsh-music"
     description: "NetEase Cloud Music (music.163.com) player and AI DJ bundle for DeepSeek Harness"

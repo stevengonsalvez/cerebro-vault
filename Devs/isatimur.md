@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "46f3c1d6124190bd"
 pushes_per_week: [0, 1, 4, 1, 4, 0, 0, 0, 0, 0, 0, 5, 0]
@@ -77,115 +77,102 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "homebrew-tap"
-    title: "homebrew-tap"
-    description: "Homebrew tap for AI Usage Meter"
-    language: "Ruby"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "ai-usage-meter"
-    title: "ai-usage-meter"
-    description: "macOS menu-bar app: usage, cost and plan limits of Claude Code, Codex and OpenCode"
-    language: "Rust"
-    topics:
-      - "claude-code"
-      - "codex"
-      - "macos"
-      - "menubar"
-      - "opencode"
-      - "privacy"
-      - "rust"
-      - "swiftui"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "presentation-md"
-    title: "presentation-md"
-    description: "Turn rough notes into a polished, schema-validated slide deck in any AI agent — export editable PowerPoint/Keynote/Google Slides. npx @presentation-md/install · npx skills add isatimur/presentation-md"
+  - name: "flashcard-md"
+    title: "flashcard-md"
+    description: "Agent skill: turn your notes into double-sided study cards you print, cut and learn from. Correct duplex backs, cloze, web study mode, Anki export, 5 themes."
     language: "HTML"
     topics:
       - "agent-skills"
-      - "ai-agent"
+      - "anki"
       - "claude-code"
-      - "claude-code-plugin"
-      - "claude-plugin"
-      - "claude-skills"
-      - "cursor"
-      - "deck-generator"
-      - "gemini-cli"
-      - "keynote"
-      - "mcp"
-      - "model-context-protocol"
-      - "openai-codex"
-      - "powerpoint"
-      - "pptx"
-      - "presentation"
-      - "slides"
-    stars_fact: 5
+      - "claude-skill"
+      - "education"
+      - "flashcards"
+      - "print"
+      - "study"
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "ai-engineering-book-lab"
-    title: "ai-engineering-book-lab"
-    description: "A source-anchored book on AI engineering, auto-researched from 794 practitioner talks. Every claim links to the exact second of the video it came from; every chapter is graded by a panel of three rival LLMs (no model grades its own style). Live at fromcopilottocolleague.com"
+    last_push: "2026-12-02"
+  - name: "label-md"
+    title: "label-md"
+    description: "Agent skill: make product labels for jars, candles and soap, laid out on standard Avery sticker sheets. Batches from CSV, bleed, alignment test page, 5 themes."
     language: "HTML"
     topics:
-      - "ai-agents"
-      - "ai-book"
-      - "ai-engineering"
-      - "autoresearch"
-      - "book"
-      - "claims-ledger"
-      - "llm"
-      - "methodology"
-      - "practitioner"
-      - "production-ai"
-      - "source-anchors"
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "claims-ledger"
-    title: "claims-ledger"
-    description: "Source-anchored claims ledgers for codebases and AI agents — CI-gated evidence verification. No anchor, no claim."
-    language: "TypeScript"
-    topics:
-      - "ai-agents"
-      - "claims"
-      - "devtools"
-      - "documentation"
-      - "evidence"
-      - "github-actions"
-      - "llm"
-      - "mcp-server"
-      - "verification"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-07-03"
-  - name: "excalidraw-skill-pack"
-    title: "excalidraw-skill-pack"
-    description: "Make your AI agent argue visually. Universal skill pack for Excalidraw diagrams across Claude Code, Cursor, Codex, Gemini CLI, and any MCP-compatible agent."
-    language: "TypeScript"
-    topics:
-      - "ai-agents"
-      - "ai-tools"
-      - "anthropic"
-      - "claude"
+      - "agent-skills"
+      - "avery"
       - "claude-code"
-      - "claude-code-plugin"
-      - "claude-plugin"
-      - "claude-skills"
-      - "cursor"
-      - "diagram-as-code"
-      - "diagrams"
-      - "excalidraw"
-      - "mcp"
-      - "model-context-protocol"
-      - "themes"
-      - "visualization"
-    stars_fact: 4
+      - "claude-skill"
+      - "labels"
+      - "print"
+      - "small-business"
+      - "stickers"
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-02"
+  - name: "letter-md"
+    title: "letter-md"
+    description: "Agent skill: say what you need to write, get a properly laid-out letter on your own letterhead. DIN 5008, US and UK window-envelope layouts, mail merge, 5 themes."
+    language: "HTML"
+    topics:
+      - "agent-skills"
+      - "claude-code"
+      - "claude-skill"
+      - "din-5008"
+      - "letter"
+      - "letterhead"
+      - "mail-merge"
+      - "print"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "bizcard-md"
+    title: "bizcard-md"
+    description: "Agent skill: describe yourself in a sentence, get print-ready business cards with bleed, crop marks, duplex sheets and a vCard QR. 5 themes."
+    language: "HTML"
+    topics:
+      - "agent-skills"
+      - "branding"
+      - "business-card"
+      - "claude-code"
+      - "claude-skill"
+      - "print"
+      - "qr-code"
+      - "vcard"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "calendar-md"
+    title: "calendar-md"
+    description: "Agent skill: ask for a calendar or planner for any year and language, and print it. Wall, year, weekly, daily, habit layouts; ISO weeks, moon phases, RTL."
+    language: "HTML"
+    topics:
+      - "agent-skills"
+      - "calendar"
+      - "claude-code"
+      - "claude-skill"
+      - "i18n"
+      - "planner"
+      - "print"
+      - "printable"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "zine-md"
+    title: "zine-md"
+    description: "Agent skill: write eight pages of anything, print one sheet, fold it into a zine. Correct imposition, 16-page booklets, 5 themes."
+    language: "HTML"
+    topics:
+      - "agent-skills"
+      - "booklet"
+      - "claude-code"
+      - "claude-skill"
+      - "diy"
+      - "imposition"
+      - "print"
+      - "zine"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
 ---
 
 # isatimur

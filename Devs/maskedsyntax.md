@@ -8,8 +8,8 @@ provenance_repos:
   - "AlexsJones/llmfit"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "234088bc43763aa2"
 pushes_per_week: [0, 4, 3, 3, 1, 0, 1, 1, 0, 0, 0, 0, 0]
@@ -76,71 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "astha-portfolio"
-    title: "astha-portfolio"
-    description: "Portfolio for Dr. Astha Jathar, dental surgeon, Nagpur"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "dotscout"
-    title: "dotscout"
-    description: "Discover available domains."
-    language: null
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "writestuff"
-    title: "writestuff"
-    description: "write whatever."
-    language: "Dart"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "rezumate"
-    title: "rezumate"
-    description: "Native iOS resume optimization powered by a FastAPI analysis backend."
-    language: "Swift"
-    topics:
-      - "ats"
-      - "ats-optimization"
-      - "fastapi"
-      - "ios"
-      - "resume-optimization"
-      - "resume-parser"
-      - "swift"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "xenon"
-    title: "xenon"
-    description: "A fast, native code editor for Java."
-    language: "Rust"
-    topics:
-      - "cpp"
-      - "gtk3"
-      - "linux"
-      - "text-editor"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-16"
-  - name: "grindsheet"
-    title: "grindsheet"
-    description: "A web app to track, manage, and optimize my DSA progress for acing coding interviews."
-    language: "Gleam"
-    topics:
-      - "algorithms-and-data-structures"
-      - "dsa"
-      - "erlang"
-      - "gleam"
-      - "webapp"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-20"
+repos: []
 ---
 
 # maskedsyntax

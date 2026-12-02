@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [0, 0, 1, 3, 4, 3, 2, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [0, 0, 1, 3, 4, 5, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "montecarlo"
+    title: "montecarlo"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-24"
   - name: "amh1k"
     title: "amh1k"
     description: null
@@ -84,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "soup-job-queue"
     title: "soup-job-queue"
     description: "A training-job queue with idempotent APIs, worker leases, cancellation, and chaos testing."
@@ -117,14 +125,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-02-28"
-  - name: "proofpay"
-    title: "proofpay"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-04"
 ---
 
 # amh1k

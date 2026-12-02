@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "c489e6fb5febf2ab"
 pushes_per_week: [8, 0, 2, 3, 14, 2, 2, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,38 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "grok-build-switch"
+    title: "grok-build-switch"
+    description: "Grok Build Model Switcher – a lightweight tool to easily switch between model vendors."
+    language: "Go"
+    topics: []
+    stars_fact: 203
+    first_seen: null
+    last_push: "2026-10-28"
+  - name: "little-atlas"
+    title: "little-atlas"
+    description: "小小星图 · 读一张他未来的星图"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-28"
+  - name: "stardust-gacha"
+    title: "stardust-gacha"
+    description: "Stardust gacha prototype - GitHub Pages demo"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-26"
+  - name: "Learn-Pi"
+    title: "Learn-Pi"
+    description: "Learn Pi: a progressive harness tutorial for understanding and adapting the Pi coding agent."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 33
+    first_seen: null
+    last_push: "2026-07-28"
   - name: "dsh_beeGames"
     title: "dsh_beeGames"
     description: "将 15w+ 款免费网页游戏搬进你的 Deepseek harness."
@@ -85,14 +117,6 @@ repos:
     stars_fact: 14
     first_seen: null
     last_push: "2026-11-22"
-  - name: "grok-build-switch"
-    title: "grok-build-switch"
-    description: "Grok Build Model Switcher – a lightweight tool to easily switch between model vendors."
-    language: "Go"
-    topics: []
-    stars_fact: 204
-    first_seen: null
-    last_push: "2026-10-28"
   - name: "multi-agent-article"
     title: "multi-agent-article"
     description: "multi-agent-article"
@@ -101,30 +125,6 @@ repos:
     stars_fact: 6
     first_seen: null
     last_push: "2026-09-05"
-  - name: "ns2jb"
-    title: "ns2jb"
-    description: "Fork of https://gitlab.com/pepsipu/ns2jb.git - Switch 2 FS demo. This is a fork of the original project."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-10-23"
-  - name: "deepseek-sider"
-    title: "deepseek-sider"
-    description: "deepseek-sider"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-10-18"
-  - name: "Learn-Pi"
-    title: "Learn-Pi"
-    description: "Learn Pi: a progressive harness tutorial for understanding and adapting the Pi coding agent."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 32
-    first_seen: null
-    last_push: "2026-07-28"
 ---
 
 # 1parado

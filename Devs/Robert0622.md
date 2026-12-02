@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "438083b2e386d259"
   - "b599dd2f1ad43e10"
-pushes_per_week: [0, 0, 0, 0, 0, 5, 0, 1, 0, 0, 0, 2, 1]
+pushes_per_week: [0, 0, 0, 0, 0, 5, 1, 0, 0, 0, 0, 2, 1]
 windows:
   "7d":
     pushes: 1
@@ -79,6 +79,14 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "loopforge-cr1637-shots"
+    title: "loopforge-cr1637-shots"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "TestForge"
     title: "TestForge"
     description: null

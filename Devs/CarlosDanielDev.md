@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [0, 2, 0, 4, 4, 2, 2, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [0, 2, 1, 4, 3, 4, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 31
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-02"
   - name: "setwave"
     title: "setwave"
     description: "Drive a GitHub epic to merged PRs wave by wave with Claude Code: one agent per git worktree, verification before relaying, merge only on your OK."
@@ -97,7 +97,7 @@ repos:
       - "worktree"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-10"
+    last_push: "2026-12-02"
   - name: "aiacc"
     title: "aiacc"
     description: "AIACC(AI ACCOUNT) - Multiple AI Accounts!"
@@ -105,7 +105,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-02"
   - name: "CarlosDanielDev"
     title: "CarlosDanielDev"
     description: "readme profile"
@@ -113,7 +113,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-11-29"
   - name: "google-hacking-search-builder"
     title: "google-hacking-search-builder"
     description: null

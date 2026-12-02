@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [10, 12, 30, 36, 32, 14, 4, 18, 0, 1, 2, 6, 0]
+pushes_per_week: [10, 14, 36, 31, 29, 14, 7, 15, 0, 1, 2, 6, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,42 @@ reasons:
   - "activity: 43 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "opencode-electron-desktop-debug"
+    title: "opencode-electron-desktop-debug"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "opencode-agent-7777"
+    title: "opencode-agent-7777"
+    description: "Chat UI for Agentic Agent, backend using opencode serve"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "opencode-db-viewer"
+    title: "opencode-db-viewer"
+    description: ".local/share/opencode/opencode.db Viewer in Rails 7.2"
+    language: "Ruby"
+    topics:
+      - "opencode"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "coreui4-rails-starter"
+    title: "coreui4-rails-starter"
+    description: "The CoreUI 5 Rails starter"
+    language: "Ruby"
+    topics:
+      - "coreui"
+      - "rails"
+      - "template"
+    stars_fact: 13
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "wechat"
     title: "wechat"
     description: "API, command and message handling for WeChat in Rails"
@@ -89,34 +125,6 @@ repos:
     stars_fact: 1348
     first_seen: null
     last_push: "2026-11-10"
-  - name: "coreui4-rails-starter"
-    title: "coreui4-rails-starter"
-    description: "The CoreUI 5 Rails starter"
-    language: "Ruby"
-    topics:
-      - "coreui"
-      - "rails"
-      - "template"
-    stars_fact: 14
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "opencode-agent-7777"
-    title: "opencode-agent-7777"
-    description: "Chat UI for Agentic Agent, backend using opencode serve"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "opencode-db-viewer"
-    title: "opencode-db-viewer"
-    description: ".local/share/opencode/opencode.db Viewer in Rails 7.2"
-    language: "Ruby"
-    topics:
-      - "opencode"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-21"
   - name: "vali-admin-rails"
     title: "vali-admin-rails"
     description: "Starting using vali-admin, an Free Bootstrap 4 Admin Template in Rails 5.2"
@@ -131,14 +139,6 @@ repos:
     stars_fact: 10
     first_seen: null
     last_push: "2024-01-07"
-  - name: "opencode-desktop-tab"
-    title: "opencode-desktop-tab"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-10"
 ---
 
 # Eric-Guo

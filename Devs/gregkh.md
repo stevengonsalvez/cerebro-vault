@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [0, 1, 2, 0, 1, 3, 2, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 2, 0, 1, 5, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -84,9 +84,17 @@ repos:
     topics:
       - "kernel"
       - "linux"
-    stars_fact: 750
+    stars_fact: 757
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-01"
+  - name: "usbview"
+    title: "usbview"
+    description: "usb viewer for Linux"
+    language: "C"
+    topics: []
+    stars_fact: 279
+    first_seen: null
+    last_push: "2025-08-17"
   - name: "kdbus"
     title: "kdbus"
     description: "Kernel \"dbus-like\" code for the Linux kernel"
@@ -110,15 +118,7 @@ repos:
     topics: []
     stars_fact: 467
     first_seen: null
-    last_push: "2026-11-03"
-  - name: "usbview"
-    title: "usbview"
-    description: "usb viewer for Linux"
-    language: "C"
-    topics: []
-    stars_fact: 278
-    first_seen: null
-    last_push: "2025-08-17"
+    last_push: "2026-12-01"
   - name: "usb_tutorial"
     title: "usb_tutorial"
     description: "My \"Write a Real, Working, Linux Driver\" talk and source code"

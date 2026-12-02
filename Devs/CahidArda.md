@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [6, 1, 13, 11, 17, 6, 4, 21, 0, 1, 1, 0, 0]
+pushes_per_week: [6, 2, 14, 9, 17, 6, 8, 17, 0, 1, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,17 @@ reasons:
   - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "SkySim.rs"
+    title: "SkySim.rs"
+    description: "A simple flight simulator written in Rust"
+    language: "Rust"
+    topics:
+      - "bevy-engine"
+      - "flight-simulator"
+      - "rust"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-21"
   - name: "rical-1876"
     title: "rical-1876"
     description: "Rical 1876: who stood next to whom. Interactive storylines of five chaotic political eras (Rome, the US, the French Revolution, the late Ottomans, the Bolsheviks)."
@@ -92,7 +103,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-19"
+    last_push: "2026-11-26"
   - name: "ferman-1851"
     title: "ferman-1851"
     description: "An interactive reading of an 1851 Ottoman berat: the document beside its transcription and translation"
@@ -108,7 +119,7 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-11-16"
+    last_push: "2026-12-01"
   - name: "bosphore-1819"
     title: "bosphore-1819"
     description: "An 1819 French map of the Bosphorus with every label read, mapped and translated. French original, Ottoman Turkish, and the names we use today."
@@ -117,14 +128,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-11-12"
-  - name: "obelisk-390"
-    title: "obelisk-390"
-    description: "The Obelisk of Theodosius in Istanbul, readable: a print-style 3D model where you tap a line of hieroglyphs to read it, with the pedestal reliefs and inscriptions. English, Türkçe, Français, 日本語."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-14"
 ---
 
 # CahidArda

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [0, 0, 0, 0, 18, 6, 3, 17, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 0, 18, 9, 1, 16, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -80,11 +80,11 @@ repos:
   - name: "nlp-en-de-seq2seq-attention"
     title: "nlp-en-de-seq2seq-attention"
     description: null
-    language: null
+    language: "Jupyter Notebook"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-11-25"
   - name: "ajr_layanqate3"
     title: "ajr_layanqate3"
     description: "أجر لا ينقطع - Endless Reward: Arabic-first community platform for dhikr, dua, ayah, and hadith"
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-01"
   - name: "nlp-word-embeddings-assignment2"
     title: "nlp-word-embeddings-assignment2"
     description: "NLP Assignment 2 — Word2Vec Skip-gram vs GloVe, Visualization, and Evaluation"
@@ -116,7 +116,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-05-18"
+    last_push: "2026-11-25"
   - name: "Tathabbut"
     title: "Tathabbut"
     description: "Verify before you believe or share."
@@ -124,7 +124,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-18"
+    last_push: "2026-12-01"
 ---
 
 # FekyBaz

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [4, 15, 16, 20, 1, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 16, 15, 20, 1, 2, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,25 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "star-gate"
+    title: "star-gate"
+    description: "Continuity door, recipe-aware router, and Rings console built for Christopher Owen's spark-ds41f (DeepSeek-V4.1-Flash on DGX Spark TP3/TP4 rings)."
+    language: "JavaScript"
+    topics:
+      - "deepseek"
+      - "dgx-spark"
+      - "gateway"
+      - "inference"
+      - "llm"
+      - "llm-gateway"
+      - "local-first"
+      - "nodejs"
+      - "openai-compatible"
+      - "spark-ds41f"
+      - "vllm"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-29"
   - name: "quiet-tools"
     title: "quiet-tools"
     description: "Quiet, scannable tool rows for Pi."
@@ -127,14 +146,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-09-29"
-  - name: "pi-extensions"
-    title: "pi-extensions"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-20"
 ---
 
 # JordiPosthumus

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [0, 2, 0, 10, 11, 3, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 2, 1, 10, 10, 3, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,7 +82,7 @@ repos:
     description: null
     language: "Go"
     topics: []
-    stars_fact: 5
+    stars_fact: 6
     first_seen: null
     last_push: "2026-07-23"
   - name: "substrate-agents-tco"
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-10"
+    last_push: "2026-12-01"
 ---
 
 # aditya-shantanu

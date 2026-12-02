@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "10a12acb9645adcc"
   - "4138778ebbc75ba6"
-pushes_per_week: [0, 2, 0, 1, 0, 4, 2, 3, 0, 1, 1, 1, 0]
+pushes_per_week: [0, 2, 0, 1, 0, 5, 2, 2, 0, 1, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -93,30 +93,6 @@ repos:
     stars_fact: 6
     first_seen: null
     last_push: "2026-11-07"
-  - name: "refunddesk"
-    title: "refunddesk"
-    description: "AI refund desk on PayPal sandbox: the model proposes, a policy calculator limits, the owner approves"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-10"
-  - name: "echo-dispatch"
-    title: "echo-dispatch"
-    description: "A turn-based browser puzzle about cooperating with recordings of your past self. 六关原创时间协作解谜。"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-09"
-  - name: "tidekeeper"
-    title: "tidekeeper"
-    description: "Tidekeeper: a seated hand-tracked mixed-reality puzzle for Meta Quest 3, built with IWSDK (WebXR)"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-09"
 ---
 
 # Aschenbath

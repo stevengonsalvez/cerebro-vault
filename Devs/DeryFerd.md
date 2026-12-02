@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [2, 0, 4, 14, 16, 11, 5, 5, 0, 0, 5, 6, 1]
+pushes_per_week: [2, 1, 5, 12, 16, 14, 4, 3, 0, 0, 7, 4, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,6 +77,14 @@ reasons:
   - "activity: 35 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "DeryFerd"
+    title: "DeryFerd"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "cost-aware-agentic-rag"
     title: "cost-aware-agentic-rag"
     description: "Production-grade Agentic RAG for Financial Document Analysis with Cost-Aware Model Routing"
@@ -85,14 +93,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-07-03"
-  - name: "DeryFerd"
-    title: "DeryFerd"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
   - name: "pitchmind"
     title: "pitchmind"
     description: "GEO SaaS: measure brand visibility in AI search (ChatGPT, Perplexity). Bilingual EN/ID. Ollama Cloud + Perplexity."

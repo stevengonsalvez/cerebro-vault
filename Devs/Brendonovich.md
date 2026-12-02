@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "ffccace0ba14fd15"
 pushes_per_week: [1, 0, 16, 5, 2, 7, 0, 0, 0, 0, 0, 0, 1]
@@ -77,6 +77,22 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "vite-plugin-opencode"
+    title: "vite-plugin-opencode"
+    description: "Select UI elements in a Vite app and send contextual feedback to OpenCode"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-10-17"
+  - name: "alchemy-twitch"
+    title: "alchemy-twitch"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "MacroGraph"
     title: "MacroGraph"
     description: "Visual programming for streamers"
@@ -92,9 +108,17 @@ repos:
       - "tauri"
       - "twitch"
       - "vtube-studio"
-    stars_fact: 306
+    stars_fact: 307
     first_seen: null
     last_push: "2026-08-28"
+  - name: "ballast"
+    title: "ballast"
+    description: "Desktop agent that runs Effect scripts against streaming integrations"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "swift-rs"
     title: "swift-rs"
     description: "Call Swift functions from Rust with ease!"
@@ -111,34 +135,6 @@ repos:
     stars_fact: 7
     first_seen: null
     last_push: "2026-10-23"
-  - name: "sceneify"
-    title: "sceneify"
-    description: "The simplest way to control OBS from JavaScript"
-    language: "TypeScript"
-    topics:
-      - "javascript"
-      - "obs"
-      - "obs-websocket"
-      - "typescript"
-    stars_fact: 94
-    first_seen: null
-    last_push: "2026-07-13"
-  - name: "furiten"
-    title: "furiten"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "cf-effect-experiment"
-    title: "cf-effect-experiment"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-22"
 ---
 
 # Brendonovich

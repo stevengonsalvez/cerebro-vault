@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "022c4327710cbfe7"
   - "b599dd2f1ad43e10"
-pushes_per_week: [1, 1, 7, 5, 2, 9, 5, 8, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 2, 8, 3, 2, 10, 9, 3, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -84,7 +84,7 @@ repos:
     description: "这个仓库有1426个star，不信你试试"
     language: "Python"
     topics: []
-    stars_fact: 1413
+    stars_fact: 1412
     first_seen: null
     last_push: "2022-09-13"
   - name: "My-Easy-Pic-Bed"
@@ -92,7 +92,7 @@ repos:
     description: "一个轻量级的图床程序"
     language: "CSS"
     topics: []
-    stars_fact: 159
+    stars_fact: 158
     first_seen: null
     last_push: "2022-04-15"
   - name: "TextRecogn"

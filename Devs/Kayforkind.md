@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -105,9 +105,9 @@ repos:
       - "svg"
       - "threejs"
       - "webgl"
-    stars_fact: 217
+    stars_fact: 218
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-11-28"
   - name: "navigators-site"
     title: "navigators-site"
     description: "NavigatorsLab landing site — one static file, zero external fetches, 19/19 on the lab's own design audit. navigatorslab.com"
@@ -142,7 +142,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-30"
   - name: "Kayforkind"
     title: "Kayforkind"
     description: "Local-first agent tooling · founder of NavigatorsLab — private-by-default software, built in public"
@@ -150,7 +150,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-30"
   - name: "NavigatorsLab-Text-Stats"
     title: "NavigatorsLab-Text-Stats"
     description: "NavigatorsLab - Text Stats: runs free on GitHub Pages AND navigatorslab.com — 100% in-browser, no uploads. MIT."

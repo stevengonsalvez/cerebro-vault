@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [0, 15, 28, 28, 24, 14, 7, 4, 0, 2, 2, 6, 0]
+pushes_per_week: [0, 21, 22, 28, 24, 18, 3, 4, 0, 3, 1, 6, 0]
 windows:
   "7d":
     pushes: 0
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-11-27"
   - name: "cq-toolkit"
     title: "cq-toolkit"
     description: "Portable code-quality toolkit: atomic ops SDK, plan runner, merge-queue policy templates (work in progress)"
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-02"
   - name: "cq-fixtures"
     title: "cq-fixtures"
     description: "Scored per-role task suites, fixtures, schemas and eval runner for cq-toolkit (plan §3.2; ws-j). Public MIT from day one."

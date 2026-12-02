@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4f795faf4eede06c"
-pushes_per_week: [1, 3, 0, 0, 3, 2, 14, 31, 0, 0, 1, 1, 0]
+pushes_per_week: [1, 3, 0, 0, 3, 2, 20, 25, 0, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,38 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "autopilot-dev"
+    title: "autopilot-dev"
+    description: "DSH PTC 许愿式开发插件 · Semantic Anchors + Worker ↔ Advisor + 证据驱动验收"
+    language: "JavaScript"
+    topics:
+      - "ai-agents"
+      - "claude-code"
+      - "multi-agent"
+      - "workflow-template"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "Embodied-Harness-Daily"
+    title: "Embodied-Harness-Daily"
+    description: "Embodied agent harness research radar: evidence-grounded discovery, pattern cards, and local review"
+    language: "Python"
+    topics:
+      - "ai-agents"
+      - "arxiv-daily"
+      - "embodied-ai"
+      - "humanoid-robot"
+      - "llm-agents"
+      - "paper-recommendation"
+      - "pattern-mining"
+      - "research-radar"
+      - "robot-learning"
+      - "robot-manipulation"
+      - "vision-language-navigation"
+      - "vla"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "open-scientist"
     title: "open-scientist"
     description: "Open Scientist 0.4: ResearchStudio idea_spark backbone + research-taste selection layers (innovation lens, gap-code filter, problem selection) for Claude Code"
@@ -112,7 +144,7 @@ repos:
       - "skill-library"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "ugra-rgbd-robust"
     title: "ugra-rgbd-robust"
     description: "Missing Is Not Zero: well-posed modality removal for RGB-D segmentation robustness. A removal-equivalence criterion with an inference-time test, plus 293 SHA-256-verified result artifacts the paper's headline table recomputes from."
@@ -142,44 +174,7 @@ repos:
       - "webgl"
     stars_fact: 5
     first_seen: null
-    last_push: "2026-11-22"
-  - name: "Embodied-Harness-Daily"
-    title: "Embodied-Harness-Daily"
-    description: "Embodied agent harness research radar: evidence-grounded discovery, pattern cards, and local review"
-    language: "Python"
-    topics:
-      - "ai-agents"
-      - "arxiv-daily"
-      - "embodied-ai"
-      - "humanoid-robot"
-      - "llm-agents"
-      - "paper-recommendation"
-      - "pattern-mining"
-      - "research-radar"
-      - "robot-learning"
-      - "robot-manipulation"
-      - "vision-language-navigation"
-      - "vla"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "CUA-Daily"
-    title: "CUA-Daily"
-    description: "CUA Radar — computer-use / GUI / browser agent papers mapped to architecture pattern cards and scored with quote-backed evidence"
-    language: "Python"
-    topics:
-      - "arxiv"
-      - "awesome-list"
-      - "browser-agents"
-      - "computer-use"
-      - "gui-agents"
-      - "llm-agents"
-      - "mobile-agents"
-      - "research-radar"
-      - "web-agents"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
 ---
 
 # CrepuscularIRIS

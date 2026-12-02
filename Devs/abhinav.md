@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4a45ac7a449df20e"
 pushes_per_week: [1, 0, 1, 1, 1, 4, 1, 2, 0, 0, 0, 0, 0]
@@ -86,7 +86,27 @@ repos:
       - "git"
     stars_fact: 784
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-30"
+  - name: "requiredfield"
+    title: "requiredfield"
+    description: "Go linter that checks for required fields in structs."
+    language: "Go"
+    topics:
+      - "golang"
+      - "lint"
+    stars_fact: 35
+    first_seen: null
+    last_push: "2026-11-11"
+  - name: "doc2go"
+    title: "doc2go"
+    description: "Your Go project's documentation, to-go."
+    language: "Go"
+    topics:
+      - "documentation"
+      - "golang"
+    stars_fact: 120
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "goldmark-mermaid"
     title: "goldmark-mermaid"
     description: "Mermaid diagram support for Goldmark Markdown parser."
@@ -97,7 +117,7 @@ repos:
       - "mermaidjs"
     stars_fact: 63
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "cardamom"
     title: "cardamom"
     description: "Work tracker for agents with visibility for humans."
@@ -105,7 +125,7 @@ repos:
     topics: []
     stars_fact: 8
     first_seen: null
-    last_push: "2026-11-18"
+    last_push: "2026-12-01"
   - name: "stitchmd-action"
     title: "stitchmd-action"
     description: "Stitch together Markdown files with stitchmd."
@@ -115,25 +135,7 @@ repos:
       - "markdown"
     stars_fact: 5
     first_seen: null
-    last_push: "2026-11-23"
-  - name: "doc2go"
-    title: "doc2go"
-    description: "Your Go project's documentation, to-go."
-    language: "Go"
-    topics:
-      - "documentation"
-      - "golang"
-    stars_fact: 121
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "komplete"
-    title: "komplete"
-    description: "Shell completion support for Kong CLI parser."
-    language: "Go"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-30"
 ---
 
 # abhinav

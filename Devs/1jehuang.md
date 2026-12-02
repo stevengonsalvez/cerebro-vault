@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [1, 0, 31, 53, 9, 56, 52, 23, 0, 3, 3, 10, 0]
+pushes_per_week: [1, 0, 55, 29, 9, 81, 35, 15, 0, 3, 3, 10, 0]
 windows:
   "7d":
     pushes: 0
@@ -95,9 +95,9 @@ repos:
       - "rust"
       - "terminal"
       - "tui"
-    stars_fact: 22016
+    stars_fact: 22221
     first_seen: "2026-07-25T06:00:06.342169+00:00"
-    last_push: "2026-11-24"
+    last_push: "2026-12-02"
   - name: "mermaid-rs-renderer"
     title: "mermaid-rs-renderer"
     description: "A fast native Rust Mermaid diagram renderer. No browser required. 500-1000x faster than mermaid-cli."
@@ -109,41 +109,49 @@ repos:
       - "mermaid"
       - "rust"
       - "svg"
-    stars_fact: 1832
+    stars_fact: 1838
     first_seen: null
     last_push: "2026-10-04"
-  - name: "justrust"
-    title: "justrust"
-    description: "Fast hosted Rust compile for coding agents"
-    language: "Rust"
-    topics: []
-    stars_fact: 32
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "jcode-desktop"
-    title: "jcode-desktop"
-    description: "Native spatial desktop client for Jcode"
-    language: "Rust"
-    topics: []
-    stars_fact: 37
-    first_seen: null
-    last_push: "2026-11-19"
-  - name: "jcode-mobile"
-    title: "jcode-mobile"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-11-18"
   - name: "niri-workspaces-rs"
     title: "niri-workspaces-rs"
     description: "Fast Rust waybar module for niri workspace visualization with app-colored window indicators"
     language: "Rust"
     topics: []
-    stars_fact: 18
+    stars_fact: 20
     first_seen: null
     last_push: "2026-05-01"
+  - name: "agentgrep"
+    title: "agentgrep"
+    description: "CLI-first code search and retrieval for agents"
+    language: "Rust"
+    topics: []
+    stars_fact: 54
+    first_seen: null
+    last_push: "2026-11-17"
+  - name: "jcode-desktop"
+    title: "jcode-desktop"
+    description: "Native spatial desktop client for Jcode"
+    language: "Rust"
+    topics: []
+    stars_fact: 41
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "rust-kernel"
+    title: "rust-kernel"
+    description: "Formally verified Rust kernel for bare-metal cloud. Multi-tenant isolation without VMs or Linux's C attack surface."
+    language: "Rust"
+    topics:
+      - "bare-metal"
+      - "formal-verification"
+      - "framekernel"
+      - "kernel"
+      - "linux-abi"
+      - "osdev"
+      - "rust"
+      - "sandbox"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-02"
 ---
 
 # 1jehuang

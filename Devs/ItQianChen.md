@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "90688bf127241ceb"
-pushes_per_week: [0, 0, 1, 1, 1, 2, 3, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 1, 1, 1, 4, 2, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,7 +79,7 @@ reasons:
 repos:
   - name: "dsh-github-flow"
     title: "dsh-github-flow"
-    description: "让 DeepSeek Harness Agent 拥有操作 GitHub 的原生手脚！零 Token 泄露复用宿主机 gh 凭据，内置 18 大领域工具矩阵（104 Action，覆盖率 87%）：支持 PR 自动审查合并、CI 报错秒级修复、Copilot 智能体调度、Discussions 社区讨论、Projects v2 看板及 SWR 0ms 秒开全景工作台。"
+    description: "让 DeepSeek Harness 拥有操作 GitHub 的原生手脚：零 Token 泄露复用宿主机 gh 凭据，19 个工具 / 100+ action 覆盖 PR、Issue、CI、Release、Secret、Projects、Codespaces 与 Copilot 智能体；执行前人工审核 + 本地操作记录双重卡点，配 /gh 指令与秒开全景驾驶舱。"
     language: "JavaScript"
     topics:
       - "agent-tools"
@@ -92,9 +92,9 @@ repos:
       - "github-cli"
       - "github-flow"
       - "workflow-automation"
-    stars_fact: 22
+    stars_fact: 23
     first_seen: null
-    last_push: "2026-11-05"
+    last_push: "2026-11-27"
   - name: "online-notes"
     title: "online-notes"
     description: "一个基于纯静态技术的轻量级笔记博客系统，支持Markdown，PDF，Word，专为GitHub Pages设计。"

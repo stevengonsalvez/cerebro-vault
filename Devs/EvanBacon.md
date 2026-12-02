@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "e5d5ae888a47e4c2"
 pushes_per_week: [0, 0, 1, 1, 5, 5, 0, 1, 0, 0, 0, 0, 0]
@@ -77,22 +77,6 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "crispy"
-    title: "crispy"
-    description: "Free UI components I use for building Expo Router apps"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 577
-    first_seen: null
-    last_push: "2026-08-11"
-  - name: "expo-ai"
-    title: "expo-ai"
-    description: "AI chat app built with Expo Router"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 863
-    first_seen: null
-    last_push: "2025-12-09"
   - name: "serve-sim"
     title: "serve-sim"
     description: "The `npx serve` of Apple Simulators."
@@ -101,64 +85,49 @@ repos:
       - "agent"
       - "headless"
       - "ios"
-    stars_fact: 2951
+    stars_fact: 2963
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-01"
+  - name: "expo-router-layouts-example"
+    title: "expo-router-layouts-example"
+    description: "Example of using custom layouts with Expo Router"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 413
+    first_seen: null
+    last_push: "2024-07-26"
+  - name: "crispy"
+    title: "crispy"
+    description: "Free UI components I use for building Expo Router apps"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 577
+    first_seen: null
+    last_push: "2026-08-11"
+  - name: "expo-mdx"
+    title: "expo-mdx"
+    description: "Render MDX universally across platforms"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 308
+    first_seen: null
+    last_push: "2026-03-29"
   - name: "chat-template"
     title: "chat-template"
     description: "Universal chat app template built with Expo Router"
     language: "TypeScript"
     topics: []
-    stars_fact: 332
+    stars_fact: 334
     first_seen: null
     last_push: "2026-06-19"
-  - name: "Expo-Crossy-Road"
-    title: "Expo-Crossy-Road"
-    description: "🐥🚙 Crossy Road game clone made in Expo (iOS, Android, web), THREE.js, Tween, React Native. 🐔"
+  - name: "apple-health"
+    title: "apple-health"
+    description: "Apple HealthKit bindings for Expo"
     language: "TypeScript"
-    topics:
-      - "android"
-      - "clone"
-      - "cross-platform"
-      - "crossy-road"
-      - "expo"
-      - "game"
-      - "ios"
-      - "javascript"
-      - "opengl"
-      - "react-native"
-      - "react-navigation"
-      - "reactjs"
-      - "threejs"
-      - "tween"
-      - "webgl"
-    stars_fact: 1165
+    topics: []
+    stars_fact: 43
     first_seen: null
-    last_push: "2026-03-26"
-  - name: "pillar-valley"
-    title: "pillar-valley"
-    description: "👾A cross-platform video game built with Expo and three.js"
-    language: "TypeScript"
-    topics:
-      - "android"
-      - "app"
-      - "cross-platform"
-      - "expo"
-      - "game"
-      - "gsap"
-      - "ios"
-      - "react-native"
-      - "react-native-web"
-      - "react-navigation"
-      - "reactjs"
-      - "rematch"
-      - "threejs"
-      - "tutorial"
-      - "tween"
-      - "website"
-    stars_fact: 774
-    first_seen: null
-    last_push: "2026-05-26"
+    last_push: "2026-05-22"
 ---
 
 # EvanBacon

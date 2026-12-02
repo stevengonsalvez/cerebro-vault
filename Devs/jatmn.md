@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3876228ad226052b"
-pushes_per_week: [0, 1, 5, 6, 3, 23, 17, 19, 0, 1, 2, 16, 2]
+pushes_per_week: [0, 1, 5, 6, 3, 35, 8, 16, 0, 1, 2, 16, 2]
 windows:
   "7d":
     pushes: 2
@@ -77,6 +77,14 @@ reasons:
   - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "MagicKites"
+    title: "MagicKites"
+    description: "Self-hosted Buildkite agents on Bunny Magic Containers"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "JiStats"
     title: "JiStats"
     description: "Windows desktop app for tracking AI usage and quotas"
@@ -84,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-11-29"
   - name: "jatmn"
     title: "jatmn"
     description: null
@@ -92,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-02"
   - name: "jModGuard"
     title: "jModGuard"
     description: null
@@ -105,7 +113,7 @@ repos:
       - "discord-moderation-bot"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-02"
   - name: "jatz-distribution"
     title: "jatz-distribution"
     description: "Jat'z Distribution: automated freight trucks and depots for Factorio (in development)"
@@ -116,7 +124,7 @@ repos:
       - "factorio-modding"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-11-26"
   - name: "Codex-warp"
     title: "Codex-warp"
     description: "Tiny Rust proxy that lets Codex CLI talk to OpenAI-compatible providers through a local Responses API surface."
@@ -126,18 +134,7 @@ repos:
       - "codex-cli"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-23"
-  - name: "basic-robots-factorio"
-    title: "basic-robots-factorio"
-    description: "Basic robots for early game"
-    language: "Python"
-    topics:
-      - "factorio"
-      - "factorio-mod"
-      - "factorio-modding"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-11-28"
 ---
 
 # jatmn

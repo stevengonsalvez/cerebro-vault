@@ -8,11 +8,11 @@ provenance_repos:
   - "abhigyanpatwari/GitNexus"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [1, 1, 2, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 1, 2, 2, 0, 2, 0, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,55 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "openmage-cluster"
-    title: "openmage-cluster"
-    description: "Auto-scalable and highly-available OpenMage cluster with load balancing, data replication, content caching and user session storage."
-    language: "PHP"
-    topics: []
-    stars_fact: 6
-    first_seen: null
-    last_push: "2025-06-19"
-  - name: "pb-hcf"
-    title: "pb-hcf"
-    description: "Context-wire bundle for HCF: to add in custom playbook into v2 hook to extend capabilities"
-    language: "Shell"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-11-16"
-  - name: "pb-board"
-    title: "pb-board"
-    description: "Claude Code mod: live side pane for HCF plan progress, running agents and Playwright test runs"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "pb-codegraph"
-    title: "pb-codegraph"
-    description: "Cross-module impact analysis for Magento 2 / Mage-OS. Detects blast radius (callers, plugin chains, observers, cron data dependencies) before deploy. LLM-driven v0.1.0; deterministic tree-sitter graph in v0.2+."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-12"
-  - name: "claude-skills-central"
-    title: "claude-skills-central"
-    description: null
-    language: "Shell"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "claude-skills"
-    title: "claude-skills"
-    description: "Claude skills (experimentation)"
-    language: null
-    topics: []
-    stars_fact: 17
-    first_seen: null
-    last_push: "2026-10-13"
+repos: []
 ---
 
 # ProxiBlue

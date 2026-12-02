@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4fcf7dd2b25b7a7c"
   - "e9dbf459bd01dca3"
-pushes_per_week: [0, 0, 2, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 2, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -84,7 +84,7 @@ repos:
     description: "An open source deep research clone. AI Agent that reasons large amounts of web data extracted with Firecrawl"
     language: "TypeScript"
     topics: []
-    stars_fact: 6301
+    stars_fact: 6303
     first_seen: null
     last_push: "2025-05-07"
   - name: "wikitok"

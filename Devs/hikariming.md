@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [1, 4, 4, 14, 15, 5, 1, 1, 0, 0, 1, 0, 0]
+pushes_per_week: [1, 5, 4, 16, 12, 5, 1, 1, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -85,41 +85,25 @@ repos:
       - "deepseek-harness"
       - "dsh"
       - "dsh-plugin"
-    stars_fact: 409
+    stars_fact: 414
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "anti-slop"
-    title: "anti-slop"
-    description: "Skills that teach coding agents to resist AI slop: simple, readable, honest code in TypeScript, Node.js, Java, Go, Python, Rust, Kotlin, and C#"
-    language: "Shell"
-    topics: []
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "openkoto"
-    title: "openkoto"
-    description: "AI based foreign language reading and learning tool that allows you to learn foreign languages using any text content of interest,TextLingo是一款兴趣驱动的AI外语阅读与学习软件"
-    language: "Swift"
-    topics: []
-    stars_fact: 470
-    first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-01"
   - name: "dsh-ee"
     title: "dsh-ee"
     description: "Self-hosted enterprise platform for DeepSeek Harness (DSH): connect company systems and knowledge, build AI micro-apps, and ship them reviewed and permissioned to every employee. 面向 DSH 的自托管企业平台"
     language: "Go"
     topics: []
-    stars_fact: 177
+    stars_fact: 189
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "awesome-fable-game"
-    title: "awesome-fable-game"
-    description: "A short index of playable games the community says were made with help from Claude Fable 5.2."
-    language: null
+    last_push: "2026-11-29"
+  - name: "openkoto"
+    title: "openkoto"
+    description: "AI based foreign language reading and learning tool that allows you to learn foreign languages using any text content of interest,TextLingo是一款兴趣驱动的AI外语阅读与学习软件"
+    language: "Swift"
     topics: []
-    stars_fact: 1
+    stars_fact: 472
     first_seen: null
-    last_push: "2026-11-15"
+    last_push: "2026-11-21"
   - name: "chat-dataset-baseline"
     title: "chat-dataset-baseline"
     description: "人工精调的中文对话数据集和一段chatglm的微调代码"
@@ -128,9 +112,25 @@ repos:
       - "alpaca"
       - "chatglm"
       - "dataset"
-    stars_fact: 1190
+    stars_fact: 1189
     first_seen: null
     last_push: "2025-05-03"
+  - name: "anti-slop"
+    title: "anti-slop"
+    description: "Skills that teach coding agents to resist AI slop: simple, readable, honest code in TypeScript, Node.js, Java, Go, Python, Rust, Kotlin, and C#"
+    language: "Shell"
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-11-24"
+  - name: "dsh-launcher"
+    title: "dsh-launcher"
+    description: "Minecraft 启动器式的外置 DSH 启动器：多版本共存、实例隔离、插件管理、环境医生 | External launcher for DeepSeek Harness"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-08-16"
 ---
 
 # hikariming

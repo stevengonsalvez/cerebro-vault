@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [0, 5, 5, 2, 1, 3, 2, 4, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 6, 4, 2, 1, 3, 2, 4, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,52 +77,23 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "mcp-postgres"
-    title: "mcp-postgres"
-    description: "Governed PostgreSQL MCP server: schema exploration, read-only SQL, query plans & safe changes for AI agents. Read-only by default."
+  - name: "ossian-mcp"
+    title: "ossian-mcp"
+    description: "MCP server for Ossian — ask your own documents with citations, and give an agent memory that persists"
     language: "TypeScript"
     topics:
-      - "ai-agents"
-      - "database"
-      - "devops"
-      - "mcp"
-      - "model-context-protocol"
-      - "postgres"
-      - "postgresql"
-      - "sql"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "mcp-kafka"
-    title: "mcp-kafka"
-    description: "MCP server for Apache Kafka — monitor & manage clusters, topics, and consumer groups (with lag), with security modes and access-control flags."
-    language: "TypeScript"
-    topics:
-      - "apache-kafka"
-      - "kafka"
+      - "ai"
+      - "citations"
       - "llm"
       - "mcp"
+      - "memory"
       - "model-context-protocol"
-      - "observability"
-    stars_fact: 2
+      - "ossian"
+      - "rag"
+      - "retrieval"
+    stars_fact: 3
     first_seen: null
-    last_push: "2026-11-23"
-  - name: "dockndevai.github.io"
-    title: "dockndevai.github.io"
-    description: "Safe-by-default MCP servers for AI agents — Kubernetes, Kafka, ClickHouse, Azure, OCI, Keycloak, Percona PostgreSQL, and RAG. Read-only by default."
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "otto-assist"
-    title: "otto-assist"
-    description: "Realtime, voice-driven personal assistant (Jarvis) with Claude as the brain — local Whisper STT, streaming TTS with barge-in, subagents, and a web dashboard."
-    language: "Python"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-11-15"
+    last_push: "2026-11-30"
   - name: "ossian"
     title: "ossian"
     description: "Open-book RAG over your own documents: Spring Boot + Spring AI, React console, Keycloak OAuth2, Postgres/pgvector, Redis. Answers with citations, plus a maintenance side for ingestion, re-indexing and coverage gaps."
@@ -143,21 +114,52 @@ repos:
     stars_fact: 3
     first_seen: null
     last_push: "2026-11-11"
-  - name: "mcp-openshift"
-    title: "mcp-openshift"
-    description: "Safe-by-default MCP server for OpenShift / Kubernetes — projects, pods, logs, deployments, routes and more, with username/password (local IdP) or token auth."
+  - name: "mcp-postgres"
+    title: "mcp-postgres"
+    description: "Governed PostgreSQL MCP server: schema exploration, read-only SQL, query plans & safe changes for AI agents. Read-only by default."
     language: "TypeScript"
     topics:
-      - "ai"
+      - "ai-agents"
+      - "database"
       - "devops"
-      - "k8s"
-      - "kubernetes"
       - "mcp"
       - "model-context-protocol"
-      - "openshift"
+      - "postgres"
+      - "postgresql"
+      - "sql"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-30"
+  - name: "mcp-kafka"
+    title: "mcp-kafka"
+    description: "MCP server for Apache Kafka — monitor & manage clusters, topics, and consumer groups (with lag), with security modes and access-control flags."
+    language: "TypeScript"
+    topics:
+      - "apache-kafka"
+      - "kafka"
+      - "llm"
+      - "mcp"
+      - "model-context-protocol"
+      - "observability"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "dockndevai.github.io"
+    title: "dockndevai.github.io"
+    description: "Safe-by-default MCP servers for AI agents — Kubernetes, Kafka, ClickHouse, Azure, OCI, Keycloak, Percona PostgreSQL, and RAG. Read-only by default."
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "otto-assist"
+    title: "otto-assist"
+    description: "Realtime, voice-driven personal assistant (Jarvis) with Claude as the brain — local Whisper STT, streaming TTS with barge-in, subagents, and a web dashboard."
+    language: "Python"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-11-15"
 ---
 
 # dockndevai

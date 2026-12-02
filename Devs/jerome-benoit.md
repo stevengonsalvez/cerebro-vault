@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [5, 24, 34, 76, 40, 20, 7, 10, 0, 1, 2, 5, 1]
+pushes_per_week: [6, 28, 33, 76, 36, 21, 7, 9, 0, 1, 2, 6, 0]
 windows:
   "7d":
     pushes: 1
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 65
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-02"
   - name: "ts-eslint-no-unsafe-class-instance-assignment-repro"
     title: "ts-eslint-no-unsafe-class-instance-assignment-repro"
     description: "Minimal reproduction: @typescript-eslint/no-unsafe-class-instance-assignment false positive on winston transports"
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "sap-ai-provider"
     title: "sap-ai-provider"
     description: "Vercel AI Provider for running LLMs on SAP BTP using AI Core"
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 6
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-02"
   - name: "benchmarks-js"
     title: "benchmarks-js"
     description: "JS code pattern benchmarks"
@@ -116,7 +116,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-02"
   - name: "e-mobility-charging-stations-simulator"
     title: "e-mobility-charging-stations-simulator"
     description: "OCPP-J charging stations simulator"

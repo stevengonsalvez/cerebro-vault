@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1be978947e68d1f2"
   - "98a2deac3e2f9725"
@@ -86,9 +86,17 @@ repos:
     description: "Code to turn my obsidian folder into notes.billmill.org"
     language: "Python"
     topics: []
-    stars_fact: 50
+    stars_fact: 51
     first_seen: null
     last_push: "2026-09-28"
+  - name: "nba_data"
+    title: "nba_data"
+    description: "Up to date NBA data dumps from stats.nba.com and ESPN Analytics"
+    language: "Python"
+    topics: []
+    stars_fact: 16
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "personal_code"
     title: "personal_code"
     description: "random code that I have lying around"
@@ -96,7 +104,7 @@ repos:
     topics: []
     stars_fact: 51
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-01"
   - name: "limbo"
     title: "limbo"
     description: "A simple, clean, easy to modify Slack chatbot"
@@ -120,14 +128,6 @@ repos:
     stars_fact: 695
     first_seen: null
     last_push: "2024-10-09"
-  - name: "nba_data"
-    title: "nba_data"
-    description: "Up to date NBA data dumps from stats.nba.com and ESPN Analytics"
-    language: "Python"
-    topics: []
-    stars_fact: 15
-    first_seen: null
-    last_push: "2026-11-20"
   - name: "yarapm"
     title: "yarapm"
     description: "Yet Another RAPM - A Regularized Adjusted plus/minus NBA ranking optimized for rating teams"
@@ -135,7 +135,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-20"
+    last_push: "2026-11-25"
 ---
 
 # llimllib

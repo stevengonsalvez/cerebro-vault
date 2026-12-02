@@ -8,8 +8,8 @@ provenance_repos:
   - "livekit/agents"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "f45867b00b731122"
 pushes_per_week: [0, 0, 0, 0, 0, 8, 1, 4, 0, 0, 1, 0, 0]
@@ -76,31 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "mikado"
-    title: "mikado"
-    description: "mikado"
-    language: "Rust"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2024-12-06"
-  - name: "rtc-media"
-    title: "rtc-media"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2024-03-15"
-  - name: "dotfiles"
-    title: "dotfiles"
-    description: null
-    language: "Lua"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2023-03-27"
+repos: []
 ---
 
 # theomonnom

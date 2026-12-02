@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [1, 0, 0, 1, 1, 9, 14, 28, 0, 0, 2, 7, 0]
+pushes_per_week: [1, 0, 0, 1, 1, 11, 29, 11, 0, 0, 2, 7, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 9
-    distinct_repos: 2
-    active_days: 4
+    pushes: 10
+    distinct_repos: 3
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 63
-    distinct_repos: 8
-    active_days: 20
+    pushes: 64
+    distinct_repos: 9
+    active_days: 21
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.1500
-  repo_per_active_day: 0.4000
-  not_owned_ratio: 0.1250
-  basename_concentration: 0.1250
+  push_per_day: 3.0476
+  repo_per_active_day: 0.4286
+  not_owned_ratio: 0.1111
+  basename_concentration: 0.1111
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 9
-    distinct_repos: 2
-    pushes_per_repo: 4.5000
-    active_days: 4
+    pushes: 10
+    distinct_repos: 3
+    pushes_per_repo: 3.3333
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 63
-    distinct_repos: 8
-    pushes_per_repo: 7.8750
-    active_days: 20
+    pushes: 64
+    distinct_repos: 9
+    pushes_per_repo: 7.1111
+    active_days: 21
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Zephyr"
@@ -102,17 +102,21 @@ repos:
       - "vibe-coding"
       - "vpn"
       - "windows"
-    stars_fact: 752
+    stars_fact: 754
     first_seen: null
-    last_push: "2026-11-25"
-  - name: "submorph"
-    title: "submorph"
-    description: "Fast, lossless, fully local subscription converter for proxy clients, written in Rust."
-    language: "Rust"
-    topics: []
+    last_push: "2026-12-02"
+  - name: "moonerfa"
+    title: "moonerfa"
+    description: "Pure MoonBit port of ERFA (Essential Routines for Fundamental Astronomy), verified against the official t_erfa_c tests"
+    language: "MoonBit"
+    topics:
+      - "astronomy"
+      - "erfa"
+      - "moonbit"
+      - "wasm"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-12-01"
   - name: "Autoqqpet"
     title: "Autoqqpet"
     description: "QQ 宠物自动托管 · LSPosed/Vector 模块（免费使用，源码公开，仅限非商业 · PolyForm Noncommercial 1.0.0）"
@@ -125,7 +129,7 @@ repos:
       - "qqpet"
       - "source-available"
       - "xposed-module"
-    stars_fact: 38
+    stars_fact: 44
     first_seen: null
     last_push: "2026-11-18"
   - name: "macOS27-Cursors"
@@ -139,42 +143,29 @@ repos:
       - "mousecape"
       - "windows-cursors"
       - "xcursor"
-    stars_fact: 27
+    stars_fact: 32
     first_seen: null
     last_push: "2026-11-07"
-  - name: "Samsung-Camera-Manager-Modern-Android"
-    title: "Samsung-Camera-Manager-Modern-Android"
-    description: "Fix Samsung Camera Manager on modern 64-bit Android (Android 14/15/16) for Samsung NX500/NX1 cameras"
+  - name: "KK2Blender"
+    title: "KK2Blender"
+    description: "One-click Koikatsu CharaStudio to Blender pipeline: export, import, auto-lighting, headless batch render"
     language: "Python"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-09-11"
-  - name: "omni2api"
-    title: "omni2api"
-    description: "Anything to API (万物皆可2API): put an AI agent, a script, or even yourself behind an OpenAI-compatible API"
-    language: "Rust"
-    topics:
-      - "ai-agents"
-      - "ai-tools"
-      - "anthropic"
-      - "api"
-      - "automation"
-      - "cli"
-      - "developer-tools"
-      - "llm"
-      - "openai-api"
-      - "reverse-proxy"
-      - "rust"
-      - "self-hosted"
-      - "terminal"
-    stars_fact: 56
+    last_push: "2026-12-01"
+  - name: "PingFang-SF"
+    title: "PingFang-SF"
+    description: "超集合并字体 — 以苹方为底本，合并 SF Pro + MiSans + Source Han Sans"
+    language: "Python"
+    topics: []
+    stars_fact: 27
     first_seen: null
-    last_push: "2026-11-03"
+    last_push: "2026-10-26"
 ---
 
 # Juwan-Hwang
 
-63 pushes across 8 repositories on 20 active days in the last 90 days of public GitHub push activity.
+64 pushes across 9 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Juwan-Hwang

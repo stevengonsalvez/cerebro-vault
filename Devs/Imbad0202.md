@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "f458b196520daad6"
-pushes_per_week: [0, 1, 0, 7, 1, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 2, 5, 1, 2, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -90,9 +90,9 @@ repos:
       - "literature-review"
       - "peer-review"
       - "prompt-engineering"
-    stars_fact: 58391
+    stars_fact: 59333
     first_seen: "2026-07-07T06:00:04.676583+00:00"
-    last_push: "2026-11-24"
+    last_push: "2026-12-02"
   - name: "academic-research-skills-codex"
     title: "academic-research-skills-codex"
     description: "Codex-native Academic Research Skills suite for human-in-the-loop academic research workflows"
@@ -108,17 +108,26 @@ repos:
       - "peer-review"
       - "prompt-engineering"
       - "research-assistant"
-    stars_fact: 15019
+    stars_fact: 15354
     first_seen: null
-    last_push: "2026-11-06"
-  - name: "experiment-agent"
-    title: "experiment-agent"
-    description: "Claude Code skill for experiment execution, monitoring, statistical interpretation, and reproducibility verification"
-    language: "Python"
-    topics: []
-    stars_fact: 221
+    last_push: "2026-11-26"
+  - name: "critical-thinking-for-humans"
+    title: "critical-thinking-for-humans"
+    description: "A gym for your critical thinking — the AI is the coach, you do the work. Four modes: drill, scene, expedition, detective."
+    language: "JavaScript"
+    topics:
+      - "argument-analysis"
+      - "claude-code"
+      - "cognitive-bias"
+      - "critical-thinking"
+      - "deliberate-practice"
+      - "education"
+      - "logical-fallacies"
+      - "reasoning"
+      - "scam-literacy"
+    stars_fact: 47
     first_seen: null
-    last_push: "2026-11-04"
+    last_push: "2026-10-13"
   - name: "tw-formal-writing"
     title: "tw-formal-writing"
     description: "台灣正式文件撰寫 AI Skill：公文、存證信函、陳情書、合約 — 匯入 ChatGPT / Claude / Gemini 即可使用"
@@ -134,26 +143,17 @@ repos:
       - "official-document"
       - "prompt-engineering"
       - "taiwan"
-    stars_fact: 205
+    stars_fact: 209
     first_seen: null
     last_push: "2026-09-24"
-  - name: "critical-thinking-for-humans"
-    title: "critical-thinking-for-humans"
-    description: "A gym for your critical thinking — the AI is the coach, you do the work. Four modes: drill, scene, expedition, detective."
-    language: "JavaScript"
-    topics:
-      - "argument-analysis"
-      - "claude-code"
-      - "cognitive-bias"
-      - "critical-thinking"
-      - "deliberate-practice"
-      - "education"
-      - "logical-fallacies"
-      - "reasoning"
-      - "scam-literacy"
-    stars_fact: 45
+  - name: "experiment-agent"
+    title: "experiment-agent"
+    description: "Claude Code skill for experiment execution, monitoring, statistical interpretation, and reproducibility verification"
+    language: "Python"
+    topics: []
+    stars_fact: 222
     first_seen: null
-    last_push: "2026-10-13"
+    last_push: "2026-11-04"
   - name: "tw-gov-overseas-trip-kit"
     title: "tw-gov-overseas-trip-kit"
     description: "台灣公務機關出國報告文件產生工具，對齊行政院出國報告要點附件一/二"

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [2, 0, 5, 4, 0, 7, 11, 13, 0, 0, 0, 1, 0]
+pushes_per_week: [2, 0, 6, 3, 0, 13, 9, 9, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,9 +79,10 @@ reasons:
 repos:
   - name: "Cedarflake-Ame"
     title: "Cedarflake-Ame"
-    description: "A local-first Windows app for browsing large image collections and finding exact duplicates."
+    description: "A local-first Windows photo library for everyday browsing, intelligent search, automatic classification, and duplicate cleanup."
     language: "Rust"
     topics:
+      - "ai"
       - "desktop-app"
       - "flutter"
       - "image-library"
@@ -91,7 +92,27 @@ repos:
       - "windows"
     stars_fact: 12
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-02"
+  - name: "Cedarflake-Nami"
+    title: "Cedarflake-Nami"
+    description: "Personal edge redirect playground with a database-backed control plane, WebUI, optional analytics, and compile-time adapters for Cloudflare, Vercel, and Netlify."
+    language: "TypeScript"
+    topics:
+      - "analytics"
+      - "cloudflare-workers"
+      - "edge-computing"
+      - "gitops"
+      - "netlify"
+      - "nextjs"
+      - "personal-project"
+      - "redirects"
+      - "typescript"
+      - "url-shortener"
+      - "vercel"
+      - "webui"
+    stars_fact: 12
+    first_seen: null
+    last_push: "2026-11-29"
   - name: "Cedarflake-Lab"
     title: "Cedarflake-Lab"
     description: "Personal monorepo for experiments, apps, packages, and local workbench projects."
@@ -103,7 +124,7 @@ repos:
       - "typescript"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-11-30"
   - name: "Cedarflake"
     title: "Cedarflake"
     description: null
@@ -136,26 +157,6 @@ repos:
     stars_fact: 3
     first_seen: null
     last_push: "2026-09-29"
-  - name: "Cedarflake-Nami"
-    title: "Cedarflake-Nami"
-    description: "Personal edge redirect playground with a database-backed control plane, WebUI, optional analytics, and compile-time adapters for Cloudflare, Vercel, and Netlify."
-    language: "TypeScript"
-    topics:
-      - "analytics"
-      - "cloudflare-workers"
-      - "edge-computing"
-      - "gitops"
-      - "netlify"
-      - "nextjs"
-      - "personal-project"
-      - "redirects"
-      - "typescript"
-      - "url-shortener"
-      - "vercel"
-      - "webui"
-    stars_fact: 12
-    first_seen: null
-    last_push: "2026-10-31"
 ---
 
 # Cedarflake

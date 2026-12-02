@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [0, 5, 16, 24, 11, 18, 4, 1, 0, 0, 0, 1, 0]
+pushes_per_week: [2, 8, 11, 24, 11, 22, 1, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,33 @@ reasons:
   - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "libsodium"
+    title: "libsodium"
+    description: "A modern, portable, easy to use crypto library."
+    language: "C"
+    topics:
+      - "c"
+      - "crypto"
+      - "cryptography"
+      - "zig-package"
+    stars_fact: 14096
+    first_seen: null
+    last_push: "2026-11-26"
+  - name: "rust-aegis"
+    title: "rust-aegis"
+    description: "AEGIS high performance ciphers for Rust."
+    language: "Rust"
+    topics:
+      - "aead"
+      - "aegis"
+      - "aegis128"
+      - "aegis128l"
+      - "aegis256"
+      - "cipher"
+      - "crypto"
+    stars_fact: 56
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "minisign"
     title: "minisign"
     description: "A dead simple tool to sign files and verify digital signatures."
@@ -89,61 +116,22 @@ repos:
       - "pgp"
       - "signatures"
       - "zig-package"
-    stars_fact: 2901
+    stars_fact: 2906
     first_seen: null
     last_push: "2026-10-11"
-  - name: "pingbar"
-    title: "pingbar"
-    description: "Lightweight network and DNS monitoring at a glance, right from your Mac menu bar."
-    language: "Swift"
+  - name: "libsodium.js"
+    title: "libsodium.js"
+    description: "libsodium compiled to Webassembly and pure JavaScript, with convenient wrappers."
+    language: "HTML"
     topics:
-      - "bar"
-      - "dns"
-      - "dnscrypt-proxy"
-      - "lightweight"
-      - "mac"
-      - "macos"
-      - "menu"
-      - "menubar"
-      - "native"
-      - "osx"
-      - "ping"
-      - "swift"
-    stars_fact: 79
-    first_seen: null
-    last_push: "2026-09-16"
-  - name: "dsvpn"
-    title: "dsvpn"
-    description: "A Dead Simple VPN."
-    language: "C"
-    topics:
-      - "privacy"
-      - "reallysimple"
-      - "simple"
-      - "vpn"
-    stars_fact: 5918
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "dsvpn-ios"
-    title: "dsvpn-ios"
-    description: "iOS client for DSVPN."
-    language: "Swift"
-    topics: []
-    stars_fact: 10
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "libsodium"
-    title: "libsodium"
-    description: "A modern, portable, easy to use crypto library."
-    language: "C"
-    topics:
-      - "c"
       - "crypto"
       - "cryptography"
-      - "zig-package"
-    stars_fact: 14076
+      - "javascript"
+      - "libsodium"
+      - "webassembly"
+    stars_fact: 1168
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-10-28"
   - name: "twice"
     title: "twice"
     description: "A high-performance VPN."
@@ -151,7 +139,15 @@ repos:
     topics:
       - "hiae"
       - "vpn"
-    stars_fact: 17
+    stars_fact: 19
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "dsvpn-ios"
+    title: "dsvpn-ios"
+    description: "iOS client for DSVPN."
+    language: "Swift"
+    topics: []
+    stars_fact: 11
     first_seen: null
     last_push: "2026-11-23"
 ---

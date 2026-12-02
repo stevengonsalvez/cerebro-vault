@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "e2f800cf55605b30"
-pushes_per_week: [1, 2, 8, 9, 6, 12, 3, 1, 0, 0, 0, 1, 0]
+pushes_per_week: [1, 3, 9, 9, 4, 13, 2, 1, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,57 +77,54 @@ reasons:
   - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "gomemcache"
-    title: "gomemcache"
-    description: "Go Memcached client library #golang"
-    language: "Go"
-    topics:
-      - "golang"
-      - "memcache"
-      - "memcached-clients"
-    stars_fact: 1886
-    first_seen: null
-    last_push: "2026-07-12"
-  - name: "tswipoexp"
-    title: "tswipoexp"
-    description: "an experimental & unmaintained & unofficial portable Windows Tailscale client"
-    language: "Go"
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-09-23"
   - name: "homelab"
     title: "homelab"
     description: "Brad's homelab setup"
     language: null
     topics: []
-    stars_fact: 2055
+    stars_fact: 2056
     first_seen: null
     last_push: "2020-01-30"
+  - name: "tswipoexp"
+    title: "tswipoexp"
+    description: "an experimental & unmaintained & unofficial portable Windows Tailscale client"
+    language: "Go"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-09-23"
+  - name: "shotizam"
+    title: "shotizam"
+    description: "Shotizam analyzes the size of Go binaries"
+    language: "Go"
+    topics: []
+    stars_fact: 614
+    first_seen: null
+    last_push: "2026-09-30"
+  - name: "tsatic"
+    title: "tsatic"
+    description: "Publish static sites on a Tailscale tailnet from Google Drive folders"
+    language: "Go"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-11-14"
+  - name: "goimports"
+    title: "goimports"
+    description: "(old repo) Tool to fix (add, remove) your Go imports automatically."
+    language: "Go"
+    topics: []
+    stars_fact: 1041
+    first_seen: null
+    last_push: "2021-03-31"
   - name: "forkyou"
     title: "forkyou"
     description: "code review tool"
     language: "Go"
     topics: []
-    stars_fact: 5
+    stars_fact: 6
     first_seen: null
     last_push: "2026-11-20"
-  - name: "exp-httpclient"
-    title: "exp-httpclient"
-    description: "experimental new HTTP client API for #golang (WIP)"
-    language: "Go"
-    topics: []
-    stars_fact: 582
-    first_seen: null
-    last_push: "2019-01-01"
-  - name: "sotot"
-    title: "sotot"
-    description: "Stay On Top Of Things: a dashboard of what needs your attention, fed by separate source programs over tailcat"
-    language: "Go"
-    topics: []
-    stars_fact: 13
-    first_seen: null
-    last_push: "2026-11-19"
 ---
 
 # bradfitz

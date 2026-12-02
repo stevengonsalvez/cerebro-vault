@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [9, 10, 23, 21, 37, 21, 6, 23, 0, 1, 1, 1, 0]
+pushes_per_week: [10, 11, 32, 13, 34, 23, 10, 17, 0, 1, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "typescript-express-starter"
+    title: "typescript-express-starter"
+    description: "TypeScript 2 + Express + Node.js"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 277
+    first_seen: null
+    last_push: "2018-05-28"
   - name: "b4"
     title: "b4"
     description: "B4run in rust"
@@ -120,14 +128,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-01"
-  - name: "dawn-release-proof-20260906-0da9914c"
-    title: "dawn-release-proof-20260906-0da9914c"
-    description: "Disposable Dawn release credential verification; owner will delete manually"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-07"
 ---
 
 # blove

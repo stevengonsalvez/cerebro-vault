@@ -10,12 +10,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "4d1450729e6ff44d"
   - "edb3a626875732de"
-pushes_per_week: [0, 7, 12, 14, 24, 7, 6, 3, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 10, 11, 15, 21, 11, 3, 2, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -85,7 +85,7 @@ repos:
     description: "《Pi Agent从入门到精通》：面向零基础的中文开源书，基于源码拆解上下文、记忆、工具、扩展与持续进化，附可复现实验。"
     language: "JavaScript"
     topics: []
-    stars_fact: 66
+    stars_fact: 78
     first_seen: null
     last_push: "2026-11-19"
   - name: "Dante-dan"
@@ -95,7 +95,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "dayweave"
     title: "dayweave"
     description: "Dayweave · 拾日 — An ambient personal secretary: everyday conversations to lasting text archives and thoughtful insights."
@@ -111,7 +111,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-10-22"
+    last_push: "2026-12-01"
   - name: "langgraph-learning-lab"
     title: "langgraph-learning-lab"
     description: "Interactive Chinese LangGraph learning lab with Python/TypeScript examples and a visual execution playground"

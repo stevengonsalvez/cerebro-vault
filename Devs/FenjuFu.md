@@ -11,13 +11,13 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "46f3c1d6124190bd"
   - "c489e6fb5febf2ab"
   - "edb3a626875732de"
-pushes_per_week: [4, 0, 2, 4, 3, 4, 10, 1, 0, 0, 0, 1, 0]
+pushes_per_week: [4, 0, 2, 4, 3, 12, 2, 1, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,6 +82,14 @@ reasons:
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "goodaction-ocean-classroom"
+    title: "goodaction-ocean-classroom"
+    description: "蓝海课堂 · A bilingual 3D ocean conservation classroom with AI-generated lessons powered by Astron Agent and Spark-X2.6-4B. https://goodaction-ocean-classroom.vercel.app"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-25"
   - name: "Awesome-Astron-Workflow"
     title: "Awesome-Astron-Workflow"
     description: "A curated collection of Astron workflow examples and user cases for AI-powered applications, featuring real-world implementations including AI Resume Assistant, Translator, Content Writing, Podcast Generator, and Course Generator."
@@ -90,7 +98,7 @@ repos:
       - "agent"
     stars_fact: 17
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-02"
   - name: "xhtoken-images"
     title: "xhtoken-images"
     description: "Public image library for xhtoken-trending-content distribution (file name = title, model picks images by content)"
@@ -98,7 +106,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "astron-images"
     title: "astron-images"
     description: null
@@ -106,7 +114,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "FenjuFu"
     title: "FenjuFu"
     description: "GitHub profile README"
@@ -114,7 +122,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-05"
+    last_push: "2026-12-02"
   - name: "rtthread-training-site"
     title: "rtthread-training-site"
     description: null
@@ -123,14 +131,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-28"
-  - name: "skillhub-website"
-    title: "skillhub-website"
-    description: "Official website and documentation for Astron SkillHub"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-07-23"
 ---
 
 # FenjuFu

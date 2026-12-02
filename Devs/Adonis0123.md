@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "d1946b21c02e5fa5"
-pushes_per_week: [1, 0, 1, 1, 3, 2, 2, 5, 0, 0, 0, 3, 0]
+pushes_per_week: [1, 0, 2, 0, 3, 3, 2, 4, 0, 0, 0, 3, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,29 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "sideby"
+    title: "sideby"
+    description: "Run work, personal and API-key accounts side by side without config drift. Claude Code, Codex, Grok Build, pi."
+    language: "TypeScript"
+    topics:
+      - "account-manager"
+      - "ai-coding"
+      - "anthropic"
+      - "claude-code"
+      - "cli"
+      - "codex"
+      - "codex-cli"
+      - "developer-tools"
+      - "grokbuild"
+      - "multi-account"
+      - "nodejs"
+      - "pi"
+      - "rate-limits"
+      - "typescript"
+      - "usage-monitor"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "npm-release-guide"
     title: "npm-release-guide"
     description: "Publish npm packages without getting stuck on two-factor prompts: an agent skill and a plain-language guide (EN/中文)"
@@ -92,7 +115,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "starsieve"
     title: "starsieve"
     description: "Sort your GitHub stars and X likes/bookmarks into a browsable collection; any agent can be the classifier"
@@ -116,7 +139,7 @@ repos:
       - "windows"
     stars_fact: 10
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-26"
   - name: "stars"
     title: "stars"
     description: "My GitHub stars and tech posts from X, sorted by starsieve"
@@ -124,15 +147,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "agent-env"
-    title: "agent-env"
-    description: "One manifest for the rules and skills of every AI agent you run"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-11-28"
 ---
 
 # Adonis0123

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -82,6 +82,18 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "weight-space-programming-survey"
+    title: "weight-space-programming-survey"
+    description: "Weight-Space Programming: A Survey and Roadmap. Paper, reading notes for 101 records, taxonomy-organized paper list and generator scripts."
+    language: "TeX"
+    topics:
+      - "llm"
+      - "model-editing"
+      - "survey"
+      - "weight-space-programming"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "sampling-or-coordination"
     title: "sampling-or-coordination"
     description: "Code, prompts and per-record logs for 'Sampling or Coordination?' (self-consistency vs multi-agent workflows at matched token, price and energy cost, Qwen2.5-3B)"
@@ -89,7 +101,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-11-25"
   - name: "integrity-agent"
     title: "integrity-agent"
     description: "Evidence-first research integrity screening for expert human review"
@@ -121,15 +133,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-17"
-  - name: "homebrew-tap"
-    title: "homebrew-tap"
-    description: "Homebrew formulae and casks for nerf-watch, snap-back, agent-fence and rerun-bench"
-    language: "Ruby"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-01"
 ---
 
 # Abelo9996

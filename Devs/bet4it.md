@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [0, 1, 7, 3, 2, 3, 3, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 7, 3, 2, 4, 2, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,24 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "hyperpwn"
+    title: "hyperpwn"
+    description: "A hyper plugin to provide a flexible GDB GUI frontend with the help of GEF, pwndbg or peda"
+    language: "JavaScript"
+    topics:
+      - "ctf"
+      - "debugging"
+      - "exploit"
+      - "gdb"
+      - "gef"
+      - "hyper"
+      - "peda"
+      - "pwn"
+      - "pwndbg"
+      - "reverse-engineering"
+    stars_fact: 642
+    first_seen: null
+    last_push: "2025-04-28"
   - name: "udbserver"
     title: "udbserver"
     description: "Unicorn Emulator Debug Server - Written in Rust, with bindings for C, Go, Java and Python"
@@ -99,24 +117,6 @@ repos:
     stars_fact: 436
     first_seen: null
     last_push: "2026-07-27"
-  - name: "hyperpwn"
-    title: "hyperpwn"
-    description: "A hyper plugin to provide a flexible GDB GUI frontend with the help of GEF, pwndbg or peda"
-    language: "JavaScript"
-    topics:
-      - "ctf"
-      - "debugging"
-      - "exploit"
-      - "gdb"
-      - "gef"
-      - "hyper"
-      - "peda"
-      - "pwn"
-      - "pwndbg"
-      - "reverse-engineering"
-    stars_fact: 641
-    first_seen: null
-    last_push: "2025-04-28"
   - name: "hyperinator"
     title: "hyperinator"
     description: "Layout automation plugin for Hyper. Inspired by tmuxinator"
@@ -161,7 +161,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
 ---
 
 # bet4it

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [1, 1, 3, 3, 2, 4, 3, 0, 0, 0, 2, 1, 0]
+pushes_per_week: [1, 2, 3, 2, 2, 4, 3, 0, 0, 0, 2, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "pigeon"
+    title: "pigeon"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
   - name: "ktsoator"
     title: "ktsoator"
     description: null

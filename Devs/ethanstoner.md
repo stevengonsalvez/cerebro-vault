@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -89,7 +89,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-18"
+    last_push: "2026-11-30"
   - name: "Hunyuan3D-2.1-Complete-Install-Guide"
     title: "Hunyuan3D-2.1-Complete-Install-Guide"
     description: "A comprehensive step-by-step installation guide for Hunyuan3D-2.1 with ComfyUI on Windows"
@@ -117,7 +117,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-10-09"
+    last_push: "2026-11-30"
   - name: "ethanstoner"
     title: "ethanstoner"
     description: "My GitHub profile README"
@@ -127,7 +127,7 @@ repos:
       - "profile-readme"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-11-30"
   - name: "strata"
     title: "strata"
     description: "Zero-setup DICOM viewer: point one binary at a folder of CT/MRI files and view them in the browser, in 2D and GPU-raymarched 3D. Rust + WebGL2."

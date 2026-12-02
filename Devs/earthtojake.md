@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "05a74004d0aa7653"
-pushes_per_week: [0, 2, 13, 15, 28, 8, 0, 5, 0, 1, 0, 4, 1]
+pushes_per_week: [0, 5, 10, 17, 26, 8, 0, 5, 0, 1, 0, 4, 1]
 windows:
   "7d":
     pushes: 1
@@ -91,21 +91,9 @@ repos:
       - "stl"
       - "stp"
       - "text-to-cad"
-    stars_fact: 27326
+    stars_fact: 27970
     first_seen: "2026-10-05T06:00:40.753623+00:00"
-    last_push: "2026-11-24"
-  - name: "implicit.js"
-    title: "implicit.js"
-    description: "A library for modelling 3D objects with mathematical primitives"
-    language: "JavaScript"
-    topics:
-      - "agents"
-      - "cad"
-      - "implicits"
-      - "threejs"
-    stars_fact: 67
-    first_seen: null
-    last_push: "2026-06-03"
+    last_push: "2026-12-02"
   - name: "step.parts"
     title: "step.parts"
     description: "12,000+ open source STEP parts for your next CAD project"
@@ -120,33 +108,45 @@ repos:
       - "open-source"
       - "skills"
       - "step"
-    stars_fact: 424
+    stars_fact: 433
     first_seen: null
     last_push: "2026-06-13"
+  - name: "emoji-face"
+    title: "emoji-face"
+    description: "Starter project for WhatsApp Internal Infra team!"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2022-12-06"
+  - name: "daoism"
+    title: "daoism"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2022-11-06"
   - name: "kicode"
     title: "kicode"
     description: null
     language: "Python"
     topics: []
-    stars_fact: 1
+    stars_fact: 2
     first_seen: null
-    last_push: "2026-11-08"
-  - name: "robot-arm"
-    title: "robot-arm"
-    description: null
-    language: "Matlab"
-    topics: []
-    stars_fact: 4
+    last_push: "2026-11-28"
+  - name: "implicit.js"
+    title: "implicit.js"
+    description: "A library for modelling 3D objects with mathematical primitives"
+    language: "JavaScript"
+    topics:
+      - "agents"
+      - "cad"
+      - "implicits"
+      - "threejs"
+    stars_fact: 67
     first_seen: null
-    last_push: "2018-11-15"
-  - name: "earthtojake.com"
-    title: "earthtojake.com"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 11
-    first_seen: null
-    last_push: "2026-08-27"
+    last_push: "2026-06-03"
 ---
 
 # earthtojake

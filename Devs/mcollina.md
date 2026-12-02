@@ -8,11 +8,11 @@ provenance_repos:
   - "antirez/ds4"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [0, 3, 10, 14, 10, 12, 11, 1, 0, 0, 0, 1, 0]
+pushes_per_week: [1, 3, 11, 13, 9, 20, 3, 1, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,55 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "steed"
-    title: "steed"
-    description: "horsepower for your modules"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 151
-    first_seen: null
-    last_push: "2017-05-10"
-  - name: "skills"
-    title: "skills"
-    description: "My own collection of skills for modern Node.js development"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1981
-    first_seen: null
-    last_push: "2026-11-16"
-  - name: "autocannon"
-    title: "autocannon"
-    description: "fast HTTP/1.1 benchmarking tool written in Node.js"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 8545
-    first_seen: null
-    last_push: "2026-11-16"
-  - name: "hwp"
-    title: "hwp"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 85
-    first_seen: null
-    last_push: "2026-09-15"
-  - name: "mcp-ripgrep"
-    title: "mcp-ripgrep"
-    description: "An MCP server to wrap ripgrep"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 80
-    first_seen: null
-    last_push: "2025-04-29"
-  - name: "nodejs-download-stats"
-    title: "nodejs-download-stats"
-    description: "Node.js Download Statistics"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 20
-    first_seen: null
-    last_push: "2026-02-13"
+repos: []
 ---
 
 # mcollina

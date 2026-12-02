@@ -8,11 +8,11 @@ provenance_repos:
   - "AgriciDaniel/claude-obsidian"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "dc9094c987231bcf"
-pushes_per_week: [1, 23, 92, 123, 144, 134, 65, 113, 0, 3, 3, 8, 4]
+pushes_per_week: [1, 25, 110, 116, 131, 148, 73, 91, 0, 3, 3, 9, 3]
 windows:
   "7d":
     pushes: 4
@@ -76,15 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 52 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "nvidia-steam-shader-cache"
-    title: "nvidia-steam-shader-cache"
-    description: "Diagnostic toolkit for Steam's NVIDIA shader-cache merge bug on Linux (4 GiB TOC wrap, steam-for-linux#13622)"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-25"
+repos: []
 ---
 
 # yotamleo

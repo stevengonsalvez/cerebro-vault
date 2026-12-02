@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 7, 0]
+pushes_per_week: [1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 7, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,22 +77,6 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "fasterliveportrait-mlx"
-    title: "fasterliveportrait-mlx"
-    description: "Apple MLX port of FasterLivePortrait for Apple Silicon"
-    language: "Python"
-    topics: []
-    stars_fact: 44
-    first_seen: null
-    last_push: "2026-06-24"
-  - name: "mlx-d1-gestures"
-    title: "mlx-d1-gestures"
-    description: "Webcam to hand gesture and facial expression with Liquid AI's d1-2B on Apple Silicon (mlx-vlm), zero tokens generated"
-    language: "Python"
-    topics: []
-    stars_fact: 52
-    first_seen: null
-    last_push: "2026-11-18"
   - name: "chatbot-ollama"
     title: "chatbot-ollama"
     description: "Chatbot Ollama is an open source chat UI for Ollama."
@@ -101,6 +85,14 @@ repos:
     stars_fact: 1896
     first_seen: null
     last_push: "2025-09-05"
+  - name: "mlx-d1-gestures"
+    title: "mlx-d1-gestures"
+    description: "Webcam to hand gesture and facial expression with Liquid AI's d1-2B on Apple Silicon (mlx-vlm), zero tokens generated"
+    language: "Swift"
+    topics: []
+    stars_fact: 67
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "qwen-image-mps"
     title: "qwen-image-mps"
     description: "Qwen Image models through MPS"
@@ -110,17 +102,17 @@ repos:
       - "qwen"
       - "qwen-image"
       - "qwen-image-edit"
-    stars_fact: 272
+    stars_fact: 271
     first_seen: null
     last_push: "2025-12-31"
-  - name: "prompt-eng-ollama-interactive-tutorial"
-    title: "prompt-eng-ollama-interactive-tutorial"
-    description: "Ollama's Interactive Prompt Engineering Tutorial"
-    language: "Jupyter Notebook"
+  - name: "z-image-mps"
+    title: "z-image-mps"
+    description: "Z Image models through MPS"
+    language: "Python"
     topics: []
-    stars_fact: 265
+    stars_fact: 167
     first_seen: null
-    last_push: "2024-12-02"
+    last_push: "2025-12-01"
   - name: "llm_context_benchmarks"
     title: "llm_context_benchmarks"
     description: "📊 LLM Context Benchmarks - A comprehensive benchmarking tool for testing LLMs with varying context sizes using Ollama. Features dual benchmark modes (API/CLI), automatic hardware detection (optimized for Apple Silicon), visual performance charts."
@@ -129,9 +121,17 @@ repos:
       - "ai"
       - "benchmarking"
       - "llms"
-    stars_fact: 107
+    stars_fact: 108
     first_seen: null
     last_push: "2026-10-15"
+  - name: "fasterliveportrait-mlx"
+    title: "fasterliveportrait-mlx"
+    description: "Apple MLX port of FasterLivePortrait for Apple Silicon"
+    language: "Python"
+    topics: []
+    stars_fact: 44
+    first_seen: null
+    last_push: "2026-06-24"
 ---
 
 # ivanfioravanti

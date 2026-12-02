@@ -13,14 +13,14 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
   - "4a45ac7a449df20e"
   - "dae9f02535f7c22f"
   - "e6357f1e7e944cc8"
   - "ffccace0ba14fd15"
-pushes_per_week: [1, 0, 1, 0, 1, 1, 1, 1, 0, 1, 2, 2, 0]
+pushes_per_week: [1, 1, 0, 0, 1, 1, 1, 1, 0, 1, 2, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -85,6 +85,30 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "fittube"
+    title: "fittube"
+    description: "Fitness videos recommended by Reddit fitness communities, not the algorithm"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "hearth"
+    title: "hearth"
+    description: "Self-hosted personal agent host: one isolated cloud desktop per session, built on pi"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-17"
+  - name: "beltworks-play"
+    title: "beltworks-play"
+    description: "Playable build of Beltworks (deployed from a private repo)"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-16"
   - name: "mac-live-captions"
     title: "mac-live-captions"
     description: "On-device live English captions for Mac system audio, shown at the notch. For Apple Silicon and macOS 26 or later."
@@ -133,30 +157,6 @@ repos:
     stars_fact: 5
     first_seen: null
     last_push: "2026-03-21"
-  - name: "beltworks-play"
-    title: "beltworks-play"
-    description: "Playable build of Beltworks (deployed from a private repo)"
-    language: "HTML"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-16"
-  - name: "fittube"
-    title: "fittube"
-    description: "Fitness videos recommended by Reddit fitness communities, not the algorithm"
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "hearth"
-    title: "hearth"
-    description: "Self-hosted personal agent host: one isolated cloud desktop per session, built on pi"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-17"
 ---
 
 # zerone0x

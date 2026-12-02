@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [1, 2, 9, 7, 3, 18, 6, 2, 0, 0, 0, 1, 0]
+pushes_per_week: [1, 4, 10, 4, 3, 20, 5, 1, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -90,7 +90,7 @@ repos:
       - "python"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-02"
   - name: "onshape-mcp"
     title: "onshape-mcp"
     description: "AI-assisted access to your Onshape CAD documents"
@@ -102,7 +102,7 @@ repos:
       - "rust"
     stars_fact: 21
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-02"
   - name: "motley"
     title: "motley"
     description: "Configurable ESP32-C6 Matter-over-Thread firmware and hardware"
@@ -110,7 +110,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-02"
   - name: "openapi-mcp"
     title: "openapi-mcp"
     description: "Reusable Rust libraries and a standalone MCP server for OpenAPI specifications"
@@ -121,7 +121,7 @@ repos:
       - "rust"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-02"
   - name: "stoat"
     title: "stoat"
     description: "Streaming OAuth Transformer — a config-driven local reverse proxy for OAuth token lifecycle management"
@@ -133,7 +133,7 @@ repos:
       - "rust"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-02"
   - name: "mujou"
     title: "mujou"
     description: "Convert raster images to vector paths for sand tables, pen plotters, and CNC devices"
@@ -148,7 +148,7 @@ repos:
       - "wasm"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-02"
 ---
 
 # altendky

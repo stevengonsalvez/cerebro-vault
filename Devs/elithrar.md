@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "ffccace0ba14fd15"
 pushes_per_week: [0, 0, 2, 0, 2, 4, 0, 4, 0, 0, 0, 0, 0]
@@ -77,6 +77,51 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "elithrar.github.io"
+    title: "elithrar.github.io"
+    description: "GitHub Pages repo for my technical blog."
+    language: "CSS"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-11-13"
+  - name: "simple-scrypt"
+    title: "simple-scrypt"
+    description: "A convenience library for generating, comparing and inspecting password hashes using the scrypt KDF in Go 🔑"
+    language: "Go"
+    topics:
+      - "go"
+      - "hash"
+      - "password"
+      - "password-hash"
+      - "scrypt"
+    stars_fact: 205
+    first_seen: null
+    last_push: "2026-08-10"
+  - name: "samshush"
+    title: "samshush"
+    description: "Root your Samsung TV and turn off the microphones, ads & other questionable services."
+    language: "Python"
+    topics: []
+    stars_fact: 69
+    first_seen: null
+    last_push: "2026-11-21"
+  - name: "xgecu-web"
+    title: "xgecu-web"
+    description: "Browser WebUSB toolkit for reading and writing ROMs with XGecu T48/T56 programmers, powered by a Zig core, Wasm ABI, and TypeScript API."
+    language: "Zig"
+    topics:
+      - "eeprom-programmer"
+      - "motronic"
+      - "porsche"
+      - "t48"
+      - "t56"
+      - "wasm"
+      - "xgecu"
+      - "zig"
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-11-19"
   - name: "qdrant-workers-demo"
     title: "qdrant-workers-demo"
     description: "Query vectors in Qdrant Cloud (https://qdrant.tech/) from Cloudflare Workers (https://workers.dev/)"
@@ -96,51 +141,7 @@ repos:
       - "wow-forever"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "samshush"
-    title: "samshush"
-    description: "Root your Samsung TV and turn off the microphones, ads & other questionable services."
-    language: "Python"
-    topics: []
-    stars_fact: 64
-    first_seen: null
-    last_push: "2026-11-21"
-  - name: "workers-hono-rate-limit"
-    title: "workers-hono-rate-limit"
-    description: "Hono-compatible middleware for rate limiting requests with Cloudflare Workers."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 109
-    first_seen: null
-    last_push: "2026-10-12"
-  - name: "simple-scrypt"
-    title: "simple-scrypt"
-    description: "A convenience library for generating, comparing and inspecting password hashes using the scrypt KDF in Go 🔑"
-    language: "Go"
-    topics:
-      - "go"
-      - "hash"
-      - "password"
-      - "password-hash"
-      - "scrypt"
-    stars_fact: 204
-    first_seen: null
-    last_push: "2026-08-10"
-  - name: "dotfiles"
-    title: "dotfiles"
-    description: "dotfiles for my macOS & Linux environments ⌨️"
-    language: "Shell"
-    topics:
-      - "dotfiles"
-      - "linux"
-      - "macos"
-      - "shell"
-      - "stow"
-      - "tmux"
-      - "zsh"
-    stars_fact: 226
-    first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-11-26"
 ---
 
 # elithrar

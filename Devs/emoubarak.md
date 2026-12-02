@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [0, 0, 0, 0, 5, 3, 2, 0, 0, 0, 0, 2, 0]
+pushes_per_week: [0, 0, 0, 0, 5, 4, 1, 0, 0, 0, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,44 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "strata-flash-next-egpu"
+    title: "strata-flash-next-egpu"
+    description: "Qwen3.8-Flash-Next 180B (Strata Q2_0) on RTX 3060 Ti 8 GB over OCuLink Gen4: full config, dated benchmarks, reproduce scripts"
+    language: "Python"
+    topics:
+      - "benchmark"
+      - "egpu"
+      - "llama-cpp"
+      - "local-llm"
+      - "moe"
+      - "oculink"
+      - "qwen"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-22"
+  - name: "sunshine-gnome-virtual-display"
+    title: "sunshine-gnome-virtual-display"
+    description: "Stream GNOME Wayland to Moonlight on a virtual monitor that matches each client. Sunshine, no dummy plug, multi-monitor extend, Wi-Fi tuning."
+    language: "Python"
+    topics:
+      - "game-streaming"
+      - "gnome"
+      - "linux"
+      - "moonlight"
+      - "sunshine"
+      - "virtual-display"
+      - "wayland"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "emoubarak"
+    title: "emoubarak"
+    description: "Profile README"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-26"
   - name: "account-state-check"
     title: "account-state-check"
     description: "AI browser agent testing for staging apps: sign in as a real account state (free, paid, lapsed, team), follow a plain-English goal, verify against the database. Agent skill for Claude Code, Codex."
@@ -96,7 +134,7 @@ repos:
       - "supabase"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-11-29"
   - name: "voice-browser"
     title: "voice-browser"
     description: "Talk to your browser: Claude plans the command, Jev carries it out in your own Chromium profile. A side-panel extension with no chrome.debugger and no remote-debugging port."
@@ -122,37 +160,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-22"
-  - name: "claude-skill-router"
-    title: "claude-skill-router"
-    description: "Make Claude Code load every skill that fits a prompt: rules in your own words, a reminder, and a bench that measures it on your real sessions (57% to 84% recall)."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-20"
-  - name: "prompter"
-    title: "prompter"
-    description: "Turn a Markdown script into a full-screen teleprompter on your second monitor, with one command."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-19"
-  - name: "sunshine-gnome-virtual-display"
-    title: "sunshine-gnome-virtual-display"
-    description: "Stream GNOME Wayland to Moonlight on a virtual monitor that matches each client. Sunshine, no dummy plug, multi-monitor extend, Wi-Fi tuning."
-    language: "Python"
-    topics:
-      - "game-streaming"
-      - "gnome"
-      - "linux"
-      - "moonlight"
-      - "sunshine"
-      - "virtual-display"
-      - "wayland"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-23"
 ---
 
 # emoubarak

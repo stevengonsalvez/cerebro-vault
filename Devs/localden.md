@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "02eab667df448997"
   - "2d6ba8fc0269fd52"
-pushes_per_week: [0, 1, 2, 1, 4, 0, 0, 1, 0, 0, 1, 0, 0]
+pushes_per_week: [0, 1, 2, 2, 3, 0, 0, 1, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,6 +79,14 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "localden"
+    title: "localden"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "mcp-repo-data-tracker"
     title: "mcp-repo-data-tracker"
     description: "Tracker that gives visibility into the issues/PRs that are currently open in the MCP repo."
@@ -86,7 +94,7 @@ repos:
     topics: []
     stars_fact: 10
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "ant-repo-data-tracker"
     title: "ant-repo-data-tracker"
     description: "Tracking the issues and PRs in open-source Anthropic SDK repositories."
@@ -94,7 +102,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "agntcon-mcpcon-2026-decks"
     title: "agntcon-mcpcon-2026-decks"
     description: null
@@ -103,30 +111,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-10"
-  - name: "mcp-booth"
-    title: "mcp-booth"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-22"
-  - name: "claude-mcpapp-onestate"
-    title: "claude-mcpapp-onestate"
-    description: "Sample demo-ing how Claude can maintain one single widget."
-    language: "HTML"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-04-14"
-  - name: "min-ts-mcp-auth"
-    title: "min-ts-mcp-auth"
-    description: "Minimal implementation of MCP server auth with TypeScript."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 10
-    first_seen: null
-    last_push: "2025-08-18"
 ---
 
 # localden

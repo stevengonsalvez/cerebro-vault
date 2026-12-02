@@ -11,7 +11,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-11-28T07:04:07.003610+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1be978947e68d1f2"
   - "ef17663e884139a8"
@@ -85,9 +85,17 @@ repos:
     description: "Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)"
     language: "Python"
     topics: []
-    stars_fact: 81410
+    stars_fact: 81540
     first_seen: "2026-08-29T06:00:06.819639+00:00"
     last_push: "2026-11-15"
+  - name: "aero"
+    title: "aero"
+    description: "Open source CLI version of code interpreter on self-hosted, sandboxed infra using Modal"
+    language: "Python"
+    topics: []
+    stars_fact: 12
+    first_seen: null
+    last_push: "2023-07-20"
   - name: "secret-llama"
     title: "secret-llama"
     description: "Fully private LLM chatbot that runs entirely with a browser with no server needed. Supports Mistral and LLama 3."
@@ -96,6 +104,14 @@ repos:
     stars_fact: 2674
     first_seen: null
     last_push: "2024-06-05"
+  - name: "autocommit"
+    title: "autocommit"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 154
+    first_seen: null
+    last_push: "2023-01-17"
   - name: "1-800-CODER"
     title: "1-800-CODER"
     description: null
@@ -104,14 +120,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-05-14"
-  - name: "aero"
-    title: "aero"
-    description: "Open source CLI version of code interpreter on self-hosted, sandboxed infra using Modal"
-    language: "Python"
-    topics: []
-    stars_fact: 11
-    first_seen: null
-    last_push: "2023-07-20"
   - name: "lilo"
     title: "lilo"
     description: null
@@ -120,14 +128,6 @@ repos:
     stars_fact: 44
     first_seen: null
     last_push: "2026-07-17"
-  - name: "autocommit"
-    title: "autocommit"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 155
-    first_seen: null
-    last_push: "2023-01-17"
 ---
 
 # abi

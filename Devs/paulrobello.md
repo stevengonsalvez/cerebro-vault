@@ -8,11 +8,11 @@ provenance_repos:
   - "abhigyanpatwari/GitNexus"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [0, 2, 21, 55, 27, 3, 3, 6, 0, 0, 0, 1, 0]
+pushes_per_week: [0, 2, 24, 55, 24, 3, 4, 5, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,84 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "roku-fishtank"
-    title: "roku-fishtank"
-    description: null
-    language: "Brightscript"
-    topics: []
-    stars_fact: 9
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "mux-xr"
-    title: "mux-xr"
-    description: "WebXR workspace for par-mux: monitor and control terminal panes from a browser or Meta Quest 3"
-    language: "TypeScript"
-    topics:
-      - "meta-quest-3"
-      - "mixed-reality"
-      - "par-mux"
-      - "terminal"
-      - "terminal-emulator"
-      - "threejs"
-      - "typescript"
-      - "virtual-reality"
-      - "vite"
-      - "webxr"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "voxel-world"
-    title: "voxel-world"
-    description: "GPU-accelerated voxel sandbox using Vulkan compute shaders for real-time ray marching"
-    language: "Rust"
-    topics:
-      - "compute-shaders"
-      - "creative-mode"
-      - "game-engine"
-      - "multiplayer"
-      - "procedural-generation"
-      - "ray-marching"
-      - "rust"
-      - "voxel"
-      - "vulkan"
-    stars_fact: 13
-    first_seen: null
-    last_push: "2026-07-11"
-  - name: "claude-office"
-    title: "claude-office"
-    description: "Real-time pixel art office simulation that visualizes Claude Code operations"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 631
-    first_seen: null
-    last_push: "2026-11-11"
-  - name: "parsidion"
-    title: "parsidion"
-    description: "Claude Code customization toolkit — skills, agents, and hook scripts"
-    language: "Python"
-    topics: []
-    stars_fact: 11
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "small-world"
-    title: "small-world"
-    description: "A Three.js terrarium that grows a tiny floating-island world — biome, terrain, flora, creatures, birds, and weather — from a 16-bit seed."
-    language: "JavaScript"
-    topics:
-      - "biome"
-      - "floating-island"
-      - "generative-art"
-      - "procedural-generation"
-      - "seed"
-      - "terrain"
-      - "terrarium"
-      - "threejs"
-      - "voxel"
-      - "webgl"
-    stars_fact: 15
-    first_seen: null
-    last_push: "2026-10-26"
+repos: []
 ---
 
 # paulrobello

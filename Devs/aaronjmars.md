@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [13, 17, 47, 51, 45, 23, 9, 9, 0, 1, 0, 1, 0]
+pushes_per_week: [13, 17, 56, 46, 41, 24, 9, 8, 0, 1, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,48 @@ reasons:
   - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "evm-decompile"
+    title: "evm-decompile"
+    description: "Agent skill: rebuild byte-identical Solidity for unverified contracts on any EVM chain and verify them on Sourcify"
+    language: "Python"
+    topics:
+      - "agent-skills"
+      - "ai-agents"
+      - "blockchain"
+      - "bytecode"
+      - "claude-code"
+      - "codex"
+      - "contract-verification"
+      - "decompiler"
+      - "ethereum"
+      - "evm"
+      - "foundry"
+      - "reverse-engineering"
+      - "security"
+      - "smart-contract-security"
+      - "smart-contracts"
+      - "solidity"
+      - "sourcify"
+      - "web3"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "soul-aaronjmars"
+    title: "soul-aaronjmars"
+    description: "AI soul file of Aaron Elijah Mars: identity, voice, examples and source data that let an LLM speak and think as him"
+    language: "JavaScript"
+    topics:
+      - "agent-skills"
+      - "ai"
+      - "claude-code"
+      - "digital-twin"
+      - "llm"
+      - "persona"
+      - "prompt-engineering"
+      - "soul"
+    stars_fact: 14
+    first_seen: null
+    last_push: "2026-11-28"
   - name: "web3-research-mcp"
     title: "web3-research-mcp"
     description: "Local MCP server for deep crypto token research across CoinGecko, DeFiLlama and web search. Free, no API key."
@@ -94,7 +136,7 @@ repos:
       - "web3"
     stars_fact: 172
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-11-28"
   - name: "proven-tokens"
     title: "proven-tokens"
     description: "Math proofs, checked by a computer, that 15 top Ethereum tokens (WBTC, LINK, DAI, UNI, SHIB, PEPE...) do what they promise. Proved in Lean 4 on the exact deployed bytecode, for every input and caller."
@@ -128,7 +170,7 @@ repos:
       - "solana"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-11-28"
   - name: "openroutercli"
     title: "openroutercli"
     description: "Unofficial CLI for every OpenRouter API endpoint, with OAuth login and --json output for humans and LLM agents."
@@ -144,38 +186,7 @@ repos:
       - "openrouter-integration"
     stars_fact: 15
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "headless-harness-bench"
-    title: "headless-harness-bench"
-    description: "Benchmark of 9 coding-agent harnesses as headless agent loops driven by a control plane: static source audit /81, live contract tests /21, golden task with cost and time"
-    language: "Python"
-    topics:
-      - "ai-agents"
-      - "bench"
-      - "benchmark"
-      - "coding-agents"
-      - "crush"
-      - "flue"
-      - "harness"
-      - "llm"
-      - "nanocodex"
-      - "omp"
-      - "opencode"
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-11-21"
-  - name: "tg-skill"
-    title: "tg-skill"
-    description: "Read-only Telegram skill for Claude Code: read your own DMs, groups and channels"
-    language: "TypeScript"
-    topics:
-      - "agent-skill"
-      - "claude-code"
-      - "telegram"
-      - "typescript"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-18"
+    last_push: "2026-11-28"
 ---
 
 # aaronjmars

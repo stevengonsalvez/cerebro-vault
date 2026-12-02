@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
 pushes_per_week: [0, 5, 0, 0, 0, 5, 0, 0, 0, 0, 1, 1, 0]
@@ -85,46 +85,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-21"
-  - name: "token-radar"
-    title: "token-radar"
-    description: "Token Radar ranks pre-token DeFi protocols by implied value from a sealed DefiLlama snapshot: the full 40-protocol watchlist plus 160 early rows, each with a stated value model and a farm plan. Built by an AI agent for make.fun's \"Build the best token launch radar\" bounty, $1,325 in USDC."
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-17"
-  - name: "Portfolio"
-    title: "Portfolio"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-16"
-  - name: "flight-path-app"
-    title: "flight-path-app"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-09"
-  - name: "tiny-kanban"
-    title: "tiny-kanban"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-22"
-  - name: "timezone-buddy"
-    title: "timezone-buddy"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-22"
 ---
 
 # GamerDubz

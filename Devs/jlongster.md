@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [0, 1, 4, 2, 3, 2, 3, 6, 0, 0, 0, 0, 1]
+pushes_per_week: [0, 1, 4, 2, 3, 2, 6, 3, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 1
@@ -77,6 +77,46 @@ reasons:
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "openeval"
+    title: "openeval"
+    description: "an opencode-native eval framework"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-08-20"
+  - name: "gambit-iphone-example"
+    title: "gambit-iphone-example"
+    description: "An example iphone app which uses Gambit Scheme."
+    language: "Scheme"
+    topics: []
+    stars_fact: 102
+    first_seen: null
+    last_push: "2010-03-10"
+  - name: "freezedry"
+    title: "freezedry"
+    description: "Run JS initialization at build time in V8, capture the heap via the inspector, and emit plain JS that rebuilds it — with guarded environment assumptions, volatile-read bailouts, a heap-isomorphism verifier, and a trace-based React SSR specializer"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-11-05"
+  - name: "opencode-session-note"
+    title: "opencode-session-note"
+    description: "Live per-session Markdown note in the OpenCode Desktop side panel, powered by Grim's editor."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-24"
+  - name: "tigma"
+    title: "tigma"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 562
+    first_seen: null
+    last_push: "2025-12-25"
   - name: "transducers.js"
     title: "transducers.js"
     description: "A small library for generalized transformation of data (inspired by Clojure's transducers)"
@@ -85,46 +125,6 @@ repos:
     stars_fact: 1721
     first_seen: null
     last_push: "2017-06-12"
-  - name: "absurd-sql"
-    title: "absurd-sql"
-    description: "sqlite3 in ur indexeddb (hopefully a better backend soon)"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 4316
-    first_seen: null
-    last_push: "2023-08-06"
-  - name: "tigma"
-    title: "tigma"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 563
-    first_seen: null
-    last_push: "2025-12-25"
-  - name: "unwinder"
-    title: "unwinder"
-    description: "An implementation of continuations in JavaScript"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 304
-    first_seen: null
-    last_push: "2018-08-14"
-  - name: "css-animations.js"
-    title: "css-animations.js"
-    description: "A library to work with CSS3 keyframe animations from javascript"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 488
-    first_seen: null
-    last_push: "2013-03-11"
-  - name: "monet"
-    title: "monet"
-    description: "agentic tui finances"
-    language: "Rust"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-09-16"
 ---
 
 # jlongster

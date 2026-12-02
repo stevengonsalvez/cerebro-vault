@@ -8,11 +8,11 @@ provenance_repos:
   - "ag-ui-protocol/ag-ui"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [1, 26, 0, 19, 17, 0, 1, 10, 0, 1, 6, 2, 0]
+pushes_per_week: [3, 24, 1, 24, 11, 0, 1, 10, 0, 1, 6, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,55 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "mpcboy"
-    title: "mpcboy"
-    description: "Gameboy VST for Akai MPCs"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-18"
-  - name: "pi-control"
-    title: "pi-control"
-    description: "An app for managing raspi4s in a specific configuration"
-    language: "C++"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "deskhand"
-    title: "deskhand"
-    description: "Like magic hand but for your mac desktop and the caster is some agent somewhere."
-    language: "Swift"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-18"
-  - name: "lotel"
-    title: "lotel"
-    description: null
-    language: "Go"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-15"
-  - name: "lotel-rs"
-    title: "lotel-rs"
-    description: "A local OpenTelemetry CLI with an importable recreation of the otel collector"
-    language: "Rust"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-05-25"
-  - name: "beans"
-    title: "beans"
-    description: "A CLI with a Beads like interface and git backed persistence"
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-15"
+repos: []
 ---
 
 # mattsp1290

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "9612918e3494c974"
-pushes_per_week: [1, 0, 1, 4, 5, 5, 0, 1, 0, 1, 0, 0, 0]
+pushes_per_week: [1, 0, 1, 6, 3, 5, 1, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "rustup-update-cleanup-race"
+    title: "rustup-update-cleanup-race"
+    description: "Reproduction: rustup update wipes downloads/ and tmp/ under other rustup processes"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "blurs"
     title: "blurs"
     description: "A tiny Bluetooth applet for Wayland."
@@ -92,7 +100,7 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-01"
   - name: "payme"
     title: "payme"
     description: "Personal finance tracking application."
@@ -100,7 +108,7 @@ repos:
     topics: []
     stars_fact: 388
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-11-26"
   - name: "dotfiles"
     title: "dotfiles"
     description: null
@@ -108,7 +116,7 @@ repos:
     topics: []
     stars_fact: 4
     first_seen: null
-    last_push: "2026-11-13"
+    last_push: "2026-11-29"
   - name: "wallpapers"
     title: "wallpapers"
     description: null
@@ -117,14 +125,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-13"
-  - name: "rlox"
-    title: "rlox"
-    description: "Rust implementation of Lox from \"Crafting Interpreters\" by Robert Nystrom."
-    language: "Rust"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-06-06"
 ---
 
 # cachebag

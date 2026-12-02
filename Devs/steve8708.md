@@ -8,11 +8,11 @@ provenance_repos:
   - "BuilderIO/agent-native"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "745308b2b7085095"
-pushes_per_week: [3, 291, 974, 607, 102, 128, 49, 47, 0, 1, 4, 4, 2]
+pushes_per_week: [9, 371, 995, 514, 88, 140, 48, 36, 0, 1, 4, 5, 1]
 windows:
   "7d":
     pushes: 2
@@ -78,55 +78,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 52 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "jev-browser-benchmark"
-    title: "jev-browser-benchmark"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-09-21"
-  - name: "steve8708"
-    title: "steve8708"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-04-06"
-  - name: "vite-react-shopify-polaris"
-    title: "vite-react-shopify-polaris"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2025-05-22"
-  - name: "mui-vite"
-    title: "mui-vite"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 9
-    first_seen: null
-    last_push: "2026-01-29"
-  - name: "finance-tracker"
-    title: "finance-tracker"
-    description: "Created with Builder.io"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2025-08-19"
-  - name: "carbon-vite"
-    title: "carbon-vite"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2025-05-20"
+repos: []
 ---
 
 # steve8708

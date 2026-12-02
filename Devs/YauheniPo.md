@@ -8,11 +8,11 @@ provenance_repos:
   - "anthropics/claude-code-action"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [1, 0, 14, 20, 7, 5, 3, 3, 0, 0, 1, 1, 0]
+pushes_per_week: [1, 2, 14, 18, 7, 6, 2, 3, 0, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,61 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "popot-bot-2.0"
-    title: "popot-bot-2.0"
-    description: "Self-hosted Telegram AI operator for Debian/Ubuntu VPS with Hermes Agent, Ansible provisioning, monitoring, backups, and a privacy-first Telegram user info bot."
-    language: "Python"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "popot-agents"
-    title: "popot-agents"
-    description: "Docker-based multi-agent orchestration demo"
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "YauheniPo"
-    title: "YauheniPo"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-03"
-  - name: "AzureDevOps_Conference_Demo_Project"
-    title: "AzureDevOps_Conference_Demo_Project"
-    description: null
-    language: "Java"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-08"
-  - name: "YauheniPo.github.io"
-    title: "YauheniPo.github.io"
-    description: null
-    language: "CSS"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-08-30"
-  - name: "players_api_automation"
-    title: "players_api_automation"
-    description: "REST API test automation framework built with Kotlin + RestAssured + TestNG + Allure."
-    language: "Kotlin"
-    topics:
-      - "api-testing"
-      - "github-actions"
-      - "kotlin"
-      - "rest-api"
-      - "sdet"
-      - "test-automation"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-08-30"
+repos: []
 ---
 
 # YauheniPo

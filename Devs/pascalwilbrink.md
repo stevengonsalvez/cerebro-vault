@@ -8,8 +8,8 @@ provenance_repos:
   - "ag-ui-protocol/ag-ui"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "10a12acb9645adcc"
 pushes_per_week: [0, 4, 1, 0, 2, 3, 0, 6, 0, 0, 0, 0, 0]
@@ -76,55 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "anvil"
-    title: "anvil"
-    description: "Anvil, Reusable nestjs modules"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-06"
-  - name: "seshat"
-    title: "seshat"
-    description: "Seshat, the Document MCP server"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-06"
-  - name: "ag-ui-java-examples"
-    title: "ag-ui-java-examples"
-    description: "AG-UI Java Examples"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-17"
-  - name: "spring-ai-ag-ui"
-    title: "spring-ai-ag-ui"
-    description: "Spring AI AG-UI implementation"
-    language: "Java"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-03-13"
-  - name: "ag-ui-workshop"
-    title: "ag-ui-workshop"
-    description: "AG-UI Workshop"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-05-21"
-  - name: "spring-ai-tools-utils"
-    title: "spring-ai-tools-utils"
-    description: "Spring AI Tools Utils"
-    language: "Java"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-03-19"
+repos: []
 ---
 
 # pascalwilbrink

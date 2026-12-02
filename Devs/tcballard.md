@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "c954be1eb1223fa4"
   - "eb166180687b6629"
-pushes_per_week: [3, 18, 31, 28, 18, 15, 4, 3, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 18, 35, 26, 16, 16, 4, 2, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,6 +79,46 @@ reasons:
   - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "omarchy-plugin-familiar-desktop"
+    title: "omarchy-plugin-familiar-desktop"
+    description: "Retiring Familiar Desktop for Omarchy. Feature development has ended; source and releases remain available. Read the EOL and migration guide before changing an existing installation. Core replacement availability depends on your Omarchy version/channel."
+    language: "QML"
+    topics: []
+    stars_fact: 87
+    first_seen: null
+    last_push: "2026-11-06"
+  - name: "build-omarchy-plugins"
+    title: "build-omarchy-plugins"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 131
+    first_seen: null
+    last_push: "2026-11-23"
+  - name: "omarchy-theme-bluechip"
+    title: "omarchy-theme-bluechip"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 10
+    first_seen: null
+    last_push: "2026-10-29"
+  - name: "omarchy-retro-arcade"
+    title: "omarchy-retro-arcade"
+    description: null
+    language: "C++"
+    topics: []
+    stars_fact: 35
+    first_seen: null
+    last_push: "2026-11-17"
+  - name: "grokbot-physical"
+    title: "grokbot-physical"
+    description: "Hands-free countertop voice orb for Grok Bot — local wake word, sub-400ms xAI Realtime voice, agent webhook dispatch, and a 3D-printable 110mm Raspberry Pi Zero 2 W / ReSpeaker enclosure"
+    language: "Rust"
+    topics: []
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-10-27"
   - name: "omarchy-plugin-orb"
     title: "omarchy-plugin-orb"
     description: null
@@ -87,46 +127,6 @@ repos:
     stars_fact: 11
     first_seen: null
     last_push: "2026-11-23"
-  - name: "build-omarchy-plugins"
-    title: "build-omarchy-plugins"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 128
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "OmaSheets"
-    title: "OmaSheets"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 17
-    first_seen: null
-    last_push: "2026-10-11"
-  - name: "omarchy-theme-liftoff"
-    title: "omarchy-theme-liftoff"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 98
-    first_seen: null
-    last_push: "2026-11-14"
-  - name: "omarchy-plugin-familiar-desktop"
-    title: "omarchy-plugin-familiar-desktop"
-    description: "Retiring Familiar Desktop for Omarchy. Feature development has ended; source and releases remain available. Read the EOL and migration guide before changing an existing installation. Core replacement availability depends on your Omarchy version/channel."
-    language: "QML"
-    topics: []
-    stars_fact: 85
-    first_seen: null
-    last_push: "2026-11-06"
-  - name: "iOMARCHY"
-    title: "iOMARCHY"
-    description: "Porting Omarchy to A-chip iOS devices"
-    language: "Shell"
-    topics: []
-    stars_fact: 11
-    first_seen: null
-    last_push: "2026-10-20"
 ---
 
 # tcballard

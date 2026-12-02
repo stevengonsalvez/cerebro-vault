@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
 pushes_per_week: [0, 1, 6, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,41 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "now-we-re-talking-app"
+    title: "now-we-re-talking-app"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "layover-pocket-fitness"
+    title: "layover-pocket-fitness"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "vscode-paste-as-markdown"
+    title: "vscode-paste-as-markdown"
+    description: "Copy from anywhere. Paste clean Markdown. Zero config."
+    language: "TypeScript"
+    topics:
+      - "markdown"
+      - "spec-driven-development"
+      - "vscode-extension"
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-04-17"
+  - name: "et-hackathon"
+    title: "et-hackathon"
+    description: "Vibe Oracle — iOS hackathon demo pairing real on-device ExecuTorch LLM inference with a GitHub Copilot SDK agent (Qualcomm × Meta ExecuTorch Hackathon)"
+    language: "Swift"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-06-27"
   - name: "planwerk"
     title: "planwerk"
     description: "A local inbox and kanban board for agentic software development"
@@ -84,7 +119,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-30"
   - name: "mx-keypad-ahp-bridge"
     title: "mx-keypad-ahp-bridge"
     description: "Direct-HID Logitech MX Creative Keypad console for Agent Host Protocol sessions"
@@ -99,41 +134,6 @@ repos:
     stars_fact: 3
     first_seen: null
     last_push: "2026-09-28"
-  - name: "agent-parts-bin"
-    title: "agent-parts-bin"
-    description: "Rough agent-plugin experiments. No evals, no promises. Inspect before use."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-16"
-  - name: "agent-reproach"
-    title: "agent-reproach"
-    description: "A local feedback button for coding agents, with a compact review canvas."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-06"
-  - name: "agent-toolbelt"
-    title: "agent-toolbelt"
-    description: "Personal agent plugins that earn their place in the toolbelt."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-06"
-  - name: "proto-vibes-playground"
-    title: "proto-vibes-playground"
-    description: null
-    language: "TypeScript"
-    topics:
-      - "prototype"
-      - "ux"
-      - "vscode"
-    stars_fact: 9
-    first_seen: null
-    last_push: "2026-10-27"
 ---
 
 # digitarald

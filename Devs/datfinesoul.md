@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "dae9f02535f7c22f"
 pushes_per_week: [0, 0, 0, 0, 1, 3, 0, 1, 0, 0, 0, 3, 0]
@@ -77,18 +77,6 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "pi-watch"
-    title: "pi-watch"
-    description: "Pi input and completion alerts across Kitty panes."
-    language: "JavaScript"
-    topics:
-      - "pi-coding-agent"
-      - "pi-extension"
-      - "pi-package"
-      - "watch"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-23"
   - name: "pi-questions"
     title: "pi-questions"
     description: "A Pi extension that asks focused questions with text, single-select, and multi-select answers."
@@ -100,7 +88,19 @@ repos:
       - "questions"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-02"
+  - name: "pi-watch"
+    title: "pi-watch"
+    description: "Pi input and completion alerts across Kitty panes."
+    language: "JavaScript"
+    topics:
+      - "pi-coding-agent"
+      - "pi-extension"
+      - "pi-package"
+      - "watch"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
   - name: "pi-focus-mode"
     title: "pi-focus-mode"
     description: "A Pi extension for a compact activity view with tool timers and skills."
@@ -112,7 +112,7 @@ repos:
       - "pi-package"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-02"
   - name: "pi-code-block-copy"
     title: "pi-code-block-copy"
     description: "A Pi extension that copies individual fenced code blocks from recent assistant messages to the clipboard."
@@ -124,7 +124,7 @@ repos:
       - "pi-package"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-02"
   - name: "pi-prompt-filter"
     title: "pi-prompt-filter"
     description: "Pi extension to prevent prompt execution for typos or anything on a customizable list."
@@ -136,7 +136,7 @@ repos:
       - "prompt-filter"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-02"
   - name: "pi-aws-assume"
     title: "pi-aws-assume"
     description: "Pi extension for selecting project-allowed AWS profiles through Granted, with per-session approval and a dedicated credentialed shell tool."
@@ -148,7 +148,7 @@ repos:
       - "pi-package"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-02"
 ---
 
 # datfinesoul

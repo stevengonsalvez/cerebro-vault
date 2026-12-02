@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [0, 7, 2, 1, 2, 19, 6, 7, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 8, 1, 1, 2, 19, 9, 4, 0, 0, 0, 0, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 44
+    pushes: 45
     distinct_repos: 7
-    active_days: 19
+    active_days: 20
     repos_not_owned: 6
     not_owned_basenames: 5
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 2.3158
-  repo_per_active_day: 0.3684
+  push_per_day: 2.2500
+  repo_per_active_day: 0.3500
   not_owned_ratio: 0.8571
   basename_concentration: 0.2857
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 44
+    pushes: 45
     distinct_repos: 7
-    pushes_per_repo: 6.2857
-    active_days: 19
+    pushes_per_repo: 6.4286
+    active_days: 20
     repos_not_owned: 6
     not_owned_basenames: 5
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ngrep"
@@ -84,7 +84,7 @@ repos:
     topics:
       - "grepping"
       - "sniffer"
-    stars_fact: 1027
+    stars_fact: 1028
     first_seen: null
     last_push: "2026-02-08"
   - name: "sentinel"
@@ -131,6 +131,6 @@ repos:
 
 # jpr5
 
-44 pushes across 7 repositories on 19 active days in the last 90 days of public GitHub push activity.
+45 pushes across 7 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jpr5

@@ -8,11 +8,11 @@ provenance_repos:
   - "anomalyco/opencode"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [0, 0, 2, 5, 1, 1, 1, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 1, 5, 1, 1, 2, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,55 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "gitterm"
-    title: "gitterm"
-    description: "control plane to provide agents remote sandboxes for operations and moving sessions"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 37
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "opeoginni-portfolio"
-    title: "opeoginni-portfolio"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "hex-meetings"
-    title: "hex-meetings"
-    description: "Unofficial macOS companion for Hex Meetings. Turn call transcripts into summaries, action items, and follow-ups."
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "opencode-copilot-auto"
-    title: "opencode-copilot-auto"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-10-07"
-  - name: "oc-plugins"
-    title: "oc-plugins"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-11-10"
-  - name: "oc-triage"
-    title: "oc-triage"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-04"
+repos: []
 ---
 
 # OpeOginni

@@ -9,8 +9,8 @@ provenance_repos:
   - "Shubhamsaboo/awesome-llm-apps"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "fae31da6c227cfde"
 pushes_per_week: [0, 3, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,59 +77,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "awesome-llm-apps"
-    title: "awesome-llm-apps"
-    description: "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source."
-    language: "Python"
-    topics:
-      - "agents"
-      - "llms"
-      - "python"
-      - "rag"
-    stars_fact: 145882
-    first_seen: "2026-07-13T06:00:03.578926+00:00"
-    last_push: "2026-11-18"
-  - name: "google-memorybank-plugin"
-    title: "google-memorybank-plugin"
-    description: "Vertex AI Memory Bank Plugin for OpenClaw"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 167
-    first_seen: null
-    last_push: "2026-10-05"
-  - name: "repotovideo"
-    title: "repotovideo"
-    description: "Turn any GitHub repository into a promo video in just one-click"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 60
-    first_seen: null
-    last_push: "2026-02-20"
-  - name: "gemini-artboard"
-    title: "gemini-artboard"
-    description: "Self-contained creative coding playground for Gemini 3.1 Pro"
-    language: "HTML"
-    topics: []
-    stars_fact: 75
-    first_seen: null
-    last_push: "2026-02-20"
-  - name: "ai-teleprompter"
-    title: "ai-teleprompter"
-    description: "Voice-following teleprompter — browser + Gemini Live hybrid speech tracking, glass UI"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 13
-    first_seen: null
-    last_push: "2026-07-25"
-  - name: "Shubhamsaboo"
-    title: "Shubhamsaboo"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 112
-    first_seen: null
-    last_push: "2026-09-09"
+repos: []
 ---
 
 # Shubhamsaboo

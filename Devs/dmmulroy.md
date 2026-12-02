@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "e6357f1e7e944cc8"
 pushes_per_week: [1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 2, 1, 0]
@@ -86,33 +86,41 @@ repos:
       - "linting"
       - "oxlint"
       - "typescript"
-    stars_fact: 6358
+    stars_fact: 6578
     first_seen: null
     last_push: "2026-11-20"
-  - name: "rex-sdk"
-    title: "rex-sdk"
-    description: "Effect-native TypeScript SDK for the Rex server API"
+  - name: "shaledb"
+    title: "shaledb"
+    description: "SlateDB-style LSM key-value store on Cloudflare R2 and Durable Objects, built with Effect and Alchemy"
     language: "TypeScript"
     topics: []
-    stars_fact: 51
+    stars_fact: 47
     first_seen: null
-    last_push: "2026-11-24"
-  - name: ".dotfiles"
-    title: ".dotfiles"
-    description: null
+    last_push: "2026-11-27"
+  - name: "pi-claude-cli"
+    title: "pi-claude-cli"
+    description: "pi provider that runs Claude models through the official Claude Code CLI on your Claude subscription"
     language: "TypeScript"
     topics: []
-    stars_fact: 994
+    stars_fact: 89
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "distilled-lua"
-    title: "distilled-lua"
-    description: "Lua API clients for 115 providers, generated from Distilled's Smithy models. Pure Lua with no dependencies. Runs on Lua 5.1 to 5.5, LuaJIT and gopher-lua in Rex."
-    language: "Lua"
+    last_push: "2026-11-30"
+  - name: "cf-ctx-access-concurrency-repro"
+    title: "cf-ctx-access-concurrency-repro"
+    description: "Repro: Cloudflare Workers ctx.access is undefined for Access-admitted requests when the script is slow to start"
+    language: "JavaScript"
     topics: []
-    stars_fact: 65
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-11-19"
+    last_push: "2026-11-30"
+  - name: "herdr-ts-sdk"
+    title: "herdr-ts-sdk"
+    description: "Effect-native TypeScript SDK for Herdr's local protocol-21 socket API"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 59
+    first_seen: null
+    last_push: "2026-10-28"
   - name: "better-result"
     title: "better-result"
     description: "Lightweight Result type for TypeScript with generator-based composition."
@@ -123,17 +131,9 @@ repos:
       - "rust"
       - "try-catch"
       - "typescript"
-    stars_fact: 2021
+    stars_fact: 2028
     first_seen: null
     last_push: "2026-08-23"
-  - name: "cloudflare-skill"
-    title: "cloudflare-skill"
-    description: null
-    language: "Shell"
-    topics: []
-    stars_fact: 727
-    first_seen: null
-    last_push: "2026-01-29"
 ---
 
 # dmmulroy

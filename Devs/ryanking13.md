@@ -8,11 +8,11 @@ provenance_repos:
   - "astral-sh/uv"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [2, 2, 4, 2, 0, 0, 1, 0, 0, 0, 0, 3, 0]
+pushes_per_week: [3, 1, 4, 2, 0, 0, 1, 0, 0, 0, 0, 3, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,63 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "micropip-uv-resolver"
-    title: "micropip-uv-resolver"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "uv-emscripten"
-    title: "uv-emscripten"
-    description: "Experimental uv resolver running on web browser"
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-20"
-  - name: "android-SSL-unpinning"
-    title: "android-SSL-unpinning"
-    description: "Bypass android application SSL-pinning"
-    language: "Python"
-    topics:
-      - "android"
-      - "apk"
-      - "https"
-      - "reverse-engineering"
-      - "ssl"
-    stars_fact: 210
-    first_seen: null
-    last_push: "2023-02-27"
-  - name: "awesome-korean-newsletters"
-    title: "awesome-korean-newsletters"
-    description: "한국어 뉴스레터 모음 / A curated list of awesome korean newsletters"
-    language: null
-    topics:
-      - "awesome"
-      - "korean"
-      - "newsletter"
-    stars_fact: 53
-    first_seen: null
-    last_push: "2026-11-09"
-  - name: "ctf-cheatsheet"
-    title: "ctf-cheatsheet"
-    description: "CTF, wargame cheatsheet"
-    language: "Python"
-    topics: []
-    stars_fact: 33
-    first_seen: null
-    last_push: "2018-11-29"
-  - name: "workerd-profile-python-workers"
-    title: "workerd-profile-python-workers"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-07"
+repos: []
 ---
 
 # ryanking13

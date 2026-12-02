@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [8, 4, 21, 8, 22, 9, 13, 10, 0, 7, 3, 14, 2]
+pushes_per_week: [8, 4, 22, 8, 21, 13, 11, 8, 0, 7, 3, 15, 2]
 windows:
   "7d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 2
-    active_days: 2
+    active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 26
+    pushes: 27
     distinct_repos: 5
-    active_days: 8
+    active_days: 9
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 121
+    pushes: 122
     distinct_repos: 15
-    active_days: 38
+    active_days: 39
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.1842
-  repo_per_active_day: 0.3947
+  push_per_day: 3.1282
+  repo_per_active_day: 0.3846
   not_owned_ratio: 0.3333
   basename_concentration: 0.1333
   shapes: []
@@ -49,42 +49,34 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 2
-    pushes_per_repo: 1.0000
-    active_days: 2
+    pushes_per_repo: 1.5000
+    active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 26
+    pushes: 27
     distinct_repos: 5
-    pushes_per_repo: 5.2000
-    active_days: 8
+    pushes_per_repo: 5.4000
+    active_days: 9
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 121
+    pushes: 122
     distinct_repos: 15
-    pushes_per_repo: 8.0667
-    active_days: 38
+    pushes_per_repo: 8.1333
+    active_days: 39
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 38 active days in 90d — pass"
+  - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "playsrc"
-    title: "playsrc"
-    description: "Play Team Fortress 2 in the browser"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 32
-    first_seen: null
-    last_push: "2026-09-01"
   - name: "openeval"
     title: "openeval"
     description: "Typed prompt-and-judge SDK, CLI, and evidence viewer for agent evaluations"
@@ -93,6 +85,38 @@ repos:
     stars_fact: 79
     first_seen: null
     last_push: "2026-10-05"
+  - name: "BlazorClickerGame"
+    title: "BlazorClickerGame"
+    description: "Game demo for NDC Sydney 2024"
+    language: "C#"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2024-11-24"
+  - name: "IMDb"
+    title: "IMDb"
+    description: "My own IMDb dataset importer - loads into a Marten DB document store."
+    language: "C#"
+    topics: []
+    stars_fact: 33
+    first_seen: null
+    last_push: "2021-10-19"
+  - name: "playsrc"
+    title: "playsrc"
+    description: "Play Team Fortress 2 in the browser"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 33
+    first_seen: null
+    last_push: "2026-09-01"
+  - name: "dotnet-opencode"
+    title: "dotnet-opencode"
+    description: "A 1:1 OpenCode V2 port in C# and .NET 11, currently in development."
+    language: "C#"
+    topics: []
+    stars_fact: 81
+    first_seen: null
+    last_push: "2026-09-05"
   - name: "opencode-ralph"
     title: "opencode-ralph"
     description: "Ralph Driven Development using OpenCode SDK and OpenTUI"
@@ -101,34 +125,10 @@ repos:
     stars_fact: 130
     first_seen: null
     last_push: "2026-01-06"
-  - name: "mesh"
-    title: "mesh"
-    description: "Tiny native binary that joins your devices into an opencode mesh"
-    language: "Rust"
-    topics: []
-    stars_fact: 33
-    first_seen: null
-    last_push: "2026-11-05"
-  - name: "dotnet-opencode"
-    title: "dotnet-opencode"
-    description: "A 1:1 OpenCode V2 port in C# and .NET 11, currently in development."
-    language: "C#"
-    topics: []
-    stars_fact: 80
-    first_seen: null
-    last_push: "2026-09-05"
-  - name: "gpui"
-    title: "gpui"
-    description: "gpui 0.2.2 with a Wayland keymap crash fix, used by anomalyco/hex until upstream fixes it"
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-19"
 ---
 
 # Hona
 
-121 pushes across 15 repositories on 38 active days in the last 90 days of public GitHub push activity.
+122 pushes across 15 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Hona

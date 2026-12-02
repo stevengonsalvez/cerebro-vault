@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "26de699d3e5c651e"
   - "4d1450729e6ff44d"
-pushes_per_week: [6, 7, 17, 12, 25, 11, 11, 14, 0, 0, 1, 3, 0]
+pushes_per_week: [6, 13, 13, 11, 24, 21, 1, 14, 0, 0, 1, 3, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,7 +82,7 @@ reasons:
 repos:
   - name: "archify"
     title: "archify"
-    description: "Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude Code, Codex, and more."
+    description: "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more."
     language: "JavaScript"
     topics:
       - "agent-skills"
@@ -90,6 +90,7 @@ repos:
       - "architecture-diagram"
       - "claude-code"
       - "claude-skills"
+      - "code-analysis"
       - "codex"
       - "coding-agents"
       - "deepseek-harness"
@@ -101,13 +102,20 @@ repos:
       - "llm"
       - "mermaid"
       - "opencode"
-      - "sequence-diagram"
       - "software-architecture"
       - "system-design"
       - "visualization"
-    stars_fact: 99416
+    stars_fact: 102255
     first_seen: "2026-08-15T06:00:05.480092+00:00"
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
+  - name: "tokenmeter"
+    title: "tokenmeter"
+    description: "htop for AI Agents — monitor token usage, costs & tool calls across Claude Code and Codex in real time"
+    language: "Go"
+    topics: []
+    stars_fact: 47
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "agent-worker"
     title: "agent-worker"
     description: "An Agent Skill to orchestrate local Codex, Claude Code, Qoder, Kimi, and Devin CLIs as background coding workers and cross-model reviewers with live progress and zero context bloat."
@@ -120,9 +128,38 @@ repos:
       - "devin"
       - "kimi"
       - "qoder"
-    stars_fact: 1
+    stars_fact: 9
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
+  - name: "simplify-codebase"
+    title: "simplify-codebase"
+    description: "Prove and remove accidental codebase complexity without breaking behavior."
+    language: "HTML"
+    topics:
+      - "agent-skills"
+      - "ai-agents"
+      - "code-quality"
+      - "codebase"
+      - "codex"
+      - "developer-tools"
+      - "refactoring"
+    stars_fact: 530
+    first_seen: null
+    last_push: "2026-09-04"
+  - name: "skillroster"
+    title: "skillroster"
+    description: "Turn scattered, duplicated AI-agent Skills into per-Agent Rosters—with evidence, receipts, and exact undo."
+    language: "Rust"
+    topics:
+      - "ai-agents"
+      - "cli"
+      - "developer-tools"
+      - "local-first"
+      - "rust"
+      - "skill-management"
+    stars_fact: 54
+    first_seen: null
+    last_push: "2026-11-28"
   - name: "hive"
     title: "hive"
     description: "Browser-native hive-mind for CLI coding agents — Claude Code, Codex, Gemini, and OpenCode collaborate as real PTY processes via a team protocol."
@@ -140,39 +177,9 @@ repos:
       - "nodejs"
       - "pty"
       - "typescript"
-    stars_fact: 611
+    stars_fact: 609
     first_seen: null
     last_push: "2026-11-16"
-  - name: "tokenmeter"
-    title: "tokenmeter"
-    description: "htop for AI Agents — monitor token usage, costs & tool calls across Claude Code and Codex in real time"
-    language: "Go"
-    topics: []
-    stars_fact: 47
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "skillroster"
-    title: "skillroster"
-    description: "Turn scattered, duplicated AI-agent Skills into per-Agent Rosters—with evidence, receipts, and exact undo."
-    language: "Rust"
-    topics:
-      - "ai-agents"
-      - "cli"
-      - "developer-tools"
-      - "local-first"
-      - "rust"
-      - "skill-management"
-    stars_fact: 55
-    first_seen: null
-    last_push: "2026-11-14"
-  - name: "proxide"
-    title: "proxide"
-    description: "Any-agent GPT Pro workspace bridge: Rust MCP connector and browser fallback for local repositories."
-    language: "Rust"
-    topics: []
-    stars_fact: 17
-    first_seen: null
-    last_push: "2026-06-20"
 ---
 
 # tt-a1i

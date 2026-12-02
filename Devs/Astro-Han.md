@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [3, 14, 41, 45, 2, 4, 2, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 22, 44, 34, 2, 6, 0, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -95,7 +95,7 @@ repos:
       - "personal-knowledge-base"
       - "productivity"
       - "rag-alternative"
-    stars_fact: 2799
+    stars_fact: 2850
     first_seen: null
     last_push: "2026-07-23"
   - name: "claude-pace"
@@ -118,15 +118,7 @@ repos:
       - "terminal"
       - "usage-monitor"
       - "usage-tracking"
-    stars_fact: 247
-    first_seen: null
-    last_push: "2026-11-10"
-  - name: "skills"
-    title: "skills"
-    description: "Personal agent skills for careful reasoning, evidence-driven coding, and clean session closeout."
-    language: "Python"
-    topics: []
-    stars_fact: 13
+    stars_fact: 248
     first_seen: null
     last_push: "2026-11-10"
   - name: "pawwork"
@@ -154,9 +146,25 @@ repos:
       - "opencode"
       - "productivity"
       - "windows"
-    stars_fact: 228
+    stars_fact: 230
     first_seen: null
     last_push: "2026-10-31"
+  - name: "decision-head-rlcd"
+    title: "decision-head-rlcd"
+    description: "Where does a decision model's generalisation come from? RLCD on Qwen3.5-4B, held-out sets grouped by training-data coverage, JevBench and three external suites."
+    language: "Python"
+    topics: []
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-09-20"
+  - name: "skills"
+    title: "skills"
+    description: "Personal agent skills for careful reasoning, evidence-driven coding, and clean session closeout."
+    language: "Python"
+    topics: []
+    stars_fact: 13
+    first_seen: null
+    last_push: "2026-11-10"
   - name: "jev-harness"
     title: "jev-harness"
     description: "A coding agent that filters every tool result through Jev before the model sees it, with an A/B harness measuring pass@1 and cost against the unfiltered control"
@@ -165,19 +173,6 @@ repos:
     stars_fact: 7
     first_seen: null
     last_push: "2026-09-22"
-  - name: "quantclass-sync"
-    title: "quantclass-sync"
-    description: "QuantClass（邢不行量化课）数据增量同步工具，macOS，CLI + GUI"
-    language: "Python"
-    topics:
-      - "cli"
-      - "data-sync"
-      - "macos"
-      - "python"
-      - "quantitative-finance"
-    stars_fact: 17
-    first_seen: null
-    last_push: "2026-11-20"
 ---
 
 # Astro-Han

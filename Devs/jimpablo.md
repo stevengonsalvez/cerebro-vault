@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [0, 2, 10, 1, 4, 14, 4, 5, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 2, 11, 0, 4, 14, 9, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "agy-switch"
+    title: "agy-switch"
+    description: "多个 Google AI Ultra 账号的 Antigravity 额度看板和账号切换工具（macOS）。从官方网页读取额度，不使用 OAuth。"
+    language: "Swift"
+    topics:
+      - "account-switcher"
+      - "antigravity"
+      - "google-antigravity"
+      - "macos"
+      - "macos-app"
+      - "quota-monitor"
+      - "swift"
+      - "swiftui"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-02"
   - name: "personal-site"
     title: "personal-site"
     description: "Personal website and blog of Pablo — built with Next.js, TypeScript and Tailwind CSS"
@@ -126,14 +142,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-04-21"
-  - name: "uigen"
-    title: "uigen"
-    description: "AI-powered React component generator"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-04-23"
 ---
 
 # jimpablo

@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [1, 0, 0, 3, 7, 1, 5, 4, 0, 1, 0, 2, 0]
+pushes_per_week: [1, 0, 0, 3, 7, 1, 6, 3, 0, 1, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,6 +78,22 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "sweep"
+    title: "sweep"
+    description: "Native macOS cleanup utility in SwiftUI: junk scan, uninstaller, malware check with Apple's XProtect rules, and a menu bar health panel"
+    language: "Swift"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-28"
+  - name: "mynotch"
+    title: "mynotch"
+    description: "Personal fork of boring.notch with AI Agent Monitor"
+    language: "Swift"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-26"
   - name: "sealflare"
     title: "sealflare"
     description: null
@@ -85,7 +101,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-01"
   - name: "zorvo"
     title: "zorvo"
     description: "A free, open-source Mac app for Claude Code, Codex, Qwen Code and every ACP agent. Compare agents on one prompt and review their diffs."
@@ -103,7 +119,7 @@ repos:
       - "tauri"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-02"
   - name: "homebrew-tap"
     title: "homebrew-tap"
     description: "Homebrew tap for Zorvo, a Mac app for Claude Code, Codex, Qwen Code and other ACP agents"
@@ -131,32 +147,7 @@ repos:
       - "unichain"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "foundling"
-    title: "foundling"
-    description: "USDC vault on NEAR: born without keys, trades only inside caps its contract enforces, strategy sealed in an OutLayer TEE, every cycle replayable. NEAR Hackathon 2026."
-    language: "TypeScript"
-    topics:
-      - "ai-agents"
-      - "defi"
-      - "near"
-      - "near-hackathon"
-      - "near-protocol"
-      - "rust"
-      - "smart-contracts"
-      - "tee"
-      - "vault"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-14"
-  - name: "sp1a-wasm"
-    title: "sp1a-wasm"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-11"
+    last_push: "2026-12-01"
 ---
 
 # zakyirsyaad

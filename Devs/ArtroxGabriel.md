@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4138778ebbc75ba6"
 pushes_per_week: [0, 1, 5, 2, 0, 0, 1, 0, 0, 0, 0, 0, 0]
@@ -86,7 +86,7 @@ repos:
       - "github-config"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "clerk"
     title: "clerk"
     description: "Fast, end-to-end local pipeline for meeting audio/video transcription and structured summary generation using faster-whisper and local Ollama LLMs."
@@ -113,7 +113,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "aniup"
     title: "aniup"
     description: null

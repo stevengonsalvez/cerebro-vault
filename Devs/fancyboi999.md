@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "541318303a272608"
   - "d1946b21c02e5fa5"
-pushes_per_week: [1, 0, 8, 2, 0, 3, 0, 4, 0, 0, 2, 0, 0]
+pushes_per_week: [1, 0, 9, 1, 0, 3, 1, 3, 0, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,25 +79,6 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "goofish-cli"
-    title: "goofish-cli"
-    description: "闲鱼 CLI · 原生支持 MCP · 为 AI Agent 而生 | Goofish (Xianyu) automation CLI · MCP-ready · Built for AI Agents"
-    language: "Python"
-    topics:
-      - "ai-agent"
-      - "automation"
-      - "claude"
-      - "cli"
-      - "goofish"
-      - "mcp"
-      - "mcp-server"
-      - "python"
-      - "typer"
-      - "websocket"
-      - "xianyu"
-    stars_fact: 509
-    first_seen: null
-    last_push: "2026-11-18"
   - name: "ai-engineering-from-scratch-zh"
     title: "ai-engineering-from-scratch-zh"
     description: "Agent工程师最全学习路径 · 从零精通 AI 工程 · 20 阶段 542 课 · 中文全量翻译 + 配套站点 + 动画讲解视频 · 如何成为 AI Agent 工程师的修成指南"
@@ -123,9 +104,28 @@ repos:
       - "reinforcement-learning"
       - "transformers"
       - "tutorial"
-    stars_fact: 1365
+    stars_fact: 1382
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-28"
+  - name: "goofish-cli"
+    title: "goofish-cli"
+    description: "闲鱼 CLI · 原生支持 MCP · 为 AI Agent 而生 | Goofish (Xianyu) automation CLI · MCP-ready · Built for AI Agents"
+    language: "Python"
+    topics:
+      - "ai-agent"
+      - "automation"
+      - "claude"
+      - "cli"
+      - "goofish"
+      - "mcp"
+      - "mcp-server"
+      - "python"
+      - "typer"
+      - "websocket"
+      - "xianyu"
+    stars_fact: 526
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "open-tag"
     title: "open-tag"
     description: "Open-source, self-hostable alternative to Claude Tag — a Slack-style workspace where your team and its AI agents (Claude Code, Codex, GitHub Copilot, and more) work as teammates in channels, threads, DMs, and shared tasks. Your data stays on your machines."
@@ -148,7 +148,7 @@ repos:
       - "slack-alternative"
       - "typescript"
       - "websocket"
-    stars_fact: 220
+    stars_fact: 221
     first_seen: null
     last_push: "2026-08-22"
   - name: "Loomic"
@@ -176,28 +176,23 @@ repos:
       - "text-to-video"
       - "typescript"
       - "video-generation"
-    stars_fact: 325
+    stars_fact: 328
     first_seen: null
     last_push: "2026-09-30"
-  - name: "claude-style-illustration"
-    title: "claude-style-illustration"
-    description: "Claude-inspired editorial illustrations: one idea, a few bold marks. An Agent Skill with seven original examples."
-    language: null
-    topics:
-      - "agent-skills"
-      - "claude"
-      - "codex"
-      - "illustration"
-      - "image-generation"
-    stars_fact: 3
+  - name: "self-hosted-vpn"
+    title: "self-hosted-vpn"
+    description: "Domainless single-tenant VPS proxy skill (VLESS Reality + Hysteria2, Let's Encrypt IP cert subscriptions, and slot-decoupled desktop/mobile routing)"
+    language: "Python"
+    topics: []
+    stars_fact: 2
     first_seen: null
-    last_push: "2026-09-07"
+    last_push: "2026-11-17"
   - name: "weixin_search_mcp"
     title: "weixin_search_mcp"
     description: "微信公众号搜索，及文章内容获取，大模型mcp服务"
     language: "Python"
     topics: []
-    stars_fact: 207
+    stars_fact: 206
     first_seen: null
     last_push: "2026-08-17"
 ---

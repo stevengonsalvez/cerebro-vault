@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [2, 1, 1, 5, 3, 0, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 1, 1, 6, 2, 0, 0, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,33 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "bitcoin-api"
+    title: "bitcoin-api"
+    description: "Self-hostable Bitcoin fee intelligence API with optional MCP and x402 integrations. Former public hosting is paused."
+    language: "Python"
+    topics:
+      - "ai"
+      - "ai-agents"
+      - "bitcoin"
+      - "bitcoin-api"
+      - "bitcoin-core"
+      - "bitcoin-node"
+      - "cryptocurrency"
+      - "docker"
+      - "fastapi"
+      - "fee-estimation"
+      - "llm"
+      - "mcp"
+      - "mcp-server"
+      - "mempool"
+      - "model-context-protocol"
+      - "python"
+      - "rest-api"
+      - "rpc"
+      - "self-hosted"
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-11-04"
   - name: "bitcoin-protocol-guide"
     title: "bitcoin-protocol-guide"
     description: "Bitcoin protocol internals — UTXOs, Script, SegWit, Taproot, Ordinals. Real transaction examples with CLI verification."
@@ -159,15 +186,7 @@ repos:
       - "x402"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-17"
-  - name: "paypal-402"
-    title: "paypal-402"
-    description: "HTTP 402 for AI agents, settled through PayPal: per-call API payments with spending policies"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-08"
+    last_push: "2026-12-01"
 ---
 
 # Bortlesboat

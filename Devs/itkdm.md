@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [5, 3, 26, 5, 23, 0, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [5, 3, 27, 4, 23, 0, 0, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,6 +78,14 @@ reasons:
   - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "open-lab-components"
+    title: "open-lab-components"
+    description: "面向 AI 与教学平台的 STEM 教育组件库，支持 HTML 片段、JS API、Registry、静态站和 MCP Agent 集成。"
+    language: "HTML"
+    topics: []
+    stars_fact: 11
+    first_seen: null
+    last_push: "2026-10-03"
   - name: "aiagentguide"
     title: "aiagentguide"
     description: "Agent 智能体开发教程"
@@ -91,14 +99,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-11-01"
-  - name: "open-lab-components"
-    title: "open-lab-components"
-    description: "面向 AI 与教学平台的 STEM 教育组件库，支持 HTML 片段、JS API、Registry、静态站和 MCP Agent 集成。"
-    language: "HTML"
-    topics: []
-    stars_fact: 10
-    first_seen: null
-    last_push: "2026-10-03"
   - name: "deepseek-harness"
     title: "deepseek-harness"
     description: "DeepSeek Harness: Everything is a Plugin."

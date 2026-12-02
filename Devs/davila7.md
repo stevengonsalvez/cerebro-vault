@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "25bff0b4a0ece6bc"
-pushes_per_week: [1, 1, 6, 6, 8, 6, 4, 6, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 2, 5, 7, 7, 7, 5, 4, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -92,17 +92,9 @@ repos:
       - "cli"
       - "mcp"
       - "registry"
-    stars_fact: 34170
+    stars_fact: 34671
     first_seen: "2026-07-11T06:00:03.582945+00:00"
-    last_push: "2026-11-24"
-  - name: "jev-explained"
-    title: "jev-explained"
-    description: "Jev Explained"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 40
-    first_seen: null
-    last_push: "2026-09-20"
+    last_push: "2026-12-02"
   - name: "chaos-monkey-coding-agents"
     title: "chaos-monkey-coding-agents"
     description: "Chaos Monkey Benchmark for Coding Agents"
@@ -116,33 +108,41 @@ repos:
       - "llm-evaluation"
       - "mcp"
       - "robustness"
-    stars_fact: 6
+    stars_fact: 7
     first_seen: null
-    last_push: "2026-11-23"
-  - name: "Ingenier-a-de-Soluciones-con-Inteligencia-Artificial"
-    title: "Ingenier-a-de-Soluciones-con-Inteligencia-Artificial"
-    description: "Ingeniería de Soluciones con Inteligencia Artificial"
-    language: "Jupyter Notebook"
-    topics: []
-    stars_fact: 69
-    first_seen: null
-    last_push: "2025-09-11"
+    last_push: "2026-11-26"
   - name: "claude-managed-agents-cookbook"
     title: "claude-managed-agents-cookbook"
     description: "Claude Managed Agents Cookbook"
     language: "Jupyter Notebook"
     topics: []
-    stars_fact: 38
+    stars_fact: 44
     first_seen: null
-    last_push: "2026-10-11"
-  - name: "drex-cookbook"
-    title: "drex-cookbook"
-    description: "Drex Cookbook"
-    language: "Jupyter Notebook"
+    last_push: "2026-11-29"
+  - name: "claude_subagents"
+    title: "claude_subagents"
+    description: "Claude SubAgents"
+    language: "CSS"
     topics: []
-    stars_fact: 1
+    stars_fact: 119
     first_seen: null
-    last_push: "2026-11-01"
+    last_push: "2026-06-21"
+  - name: "langchain-101"
+    title: "langchain-101"
+    description: "Langchain 101 en Español"
+    language: "Python"
+    topics: []
+    stars_fact: 82
+    first_seen: null
+    last_push: "2023-12-12"
+  - name: "jev-explained"
+    title: "jev-explained"
+    description: "Jev Explained"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 44
+    first_seen: null
+    last_push: "2026-09-20"
 ---
 
 # davila7

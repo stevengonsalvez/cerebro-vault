@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "c489e6fb5febf2ab"
 pushes_per_week: [0, 1, 1, 1, 0, 2, 0, 1, 0, 0, 0, 0, 0]
@@ -87,9 +87,17 @@ repos:
       - "llm"
       - "pretraining"
       - "sft"
-    stars_fact: 13
+    stars_fact: 12
     first_seen: null
     last_push: "2026-04-09"
+  - name: "ShopMaster-4B"
+    title: "ShopMaster-4B"
+    description: "ShopMaster-4B: 用 300 元让 4B 小模型在中文电商多步购物任务上超越 DeepSeek-V4.1-Flash-1017 | Action-Only SFT + GiGPO + DAPO"
+    language: "Python"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-26"
   - name: "dsh-model-context-catalog"
     title: "dsh-model-context-catalog"
     description: "DeepSeek Harness 插件：一键匹配模型上下文窗口，展示容量来源，支持勾选批量配置、已有窗口管理和手动编辑。"
@@ -108,7 +116,7 @@ repos:
       - "pi-ai"
     stars_fact: 30
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "football-mcp"
     title: "football-mcp"
     description: "面向 Claude、Codex、Cursor 和 DeepSeek Harness 的足球数据 MCP Server，支持 18 个欧洲联赛、8 个杯赛，以及比赛、积分榜、交锋、赔率和近期状态查询。"
@@ -166,14 +174,6 @@ repos:
     stars_fact: 9
     first_seen: null
     last_push: "2026-10-27"
-  - name: "Liar-s-Bar"
-    title: "Liar-s-Bar"
-    description: "骗子酒馆的简易实现"
-    language: "Java"
-    topics: []
-    stars_fact: 10
-    first_seen: null
-    last_push: "2025-01-03"
 ---
 
 # HOWILLMAKEIT

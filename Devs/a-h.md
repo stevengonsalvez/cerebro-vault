@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [1, 0, 0, 1, 4, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 0, 1, 0, 4, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -90,9 +90,21 @@ repos:
       - "lsp"
       - "server-side-rendering"
       - "templating-languages"
-    stars_fact: 10613
+    stars_fact: 10619
     first_seen: null
-    last_push: "2026-11-13"
+    last_push: "2026-12-01"
+  - name: "rest"
+    title: "rest"
+    description: "Generate OpenAPI 3.0 specifications from Go code."
+    language: "Go"
+    topics:
+      - "go"
+      - "hacktoberfest"
+      - "openapi"
+      - "openapi3"
+    stars_fact: 77
+    first_seen: null
+    last_push: "2024-08-15"
   - name: "generate"
     title: "generate"
     description: "Generates Go (golang) Structs from JSON schema."
@@ -125,16 +137,6 @@ repos:
     stars_fact: 67
     first_seen: null
     last_push: "2019-05-10"
-  - name: "min"
-    title: "min"
-    description: "A Gemini browser (https://gemini.circumlunar.space)"
-    language: "Go"
-    topics:
-      - "gemini"
-      - "gemini-protocol"
-    stars_fact: 45
-    first_seen: null
-    last_push: "2021-07-21"
 ---
 
 # a-h

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [2, 0, 0, 14, 1, 4, 0, 3, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 0, 8, 6, 1, 4, 0, 3, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "tv_exporter"
+    title: "tv_exporter"
+    description: "Prometheus exporter for smart TVs. LG webOS first, no root needed."
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "platen"
     title: "platen"
     description: "Your printer and scanner for people, programs and AI agents: web UI, REST API and a built-in MCP server. Prints PDFs on raster-only printers, scans to Paperless-ngx. One Go binary, no CUPS."
@@ -96,6 +104,14 @@ repos:
     stars_fact: 6
     first_seen: null
     last_push: "2026-11-21"
+  - name: "cpa-prometheus-plugin"
+    title: "cpa-prometheus-plugin"
+    description: "CLIProxyAPI plugin: Prometheus metrics for usage and provider quota"
+    language: "Go"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-11-12"
   - name: "latchkey"
     title: "latchkey"
     description: "Owner-only control of TTLock smart locks from ESP32 boards: pairing, every lock feature, hardening and a web UI, with no cloud and no phone."
@@ -126,23 +142,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-22"
-  - name: "interview-skills"
-    title: "interview-skills"
-    description: "Agent skills (Claude Code, Codex, Grok Build…) to turn interview recordings into local speaker-labelled transcripts and run interview loops"
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-12"
-  - name: "jev-playground"
-    title: "jev-playground"
-    description: "Twenty local sites that show TypeSafe Jev making decisions."
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-12"
+    last_push: "2026-11-29"
 ---
 
 # giovannirco

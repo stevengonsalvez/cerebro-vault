@@ -8,11 +8,11 @@ provenance_repos:
   - "anomalyco/opencode"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [2, 12, 38, 10, 15, 2, 2, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 11, 38, 10, 15, 3, 1, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,58 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "base16-opencode"
-    title: "base16-opencode"
-    description: "themes for opencode using tinted theming base16/24"
-    language: "Mustache"
-    topics:
-      - "base16"
-      - "opencode"
-      - "themes"
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-04-18"
-  - name: "winwal"
-    title: "winwal"
-    description: "A PowerShell wrapper around the pywal tool"
-    language: "PowerShell"
-    topics: []
-    stars_fact: 58
-    first_seen: null
-    last_push: "2026-07-06"
-  - name: "copilot.pwsh"
-    title: "copilot.pwsh"
-    description: "copilot completions for powershell"
-    language: "PowerShell"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-02-19"
-  - name: "scarypilot"
-    title: "scarypilot"
-    description: "Copilot CLI Plugin Marketplace"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-11-18"
-  - name: "pi-mono"
-    title: "pi-mono"
-    description: "Vibe coded pi related projects"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-27"
-  - name: "scarydex"
-    title: "scarydex"
-    description: "personal codex marketplace"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-04"
+repos: []
 ---
 
 # scaryrawr

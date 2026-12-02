@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3fbb0d0462685f17"
-pushes_per_week: [1, 2, 7, 14, 20, 13, 8, 8, 0, 0, 0, 1, 0]
+pushes_per_week: [1, 4, 9, 11, 19, 18, 6, 5, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,42 +77,31 @@ reasons:
   - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "http.zig"
-    title: "http.zig"
-    description: "An HTTP/1.1 server for zig"
+  - name: "validate.zig"
+    title: "validate.zig"
+    description: "A validation framework for Zig"
     language: "Zig"
     topics:
-      - "http-server"
+      - "validation-library"
+      - "zig"
+      - "zig-library"
+    stars_fact: 40
+    first_seen: null
+    last_push: "2026-04-18"
+  - name: "cache.zig"
+    title: "cache.zig"
+    description: "A thread-safe, expiration-aware, LRU cache for Zig"
+    language: "Zig"
+    topics:
+      - "cache"
+      - "caching-library"
+      - "lru-cache"
       - "zig"
       - "zig-library"
       - "zig-package"
-    stars_fact: 1637
+    stars_fact: 96
     first_seen: null
-    last_push: "2026-11-22"
-  - name: "smtp_client.zig"
-    title: "smtp_client.zig"
-    description: "SMTP client for Zig"
-    language: "Zig"
-    topics:
-      - "smtp-client"
-      - "zig"
-      - "zig-library"
-      - "zig-package"
-    stars_fact: 42
-    first_seen: null
-    last_push: "2026-05-23"
-  - name: "websocket.zig"
-    title: "websocket.zig"
-    description: "A websocket implementation for zig"
-    language: "Zig"
-    topics:
-      - "websocket"
-      - "zig"
-      - "zig-library"
-      - "zig-package"
-    stars_fact: 530
-    first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-10-05"
   - name: "zqlite.zig"
     title: "zqlite.zig"
     description: "A thin SQLite wrapper for Zig"
@@ -122,22 +111,9 @@ repos:
       - "zig"
       - "zig-library"
       - "zig-package"
-    stars_fact: 217
+    stars_fact: 218
     first_seen: null
     last_push: "2026-11-19"
-  - name: "zuckdb.zig"
-    title: "zuckdb.zig"
-    description: "A DuckDB driver for Zig"
-    language: "C"
-    topics:
-      - "duckdb"
-      - "duckdb-driver"
-      - "zig"
-      - "zig-library"
-      - "zig-package"
-    stars_fact: 193
-    first_seen: null
-    last_push: "2026-10-04"
   - name: "log.zig"
     title: "log.zig"
     description: "A structured logger for Zig"
@@ -148,9 +124,33 @@ repos:
       - "zig"
       - "zig-library"
       - "zig-package"
-    stars_fact: 206
+    stars_fact: 209
     first_seen: null
     last_push: "2026-11-11"
+  - name: "pg.zig"
+    title: "pg.zig"
+    description: "Native PostgreSQL driver / client for Zig"
+    language: "Zig"
+    topics:
+      - "postgresql-client"
+      - "zig"
+      - "zig-library"
+      - "zig-package"
+    stars_fact: 609
+    first_seen: null
+    last_push: "2026-11-22"
+  - name: "http.zig"
+    title: "http.zig"
+    description: "An HTTP/1.1 server for zig"
+    language: "Zig"
+    topics:
+      - "http-server"
+      - "zig"
+      - "zig-library"
+      - "zig-package"
+    stars_fact: 1643
+    first_seen: null
+    last_push: "2026-12-01"
 ---
 
 # karlseguin

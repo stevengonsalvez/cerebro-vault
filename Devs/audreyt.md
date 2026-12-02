@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [2, 4, 10, 10, 12, 5, 0, 0, 0, 0, 0, 2, 0]
+pushes_per_week: [2, 5, 10, 10, 11, 5, 0, 0, 0, 0, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,9 +82,25 @@ repos:
     description: "Web spreadsheet — no sign-up, no install."
     language: "TypeScript"
     topics: []
-    stars_fact: 3068
+    stars_fact: 3069
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-11-29"
+  - name: "kami-press"
+    title: "kami-press"
+    description: "Portable, zero-PII periodical press kit backed by a Bend-verified shipping-decision kernel"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "node-webworker-threads"
+    title: "node-webworker-threads"
+    description: "Lightweight Web Worker API implementation with native threads"
+    language: "C++"
+    topics: []
+    stars_fact: 2273
+    first_seen: null
+    last_push: "2021-09-14"
   - name: "lingua-sinica-perlyuyan"
     title: "lingua-sinica-perlyuyan"
     description: "Perl in Classical Chinese in Perl"
@@ -93,14 +109,6 @@ repos:
     stars_fact: 294
     first_seen: null
     last_push: "2015-01-10"
-  - name: "node-webworker-threads"
-    title: "node-webworker-threads"
-    description: "Lightweight Web Worker API implementation with native threads"
-    language: "C++"
-    topics: []
-    stars_fact: 2274
-    first_seen: null
-    last_push: "2021-09-14"
   - name: "parse-afp"
     title: "parse-afp"
     description: "Parser for IBM's Advanced Function Printing document format"
@@ -116,15 +124,7 @@ repos:
     topics: []
     stars_fact: 28
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "regex-genex"
-    title: "regex-genex"
-    description: "Given a list of regexes, generate all possible strings that matches all of them."
-    language: "Haskell"
-    topics: []
-    stars_fact: 148
-    first_seen: null
-    last_push: "2015-09-24"
+    last_push: "2026-12-01"
 ---
 
 # audreyt

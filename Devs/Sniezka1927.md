@@ -8,11 +8,11 @@ provenance_repos:
   - "nightly-labs/openbot"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "59f086ad2f833f7e"
-pushes_per_week: [3, 2, 8, 18, 20, 20, 10, 12, 1, 0, 4, 17, 3]
+pushes_per_week: [3, 2, 10, 17, 19, 23, 17, 2, 1, 1, 5, 16, 2]
 windows:
   "7d":
     pushes: 3
@@ -76,47 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "agentic-marketplace"
-    title: "agentic-marketplace"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-20"
-  - name: "t3-open"
-    title: "t3-open"
-    description: "Opens a T3 Code thread from an https link"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-10"
-  - name: "ztpai-lab"
-    title: "ztpai-lab"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-20"
-  - name: "tokens-metadata"
-    title: "tokens-metadata"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-08-06"
-  - name: "wdapi"
-    title: "wdapi"
-    description: null
-    language: "PLpgSQL"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-06-07"
+repos: []
 ---
 
 # Sniezka1927

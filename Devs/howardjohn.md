@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [0, 4, 3, 8, 12, 11, 7, 3, 2, 0, 0, 0, 0]
+pushes_per_week: [0, 4, 8, 3, 12, 13, 6, 2, 2, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,7 +82,7 @@ repos:
     description: "Gateway API Benchmarks provides a common set of tests to evaluate a Gateway API implementation."
     language: "Go"
     topics: []
-    stars_fact: 883
+    stars_fact: 881
     first_seen: null
     last_push: "2026-11-09"
   - name: "pprof-alloc"
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 5
     first_seen: null
-    last_push: "2026-10-02"
+    last_push: "2026-11-30"
   - name: "registry-redirector"
     title: "registry-redirector"
     description: null

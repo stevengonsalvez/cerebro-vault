@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "69d1a861b67c373a"
-pushes_per_week: [4, 0, 1, 2, 8, 2, 2, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 0, 1, 2, 8, 2, 3, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -103,9 +103,9 @@ repos:
       - "tool-discovery"
       - "windsurf"
       - "zero-dependencies"
-    stars_fact: 444
+    stars_fact: 447
     first_seen: "2026-08-11T06:00:08.519377+00:00"
-    last_push: "2026-11-18"
+    last_push: "2026-12-02"
   - name: "scoop-mcptoon"
     title: "scoop-mcptoon"
     description: "Scoop bucket for mcptoon - zero-dependency MCP gateway CLI that keeps tool and skill schemas out of your context window."
@@ -113,7 +113,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-15"
+    last_push: "2026-12-02"
   - name: "zhanting-hero-720"
     title: "zhanting-hero-720"
     description: "样板间展厅可拖动展示(用确认的透视效果图)"
@@ -145,7 +145,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-13"
+    last_push: "2026-12-02"
 ---
 
 # activeing123

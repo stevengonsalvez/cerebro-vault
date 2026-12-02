@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [2, 0, 0, 1, 2, 20, 13, 13, 0, 1, 2, 2, 0]
+pushes_per_week: [2, 0, 1, 0, 2, 28, 5, 13, 0, 1, 2, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,30 @@ reasons:
   - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "agent-screen"
+    title: "agent-screen"
+    description: "Give each AI agent its own Mac screen: Claude Code and Codex work on virtual displays while your mouse and keyboard stay yours."
+    language: "Rust"
+    topics:
+      - "ai-agents"
+      - "claude-code"
+      - "codex"
+      - "computer-use"
+      - "macos"
+      - "mcp"
+      - "rust"
+      - "virtual-display"
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "convex-localfirst"
+    title: "convex-localfirst"
+    description: "DX-first local-first framework for Convex — optimistic, offline-capable React hooks with Convex as the source of truth."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-07-23"
   - name: "skills"
     title: "skills"
     description: "Agent skills for running AI judge gates over real projects"
@@ -100,7 +124,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-30"
   - name: "openmail"
     title: "openmail"
     description: "Keyboard-first macOS mail client that keeps your mail in a local SQLite database. AI agents read it over MCP and change it only with your approval."
@@ -119,31 +143,7 @@ repos:
       - "sqlite"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "agent-screen"
-    title: "agent-screen"
-    description: "Give each AI agent its own Mac screen: Claude Code and Codex work on virtual displays while your mouse and keyboard stay yours."
-    language: "Rust"
-    topics:
-      - "ai-agents"
-      - "claude-code"
-      - "codex"
-      - "computer-use"
-      - "macos"
-      - "mcp"
-      - "rust"
-      - "virtual-display"
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "homebrew-agent-screen"
-    title: "homebrew-agent-screen"
-    description: "Homebrew tap for Agent Screen"
-    language: "Ruby"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
 ---
 
 # Fanzzzd

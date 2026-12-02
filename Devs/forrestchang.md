@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "ca6e9330cc1b2a53"
-pushes_per_week: [3, 4, 4, 20, 0, 0, 0, 2, 0, 0, 3, 5, 0]
+pushes_per_week: [3, 6, 6, 16, 0, 0, 2, 0, 0, 0, 3, 5, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,31 +77,6 @@ reasons:
   - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "youtube-reader"
-    title: "youtube-reader"
-    description: "CLI to turn YouTube transcripts into readable articles (supports API, yt-dlp subtitles, and Whisper transcription)"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 31
-    first_seen: null
-    last_push: "2026-02-03"
-  - name: "forrestchang"
-    title: "forrestchang"
-    description: "Jiayuan Zhang's GitHub Profile"
-    language: null
-    topics: []
-    stars_fact: 28
-    first_seen: null
-    last_push: "2026-04-01"
-  - name: "multica-theme-fathom"
-    title: "multica-theme-fathom"
-    description: "Fathom: a deep-ocean blue Multica theme with a pixel-art sea, white pages and a night sea in dark mode."
-    language: "CSS"
-    topics:
-      - "multica-theme"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-21"
   - name: "gptlang"
     title: "gptlang"
     description: "A new programming language implemented by GPT-4."
@@ -110,22 +85,46 @@ repos:
     stars_fact: 344
     first_seen: null
     last_push: "2023-03-15"
-  - name: "multica-mavericks"
-    title: "multica-mavericks"
-    description: "OS X 10.9 Mavericks as a Multica theme: Lucida Grande, Aqua blue selection, gradient push buttons, blue-grey source list."
-    language: "CSS"
+  - name: "practical-python-programming-cn"
+    title: "practical-python-programming-cn"
+    description: "翻译 Practical Python Programming https://dabeaz-course.github.io/practical-python/"
+    language: null
     topics: []
-    stars_fact: 1
+    stars_fact: 32
     first_seen: null
-    last_push: "2026-11-14"
-  - name: "multica-linear"
-    title: "multica-linear"
-    description: "Linear's 2026 desktop design as a Multica theme: neutral greys, the sidebar on the frame, one flat inset panel, 44px rows and an indigo accent."
-    language: "CSS"
+    last_push: "2020-06-30"
+  - name: "roam-enhancement"
+    title: "roam-enhancement"
+    description: null
+    language: null
     topics: []
-    stars_fact: 0
+    stars_fact: 2
     first_seen: null
-    last_push: "2026-11-14"
+    last_push: "2025-07-29"
+  - name: "roam-todo-analysis"
+    title: "roam-todo-analysis"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2025-08-09"
+  - name: "roam-logbook"
+    title: "roam-logbook"
+    description: "org-mode style clock tracking (LOGBOOK / CLOCK) for Roam Research TODOs"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-08-17"
+  - name: "glue"
+    title: "glue"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 70
+    first_seen: null
+    last_push: "2026-06-10"
 ---
 
 # forrestchang

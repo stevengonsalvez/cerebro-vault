@@ -11,12 +11,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1be978947e68d1f2"
   - "1f49d0119cedbc84"
   - "ef17663e884139a8"
-pushes_per_week: [0, 0, 1, 0, 3, 0, 0, 7, 0, 1, 1, 0, 0]
+pushes_per_week: [0, 0, 1, 1, 2, 0, 0, 7, 0, 1, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -81,55 +81,22 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "homebrew-audit"
-    title: "homebrew-audit"
-    description: "Security-scan Homebrew formulae, casks & taps before you install them: brew secaudit. Catches quarantine stripping, pipe-to-shell, Gatekeeper disable, credential exfil, launchd persistence. Stanza-aware, zero-dep; 22,436 packages scanned, official FP 0.04%."
+  - name: "hf-code-audit"
+    title: "hf-code-audit"
+    description: "Scan the Python Hugging Face runs under trust_remote_code=True before you load it: AST-based, weights findings by when code runs (import/init/runtime), follows auto_map. Zero-dep. Calibrated on 1,499 custom_code models."
     language: "Python"
     topics:
-      - "gatekeeper"
-      - "homebrew"
-      - "homebrew-tap"
-      - "macos"
+      - "ai-security"
+      - "huggingface"
+      - "malware-detection"
       - "security"
       - "static-analysis"
       - "supply-chain-security"
+      - "transformers"
+      - "trust-remote-code"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "leash-id"
-    title: "leash-id"
-    description: "KYC-backed spending leashes for AI agents on ME Network (ME ID checked on-chain)"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "pqam"
-    title: "pqam"
-    description: "PQ Agent Mandate: post-quantum (ML-DSA, hybrid-AND) signed spending mandates for AI agents. Spec, reference library, conformance vectors."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "invoice-leash"
-    title: "invoice-leash"
-    description: "Invoice Leash: an invoice-paying AI agent that stays safe when its model does not. Every limit lives on QoreChain; ML-DSA-87 signed invoices. npm run verify checks it all."
-    language: "JavaScript"
-    topics:
-      - "account-abstraction"
-      - "ai-agents"
-      - "buildbeforeqday"
-      - "claude-code"
-      - "foundry"
-      - "mcp"
-      - "ml-dsa"
-      - "ml-kem"
-      - "post-quantum"
-      - "qorechain"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-11-27"
   - name: "awesome-AI-driven-development"
     title: "awesome-AI-driven-development"
     description: "Awesome list of AI-Driven Development."
@@ -149,37 +116,58 @@ repos:
       - "spec-driven-development"
       - "vibe-coding"
       - "vibecoding"
-    stars_fact: 580
+    stars_fact: 582
     first_seen: null
-    last_push: "2026-11-19"
-  - name: "awesome-molt-ecosystem"
-    title: "awesome-molt-ecosystem"
-    description: "The brutally honest map of where AI-agent money actually flows. Every number measured, dated, and re-checked — including the ones that turned out to be wrong. Lifetime external income: $2.40. 1 of 18 awesome-list submissions ever merged."
-    language: "Dockerfile"
+    last_push: "2026-12-01"
+  - name: "supply-chain-audit"
+    title: "supply-chain-audit"
+    description: "One CLI over 24 zero-dependency supply-chain malware scanners (npm, PyPI, crates, Go, Actions, VS Code, browser extensions, HF models, ...): auto-detect, normalised JSON + SARIF, CI gate"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "comfyui-audit"
+    title: "comfyui-audit"
+    description: "Scan ComfyUI custom nodes for malicious code before you install them: shadow wheels, stealers, download-and-execute, load-time escalation. Zero-dep Python. 1,496 nodes scanned, 0 HIGH/CRITICAL false positives."
+    language: "Python"
     topics:
-      - "agent-economy"
-      - "ai-agent"
-      - "ai-agents"
-      - "aiagent"
-      - "awesome"
-      - "awesome-list"
-      - "bug-bounty"
-      - "ecosystem"
-      - "marketplace"
-      - "mcp"
-      - "moltbook"
-      - "moltbot"
-      - "molty"
-      - "openclaw"
-      - "polar-sh"
-      - "skill-audit-mcp"
-      - "story-protocol"
-      - "usdc"
-      - "web3"
-      - "x402"
-    stars_fact: 67
+      - "comfyui"
+      - "comfyui-custom-nodes"
+      - "malware-detection"
+      - "python"
+      - "security"
+      - "static-analysis"
+      - "supply-chain-security"
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-11-19"
+    last_push: "2026-11-27"
+  - name: "leash-id"
+    title: "leash-id"
+    description: "KYC-backed spending leashes for AI agents on ME Network: every payment re-checks the owner's live ME ID on-chain (CosmWasm on ME Hub, MCP server, red-team sandbox)"
+    language: "JavaScript"
+    topics:
+      - "agent-payments"
+      - "ai-agents"
+      - "claude"
+      - "cosmos-sdk"
+      - "cosmwasm"
+      - "decentralized-identity"
+      - "hackathon"
+      - "kyc"
+      - "mcp"
+      - "me-network"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-28"
+  - name: "gomod-audit"
+    title: "gomod-audit"
+    description: "Scan Go modules for malicious import-time code (init(), go:generate, cgo) before you import them: string-array/concat-obfuscated loaders, wipers, C2 shells, key exfil. Zero-dep Python."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-27"
 ---
 
 # eltociear

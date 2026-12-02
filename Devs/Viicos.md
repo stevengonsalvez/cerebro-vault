@@ -8,11 +8,11 @@ provenance_repos:
   - "astral-sh/uv"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [2, 0, 2, 6, 5, 3, 1, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 1, 2, 6, 4, 4, 0, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,58 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "imf-parser"
-    title: "imf-parser"
-    description: "An Internet Message Format parser, as per RFC 5322"
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-22"
-  - name: "django-autotyping"
-    title: "django-autotyping"
-    description: "Automatically add type hints for Django powered applications."
-    language: "Python"
-    topics: []
-    stars_fact: 75
-    first_seen: null
-    last_push: "2024-05-29"
-  - name: "regex-rs"
-    title: "regex-rs"
-    description: "Python bindings to the Rust regex crate"
-    language: "Rust"
-    topics:
-      - "python"
-      - "regex"
-      - "rust"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-01"
-  - name: "clamdpy"
-    title: "clamdpy"
-    description: "A Python wrapper around clamd, the ClamAV daemon"
-    language: "Python"
-    topics: []
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-08-06"
-  - name: "jsonlogic"
-    title: "jsonlogic"
-    description: "An extensible and sane implementation of JsonLogic"
-    language: "Python"
-    topics: []
-    stars_fact: 12
-    first_seen: null
-    last_push: "2026-09-07"
-  - name: "rtfc"
-    title: "rtfc"
-    description: "A tool to manage changelogs and versioning."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-08-29"
+repos: []
 ---
 
 # Viicos

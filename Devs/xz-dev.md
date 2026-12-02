@@ -8,11 +8,11 @@ provenance_repos:
   - "backnotprop/plannotator"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "e6357f1e7e944cc8"
-pushes_per_week: [4, 6, 29, 48, 33, 12, 16, 10, 0, 0, 0, 3, 1]
+pushes_per_week: [5, 6, 31, 49, 29, 16, 16, 6, 0, 0, 0, 3, 1]
 windows:
   "7d":
     pushes: 1
@@ -76,80 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "pi-audit-todo"
-    title: "pi-audit-todo"
-    description: "A persistent TODO board for Pi with private background reviews and verified writeback."
-    language: "TypeScript"
-    topics:
-      - "agent-workflow"
-      - "coding-agent"
-      - "pi"
-      - "pi-extension"
-      - "pi-package"
-      - "todo"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "AI-gateway"
-    title: "AI-gateway"
-    description: "Reusable Docker Compose AI gateway with CLIProxyAPI, Sub2API, Apache APISIX, and Cloudflare Tunnel."
-    language: "Python"
-    topics:
-      - "ai-gateway"
-      - "apache-apisix"
-      - "cli-proxy-api"
-      - "cloudflare-tunnel"
-      - "docker-compose"
-      - "sub2api"
-    stars_fact: 34
-    first_seen: null
-    last_push: "2026-11-22"
-  - name: "TelegramFileUploader"
-    title: "TelegramFileUploader"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 9
-    first_seen: null
-    last_push: "2026-11-18"
-  - name: "xzos-blog"
-    title: "xzos-blog"
-    description: "xzOS source repo"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "responses-ws-sse-bridge"
-    title: "responses-ws-sse-bridge"
-    description: "Stateless OpenAI Responses WebSocket to HTTP/SSE bridge"
-    language: "Go"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-07"
-  - name: "procward"
-    title: "procward"
-    description: "Cross-platform process-tree ownership and job control for CLI programs, built in Rust for pi and standalone use."
-    language: "Rust"
-    topics:
-      - "cli"
-      - "cross-platform"
-      - "freebsd"
-      - "init"
-      - "job-control"
-      - "linux"
-      - "macos"
-      - "process-management"
-      - "process-supervisor"
-      - "pty"
-      - "rust"
-      - "subreaper"
-      - "windows-job-objects"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-16"
+repos: []
 ---
 
 # xz-dev

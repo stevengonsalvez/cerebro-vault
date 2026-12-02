@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [0, 1, 5, 1, 12, 2, 1, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [0, 1, 5, 2, 11, 2, 1, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -80,35 +80,11 @@ repos:
   - name: "grosjeanbaptiste"
     title: "grosjeanbaptiste"
     description: null
-    language: "HTML"
+    language: "JavaScript"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-18"
-  - name: "actserve-ui"
-    title: "actserve-ui"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "actserve"
-    title: "actserve"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "biorcrux"
-    title: "biorcrux"
-    description: "Shared crates for Dioxus apps: design tokens, widgets, i18n"
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-30"
   - name: "actrepo"
     title: "actrepo"
     description: "Repo tool"
@@ -116,15 +92,39 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "polytech"
-    title: "polytech"
+    last_push: "2026-11-30"
+  - name: "actit"
+    title: "actit"
     description: null
-    language: "Python"
+    language: "Rust"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-11-30"
+  - name: "actserve-ui"
+    title: "actserve-ui"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-28"
+  - name: "actserve"
+    title: "actserve"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "biorcrux"
+    title: "biorcrux"
+    description: "Shared crates for Dioxus apps: design tokens, widgets, i18n"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-27"
 ---
 
 # grosjeanbaptiste

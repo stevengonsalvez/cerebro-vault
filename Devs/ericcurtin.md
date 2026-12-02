@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [7, 7, 11, 49, 52, 31, 10, 2, 0, 0, 2, 2, 0]
+pushes_per_week: [7, 8, 17, 50, 44, 37, 4, 2, 0, 0, 2, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,6 @@ reasons:
   - "activity: 44 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "algoclerk"
-    title: "algoclerk"
-    description: "AlgoClerk: a Human Resource Machine-style puzzle game for practising interview algorithms, in Rust. Shows your solution as C, C++ and Rust. macOS, Linux, Windows, Android, iOS. Apache-2.0."
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-16"
   - name: "vllm-vulkan"
     title: "vllm-vulkan"
     description: "Community maintained hardware plugin for vLLM via Vulkan"
@@ -93,6 +85,14 @@ repos:
     stars_fact: 58
     first_seen: null
     last_push: "2026-10-16"
+  - name: "algoclerk"
+    title: "algoclerk"
+    description: "AlgoClerk: a Human Resource Machine-style puzzle game for practising interview algorithms, in Rust. Shows your solution as C, C++ and Rust. macOS, Linux, Windows, Android, iOS. Apache-2.0."
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "falabichos"
     title: "falabichos"
     description: "Falabichos: a Pokemon Red/Blue-style game that teaches European Portuguese to English speakers. Rust, Bevy, open source."
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-03"
+    last_push: "2026-12-01"
   - name: "nvsystemd"
     title: "nvsystemd"
     description: "NVRC-style GPU microVM init built from stock systemd unit files (Fedora and CentOS Stream 10 bases), benchmarked against NVIDIA/nvrc"

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [0, 2, 7, 5, 0, 6, 1, 4, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 2, 7, 5, 0, 7, 0, 4, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-02"
   - name: "Medical-Agent-Swarm"
     title: "Medical-Agent-Swarm"
     description: "基于 LangGraph 的医疗问答多智能体原型：Orchestrator–Worker 编排 + 确定性安全层"
@@ -117,14 +117,14 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-08-12"
-  - name: "CatiaAgent"
-    title: "CatiaAgent"
-    description: null
-    language: "TypeScript"
+  - name: "auto-contribute"
+    title: "auto-contribute"
+    description: "Autonomous open-source contribution skill for AI coding agents"
+    language: "Python"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-09"
+    last_push: "2026-11-04"
 ---
 
 # BlueX888

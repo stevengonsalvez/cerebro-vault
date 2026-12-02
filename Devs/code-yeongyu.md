@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [34, 57, 68, 190, 213, 134, 81, 133, 1, 22, 23, 31, 14]
+pushes_per_week: [40, 65, 75, 187, 195, 149, 101, 98, 2, 22, 22, 31, 14]
 windows:
   "7d":
     pushes: 14
@@ -97,47 +97,9 @@ repos:
       - "orchestration"
       - "tui"
       - "typescript"
-    stars_fact: 71099
+    stars_fact: 71266
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "pi-cua-integration"
-    title: "pi-cua-integration"
-    description: "Cua (trycua/cua) computer-use integration extension for the pi/senpi coding agent"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 10
-    first_seen: null
-    last_push: "2026-10-25"
-  - name: "cla-split-probe-20261124"
-    title: "cla-split-probe-20261124"
-    description: "Throwaway probe for a CLA workflow change. Safe to delete."
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "codex-comment-checker"
-    title: "codex-comment-checker"
-    description: "Codex plugin that runs comment-checker automatically after apply_patch edits."
-    language: "TypeScript"
-    topics:
-      - "apply-patch"
-      - "codex"
-      - "codex-plugin"
-      - "comment-checker"
-      - "hooks"
-      - "typescript"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-10-16"
-  - name: "codex-ultragoal"
-    title: "codex-ultragoal"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-07-25"
+    last_push: "2026-12-02"
   - name: "lazycodex"
     title: "lazycodex"
     description: "The one and only agent harness for complex codebases. Project memory, planning, execution, and verified completion inside Codex."
@@ -157,9 +119,87 @@ repos:
       - "openai"
       - "orchestration"
       - "typescript"
-    stars_fact: 3943
+    stars_fact: 3971
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-11-30"
+  - name: "senpi"
+    title: "senpi"
+    description: "pi had nothing (nothing), so I made something (something) — sorry mariozechner-senpai, I went ahead and lovingly soiled your pure pi for you. opinionated fork of badlogic/pi-mono with extension-first additions. ganbare ganbare senpi 頑張れ頑張れ先輩"
+    language: "TypeScript"
+    topics:
+      - "agent"
+      - "ai-agent"
+      - "cli"
+      - "coding-agent"
+      - "llm"
+      - "llm-tools"
+      - "monorepo"
+      - "multi-provider"
+      - "pi-mono"
+      - "senpi"
+      - "tui"
+      - "typescript"
+    stars_fact: 530
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "pi-nested-agents-md"
+    title: "pi-nested-agents-md"
+    description: "Nested AGENTS.md context injection for pi-mono coding-agent — ported from omo (oh-my-openagent). Walks up from any read file, injects nearby AGENTS.md into the tool result, with TUI status line, optional widget, /nested-agents toggle, --no-nested-agents flag, realpath-based root containment, code-point-safe truncation."
+    language: "TypeScript"
+    topics:
+      - "agents-md"
+      - "claude-md"
+      - "coding-agent"
+      - "extension"
+      - "omo"
+      - "pi"
+      - "pi-coding-agent"
+      - "pi-extension"
+      - "pi-mono"
+      - "pi-package"
+      - "typescript"
+    stars_fact: 17
+    first_seen: null
+    last_push: "2026-11-04"
+  - name: "pi-rules"
+    title: "pi-rules"
+    description: "Rule context loader extension for the pi coding agent"
+    language: "TypeScript"
+    topics:
+      - "agent-rules"
+      - "agents-md"
+      - "claude-md"
+      - "coding-agent"
+      - "context-injection"
+      - "extension"
+      - "oh-my-openagent"
+      - "omo"
+      - "pi"
+      - "pi-coding-agent"
+      - "pi-extension"
+      - "pi-mono"
+      - "pi-package"
+      - "rules"
+      - "typescript"
+    stars_fact: 18
+    first_seen: null
+    last_push: "2026-10-28"
+  - name: "pi-ast-grep"
+    title: "pi-ast-grep"
+    description: "AST-aware code search and rewrite for the pi coding agent. Faithful port of the ast-grep tools from oh-my-openagent."
+    language: "TypeScript"
+    topics:
+      - "ast"
+      - "ast-grep"
+      - "code-search"
+      - "coding-agent"
+      - "pi-extension"
+      - "pi-package"
+      - "refactor"
+      - "typescript"
+    stars_fact: 25
+    first_seen: null
+    last_push: "2026-10-25"
 ---
 
 # code-yeongyu

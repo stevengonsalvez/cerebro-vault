@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-11-24T15:04:00.605290+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "04dd280685a49f89"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -82,33 +82,33 @@ repos:
     description: null
     language: "Python"
     topics: []
-    stars_fact: 10344
+    stars_fact: 10443
     first_seen: "2026-10-04T06:01:26.470162+00:00"
     last_push: "2026-06-05"
-  - name: "jamwithai"
-    title: "jamwithai"
-    description: "Profile README"
-    language: null
-    topics: []
-    stars_fact: 94
-    first_seen: null
-    last_push: "2026-07-21"
-  - name: "beginner-local-rag-system"
-    title: "beginner-local-rag-system"
-    description: null
-    language: "Jupyter Notebook"
-    topics: []
-    stars_fact: 713
-    first_seen: null
-    last_push: "2025-06-29"
   - name: "observable-job-agent"
     title: "observable-job-agent"
     description: null
     language: "Python"
     topics: []
-    stars_fact: 326
+    stars_fact: 329
     first_seen: null
     last_push: "2026-08-13"
+  - name: "jamwithai"
+    title: "jamwithai"
+    description: "Profile README"
+    language: null
+    topics: []
+    stars_fact: 95
+    first_seen: null
+    last_push: "2026-11-24"
+  - name: "beginner-local-rag-system"
+    title: "beginner-local-rag-system"
+    description: null
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 715
+    first_seen: null
+    last_push: "2025-06-29"
   - name: "ai-ml-small-projects"
     title: "ai-ml-small-projects"
     description: null

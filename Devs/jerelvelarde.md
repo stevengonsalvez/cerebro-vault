@@ -12,7 +12,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "10a12acb9645adcc"
   - "229b322ed982d40b"
@@ -82,6 +82,50 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "world-monitor-copilotkit"
+    title: "world-monitor-copilotkit"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 67
+    first_seen: null
+    last_push: "2026-04-01"
+  - name: "Generative-UI-Global-Hackathon-Starter-Kit"
+    title: "Generative-UI-Global-Hackathon-Starter-Kit"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 40
+    first_seen: null
+    last_push: "2026-05-09"
+  - name: "visualize-skill"
+    title: "visualize-skill"
+    description: "Claude Code skill: turn data, concepts, or processes into a polished visualization — saved as self-contained code and exported to a 16:9 image (any aspect ratio). Inspired by CopilotKit/OpenGenerativeUI."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-06-16"
+  - name: "cutroom"
+    title: "cutroom"
+    description: "Gemini 4 Argon SF Hackathon: tracks, judging criteria, technical resources, prizes, and participant benefits."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-10-26"
+  - name: "directors-gallery-plugin"
+    title: "directors-gallery-plugin"
+    description: "directors.gallery for Claude Code, Codex and ChatGPT: launch films taken apart shot by shot, for your agent."
+    language: "JavaScript"
+    topics:
+      - "claude-code-plugin"
+      - "codex-plugin"
+      - "launch-video"
+      - "mcp"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-27"
   - name: "chiefclaw"
     title: "chiefclaw"
     description: null
@@ -90,46 +134,6 @@ repos:
     stars_fact: 3
     first_seen: null
     last_push: "2026-02-25"
-  - name: "awesome-openclaw-apps"
-    title: "awesome-openclaw-apps"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-03-12"
-  - name: "vibecore"
-    title: "vibecore"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2025-09-20"
-  - name: "naaf-research-agents"
-    title: "naaf-research-agents"
-    description: "National AI Assessment Framework Deep Research Agents"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-02-22"
-  - name: "chalk-skills"
-    title: "chalk-skills"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-05-10"
-  - name: "adkflow"
-    title: "adkflow"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2025-06-06"
 ---
 
 # jerelvelarde

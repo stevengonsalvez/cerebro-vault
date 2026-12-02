@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [0, 1, 5, 5, 6, 0, 0, 3, 0, 1, 0, 4, 0]
+pushes_per_week: [0, 3, 4, 4, 6, 0, 0, 3, 0, 1, 0, 4, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,20 @@ reasons:
   - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "kauko"
+    title: "kauko"
+    description: "Follow and direct your coding agents from any browser. End-to-end encrypted, self-hostable, works with any ACP agent."
+    language: "TypeScript"
+    topics:
+      - "acp"
+      - "cloudflare-workers"
+      - "coding-agents"
+      - "end-to-end-encryption"
+      - "pwa"
+      - "self-hosted"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "niche-jobs-atlas"
     title: "niche-jobs-atlas"
     description: "小众职业图鉴：把冷门职业当成稀有物种来观察的野外手册。30 种少有人知的职业，每一条事实都注明来源。"
@@ -134,7 +148,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-02"
   - name: "genedai.md"
     title: "genedai.md"
     description: "Gene Dai — Personal Homepage"
@@ -142,23 +156,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "website2markdown"
-    title: "website2markdown"
-    description: "Convert any URL to clean Markdown. Cloudflare Worker with 14 site adapters, MCP Server, Agent Skills, llms.txt. Open source, Apache-2.0. https://mdget.dev"
-    language: "TypeScript"
-    topics:
-      - "ai-agents"
-      - "cloudflare-workers"
-      - "llms-txt"
-      - "markdown"
-      - "mcp"
-      - "typescript"
-      - "url-to-markdown"
-      - "web-scraping"
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-01"
 ---
 
 # Digidai

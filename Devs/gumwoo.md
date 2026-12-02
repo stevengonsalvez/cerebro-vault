@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [1, 4, 9, 34, 11, 6, 11, 8, 0, 0, 0, 2, 0]
+pushes_per_week: [1, 4, 10, 33, 11, 17, 4, 4, 0, 0, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,14 +78,22 @@ reasons:
   - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "toy"
+    title: "toy"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "claude-skills"
     title: "claude-skills"
-    description: "실무에서 직접 만들어 쓰는 Claude Code skill 모음. skill마다 설계 이유와 검증 과정을 함께 정리했습니다."
+    description: "직접 만들어 쓰는 Claude Code skill 모음. skill마다 설계 이유와 검증 과정을 함께 정리했습니다."
     language: "JavaScript"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-11-26"
   - name: "order-fulfillment-sync"
     title: "order-fulfillment-sync"
     description: null
@@ -109,7 +117,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-04"
+    last_push: "2026-11-29"
   - name: "internal-ai-chatbot"
     title: "internal-ai-chatbot"
     description: "사내 문서 기반으로 답변을 생성하는 RAG 기반 AI 챗봇 서비스"
@@ -118,14 +126,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-24"
-  - name: "OTT"
-    title: "OTT"
-    description: "전 세계 사용자에게 영상을 빠르게 전달하면서도 콘텐츠별 국가·구독·계약 조건에 따라 접근을 통제하는 글로벌 OTT 플랫폼"
-    language: "Java"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
 ---
 
 # gumwoo

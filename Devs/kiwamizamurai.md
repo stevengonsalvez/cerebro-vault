@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "0b22ca37fd3884c9"
 pushes_per_week: [0, 0, 1, 4, 4, 6, 0, 1, 0, 0, 0, 0, 0]
@@ -77,6 +77,32 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "kakei-kessan"
+    title: "kakei-kessan"
+    description: "家計を上場企業の開示書類の様式で書く Typst テンプレート集"
+    language: "Typst"
+    topics:
+      - "accounting"
+      - "balance-sheet"
+      - "bookkeeping"
+      - "budgeting"
+      - "cash-flow"
+      - "claude-code"
+      - "claude-skills"
+      - "financial-report"
+      - "financial-statements"
+      - "household-budget"
+      - "investor-relations"
+      - "japan"
+      - "japanese"
+      - "kakeibo"
+      - "personal-finance"
+      - "typst"
+      - "typst-template"
+      - "yaml"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "llm-sakura"
     title: "llm-sakura"
     description: "LLM plugin for chat and embedding models hosted by Sakura Internet's Sakura AI Engine (さくらのAI Engine): GLM, DeepSeek, gpt-oss, Qwen, Kimi"
@@ -139,7 +165,7 @@ repos:
       - "wezterm"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-13"
+    last_push: "2026-11-30"
   - name: "image2grid"
     title: "image2grid"
     description: "Grid-like images/gifs for Pinned Gists"
@@ -152,34 +178,6 @@ repos:
     stars_fact: 8
     first_seen: null
     last_push: "2026-05-19"
-  - name: "boki-algebra-book"
-    title: "boki-algebra-book"
-    description: "A textbook that teaches university mathematics through double-entry bookkeeping, with the main theorems formalized in Lean 4."
-    language: "TeX"
-    topics:
-      - "abstract-algebra"
-      - "accounting"
-      - "bookkeeping"
-      - "category-theory"
-      - "double-entry-accounting"
-      - "double-entry-bookkeeping"
-      - "education"
-      - "formal-verification"
-      - "graph-theory"
-      - "group-theory"
-      - "lean4"
-      - "linear-algebra"
-      - "mathematics"
-      - "mathlib"
-      - "open-textbook"
-      - "quarto"
-      - "quarto-book"
-      - "textbook"
-      - "theorem-proving"
-      - "undergraduate"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-17"
 ---
 
 # kiwamizamurai

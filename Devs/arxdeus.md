@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [0, 2, 7, 7, 8, 7, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 2, 10, 4, 8, 7, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,19 @@ reasons:
   - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "jcode-maki-migrator"
+    title: "jcode-maki-migrator"
+    description: "Move local session history between Maki and Jcode with a Rust CLI"
+    language: "Rust"
+    topics:
+      - "cli"
+      - "jcode"
+      - "maki"
+      - "migration"
+      - "rust"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "xcross"
     title: "xcross"
     description: "Run and debug cross-platform (Flutter/CMP) iOS apps from Windows or Linux - no Xcode, no macOS"
@@ -93,56 +106,63 @@ repos:
       - "wsl"
       - "xcode"
       - "xtool"
-    stars_fact: 171
+    stars_fact: 181
     first_seen: null
-    last_push: "2026-11-22"
-  - name: "typhon"
-    title: "typhon"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-20"
-  - name: "xcross_gen_snapshot"
-    title: "xcross_gen_snapshot"
-    description: "Prebuilt iOS AOT gen_snapshot compilers for Linux and Windows hosts, used by xcross"
-    language: "Dart"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-13"
-  - name: "pureflow"
-    title: "pureflow"
-    description: "A reactive state management library for Dart and Flutter, provides a minimal and type-safe reactive state management solution"
+    last_push: "2026-11-30"
+  - name: "cloudpayments_sdk"
+    title: "cloudpayments_sdk"
+    description: "CloudPayments for Flutter: card validation, cryptogram generation through the official native iOS and Android SDKs, the Payment API, and 3-D Secure in a native WebView."
     language: "Dart"
     topics:
+      - "acquiring"
+      - "cloudpayments"
+      - "cloudpayments-sdk"
       - "dart"
+      - "dartlang"
       - "flutter"
-      - "pipeline"
-      - "reactive"
-      - "state"
-      - "state-management"
-      - "stream"
-    stars_fact: 3
+      - "pay"
+      - "payments"
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-08-30"
+    last_push: "2026-07-26"
+  - name: "arxdeus_lints"
+    title: "arxdeus_lints"
+    description: "A strict, opinionated set of Dart and Flutter analysis options, adopted with one include line."
+    language: "Dart"
+    topics:
+      - "analysis-options"
+      - "analyzer"
+      - "dart"
+      - "dart-package"
+      - "flutter"
+      - "linter"
+      - "lints"
+      - "static-analysis"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-09-21"
   - name: "xcross_examples"
     title: "xcross_examples"
     description: "Example apps for xcross CI"
     language: "Dart"
     topics: []
-    stars_fact: 0
+    stars_fact: 1
     first_seen: null
     last_push: "2026-10-10"
-  - name: "mcp-utm"
-    title: "mcp-utm"
-    description: "MCP server for UTM virtual machine management via AppleScript"
-    language: "Python"
-    topics: []
-    stars_fact: 0
+  - name: "sensitive"
+    title: "sensitive"
+    description: "Analyzer plugin that keeps @Sensitive values out of logs: no interpolation, toString, logging sink or exception message."
+    language: "Dart"
+    topics:
+      - "analyzer-plugin"
+      - "dart"
+      - "dart-package"
+      - "lints"
+      - "security"
+      - "static-analysis"
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-10-09"
+    last_push: "2026-11-01"
 ---
 
 # arxdeus

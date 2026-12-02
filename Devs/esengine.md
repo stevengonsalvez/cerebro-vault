@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "b5590ec052a4f771"
-pushes_per_week: [6, 8, 30, 137, 94, 116, 44, 32, 0, 2, 2, 5, 1]
+pushes_per_week: [6, 9, 34, 141, 85, 140, 28, 24, 0, 2, 2, 5, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,6 +77,14 @@ reasons:
   - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "homebrew-kite"
+    title: "homebrew-kite"
+    description: "Homebrew tap for Kite, the terminal app"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
   - name: "estella"
     title: "estella"
     description: "A fast 2D and 3D game engine — TypeScript SDK, C++/WebAssembly core, visual editor. Ship one project to web, desktop, WeChat MiniGames, playable ads, and native Android / iOS."
@@ -97,9 +105,35 @@ repos:
       - "webgl"
       - "webgpu"
       - "wechat-minigame"
-    stars_fact: 1316
+    stars_fact: 1338
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-02"
+  - name: "kite-ide"
+    title: "kite-ide"
+    description: "A native AI agent workspace for code and everyday work."
+    language: "Rust"
+    topics:
+      - "ai"
+      - "ai-agent"
+      - "ai-ide"
+      - "byok"
+      - "code-editor"
+      - "coding-agent"
+      - "desktop-app"
+      - "developer-tools"
+      - "ide"
+      - "llm"
+      - "macos"
+      - "mcp"
+      - "ollama"
+      - "rust"
+      - "solidjs"
+      - "tauri"
+      - "typescript"
+      - "windows"
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-12-02"
   - name: "estella-space-frigate"
     title: "estella-space-frigate"
     description: "A 3D space game where every model, texture, sound and the HUD comes from recipes, baked in your browser - play it in one 3.4 MB HTML file. Made with the Estella engine."
@@ -127,22 +161,6 @@ repos:
     stars_fact: 3
     first_seen: null
     last_push: "2026-11-12"
-  - name: "xiaoban"
-    title: "xiaoban"
-    description: "A local-first everyday assistant for phone and desktop"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-11-02"
-  - name: "nova-ecs-render-three"
-    title: "nova-ecs-render-three"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2025-07-25"
 ---
 
 # esengine

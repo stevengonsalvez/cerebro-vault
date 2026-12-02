@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "90688bf127241ceb"
-pushes_per_week: [0, 2, 4, 2, 8, 5, 2, 4, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 2, 6, 0, 8, 6, 4, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "bond-observatory"
+    title: "bond-observatory"
+    description: "信用事件行情图览｜比较信用债成交、估值、换手率与筹码分布，支持按券筛选和历史行情复核。"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "tuvis"
     title: "tuvis"
     description: "Tuvis(兔维斯) — desktop mission control for AI coding agents: live session monitoring, remote injection, Skill/MCP management & usage ledger. One hub for Claude Code, Codex, OpenCode & more."
@@ -100,7 +108,7 @@ repos:
       - "usage-tracking"
     stars_fact: 101
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "local-datasource"
     title: "local-datasource"
     description: "通过本地MCP，调用免费 API 查询金融市场、宏观经济与学术论文数据"
@@ -137,15 +145,7 @@ repos:
       - "dsh-plugin"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-10-07"
-  - name: "parallel-read-papers"
-    title: "parallel-read-papers"
-    description: "把英文论文 PDF 翻译成中文，四态输出：对开双栏中英对照 PDF（左英右中逐段对齐）、中文单栏 PDF、双语 Markdown、中文 Markdown"
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-12"
+    last_push: "2026-11-24"
 ---
 
 # jarvislee90s-dot

@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [12, 18, 21, 12, 21, 1, 2, 14, 0, 1, 0, 2, 0]
+pushes_per_week: [12, 19, 20, 12, 21, 1, 4, 12, 0, 1, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,6 +78,14 @@ reasons:
   - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "narsil"
+    title: "narsil"
+    description: "Just enough harness: a daemon that runs your agents and a terminal UI that attaches to it"
+    language: "Rust"
+    topics: []
+    stars_fact: 34
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "llmfit"
     title: "llmfit"
     description: "Hundreds of models & providers. One command to find what runs on your hardware."
@@ -89,25 +97,33 @@ repos:
       - "mlx"
       - "skill"
       - "unsloth"
-    stars_fact: 39282
+    stars_fact: 39528
     first_seen: "2026-08-18T06:00:11.656121+00:00"
-    last_push: "2026-11-24"
-  - name: "llmserve"
-    title: "llmserve"
-    description: "A simple TUI for serving local LLM models. Pick a model, pick a backend, serve it"
-    language: "Rust"
-    topics: []
-    stars_fact: 429
-    first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "llama-panel"
     title: "llama-panel"
     description: "A MacOS llama-server command centre"
     language: "JavaScript"
     topics: []
-    stars_fact: 75
+    stars_fact: 77
     first_seen: null
     last_push: "2026-11-23"
+  - name: "llmserve"
+    title: "llmserve"
+    description: "A simple TUI for serving local LLM models. Pick a model, pick a backend, serve it"
+    language: "Rust"
+    topics: []
+    stars_fact: 430
+    first_seen: null
+    last_push: "2026-11-24"
+  - name: "homebrew-narsil"
+    title: "homebrew-narsil"
+    description: "Homebrew tap for narsil"
+    language: "Ruby"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "website"
     title: "website"
     description: null
@@ -116,29 +132,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-04"
-  - name: "axjns-k8s-local-llm"
-    title: "axjns-k8s-local-llm"
-    description: "From zero to serving a model on Kubernetes, on your own machine: kind, llmfit, Ollama, GPUs (Intel Arc, NVIDIA, AMD) and k8sgpt. Tested, with real output."
-    language: "HTML"
-    topics: []
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-11-03"
-  - name: "repo-steward"
-    title: "repo-steward"
-    description: "An autonomous agent for open-source repository management — triages issues, reviews PRs across iterations, watches your sites, and escalates only the decisions that are yours"
-    language: "Python"
-    topics:
-      - "ai-agent"
-      - "claude-code"
-      - "developer-tools"
-      - "github-automation"
-      - "maintainer-tools"
-      - "open-source-maintenance"
-      - "repository-management"
-    stars_fact: 32
-    first_seen: null
-    last_push: "2026-11-20"
 ---
 
 # AlexsJones

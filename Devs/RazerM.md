@@ -8,8 +8,8 @@ provenance_repos:
   - "astral-sh/uv"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "30e283a9b3f70e35"
 pushes_per_week: [0, 2, 0, 1, 3, 1, 0, 1, 0, 0, 0, 0, 0]
@@ -76,62 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "sqlalchemy_aio"
-    title: "sqlalchemy_aio"
-    description: "Asyncio strategy for SQLAlchemy."
-    language: "Python"
-    topics:
-      - "async"
-      - "async-await"
-      - "asyncio"
-      - "python"
-      - "sqlalchemy"
-    stars_fact: 297
-    first_seen: null
-    last_push: "2022-02-14"
-  - name: "APDL-Syntax"
-    title: "APDL-Syntax"
-    description: "APDL (ANSYS) syntax highlighting package for Sublime Text."
-    language: null
-    topics: []
-    stars_fact: 15
-    first_seen: null
-    last_push: "2022-08-31"
-  - name: "keyring-gitlab-pypi"
-    title: "keyring-gitlab-pypi"
-    description: "keyring backend for GitLab package indexes"
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-01"
-  - name: "parver"
-    title: "parver"
-    description: "Parse and manipulate version numbers."
-    language: "Python"
-    topics:
-      - "pep440"
-      - "version"
-    stars_fact: 48
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "represent"
-    title: "represent"
-    description: "Create __repr__ automatically or declaratively."
-    language: "Python"
-    topics: []
-    stars_fact: 13
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "orbital"
-    title: "orbital"
-    description: "High level orbital mechanics package."
-    language: "Python"
-    topics: []
-    stars_fact: 102
-    first_seen: null
-    last_push: "2026-02-11"
+repos: []
 ---
 
 # RazerM

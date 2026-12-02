@@ -11,7 +11,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-11-29T07:04:44.914068+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3eacb4655aba2497"
   - "f0fa1fe670d03028"
@@ -80,28 +80,28 @@ reasons:
   - "activity: 1 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
-  - name: "sx1262-adsb"
-    title: "sx1262-adsb"
-    description: "ADSB receiver abusing the SX1262 LoRa chip capabilities"
-    language: "C"
-    topics: []
-    stars_fact: 22
-    first_seen: null
-    last_push: "2026-11-20"
   - name: "ds4"
     title: "ds4"
     description: "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm"
     language: "C"
     topics: []
-    stars_fact: 24439
+    stars_fact: 24506
     first_seen: "2026-08-04T06:00:05.826189+00:00"
     last_push: "2026-11-08"
+  - name: "botlib"
+    title: "botlib"
+    description: "C Telegram bot framework"
+    language: "C"
+    topics: []
+    stars_fact: 845
+    first_seen: null
+    last_push: "2026-02-02"
   - name: "kilo"
     title: "kilo"
     description: "A text editor in less than 1000 LOC with syntax highlight and search."
     language: "C"
     topics: []
-    stars_fact: 9254
+    stars_fact: 9270
     first_seen: null
     last_push: "2025-01-04"
   - name: "smallchat"
@@ -109,23 +109,23 @@ repos:
     description: "A minimal programming example for a chat server"
     language: "C"
     topics: []
-    stars_fact: 7477
+    stars_fact: 7478
     first_seen: null
     last_push: "2024-01-27"
-  - name: "linenoise"
-    title: "linenoise"
-    description: "A small self-contained alternative to readline and libedit"
+  - name: "qwen-asr"
+    title: "qwen-asr"
+    description: "C inference for Qwen3-ASR 0.6b and 1.7b transcriptions models"
     language: "C"
     topics: []
-    stars_fact: 4375
+    stars_fact: 641
     first_seen: null
-    last_push: "2026-05-02"
+    last_push: "2026-10-01"
   - name: "h3.c"
     title: "h3.c"
     description: "MiniMax H3 inference engine for Mac computers"
     language: "C"
     topics: []
-    stars_fact: 3097
+    stars_fact: 3108
     first_seen: "2026-08-11T06:00:08.519332+00:00"
     last_push: "2026-08-11"
 ---

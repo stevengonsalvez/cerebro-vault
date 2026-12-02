@@ -8,11 +8,11 @@ provenance_repos:
   - "abi/screenshot-to-code"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "ef17663e884139a8"
-pushes_per_week: [1, 12, 16, 11, 17, 18, 1, 1, 0, 0, 0, 3, 0]
+pushes_per_week: [1, 17, 13, 10, 16, 18, 1, 1, 0, 0, 0, 3, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,77 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "zero-share"
-    title: "zero-share"
-    description: "A secure P2P file sharing using WebRTC without server-side need."
-    language: "JavaScript"
-    topics:
-      - "astro"
-      - "data-sharing"
-      - "data-transfer"
-      - "file-sharing"
-      - "file-transfer"
-      - "hacktoberfest"
-      - "p2p"
-      - "svelte"
-      - "webrtc"
-    stars_fact: 152
-    first_seen: null
-    last_push: "2026-11-11"
-  - name: "threejs-merry-christmas"
-    title: "threejs-merry-christmas"
-    description: "3D Christmas Theme by Three.js"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2022-12-25"
-  - name: "zerocoach"
-    title: "zerocoach"
-    description: "An open-source, privacy-first AI health coach. Features offline mobile LLM inference, visual nutrition tracking, wearable sync, and adaptive lifestyle."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-11-06"
-  - name: "cross-clipboard"
-    title: "cross-clipboard"
-    description: "An open source cross-platform clipboard sharing."
-    language: "Go"
-    topics:
-      - "clipboard"
-      - "golang"
-      - "hacktoberfest"
-      - "libp2p"
-      - "p2p"
-      - "tview"
-    stars_fact: 56
-    first_seen: null
-    last_push: "2025-05-17"
-  - name: "ntsd"
-    title: "ntsd"
-    description: "My Github Profile"
-    language: null
-    topics:
-      - "github-profile"
-      - "github-profile-readme"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-22"
-  - name: "ntsd.dev"
-    title: "ntsd.dev"
-    description: "My website created by Jekyll and Tailwind"
-    language: "Astro"
-    topics:
-      - "blog"
-      - "giscus"
-      - "gulp"
-      - "jekyll"
-      - "tailwind"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-22"
+repos: []
 ---
 
 # ntsd

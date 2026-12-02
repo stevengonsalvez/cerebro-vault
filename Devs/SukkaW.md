@@ -8,11 +8,11 @@ provenance_repos:
   - "abi/screenshot-to-code"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "ef17663e884139a8"
-pushes_per_week: [0, 2, 7, 10, 8, 4, 3, 3, 0, 0, 0, 1, 0]
+pushes_per_week: [0, 4, 7, 9, 7, 4, 5, 1, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,74 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "Surge"
-    title: "Surge"
-    description: "Rule Snippet & Rule Set for Surge / Mihomo (Clash.Meta) / Clash Premium (Dreamacro) / sing-box / Surfboard for Android / Stash"
-    language: "TypeScript"
-    topics:
-      - "clash"
-      - "clash-meta"
-      - "clash-premium"
-      - "clash-rules"
-      - "hacktoberfest"
-      - "mihomo"
-      - "mihomo-rules"
-      - "ruleset"
-      - "sing-box"
-      - "sing-box-ruleset"
-      - "stash"
-      - "surfboard"
-      - "surge"
-      - "surge-rules"
-    stars_fact: 4724
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "hikyaku"
-    title: "hikyaku"
-    description: "A high-performance multiplexing proxy that stays lightning fast and highly reliable everywhere, from fiber broadband to lossy in-flight Wi-Fi."
-    language: "Go"
-    topics: []
-    stars_fact: 119
-    first_seen: null
-    last_push: "2026-11-15"
-  - name: "tailproxy"
-    title: "tailproxy"
-    description: "`tailproxy` is a docker that exposes the Tailscale network via Snell/SOCKS5 Proxy"
-    language: "Shell"
-    topics: []
-    stars_fact: 66
-    first_seen: null
-    last_push: "2026-04-06"
-  - name: "OpenCore-Document-zh_Hans"
-    title: "OpenCore-Document-zh_Hans"
-    description: "[非官方/Unofficial] OpenCore Bootloader 参考手册简体中文翻译"
-    language: "JavaScript"
-    topics:
-      - "documentation"
-      - "hackintosh"
-      - "opencore"
-      - "opencore-efi"
-      - "zh-cn"
-    stars_fact: 307
-    first_seen: null
-    last_push: "2026-07-30"
-  - name: "Make-Bilibili-Great-Than-Ever-Before"
-    title: "Make-Bilibili-Great-Than-Ever-Before"
-    description: "A fork of the userscript \"Make Bilibili Great Again\", but with some experimental features"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1003
-    first_seen: null
-    last_push: "2026-11-01"
-  - name: "chnroutes2-optimized"
-    title: "chnroutes2-optimized"
-    description: "Better aggregated chnroutes, but even better"
-    language: "HTML"
-    topics: []
-    stars_fact: 25
-    first_seen: null
-    last_push: "2026-11-25"
+repos: []
 ---
 
 # SukkaW

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [0, 2, 2, 17, 2, 1, 0, 5, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 2, 6, 13, 2, 1, 3, 2, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -91,9 +91,9 @@ repos:
       - "menu-bar-app"
       - "sample-rate"
       - "swift"
-    stars_fact: 11
+    stars_fact: 12
     first_seen: null
-    last_push: "2026-10-30"
+    last_push: "2026-11-26"
   - name: "overflow"
     title: "overflow"
     description: "OBS Studio plugin that sends program video and audio to Apple TVs and Roku TVs in other rooms over AirPlay. For overflow rooms, lobbies and multi-room church AV."
@@ -116,7 +116,7 @@ repos:
       - "windows"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-14"
+    last_push: "2026-11-25"
   - name: "projection-mirror"
     title: "projection-mirror"
     description: "Mirror a Mac display to Panasonic PT-F300-family network projectors over LAN — independent, unofficial interoperability tool"

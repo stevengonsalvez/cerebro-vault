@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "e6357f1e7e944cc8"
-pushes_per_week: [0, 2, 0, 2, 3, 14, 3, 3, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 2, 1, 1, 3, 17, 1, 2, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,45 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "rairakku"
+    title: "rairakku"
+    description: "秋田・由利本荘のWeb制作「ライラック」の公式サイト（rairakku.com）"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "model-reviewer"
+    title: "model-reviewer"
+    description: "3Dモデル（GLB）を確かめて部品を動かし、注釈を残して書き出す小さなRust製アプリ（初期版） | Review and lightly edit GLB 3D models (small Rust desktop app, early version)"
+    language: "Rust"
+    topics:
+      - "3d"
+      - "3d-viewer"
+      - "egui"
+      - "glb"
+      - "gltf"
+      - "rust"
+      - "wgpu"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "kamoku"
+    title: "kamoku"
+    description: "日本の個人事業主向けのローカル会計ソフト（Rust製OSS・最初のアルファ版）| Local-first double-entry bookkeeping for Japanese sole proprietors, in Rust (alpha)"
+    language: "Rust"
+    topics:
+      - "accounting"
+      - "bookkeeping"
+      - "double-entry"
+      - "invoice"
+      - "japan"
+      - "local-first"
+      - "open-source"
+      - "rust"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-26"
   - name: "zaridasu-oss"
     title: "zaridasu-oss"
     description: "Zaridasu: a citizen-science web app for recording invasive crayfish and bullfrog sightings in Akita, Japan. Source only - no production data or credentials."
@@ -92,7 +131,7 @@ repos:
       - "typescript"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-11-30"
   - name: "rill-chat"
     title: "rill-chat"
     description: "チャンネル・スレッド・個別メッセージで会話できる、Rust製のセルフホスト型チームチャット"
@@ -114,54 +153,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-19"
-  - name: "hundred-days"
-    title: "hundred-days"
-    description: "1日1個、AIと一緒にWebアプリを作って公開する100日チャレンジ。登録なし・無料で使えて、ソースコードと制作記録つき。 / One web app a day for 100 days, built with AI. Free, no sign-up, with source code and build logs."
-    language: "JavaScript"
-    topics:
-      - "100daysofcode"
-      - "ai-assisted-development"
-      - "browser-game"
-      - "build-in-public"
-      - "canvas"
-      - "cloudflare-pages"
-      - "japanese"
-      - "javascript"
-      - "playwright"
-      - "puzzle-game"
-      - "threejs"
-      - "vanilla-js"
-      - "web-apps"
-      - "web-audio-api"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "kamakura-no-zanka"
-    title: "kamakura-no-zanka"
-    description: "残火の鎌倉 — 隠れ谷の灯。ブラウザで遊べる三人称の時代劇アクション（Three.js・ビルド不要）。A third-person samurai action prototype for the browser (Three.js, no build step). Code MIT / art and story CC BY 4.0."
-    language: "JavaScript"
-    topics:
-      - "action-game"
-      - "browser-game"
-      - "game-development"
-      - "japan"
-      - "javascript"
-      - "no-build"
-      - "samurai"
-      - "third-person"
-      - "threejs"
-      - "webgl"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-22"
-  - name: "meibo"
-    title: "meibo"
-    description: "Local-first sales-list CRM built with Rust and SQLite"
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
 ---
 
 # haranishi

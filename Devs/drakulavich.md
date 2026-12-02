@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [4, 15, 18, 72, 24, 2, 7, 9, 0, 0, 0, 4, 0]
+pushes_per_week: [5, 14, 18, 73, 23, 7, 3, 8, 0, 0, 0, 4, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,25 @@ reasons:
   - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "oura-cli"
+    title: "oura-cli"
+    description: "Own your Oura Ring data — local CLI with TTY-aware output and JSON manifest, built for humans and AI agents"
+    language: "TypeScript"
+    topics:
+      - "ai-agent"
+      - "bun"
+      - "cli"
+      - "health"
+      - "mcp"
+      - "openclaw"
+      - "oura"
+      - "oura-ring"
+      - "quantified-self"
+      - "sleep"
+      - "typescript"
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "kesha-voice-kit"
     title: "kesha-voice-kit"
     description: "Kesha listens and talks back: local speech to text and text to speech for agents and scripts, fastest on Apple Silicon."
@@ -104,7 +123,7 @@ repos:
       - "voice"
     stars_fact: 82
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "bite-the-diff"
     title: "bite-the-diff"
     description: "🐘 bite-the-diff flags a PR that is too big to review and says how to cut it into bites: one comment, a soft status, a red check at the top."
@@ -122,26 +141,7 @@ repos:
       - "typescript"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
-  - name: "oura-cli"
-    title: "oura-cli"
-    description: "Own your Oura Ring data — local CLI with TTY-aware output and JSON manifest, built for humans and AI agents"
-    language: "TypeScript"
-    topics:
-      - "ai-agent"
-      - "bun"
-      - "cli"
-      - "health"
-      - "mcp"
-      - "openclaw"
-      - "oura"
-      - "oura-ring"
-      - "quantified-self"
-      - "sleep"
-      - "typescript"
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-11-08"
+    last_push: "2026-11-27"
   - name: "uae-news-digest"
     title: "uae-news-digest"
     description: "Ranked UAE news briefings for terminals, scripts, and agents. Google News RSS in, deduped digest or JSON out."
@@ -175,7 +175,7 @@ repos:
       - "statusline"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-02"
   - name: "bowser"
     title: "bowser"
     description: "bowser gives your AI agent a browser on your Mac: nothing to install beyond Bun, and snapshots never show a password's value."

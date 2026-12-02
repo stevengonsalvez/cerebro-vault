@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [1, 1, 2, 3, 1, 3, 2, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 1, 2, 3, 1, 5, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,16 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "flutter_widget_from_html"
+    title: "flutter_widget_from_html"
+    description: "Flutter package to render html as widgets that supports hyperlink, image, audio, video, iframe and many other tags."
+    language: "Dart"
+    topics:
+      - "flutter"
+      - "html"
+    stars_fact: 782
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "android-notification-listener"
     title: "android-notification-listener"
     description: null
@@ -88,16 +98,6 @@ repos:
     stars_fact: 6
     first_seen: null
     last_push: "2025-08-10"
-  - name: "flutter_widget_from_html"
-    title: "flutter_widget_from_html"
-    description: "Flutter package to render html as widgets that supports hyperlink, image, audio, video, iframe and many other tags."
-    language: "Dart"
-    topics:
-      - "flutter"
-      - "html"
-    stars_fact: 782
-    first_seen: null
-    last_push: "2026-11-23"
   - name: "chat-dl"
     title: "chat-dl"
     description: "A command-line tool to download and convert AI chat conversations to markdown format."
@@ -109,7 +109,7 @@ repos:
       - "markdown"
     stars_fact: 5
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-01"
   - name: "dvhcvn"
     title: "dvhcvn"
     description: "Bộ dữ liệu các đơn vị hành chính Việt Nam (3 cấp)"
@@ -124,7 +124,7 @@ repos:
       - "wards"
     stars_fact: 342
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-30"
   - name: "flutter-progressive_jpeg"
     title: "flutter-progressive_jpeg"
     description: "This is a PoC to show how to download and display a progressive JPEG image in Flutter."

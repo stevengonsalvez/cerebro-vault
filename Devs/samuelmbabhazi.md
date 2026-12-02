@@ -8,8 +8,8 @@ provenance_repos:
   - "abhigyanpatwari/GitNexus"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3c90af76cbde0363"
 pushes_per_week: [0, 0, 0, 0, 0, 4, 1, 0, 0, 0, 1, 8, 0]
@@ -76,57 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "nest-graceful-shutdown-repro"
-    title: "nest-graceful-shutdown-repro"
-    description: "Reproduction: handlers in flight lose their reply when a NestJS microservice closes (Redis, MQTT, RabbitMQ, NATS, TCP)"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-12"
-  - name: "samuelmbabhazi"
-    title: "samuelmbabhazi"
-    description: "Config files for my GitHub profile."
-    language: "Python"
-    topics:
-      - "config"
-      - "github-config"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: ".github"
-    title: ".github"
-    description: "Default community health files and funding links"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-06"
-  - name: "fugaji-releases"
-    title: "fugaji-releases"
-    description: "Fugaji app downloads (Android APK releases)"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-13"
-  - name: "findit-backend"
-    title: "findit-backend"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-01-29"
-  - name: "findit"
-    title: "findit"
-    description: "Alost and found management platform for university campuses in Rwanda*"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-01-25"
+repos: []
 ---
 
 # samuelmbabhazi

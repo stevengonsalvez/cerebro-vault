@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-29T07:04:44.914068+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "78a5846a75cc0fbb"
 pushes_per_week: [0, 1, 2, 6, 0, 1, 0, 7, 0, 2, 0, 0, 0]
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 34
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-01"
   - name: "astrbot_plugin_maibot_hijack"
     title: "astrbot_plugin_maibot_hijack"
     description: "本插件将 AstrBot 作为消息聚合层，MaiBot 作为LLM 回复引擎。AstrBot 负责对接多种消息平台（QQ、Telegram、Discord 等），MaiBot 负责生成智能回复"

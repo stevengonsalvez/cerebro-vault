@@ -8,11 +8,11 @@ provenance_repos:
   - "anomalyco/opencode"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [2, 45, 31, 27, 36, 35, 17, 17, 0, 0, 12, 2, 5]
+pushes_per_week: [2, 47, 31, 26, 35, 40, 15, 14, 0, 0, 12, 6, 1]
 windows:
   "7d":
     pushes: 5
@@ -76,35 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 45 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: ".github"
-    title: ".github"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-04"
-  - name: "yordis"
-    title: "yordis"
-    description: "About me"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-07-21"
-  - name: "postcss-google-font"
-    title: "postcss-google-font"
-    description: "PostCSS plugin for import Google fonts"
-    language: "JavaScript"
-    topics:
-      - "font"
-      - "google-fonts"
-      - "postcss"
-      - "postcss-google-font"
-    stars_fact: 5
-    first_seen: null
-    last_push: "2024-06-18"
+repos: []
 ---
 
 # yordis

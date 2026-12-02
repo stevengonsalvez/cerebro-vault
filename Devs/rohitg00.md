@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4138778ebbc75ba6"
   - "7b553354eb544407"
-pushes_per_week: [1, 0, 0, 17, 21, 10, 5, 11, 0, 0, 1, 1, 0]
+pushes_per_week: [1, 0, 0, 19, 19, 10, 10, 6, 0, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -80,6 +80,31 @@ reasons:
   - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "agentmemory"
+    title: "agentmemory"
+    description: "#1 Persistent memory for AI coding agents based on real-world benchmarks"
+    language: "TypeScript"
+    topics:
+      - "agentmemory"
+      - "agents"
+      - "ai"
+      - "claude"
+      - "claudecode"
+      - "codex"
+      - "copilot"
+      - "cursor"
+      - "dsh-plugin"
+      - "genai"
+      - "harness"
+      - "hermes"
+      - "memory"
+      - "omp"
+      - "openclaw"
+      - "opencode"
+      - "pi"
+    stars_fact: 30732
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "ai-engineering-from-scratch"
     title: "ai-engineering-from-scratch"
     description: "Learn AI Engineering! Learn it. Build it. Ship it for others."
@@ -105,33 +130,34 @@ repos:
       - "transformers"
       - "tutorial"
       - "typescript"
-    stars_fact: 80011
+    stars_fact: 81391
     first_seen: "2026-07-21T06:00:01.973180+00:00"
-    last_push: "2026-11-18"
-  - name: "agentmemory"
-    title: "agentmemory"
-    description: "#1 Persistent memory for AI coding agents based on real-world benchmarks"
-    language: "TypeScript"
+    last_push: "2026-11-30"
+  - name: "k8sgames"
+    title: "k8sgames"
+    description: "Learn Kubernetes by playing. Deploy pods, fix CrashLoopBackOff, type real kubectl commands: 3D browser game, no install needed."
+    language: "JavaScript"
     topics:
-      - "agentmemory"
-      - "agents"
-      - "ai"
-      - "claude"
-      - "claudecode"
-      - "codex"
-      - "copilot"
-      - "cursor"
-      - "genai"
-      - "harness"
-      - "hermes"
-      - "memory"
-      - "omp"
-      - "openclaw"
-      - "opencode"
-      - "pi"
-    stars_fact: 30561
+      - "browser-game"
+      - "cka"
+      - "cloud-native"
+      - "containers"
+      - "devops"
+      - "education"
+      - "games"
+      - "gamification"
+      - "k8s"
+      - "k8sgames"
+      - "kubectl"
+      - "kubernetes"
+      - "kubernetes-learning"
+      - "learning"
+      - "simulation"
+      - "sre"
+      - "threejs"
+    stars_fact: 1496
     first_seen: null
-    last_push: "2026-11-18"
+    last_push: "2026-04-28"
   - name: "pro-workflow"
     title: "pro-workflow"
     description: "Claude Code learns from your corrections: self-correcting memory that compounds over 50+ sessions. Context engineering, parallel worktrees, agent teams, and 17 battle-tested skills."
@@ -156,7 +182,7 @@ repos:
       - "self-correction"
       - "workflow"
       - "worktrees"
-    stars_fact: 2970
+    stars_fact: 2973
     first_seen: null
     last_push: "2026-09-29"
   - name: "awesome-claude-design"
@@ -173,7 +199,7 @@ repos:
       - "claude-skills"
       - "design-md"
       - "design-system"
-    stars_fact: 1248
+    stars_fact: 1257
     first_seen: null
     last_push: "2026-04-23"
   - name: "awesome-claude-code-toolkit"
@@ -187,26 +213,9 @@ repos:
       - "claudecode-hooks"
       - "plugins"
       - "skills"
-    stars_fact: 2862
+    stars_fact: 2883
     first_seen: null
     last_push: "2026-05-12"
-  - name: "skillkit"
-    title: "skillkit"
-    description: "Supercharge AI coding agents with portable skills. Install, translate & share skills across Claude Code, Cursor, Codex, Copilot & 40 more"
-    language: "TypeScript"
-    topics:
-      - "agent-skills"
-      - "agentskills"
-      - "ai"
-      - "cli"
-      - "codex"
-      - "cursor"
-      - "gemini"
-      - "opencode"
-      - "skills"
-    stars_fact: 1588
-    first_seen: null
-    last_push: "2026-06-02"
 ---
 
 # rohitg00

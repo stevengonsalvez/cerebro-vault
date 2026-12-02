@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [0, 3, 4, 12, 3, 3, 0, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [0, 3, 6, 11, 2, 3, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,6 @@ reasons:
   - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "gpui-pre-ios"
-    title: "gpui-pre-ios"
-    description: "gpui-pre-ios 0.3.11 (crates.io source) with Alcyo's iPad patches"
-    language: "Rust"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-24"
   - name: "dsh-auto-continue"
     title: "dsh-auto-continue"
     description: "DSH Web UI plugin: auto-sends 「continue」 after non-human interruptions, with error classification, adaptive backoff, pause, idempotency/loop guards, resume templates, and stats—all configurable in settings UI | DSH 前端 UI 插件：非人为中断后自动发送「继续」，支持错误分类、自适应退避、暂停、幂等/循环保护、续跑模板与统计，均可在设置界面配置"
@@ -98,9 +90,40 @@ repos:
       - "dsh-plugin"
       - "plugin"
       - "web-ui"
-    stars_fact: 208
+    stars_fact: 215
     first_seen: null
-    last_push: "2026-11-20"
+    last_push: "2026-12-01"
+  - name: "Yapshire"
+    title: "Yapshire"
+    description: "Yapshire — a cozy pixel town to walk, jump, and chat together. Rust + Bevy, LAN and online multiplayer."
+    language: "Rust"
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-11-07"
+  - name: "gpui-pre-ios"
+    title: "gpui-pre-ios"
+    description: "gpui-pre-ios 0.3.11 (crates.io source) with Alcyo's iPad patches"
+    language: "Rust"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "cortex"
+    title: "cortex"
+    description: "Cognitive Rustproof — an open-source IRT-based cognitive baseline test that measures AI's impact on your thinking abilities"
+    language: "TypeScript"
+    topics:
+      - "ai-awareness"
+      - "cognitive-decline"
+      - "cognitive-test"
+      - "irt"
+      - "nextjs"
+      - "shadcn-ui"
+      - "typescript"
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-07-28"
   - name: "alcyo"
     title: "alcyo"
     description: null
@@ -108,7 +131,7 @@ repos:
     topics: []
     stars_fact: 7
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-02"
   - name: "HsiangNianian"
     title: "HsiangNianian"
     description: null
@@ -116,23 +139,7 @@ repos:
     topics: []
     stars_fact: 7
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "IntelligentMixVideo"
-    title: "IntelligentMixVideo"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "Yapshire"
-    title: "Yapshire"
-    description: "Yapshire — a cozy pixel town to walk, jump, and chat together. Rust + Bevy, LAN and online multiplayer."
-    language: "Rust"
-    topics: []
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-11-07"
+    last_push: "2026-12-01"
 ---
 
 # HsiangNianian

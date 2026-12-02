@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [16, 3, 15, 49, 32, 16, 8, 13, 0, 0, 6, 0, 0]
+pushes_per_week: [16, 3, 37, 33, 26, 21, 6, 10, 0, 0, 6, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,6 +82,14 @@ reasons:
   - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "cdk-likec4"
+    title: "cdk-likec4"
+    description: "Credential-free AWS CDK + LikeC4 TypeScript baseline with PBT, mutation testing and tla-ts formal checks"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-29"
   - name: "seminar-agentic-coding-handson-public"
     title: "seminar-agentic-coding-handson-public"
     description: "Agentic Coding講座（SBクリエイティブ）ハンズオン用リポジトリ"
@@ -105,7 +113,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-11-29"
   - name: "book-agentic-coding-examples"
     title: "book-agentic-coding-examples"
     description: "「Agentic Coding 生成AI時代のシステム開発入門」の読者向けリポジトリ"
@@ -121,15 +129,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
-  - name: "local_busmap_tokyo"
-    title: "local_busmap_tokyo"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-02"
 ---
 
 # watany-dev

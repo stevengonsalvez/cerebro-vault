@@ -8,11 +8,11 @@ provenance_repos:
   - "AstrBotDevs/AstrBot"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [4, 38, 61, 20, 148, 229, 9, 78, 0, 3, 8, 4, 0]
+pushes_per_week: [5, 39, 60, 22, 145, 231, 12, 73, 0, 3, 8, 4, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,57 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 46 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "astrbot_plugin_matrix_adapter"
-    title: "astrbot_plugin_matrix_adapter"
-    description: "stevessr🐟 自用的matrix插件，为 astrbot 设计，有问题请提issue"
-    language: "Python"
-    topics:
-      - "astrbot-plugin"
-      - "matrix"
-    stars_fact: 27
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: ".github"
-    title: ".github"
-    description: "PICO 4 Ultra temporary-root module builds and release hosting"
-    language: "HTML"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-19"
-  - name: "agent-ebpf-filter"
-    title: "agent-ebpf-filter"
-    description: null
-    language: "Go"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "custom_lib_build"
-    title: "custom_lib_build"
-    description: null
-    language: "Shell"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "hspice"
-    title: "hspice"
-    description: null
-    language: "Typst"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "sso"
-    title: "sso"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-03"
+repos: []
 ---
 
 # stevessr

@@ -11,7 +11,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "01cd6a498d377caf"
   - "02eab667df448997"
@@ -72,6 +72,7 @@ provenance:
   - "97174fffe966ea45"
   - "97c5df49eed3f0cf"
   - "9951decf1ff354d0"
+  - "9a218bb1562c9590"
   - "a3ec5261dfb4f2cd"
   - "a9972b90c90a6092"
   - "ace31f3b0bb1b6f0"
@@ -166,10 +167,52 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
-  - "provenance: 92 vault signal(s) — pass"
+  - "provenance: 93 vault signal(s) — pass"
   - "activity: 1 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "programming-typescript-answers"
+    title: "programming-typescript-answers"
+    description: "Official answers for exercises from Orielly's Programming TypeScript"
+    language: "TypeScript"
+    topics:
+      - "typescript"
+    stars_fact: 563
+    first_seen: null
+    last_push: "2021-08-10"
+  - name: "draggable"
+    title: "draggable"
+    description: "High performance, fully cross browser, full featured drag and drop in a tiny (2k gzipped), dependency-free package"
+    language: "JavaScript"
+    topics:
+      - "drag-and-drop"
+      - "microlib"
+      - "vanilla-javascript"
+    stars_fact: 207
+    first_seen: null
+    last_push: "2022-12-08"
+  - name: "json-schema-to-typescript"
+    title: "json-schema-to-typescript"
+    description: "Compile JSON Schema to TypeScript type declarations"
+    language: "TypeScript"
+    topics:
+      - "json-schema"
+      - "typescript"
+    stars_fact: 3355
+    first_seen: null
+    last_push: "2026-09-07"
+  - name: "frontend-interview-questions"
+    title: "frontend-interview-questions"
+    description: "Answers for https://borischerny.com/javascript/%22functional/programming%22/2017/06/09/Frontend-Interview-Questions.html"
+    language: "JavaScript"
+    topics:
+      - "frontend"
+      - "interview-practice"
+      - "interview-questions"
+      - "javascript"
+    stars_fact: 1147
+    first_seen: null
+    last_push: "2023-01-21"
   - name: "undux"
     title: "undux"
     description: "⚡️ Dead simple state for React. Now with Hooks support."
@@ -183,16 +226,6 @@ repos:
     stars_fact: 1560
     first_seen: null
     last_push: "2025-05-08"
-  - name: "json-schema-to-typescript"
-    title: "json-schema-to-typescript"
-    description: "Compile JSON Schema to TypeScript type declarations"
-    language: "TypeScript"
-    topics:
-      - "json-schema"
-      - "typescript"
-    stars_fact: 3354
-    first_seen: null
-    last_push: "2026-09-07"
   - name: "skymaps"
     title: "skymaps"
     description: null
@@ -201,39 +234,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2022-03-08"
-  - name: "flow-to-typescript"
-    title: "flow-to-typescript"
-    description: "Convert Flow-annotated files to TypeScript"
-    language: "TypeScript"
-    topics:
-      - "compiler"
-      - "flow"
-      - "flowtype"
-      - "javascript"
-      - "typescript"
-    stars_fact: 439
-    first_seen: null
-    last_push: "2022-12-06"
-  - name: "frontend-interview-questions"
-    title: "frontend-interview-questions"
-    description: "Answers for https://borischerny.com/javascript/%22functional/programming%22/2017/06/09/Frontend-Interview-Questions.html"
-    language: "JavaScript"
-    topics:
-      - "frontend"
-      - "interview-practice"
-      - "interview-questions"
-      - "javascript"
-    stars_fact: 1145
-    first_seen: null
-    last_push: "2023-01-21"
-  - name: "Talks"
-    title: "Talks"
-    description: "Some presentations I made or am working on"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 11
-    first_seen: null
-    last_push: "2023-01-12"
 ---
 
 # bcherny

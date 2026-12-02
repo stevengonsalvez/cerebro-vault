@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [0, 1, 5, 25, 24, 14, 10, 9, 0, 1, 0, 2, 0]
+pushes_per_week: [1, 0, 5, 26, 23, 15, 11, 7, 0, 1, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,22 +77,6 @@ reasons:
   - "activity: 34 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "vpnt"
-    title: "vpnt"
-    description: "Tray para ligar, desligar e acompanhar VPNs no macOS, Windows e Linux"
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-22"
-  - name: "soho"
-    title: "soho"
-    description: "Role-based coding agents in Herdr with an optional local plugin"
-    language: "Go"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-24"
   - name: "edger"
     title: "edger"
     description: "Secure, versioned edge runtime in Rust with Deno, WebAssembly, cPanel observability, and Kubernetes deployment."
@@ -105,9 +89,25 @@ repos:
       - "rust"
       - "serverless"
       - "webassembly"
-    stars_fact: 1
+    stars_fact: 2
     first_seen: null
     last_push: "2026-11-22"
+  - name: "vpnt"
+    title: "vpnt"
+    description: "Tray para ligar, desligar e acompanhar VPNs no macOS, Windows e Linux"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "soho"
+    title: "soho"
+    description: "Role-based coding agents in Herdr with an optional local plugin"
+    language: "Go"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "scoop-bucket"
     title: "scoop-bucket"
     description: "Personal Scoop bucket: ai-usagebar and friends"
@@ -116,7 +116,7 @@ repos:
       - "scoop-bucket"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-01"
   - name: "openpencil-capture"
     title: "openpencil-capture"
     description: "Capture rendered web UI as editable OpenPencil layers"

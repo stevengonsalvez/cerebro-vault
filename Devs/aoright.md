@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [0, 0, 6, 21, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 8, 19, 2, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,72 +77,6 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "agent0mem"
-    title: "agent0mem"
-    description: "High-precision agent memory system solving context pollution, lost-in-the-middle degradation, and temporal conflicts for AML benchmarks"
-    language: "Python"
-    topics:
-      - "agent-memory"
-      - "benchmark"
-      - "context-pollution"
-      - "llm-agents"
-      - "memory-systems"
-      - "python"
-      - "rag"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-06"
-  - name: "AgentMesh"
-    title: "AgentMesh"
-    description: "Enterprise production-grade resilient agent mesh and deterministic runtime framework for durable multi-agent execution"
-    language: "Python"
-    topics:
-      - "agent-mesh"
-      - "agentic-ai"
-      - "ai-agent"
-      - "deterministic-runtime"
-      - "distributed-systems"
-      - "durable-execution"
-      - "event-sourcing"
-      - "fault-tolerance"
-      - "mcp"
-      - "model-context-protocol"
-      - "multi-agent"
-      - "python"
-      - "service-mesh"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-01"
-  - name: "token-management"
-    title: "token-management"
-    description: "Multi-platform AI API token monitor and analytics dashboard for OpenAI, Anthropic, Gemini, and Azure"
-    language: "TypeScript"
-    topics:
-      - "analytics"
-      - "dashboard"
-      - "docker"
-      - "llm-api"
-      - "token-management"
-      - "token-monitor"
-      - "typescript"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-10-01"
-  - name: "DCL-Differentiable-Cryptographic-Language"
-    title: "DCL-Differentiable-Cryptographic-Language"
-    description: "A domain-specific language embedding automatic differentiation into compilers to optimize ZKP/FHE cryptographic circuits"
-    language: "Rust"
-    topics:
-      - "automatic-differentiation"
-      - "compiler"
-      - "cryptography"
-      - "fhe"
-      - "jax"
-      - "rust"
-      - "zkp"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-01"
   - name: "AnchorMAS"
     title: "AnchorMAS"
     description: "Multi-workspace market intelligence and strategic simulation multi-agent system built in Rust"
@@ -157,18 +91,25 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-01"
-  - name: "Algorithm-Visualizer"
-    title: "Algorithm-Visualizer"
-    description: "Interactive algorithm visualization platform for sorting, graph traversal, and dynamic programming"
-    language: "HTML"
+  - name: "local-knowledge-hub"
+    title: "local-knowledge-hub"
+    description: "Project-isolated local knowledge and persistent memory gateway for Codex, Cursor, and Antigravity via MCP"
+    language: "Python"
     topics:
-      - "algorithm-visualizer"
-      - "dynamic-programming"
-      - "education"
-      - "graph-algorithms"
-      - "javascript"
-      - "sorting-algorithms"
-    stars_fact: 2
+      - "antigravity"
+      - "claude-desktop"
+      - "codex"
+      - "cursor"
+      - "developer-tools"
+      - "knowledge-base"
+      - "local-knowledge"
+      - "macos"
+      - "mcp"
+      - "mcp-server"
+      - "model-context-protocol"
+      - "python"
+      - "source-available"
+    stars_fact: 1
     first_seen: null
     last_push: "2026-10-01"
 ---

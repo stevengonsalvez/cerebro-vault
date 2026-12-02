@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "9e2ff10d772b1e71"
-pushes_per_week: [1, 8, 6, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 9, 6, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,30 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "rules-vs-llms"
+    title: "rules-vs-llms"
+    description: "Rules vs LLMs take-home: income-tax engine and data-quality checks, each built three ways and measured"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-28"
+  - name: "keka-interview"
+    title: "keka-interview"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-26"
+  - name: "vortexknights-careline"
+    title: "vortexknights-careline"
+    description: "CareLine AI front desk on Talkdesk - Team VortexKnights"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-30"
   - name: "composio-app-research"
     title: "composio-app-research"
     description: "Agent that researches 100 SaaS apps for AI-agent toolkit readiness: auth, access gate, API surface, official MCP, with evidence, verification loops and measured accuracy."
@@ -101,30 +125,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-22"
-  - name: "pairwise"
-    title: "pairwise"
-    description: "Pairwise: verified-only, slow dating for India's early-career professionals. eLitmus product assignment."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-20"
-  - name: "agentic-universe-sde-assignment"
-    title: "agentic-universe-sde-assignment"
-    description: "Agentic Universe junior SDE take-home: Assignment B, durable campaign dispatcher"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-12"
-  - name: "platform-pulse"
-    title: "platform-pulse"
-    description: "Slack bot for data platform health, incident threads and LLM support triage, with an MCP server and a Streamlit dashboard"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-22"
 ---
 
 # dchaudhari7177

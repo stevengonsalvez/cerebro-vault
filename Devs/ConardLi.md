@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "593d8a1dc9504a09"
 pushes_per_week: [0, 0, 0, 3, 6, 1, 0, 0, 0, 0, 1, 0, 0]
@@ -88,25 +88,9 @@ repos:
       - "rag"
       - "skills"
       - "web-design"
-    stars_fact: 15741
+    stars_fact: 16118
     first_seen: "2026-08-27T06:00:05.568199+00:00"
     last_push: "2026-11-19"
-  - name: "reacticle"
-    title: "reacticle"
-    description: "An HTML article protocol for the AI era — instead of letting AI hand-write raw HTML, give it a constrained, semantic React component contract that produces stable, beautiful, interactive, self-contained HTML articles and reports."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 101
-    first_seen: null
-    last_push: "2026-06-10"
-  - name: "easy-llm-cli"
-    title: "easy-llm-cli"
-    description: "An open-source AI agent that is compatible with multiple LLM models"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1318
-    first_seen: null
-    last_push: "2026-02-05"
   - name: "easy-dataset"
     title: "easy-dataset"
     description: "A powerful tool for creating datasets for LLM fine-tuning 、RAG and Eval"
@@ -117,9 +101,17 @@ repos:
       - "javascript"
       - "llm"
       - "rag"
-    stars_fact: 15141
+    stars_fact: 15159
     first_seen: null
     last_push: "2026-05-01"
+  - name: "easy-llm-cli"
+    title: "easy-llm-cli"
+    description: "An open-source AI agent that is compatible with multiple LLM models"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1314
+    first_seen: null
+    last_push: "2026-02-05"
   - name: "easy-learn-ai"
     title: "easy-learn-ai"
     description: "Easy-to-understand AI learning resources for beginners."
@@ -128,14 +120,22 @@ repos:
     stars_fact: 1458
     first_seen: null
     last_push: "2026-07-12"
-  - name: "garden"
-    title: "garden"
-    description: "A toolbox website generated entirely by AI"
-    language: "TypeScript"
+  - name: "rag-skill"
+    title: "rag-skill"
+    description: "A Skill dedicated to local knowledge base retrieval"
+    language: "Python"
     topics: []
-    stars_fact: 7
+    stars_fact: 727
     first_seen: null
-    last_push: "2025-02-08"
+    last_push: "2026-04-25"
+  - name: "codex-rhythm"
+    title: "codex-rhythm"
+    description: "A native macOS menu bar app for monitoring Codex usage and starting the 5-hour reset countdown earlier."
+    language: "Swift"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-13"
 ---
 
 # ConardLi

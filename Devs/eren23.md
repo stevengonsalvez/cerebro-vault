@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [1, 0, 3, 6, 5, 9, 0, 6, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 0, 4, 5, 5, 9, 1, 5, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,30 @@ reasons:
   - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "openflipbook"
+    title: "openflipbook"
+    description: "Open-source flipbook.page clone — every page is an AI-generated illustration, click anywhere to explore deeper. Next.js + FastAPI + Modal. BYO keys."
+    language: "TypeScript"
+    topics:
+      - "ai-image-generation"
+      - "byo-keys"
+      - "fal-ai"
+      - "fastapi"
+      - "flipbook"
+      - "gemini-api"
+      - "generative-ai"
+      - "infinite-canvas"
+      - "ltx-video"
+      - "modal"
+      - "nano-banana"
+      - "nextjs"
+      - "openrouter"
+      - "self-hosted"
+      - "typescript"
+      - "vision-model"
+    stars_fact: 224
+    first_seen: null
+    last_push: "2026-11-11"
   - name: "sam-clip-diffusion"
     title: "sam-clip-diffusion"
     description: "SAM + CLIP + DIFFUSION for image to edit objects in images using plain text"
@@ -105,30 +129,6 @@ repos:
     stars_fact: 15
     first_seen: null
     last_push: "2023-04-14"
-  - name: "openflipbook"
-    title: "openflipbook"
-    description: "Open-source flipbook.page clone — every page is an AI-generated illustration, click anywhere to explore deeper. Next.js + FastAPI + Modal. BYO keys."
-    language: "TypeScript"
-    topics:
-      - "ai-image-generation"
-      - "byo-keys"
-      - "fal-ai"
-      - "fastapi"
-      - "flipbook"
-      - "gemini-api"
-      - "generative-ai"
-      - "infinite-canvas"
-      - "ltx-video"
-      - "modal"
-      - "nano-banana"
-      - "nextjs"
-      - "openrouter"
-      - "self-hosted"
-      - "typescript"
-      - "vision-model"
-    stars_fact: 222
-    first_seen: null
-    last_push: "2026-11-11"
   - name: "attocode"
     title: "attocode"
     description: "A series of lessons, 0 to hero ai coding agent building guide."
@@ -150,7 +150,7 @@ repos:
       - "tutorial"
     stars_fact: 17
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-01"
   - name: "open_geo_spy"
     title: "open_geo_spy"
     description: "A basic implementation of geospy"

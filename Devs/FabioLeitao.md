@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [6, 7, 2, 6, 6, 10, 4, 4, 0, 0, 0, 3, 0]
+pushes_per_week: [6, 7, 4, 4, 6, 10, 6, 2, 0, 0, 0, 3, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,20 +77,20 @@ reasons:
   - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "zero-handoff"
-    title: "zero-handoff"
-    description: "Opt-in Zero plugin: /remember, /remind and a deterministic sessionEnd log tied to --resume"
-    language: "Go"
+  - name: "FabioLeitao"
+    title: "FabioLeitao"
+    description: null
+    language: null
     topics: []
-    stars_fact: 2
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-10-14"
+    last_push: "2026-11-30"
   - name: "zero-bridge-desktop"
     title: "zero-bridge-desktop"
     description: "Desktop shell for zero-bridge: Electron sidecar, tray, notifications. Bridge core stays in zero-bridge (Go, stdlib)."
     language: "TypeScript"
     topics: []
-    stars_fact: 2
+    stars_fact: 1
     first_seen: null
     last_push: "2026-11-01"
   - name: "zero-bridge"
@@ -98,9 +98,17 @@ repos:
     description: "Local HTTP/SSE bridge and web UI for zero ACP (personal, experimental)"
     language: "Go"
     topics: []
-    stars_fact: 2
+    stars_fact: 1
     first_seen: null
     last_push: "2026-11-14"
+  - name: "zero-handoff"
+    title: "zero-handoff"
+    description: "Opt-in Zero plugin: /remember, /remind and a deterministic sessionEnd log tied to --resume"
+    language: "Go"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-14"
   - name: "selenium-robots"
     title: "selenium-robots"
     description: "Selenium Applications for monitoring robots"
@@ -117,14 +125,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2024-10-23"
-  - name: "memory-rust"
-    title: "memory-rust"
-    description: "memory-rust"
-    language: "Rust"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2024-02-02"
 ---
 
 # FabioLeitao

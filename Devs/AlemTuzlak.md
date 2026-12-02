@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [0, 1, 15, 45, 9, 30, 10, 11, 0, 0, 1, 0, 0]
+pushes_per_week: [0, 1, 27, 33, 9, 33, 11, 7, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,25 @@ reasons:
   - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "kiira"
+    title: "kiira"
+    description: "Type-check the TypeScript & JavaScript code in your Markdown against your real project — in your editor, the CLI, and CI."
+    language: "TypeScript"
+    topics:
+      - "cli"
+      - "developer-tools"
+      - "docs-as-code"
+      - "documentation"
+      - "javascript"
+      - "linter"
+      - "markdown"
+      - "monorepo"
+      - "type-checking"
+      - "typescript"
+      - "vscode-extension"
+    stars_fact: 82
+    first_seen: null
+    last_push: "2026-11-25"
   - name: "skills"
     title: "skills"
     description: "Personal AI agent skills for Claude Code, Copilot, Codex, Gemini & Cursor — turn a PR or idea into marketing content, technical Slidev presentations, courses, changelogs, and rendered videos."
@@ -99,26 +118,7 @@ repos:
       - "slidev"
     stars_fact: 45
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "kiira"
-    title: "kiira"
-    description: "Type-check the TypeScript & JavaScript code in your Markdown against your real project — in your editor, the CLI, and CI."
-    language: "TypeScript"
-    topics:
-      - "cli"
-      - "developer-tools"
-      - "docs-as-code"
-      - "documentation"
-      - "javascript"
-      - "linter"
-      - "markdown"
-      - "monorepo"
-      - "type-checking"
-      - "typescript"
-      - "vscode-extension"
-    stars_fact: 81
-    first_seen: null
-    last_push: "2026-10-22"
+    last_push: "2026-12-01"
   - name: "heddle"
     title: "heddle"
     description: "A terminal coding agent built on the TanStack AI harness"

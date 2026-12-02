@@ -8,11 +8,11 @@ provenance_repos:
   - "AgriciDaniel/claude-seo"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4f795faf4eede06c"
-pushes_per_week: [0, 0, 0, 23, 15, 6, 8, 8, 0, 1, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 35, 3, 6, 10, 6, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,25 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "axonometra"
-    title: "axonometra"
-    description: "Open-source 3D planning engine for land and marine plans. A maintained fork of NeonPlan 3D."
-    language: "TypeScript"
-    topics:
-      - "3d"
-      - "boat"
-      - "floor-plan"
-      - "hacs"
-      - "hacs-integration"
-      - "home-assistant"
-      - "lit"
-      - "marine"
-      - "signalk"
-      - "threejs"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
+repos: []
 ---
 
 # qant-au

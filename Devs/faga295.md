@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4d1450729e6ff44d"
 pushes_per_week: [0, 0, 3, 4, 1, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,30 +77,30 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "pdf-sign"
-    title: "pdf-sign"
-    description: "A simple PDF signing application."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-07-22"
   - name: "pi-extensions"
     title: "pi-extensions"
     description: "My pi-agent extensions"
     language: null
     topics: []
-    stars_fact: 1
+    stars_fact: 0
     first_seen: null
     last_push: "2026-08-06"
+  - name: "pdf-sign"
+    title: "pdf-sign"
+    description: "A simple PDF signing application."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-07-22"
   - name: "naive-ui-esm"
     title: "naive-ui-esm"
     description: null
     language: "JavaScript"
     topics: []
-    stars_fact: 3
+    stars_fact: 2
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-01"
   - name: "Fling"
     title: "Fling"
     description: "Vim-style macOS window manager"

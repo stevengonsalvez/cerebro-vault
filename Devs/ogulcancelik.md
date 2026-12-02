@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "576c6507cbdd1cf3"
   - "c87b77df69f1bb71"
-pushes_per_week: [1, 5, 3, 7, 5, 3, 1, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [1, 5, 3, 7, 5, 4, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,6 +79,30 @@ reasons:
   - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "pi-extensions"
+    title: "pi-extensions"
+    description: "Extensions for pi, the terminal-based coding agent"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 580
+    first_seen: null
+    last_push: "2026-11-04"
+  - name: "unity-bridge"
+    title: "unity-bridge"
+    description: "Minimal HTTP bridge for AI-driven Unity Editor control. Single C# file, no dependencies."
+    language: "C#"
+    topics: []
+    stars_fact: 53
+    first_seen: null
+    last_push: "2026-03-23"
+  - name: "agent-skills"
+    title: "agent-skills"
+    description: "Small, opinionated, agent-agnostic skills for coding agents"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 84
+    first_seen: null
+    last_push: "2026-10-23"
   - name: "herdr-browser"
     title: "herdr-browser"
     description: "Render a real Chromium view inside a Herdr pane and drive it over CDP."
@@ -91,33 +115,9 @@ repos:
       - "herdr-plugin"
       - "kitty-graphics"
       - "terminal"
-    stars_fact: 362
+    stars_fact: 363
     first_seen: null
     last_push: "2026-08-22"
-  - name: "agent-skills"
-    title: "agent-skills"
-    description: "Small, opinionated, agent-agnostic skills for coding agents"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 82
-    first_seen: null
-    last_push: "2026-10-23"
-  - name: "unity-bridge"
-    title: "unity-bridge"
-    description: "Minimal HTTP bridge for AI-driven Unity Editor control. Single C# file, no dependencies."
-    language: "C#"
-    topics: []
-    stars_fact: 52
-    first_seen: null
-    last_push: "2026-03-23"
-  - name: "pi-extensions"
-    title: "pi-extensions"
-    description: "Extensions for pi, the terminal-based coding agent"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 578
-    first_seen: null
-    last_push: "2026-11-04"
   - name: "herdr-plugin-github-start"
     title: "herdr-plugin-github-start"
     description: "Herdr plugin that starts Codex or Claude from a GitHub issue, PR, or discussion"

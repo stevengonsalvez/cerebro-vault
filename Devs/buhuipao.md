@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "ef17663e884139a8"
-pushes_per_week: [0, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [0, 1, 2, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,20 +77,6 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "anyproxy"
-    title: "anyproxy"
-    description: "Expose your local network and services to public safely | 安全地将你的本地网络和服务暴露到公网"
-    language: "Go"
-    topics:
-      - "firewall"
-      - "frp"
-      - "ngrok"
-      - "proxy"
-      - "router"
-      - "tunnel"
-    stars_fact: 107
-    first_seen: null
-    last_push: "2026-11-24"
   - name: "agent-console"
     title: "agent-console"
     description: "A local terminal control plane for Codex, Claude Code, and pi sessions—discover, monitor, resume, and work beside persistent workspace shells."
@@ -107,9 +93,23 @@ repos:
       - "session-manager"
       - "terminal-ui"
       - "tui"
-    stars_fact: 41
+    stars_fact: 42
     first_seen: null
-    last_push: "2026-11-20"
+    last_push: "2026-11-30"
+  - name: "anyproxy"
+    title: "anyproxy"
+    description: "Expose your local network and services to public safely | 安全地将你的本地网络和服务暴露到公网"
+    language: "Go"
+    topics:
+      - "firewall"
+      - "frp"
+      - "ngrok"
+      - "proxy"
+      - "router"
+      - "tunnel"
+    stars_fact: 107
+    first_seen: null
+    last_push: "2026-11-24"
   - name: "hidpad"
     title: "hidpad"
     description: "Use an Android phone as a Bluetooth keyboard and mouse ｜ 把安卓手机当作蓝牙键盘和鼠标来用"

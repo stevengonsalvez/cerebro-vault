@@ -8,11 +8,11 @@ provenance_repos:
   - "agent-substrate/substrate"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [0, 0, 0, 8, 18, 24, 3, 6, 0, 0, 1, 3, 1]
+pushes_per_week: [0, 0, 0, 10, 16, 26, 3, 4, 0, 0, 1, 3, 1]
 windows:
   "7d":
     pushes: 1
@@ -76,79 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "siltide"
-    title: "siltide"
-    description: "Terminal fleet monitor for GPUs, NPUs, and 13 other accelerator kinds, from utilization down to which pod is using them."
-    language: "Go"
-    topics:
-      - "accelerators"
-      - "amd"
-      - "apple-silicon"
-      - "cli"
-      - "go"
-      - "gpu"
-      - "kubernetes"
-      - "monitoring"
-      - "npu"
-      - "nvidia"
-      - "observability"
-      - "prometheus"
-      - "slurm"
-      - "terminal"
-      - "tui"
-    stars_fact: 38
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "CUDA"
-    title: "CUDA"
-    description: "Learn how a GPU works, then write CUDA code. Plain-English lessons with interactive diagrams."
-    language: "Cuda"
-    topics:
-      - "cpp"
-      - "cuda"
-      - "gpu"
-      - "gpu-computing"
-      - "gpu-optimization"
-      - "gpu-programming"
-      - "learning"
-      - "nvidia"
-      - "parallel-computing"
-    stars_fact: 119
-    first_seen: null
-    last_push: "2026-10-02"
-  - name: "pr-sync"
-    title: "pr-sync"
-    description: "Keeps my open pull requests level with their base branch"
-    language: "Shell"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-27"
-  - name: "hack"
-    title: "hack"
-    description: "hackathon"
-    language: "Go"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-10"
-  - name: "moezdil"
-    title: "moezdil"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-27"
-  - name: "openbao-credential-broker-demo"
-    title: "openbao-credential-broker-demo"
-    description: null
-    language: "Shell"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-27"
+repos: []
 ---
 
 # moezdil

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [2, 2, 4, 11, 17, 7, 0, 4, 0, 1, 0, 0, 0]
+pushes_per_week: [2, 2, 4, 12, 16, 7, 0, 4, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,17 +82,17 @@ repos:
     description: "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression."
     language: "Zig"
     topics: []
-    stars_fact: 518
+    stars_fact: 557
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "m5gpu"
-    title: "m5gpu"
-    description: null
-    language: "Objective-C"
+    last_push: "2026-12-02"
+  - name: "diskglance"
+    title: "diskglance"
+    description: "macOS menubar app and CLI that shows where disk space went and frees selected items"
+    language: "Swift"
     topics: []
-    stars_fact: 6
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-10-03"
+    last_push: "2026-11-30"
   - name: "PonyExl3"
     title: "PonyExl3"
     description: "Convert and Run Exl3 format LLM quant on Apple Silicon."
@@ -101,6 +101,22 @@ repos:
     stars_fact: 60
     first_seen: null
     last_push: "2026-08-24"
+  - name: "espresso"
+    title: "espresso"
+    description: "Espresso is a menu-bar app for running DX11-12 Windows Steam library on Apple Silicon using GPTK 4.0+ and Wine."
+    language: "Swift"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-21"
+  - name: "m5gpu"
+    title: "m5gpu"
+    description: null
+    language: "Objective-C"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-10-03"
   - name: "homebrew-tap"
     title: "homebrew-tap"
     description: "Homebrew tap for sushi"
@@ -108,23 +124,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "espresso"
-    title: "espresso"
-    description: "Espresso is a menu-bar app for running DX11-12 Windows Steam library on Apple Silicon using GPTK 4.0+ and Wine."
-    language: "Swift"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-21"
-  - name: "fancontrol"
-    title: "fancontrol"
-    description: null
-    language: "Swift"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-09-09"
+    last_push: "2026-11-26"
 ---
 
 # beamivalice

@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "234088bc43763aa2"
   - "4d1450729e6ff44d"
-pushes_per_week: [6, 5, 7, 8, 7, 7, 2, 7, 0, 0, 0, 2, 0]
+pushes_per_week: [7, 5, 6, 8, 7, 8, 3, 5, 0, 0, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -84,14 +84,6 @@ repos:
     description: "use socket.io build a chatRoom"
     language: "TypeScript"
     topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-12"
-  - name: "tryexpress"
-    title: "tryexpress"
-    description: null
-    language: "JavaScript"
-    topics: []
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-12"
@@ -101,9 +93,17 @@ repos:
     language: "JavaScript"
     topics:
       - "learn"
-    stars_fact: 2
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-01"
+  - name: "tryexpress"
+    title: "tryexpress"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-12"
   - name: "youtube-download"
     title: "youtube-download"
     description: "youtube-dl"

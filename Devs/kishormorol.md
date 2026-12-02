@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [2, 1, 9, 6, 2, 0, 3, 5, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 2, 11, 4, 1, 2, 1, 5, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,6 +78,32 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ResearchScope"
+    title: "ResearchScope"
+    description: "Open-source research intelligence for CS papers — track what matters, who drives it, what to read first, and where the research gaps are."
+    language: "Python"
+    topics:
+      - "academic"
+      - "academic-search"
+      - "arxiv"
+      - "bibliometrics"
+      - "citation-analysis"
+      - "conference-deadlines"
+      - "javascript"
+      - "literature-review"
+      - "machine-learning"
+      - "nlp"
+      - "open-source"
+      - "paper-ranking"
+      - "paper-tracking"
+      - "python"
+      - "research-dashboard"
+      - "research-gaps"
+      - "research-intelligence"
+      - "research-tools"
+    stars_fact: 113
+    first_seen: null
+    last_push: "2026-12-02"
   - name: "nirmito"
     title: "nirmito"
     description: "Software agents that take an idea to deployed, maintained software, with no human involvement after the idea. Free and open source."
@@ -127,7 +153,7 @@ repos:
       - "startup-ideas"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-14"
+    last_push: "2026-12-01"
   - name: "promptlean"
     title: "promptlean"
     description: "Open-source library of token-efficient prompts — 120 prompts, 14 categories, 3 variants each (Lean/Balanced/Max Quality). Covers code, research, creative writing, career, mental health, and more."
@@ -164,32 +190,6 @@ repos:
     stars_fact: 8
     first_seen: null
     last_push: "2026-11-10"
-  - name: "ResearchScope"
-    title: "ResearchScope"
-    description: "Open-source research intelligence for CS papers — track what matters, who drives it, what to read first, and where the research gaps are."
-    language: "Python"
-    topics:
-      - "academic"
-      - "academic-search"
-      - "arxiv"
-      - "bibliometrics"
-      - "citation-analysis"
-      - "conference-deadlines"
-      - "javascript"
-      - "literature-review"
-      - "machine-learning"
-      - "nlp"
-      - "open-source"
-      - "paper-ranking"
-      - "paper-tracking"
-      - "python"
-      - "research-dashboard"
-      - "research-gaps"
-      - "research-intelligence"
-      - "research-tools"
-    stars_fact: 112
-    first_seen: null
-    last_push: "2026-11-24"
 ---
 
 # kishormorol

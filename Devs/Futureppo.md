@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [0, 3, 1, 5, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 3, 2, 4, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "fuck_baidunetdisk"
+    title: "fuck_baidunetdisk"
+    description: "去你妈的限速，百度网盘不限速下载！"
+    language: "Go"
+    topics: []
+    stars_fact: 62
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "Free-Fly"
+    title: "Free-Fly"
+    description: "白嫖免费加速ip用于科学上网"
+    language: "Python"
+    topics: []
+    stars_fact: 17
+    first_seen: null
+    last_push: "2026-06-04"
   - name: "antigravity_bypass"
     title: "antigravity_bypass"
     description: "Google Antigravity MCP tool limit patch: raise local limits to 8192 in Antigravity IDE and the Windows x64 desktop app. MCP 工具数量限制修补，支持自动识别、备份与恢复。"
@@ -91,9 +107,17 @@ repos:
       - "mcp-tools"
       - "model-context-protocol"
       - "tool-limit"
-    stars_fact: 72
+    stars_fact: 74
     first_seen: null
-    last_push: "2026-11-20"
+    last_push: "2026-11-28"
+  - name: "zaiis2api"
+    title: "zaiis2api"
+    description: "无限使用Nano Banana，Nano Banana Pro，Gemini 3 Pro Preview，Claude Opus 4.5"
+    language: "Python"
+    topics: []
+    stars_fact: 139
+    first_seen: null
+    last_push: "2026-01-02"
   - name: "typesafe_register"
     title: "typesafe_register"
     description: "typesafe.ai注册机，极致优化，无限jev"
@@ -116,30 +140,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-10-22"
-  - name: "astrbot_plugin_Xiaomi_BandProMax"
-    title: "astrbot_plugin_Xiaomi_BandProMax"
-    description: "米家跳蛋控制插件"
-    language: "Python"
-    topics: []
-    stars_fact: 24
-    first_seen: null
-    last_push: "2025-11-01"
-  - name: "astrbot_plugin_global_status"
-    title: "astrbot_plugin_global_status"
-    description: "AstrBot 全球厂商状态监控插件：官方状态订阅、双语 SVG 图片告警与 aiocqhttp 群推送"
-    language: "Python"
-    topics: []
-    stars_fact: 21
-    first_seen: null
-    last_push: "2026-09-29"
-  - name: "zaiis2api"
-    title: "zaiis2api"
-    description: "无限使用Nano Banana，Nano Banana Pro，Gemini 3 Pro Preview，Claude Opus 4.5"
-    language: "Python"
-    topics: []
-    stars_fact: 138
-    first_seen: null
-    last_push: "2026-01-02"
 ---
 
 # Futureppo

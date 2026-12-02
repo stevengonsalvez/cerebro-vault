@@ -13,13 +13,13 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "00b3deb7a8bc08be"
   - "25a420d2612019d0"
   - "637c99109af31ed2"
   - "b22ecd25e4a0f368"
-pushes_per_week: [0, 1, 1, 13, 12, 51, 4, 0, 0, 1, 1, 3, 2]
+pushes_per_week: [0, 1, 1, 13, 12, 53, 2, 0, 0, 1, 1, 3, 2]
 windows:
   "7d":
     pushes: 2
@@ -89,41 +89,23 @@ repos:
     description: "Skills for Real Engineers. Straight from my .agents directory."
     language: "Shell"
     topics: []
-    stars_fact: 331932
+    stars_fact: 337351
     first_seen: "2026-07-31T06:00:08.910931+00:00"
-    last_push: "2026-11-24"
-  - name: "cookout"
-    title: "cookout"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 14
-    first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-11-30"
   - name: "sandcastle"
     title: "sandcastle"
     description: "Orchestrate sandboxed coding agents in TypeScript with sandcastle.run()"
     language: "TypeScript"
     topics: []
-    stars_fact: 9258
+    stars_fact: 9367
     first_seen: "2026-10-03T06:01:20.490195+00:00"
-    last_push: "2026-11-18"
-  - name: "course-video-manager"
-    title: "course-video-manager"
+    last_push: "2026-12-01"
+  - name: "ai-engineer-workshop-2026-project"
+    title: "ai-engineer-workshop-2026-project"
     description: null
     language: "TypeScript"
     topics: []
-    stars_fact: 940
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "ts-reset"
-    title: "ts-reset"
-    description: "A 'CSS reset' for TypeScript, improving types for common JavaScript API's"
-    language: "TypeScript"
-    topics:
-      - "reset"
-      - "typescript"
-    stars_fact: 8652
+    stars_fact: 242
     first_seen: null
     last_push: "2026-04-01"
   - name: "dictionary-of-ai-coding"
@@ -131,9 +113,25 @@ repos:
     description: "AI coding jargon, explained in plain English."
     language: "TypeScript"
     topics: []
-    stars_fact: 5662
+    stars_fact: 5770
     first_seen: null
     last_push: "2026-11-12"
+  - name: "cookout"
+    title: "cookout"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 409
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "sextant"
+    title: "sextant"
+    description: "A development tool to chart application flows, then implement them in code"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 177
+    first_seen: null
+    last_push: "2020-11-25"
 ---
 
 # mattpocock

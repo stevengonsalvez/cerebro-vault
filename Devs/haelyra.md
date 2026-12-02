@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
@@ -83,25 +83,33 @@ repos:
     description: "Focus Queue for managed agent workflows"
     language: "Swift"
     topics: []
-    stars_fact: 24
+    stars_fact: 32
     first_seen: null
-    last_push: "2026-11-23"
-  - name: "agent-usage-bar"
-    title: "agent-usage-bar"
-    description: "Always-on usage bar for Claude Code and Codex CLI — quota, cost, and what you have enabled"
-    language: "JavaScript"
+    last_push: "2026-11-27"
+  - name: "Mandarin-Pronunciation-Coach"
+    title: "Mandarin-Pronunciation-Coach"
+    description: "Uses HelixDB to store multiple embeddings for each sound in Mandarin, allowing us to model the full acoustic range of its initial, final, and tone. User input is embedded and matched against these tone-specific clusters, giving a detailed picture of how closely the user’s pitch curve resembles the native pattern."
+    language: "TypeScript"
     topics: []
-    stars_fact: 3
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-08-11"
+    last_push: "2025-11-24"
   - name: "Mandarin-to-English-Transformer"
     title: "Mandarin-to-English-Transformer"
     description: "Neural machine translation model built with PyTorch. Includes data preprocessing, vocabulary construction, and training pipeline."
     language: "Python"
     topics: []
-    stars_fact: 1
+    stars_fact: 2
     first_seen: null
     last_push: "2025-12-25"
+  - name: "agent-usage-bar"
+    title: "agent-usage-bar"
+    description: "Always-on usage bar for Claude Code and Codex CLI — quota, cost, and what you have enabled"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-08-11"
   - name: "SHA-256-Hardware-Accelerator"
     title: "SHA-256-Hardware-Accelerator"
     description: "A hardware SHA-256 hashing core in SystemVerilog as part of a Bitcoin style block hashing pipeline. Includes message scheduling, compression rounds, and control logic. Verified correctness using known test vectors and simulation, with a focus on clean RTL structure and predictable timing behavior."
@@ -118,14 +126,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2025-12-26"
-  - name: "ETH-Sim"
-    title: "ETH-Sim"
-    description: "Fast dual-server price feed simulator for testing MEV bots and liquidation strategies with graph visualizer"
-    language: "HTML"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2025-11-11"
 ---
 
 # haelyra

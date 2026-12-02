@@ -12,7 +12,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-11-26T07:04:12.617303+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "47417b643909abb5"
   - "afe9ef77456d9360"
@@ -86,9 +86,17 @@ repos:
     description: "Codex++ tweak system for the Codex desktop app"
     language: "JavaScript"
     topics: []
-    stars_fact: 3766
+    stars_fact: 3771
     first_seen: "2026-10-16T08:25:05.455247+00:00"
     last_push: "2026-10-15"
+  - name: "codex-subscription-router"
+    title: "codex-subscription-router"
+    description: null
+    language: "Go"
+    topics: []
+    stars_fact: 410
+    first_seen: "2026-09-04T06:00:06.750937+00:00"
+    last_push: "2026-10-11"
   - name: "codexplusplus-horizontal-tabs"
     title: "codexplusplus-horizontal-tabs"
     description: "Codex++ tweak that adds a stable horizontal chat tab bar."
@@ -113,14 +121,6 @@ repos:
     stars_fact: 4
     first_seen: null
     last_push: "2026-05-08"
-  - name: "codex-subscription-router"
-    title: "codex-subscription-router"
-    description: null
-    language: "Go"
-    topics: []
-    stars_fact: 412
-    first_seen: "2026-09-04T06:00:06.750937+00:00"
-    last_push: "2026-10-11"
   - name: "codex-plusplus-ios-simulator"
     title: "codex-plusplus-ios-simulator"
     description: "iOS Simulator tweak for Codex++ — embeds a headless, mirrored simulator in Codex's right panel."

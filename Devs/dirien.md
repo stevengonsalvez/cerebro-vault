@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
 pushes_per_week: [0, 3, 2, 0, 0, 4, 0, 2, 0, 0, 0, 0, 0]
@@ -86,9 +86,17 @@ repos:
       - "docker-sandboxes"
       - "herdr"
       - "herdr-plugin"
-    stars_fact: 17
+    stars_fact: 21
     first_seen: null
     last_push: "2026-09-13"
+  - name: "acme-commerce"
+    title: "acme-commerce"
+    description: "Demo monorepo for background coding agents: two Go microservices, API-first, strict lint"
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "jev-router"
     title: "jev-router"
     description: "Pass-through model router for Claude Code and Codex CLI that picks a model tier per human turn with Jev, TypeSafe AI's decision model"
@@ -111,7 +119,7 @@ repos:
     topics: []
     stars_fact: 9
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "stop-wasting-gpus-how-we-built-a-golden-path-for-gpu-sharing-on-kubernetes"
     title: "stop-wasting-gpus-how-we-built-a-golden-path-for-gpu-sharing-on-kubernetes"
     description: null
@@ -144,15 +152,7 @@ repos:
       - "vultr"
     stars_fact: 179
     first_seen: null
-    last_push: "2026-11-21"
-  - name: "claude-skills"
-    title: "claude-skills"
-    description: "Custom Claude Code skills for Pulumi infrastructure as code"
-    language: "Python"
-    topics: []
-    stars_fact: 13
-    first_seen: null
-    last_push: "2026-11-10"
+    last_push: "2026-11-28"
 ---
 
 # dirien

@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "0a8884baa5f55aa6"
   - "2a7f0fddd2dac162"
-pushes_per_week: [33, 56, 113, 110, 179, 65, 114, 161, 0, 1, 12, 19, 2]
+pushes_per_week: [36, 60, 114, 106, 175, 126, 85, 129, 0, 2, 11, 19, 2]
 windows:
   "7d":
     pushes: 2
@@ -101,7 +101,7 @@ repos:
     description: "Mirror of stablyai/orca"
     language: "TypeScript"
     topics: []
-    stars_fact: 3
+    stars_fact: 5
     first_seen: null
     last_push: "2026-11-19"
   - name: "chain-trigger"

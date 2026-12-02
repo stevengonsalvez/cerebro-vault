@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "8311cfc3055f8fea"
-pushes_per_week: [7, 8, 23, 20, 19, 2, 6, 9, 0, 0, 0, 0, 0]
+pushes_per_week: [7, 9, 24, 19, 18, 8, 4, 5, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,12 +77,20 @@ reasons:
   - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "aws-rag-application"
+    title: "aws-rag-application"
+    description: "An example AWS RAG application using Bedrock embeddings and LLMs"
+    language: "Python"
+    topics: []
+    stars_fact: 44
+    first_seen: null
+    last_push: "2026-01-16"
   - name: "claude-code-otel"
     title: "claude-code-otel"
     description: "A comprehensive observability solution for monitoring Claude Code usage, performance, and costs."
     language: "Makefile"
     topics: []
-    stars_fact: 527
+    stars_fact: 526
     first_seen: null
     last_push: "2025-06-17"
   - name: "medium-facenet-tutorial"
@@ -127,14 +135,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2025-11-14"
-  - name: "aws-rag-application"
-    title: "aws-rag-application"
-    description: "An example AWS RAG application using Bedrock embeddings and LLMs"
-    language: "Python"
-    topics: []
-    stars_fact: 43
-    first_seen: null
-    last_push: "2026-01-16"
 ---
 
 # ColeMurray

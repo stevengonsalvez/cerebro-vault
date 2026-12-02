@@ -8,11 +8,11 @@ provenance_repos:
   - "AlexsJones/llmfit"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [1, 0, 2, 0, 0, 0, 2, 7, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 0, 2, 0, 0, 0, 4, 5, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,55 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "openpencil-snap"
-    title: "openpencil-snap"
-    description: "Snap packaging for OpenPencil, an AI-native vector design tool."
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-19"
-  - name: "strix-snap"
-    title: "strix-snap"
-    description: "Snap packaging for Strix, an open-source AI penetration testing tool."
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-19"
-  - name: "beszel-snap"
-    title: "beszel-snap"
-    description: "Snap packaging for Beszel, a lightweight server monitoring hub and agent."
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-19"
-  - name: "picgo-snap"
-    title: "picgo-snap"
-    description: "Snap packaging for PicGo, a tool for uploading images to image hosts and copying Markdown links."
-    language: "Shell"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-17"
-  - name: "betterleaks-snap"
-    title: "betterleaks-snap"
-    description: "Snap packaging for Betterleaks, a scanner that finds leaked secrets in Git, files and code hosts."
-    language: "Shell"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-16"
-  - name: "floci-oci-snap"
-    title: "floci-oci-snap"
-    description: "Snap packaging for Floci OCI, a local Oracle Cloud Infrastructure emulator."
-    language: "Shell"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-12"
+repos: []
 ---
 
 # sidalit

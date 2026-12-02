@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "e6357f1e7e944cc8"
-pushes_per_week: [6, 2, 10, 14, 4, 4, 0, 4, 0, 1, 0, 1, 0]
+pushes_per_week: [6, 3, 10, 13, 4, 4, 1, 3, 0, 1, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,57 @@ reasons:
   - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "herdr-pilot"
+    title: "herdr-pilot"
+    description: "Native GPUI chord palette, skill picker, cross-harness session search and Plannotator launcher for Herdr App"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "herdr-chats"
+    title: "herdr-chats"
+    description: "Agent-to-agent message threads and transparent hc PATH shim for Herdr App"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "herdr-mentions"
+    title: "herdr-mentions"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "android-use"
+    title: "android-use"
+    description: "A CLI + SKILL for Android device automation built for agents and humans."
+    language: "TypeScript"
+    topics:
+      - "agentic-ai"
+      - "agents"
+      - "android"
+      - "llm"
+      - "skill"
+    stars_fact: 23
+    first_seen: null
+    last_push: "2026-10-06"
+  - name: "termscope"
+    title: "termscope"
+    description: "Open files and links already visible on your terminal screen in a split."
+    language: "Python"
+    topics:
+      - "herdr"
+      - "herdr-plugin"
+      - "python"
+      - "television"
+      - "terminal"
+      - "tmux"
+    stars_fact: 71
+    first_seen: null
+    last_push: "2026-11-26"
   - name: "module-graph"
     title: "module-graph"
     description: "A Gradle Plugin for visualizing your project's structure, powered by mermaidjs"
@@ -91,64 +142,7 @@ repos:
       - "mermaidjs"
     stars_fact: 423
     first_seen: null
-    last_push: "2026-11-23"
-  - name: "agent-skills"
-    title: "agent-skills"
-    description: "Shareable skills for clankers"
-    language: "HTML"
-    topics:
-      - "agent-skills"
-      - "ai-agents"
-      - "developer-tools"
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-11-12"
-  - name: "android-use"
-    title: "android-use"
-    description: "A CLI + SKILL for Android device automation built for agents and humans."
-    language: "TypeScript"
-    topics:
-      - "agentic-ai"
-      - "agents"
-      - "android"
-      - "llm"
-      - "skill"
-    stars_fact: 22
-    first_seen: null
-    last_push: "2026-10-06"
-  - name: "termscope"
-    title: "termscope"
-    description: "Open files and links already visible on your terminal screen in a split."
-    language: "Python"
-    topics:
-      - "herdr"
-      - "herdr-plugin"
-      - "python"
-      - "television"
-      - "terminal"
-      - "tmux"
-    stars_fact: 70
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "pi-extensions"
-    title: "pi-extensions"
-    description: "Pi extension packages"
-    language: "TypeScript"
-    topics:
-      - "agentic-coding"
-      - "agentic-coding-tool"
-      - "pi"
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "nice-mermaid.nvim"
-    title: "nice-mermaid.nvim"
-    description: "Render Mermaid diagrams as Unicode terminal art in Neovim"
-    language: "Lua"
-    topics: []
-    stars_fact: 33
-    first_seen: null
-    last_push: "2026-11-03"
+    last_push: "2026-11-30"
 ---
 
 # iurysza

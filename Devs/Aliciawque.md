@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1a4e40e8e8763b4b"
   - "dae9f02535f7c22f"
-pushes_per_week: [0, 0, 0, 2, 0, 1, 1, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 2, 0, 1, 2, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,6 +79,53 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "gltf-anchor-contract"
+    title: "gltf-anchor-contract"
+    description: "Check named glTF scene anchors for world-space position drift."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "asset-download-guard"
+    title: "asset-download-guard"
+    description: "A Python CLI that validates HTTPS assets before replacing a local file."
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "paired-benchmark-gate"
+    title: "paired-benchmark-gate"
+    description: "An offline Python CLI for evaluating paired benchmark results."
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "svg-bar-audit"
+    title: "svg-bar-audit"
+    description: "A dependency-free Python CLI that checks SVG bar-chart geometry against source data."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "digital-garden-showcase"
+    title: "digital-garden-showcase"
+    description: "Digital Garden by Alicia: a free interactive 3D flower garden with four seasons, nature sounds and flower photography. Made with Houdini and Three.js."
+    language: null
+    topics:
+      - "digital-art"
+      - "flower-photography"
+      - "houdini"
+      - "interactive-art"
+      - "threejs"
+      - "virtual-garden"
+      - "webgpu"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-29"
   - name: "dsh-big-whale"
     title: "dsh-big-whale"
     description: "大鲸鱼 / Big Whale / 大クジラ — a trilingual DSH desktop companion with lip sync, expressions, idle motions and context-compaction rice."
@@ -95,53 +142,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-11-08"
-  - name: "doc-inventory-contract"
-    title: "doc-inventory-contract"
-    description: "Offline Python CLI to validate an explicit documentation inventory against a recursive Markdown directory scan."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-14"
-  - name: "plan-base-check"
-    title: "plan-base-check"
-    description: "Offline Git base and scoped-file freshness checks for implementation plans."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-12"
-  - name: "har-budget-audit"
-    title: "har-budget-audit"
-    description: "Offline HAR request and byte budgets with aggregate-only reports."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-12"
-  - name: "render-sequence-preflight"
-    title: "render-sequence-preflight"
-    description: "Read-only frame sequence checks for missing, empty, extra and duplicate render frames."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-12"
-  - name: "digital-garden-showcase"
-    title: "digital-garden-showcase"
-    description: "Digital Garden by Alicia: a free interactive 3D flower garden with four seasons, nature sounds and flower photography. Made with Houdini and Three.js."
-    language: null
-    topics:
-      - "digital-art"
-      - "flower-photography"
-      - "houdini"
-      - "interactive-art"
-      - "threejs"
-      - "virtual-garden"
-      - "webgpu"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-21"
 ---
 
 # Aliciawque

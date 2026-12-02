@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4f795faf4eede06c"
-pushes_per_week: [3, 0, 0, 4, 9, 7, 0, 5, 0, 0, 1, 1, 0]
+pushes_per_week: [3, 0, 0, 4, 9, 7, 1, 4, 0, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,29 @@ reasons:
   - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "claude-inc"
+    title: "claude-inc"
+    description: "Structured project workflows for Claude Code. Published v1.5.1: 54 skill manuals / 8 departments. Development source: 64 / 9, with peer CEO, CTO and CAIO."
+    language: "Python"
+    topics:
+      - "agentic-ai"
+      - "agentic-workflow"
+      - "ai-agents"
+      - "ai-orchestration"
+      - "automation"
+      - "claude"
+      - "claude-code"
+      - "claude-code-plugin"
+      - "claude-skills"
+      - "developer-tools"
+      - "generative-ai"
+      - "llm"
+      - "multi-agent"
+      - "multi-agent-systems"
+      - "productivity"
+    stars_fact: 23
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "open-shadow-ai"
     title: "open-shadow-ai"
     description: "Self-hosted Shadow AI discovery and governance. Evidence-first visibility across network, endpoints, Active Directory and Entra ID."
@@ -120,7 +143,7 @@ repos:
       - "threejs"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-30"
   - name: "ftp-deploy-mcp"
     title: "ftp-deploy-mcp"
     description: "MCP server for FTP/FTPS/SFTP deployment, inspection and transfer. Local confinement, host-key pinning, read-only mode and dry runs; optional durable workflow with verified promotion, confirmation and rollback. EN/FR."
@@ -148,7 +171,7 @@ repos:
       - "windsurf"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-13"
+    last_push: "2026-12-02"
   - name: "AnswerLineage"
     title: "AnswerLineage"
     description: null
@@ -174,30 +197,7 @@ repos:
       - "rag"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
-  - name: "claude-inc"
-    title: "claude-inc"
-    description: "Structured project workflows for Claude Code. Published v1.5.1: 54 skill manuals / 8 departments. Development source: 64 / 9, with peer CEO, CTO and CAIO."
-    language: "Python"
-    topics:
-      - "agentic-ai"
-      - "agentic-workflow"
-      - "ai-agents"
-      - "ai-orchestration"
-      - "automation"
-      - "claude"
-      - "claude-code"
-      - "claude-code-plugin"
-      - "claude-skills"
-      - "developer-tools"
-      - "generative-ai"
-      - "llm"
-      - "multi-agent"
-      - "multi-agent-systems"
-      - "productivity"
-    stars_fact: 24
-    first_seen: null
-    last_push: "2026-11-11"
+    last_push: "2026-12-01"
 ---
 
 # alebgl77

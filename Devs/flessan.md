@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [5, 4, 11, 45, 9, 6, 1, 48, 0, 0, 0, 2, 0]
+pushes_per_week: [5, 4, 15, 43, 7, 7, 1, 47, 0, 0, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,45 @@ reasons:
   - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "303"
+    title: "303"
+    description: "Tools OSINT simpel untuk Hackathon303 IMPHNEN Berantas Web Ilegal"
+    language: "JavaScript"
+    topics:
+      - "imphnen"
+      - "imphnen-event"
+      - "imphnen-hackathon"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "RECQR"
+    title: "RECQR"
+    description: "Realtaim QR Scanner, For Devs and End-Users"
+    language: "TypeScript"
+    topics:
+      - "qrcode"
+      - "qrcode-generator"
+      - "qrcode-scanner"
+      - "webapp"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "girlfriend"
+    title: "girlfriend"
+    description: "A proactive AI companion powered by multiple AI providers."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-26"
+  - name: "kontekstual"
+    title: "kontekstual"
+    description: "Word-based Indonesian programming language. Terinspirasi dari cara penyampaian Tenaga Pendidik kami di SMKN 4 Banjarmasin, Bapak Hidayatullah, S.Kom."
+    language: "CSS"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "linuxcrackgaming"
     title: "linuxcrackgaming"
     description: "LCG! | Not Crack, Really."
@@ -86,7 +125,7 @@ repos:
       - "linux"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-11-26"
   - name: "joging"
     title: "joging"
     description: "Joging Yuk! | Pemlari Hamdal, atlet baru kita"
@@ -98,42 +137,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-11-22"
-  - name: "laravelnituae"
-    title: "laravelnituae"
-    description: "Gudang proyek flessan selama menggunakan framework larapel"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-19"
-  - name: "mergecode"
-    title: "mergecode"
-    description: "Merge Code by Flessan | Inspired by Merge Code on Roblox"
-    language: null
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-17"
-  - name: "rekaluna-dev"
-    title: "rekaluna-dev"
-    description: null
-    language: "TypeScript"
-    topics:
-      - "photo-editing"
-      - "printing"
-      - "work"
-      - "workshop"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-13"
-  - name: "flessan"
-    title: "flessan"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-24"
 ---
 
 # flessan

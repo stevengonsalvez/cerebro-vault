@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "01cd6a498d377caf"
   - "0307ec1244417a61"
@@ -69,6 +69,7 @@ provenance:
   - "97174fffe966ea45"
   - "97c5df49eed3f0cf"
   - "9951decf1ff354d0"
+  - "9a218bb1562c9590"
   - "a3ec5261dfb4f2cd"
   - "a9972b90c90a6092"
   - "ace31f3b0bb1b6f0"
@@ -102,7 +103,7 @@ provenance:
   - "fdc4cffb6fa79465"
   - "fe9e50bf2d5b21fe"
   - "ff1ca072bf39e471"
-pushes_per_week: [0, 3, 0, 7, 3, 1, 0, 3, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 3, 1, 7, 2, 1, 0, 3, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -163,7 +164,7 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
-  - "provenance: 91 vault signal(s) — pass"
+  - "provenance: 92 vault signal(s) — pass"
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
@@ -182,7 +183,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-30"
   - name: "pi-bites"
     title: "pi-bites"
     description: null
@@ -190,7 +191,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-05"
+    last_push: "2026-12-01"
   - name: "nvim"
     title: "nvim"
     description: "BLAZINGLY typical, personal neovim config"

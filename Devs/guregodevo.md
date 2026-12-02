@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "6725a773cbcfd0fd"
-pushes_per_week: [0, 0, 0, 0, 6, 7, 3, 4, 1, 0, 0, 1, 0]
+pushes_per_week: [0, 0, 0, 0, 6, 7, 5, 2, 1, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "mario"
+    title: "mario"
+    description: "Task Orchestration Engine"
+    language: "Go"
+    topics: []
+    stars_fact: 11
+    first_seen: null
+    last_push: "2026-11-24"
   - name: "memdoor"
     title: "memdoor"
     description: "Open Coding agent. Shift + Tab Go Team Mode: a team of small models, frontier results."
@@ -92,20 +100,12 @@ repos:
       - "terminal"
       - "tui"
       - "workflow"
-    stars_fact: 420
+    stars_fact: 446
     first_seen: "2026-11-01T07:00:46.615373+00:00"
-    last_push: "2026-11-24"
-  - name: "boostr"
-    title: "boostr"
-    description: "Rent GPU machines on vast.ai from the command line. One Go binary, standard library only."
-    language: "Go"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-11-30"
   - name: "janis"
     title: "janis"
-    description: "Open LLM inference in Go: an OpenAI-compatible server on MLX (Apple silicon) / ggml (Linux, CUDA) / pure Go"
+    description: "Fast Open LLM inference in Go"
     language: "Go"
     topics:
       - "apple-silicon"
@@ -118,9 +118,17 @@ repos:
       - "mlx"
       - "openai-api"
       - "qwen"
-    stars_fact: 3
+    stars_fact: 6
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
+  - name: "hyperscalr"
+    title: "hyperscalr"
+    description: "Rent GPU machines on vast.ai from the command line. One Go binary, standard library only."
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "swe-bench"
     title: "swe-bench"
     description: "swe-bench"
@@ -129,14 +137,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-12"
-  - name: "mario"
-    title: "mario"
-    description: "Task Orchestration Engine"
-    language: "Go"
-    topics: []
-    stars_fact: 9
-    first_seen: null
-    last_push: "2026-11-14"
   - name: "llamafit"
     title: "llamafit"
     description: "LLM Server"

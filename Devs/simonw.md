@@ -25,7 +25,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "0726bc457d4dcf89"
   - "0eec722f11509f67"
@@ -50,7 +50,7 @@ provenance:
   - "e9879ff70aa53e1e"
   - "f37003b32e1952f4"
   - "f5034dade94eb802"
-pushes_per_week: [1, 7, 7, 3, 4, 12, 4, 1, 0, 0, 0, 6, 0]
+pushes_per_week: [1, 9, 5, 3, 4, 13, 3, 1, 0, 0, 0, 6, 0]
 windows:
   "7d":
     pushes: 0
@@ -115,38 +115,6 @@ reasons:
   - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "llm-glm"
-    title: "llm-glm"
-    description: "Access models via the Z.ai API"
-    language: "Python"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "claude-code-transcripts"
-    title: "claude-code-transcripts"
-    description: "Tools for publishing transcripts for Claude Code sessions"
-    language: "Python"
-    topics: []
-    stars_fact: 1738
-    first_seen: null
-    last_push: "2026-02-12"
-  - name: "sqlite-utils"
-    title: "sqlite-utils"
-    description: "Python CLI utility and library for manipulating SQLite databases"
-    language: "Python"
-    topics:
-      - "cli"
-      - "click"
-      - "datasette"
-      - "datasette-io"
-      - "datasette-tool"
-      - "python"
-      - "sqlite"
-      - "sqlite-database"
-    stars_fact: 2226
-    first_seen: "2026-12-01T07:01:25.962598+00:00"
-    last_push: "2026-11-12"
   - name: "llm"
     title: "llm"
     description: "Access large language models from the command-line"
@@ -155,9 +123,9 @@ repos:
       - "ai"
       - "llms"
       - "openai"
-    stars_fact: 12817
+    stars_fact: 12880
     first_seen: "2026-07-31T06:00:06.780986+00:00"
-    last_push: "2026-11-17"
+    last_push: "2026-11-25"
   - name: "datasette"
     title: "datasette"
     description: "An open source multi-tool for exploring and publishing data"
@@ -174,17 +142,44 @@ repos:
       - "python"
       - "sql"
       - "sqlite"
-    stars_fact: 11649
+    stars_fact: 11724
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-02"
   - name: "rodney"
     title: "rodney"
     description: "CLI tool for interacting with the web"
     language: "Go"
     topics: []
-    stars_fact: 767
+    stars_fact: 770
     first_seen: null
     last_push: "2026-03-12"
+  - name: "python-lib"
+    title: "python-lib"
+    description: "Opinionated cookiecutter template for creating a new Python library"
+    language: "Python"
+    topics:
+      - "cookiecutter-template"
+      - "pypi"
+    stars_fact: 233
+    first_seen: null
+    last_push: "2026-10-23"
+  - name: "tools"
+    title: "tools"
+    description: "Assorted useful tools, almost entirely generated using LLMs"
+    language: "HTML"
+    topics: []
+    stars_fact: 1945
+    first_seen: "2026-11-14T07:00:49.186545+00:00"
+    last_push: "2026-11-30"
+  - name: "scrape-hacker-news-by-domain"
+    title: "scrape-hacker-news-by-domain"
+    description: "Scrape HN to track links from specific domains"
+    language: "Python"
+    topics:
+      - "git-scraping"
+    stars_fact: 90
+    first_seen: null
+    last_push: "2026-12-02"
 ---
 
 # simonw

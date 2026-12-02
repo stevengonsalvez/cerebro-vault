@@ -9,12 +9,13 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "0388a4f55f4206c8"
   - "0577669e18ed3998"
   - "094c4918ba5c2d38"
   - "10be109ee0bd01c4"
+  - "1fac5d649af5ec32"
   - "2204ba57be324ff7"
   - "255cde9f48a82982"
   - "311c4544be952c28"
@@ -38,6 +39,7 @@ provenance:
   - "a8d513fb104884f5"
   - "ad076a99b8923baf"
   - "b28a06ef950a1f61"
+  - "b6b696f15133d869"
   - "b6ce910accbcbcac"
   - "b8ddb6db7e02a2ca"
   - "bca8f082890e2800"
@@ -45,9 +47,10 @@ provenance:
   - "c6b4a874521ceb02"
   - "cf565721454d59f8"
   - "e26852201e6f38fc"
+  - "ebcfec7c9567507a"
   - "f4325bf458dce49e"
   - "f8edf485bd740dbb"
-pushes_per_week: [0, 0, 1, 8, 0, 3, 3, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [0, 0, 1, 8, 0, 4, 2, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -108,10 +111,42 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
-  - "provenance: 36 vault signal(s) — pass"
+  - "provenance: 39 vault signal(s) — pass"
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "huskog"
+    title: "huskog"
+    description: ":deciduous_tree: Script Language Inspired by Rust"
+    language: "Rust"
+    topics: []
+    stars_fact: 13
+    first_seen: null
+    last_push: "2025-12-06"
+  - name: "knuckles"
+    title: "knuckles"
+    description: "An open-source, wireless column-staggered ergonomic keyboard."
+    language: "HTML"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "logictl"
+    title: "logictl"
+    description: "Lightweight, set-and-forget Rust replacement for Logitech G Hub on macOS (PRO X2 SUPERSTRIKE, POWERPLAY, Litra Glow)"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "lexx-solidcraft"
+    title: "lexx-solidcraft"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-28"
   - name: "husk"
     title: "husk"
     description: "🌳 Inspired by Rust, Complies to JS"
@@ -141,38 +176,6 @@ repos:
     stars_fact: 6
     first_seen: null
     last_push: "2026-11-09"
-  - name: "fatsecret-mcp"
-    title: "fatsecret-mcp"
-    description: "🍽️ MCP server to access to the FatSecret API."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 11
-    first_seen: null
-    last_push: "2025-07-17"
-  - name: "lexx"
-    title: "lexx"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-21"
-  - name: "local-models"
-    title: "local-models"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-21"
-  - name: "octopi"
-    title: "octopi"
-    description: "A Ruby interface to GitHub API v2"
-    language: "Ruby"
-    topics: []
-    stars_fact: 214
-    first_seen: null
-    last_push: "2013-10-30"
 ---
 
 # fcoury

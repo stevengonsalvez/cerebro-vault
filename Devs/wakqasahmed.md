@@ -11,12 +11,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
   - "46f3c1d6124190bd"
   - "c489e6fb5febf2ab"
-pushes_per_week: [4, 6, 5, 5, 8, 1, 0, 1, 0, 0, 0, 2, 0]
+pushes_per_week: [4, 6, 8, 2, 8, 1, 0, 1, 0, 0, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -81,6 +81,14 @@ reasons:
   - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "php-laravel-filament-skills"
+    title: "php-laravel-filament-skills"
+    description: "Canonical PHP, Laravel, and Filament skills, aggregated by wakqasahmed/skills"
+    language: "Python"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-09-10"
   - name: "notifier-app"
     title: "notifier-app"
     description: "UM Thesis implementation"
@@ -104,7 +112,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-11-28"
   - name: "backend-devsecops-skills"
     title: "backend-devsecops-skills"
     description: "Backend, API, caching, database performance and DevSecOps skills for AI coding agents, with evals"
@@ -121,24 +129,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-18"
-  - name: "ai-engineering-workflow-skills"
-    title: "ai-engineering-workflow-skills"
-    description: "Canonical AI engineering workflow skills, aggregated by wakqasahmed/skills"
-    language: "Python"
-    topics:
-      - "agent-skills"
-      - "ai-agents"
-      - "ai-engineering"
-      - "claude-code"
-      - "codex"
-      - "coding-agents"
-      - "github-issues"
-      - "human-in-the-loop"
-      - "software-engineering"
-      - "workflow"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-10-02"
 ---
 
 # wakqasahmed

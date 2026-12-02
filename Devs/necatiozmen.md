@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "ccc01d626405ebd7"
   - "f9df08c201fdc4c7"
-pushes_per_week: [1, 0, 0, 5, 2, 7, 4, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 0, 2, 3, 2, 8, 3, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,6 +79,25 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "saas-idea-generator"
+    title: "saas-idea-generator"
+    description: "SaaS idea generator guide with prompts, scoring, validation, and practical steps for finding ideas worth building."
+    language: null
+    topics:
+      - "ai-coding"
+      - "entrepreneurship"
+      - "idea-validation"
+      - "indie-hacker"
+      - "micro-saas"
+      - "product-development"
+      - "saas"
+      - "saas-idea-generator"
+      - "saas-ideas"
+      - "startup-ideas"
+      - "startup-validation"
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-08-27"
   - name: "one-page-website"
     title: "one-page-website"
     description: "One page website guide covering structure, design, SEO, navigation, mobile layout, and AI-assisted building."
@@ -96,25 +115,6 @@ repos:
       - "website-design"
       - "website-template"
     stars_fact: 2
-    first_seen: null
-    last_push: "2026-08-27"
-  - name: "saas-idea-generator"
-    title: "saas-idea-generator"
-    description: "SaaS idea generator guide with prompts, scoring, validation, and practical steps for finding ideas worth building."
-    language: null
-    topics:
-      - "ai-coding"
-      - "entrepreneurship"
-      - "idea-validation"
-      - "indie-hacker"
-      - "micro-saas"
-      - "product-development"
-      - "saas"
-      - "saas-idea-generator"
-      - "saas-ideas"
-      - "startup-ideas"
-      - "startup-validation"
-    stars_fact: 4
     first_seen: null
     last_push: "2026-08-27"
   - name: "personal-website"

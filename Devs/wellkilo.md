@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
@@ -78,6 +78,14 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "bullet-discourse"
+    title: "bullet-discourse"
+    description: "Code for the paper 'Not Just Style: Bullet Points Mark Discourse Structure in LLM Explanations'"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "wellkilo"
     title: "wellkilo"
     description: "Personal profile"
@@ -172,34 +180,6 @@ repos:
     stars_fact: 3
     first_seen: null
     last_push: "2026-06-01"
-  - name: "DRL_MuJoCo"
-    title: "DRL_MuJoCo"
-    description: "Distributed Actor-Learner architecture based on Ray for parallel sampling and learning in the MuJoCo environment"
-    language: "Python"
-    topics:
-      - "chart-js"
-      - "conda"
-      - "distributed-computing"
-      - "drl-algorithms"
-      - "fastapi"
-      - "git"
-      - "mujoco"
-      - "ndarray"
-      - "ppo"
-      - "pyo3"
-      - "python"
-      - "pytorch"
-      - "ray"
-      - "rayon"
-      - "react"
-      - "rust"
-      - "tsx"
-      - "typescript"
-      - "vite"
-      - "zustand"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-08-20"
 ---
 
 # wellkilo

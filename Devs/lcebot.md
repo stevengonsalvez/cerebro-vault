@@ -8,8 +8,8 @@ provenance_repos:
   - "asgeirtj/system_prompts_leaks"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "716cf9e2237ac9db"
 pushes_per_week: [0, 0, 6, 1, 0, 0, 0, 3, 0, 0, 0, 1, 0]
@@ -76,55 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "mi-volume-enhanced"
-    title: "mi-volume-enhanced"
-    description: "LSPosed module for HyperOS that adds noise control and per-app volume to the volume panel"
-    language: "Kotlin"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-10-29"
-  - name: "onnxruntime-dml-java"
-    title: "onnxruntime-dml-java"
-    description: "ONNX Runtime for Java with DirectML provider"
-    language: "Java"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-09-30"
-  - name: "ferryqr"
-    title: "ferryqr"
-    description: "Privacy-first Android QR scanner that ferries each code to the right app"
-    language: "Kotlin"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "clipsync"
-    title: "clipsync"
-    description: "Keeps one clipboard in sync across your Android devices and your Windows PC, with text, images and files all supported"
-    language: "Kotlin"
-    topics: []
-    stars_fact: 14
-    first_seen: null
-    last_push: "2026-10-15"
-  - name: "mi-scanner-enhanced"
-    title: "mi-scanner-enhanced"
-    description: "Removes content censorship and several annoyances from Xiaomi Scanner"
-    language: "Kotlin"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-10-25"
-  - name: "bc7e"
-    title: "bc7e"
-    description: "Encode RGBA images to BC7"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-26"
+repos: []
 ---
 
 # lcebot

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
@@ -78,85 +78,64 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "arc-prize-2026"
-    title: "arc-prize-2026"
-    description: "Carson Rodrigues' paper, code and data for the ARC Prize 2026 Paper Track: what should an ARC-AGI-3 agent carry from one level to the next, plan or mechanics? A winning plan replayed verbatim completes 0 of 1,186 testable next-level pairs in 340 human replays"
-    language: "Python"
-    topics:
-      - "agent-memory"
-      - "ai-agents"
-      - "arc-agi"
-      - "arc-agi-3"
-      - "arc-prize"
-      - "arc-prize-2026"
-      - "continual-learning"
-      - "kaggle"
-      - "llm-agents"
-      - "python"
-      - "reproducible-research"
-      - "research-paper"
-      - "world-models"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "arc-agi-3"
-    title: "arc-agi-3"
-    description: "Carson Rodrigues' LLM agent for ARC-AGI-3 (ARC Prize 2026, Kaggle): Qwen3.8-Flash-Next on SGLang in the Duck / Franzen Milestone-2 harness, with level memory, reliability fixes and a daily submission scheduler"
-    language: "Python"
-    topics:
-      - "agent-memory"
-      - "agentic-ai"
-      - "ai-agents"
-      - "arc-agi"
-      - "arc-agi-3"
-      - "arc-prize"
-      - "arc-prize-2026"
-      - "benchmark"
-      - "kaggle"
-      - "kaggle-competition"
-      - "llm"
-      - "llm-agents"
-      - "python"
-      - "qwen"
-      - "reasoning"
-      - "sglang"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "gemma-swe-agent"
-    title: "gemma-swe-agent"
-    description: null
+  - name: "devtwin-git-coverage"
+    title: "devtwin-git-coverage"
+    description: "DevTwin: benchmark spec and harness for 'A Git-Coverage Metric Saturates When Scoring a Developer Twin' (code and cohort-level aggregates only; no per-person data)"
     language: "Python"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
-  - name: "refundly"
-    title: "refundly"
-    description: "An AI agent that refunds and cancels through PayPal, and never says done until PayPal's own ledger agrees. PayPal AI Hackathon."
-    language: "HTML"
+    last_push: "2026-11-29"
+  - name: "okc-muse-spark-evidence"
+    title: "okc-muse-spark-evidence"
+    description: "Carson Rodrigues' evidence record for the paper \"Matching the Judge's Inputs Changes Which Kernel Gains Read True\": ledger, committed gates, judged profiles and scripts from an agent-driven kernel campaign (Open Kernel Challenge 2026)"
+    language: "Python"
     topics:
-      - "agentic-commerce"
       - "ai-agents"
-      - "google-adk"
-      - "openrouter"
-      - "paypal"
-      - "verification"
+      - "cuda"
+      - "gpu-kernels"
+      - "measurement"
+      - "mixture-of-experts"
+      - "reproducibility"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "inkrepro"
-    title: "inkrepro"
-    description: "How much of an ink prediction survives changing the checkpoint? Full-population reproducibility check over the Vesuvius eligible-scroll atlas. No GPU, no inference."
+    last_push: "2026-11-28"
+  - name: "k12-misconception-vlm"
+    title: "k12-misconception-vlm"
+    description: "Open-weights students, reader and fusion for the Kaggle K-12 misconception competition: code and synthetic tests only (no data, weights or labels). Apache-2.0."
     language: "Python"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
-  - name: "earshot"
-    title: "earshot"
-    description: "Live AI audio-described football commentary for blind fans (Inside the Game hackathon)"
-    language: "Python"
+    last_push: "2026-11-28"
+  - name: "holdfast-jira"
+    title: "holdfast-jira"
+    description: "Holdfast: sealed CAPA effectiveness checks for Jira. An Atlassian Forge app for Codegeist 2026."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "headliner"
+    title: "headliner"
+    description: "Check a live-show offer before you sign it: deterministic deal math, cultural evidence from the Qloo API, and an explicit list of what no data can tell you."
+    language: "TypeScript"
+    topics:
+      - "hackathon"
+      - "live-events"
+      - "mcp"
+      - "nextjs"
+      - "qloo"
+      - "shadcn-ui"
+      - "supabase"
+      - "typescript"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "pf-nikaalo"
+    title: "pf-nikaalo"
+    description: "Reject-proof your PF claim — independent civic prototype for Build What Moves India (Aug 2026). Not EPFO."
+    language: "TypeScript"
     topics: []
     stars_fact: 0
     first_seen: null

@@ -8,11 +8,11 @@ provenance_repos:
   - "AlexsJones/llmfit"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [0, 0, 1, 2, 1, 1, 0, 1, 0, 1, 0, 0, 0]
+pushes_per_week: [0, 0, 2, 1, 1, 1, 1, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,56 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "poweroff-remote"
-    title: "poweroff-remote"
-    description: "Android app to power servers off over SSH and back on with Wake-on-LAN, credentials encrypted on-device"
-    language: "Kotlin"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-22"
-  - name: "folio-cover-images"
-    title: "folio-cover-images"
-    description: "Mirror of Folio blog cover images (served via jsDelivr CDN). Source of truth is Cloudflare R2."
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-27"
-  - name: "ssh-on-windows"
-    title: "ssh-on-windows"
-    description: null
-    language: "PowerShell"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-06"
-  - name: "Open-Source-Alternatives-to-Microsoft-Entra-Conditional-Access-and-Intune"
-    title: "Open-Source-Alternatives-to-Microsoft-Entra-Conditional-Access-and-Intune"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 21
-    first_seen: null
-    last_push: "2026-06-03"
-  - name: "ProxmoxVE-Post-Install-Script"
-    title: "ProxmoxVE-Post-Install-Script"
-    description: "This script is designed to automate the post-installation setup of Proxmox VE. It streamlines the configuration of repositories, high availability, and system updates. Use this script responsibly and ensure your environment is backed up before proceeding."
-    language: "Shell"
-    topics:
-      - "proxmox-ve-post-install-script"
-    stars_fact: 9
-    first_seen: null
-    last_push: "2026-06-03"
-  - name: "remove-tailscale"
-    title: "remove-tailscale"
-    description: "A Bash script to completely remove Tailscale from an Ubuntu system and optionally reinstall it."
-    language: "Shell"
-    topics: []
-    stars_fact: 14
-    first_seen: null
-    last_push: "2026-06-03"
+repos: []
 ---
 
 # Lalatenduswain

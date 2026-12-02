@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [0, 0, 0, 1, 3, 5, 3, 4, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 1, 3, 5, 7, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,6 +78,34 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "boost"
+    title: "boost"
+    description: "Free, open source Mac menu bar app for memory and disk. See what uses your RAM, keep a week of history, pause idle apps, find large files, and uninstall cleanly. No network access."
+    language: "Swift"
+    topics:
+      - "appcleaner-alternative"
+      - "apple-silicon"
+      - "cleanmymac-alternative"
+      - "disk-cleaner"
+      - "homebrew-cask"
+      - "large-files"
+      - "macos"
+      - "macos-app"
+      - "macos-utility"
+      - "memory-cleaner"
+      - "memory-management"
+      - "menu-bar-app"
+      - "menubar"
+      - "open-source"
+      - "ram-cleaner"
+      - "swap"
+      - "swift"
+      - "swiftui"
+      - "system-monitor"
+      - "uninstaller"
+    stars_fact: 31
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "kandle"
     title: "kandle"
     description: "Free, open-source charts for crypto, stocks and forex that your AI agent can drive. Indicators, drawing tools, scripts with strategy backtests, alerts, bar replay and multi-chart layouts, with an MCP server for Claude Code, Codex, Cursor and Gemini CLI."
@@ -103,17 +131,9 @@ repos:
       - "trading"
       - "trading-tools"
       - "tradingview-alternative"
-    stars_fact: 11
+    stars_fact: 19
     first_seen: null
-    last_push: "2026-11-19"
-  - name: "SMUhub"
-    title: "SMUhub"
-    description: "The private home of SMU students"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "mudroom"
     title: "mudroom"
     description: "Run Claude Code, Codex and other coding agents in a local VM on a clone of your project, then review their changes like a pull request. Mac app, CLI for Linux and Windows."
@@ -139,9 +159,17 @@ repos:
       - "swift"
       - "swiftui"
       - "virtualization"
-    stars_fact: 21
+    stars_fact: 22
     first_seen: null
-    last_push: "2026-11-01"
+    last_push: "2026-12-01"
+  - name: "SMUhub"
+    title: "SMUhub"
+    description: "The private home of SMU students"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "narrata"
     title: "narrata"
     description: "Free, open-source alternative to Speechify. Reads PDFs, EPUBs and web pages aloud with word highlighting; the voice runs in your browser. Web app and Chrome extension."
@@ -169,7 +197,7 @@ repos:
       - "webgpu"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-19"
+    last_push: "2026-12-01"
   - name: "vesper"
     title: "vesper"
     description: "All-in-one AI coding agent for your terminal and desktop. Plans, edits, checks its work, undoes, reviews diffs. MCP, skills, 17 providers or offline with Ollama."
@@ -197,35 +225,7 @@ repos:
       - "terminal"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-18"
-  - name: "boost"
-    title: "boost"
-    description: "Free, open source Mac menu bar app for memory and disk. See what uses your RAM, keep a week of history, pause idle apps, find large files, and uninstall cleanly. No network access."
-    language: "Swift"
-    topics:
-      - "appcleaner-alternative"
-      - "apple-silicon"
-      - "cleanmymac-alternative"
-      - "disk-cleaner"
-      - "homebrew-cask"
-      - "large-files"
-      - "macos"
-      - "macos-app"
-      - "macos-utility"
-      - "memory-cleaner"
-      - "memory-management"
-      - "menu-bar-app"
-      - "menubar"
-      - "open-source"
-      - "ram-cleaner"
-      - "swap"
-      - "swift"
-      - "swiftui"
-      - "system-monitor"
-      - "uninstaller"
-    stars_fact: 27
-    first_seen: null
-    last_push: "2026-10-31"
+    last_push: "2026-11-30"
 ---
 
 # Kernel-Hunter

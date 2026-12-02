@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [1, 0, 1, 2, 0, 0, 0, 4, 0, 1, 0, 0, 0]
+pushes_per_week: [1, 1, 0, 2, 0, 0, 2, 2, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -87,9 +87,33 @@ repos:
       - "meme"
       - "python"
       - "webui"
-    stars_fact: 571
+    stars_fact: 577
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
+  - name: "Inferring-Intelligence"
+    title: "Inferring-Intelligence"
+    description: "《推断智能》资源仓库"
+    language: null
+    topics:
+      - "ai"
+      - "llm"
+      - "resources"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "astrbot_sowing_discord"
+    title: "astrbot_sowing_discord"
+    description: "搬史自动化新时代!"
+    language: "Python"
+    topics:
+      - "astrbot"
+      - "astrbot-plugin"
+      - "automation"
+      - "python"
+      - "qq-bot"
+    stars_fact: 619
+    first_seen: null
+    last_push: "2026-11-27"
   - name: "anka-afk.github.io"
     title: "anka-afk.github.io"
     description: "Anka 的个人博客源码（mxts.jiujiuer.xyz）。"
@@ -100,51 +124,28 @@ repos:
       - "personal-website"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "congyu-meme-pack"
-    title: "congyu-meme-pack"
-    description: "面向 AstrBot meme_manager 的丛雨表情包，包含 83 张静态与动态表情"
-    language: null
-    topics:
-      - "astrbot"
-      - "astrbot-meme-pack"
-      - "meme-pack"
+    last_push: "2026-11-29"
+  - name: "sowing-discord-hub"
+    title: "sowing-discord-hub"
+    description: "搬史自动化 2.0 中心站：FastAPI Hub、Vue 3 极速审核台（浏览器 Canvas 切片）与单号投稿群采集器"
+    language: "Python"
+    topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-08-30"
-  - name: "juxueli-meme-pack"
-    title: "juxueli-meme-pack"
-    description: "橘雪莉表情包，适配 AstrBot meme_manager"
-    language: null
+    last_push: "2026-11-27"
+  - name: "foliotex"
+    title: "foliotex"
+    description: "Editorial-paper workbench for AI answers — render full Markdown, LaTeX & tables, click or select to copy cleanly into Obsidian & Typora."
+    language: "HTML"
     topics:
-      - "astrbot"
-      - "astrbot-meme-pack"
-      - "meme-pack"
+      - "latex"
+      - "markdown"
+      - "math"
+      - "obsidian"
+      - "typora"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-08-30"
-  - name: "laffey2-meme-pack"
-    title: "laffey2-meme-pack"
-    description: "拉菲2动态表情包 | 素材制作 Z-wumi | AstrBot Meme Manager"
-    language: null
-    topics:
-      - "astrbot"
-      - "astrbot-meme-pack"
-      - "meme-pack"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-04"
-  - name: "clover-days-meme-pack"
-    title: "clover-days-meme-pack"
-    description: "Clover Days 鹰仓杏铃表情包，适配 AstrBot Meme Manager"
-    language: null
-    topics:
-      - "astrbot"
-      - "astrbot-meme-pack"
-      - "meme-pack"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-04"
+    last_push: "2026-11-25"
 ---
 
 # anka-afk

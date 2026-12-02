@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-29T07:04:44.914068+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [0, 0, 1, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 2, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,22 +82,22 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "langchain-mcp"
-    title: "langchain-mcp"
-    description: "Model Context Protocol tool support for LangChain"
-    language: "Python"
-    topics: []
-    stars_fact: 204
-    first_seen: null
-    last_push: "2025-04-02"
   - name: "terp3d"
     title: "terp3d"
     description: null
     language: "Rust"
     topics: []
-    stars_fact: 0
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-27"
+  - name: "langchain-mcp"
+    title: "langchain-mcp"
+    description: "Model Context Protocol tool support for LangChain"
+    language: "Python"
+    topics: []
+    stars_fact: 203
+    first_seen: null
+    last_push: "2025-04-02"
   - name: "asburypark"
     title: "asburypark"
     description: "Happy Hours in Asbury Park, NJ"
@@ -113,7 +113,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-10-12"
+    last_push: "2026-11-30"
   - name: "v3dfx"
     title: "v3dfx"
     description: null

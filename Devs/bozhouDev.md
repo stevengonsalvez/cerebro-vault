@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-11-24T15:04:00.605290+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "122530937a82ec1d"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -83,15 +83,36 @@ repos:
     description: "Codex 橙皮书：从安装到实战案例的全链路 Codex 使用指南（非官方开源，含可下载 PDF）"
     language: "HTML"
     topics: []
-    stars_fact: 3537
+    stars_fact: 3628
     first_seen: "2026-06-26T06:00:06.940894+00:00"
     last_push: "2026-08-14"
+  - name: "14days-build-claude-code-cli"
+    title: "14days-build-claude-code-cli"
+    description: "网页版教程，看起来会舒服一点"
+    language: "Python"
+    topics: []
+    stars_fact: 249
+    first_seen: null
+    last_push: "2026-06-24"
+  - name: "video-skills-toolkit"
+    title: "video-skills-toolkit"
+    description: "Video skills toolkit for Remotion talking-head, sketch story, and audio-to-subtitles workflows."
+    language: "JavaScript"
+    topics:
+      - "ai-skills"
+      - "remotion"
+      - "subtitles"
+      - "tts"
+      - "video"
+    stars_fact: 172
+    first_seen: null
+    last_push: "2026-07-27"
   - name: "x-growth-handbook"
     title: "x-growth-handbook"
     description: "X（Twitter）账号从注册、定位、冷启动到互动增长的操作手册"
     language: null
     topics: []
-    stars_fact: 159
+    stars_fact: 160
     first_seen: null
     last_push: "2026-08-07"
   - name: "xhs-article-to-images"
@@ -99,7 +120,7 @@ repos:
     description: "Agent-assisted Markdown article to Xiaohongshu image cards workflow"
     language: "HTML"
     topics: []
-    stars_fact: 100
+    stars_fact: 101
     first_seen: null
     last_push: "2026-06-20"
   - name: "workbuddy-lab"
@@ -109,23 +130,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "finding-unknowns-skills"
-    title: "finding-unknowns-skills"
-    description: "Unknown-discovery guidelines for Claude Code, derived from Thariq's (Anthropic) 'A Field Guide to Fable: Finding Your Unknowns'"
-    language: null
-    topics: []
-    stars_fact: 73
-    first_seen: null
-    last_push: "2026-07-06"
-  - name: "personal-ip-scenes"
-    title: "personal-ip-scenes"
-    description: "Personal IP article illustration skill inspired by Xiaohei Skills"
-    language: null
-    topics: []
-    stars_fact: 36
-    first_seen: null
-    last_push: "2026-07-02"
+    last_push: "2026-11-29"
 ---
 
 # bozhouDev

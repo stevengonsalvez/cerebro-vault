@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "a50b0e08dbaee74a"
-pushes_per_week: [0, 0, 2, 2, 2, 18, 16, 78, 0, 5, 12, 53, 4]
+pushes_per_week: [0, 0, 3, 3, 0, 23, 25, 64, 0, 6, 11, 55, 2]
 windows:
   "7d":
     pushes: 4
@@ -82,9 +82,9 @@ repos:
     description: "Asagiri (朝霧): a fast Docker-compatible engine for macOS, Linux and Windows. An independent, Apache-2.0 fork of Kiri."
     language: "Rust"
     topics: []
-    stars_fact: 6
+    stars_fact: 7
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-02"
   - name: "joule-kitchen"
     title: "joule-kitchen"
     description: "A static Web Bluetooth app for Joule Turbo, with local temperature history, a Docker mock device, and browser-tested GitHub Pages deployment."
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-11-28"
   - name: "homebrew-asagiri"
     title: "homebrew-asagiri"
     description: "Homebrew cask for Asagiri, updated automatically from verified GitHub releases."
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-18"
+    last_push: "2026-12-01"
   - name: "acp-traces"
     title: "acp-traces"
     description: "Proof of concept: a Rust proxy adding OpenTelemetry traces and metrics to Agent Client Protocol traffic."

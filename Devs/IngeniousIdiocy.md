@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [0, 1, 2, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 3, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "pennyroyal-qwen38-flash-optimized"
+    title: "pennyroyal-qwen38-flash-optimized"
+    description: "Fastest SM120 inference stack for Qwen3.8-Flash-Next (NVFP4) on a single NVIDIA RTX PRO 6000 Blackwell (96 GB), built on Penny Royal v3.1.7"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "ds4-v41-m3ultra"
     title: "ds4-v41-m3ultra"
     description: "DeepSeek V4.1 Flash on the Apple M3 Ultra: Metal decode and prefill kernels, DSpark speculative decoding, KV disk store. Built on antirez/ds4 (upstream base bd66c40)."
@@ -117,14 +125,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-09-20"
-  - name: "LegrandLC7001"
-    title: "LegrandLC7001"
-    description: "A node server that runs local to your Legrand LC7001 and uses your Anthropic API key to accept natural language commands and manipulate your lights accordingly. This is necessary because Siri is still well below the standards of modern AI so homekit isn't very helpful.."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2025-12-14"
 ---
 
 # IngeniousIdiocy

@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [4, 8, 17, 25, 21, 5, 2, 2, 0, 1, 0, 0, 0]
+pushes_per_week: [4, 9, 19, 24, 19, 6, 2, 1, 0, 1, 0, 0, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 2
+    distinct_repos: 2
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 85
+    pushes: 86
     distinct_repos: 11
-    active_days: 35
+    active_days: 36
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.4286
-  repo_per_active_day: 0.3143
+  push_per_day: 2.3889
+  repo_per_active_day: 0.3056
   not_owned_ratio: 0.6364
   basename_concentration: 0.0909
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
     pushes: 1
     distinct_repos: 1
     pushes_per_repo: 1.0000
     active_days: 1
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
+  "30d":
+    pushes: 2
+    distinct_repos: 2
+    pushes_per_repo: 1.0000
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 85
+    pushes: 86
     distinct_repos: 11
-    pushes_per_repo: 7.7273
-    active_days: 35
+    pushes_per_repo: 7.8182
+    active_days: 36
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 35 active days in 90d — pass"
+  - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "loreai"
@@ -85,9 +85,17 @@ repos:
       - "ai-agents"
       - "context-management"
       - "memory"
-    stars_fact: 137
+    stars_fact: 138
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-02"
+  - name: "readwise-full-content"
+    title: "readwise-full-content"
+    description: "Firefox extension that enriches Readwise Reader with full article content from paywalled sites"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-05-09"
   - name: "jev-mcp"
     title: "jev-mcp"
     description: "An eval-first MCP server for TypeSafe's Jev, a System One model that returns typed judgments (noul, choice, score) with probabilities instead of generated text."
@@ -120,21 +128,10 @@ repos:
     stars_fact: 10
     first_seen: null
     last_push: "2026-03-25"
-  - name: "superset"
-    title: "superset"
-    description: "A library that provides the missing Set methods for ES6 such as map and filter."
-    language: "JavaScript"
-    topics:
-      - "javascript"
-      - "library"
-      - "set"
-    stars_fact: 60
-    first_seen: null
-    last_push: "2026-09-17"
 ---
 
 # BYK
 
-85 pushes across 11 repositories on 35 active days in the last 90 days of public GitHub push activity.
+86 pushes across 11 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/BYK

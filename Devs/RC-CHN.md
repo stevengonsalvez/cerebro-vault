@@ -8,11 +8,11 @@ provenance_repos:
   - "AstrBotDevs/AstrBot"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [3, 0, 7, 14, 0, 1, 0, 2, 0, 1, 0, 0, 0]
+pushes_per_week: [3, 1, 7, 13, 0, 1, 0, 2, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,55 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "Project-Herd"
-    title: "Project-Herd"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "StdoutCMS"
-    title: "StdoutCMS"
-    description: "Pipe your thoughts to standard output"
-    language: "Vue"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-19"
-  - name: "ReuleauxCoder"
-    title: "ReuleauxCoder"
-    description: "Reinventing the wheel, but only for those who prefer it non-circular."
-    language: "Python"
-    topics: []
-    stars_fact: 21
-    first_seen: null
-    last_push: "2026-11-19"
-  - name: "Cumulus-music"
-    title: "Cumulus-music"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-20"
-  - name: "astrbot_dg_lab_plugin"
-    title: "astrbot_dg_lab_plugin"
-    description: "嗯，ai也需要一点情趣，你说是吧"
-    language: "Python"
-    topics: []
-    stars_fact: 35
-    first_seen: null
-    last_push: "2025-05-30"
-  - name: "agy-acp-gateway"
-    title: "agy-acp-gateway"
-    description: "A Go gateway for the Agent Client Protocol with OpenAI-compatible Chat Completions and Responses, a dashboard, and an offline mock."
-    language: "Go"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-22"
+repos: []
 ---
 
 # RC-CHN

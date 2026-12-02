@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [0, 6, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 6, 0, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "gitactions"
+    title: "gitactions"
+    description: "Minimal Python app used as a sandbox for a GitHub Actions CI workflow."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "scoop-dex"
+    title: "scoop-dex"
+    description: "Scoop bucket for Dex, a gothic desktop music player"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-26"
   - name: "reo-site"
     title: "reo-site"
     description: "Website for Reo, a tiny end-to-end encrypted messenger"
@@ -85,14 +101,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-21"
-  - name: "dex-special"
-    title: "dex-special"
-    description: "Dex special build"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-14"
   - name: "artificial-ocean"
     title: "artificial-ocean"
     description: "Soft-bodied creatures grown from genome strings and bred by how well they feed themselves"
@@ -100,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "boom"
     title: "boom"
     description: "Celure AI skin-analysis app - Base44 entity schemas for skin profiles, routines, procedures and clinic referrals"
@@ -111,7 +119,7 @@ repos:
       - "skincare"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-30"
   - name: "cityshield-v2"
     title: "cityshield-v2"
     description: null
@@ -120,22 +128,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-04"
-  - name: "Mika"
-    title: "Mika"
-    description: "Queue work to an always-on Hermes/opencode pair over SSH, with the right agent picked automatically per task."
-    language: "Shell"
-    topics:
-      - "agent-orchestration"
-      - "claude-code"
-      - "hermes-agent"
-      - "llm-agents"
-      - "opencode"
-      - "self-hosted"
-      - "ssh"
-      - "task-queue"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-03"
 ---
 
 # Hanishchow

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4138778ebbc75ba6"
 pushes_per_week: [1, 1, 13, 9, 10, 4, 2, 0, 0, 0, 0, 0, 0]
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-11-30"
   - name: "cnn-inceptionv4-sea-animals"
     title: "cnn-inceptionv4-sea-animals"
     description: "Transfer learning e fine-tuning com Inception-v4 no Sea Animals Image Dataset (CC6NA 2026.2)"
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-30"
   - name: "validador-manifesto-carga"
     title: "validador-manifesto-carga"
     description: "AV2 LFA: validação em duas etapas com autômato de pilha (GLC) e autômato linearmente limitado"
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-25"
   - name: "carimbo"
     title: "carimbo"
     description: null
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-02"
   - name: "de-la-do-para"
     title: "de-la-do-para"
     description: "De Lá do Pará — loja de produtos paraenses (Spring Boot + Angular, checkout confiável com Kafka). Portfólio local, demonstração."

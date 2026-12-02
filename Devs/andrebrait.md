@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [3, 7, 31, 53, 76, 56, 27, 17, 3, 3, 11, 27, 1]
+pushes_per_week: [3, 11, 30, 57, 69, 61, 31, 8, 4, 3, 10, 28, 2]
 windows:
   "7d":
-    pushes: 1
+    pushes: 3
     distinct_repos: 1
-    active_days: 1
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 45
+    pushes: 47
     distinct_repos: 10
-    active_days: 13
+    active_days: 14
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 4
   "90d":
-    pushes: 315
+    pushes: 317
     distinct_repos: 26
-    active_days: 52
+    active_days: 53
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 6.0577
-  repo_per_active_day: 0.5000
+  push_per_day: 5.9811
+  repo_per_active_day: 0.4906
   not_owned_ratio: 0.3846
   basename_concentration: 0.0769
   shapes: []
@@ -49,34 +49,61 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
+    pushes: 3
     distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes_per_repo: 3.0000
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 45
+    pushes: 47
     distinct_repos: 10
-    pushes_per_repo: 4.5000
-    active_days: 13
+    pushes_per_repo: 4.7000
+    active_days: 14
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 4
   "90d":
-    pushes: 315
+    pushes: 317
     distinct_repos: 26
-    pushes_per_repo: 12.1154
-    active_days: 52
+    pushes_per_repo: 12.1923
+    active_days: 53
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 52 active days in 90d — pass"
+  - "activity: 53 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "1g1r-romset-generator"
+    title: "1g1r-romset-generator"
+    description: "A small utility that uses No-Intro DATs to generate 1G1R ROM sets"
+    language: "Python"
+    topics:
+      - "1g1r"
+      - "clrmamepro"
+      - "dat"
+      - "emulation"
+      - "logiqx"
+      - "no-intro"
+      - "redump"
+      - "rom"
+      - "roms"
+      - "romset"
+      - "tosec"
+    stars_fact: 264
+    first_seen: null
+    last_push: "2026-02-05"
+  - name: "e1000e-i219-tso-hang"
+    title: "e1000e-i219-tso-hang"
+    description: "Intel I219 (e1000e) transmit hang and payload corruption on TSO packets whose headers cross a 4 KB boundary: reproducer, tools, evidence"
+    language: "Python"
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-10-24"
   - name: "lg510s-firmware-lab"
     title: "lg510s-firmware-lab"
     description: "Private firmware research and tools for LG510S-4T2XS switches."
@@ -100,7 +127,7 @@ repos:
     topics: []
     stars_fact: 62
     first_seen: null
-    last_push: "2026-11-17"
+    last_push: "2026-12-02"
   - name: "unraid-usb-sleep"
     title: "unraid-usb-sleep"
     description: "Unraid plugin: let USB-SATA bridged drives spin down"
@@ -109,26 +136,10 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-12"
-  - name: "pi-printhub"
-    title: "pi-printhub"
-    description: "Raspberry Pi print and scan server for a USB HP printer"
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-17"
-  - name: "omp-worktree-guard"
-    title: "omp-worktree-guard"
-    description: "OMP extension that feeds tool calls and session stops to the worktree-guard script."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-13"
 ---
 
 # andrebrait
 
-315 pushes across 26 repositories on 52 active days in the last 90 days of public GitHub push activity.
+317 pushes across 26 repositories on 53 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/andrebrait

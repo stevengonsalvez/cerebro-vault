@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [2, 1, 10, 6, 12, 4, 3, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 1, 12, 5, 11, 6, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,9 +82,25 @@ repos:
     description: "An AI native personal knowledge management & sharing platform"
     language: "TypeScript"
     topics: []
-    stars_fact: 4
+    stars_fact: 5
     first_seen: null
     last_push: "2026-11-15"
+  - name: "orbit"
+    title: "orbit"
+    description: "Browser-based 3D solar system observatory: 1700–2200 UTC, Newtonian sandbox, 9096 stars, 19 moons. orbits.observer"
+    language: "TypeScript"
+    topics:
+      - "astronomy"
+      - "education"
+      - "interactive"
+      - "javascript"
+      - "simulation"
+      - "solar-system"
+      - "threejs"
+      - "webgl"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-02"
   - name: "kokoro-say"
     title: "kokoro-say"
     description: "Speak or save text with the Kokoro-82M voices from the command line, like macOS say"
@@ -99,22 +115,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-10-11"
-  - name: "orbit"
-    title: "orbit"
-    description: "Browser-based 3D solar system observatory: 1700–2200 UTC, Newtonian sandbox, 9096 stars, 19 moons. orbits.observer"
-    language: "TypeScript"
-    topics:
-      - "astronomy"
-      - "education"
-      - "interactive"
-      - "javascript"
-      - "simulation"
-      - "solar-system"
-      - "threejs"
-      - "webgl"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
   - name: "herbert"
     title: "herbert"
     description: "Native SwiftUI H puzzles and Herbert Benchmark for iPhone, iPad and Mac. 30 original MIT lessons, 1,769 community puzzles, parallel AI evaluation with native judging, offline play, and English/中文/日本語."

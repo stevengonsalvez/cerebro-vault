@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [0, 0, 2, 2, 2, 3, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 2, 3, 1, 3, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,38 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ai-marketplace-app"
+    title: "ai-marketplace-app"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "multiverse"
+    title: "multiverse"
+    description: "Multiverse is a dashboard and integration built around Flagsmith. It runs with self-hosted Flagsmith via Docker Compose and uses black-box workflow exploration to show how feature flags change real user experiences"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "documentation"
+    title: "documentation"
+    description: null
+    language: "MDX"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "axiom"
+    title: "axiom"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-24"
   - name: "what-if"
     title: "what-if"
     description: null
@@ -93,40 +125,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-11"
-  - name: "stellix"
-    title: "stellix"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-12"
-  - name: "spatial-ql"
-    title: "spatial-ql"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-05"
-  - name: "whif-ide"
-    title: "whif-ide"
-    description: "WHIF IDE is an automated IDE powered by Wisper Flow voice dictate."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-04"
-  - name: "garvit-arora"
-    title: "garvit-arora"
-    description: "Config files for my GitHub profile."
-    language: "Python"
-    topics:
-      - "config"
-      - "github-config"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-04"
 ---
 
 # garvit-arora

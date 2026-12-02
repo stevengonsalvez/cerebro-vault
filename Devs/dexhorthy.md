@@ -11,7 +11,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-11-26T07:04:12.617303+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4ff4c21b5a15c319"
   - "6a454934fcba31af"
@@ -86,9 +86,25 @@ repos:
     description: "a curation of questionably-useful coding agent plugins"
     language: "HTML"
     topics: []
-    stars_fact: 53
+    stars_fact: 55
     first_seen: null
     last_push: "2026-03-18"
+  - name: "actions-toolkit-py"
+    title: "actions-toolkit-py"
+    description: "GitHub action for python scripting with well-tested utility functions for working with github projects and other...interesting APIs"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2022-04-09"
+  - name: "thousands-of-tools-mcp"
+    title: "thousands-of-tools-mcp"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2025-04-01"
   - name: "better-github"
     title: "better-github"
     description: "github but better"
@@ -113,22 +129,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2025-09-14"
-  - name: "kustomark-ralph-bash"
-    title: "kustomark-ralph-bash"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 44
-    first_seen: null
-    last_push: "2026-03-09"
-  - name: "dotfiles"
-    title: "dotfiles"
-    description: null
-    language: "Vim Script"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2025-12-27"
 ---
 
 # dexhorthy

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [6, 3, 10, 3, 5, 3, 4, 1, 0, 0, 0, 1, 1]
+pushes_per_week: [6, 4, 9, 5, 3, 6, 2, 0, 0, 0, 0, 1, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,6 +77,22 @@ reasons:
   - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "caicaiis.cc-releases"
+    title: "caicaiis.cc-releases"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-08-25"
+  - name: "CAICAIIs"
+    title: "CAICAIIs"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-10-31"
   - name: "Gitlings"
     title: "Gitlings"
     description: "AI引导的git练习工具,支持多人合作"
@@ -85,22 +101,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2025-04-27"
-  - name: "caicaiis.cc-releases"
-    title: "caicaiis.cc-releases"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-08-25"
-  - name: "CAICAIIs"
-    title: "CAICAIIs"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-10-31"
   - name: "rag-ingestion-gateway"
     title: "rag-ingestion-gateway"
     description: null

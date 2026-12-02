@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-29T07:04:44.914068+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [0, 1, 3, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 2, 2, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,12 +82,28 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "oh-my-search"
+    title: "oh-my-search"
+    description: "Zero-dependency multi-source web search & clean page fetch for humans and AI agents (CLI + MCP + Pi + SKILL.md) — works out of the box with no API keys."
+    language: "JavaScript"
+    topics:
+      - "ai-agents"
+      - "cli"
+      - "markdown"
+      - "mcp"
+      - "nodejs"
+      - "web-search"
+      - "zero-dependencies"
+      - "zero-dependency"
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "garmin-quota-watch"
     title: "garmin-quota-watch"
     description: "Garmin Connect IQ widgets for AI subscription quotas and Tibo reset announcements."
     language: "JavaScript"
     topics: []
-    stars_fact: 1
+    stars_fact: 0
     first_seen: null
     last_push: "2026-10-30"
   - name: "skill-forge"
@@ -95,17 +111,17 @@ repos:
     description: "use opus as your brain，and use minimax as your cheap hands。"
     language: "TypeScript"
     topics: []
-    stars_fact: 5
+    stars_fact: 4
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "mameikagou"
     title: "mameikagou"
     description: null
     language: "JavaScript"
     topics: []
-    stars_fact: 1
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-01"
   - name: "dungeon-weaver"
     title: "dungeon-weaver"
     description: "Browser dungeon action roguelike: design, reusable technology research, and deterministic debugging contracts."

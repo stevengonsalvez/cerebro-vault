@@ -8,8 +8,8 @@ provenance_repos:
   - "ninjahawk/livenerf"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "9ee133e6f5024f08"
 pushes_per_week: [0, 0, 8, 1, 3, 0, 3, 2, 0, 0, 0, 0, 0]
@@ -76,62 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "livenerf"
-    title: "livenerf"
-    description: "Benchmark for tracking model capability after release."
-    language: "Python"
-    topics: []
-    stars_fact: 1998
-    first_seen: "2026-09-30T06:02:10.916514+00:00"
-    last_push: "2026-11-24"
-  - name: "S-and-Poke-500"
-    title: "S-and-Poke-500"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "hollow-agentOS"
-    title: "hollow-agentOS"
-    description: "Hollow is an open-sourced self-modifying agentic system for consumer hardware"
-    language: "Python"
-    topics: []
-    stars_fact: 311
-    first_seen: null
-    last_push: "2026-10-14"
-  - name: "nathanlangley.dev"
-    title: "nathanlangley.dev"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "Subtext"
-    title: "Subtext"
-    description: "To know what models don't say out loud."
-    language: "HTML"
-    topics:
-      - "interpretability"
-      - "llm"
-      - "mechanistic-interpretability"
-      - "pytorch"
-      - "qwen"
-      - "transformers"
-      - "visualization"
-    stars_fact: 250
-    first_seen: null
-    last_push: "2026-07-23"
-  - name: "hold-or-fold"
-    title: "hold-or-fold"
-    description: "Does a coding agent's confidence tell an overseer which claims survive a challenge? Apart AI x Epistemics sprint, Track 1"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-15"
+repos: []
 ---
 
 # ninjahawk

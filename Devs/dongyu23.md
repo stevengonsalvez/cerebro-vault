@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "90688bf127241ceb"
 pushes_per_week: [0, 0, 2, 0, 0, 2, 0, 0, 0, 0, 1, 0, 0]
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-19"
+    last_push: "2026-11-25"
   - name: "OJ-agent"
     title: "OJ-agent"
     description: "把算法题和你的代码贴进去，问「时间复杂度多少」「怎么优化」——它当导师不当枪手：引导你自己想、画 Mermaid 流程图、用比喻讲思路，还会预测你下一个问题。Streamlit + camel-ai 多智能体，通义千问驱动。"
@@ -116,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-19"
+    last_push: "2026-11-25"
   - name: "deepseek-unlimited"
     title: "deepseek-unlimited"
     description: "DeepSeek 不限流：在官方 chat-demo 页填你自己的 API Key，用上任意 Anthropic 兼容模型——绕开每日额度上限、7 天不活跃断连、单次 4 万字限制，搜索/起名/思考/图片/上下文占用环全部保留官网体验。"
@@ -129,7 +129,7 @@ repos:
       - "userscript"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
 ---
 
 # dongyu23

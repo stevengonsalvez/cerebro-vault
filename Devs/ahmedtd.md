@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [0, 2, 1, 1, 2, 3, 0, 2, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 2, 1, 1, 2, 3, 1, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-20"
+    last_push: "2026-11-26"
   - name: "gogames"
     title: "gogames"
     description: null
@@ -124,7 +124,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-03-30"
+    last_push: "2026-11-30"
 ---
 
 # ahmedtd

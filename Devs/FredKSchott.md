@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-11-24T15:04:00.605290+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "b1a4604cc570de42"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,14 +77,30 @@ reasons:
   - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "rollup-plugin-polyfill-node"
+    title: "rollup-plugin-polyfill-node"
+    description: "A modern Node.js polyfill for your Rollup bundle."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 194
+    first_seen: null
+    last_push: "2024-05-27"
   - name: "snowpack"
     title: "snowpack"
     description: "ESM-powered frontend build tool. Instant, lightweight, unbundled development. ✌️"
     language: "JavaScript"
     topics: []
-    stars_fact: 19260
+    stars_fact: 19257
     first_seen: null
     last_push: "2023-03-05"
+  - name: "the-node-way"
+    title: "the-node-way"
+    description: "Design patterns and best practices for building scaleable, maintainable and beautiful Node.js applications. Now with website! -->"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1490
+    first_seen: null
+    last_push: "2016-01-19"
   - name: "esm-hmr"
     title: "esm-hmr"
     description: "a Hot Module Replacement (HMR) API for your ESM-based dev server."
@@ -96,14 +112,6 @@ repos:
     stars_fact: 433
     first_seen: null
     last_push: "2024-06-17"
-  - name: "the-node-way"
-    title: "the-node-way"
-    description: "Design patterns and best practices for building scaleable, maintainable and beautiful Node.js applications. Now with website! -->"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 1490
-    first_seen: null
-    last_push: "2016-01-19"
   - name: "astro-skills"
     title: "astro-skills"
     description: "Load and serve Agent Skills from your Astro site, automatically."
@@ -120,14 +128,6 @@ repos:
     stars_fact: 30
     first_seen: null
     last_push: "2023-01-03"
-  - name: "fflip"
-    title: "fflip"
-    description: "Flexible Feature Flipping/Flagging for Node.js"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 647
-    first_seen: null
-    last_push: "2020-09-15"
 ---
 
 # FredKSchott

@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-29T07:04:44.914068+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [0, 0, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 2, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -89,53 +89,70 @@ repos:
       - "codex"
       - "cursor"
       - "skills"
-    stars_fact: 120139
+    stars_fact: 121921
     first_seen: "2026-06-19T17:17:12.671343+00:00"
     last_push: "2026-11-24"
-  - name: "skills.addy.ie"
-    title: "skills.addy.ie"
-    description: "Agent Skills official site"
-    language: "Astro"
-    topics:
-      - "agent-skills"
-      - "agents"
-      - "claude"
-      - "codex"
-    stars_fact: 42
-    first_seen: null
-    last_push: "2026-08-27"
-  - name: "es6-tools"
-    title: "es6-tools"
-    description: "An aggregation of tooling for using ES6 today"
-    language: null
-    topics: []
-    stars_fact: 3972
-    first_seen: null
-    last_push: "2019-10-31"
-  - name: "essential-js-design-patterns"
-    title: "essential-js-design-patterns"
-    description: "Repo for my 'Learning JavaScript Design Patterns' book"
-    language: "HTML"
-    topics: []
-    stars_fact: 4904
-    first_seen: null
-    last_push: "2021-08-01"
-  - name: "basket.js"
-    title: "basket.js"
-    description: "A script and resource loader for caching & loading files with localStorage"
+  - name: "psi-gulp-sample"
+    title: "psi-gulp-sample"
+    description: "Sample Gulp project using PSI"
     language: "JavaScript"
     topics: []
-    stars_fact: 3343
+    stars_fact: 126
     first_seen: null
-    last_push: "2025-03-02"
-  - name: "backbone-fundamentals"
-    title: "backbone-fundamentals"
-    description: ":book: A creative-commons book on Backbone.js for beginners and advanced users alike"
-    language: "Rich Text Format"
-    topics: []
-    stars_fact: 9169
+    last_push: "2019-06-05"
+  - name: "web-quality-skills"
+    title: "web-quality-skills"
+    description: "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals."
+    language: "Shell"
+    topics:
+      - "accessibility"
+      - "agent-skills"
+      - "claude-skills"
+      - "core-web-vitals"
+      - "lighthouse"
+      - "skills"
+      - "testing"
+      - "web-performance"
+    stars_fact: 3164
     first_seen: null
-    last_push: "2024-11-30"
+    last_push: "2026-08-24"
+  - name: "critical"
+    title: "critical"
+    description: "Extract & Inline Critical-path CSS in HTML pages"
+    language: "JavaScript"
+    topics:
+      - "critical-css"
+      - "critical-path-css"
+      - "critical-path-styles"
+      - "css"
+      - "inline-css"
+      - "inline-styles"
+    stars_fact: 10312
+    first_seen: null
+    last_push: "2026-11-24"
+  - name: "factory"
+    title: "factory"
+    description: "A reference software factory for Claude Code and Codex"
+    language: "Shell"
+    topics:
+      - "agentic-engineering"
+      - "claude-code"
+      - "codex"
+      - "software-factory"
+    stars_fact: 415
+    first_seen: null
+    last_push: "2026-08-21"
+  - name: "gemini-cli-tips"
+    title: "gemini-cli-tips"
+    description: "Gemini CLI Tips and Tricks"
+    language: null
+    topics:
+      - "gemini"
+      - "gemini-api"
+      - "gemini-cli"
+    stars_fact: 2350
+    first_seen: null
+    last_push: "2025-10-19"
 ---
 
 # addyosmani

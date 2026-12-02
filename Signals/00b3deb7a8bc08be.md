@@ -9,16 +9,16 @@ artifact_tags: [cerebro/signal]
 workflow_tags: []
 source: github
 url: https://github.com/mattpocock/sandcastle
-score: 0.90
-reason: "Orchestrates sandboxed coding agents; exact on-topic repo."
-stars: 9130
+score: 0.80
+reason: "Sandboxed coding-agent orchestration; direct agentic pattern match."
+stars: 9352
 language: "TypeScript"
 captured: 2026-10-03T06:01:20.490195+00:00
 rating:
 ---
 # mattpocock/sandcastle: Orchestrate sandboxed coding agents in TypeScript with sandcastle.run()
 
-> Orchestrates sandboxed coding agents; exact on-topic repo.
+> Sandboxed coding-agent orchestration; direct agentic pattern match.
 
 A TypeScript library for orchestrating AI coding agents in isolated sandboxes:
 - You invoke agents with a single sandcastle.run() .

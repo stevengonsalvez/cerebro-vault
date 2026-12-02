@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "9e2ff10d772b1e71"
-pushes_per_week: [0, 3, 4, 2, 2, 2, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 3, 5, 1, 2, 2, 0, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ProgramingLogic"
+    title: "ProgramingLogic"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-29"
   - name: "GallaDev_workspace"
     title: "GallaDev_workspace"
     description: "GallaDev Workspace — CRM to review, qualify and manage leads for asesorias y gestorias. Supabase (PostgreSQL) is the source of truth (Notion legacy); n8n prospecting, web ingest with Resend emails."
@@ -91,7 +99,7 @@ repos:
       - "typescript"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-30"
   - name: "dsmora-aie-pt-02resume-clase"
     title: "dsmora-aie-pt-02resume-clase"
     description: "Esto es un resume de las clases en 4Geeks"
@@ -115,7 +123,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-10-27"
+    last_push: "2026-11-26"
   - name: "Dwell_Havanna"
     title: "Dwell_Havanna"
     description: "Revista editorial digital sobre arquitectura y casas de La Habana. Next.js 16 + Supabase, con moderación humana."
@@ -134,14 +142,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-11"
-  - name: "Codigo-de-freeCodeCamp"
-    title: "Codigo-de-freeCodeCamp"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-09"
 ---
 
 # GallaGit

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [0, 0, 3, 8, 2, 10, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 4, 7, 2, 11, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -94,17 +94,9 @@ repos:
       - "python"
       - "skills"
       - "tui"
-    stars_fact: 3977
+    stars_fact: 3983
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "mcp-miro"
-    title: "mcp-miro"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 112
-    first_seen: null
-    last_push: "2024-12-23"
+    last_push: "2026-12-02"
   - name: "mcp-hfspace"
     title: "mcp-hfspace"
     description: "MCP Server to Use HuggingFace spaces, easy configuration and Claude Desktop mode."
@@ -113,6 +105,22 @@ repos:
     stars_fact: 387
     first_seen: null
     last_push: "2025-06-13"
+  - name: "mcp-webcam"
+    title: "mcp-webcam"
+    description: "Capture live images from your webcam with a tool or resource request"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 125
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "mcp-miro"
+    title: "mcp-miro"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 112
+    first_seen: null
+    last_push: "2024-12-23"
   - name: "miscellany"
     title: "miscellany"
     description: null
@@ -121,14 +129,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-12"
-  - name: "mcp-webcam"
-    title: "mcp-webcam"
-    description: "Capture live images from your webcam with a tool or resource request"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 126
-    first_seen: null
-    last_push: "2025-10-22"
   - name: "fast-agent-docs"
     title: "fast-agent-docs"
     description: "Documentation site for fast-agent"

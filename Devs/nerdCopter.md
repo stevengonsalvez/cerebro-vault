@@ -8,11 +8,11 @@ provenance_repos:
   - "abhigyanpatwari/GitNexus"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [1, 6, 8, 17, 9, 16, 2, 9, 1, 0, 0, 3, 0]
+pushes_per_week: [1, 6, 11, 17, 6, 16, 6, 5, 1, 0, 0, 3, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,55 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "multirotor-esc-handbook"
-    title: "multirotor-esc-handbook"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-09-10"
-  - name: "BLHeli32Proxy"
-    title: "BLHeli32Proxy"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-11"
-  - name: "blackbox_analyzer"
-    title: "blackbox_analyzer"
-    description: "Blackbox log (BBL/BFL/CSV) step-response, filter, vibration and PID analysis for Betaflight/EmuFlight"
-    language: "Rust"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-11-27"
-  - name: "SPRACINGH7EF"
-    title: "SPRACINGH7EF"
-    description: "Backup, repair, restore and flashing knowledge for the SP Racing H7EF flight controller (owned hardware): flash map, bootloader, scripts, factory data, case study."
-    language: "Shell"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-28"
-  - name: "target-convert"
-    title: "target-convert"
-    description: "bf to ef target converter script"
-    language: "Shell"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-10-22"
-  - name: "powershell-git-prompt"
-    title: "powershell-git-prompt"
-    description: null
-    language: "PowerShell"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-05"
+repos: []
 ---
 
 # nerdCopter

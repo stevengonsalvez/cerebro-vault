@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1c2c00360e1569ed"
-pushes_per_week: [0, 1, 4, 6, 8, 3, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 2, 3, 7, 7, 3, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -97,17 +97,25 @@ repos:
       - "ratatui"
       - "structural-diff"
       - "syntax-aware-diff"
-    stars_fact: 1539
+    stars_fact: 1575
     first_seen: "2026-11-02T07:00:34.552516+00:00"
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "omnidiff-vscode"
     title: "omnidiff-vscode"
     description: "VSCode Plugin for OmniDiff"
     language: "TypeScript"
     topics: []
-    stars_fact: 5
+    stars_fact: 6
     first_seen: null
-    last_push: "2026-11-18"
+    last_push: "2026-12-02"
+  - name: "gentoo-overlay"
+    title: "gentoo-overlay"
+    description: "Gentoo ebuild repository for OmniDiff, the content-aware diff tool"
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-28"
   - name: "stop-bots"
     title: "stop-bots"
     description: "Automate stopping bad bots from accessing your server"
@@ -115,7 +123,7 @@ repos:
     topics: []
     stars_fact: 12
     first_seen: null
-    last_push: "2026-11-19"
+    last_push: "2026-11-26"
   - name: "omnidiff.nvim"
     title: "omnidiff.nvim"
     description: "NeoVim plugin for omnidiff"
@@ -131,23 +139,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-14"
-  - name: "loyalty-card-app"
-    title: "loyalty-card-app"
-    description: "A household's loyalty cards, self-hosted: shared and private cards, camera scanning, offline at the till. Rust + SQLite + TypeScript PWA."
-    language: "Rust"
-    topics:
-      - "barcode"
-      - "docker"
-      - "loyalty-cards"
-      - "pwa"
-      - "rust"
-      - "self-hosted"
-      - "selfhosted"
-      - "sqlite"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-20"
+    last_push: "2026-11-30"
 ---
 
 # ivankovic

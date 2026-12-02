@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-11-24T15:04:00.605290+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1437405ffd8a6211"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "react-auth-client"
+    title: "react-auth-client"
+    description: "Social authentication with React and Node"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 263
+    first_seen: null
+    last_push: "2026-07-13"
   - name: "claude-code-merge-queue"
     title: "claude-code-merge-queue"
     description: "Local merge queue for parallel Claude Code agents"
@@ -92,14 +100,6 @@ repos:
     stars_fact: 132
     first_seen: "2026-07-30T06:00:04.087790+00:00"
     last_push: "2026-08-24"
-  - name: "react-auth-client"
-    title: "react-auth-client"
-    description: "Social authentication with React and Node"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 262
-    first_seen: null
-    last_push: "2026-07-13"
   - name: "react-confirm-email"
     title: "react-confirm-email"
     description: "Email confirmation with React and Node"

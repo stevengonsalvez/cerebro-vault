@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [0, 0, 0, 0, 0, 38, 3, 19, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 0, 0, 41, 2, 17, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,31 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "signoff-ui"
+    title: "signoff-ui"
+    description: "Review what your agent changed and approve what it may do: React components for multi-file diff review and tool approvals that return a result your agent acts on, for AI SDK 6 & 7, AG-UI and ACP agents, inside assistant-ui, AI Elements or your own chat."
+    language: "TypeScript"
+    topics:
+      - "accessibility"
+      - "ag-ui"
+      - "agent-ui"
+      - "ai-agents"
+      - "ai-sdk"
+      - "code-review"
+      - "coding-agent"
+      - "diff-review"
+      - "diff-viewer"
+      - "human-in-the-loop"
+      - "langgraph"
+      - "react"
+      - "shadcn-ui"
+      - "tailwindcss"
+      - "tool-approval"
+      - "tool-calling"
+      - "typescript"
+    stars_fact: 17
+    first_seen: null
+    last_push: "2026-12-02"
   - name: "ondocs"
     title: "ondocs"
     description: "Open-source Ask AI for your docs, with an MCP server for agents: cited answers on your own model key, from one static index built with your site. No vendor, no vector database. Starlight, Docusaurus and VitePress plugins, Next.js, or one script tag."
@@ -104,7 +129,7 @@ repos:
       - "withastro"
     stars_fact: 13
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "onsystem"
     title: "onsystem"
     description: "Keeps coding agents on your design system: catches palette colors, native elements and APIs your system lacks, at every edit and pull request, with the fix. Set it up once in your design-system package; every app in your monorepo gets it."
@@ -129,32 +154,7 @@ repos:
       - "typescript"
     stars_fact: 20
     first_seen: null
-    last_push: "2026-11-18"
-  - name: "signoff-ui"
-    title: "signoff-ui"
-    description: "Review what your agent changed and approve what it may do: React components for multi-file diff review and tool approvals that return a result your agent acts on, for AI SDK 6 & 7, AG-UI and ACP agents, inside assistant-ui, AI Elements or your own chat."
-    language: "TypeScript"
-    topics:
-      - "accessibility"
-      - "ag-ui"
-      - "agent-ui"
-      - "ai-agents"
-      - "ai-sdk"
-      - "code-review"
-      - "coding-agent"
-      - "diff-review"
-      - "diff-viewer"
-      - "human-in-the-loop"
-      - "langgraph"
-      - "react"
-      - "shadcn-ui"
-      - "tailwindcss"
-      - "tool-approval"
-      - "tool-calling"
-      - "typescript"
-    stars_fact: 16
-    first_seen: null
-    last_push: "2026-11-17"
+    last_push: "2026-12-01"
   - name: "sigil"
     title: "sigil"
     description: "The open proving ground for AI agent capabilities. Measure whether a skill, rule, hook or MCP server actually helps, scan it, seal it, and install it into Claude Code, Codex, Cursor, Copilot, Gemini CLI and OpenCode."
@@ -174,7 +174,7 @@ repos:
       - "skills"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-11-30"
   - name: ".github"
     title: ".github"
     description: "Default community files for @dgesteves's public repositories"
@@ -190,7 +190,7 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
 ---
 
 # dgesteves

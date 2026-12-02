@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [17, 22, 51, 23, 19, 33, 3, 13, 0, 0, 2, 2, 1]
+pushes_per_week: [19, 23, 52, 19, 19, 36, 6, 7, 0, 1, 1, 2, 1]
 windows:
   "7d":
     pushes: 1
@@ -82,18 +82,16 @@ repos:
     description: "Agentic Runtime (Inference Engine)"
     language: "Go"
     topics:
-      - "agent-kernel"
       - "agentic-ai"
       - "ai-agents"
-      - "gguf"
-      - "golang"
-      - "guardrails"
       - "inference-engine"
       - "inference-optimization"
       - "inference-server"
       - "kv-cache"
       - "llama-cpp"
       - "local-llm"
+      - "metal"
+      - "nvidia"
       - "prompt-cache"
       - "self-hosted"
       - "sglang"
@@ -101,13 +99,13 @@ repos:
       - "vllm"
     stars_fact: 50
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-02"
   - name: "anthony-chaudhary.github.io"
     title: "anthony-chaudhary.github.io"
     description: "Anthony Chaudhary — personal site (GitHub Pages root)"
     language: "HTML"
     topics: []
-    stars_fact: 1
+    stars_fact: 0
     first_seen: null
     last_push: "2026-07-07"
   - name: "dos-kernel"
@@ -134,7 +132,7 @@ repos:
       - "python"
       - "trust"
       - "verification"
-    stars_fact: 22
+    stars_fact: 21
     first_seen: null
     last_push: "2026-10-27"
   - name: "deployprompt"

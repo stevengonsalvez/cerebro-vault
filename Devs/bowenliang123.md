@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [0, 4, 5, 10, 2, 13, 1, 7, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 5, 4, 9, 2, 14, 2, 5, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -88,9 +88,9 @@ repos:
       - "dsh-external"
       - "dsh-plugin"
       - "dsh-plugins"
-    stars_fact: 5470
+    stars_fact: 5664
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-02"
   - name: "markdown-exporter"
     title: "markdown-exporter"
     description: "An Agent Skill and Dify plugin to transform Markdown to files of DOCX, PPTX, XLSX, PNG, PDF, HTML, MD, CSV, JSON, XML."
@@ -100,7 +100,7 @@ repos:
       - "dify"
       - "dify-plugin"
       - "markdown"
-    stars_fact: 275
+    stars_fact: 276
     first_seen: null
     last_push: "2026-08-13"
   - name: "zcode-context-insight"

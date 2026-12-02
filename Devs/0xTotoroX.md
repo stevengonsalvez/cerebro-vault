@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "90688bf127241ceb"
-pushes_per_week: [0, 0, 1, 2, 0, 4, 0, 3, 0, 0, 0, 1, 0]
+pushes_per_week: [0, 1, 0, 2, 0, 4, 0, 3, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -90,7 +90,7 @@ repos:
       - "swiftui"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-16"
+    last_push: "2026-11-28"
   - name: "palboo"
     title: "palboo"
     description: "A desktop companion for Codex: answer outlines, next-step suggestions, and floating panels."

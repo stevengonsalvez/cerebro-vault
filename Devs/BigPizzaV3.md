@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "90688bf127241ceb"
-pushes_per_week: [0, 0, 1, 0, 3, 5, 0, 1, 0, 0, 0, 2, 0]
+pushes_per_week: [0, 1, 0, 1, 2, 5, 0, 1, 0, 0, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -83,9 +83,9 @@ repos:
     description: "An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex和其他 AI Agent变得更好用更舒服"
     language: "Rust"
     topics: []
-    stars_fact: 33337
+    stars_fact: 33473
     first_seen: "2026-06-27T06:00:03.973664+00:00"
-    last_push: "2026-11-23"
+    last_push: "2026-12-01"
   - name: "ClaudeMom"
     title: "ClaudeMom"
     description: "不用 Claude 账号！把 API Key 变成登录模式，Claude 桌面版全功能解锁（汉化 / 语音 / 电脑控制）"
@@ -95,9 +95,9 @@ repos:
       - "claude-code"
       - "claude-desktop"
       - "tauri"
-    stars_fact: 693
+    stars_fact: 717
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-25"
   - name: "claude-mom-extensions"
     title: "claude-mom-extensions"
     description: "ClaudeMom 的页面扩展：官方审核的扩展和扩展市场目录"
@@ -122,7 +122,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-01"
   - name: "CodexPlusPlus-Themes"
     title: "CodexPlusPlus-Themes"
     description: "Codex++ 社区主题市场：浏览、安装和通过 Pull Request 投稿 Dream Skin 主题"

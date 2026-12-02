@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [0, 0, 0, 0, 2, 2, 0, 2, 0, 0, 0, 0, 1]
+pushes_per_week: [0, 0, 0, 0, 2, 2, 0, 2, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 1
@@ -80,19 +80,35 @@ repos:
   - name: "works-on-my-agent"
     title: "works-on-my-agent"
     description: null
-    language: "Shell"
+    language: "Python"
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-18"
-  - name: "WinMoi"
-    title: "WinMoi"
-    description: "Declarative Windows setup: packages, dotfiles, and agent skills."
-    language: "Python"
+    last_push: "2026-11-29"
+  - name: "proprietary_vendor_xiaomi_yupei-camera"
+    title: "proprietary_vendor_xiaomi_yupei-camera"
+    description: "Stock HyperOS 4 MiuiCamera port for PixelOS 17.0 on Xiaomi Pad 8 / Pad 9 (yupei)"
+    language: "Java"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-11-27"
+  - name: "WinMoi"
+    title: "WinMoi"
+    description: "Declarative Windows setup: packages, dotfiles, and agent skills."
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "winmoi-template"
+    title: "winmoi-template"
+    description: "Template config repository for WinMoi"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-25"
   - name: "monkey-scripts"
     title: "monkey-scripts"
     description: "Tiny scripts fixing websites that were apparently finished."
@@ -109,22 +125,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-24"
-  - name: "Highlight"
-    title: "Highlight"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2021-12-14"
-  - name: "algo_rs"
-    title: "algo_rs"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2024-09-21"
 ---
 
 # DaVinci42

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "78a5846a75cc0fbb"
 pushes_per_week: [0, 0, 8, 2, 0, 1, 0, 0, 0, 0, 0, 2, 0]
@@ -77,22 +77,6 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "zzz_optimizer"
-    title: "zzz_optimizer"
-    description: "绝区零驱动盘优化，伤害计算网站的源代码"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-03-20"
-  - name: "astrbot_plugin_angel_memory"
-    title: "astrbot_plugin_angel_memory"
-    description: "为AstrBot赋予真正的记忆能力：让AI不仅能记住，还能主动思考、自主进化"
-    language: "Python"
-    topics: []
-    stars_fact: 213
-    first_seen: null
-    last_push: "2026-11-21"
   - name: "P-ai"
     title: "P-ai"
     description: "A ready-to-use self-growing desktop AI assistant for long-running tasks, memory, agents, tool reviews, MCP, and high-concurrency workspace automation. / 开箱即用的自我成长型桌面 AI 助理，面向长期任务、记忆、部门协作、工具审查、MCP 与高并发工作区自动化。"
@@ -111,33 +95,49 @@ repos:
       - "tauri"
       - "vue"
       - "windows"
-    stars_fact: 109
+    stars_fact: 110
     first_seen: null
-    last_push: "2026-11-25"
-  - name: "astrbot_plugin_angel_heart"
-    title: "astrbot_plugin_angel_heart"
-    description: "告别“人工智障”式群聊！本插件用【4状态机】教会AI观察时机、判断气氛，实现真人般社交直觉；再以【轻重双AI核】分离思考与决策，保证回复质量的同时大幅降低API成本。"
-    language: "Python"
-    topics: []
-    stars_fact: 152
-    first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "astrbot_plugin_angel_smile"
     title: "astrbot_plugin_angel_smile"
     description: "你的表情很可爱，可她接下来就是我的了—— “不知名的表情包大盗天使留言”"
     language: "Python"
     topics: []
-    stars_fact: 14
+    stars_fact: 15
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-11-26"
   - name: "astrbot_plugin_angel_eye"
     title: "astrbot_plugin_angel_eye"
     description: "允许大语言模型（LLM）直接查询当前群聊的聊天记录。"
     language: "Python"
     topics: []
-    stars_fact: 26
+    stars_fact: 27
     first_seen: null
-    last_push: "2026-10-28"
+    last_push: "2026-11-27"
+  - name: "astrbot_plugin_angel_heart"
+    title: "astrbot_plugin_angel_heart"
+    description: "告别“人工智障”式群聊！本插件用【4状态机】教会AI观察时机、判断气氛，实现真人般社交直觉；再以【轻重双AI核】分离思考与决策，保证回复质量的同时大幅降低API成本。"
+    language: "Python"
+    topics: []
+    stars_fact: 154
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "astrbot_plugin_angel_memory"
+    title: "astrbot_plugin_angel_memory"
+    description: "为AstrBot赋予真正的记忆能力：让AI不仅能记住，还能主动思考、自主进化"
+    language: "Python"
+    topics: []
+    stars_fact: 214
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "zzz_optimizer"
+    title: "zzz_optimizer"
+    description: "绝区零驱动盘优化，伤害计算网站的源代码"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-03-20"
 ---
 
 # kawayiYokami

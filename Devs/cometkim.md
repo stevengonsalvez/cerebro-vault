@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [3, 3, 5, 0, 3, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 6, 1, 0, 3, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,33 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "espub"
+    title: "espub"
+    description: "Perfect build tool for libraries, powered by esbuild"
+    language: "TypeScript"
+    topics:
+      - "build-tool"
+      - "bundler"
+      - "commonjs"
+      - "esbuild"
+      - "esm"
+      - "esmodules"
+      - "typescript"
+    stars_fact: 172
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "op-fast"
+    title: "op-fast"
+    description: "1Password CLI proxy for instant access to secrets."
+    language: "Rust"
+    topics:
+      - "1password"
+      - "keyring"
+      - "password-manager"
+      - "rust-cli"
+    stars_fact: 41
+    first_seen: null
+    last_push: "2026-11-26"
   - name: "unicode-segmenter"
     title: "unicode-segmenter"
     description: "A lightweight implementation of the Unicode Text Segmentation (UAX #29)"
@@ -123,28 +150,6 @@ repos:
     stars_fact: 23
     first_seen: null
     last_push: "2026-08-12"
-  - name: "codebeamer-docker"
-    title: "codebeamer-docker"
-    description: "codeBeamer docker image"
-    language: "Shell"
-    topics:
-      - "codebeamer"
-      - "docker-image"
-    stars_fact: 4
-    first_seen: null
-    last_push: "2020-02-12"
-  - name: "op-fast"
-    title: "op-fast"
-    description: "1Password CLI proxy for instant access to secrets."
-    language: "Rust"
-    topics:
-      - "1password"
-      - "keyring"
-      - "password-manager"
-      - "rust-cli"
-    stars_fact: 40
-    first_seen: null
-    last_push: "2026-11-21"
 ---
 
 # cometkim

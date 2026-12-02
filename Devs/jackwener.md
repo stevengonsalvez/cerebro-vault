@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [0, 0, 3, 8, 0, 1, 0, 2, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 5, 6, 0, 1, 0, 2, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -89,7 +89,7 @@ repos:
       - "browser-use"
       - "cli"
       - "playwright"
-    stars_fact: 31256
+    stars_fact: 31548
     first_seen: null
     last_push: "2026-11-07"
   - name: "wx-cli-again"
@@ -97,7 +97,7 @@ repos:
     description: "WeChat local data CLI (query/decrypt/export) — fresh start from wx-cli"
     language: "Rust"
     topics: []
-    stars_fact: 1069
+    stars_fact: 1148
     first_seen: null
     last_push: "2026-09-14"
   - name: "DSH-Android"
@@ -112,33 +112,33 @@ repos:
       - "llm"
       - "phone-agent"
       - "shizuku"
-    stars_fact: 1043
+    stars_fact: 1132
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "Kaze"
-    title: "Kaze"
-    description: "A calm, quick browser for macOS, with an agent that works in your tabs."
-    language: "JavaScript"
+    last_push: "2026-12-01"
+  - name: "BrowserMCP"
+    title: "BrowserMCP"
+    description: "Connect MCP agents to your logged-in Chrome. Persistent JavaScript workspace, browser automation, and reusable site adapters."
+    language: "TypeScript"
     topics: []
-    stars_fact: 247
+    stars_fact: 181
     first_seen: null
-    last_push: "2026-11-23"
-  - name: "boss-cli"
-    title: "boss-cli"
-    description: "A CLI for BOSS 直聘 — search jobs, view recommendations, manage applications via reverse-engineered API"
+    last_push: "2026-12-02"
+  - name: "xiaohongshu-cli"
+    title: "xiaohongshu-cli"
+    description: "A CLI for Xiaohongshu (小红书) — search, read, interact via reverse-engineered API"
     language: "Python"
     topics: []
-    stars_fact: 1067
+    stars_fact: 2757
     first_seen: null
-    last_push: "2026-10-09"
-  - name: "wechat-article-to-markdown"
-    title: "wechat-article-to-markdown"
-    description: "微信公众号文章抓取 & Markdown 转换工具"
+    last_push: "2026-03-21"
+  - name: "twitter-cli"
+    title: "twitter-cli"
+    description: "A CLI for Twitter/X — feed, bookmarks, and user timeline in terminal"
     language: "Python"
     topics: []
-    stars_fact: 1094
+    stars_fact: 3044
     first_seen: null
-    last_push: "2026-03-22"
+    last_push: "2026-11-29"
 ---
 
 # jackwener

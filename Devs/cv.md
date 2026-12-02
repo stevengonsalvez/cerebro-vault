@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [1, 10, 24, 20, 14, 19, 17, 3, 0, 0, 1, 4, 0]
+pushes_per_week: [1, 14, 23, 20, 11, 24, 15, 0, 0, 0, 1, 4, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,6 @@ reasons:
   - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "pi-action"
-    title: "pi-action"
-    description: "GitHub Action to invoke the PI coding agent on issues and PRs via comment triggers"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 45
-    first_seen: null
-    last_push: "2026-11-24"
   - name: "pit"
     title: "pit"
     description: "Give Pi one typed tool instead of a toolbox."
@@ -97,7 +89,15 @@ repos:
       - "pi-package"
       - "sandbox"
       - "typescript"
-    stars_fact: 20
+    stars_fact: 22
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "pi-action"
+    title: "pi-action"
+    description: "GitHub Action to invoke the PI coding agent on issues and PRs via comment triggers"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 45
     first_seen: null
     last_push: "2026-11-24"
   - name: "kotatsu"

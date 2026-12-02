@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4d1450729e6ff44d"
 pushes_per_week: [0, 0, 0, 6, 1, 1, 0, 1, 0, 0, 1, 0, 0]
@@ -77,14 +77,6 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "seiton"
-    title: "seiton"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-03"
   - name: "little-robot"
     title: "little-robot"
     description: "⏲️ 定时任务脚本，推送前端资讯到微信/Telegram"
@@ -95,9 +87,17 @@ repos:
       - "node"
       - "telegram"
       - "wechat"
-    stars_fact: 87
+    stars_fact: 86
     first_seen: null
     last_push: "2019-04-03"
+  - name: "seiton"
+    title: "seiton"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-03"
   - name: "hats"
     title: "hats"
     description: "Run Claude Code, Codex, and other command-line AI tools with different providers concurrently — without switching shared configuration."

@@ -10,12 +10,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "234088bc43763aa2"
   - "edb3a626875732de"
-pushes_per_week: [0, 0, 1, 12, 28, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 2, 10, 28, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -87,7 +87,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-05"
+    last_push: "2026-11-24"
   - name: "dbsc-toolkit"
     title: "dbsc-toolkit"
     description: "Device Bound Session Credentials (DBSC) for Node.js — middleware that binds session cookies to a hardware TPM key to stop cookie theft, with a Web Crypto polyfill for Firefox & Safari."
@@ -113,7 +113,7 @@ repos:
       - "webauthn"
     stars_fact: 15
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-11-28"
   - name: "Learn-programing-Web"
     title: "Learn-programing-Web"
     description: null

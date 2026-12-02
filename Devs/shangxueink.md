@@ -8,11 +8,11 @@ provenance_repos:
   - "AstrBotDevs/AstrBot"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [2, 0, 0, 2, 0, 0, 0, 1, 0, 0, 0, 0, 1]
+pushes_per_week: [2, 0, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -76,55 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "dsh-aurabot-qq-market-dev-plugins"
-    title: "dsh-aurabot-qq-market-dev-plugins"
-    description: "AuraBot 插件市场示例仓库：两个可直接用的插件（转告主人 / 语音点歌）"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "dsh-aurabot-qq-market-dev"
-    title: "dsh-aurabot-qq-market-dev"
-    description: "AuraBot 插件市场：索引与镜像构建（fork 自 aureth-labs/dsh-aurabot-qq-market-dev）"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "moreduomoreduogreen"
-    title: "moreduomoreduogreen"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-27"
-  - name: "TRSSLauncher-Setup"
-    title: "TRSSLauncher-Setup"
-    description: "在Windows上可以直接使用的TRSS-yunzai安装器，无需linux指令"
-    language: "Go"
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2025-09-16"
-  - name: "koishi-plugin-iirose-welcome"
-    title: "koishi-plugin-iirose-welcome"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2025-11-06"
-  - name: "koishi-plugin-bangbangcai"
-    title: "koishi-plugin-bangbangcai"
-    description: "koishi插件-邦多利卡面猜猜看"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2025-07-12"
+repos: []
 ---
 
 # shangxueink

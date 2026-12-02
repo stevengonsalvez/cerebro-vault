@@ -8,11 +8,11 @@ provenance_repos:
   - "kenn-io/agentsview"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "68551dc8cb2a5ed6"
-pushes_per_week: [19, 17, 51, 82, 77, 110, 24, 19, 0, 0, 0, 4, 0]
+pushes_per_week: [19, 18, 62, 77, 70, 128, 8, 17, 0, 0, 0, 4, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,55 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 45 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "pydata-book"
-    title: "pydata-book"
-    description: "Materials and IPython notebooks for \"Python for Data Analysis\" by Wes McKinney, published by O'Reilly Media"
-    language: "Jupyter Notebook"
-    topics: []
-    stars_fact: 25120
-    first_seen: null
-    last_push: "2025-10-17"
-  - name: "feather"
-    title: "feather"
-    description: "Feather: fast, interoperable binary data frame storage for Python, R, and more powered by Apache Arrow"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 2755
-    first_seen: null
-    last_push: "2025-12-08"
-  - name: "moneyflow"
-    title: "moneyflow"
-    description: "Moneyflow: Personal Finance Data Interface for Power Users (supporting backends like Monarch Money, YNAB)"
-    language: "Go"
-    topics: []
-    stars_fact: 283
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "vldb-2019-apache-arrow-workshop"
-    title: "vldb-2019-apache-arrow-workshop"
-    description: "Materials for Apache Arrow workshop at VLDB 2019"
-    language: "Jupyter Notebook"
-    topics: []
-    stars_fact: 40
-    first_seen: null
-    last_push: "2020-07-31"
-  - name: "wesm"
-    title: "wesm"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-10-12"
-  - name: "llm-arithmetic-benchmark"
-    title: "llm-arithmetic-benchmark"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 12
-    first_seen: null
-    last_push: "2025-12-01"
+repos: []
 ---
 
 # wesm

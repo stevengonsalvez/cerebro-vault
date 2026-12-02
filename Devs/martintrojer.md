@@ -8,11 +8,11 @@ provenance_repos:
   - "agavra/tuicr"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [0, 21, 30, 41, 16, 16, 2, 7, 2, 0, 0, 1, 0]
+pushes_per_week: [1, 27, 24, 43, 13, 16, 4, 5, 2, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,57 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 37 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "vtmux"
-    title: "vtmux"
-    description: "Drop-in tmux replacement. Modern stack. Better rendering. Live upgrades."
-    language: "Rust"
-    topics: []
-    stars_fact: 26
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "jj-fugitive"
-    title: "jj-fugitive"
-    description: "A Neovim plugin that brings vim-fugitive-style version control integration for Jujutsu (jj)."
-    language: "Lua"
-    topics: []
-    stars_fact: 10
-    first_seen: null
-    last_push: "2026-04-09"
-  - name: "martintrojer.github.com"
-    title: "martintrojer.github.com"
-    description: "Martin's Programming Blog"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "dotfiles"
-    title: "dotfiles"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-27"
-  - name: "vecgrep"
-    title: "vecgrep"
-    description: "Semantic grep — like ripgrep, but with vector search"
-    language: "Rust"
-    topics: []
-    stars_fact: 12
-    first_seen: null
-    last_push: "2026-11-12"
-  - name: "martintrojer"
-    title: "martintrojer"
-    description: "Config files for my GitHub profile."
-    language: null
-    topics:
-      - "config"
-      - "github-config"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-12"
+repos: []
 ---
 
 # martintrojer

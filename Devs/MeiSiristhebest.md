@@ -8,11 +8,11 @@ provenance_repos:
   - "alibaba/open-code-review"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [2, 1, 10, 8, 4, 1, 2, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 1, 10, 9, 3, 1, 3, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,99 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "inkpi-desktop"
-    title: "inkpi-desktop"
-    description: "Cross-Platform AI-Powered Creative Writing Workstation built with Tauri 2 and React"
-    language: "TypeScript"
-    topics:
-      - "ai-agent"
-      - "creative-writing"
-      - "desktop-app"
-      - "inkpi"
-      - "knowledge-graph"
-      - "novel"
-      - "react"
-      - "tauri"
-      - "tiptap"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-10"
-  - name: "inkpi"
-    title: "inkpi"
-    description: "InkPi - Extensible AI Agent Harness & Workstation Platform"
-    language: "TypeScript"
-    topics:
-      - "agent-harness"
-      - "ai-agent"
-      - "creative-writing"
-      - "developer-tools"
-      - "headless-editor"
-      - "hexagonal-architecture"
-      - "inkpi"
-      - "json-rpc"
-      - "monorepo"
-      - "pnpm"
-      - "prompt-caching"
-      - "sqlite"
-      - "tui"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-10"
-  - name: "opencontrib"
-    title: "opencontrib"
-    description: "The Agent-Native Open Source Contribution Engine — 6-Dimension Weapon Arsenal, 24-Command CLI, Top-K Smart Pointer Triage, 20 MCP Tools & Worktree Sandbox"
-    language: "TypeScript"
-    topics:
-      - "agentic-ai"
-      - "bun"
-      - "developer-tools"
-      - "git-worktree"
-      - "mcp"
-      - "mcp-server"
-      - "monorepo"
-      - "typescript"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-19"
-  - name: "youju"
-    title: "youju"
-    description: "YouJu - AI-powered contract loophole & chat-risk analysis workbench (React + Express + Gemini + Heuristic Engine)"
-    language: "TypeScript"
-    topics:
-      - "contract-analysis"
-      - "ddd"
-      - "express"
-      - "gemini-api"
-      - "react"
-      - "risk-assessment"
-      - "typescript"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-09-06"
-  - name: "MeiSiristhebest"
-    title: "MeiSiristhebest"
-    description: "My GitHub profile readme"
-    language: null
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-14"
-  - name: "tiktok-backend-go"
-    title: "tiktok-backend-go"
-    description: "极简版抖音 Backend 服务端（字节跳动第六届青训营后端项目全量接口实现，基于 Golang / Gin / GORM / MySQL / Redis）"
-    language: "Go"
-    topics:
-      - "bytedance-youth-camp"
-      - "gin"
-      - "golang"
-      - "gorm"
-      - "microservice"
-      - "mysql"
-      - "redis"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-08-25"
+repos: []
 ---
 
 # MeiSiristhebest

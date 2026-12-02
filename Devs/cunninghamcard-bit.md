@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [0, 0, 2, 14, 11, 28, 22, 30, 0, 3, 0, 1, 0]
+pushes_per_week: [0, 0, 2, 16, 9, 33, 20, 27, 0, 3, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,8 +77,8 @@ reasons:
   - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "gemini-space"
-    title: "gemini-space"
+  - name: "gemini-workspace"
+    title: "gemini-workspace"
     description: "Gemini Web AGY MCP server with OAuth 2.1, deterministic local tools, Code Mode, and Skills"
     language: "TypeScript"
     topics:
@@ -88,9 +88,9 @@ repos:
       - "mcp"
       - "model-context-protocol"
       - "typescript"
-    stars_fact: 5
+    stars_fact: 76
     first_seen: null
-    last_push: "2026-11-18"
+    last_push: "2026-12-01"
   - name: "attention"
     title: "attention"
     description: "desktop agent workbench"

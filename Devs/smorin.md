@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [2, 5, 17, 16, 7, 2, 0, 2, 0, 0, 1, 1, 0]
+pushes_per_week: [2, 6, 17, 15, 7, 2, 0, 2, 0, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,20 +82,12 @@ reasons:
   - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "filegardener"
-    title: "filegardener"
-    description: "File gardener - file maintenance utilities - file dedup, only copy detection, prune empty dirs"
-    language: "Python"
-    topics: []
-    stars_fact: 10
-    first_seen: null
-    last_push: "2026-09-29"
   - name: "deterministic-builds-google"
     title: "deterministic-builds-google"
     description: "Fork of justincastilla/deterministic-builds-ATO, adapted for a Google talk (2026)"
     language: "HTML"
     topics: []
-    stars_fact: 1
+    stars_fact: 0
     first_seen: null
     last_push: "2026-10-26"
   - name: "thothspinner"
@@ -103,9 +95,17 @@ repos:
     description: "Claude Code inspired animation TUI component, a configurable progress indicator library for Python, built on Rich. ThothSpinner provides beautiful, composable terminal UI components including spinners, progress bars, timers, and animated messages with shimmer effects."
     language: "Python"
     topics: []
-    stars_fact: 2
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-11-03"
+    last_push: "2026-12-02"
+  - name: "filegardener"
+    title: "filegardener"
+    description: "File gardener - file maintenance utilities - file dedup, only copy detection, prune empty dirs"
+    language: "Python"
+    topics: []
+    stars_fact: 9
+    first_seen: null
+    last_push: "2026-09-29"
   - name: "ito"
     title: "ito"
     description: null

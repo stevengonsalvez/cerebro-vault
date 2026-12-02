@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [4, 20, 86, 43, 63, 22, 7, 41, 0, 3, 4, 7, 5]
+pushes_per_week: [6, 27, 101, 21, 61, 23, 10, 37, 0, 3, 4, 7, 6]
 windows:
   "7d":
-    pushes: 5
+    pushes: 6
     distinct_repos: 1
-    active_days: 1
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 19
+    pushes: 20
     distinct_repos: 1
-    active_days: 8
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 305
+    pushes: 306
     distinct_repos: 2
-    active_days: 50
+    active_days: 51
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.1000
-  repo_per_active_day: 0.0400
+  push_per_day: 6.0000
+  repo_per_active_day: 0.0392
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
+    pushes: 6
     distinct_repos: 1
-    pushes_per_repo: 5.0000
-    active_days: 1
+    pushes_per_repo: 6.0000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 19
+    pushes: 20
     distinct_repos: 1
-    pushes_per_repo: 19.0000
-    active_days: 8
+    pushes_per_repo: 20.0000
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 305
+    pushes: 306
     distinct_repos: 2
-    pushes_per_repo: 152.5000
-    active_days: 50
+    pushes_per_repo: 153.0000
+    active_days: 51
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 50 active days in 90d — pass"
+  - "activity: 51 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "homesodamachine"
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-02"
   - name: "claude-code-setup"
     title: "claude-code-setup"
     description: "My Claude Code customizations: guardrail hooks, the jsonl2md session-relay tool, the /relay command, and the Salon Protocol."
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-19"
+    last_push: "2026-11-30"
   - name: "truce-web"
     title: "truce-web"
     description: "Truce. No escalations. No judgments. No name calling."
@@ -129,6 +129,6 @@ repos:
 
 # derekbreden
 
-305 pushes across 2 repositories on 50 active days in the last 90 days of public GitHub push activity.
+306 pushes across 2 repositories on 51 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/derekbreden

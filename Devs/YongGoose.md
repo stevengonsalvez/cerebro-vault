@@ -8,8 +8,8 @@ provenance_repos:
   - "apache/maka"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4d1450729e6ff44d"
 pushes_per_week: [0, 0, 4, 4, 6, 11, 1, 1, 0, 0, 0, 0, 0]
@@ -76,62 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "YongGoose"
-    title: "YongGoose"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "JPA-Shop-Example"
-    title: "JPA-Shop-Example"
-    description: "상품 주문등 간단한 쇼핑몰 구현"
-    language: "Java"
-    topics:
-      - "java"
-      - "javaspringboot"
-      - "spring-boot"
-      - "spring-mvc"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2023-03-15"
-  - name: "Maven-Central-utility-plugins-for-Gradle"
-    title: "Maven-Central-utility-plugins-for-Gradle"
-    description: "☀️ Gradle plugin that ensures smooth, error-free Maven Central publishing"
-    language: "Kotlin"
-    topics:
-      - "gradle"
-      - "gradle-kotlin-dsl"
-      - "maven-central"
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-10-01"
-  - name: "TIL"
-    title: "TIL"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-03-29"
-  - name: "seata-tc-cleanup-benchmark"
-    title: "seata-tc-cleanup-benchmark"
-    description: "Performance benchmarking for optimizing multi-threaded global_table cleanup in Seata Transaction Coordinator (TC), focusing on improving throughput under high concurrency."
-    language: "Java"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2025-06-07"
-  - name: "JAVA-CodingTest"
-    title: "JAVA-CodingTest"
-    description: null
-    language: "Java"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2024-12-02"
+repos: []
 ---
 
 # YongGoose

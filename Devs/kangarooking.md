@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-11-27T07:03:22.901956+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "9b860e389365bd38"
 pushes_per_week: [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,14 +77,20 @@ reasons:
   - "activity: 1 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
-  - name: "agnes-free-model-skills"
-    title: "agnes-free-model-skills"
-    description: "Agnes AI 免费文本、图片、视频模型的 Codex/Agent Skills"
+  - name: "director-skills"
+    title: "director-skills"
+    description: "导演Skill：面向 AI 视频创作的开源 Agent Skills | Director Skills: Open-source Agent Skills for AI video creation."
     language: "Python"
-    topics: []
-    stars_fact: 204
+    topics:
+      - "agent-skills"
+      - "ai-video"
+      - "claude-code"
+      - "codex"
+      - "filmmaking"
+      - "video-generation"
+    stars_fact: 324
     first_seen: null
-    last_push: "2026-06-01"
+    last_push: "2026-10-20"
   - name: "cangjie-skill"
     title: "cangjie-skill"
     description: "把书、长视频、播客等高价值内容蒸馏成可执行的 Agent Skills（Distill high-value content from books, long-form videos, podcasts, and more into executable Agent Skills）"
@@ -98,9 +104,25 @@ repos:
       - "prompt-engineering"
       - "skill-generator"
       - "templates"
-    stars_fact: 13303
+    stars_fact: 13499
     first_seen: "2026-07-17T06:00:07.124682+00:00"
     last_push: "2026-10-02"
+  - name: "buffett-letters-skill"
+    title: "buffett-letters-skill"
+    description: "An AI skill pack for value investing, capital allocation, and behavioral discipline, distilled from Warren Buffett's 60+ years of shareholder letters."
+    language: null
+    topics:
+      - "agent-workflows"
+      - "ai-skills"
+      - "berkshire-hathaway"
+      - "book-to-skill"
+      - "capital-allocation"
+      - "decision-making"
+      - "value-investing"
+      - "warren-buffett"
+    stars_fact: 114
+    first_seen: null
+    last_push: "2026-04-17"
   - name: "poor-charlies-almanack-skill"
     title: "poor-charlies-almanack-skill"
     description: "An AI skill pack for decision-making, investing, and better judgment, distilled into reusable reasoning modules."
@@ -114,48 +136,25 @@ repos:
       - "decision-making"
       - "investing"
       - "mental-models"
-    stars_fact: 50
+    stars_fact: 51
     first_seen: null
     last_push: "2026-04-17"
-  - name: "first-principles-skill"
-    title: "first-principles-skill"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 38
-    first_seen: null
-    last_push: "2026-04-23"
-  - name: "director-skills"
-    title: "director-skills"
-    description: "导演Skill：面向 AI 视频创作的开源 Agent Skills | Director Skills: Open-source Agent Skills for AI video creation."
+  - name: "kangarooking-skills"
+    title: "kangarooking-skills"
+    description: "My custom AI Agent skills"
     language: "Python"
-    topics:
-      - "agent-skills"
-      - "ai-video"
-      - "claude-code"
-      - "codex"
-      - "filmmaking"
-      - "video-generation"
-    stars_fact: 307
+    topics: []
+    stars_fact: 784
     first_seen: null
-    last_push: "2026-10-20"
-  - name: "mao-selected-works-skill"
-    title: "mao-selected-works-skill"
-    description: "An AI skill pack distilling Selected Works of Mao Zedong into reusable cognition, strategy, organization, and execution modules."
-    language: null
-    topics:
-      - "agent-workflows"
-      - "ai-skills"
-      - "book-to-skill"
-      - "cangjie-skill"
-      - "contradiction-analysis"
-      - "decision-making"
-      - "organization"
-      - "strategy"
-      - "systems-thinking"
-    stars_fact: 133
+    last_push: "2026-11-17"
+  - name: "x-skills"
+    title: "x-skills"
+    description: "自动收集素材，确认选题，并创作x推文，最后并发布到草稿箱的Claude Skills"
+    language: "Python"
+    topics: []
+    stars_fact: 365
     first_seen: null
-    last_push: "2026-05-02"
+    last_push: "2026-02-21"
 ---
 
 # kangarooking

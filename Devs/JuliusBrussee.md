@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "bac657e60ae022eb"
-pushes_per_week: [2, 1, 4, 7, 8, 7, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 1, 5, 6, 8, 7, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -92,9 +92,9 @@ repos:
       - "prompt-engineering"
       - "skill"
       - "tokens"
-    stars_fact: 122692
+    stars_fact: 124290
     first_seen: "2026-07-03T06:00:07.803484+00:00"
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "cavekit"
     title: "cavekit"
     description: "Frozen — compressed spec-driven development plugin for Claude Code. Still works; active development moved to JuliusBrussee/caveman."
@@ -105,23 +105,7 @@ repos:
       - "skills"
       - "spec-driven-development"
       - "test-driven-development"
-    stars_fact: 1168
-    first_seen: null
-    last_push: "2026-11-17"
-  - name: "cavemem"
-    title: "cavemem"
-    description: "Frozen — cross-agent persistent memory for coding assistants. Still works; the compressed-memory core now ships inside JuliusBrussee/caveman."
-    language: "TypeScript"
-    topics:
-      - "ai"
-      - "caveman"
-      - "claude"
-      - "claude-code"
-      - "compress"
-      - "memory"
-      - "rag"
-      - "rag-chatbot"
-    stars_fact: 678
+    stars_fact: 1171
     first_seen: null
     last_push: "2026-11-17"
   - name: "cavegemma"
@@ -137,28 +121,41 @@ repos:
       - "qlora"
       - "style-transfer"
       - "unsloth"
-    stars_fact: 123
+    stars_fact: 124
     first_seen: null
     last_push: "2026-11-17"
-  - name: "revu-swift"
-    title: "revu-swift"
-    description: "Local-first macOS study app with FSRS review, decks, study guides, exams, import/export, and a polished SwiftUI desktop interface."
-    language: "Swift"
-    topics:
-      - "macos"
-      - "productivity"
-      - "swift"
-    stars_fact: 387
-    first_seen: null
-    last_push: "2026-04-12"
   - name: "skills"
     title: "skills"
     description: null
     language: "JavaScript"
     topics: []
-    stars_fact: 177
+    stars_fact: 178
     first_seen: null
     last_push: "2026-11-17"
+  - name: "cavemem"
+    title: "cavemem"
+    description: "Frozen — cross-agent persistent memory for coding assistants. Still works; the compressed-memory core now ships inside JuliusBrussee/caveman."
+    language: "TypeScript"
+    topics:
+      - "ai"
+      - "caveman"
+      - "claude"
+      - "claude-code"
+      - "compress"
+      - "memory"
+      - "rag"
+      - "rag-chatbot"
+    stars_fact: 677
+    first_seen: null
+    last_push: "2026-11-17"
+  - name: "caveman-browse"
+    title: "caveman-browse"
+    description: "Token-efficient browser automation for coding agents: compressed accessibility snapshots, uid actions, byte-exact recovery. A Playwright MCP alternative."
+    language: "Go"
+    topics: []
+    stars_fact: 52
+    first_seen: null
+    last_push: "2026-11-24"
 ---
 
 # JuliusBrussee

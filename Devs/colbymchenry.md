@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "5ae8aede20b52732"
-pushes_per_week: [0, 1, 3, 20, 24, 4, 15, 6, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 2, 3, 27, 16, 6, 16, 3, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,9 +82,9 @@ repos:
     description: "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local"
     language: "TypeScript"
     topics: []
-    stars_fact: 78592
+    stars_fact: 79378
     first_seen: "2026-10-01T06:00:50.112518+00:00"
-    last_push: "2026-11-23"
+    last_push: "2026-12-02"
   - name: "claude-context-menu"
     title: "claude-context-menu"
     description: null

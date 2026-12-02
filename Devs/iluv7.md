@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [1, 0, 0, 4, 2, 0, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [1, 0, 1, 3, 2, 0, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "DiegoC-Agent"
+    title: "DiegoC-Agent"
+    description: "A Go CLI agent harness for exploring cutting-edge agentic AI."
+    language: "Go"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "DiegoC-Harness"
     title: "DiegoC-Harness"
     description: "An agent development pipeline driven entirely by prompts, involving roles such as PM, RD, QA, etc."
@@ -92,7 +100,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "learn-k8s"
     title: "learn-k8s"
     description: "Learn Kubernetes Architecture with a Minimal Go Simulation: Java Service Deployment, Failure Recovery, Configuration, Storage, and HPA"
@@ -101,14 +109,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-22"
-  - name: "DiegoC-Agent"
-    title: "DiegoC-Agent"
-    description: "A CLI AI agent with MCP tools support, featuring interactive mode and customizable skills"
-    language: "Go"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-16"
   - name: "agentscope-eval"
     title: "agentscope-eval"
     description: "Evaluation layer for AgentScope: execution status, tool correctness, and answer quality, powered by DeepEval."

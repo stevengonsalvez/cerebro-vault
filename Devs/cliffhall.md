@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "cb8f252ccaaf10b0"
-pushes_per_week: [10, 6, 3, 27, 38, 11, 3, 7, 0, 2, 0, 0, 1]
+pushes_per_week: [10, 7, 10, 20, 37, 11, 5, 5, 1, 1, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,6 +77,14 @@ reasons:
   - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "cliffhall"
+    title: "cliffhall"
+    description: "Sea of Arrows"
+    language: null
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-06-30"
   - name: "puzzlebox"
     title: "puzzlebox"
     description: "An MCP server that hosts finite state machines as dynamic resources that multiple clients can subscribe to and be updated when their state changes."
@@ -132,14 +140,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2025-09-15"
-  - name: "mcp-multicore"
-    title: "mcp-multicore"
-    description: "An MCP Gateway Implemented with PureMVC MultiCore and Pipes"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-02-01"
 ---
 
 # cliffhall

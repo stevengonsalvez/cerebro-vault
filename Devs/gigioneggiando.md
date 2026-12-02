@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3eacb4655aba2497"
 pushes_per_week: [2, 0, 2, 4, 2, 2, 0, 3, 0, 0, 0, 0, 0]
@@ -102,9 +102,9 @@ repos:
       - "security-tools"
       - "static-analysis"
       - "vulnerability-detection"
-    stars_fact: 66
+    stars_fact: 69
     first_seen: null
-    last_push: "2026-11-15"
+    last_push: "2026-11-29"
   - name: "phpcsfixer-parallel-worker-poc"
     title: "phpcsfixer-parallel-worker-poc"
     description: "Repro for PHP-CS-Fixer#9854: a parallel worker killed by a non-exception fatal silently drops its file chunk while the run still exits 0"

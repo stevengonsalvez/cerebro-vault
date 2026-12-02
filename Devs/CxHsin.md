@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [0, 0, 1, 2, 4, 11, 3, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 1, 2, 4, 14, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,12 +79,28 @@ reasons:
 repos:
   - name: "nailong-bot"
     title: "nailong-bot"
-    description: "Atelier Agent · 个人研究工作台"
+    description: "Personal Agent"
     language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-01"
+  - name: "harness-workers"
+    title: "harness-workers"
+    description: "External Coding Agent (Codex) orchestration & Git worktree isolation plugin for Akashic with background async job wakeup, thread resume, detached process-group cleanup & native sidebar UI"
+    language: "Python"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-11-28"
+  - name: "eval_bench"
+    title: "eval_bench"
+    description: "Agent trajectory replay & two-tier evaluation workbench plugin for Akashic (L1 deterministic assertions, L2 checklist/pairwise LLM judge, train/test overfit guardrails & native sidebar UI)"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-28"
   - name: "nailong-gallery"
     title: "nailong-gallery"
     description: null
@@ -100,15 +116,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-23"
-  - name: "nailong-bot-experiment"
-    title: "nailong-bot-experiment"
-    description: "Personal Agent"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-01"
+    last_push: "2026-11-28"
   - name: "Blog"
     title: "Blog"
     description: "My Blog"
@@ -117,14 +125,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-10-25"
-  - name: "explain-anything"
-    title: "explain-anything"
-    description: "根据理解障碍选择文字、图解或交互演示的 Agent Skill；支持中文与英文。"
-    language: null
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-02"
 ---
 
 # CxHsin

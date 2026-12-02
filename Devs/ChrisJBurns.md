@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [0, 0, 0, 3, 2, 1, 0, 4, 0, 0, 1, 0, 1]
+pushes_per_week: [0, 0, 0, 3, 2, 1, 3, 1, 0, 1, 0, 1, 0]
 windows:
   "7d":
     pushes: 1
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-01"
   - name: "mcp9s"
     title: "mcp9s"
     description: "K9s, but for MCP"
@@ -101,14 +101,6 @@ repos:
     stars_fact: 3
     first_seen: null
     last_push: "2026-03-08"
-  - name: "replicator"
-    title: "replicator"
-    description: null
-    language: "Go"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-06-11"
   - name: "chrisjburns.com"
     title: "chrisjburns.com"
     description: "Source code for personal website."
@@ -125,6 +117,14 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-01-29"
+  - name: "flux-mcp-toolhive-test"
+    title: "flux-mcp-toolhive-test"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-05-31"
 ---
 
 # ChrisJBurns

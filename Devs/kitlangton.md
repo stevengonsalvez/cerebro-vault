@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [0, 1, 11, 1, 31, 13, 41, 83, 0, 1, 1, 4, 1]
+pushes_per_week: [0, 3, 10, 1, 30, 18, 64, 55, 1, 0, 1, 4, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,27 +77,20 @@ reasons:
   - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "2password"
-    title: "2password"
-    description: "1Password for coding agents: find, use, and save secrets without exposing them"
+  - name: "effect-institute"
+    title: "effect-institute"
+    description: "Strange, semi-interactive, voice-narrated lessons for learning Effect. Built with Effect v4."
     language: "TypeScript"
     topics:
-      - "1password"
-      - "agent-skills"
-      - "ai-agents"
-      - "cli"
-      - "secrets"
-    stars_fact: 333
+      - "cloudflare-workers"
+      - "effect"
+      - "effect-ts"
+      - "pixijs"
+      - "tanstack-start"
+      - "typescript"
+    stars_fact: 146
     first_seen: null
-    last_push: "2026-10-04"
-  - name: "effect-solutions"
-    title: "effect-solutions"
-    description: "A guide to writing idiomatic Effect code."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 468
-    first_seen: null
-    last_push: "2026-04-29"
+    last_push: "2026-11-28"
   - name: "scrawl"
     title: "scrawl"
     description: "Show an agent a problem: mark up, record, send"
@@ -112,28 +105,9 @@ repos:
       - "opencode"
       - "rust"
       - "screen-recording"
-    stars_fact: 965
+    stars_fact: 981
     first_seen: null
-    last_push: "2026-11-25"
-  - name: "opencode-plugins"
-    title: "opencode-plugins"
-    description: "Personal plugins for OpenCode V2"
-    language: "TypeScript"
-    topics:
-      - "opencode"
-      - "opencode-plugin"
-      - "tui"
-    stars_fact: 18
-    first_seen: null
-    last_push: "2026-09-18"
-  - name: "ghui"
-    title: "ghui"
-    description: "A GitHub TUI"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1149
-    first_seen: null
-    last_push: "2026-10-25"
+    last_push: "2026-11-30"
   - name: "neotype"
     title: "neotype"
     description: "A friendly newtype library for Scala 3"
@@ -142,6 +116,35 @@ repos:
     stars_fact: 263
     first_seen: null
     last_push: "2026-09-02"
+  - name: "psychopomp"
+    title: "psychopomp"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 448
+    first_seen: null
+    last_push: "2026-11-06"
+  - name: "ghui"
+    title: "ghui"
+    description: "A GitHub TUI"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1157
+    first_seen: null
+    last_push: "2026-10-25"
+  - name: "2password"
+    title: "2password"
+    description: "1Password for coding agents: find, use, and save secrets without exposing them"
+    language: "TypeScript"
+    topics:
+      - "1password"
+      - "agent-skills"
+      - "ai-agents"
+      - "cli"
+      - "secrets"
+    stars_fact: 343
+    first_seen: null
+    last_push: "2026-10-04"
 ---
 
 # kitlangton

@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [0, 0, 1, 0, 4, 6, 0, 1, 0, 0, 0, 0, 1]
+pushes_per_week: [0, 1, 0, 0, 4, 6, 1, 0, 0, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -78,6 +78,22 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "gestures-demo"
+    title: "gestures-demo"
+    description: "Demo app using gestures from React Native Gesture Handler"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 18
+    first_seen: null
+    last_push: "2023-09-04"
+  - name: "reanimated-squishy-button"
+    title: "reanimated-squishy-button"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 12
+    first_seen: null
+    last_push: "2024-01-02"
   - name: "expo-magic-curtain"
     title: "expo-magic-curtain"
     description: null
@@ -102,14 +118,6 @@ repos:
     stars_fact: 55
     first_seen: null
     last_push: "2025-01-29"
-  - name: "gestures-demo"
-    title: "gestures-demo"
-    description: "Demo app using gestures from React Native Gesture Handler"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 19
-    first_seen: null
-    last_push: "2023-09-04"
   - name: "reanimated-masonry"
     title: "reanimated-masonry"
     description: null
@@ -118,14 +126,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2025-09-11"
-  - name: "reanimated-expo-router-tabs"
-    title: "reanimated-expo-router-tabs"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 27
-    first_seen: null
-    last_push: "2025-05-23"
 ---
 
 # kacperkapusciak

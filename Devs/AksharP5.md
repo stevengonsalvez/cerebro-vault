@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [0, 1, 3, 12, 26, 7, 1, 16, 0, 0, 7, 15, 3]
+pushes_per_week: [0, 1, 6, 12, 23, 8, 0, 16, 0, 0, 7, 15, 5]
 windows:
   "7d":
-    pushes: 3
+    pushes: 5
     distinct_repos: 1
-    active_days: 1
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 25
+    pushes: 27
     distinct_repos: 3
-    active_days: 6
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 91
+    pushes: 93
     distinct_repos: 15
-    active_days: 25
+    active_days: 26
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.6400
-  repo_per_active_day: 0.6000
+  push_per_day: 3.5769
+  repo_per_active_day: 0.5769
   not_owned_ratio: 0.1333
   basename_concentration: 0.2000
   shapes: []
@@ -49,50 +49,34 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
+    pushes: 5
     distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 1
+    pushes_per_repo: 5.0000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 25
+    pushes: 27
     distinct_repos: 3
-    pushes_per_repo: 8.3333
-    active_days: 6
+    pushes_per_repo: 9.0000
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 91
+    pushes: 93
     distinct_repos: 15
-    pushes_per_repo: 6.0667
-    active_days: 25
+    pushes_per_repo: 6.2000
+    active_days: 26
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "omarchy-litra-glow"
-    title: "omarchy-litra-glow"
-    description: "Logitech Litra Glow power, brightness, and color temperature from the Omarchy bar"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "c200-control"
-    title: "c200-control"
-    description: "Native Anker PowerConf C200 controls for Omarchy and Linux"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-22"
   - name: "omarchy-radio-atlas"
     title: "omarchy-radio-atlas"
     description: "Explore live radio on a rotatable globe from the Omarchy bar."
@@ -106,17 +90,25 @@ repos:
       - "quickshell"
       - "radio-browser"
       - "wayland"
-    stars_fact: 110
+    stars_fact: 113
     first_seen: null
     last_push: "2026-11-13"
-  - name: "cutroom"
-    title: "cutroom"
-    description: "A local video studio with native agents, visual review, script editing, and MCP."
-    language: "TypeScript"
+  - name: "skillsync"
+    title: "skillsync"
+    description: "Local-first GitHub-backed skill manager for AI agent skills"
+    language: "JavaScript"
     topics: []
-    stars_fact: 2
+    stars_fact: 4
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-01"
+  - name: "blippy"
+    title: "blippy"
+    description: "GitHub in your terminal"
+    language: "Rust"
+    topics: []
+    stars_fact: 26
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "yt-music-gpui"
     title: "yt-music-gpui"
     description: "Native YouTube Music client for Linux, built with Rust and GPUI"
@@ -128,21 +120,29 @@ repos:
       - "omarchy"
       - "rust"
       - "youtube-music"
-    stars_fact: 5
+    stars_fact: 6
     first_seen: null
-    last_push: "2026-11-23"
-  - name: "skillsync"
-    title: "skillsync"
-    description: "Local-first GitHub-backed skill manager for AI agent skills"
-    language: "JavaScript"
+    last_push: "2026-12-02"
+  - name: "hyfrme"
+    title: "hyfrme"
+    description: "Cinematic motion components ported from Remotion to HyperFrames"
+    language: "HTML"
+    topics: []
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-10-23"
+  - name: "cutroom"
+    title: "cutroom"
+    description: "A local video studio with native agents, visual review, script editing, and MCP."
+    language: "TypeScript"
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-02"
 ---
 
 # AksharP5
 
-91 pushes across 15 repositories on 25 active days in the last 90 days of public GitHub push activity.
+93 pushes across 15 repositories on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AksharP5

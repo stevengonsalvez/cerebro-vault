@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-11-25T07:05:09.746086+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "6ec106f9407cdfec"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -88,9 +88,9 @@ repos:
       - "codex"
       - "cursor"
       - "design-engineering"
-    stars_fact: 59360
+    stars_fact: 61973
     first_seen: "2026-11-25T07:00:34.561487+00:00"
-    last_push: "2026-11-15"
+    last_push: "2026-11-29"
   - name: "sonner"
     title: "sonner"
     description: "An opinionated toast component for React."
@@ -99,7 +99,7 @@ repos:
       - "notifications"
       - "react"
       - "toast"
-    stars_fact: 13286
+    stars_fact: 13408
     first_seen: null
     last_push: "2026-08-10"
   - name: "vaul"
@@ -110,7 +110,7 @@ repos:
       - "dialog"
       - "drawer"
       - "react"
-    stars_fact: 8783
+    stars_fact: 8817
     first_seen: null
     last_push: "2025-10-03"
 ---

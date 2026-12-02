@@ -11,12 +11,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "0dadaefdea9260e5"
   - "23746973c38c4e68"
   - "401c6af5b51d16a5"
-pushes_per_week: [1, 2, 8, 49, 27, 51, 51, 76, 0, 2, 6, 9, 6]
+pushes_per_week: [1, 4, 14, 43, 25, 62, 50, 66, 1, 1, 6, 9, 6]
 windows:
   "7d":
     pushes: 6
@@ -86,7 +86,7 @@ repos:
     description: "Generate 3D models with AI"
     language: "TypeScript"
     topics: []
-    stars_fact: 285
+    stars_fact: 287
     first_seen: null
     last_push: "2026-02-05"
   - name: "openui"

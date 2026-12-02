@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3eacb4655aba2497"
 pushes_per_week: [0, 0, 0, 0, 0, 3, 1, 5, 0, 0, 0, 0, 0]
@@ -77,28 +77,28 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "nuxt-netlify-cms-starter"
-    title: "nuxt-netlify-cms-starter"
-    description: null
-    language: "Vue"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2022-12-11"
   - name: "netlify-test"
     title: "netlify-test"
     description: null
     language: "Vue"
     topics: []
-    stars_fact: 1
+    stars_fact: 0
     first_seen: null
     last_push: "2023-01-05"
+  - name: "nuxt-netlify-cms-starter"
+    title: "nuxt-netlify-cms-starter"
+    description: null
+    language: "Vue"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2022-12-11"
   - name: "enilsen16.github.io"
     title: "enilsen16.github.io"
     description: "My blog"
     language: "Ruby"
     topics: []
-    stars_fact: 1
+    stars_fact: 0
     first_seen: null
     last_push: "2023-04-30"
   - name: "imdb-top-250"

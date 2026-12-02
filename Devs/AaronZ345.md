@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [1, 1, 4, 7, 1, 0, 2, 0, 0, 0, 1, 0, 1]
+pushes_per_week: [1, 1, 4, 7, 1, 2, 0, 0, 0, 1, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,21 +77,43 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "TCSinger2"
-    title: "TCSinger2"
-    description: "PyTorch Implementation of TCSinger 2(ACL 2025): Customizable Multilingual Zero-shot Singing Voice Synthesis"
+  - name: "StyleSinger"
+    title: "StyleSinger"
+    description: "PyTorch Implementation of StyleSinger(AAAI 2024): Style Transfer for Out-of-Domain Singing Voice Synthesis"
     language: "Python"
     topics:
-      - "cross-lingual"
       - "singing"
       - "singing-voice-synthesis"
-      - "speech-to-sing"
-      - "style-control"
       - "style-transfer"
       - "zero-shot"
-    stars_fact: 195
+    stars_fact: 423
     first_seen: null
     last_push: "2026-11-09"
+  - name: "xiaoheihe-cli"
+    title: "xiaoheihe-cli"
+    description: "小黑盒游戏记录、个人评分与短评、社区内容操作 CLI，支持 SDK、REST 和 MCP"
+    language: "Python"
+    topics:
+      - "cli"
+      - "games"
+      - "heybox"
+      - "mcp"
+      - "python"
+      - "xiaoheihe"
+    stars_fact: 67
+    first_seen: null
+    last_push: "2026-10-22"
+  - name: "douban-cli"
+    title: "douban-cli"
+    description: "豆瓣命令行工具：书影查询、豆列、评分与短评管理；提供供 Dots 使用的本地技能和 MCP 接口"
+    language: "TypeScript"
+    topics:
+      - "cli"
+      - "douban"
+      - "mcp"
+    stars_fact: 63
+    first_seen: null
+    last_push: "2026-10-22"
   - name: "GTSinger"
     title: "GTSinger"
     description: "Dataset and code of GTSinger(NeurIPS 2024 Spotlight): A Global Multi-Technique Singing Corpus with Realistic Music Scores for All Singing Tasks"
@@ -106,61 +128,7 @@ repos:
       - "style-control"
       - "style-transfer"
       - "technique-detection"
-    stars_fact: 538
-    first_seen: null
-    last_push: "2026-11-09"
-  - name: "Athena-personal-academic-page"
-    title: "Athena-personal-academic-page"
-    description: "A modern personal academic page framework built with React and Vite."
-    language: "JavaScript"
-    topics:
-      - "academic-portfolio"
-      - "academic-website"
-      - "github-pages"
-      - "personal-website"
-      - "react"
-      - "research"
-      - "typescript"
-      - "vite"
-    stars_fact: 212
-    first_seen: null
-    last_push: "2026-10-30"
-  - name: "TCSinger"
-    title: "TCSinger"
-    description: "PyTorch Implementation of TCSinger(EMNLP 2024): Zero-Shot Singing Voice Synthesis with Style Transfer and Multi-Level Style Control"
-    language: "Python"
-    topics:
-      - "cross-lingual"
-      - "singing"
-      - "singing-voice-synthesis"
-      - "speech-to-sing"
-      - "style-control"
-      - "style-transfer"
-      - "zero-shot"
-    stars_fact: 387
-    first_seen: null
-    last_push: "2026-11-09"
-  - name: "codebase-argus"
-    title: "codebase-argus"
-    description: "Multi-agent codebase review for PRs, CI, and downstream fork syncs."
-    language: "TypeScript"
-    topics:
-      - "agent-skills"
-      - "ai-agents"
-      - "ci"
-      - "claude-code"
-      - "claude-code-plugin"
-      - "code-review"
-      - "codex"
-      - "developer-tools"
-      - "fork-sync"
-      - "github-actions"
-      - "github-app"
-      - "multi-agent"
-      - "openclaw"
-      - "pull-request"
-      - "skill-md"
-    stars_fact: 60
+    stars_fact: 540
     first_seen: null
     last_push: "2026-11-09"
   - name: "ISDrama"
@@ -174,7 +142,22 @@ repos:
       - "evaluation"
       - "spatial-audio"
       - "video"
-    stars_fact: 239
+    stars_fact: 238
+    first_seen: null
+    last_push: "2026-11-09"
+  - name: "TCSinger"
+    title: "TCSinger"
+    description: "PyTorch Implementation of TCSinger(EMNLP 2024): Zero-Shot Singing Voice Synthesis with Style Transfer and Multi-Level Style Control"
+    language: "Python"
+    topics:
+      - "cross-lingual"
+      - "singing"
+      - "singing-voice-synthesis"
+      - "speech-to-sing"
+      - "style-control"
+      - "style-transfer"
+      - "zero-shot"
+    stars_fact: 388
     first_seen: null
     last_push: "2026-11-09"
 ---

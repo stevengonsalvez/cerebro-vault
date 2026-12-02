@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [0, 0, 0, 0, 7, 18, 2, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 0, 7, 19, 1, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,6 +78,22 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "lx-music-am"
+    title: "lx-music-am"
+    description: "Apple Music 风格的洛雪音乐客户端 · Rust + Tauri 2 · macOS / Windows / Linux"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "citeproof"
+    title: "citeproof"
+    description: "CLI to verify whether BibTeX cited works exist (Crossref, DBLP, Semantic Scholar, OpenAlex, arXiv). Website: https://citeproof.pocketplay.win"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-09-18"
   - name: "filament-segmentation-2026"
     title: "filament-segmentation-2026"
     description: "Solar filament instance segmentation on GONG H-alpha frames: code for our Filament Segmentation Challenge 2026 final submissions"
@@ -110,22 +126,6 @@ repos:
     stars_fact: 3
     first_seen: null
     last_push: "2026-10-22"
-  - name: "ngrove-viz"
-    title: "ngrove-viz"
-    description: "nGrove results dashboard and research-trajectory analysis skill"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-26"
-  - name: "autotrain-bench-viz"
-    title: "autotrain-bench-viz"
-    description: "Moved to xiehuanyi/ngrove-viz; keeps the old dashboard address redirecting"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-19"
 ---
 
 # xiehuanyi

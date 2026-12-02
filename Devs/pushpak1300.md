@@ -8,11 +8,11 @@ provenance_repos:
   - "agentskills/agentskills"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [2, 4, 15, 6, 18, 7, 7, 4, 1, 0, 0, 2, 1]
+pushes_per_week: [2, 6, 13, 7, 17, 13, 2, 3, 1, 0, 0, 2, 1]
 windows:
   "7d":
     pushes: 1
@@ -76,44 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "ai-chat"
-    title: "ai-chat"
-    description: "A modern AI chat starter kit built with Laravel, featuring real-time streaming responses using Prism, Inertia.js, Vue.js, and TailwindCSS."
-    language: "PHP"
-    topics: []
-    stars_fact: 383
-    first_seen: null
-    last_push: "2026-06-22"
-  - name: "pushpak1300"
-    title: "pushpak1300"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-27"
-  - name: "pushpak1300.me"
-    title: "pushpak1300.me"
-    description: "Personal Website built from scratch using Nuxt and Tailwind"
-    language: "Vue"
-    topics:
-      - "nuxtjs"
-      - "portfolio-website"
-      - "tailwindcss"
-      - "typescript"
-      - "vue"
-    stars_fact: 14
-    first_seen: null
-    last_push: "2026-11-27"
-  - name: "cypress-mailpit"
-    title: "cypress-mailpit"
-    description: "Cypress Commands for Mailpit ✉️"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 18
-    first_seen: null
-    last_push: "2026-11-27"
+repos: []
 ---
 
 # pushpak1300

@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "2a7f0fddd2dac162"
   - "4138778ebbc75ba6"
-pushes_per_week: [1, 1, 35, 2, 4, 10, 1, 10, 0, 0, 1, 2, 0]
+pushes_per_week: [1, 8, 28, 2, 4, 10, 1, 10, 0, 0, 1, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,6 +79,30 @@ reasons:
   - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ci-skip-check-test"
+    title: "ci-skip-check-test"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "groovyfmt"
+    title: "groovyfmt"
+    description: "Fast formatter for Groovy, Gradle build scripts, and Jenkinsfiles (Rust, tree-sitter)"
+    language: "Rust"
+    topics:
+      - "formatter"
+      - "gradle"
+      - "groovy"
+      - "jenkinsfile"
+      - "linter"
+      - "rust"
+      - "spock"
+      - "tree-sitter"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-23"
   - name: "rbcop"
     title: "rbcop"
     description: "RuboCop rewritten in Rust: identical output, about 14x faster in CI"
@@ -90,9 +114,31 @@ repos:
       - "ruby"
       - "rust"
       - "static-analysis"
-    stars_fact: 11
+    stars_fact: 12
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-29"
+  - name: "oss-scout"
+    title: "oss-scout"
+    description: "Find open source issues personalized to your contribution history. Three-strategy search, deep vetting, and viability scoring."
+    language: "TypeScript"
+    topics:
+      - "claude-code-plugin"
+      - "cli"
+      - "contribution-finder"
+      - "contributions"
+      - "github"
+      - "github-api"
+      - "issue-discovery"
+      - "issue-vetting"
+      - "mcp"
+      - "npx"
+      - "open-source"
+      - "personalized"
+      - "typescript"
+      - "vetting"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-29"
   - name: "oss-autopilot"
     title: "oss-autopilot"
     description: "Claude Code plugin: AI-powered autopilot for managing open source contributions. Track PRs, respond to maintainers, discover issues, maintain velocity."
@@ -116,7 +162,7 @@ repos:
       - "typescript"
     stars_fact: 30
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-02"
   - name: "costajohnt"
     title: "costajohnt"
     description: "Profile README"
@@ -124,53 +170,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "groovyfmt"
-    title: "groovyfmt"
-    description: "Fast formatter for Groovy, Gradle build scripts, and Jenkinsfiles (Rust, tree-sitter)"
-    language: "Rust"
-    topics:
-      - "formatter"
-      - "gradle"
-      - "groovy"
-      - "jenkinsfile"
-      - "linter"
-      - "rust"
-      - "spock"
-      - "tree-sitter"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "ha-halo-bassinest"
-    title: "ha-halo-bassinest"
-    description: "Unofficial Home Assistant integration for the HALO BassiNest Smart Swivel Sleeper (lights, sound, status)"
-    language: "Python"
-    topics:
-      - "hacs"
-      - "hacs-integration"
-      - "halo-bassinest"
-      - "home-assistant"
-      - "homeassistant-custom-component"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-17"
-  - name: "fleetview"
-    title: "fleetview"
-    description: "One screen for all your background coding agents. Claude Code's agent view, ported to opencode, claude, and copilot"
-    language: "TypeScript"
-    topics:
-      - "agents"
-      - "ai-agents"
-      - "claude-code"
-      - "copilot"
-      - "ink"
-      - "opencode"
-      - "terminal"
-      - "tui"
-      - "typescript"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-20"
+    last_push: "2026-12-01"
 ---
 
 # costajohnt

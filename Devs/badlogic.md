@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "06b6387dd3484f1c"
   - "c133b93b912dffd6"
-pushes_per_week: [0, 2, 3, 3, 2, 3, 1, 1, 0, 1, 1, 1, 0]
+pushes_per_week: [0, 2, 4, 2, 2, 3, 2, 0, 0, 1, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -84,17 +84,17 @@ repos:
     description: "Skills for pi coding agent (compatible with Claude Code and Codex CLI)"
     language: "JavaScript"
     topics: []
-    stars_fact: 2670
+    stars_fact: 2683
     first_seen: null
     last_push: "2026-06-06"
-  - name: "pi-share-hf"
-    title: "pi-share-hf"
-    description: "Collect, review, and upload redacted pi session files to a Hugging Face dataset"
+  - name: "lemmy"
+    title: "lemmy"
+    description: "Wrapper around tool using LLMs for agentic workflows"
     language: "TypeScript"
     topics: []
-    stars_fact: 265
+    stars_fact: 1649
     first_seen: null
-    last_push: "2026-04-13"
+    last_push: "2025-08-13"
   - name: "pi-subagent"
     title: "pi-subagent"
     description: null
@@ -103,30 +103,30 @@ repos:
     stars_fact: 270
     first_seen: null
     last_push: "2026-09-30"
-  - name: "sitegeist"
-    title: "sitegeist"
-    description: "An AI assistant that lives in your browser. Built for collaboration, not autonomy theater. You guide, it executes. Automate repetitive web tasks, extract data from any website, and transform it into whatever you need."
+  - name: "pi-telegram"
+    title: "pi-telegram"
+    description: "Telegram DM bridge extension for pi"
     language: "TypeScript"
     topics: []
-    stars_fact: 925
+    stars_fact: 320
     first_seen: null
-    last_push: "2026-03-18"
-  - name: "cchistory"
-    title: "cchistory"
-    description: "Extract and compare system prompts and tools from different Claude Code versions"
+    last_push: "2026-04-04"
+  - name: "pibot"
+    title: "pibot"
+    description: null
     language: "TypeScript"
     topics: []
-    stars_fact: 501
+    stars_fact: 65
     first_seen: null
-    last_push: "2025-10-30"
-  - name: "skyview"
-    title: "skyview"
-    description: "Thread reader for Bluesky"
+    last_push: "2026-06-07"
+  - name: "pi-share-hf"
+    title: "pi-share-hf"
+    description: "Collect, review, and upload redacted pi session files to a Hugging Face dataset"
     language: "TypeScript"
     topics: []
-    stars_fact: 89
+    stars_fact: 267
     first_seen: null
-    last_push: "2024-11-27"
+    last_push: "2026-04-13"
 ---
 
 # badlogic

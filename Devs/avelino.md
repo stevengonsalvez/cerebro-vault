@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [0, 1, 0, 0, 4, 8, 9, 2, 0, 0, 2, 1, 1]
+pushes_per_week: [0, 1, 0, 0, 4, 12, 7, 0, 0, 1, 1, 1, 1]
 windows:
   "7d":
     pushes: 1
@@ -88,9 +88,9 @@ repos:
       - "golang"
       - "golang-library"
       - "hacktoberfest"
-    stars_fact: 195728
+    stars_fact: 197125
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "mcp"
     title: "mcp"
     description: "CLI that turns MCP servers into terminal commands, single binary"
@@ -99,50 +99,58 @@ repos:
       - "cli"
       - "mcp"
       - "mcp-server"
-    stars_fact: 80
+    stars_fact: 84
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-02"
+  - name: "jbundle"
+    title: "jbundle"
+    description: "Package JVM applications (Clojure, Java) into self-contained binaries. No JVM installation required to run the output."
+    language: "Rust"
+    topics:
+      - "clojure"
+      - "graalvm"
+      - "graalvm-native-image"
+      - "jlink"
+      - "jvm"
+      - "rust"
+    stars_fact: 186
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "mads"
+    title: "mads"
+    description: "Run your Google Ads account from a text file. Open source, built for real accounts that spend real money"
+    language: "Rust"
+    topics:
+      - "ad-management"
+      - "ad-manager"
+      - "ads"
+      - "campaign-management"
+      - "google-ads"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "flexoki-logseq"
     title: "flexoki-logseq"
     description: "A beautifully crafted, accessible theme for Logseq inspired by Steph Ango's Flexoki color scheme. Enhanced with professional design system, accessibility features, and performance optimizations"
     language: "CSS"
     topics: []
-    stars_fact: 18
+    stars_fact: 19
     first_seen: null
     last_push: "2026-05-08"
-  - name: "avelino.run"
-    title: "avelino.run"
-    description: "My personal blog"
-    language: "HTML"
+  - name: "awesome-racket"
+    title: "awesome-racket"
+    description: "A curated list of awesome Racket frameworks, libraries and software, maintained by Community"
+    language: "Racket"
     topics:
-      - "hacktoberfest"
-      - "personal-blog"
-      - "personal-website"
-    stars_fact: 20
+      - "awesome"
+      - "awesome-list"
+      - "racket"
+      - "racket-lang"
+      - "racket-language"
+      - "racket-library"
+    stars_fact: 508
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "airtraffic"
-    title: "airtraffic"
-    description: "Automatic URL routing for Firefox containers and Chrome tab groups. Define URL patterns, assign them to a destination, and tabs land in the right place automatically"
-    language: "TypeScript"
-    topics:
-      - "chrome"
-      - "chrome-extension"
-      - "chromium"
-      - "firefox"
-      - "firefox-addon"
-      - "zen-browser"
-    stars_fact: 21
-    first_seen: null
-    last_push: "2026-11-14"
-  - name: "outl-plugin-ouraring"
-    title: "outl-plugin-ouraring"
-    description: "An outl plugin that syncs your Oura Ring health metrics into daily pages"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-11-12"
+    last_push: "2023-06-24"
 ---
 
 # avelino

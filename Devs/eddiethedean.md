@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "e1f0381c8cfc61e3"
-pushes_per_week: [2, 24, 13, 41, 25, 14, 5, 14, 0, 1, 0, 2, 0]
+pushes_per_week: [2, 25, 19, 37, 22, 17, 4, 12, 0, 1, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,30 @@ reasons:
   - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "licanius"
+    title: "licanius"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "robin-sparkless"
+    title: "robin-sparkless"
+    description: "PySpark-compatible DataFrames without the JVM—fast local pipelines and unit tests powered by Rust."
+    language: "Rust"
+    topics: []
+    stars_fact: 11
+    first_seen: null
+    last_push: "2026-11-08"
+  - name: "strixonomy"
+    title: "strixonomy"
+    description: "Ontology engineering in VS Code—edit, query, reason over, and validate OWL, RDF, and OBO with a Rust engine."
+    language: "Rust"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-08-06"
   - name: "skarmory"
     title: "skarmory"
     description: null
@@ -84,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-02"
   - name: "codepact"
     title: "codepact"
     description: null
@@ -93,14 +117,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-19"
-  - name: "robin-sparkless"
-    title: "robin-sparkless"
-    description: "PySpark-compatible DataFrames without the JVM—fast local pipelines and unit tests powered by Rust."
-    language: "Rust"
-    topics: []
-    stars_fact: 10
-    first_seen: null
-    last_push: "2026-11-08"
   - name: "hedron"
     title: "hedron"
     description: "Python components for FastAPI and HTMX—dashboards, admin tools, and CRUD apps without a JavaScript app stack."
@@ -114,22 +130,6 @@ repos:
     stars_fact: 3
     first_seen: null
     last_push: "2026-11-23"
-  - name: "semblance"
-    title: "semblance"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-28"
-  - name: "user-token-management-app"
-    title: "user-token-management-app"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-17"
 ---
 
 # eddiethedean

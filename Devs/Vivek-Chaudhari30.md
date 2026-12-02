@@ -8,8 +8,8 @@ provenance_repos:
   - "AgriciDaniel/claude-seo"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4f795faf4eede06c"
 pushes_per_week: [1, 0, 3, 0, 1, 0, 0, 4, 0, 0, 0, 0, 0]
@@ -76,70 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "face-analyzer"
-    title: "face-analyzer"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "Boston-Surfers"
-    title: "Boston-Surfers"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-22"
-  - name: "RoboCurate-Bench"
-    title: "RoboCurate-Bench"
-    description: "Does cleaning your robot data actually help? A pre-registered benchmark that tests robot-data curation methods against size-matched random subsets, with policy success measured in simulation. Built on LeRobot."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "learn-to-remember"
-    title: "learn-to-remember"
-    description: "RL (hand-written GRPO + LoRA) that teaches a small LLM when to trust its notes and when to check the source."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-18"
-  - name: "Vivek-Chaudhari30"
-    title: "Vivek-Chaudhari30"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "Paged_Serve"
-    title: "Paged_Serve"
-    description: "From-scratch LLM inference server: paged KV cache, continuous batching, prefix caching and a custom CUDA paged-attention kernel behind an OpenAI-compatible API. Golden-tested token-for-token against HuggingFace."
-    language: "Python"
-    topics:
-      - "continuous-batching"
-      - "cuda"
-      - "cuda-kernels"
-      - "fastapi"
-      - "gpu"
-      - "inference-server"
-      - "kv-cache"
-      - "llm"
-      - "llm-inference"
-      - "llm-serving"
-      - "openai-api"
-      - "paged-attention"
-      - "prefix-caching"
-      - "python"
-      - "pytorch"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-12"
+repos: []
 ---
 
 # Vivek-Chaudhari30

@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [0, 1, 5, 16, 12, 19, 0, 10, 0, 0, 0, 1, 0]
+pushes_per_week: [0, 2, 6, 14, 12, 19, 2, 8, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -127,7 +127,7 @@ repos:
       - "technical-writing"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-28"
   - name: "jev-research-pipeline"
     title: "jev-research-pipeline"
     description: "A command-line tool that writes a research note each morning on your open questions at about a tenth of an LLM agent's cost: Python runs the loop, TypeSafe Jev screens new papers, and an LLM writes only the prose (English, Chinese or Japanese). Pilot."
@@ -155,7 +155,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
   - name: "shimo4228"
     title: "shimo4228"
     description: "Hub for five citable practice lines by a solo AI-agent maker: agent design, authorship in the AI age, and essays from meditation practice."
@@ -179,7 +179,7 @@ repos:
       - "value-layer-harness-engineering"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-01"
 ---
 
 # shimo4228

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-11-29T07:04:44.914068+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "624efc8fafcad404"
 pushes_per_week: [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -101,9 +101,9 @@ repos:
       - "typescript"
       - "web-scraping"
       - "website-clone"
-    stars_fact: 39719
+    stars_fact: 40216
     first_seen: "2026-06-23T06:00:02.599193+00:00"
-    last_push: "2026-11-10"
+    last_push: "2026-12-01"
   - name: "youtube-for-ai-agents"
     title: "youtube-for-ai-agents"
     description: "Your AI agent can now search Youtube, watch videos, create highlight reels, and more"
@@ -116,9 +116,31 @@ repos:
       - "mcp"
       - "plugin"
       - "youtube"
-    stars_fact: 70
+    stars_fact: 78
     first_seen: null
-    last_push: "2026-04-30"
+    last_push: "2026-11-27"
+  - name: "ai-animated-website"
+    title: "ai-animated-website"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 35
+    first_seen: null
+    last_push: "2026-01-22"
+  - name: "discord-for-ai-agents"
+    title: "discord-for-ai-agents"
+    description: "Connect your AI agent to Discord - create servers, moderate, and more"
+    language: "TypeScript"
+    topics:
+      - "agent"
+      - "ai"
+      - "claude-code"
+      - "discord"
+      - "mcp"
+      - "plugin"
+    stars_fact: 13
+    first_seen: null
+    last_push: "2026-05-07"
   - name: "ai-chrome-extension-template"
     title: "ai-chrome-extension-template"
     description: "Make any Chrome extension with AI agents — autonomous dev loop: plan, build, test in a real browser, iterate, package, release."
@@ -142,22 +164,6 @@ repos:
     stars_fact: 33
     first_seen: null
     last_push: "2026-04-30"
-  - name: "jobs-for-ai-agents"
-    title: "jobs-for-ai-agents"
-    description: "Your AI job-search wingman — find roles, polish your resume, research companies, and tailor applications, all from Claude Code."
-    language: "Python"
-    topics: []
-    stars_fact: 9
-    first_seen: null
-    last_push: "2026-04-30"
-  - name: "agent-recall"
-    title: "agent-recall"
-    description: "Let your AI agents find and read any past conversation from Claude Code, Codex, OpenCode and Cursor."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 17
-    first_seen: null
-    last_push: "2026-11-23"
 ---
 
 # JCodesMore

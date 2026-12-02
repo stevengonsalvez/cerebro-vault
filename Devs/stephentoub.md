@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "30c775fdbb4f52bd"
   - "f4e0adf84666b0c9"
@@ -84,7 +84,7 @@ repos:
     description: "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET."
     language: "Python"
     topics: []
-    stars_fact: 6
+    stars_fact: 9
     first_seen: null
     last_push: "2026-02-11"
   - name: "MidiSharp"

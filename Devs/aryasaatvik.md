@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [5, 1, 21, 16, 27, 6, 4, 6, 0, 0, 0, 0, 0]
+pushes_per_week: [5, 1, 23, 14, 27, 6, 5, 5, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,40 +77,14 @@ reasons:
   - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "cloud-code-ai-provider"
-    title: "cloud-code-ai-provider"
-    description: "AI SDK provider for Google's Gemini models with built-in OAuth authentication. Access Gemini 2.5 Pro/Flash for free using the same auth flow as the official Gemini CLI."
-    language: "TypeScript"
-    topics:
-      - "cloud-code"
-      - "code-assist"
-      - "free-gemini"
-      - "gemini"
-    stars_fact: 19
+  - name: "frankensearch"
+    title: "frankensearch"
+    description: "Personal frankensearch source fork for cass integration"
+    language: "Rust"
+    topics: []
+    stars_fact: 1
     first_seen: null
-    last_push: "2025-08-27"
-  - name: "pagegraph"
-    title: "pagegraph"
-    description: "Route-declared SEO for TanStack Start: head tags, sitemap, robots.txt, JSON-LD and a CI gate from one declaration per route."
-    language: "TypeScript"
-    topics:
-      - "cloudflare-workers"
-      - "json-ld"
-      - "llms-txt"
-      - "open-graph"
-      - "react"
-      - "robots-txt"
-      - "seo"
-      - "sitemap"
-      - "structured-data"
-      - "tanstack"
-      - "tanstack-router"
-      - "tanstack-start"
-      - "typescript"
-      - "vite-plugin"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-16"
+    last_push: "2026-10-27"
   - name: "CapsuleDB"
     title: "CapsuleDB"
     description: "Ship persistence with your Effect package: private tables, typed queries and migrations inside the host app's existing database."
@@ -130,9 +104,43 @@ repos:
       - "sql"
       - "sqlite"
       - "typescript"
-    stars_fact: 1
+    stars_fact: 0
     first_seen: null
     last_push: "2026-11-16"
+  - name: "pagegraph"
+    title: "pagegraph"
+    description: "Route-declared SEO for TanStack Start: head tags, sitemap, robots.txt, JSON-LD and a CI gate from one declaration per route."
+    language: "TypeScript"
+    topics:
+      - "cloudflare-workers"
+      - "json-ld"
+      - "llms-txt"
+      - "open-graph"
+      - "react"
+      - "robots-txt"
+      - "seo"
+      - "sitemap"
+      - "structured-data"
+      - "tanstack"
+      - "tanstack-router"
+      - "tanstack-start"
+      - "typescript"
+      - "vite-plugin"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "cloud-code-ai-provider"
+    title: "cloud-code-ai-provider"
+    description: "AI SDK provider for Google's Gemini models with built-in OAuth authentication. Access Gemini 2.5 Pro/Flash for free using the same auth flow as the official Gemini CLI."
+    language: "TypeScript"
+    topics:
+      - "cloud-code"
+      - "code-assist"
+      - "free-gemini"
+      - "gemini"
+    stars_fact: 19
+    first_seen: null
+    last_push: "2025-08-27"
   - name: "wt"
     title: "wt"
     description: "Git worktree helper — create worktrees with gitignored file sync and automatic dependency install"
@@ -148,14 +156,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-23"
-  - name: "frankensearch"
-    title: "frankensearch"
-    description: "Personal frankensearch source fork for cass integration"
-    language: "Rust"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-10-27"
   - name: "pi-extensions"
     title: "pi-extensions"
     description: "Pi extension for running Executor tools inside Pi"

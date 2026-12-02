@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [0, 0, 0, 0, 0, 5, 1, 6, 0, 1, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 0, 0, 5, 1, 6, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -110,14 +110,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-11"
-  - name: "greydressnews"
-    title: "greydressnews"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-10"
   - name: "vibecat"
     title: "vibecat"
     description: null
@@ -126,6 +118,14 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-04"
+  - name: "woodz_witch_fashion"
+    title: "woodz_witch_fashion"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-02"
 ---
 
 # ToniDonDoni

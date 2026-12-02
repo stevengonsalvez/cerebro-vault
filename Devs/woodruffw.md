@@ -8,11 +8,11 @@ provenance_repos:
   - "astral-sh/uv"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [0, 5, 2, 17, 26, 10, 4, 8, 1, 0, 3, 0, 1]
+pushes_per_week: [1, 4, 4, 16, 25, 10, 9, 3, 1, 0, 3, 1, 0]
 windows:
   "7d":
     pushes: 1
@@ -76,76 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "steg86"
-    title: "steg86"
-    description: "Hiding messages in x86 programs using semantic duals"
-    language: "Rust"
-    topics:
-      - "amd64"
-      - "binary-translation"
-      - "hacktoberfest"
-      - "steganography"
-      - "x86"
-    stars_fact: 324
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "ff2mpv"
-    title: "ff2mpv"
-    description: "A Firefox/Chrome add-on for playing URLs in mpv."
-    language: "PowerShell"
-    topics:
-      - "addon"
-      - "browser-extension"
-      - "chrome-extension"
-      - "firefox-extension"
-      - "hacktoberfest"
-      - "mpv"
-      - "webextension"
-    stars_fact: 653
-    first_seen: null
-    last_push: "2026-10-08"
-  - name: "pyrage"
-    title: "pyrage"
-    description: "Python bindings for rage (age in Rust)"
-    language: "Rust"
-    topics:
-      - "age"
-      - "encryption-decryption"
-      - "python"
-      - "rust"
-      - "ssh"
-      - "x25519"
-    stars_fact: 95
-    first_seen: null
-    last_push: "2026-11-02"
-  - name: "vulnbrocards.com"
-    title: "vulnbrocards.com"
-    description: "The content behind vulnbrocards.com"
-    language: null
-    topics:
-      - "security"
-    stars_fact: 11
-    first_seen: null
-    last_push: "2026-11-11"
-  - name: "ordered_enum"
-    title: "ordered_enum"
-    description: "Totally ordered enums for Python."
-    language: "Python"
-    topics:
-      - "enum"
-      - "python"
-    stars_fact: 32
-    first_seen: null
-    last_push: "2026-10-28"
-  - name: "openssl-dockerfiles"
-    title: "openssl-dockerfiles"
-    description: "Dockerfiles for a few versions of OpenSSL. Not suitable for production use."
-    language: "Dockerfile"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-12"
+repos: []
 ---
 
 # woodruffw

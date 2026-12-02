@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "c489e6fb5febf2ab"
 pushes_per_week: [0, 1, 3, 0, 1, 2, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "HelloAgents-go"
+    title: "HelloAgents-go"
+    description: "HelloAgents in Go - A production-ready agent framework"
+    language: "Go"
+    topics: []
+    stars_fact: 90
+    first_seen: null
+    last_push: "2026-08-08"
   - name: "AFCheat"
     title: "AFCheat"
     description: null
@@ -85,14 +93,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-06"
-  - name: "HelloAgents-go"
-    title: "HelloAgents-go"
-    description: "HelloAgents in Go - A production-ready agent framework"
-    language: "Go"
-    topics: []
-    stars_fact: 91
-    first_seen: null
-    last_push: "2026-08-08"
   - name: "chaojixinren"
     title: "chaojixinren"
     description: "chaoji_xinren"

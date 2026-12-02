@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1f49d0119cedbc84"
-pushes_per_week: [1, 5, 0, 1, 0, 1, 5, 13, 0, 0, 0, 2, 1]
+pushes_per_week: [1, 5, 0, 1, 0, 1, 8, 10, 0, 0, 0, 2, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,6 +77,14 @@ reasons:
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "pysqlplus"
+    title: "pysqlplus"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 30
+    first_seen: null
+    last_push: "2020-07-01"
   - name: "skill-projects"
     title: "skill-projects"
     description: "Projects skill: how an agent runs a project on Spacesheep (task shape, boards)"
@@ -84,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-27"
   - name: "ecommerce-agent"
     title: "ecommerce-agent"
     description: null
@@ -117,16 +125,7 @@ repos:
       - "pointman-extension"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
-  - name: "pointman-video_editor"
-    title: "pointman-video_editor"
-    description: "Pointman behaviour: how an agent edits video well, with Resolve and ElevenLabs setup"
-    language: null
-    topics:
-      - "pointman-extension"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-29"
+    last_push: "2026-11-30"
 ---
 
 # jamescalam

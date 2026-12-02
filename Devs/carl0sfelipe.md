@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4138778ebbc75ba6"
 pushes_per_week: [0, 0, 2, 3, 2, 1, 0, 1, 0, 0, 0, 0, 0]
@@ -77,6 +77,38 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "partiu-casa"
+    title: "partiu-casa"
+    description: "Redireciona partiu.casa para o servidor do Partiu"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "partiu"
+    title: "partiu"
+    description: "Partiu: app do passageiro com agente para o ônibus do Rio (Builders Day Rio 2026)"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "inkling2-m6"
+    title: "inkling2-m6"
+    description: "Inkling 2 Mini on a 24 GB Mac mini M6: llama.cpp Metal patches and measurements"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "bonsai25-m6"
+    title: "bonsai25-m6"
+    description: "Ternary Bonsai 2.5 27B with MTP on a 24 GB Mac mini M6: patches and measurements"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-25"
   - name: "tinymap"
     title: "tinymap"
     description: "Mapa isométrico pixel art da Tríplice Fronteira (maquete OSM/Overture + satélite, Qwen na Modal, oficina de edição)"
@@ -92,56 +124,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-15"
-  - name: "medusa-latam"
-    title: "medusa-latam"
-    description: "Medusa v2 plugins for Latin American stores — Brazil first (PIX, CPF/LGPD, Correios, pt-BR emails)"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-02"
-  - name: "moe-anywhere"
-    title: "moe-anywhere"
-    description: "Run giant MoE models on the GPU you already have. Expert offloading, caching and prefetching on consumer GPUs. Sponsored by bestmodel.run"
-    language: "HTML"
-    topics:
-      - "consumer-gpu"
-      - "deepseek-v4"
-      - "expert-offloading"
-      - "expert-prefetching"
-      - "llama-cpp"
-      - "local-llm"
-      - "mixture-of-experts"
-      - "moe"
-      - "rtx-3090"
-      - "rtx-5090"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-23"
-  - name: "aula-oftalmo-3d"
-    title: "aula-oftalmo-3d"
-    description: "Aula interativa 3D de oftalmologia (glaucoma, catarata, DMRE, retina, nervo óptico, vias lacrimais)"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-31"
-  - name: "nobreak-omarchy"
-    title: "nobreak-omarchy"
-    description: "Community UPS (nobreak) kit for Omarchy Linux: NUT configs, power guardian, USB autoheal, MQTT/Home Assistant. First driver: MEC0003 (USB 0001:0000)."
-    language: "Python"
-    topics:
-      - "arch-linux"
-      - "home-assistant"
-      - "hyprland"
-      - "nobreak"
-      - "nut"
-      - "omarchy"
-      - "ups"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-28"
+    last_push: "2026-12-01"
 ---
 
 # carl0sfelipe

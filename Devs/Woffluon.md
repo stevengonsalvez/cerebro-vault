@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
@@ -78,6 +78,32 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "system-design-compass"
+    title: "system-design-compass"
+    description: "Agent Skill for system design, architecture reviews, and migrations: forces coding agents to name state owners, trace failure sequences, and define pass/fail validation tests."
+    language: "Python"
+    topics:
+      - "adr"
+      - "agent-skills"
+      - "architecture-review"
+      - "distributed-systems"
+      - "reliability"
+      - "software-architecture"
+      - "system-design"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-11-28"
+  - name: "BarePDF"
+    title: "BarePDF"
+    description: "An ultra-fast, lightweight, and modern native PDF reader for Windows built with Rust and Slint."
+    language: "Rust"
+    topics:
+      - "pdf-reader"
+      - "rust"
+      - "slint-ui"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-26"
   - name: "uncord"
     title: "uncord"
     description: "Ultra-low-latency, minimal-footprint multi-route Windows audio bridge (Rust WASAPI + Tauri v2 + CLI)"
@@ -101,26 +127,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
-  - name: "system-design-compass"
-    title: "system-design-compass"
-    description: "A vendor-neutral Agent Skill for designing, reviewing, and evolving production-ready software systems through clear requirements, trade-offs, reliability, security, scalability, and rollout planning."
-    language: "Python"
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-11-21"
-  - name: "BarePDF"
-    title: "BarePDF"
-    description: "An ultra-fast, lightweight, and modern native PDF reader for Windows built with Rust and Slint."
-    language: "Rust"
-    topics:
-      - "pdf-reader"
-      - "rust"
-      - "slint-ui"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-11-28"
   - name: "Balkon-Magazine"
     title: "Balkon-Magazine"
     description: "A modern digital platform for Balkon Magazine, built with Next.js 15 and featuring interactive flipbook reading, responsive design, and admin content management."

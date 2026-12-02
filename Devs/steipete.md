@@ -8,11 +8,11 @@ provenance_repos:
   - "openclaw/openclaw"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "0b5c4741d1c147be"
-pushes_per_week: [240, 478, 1096, 1204, 917, 1018, 462, 655, 1, 9, 10, 10, 2]
+pushes_per_week: [247, 553, 1144, 1166, 825, 1210, 455, 470, 1, 9, 10, 10, 2]
 windows:
   "7d":
     pushes: 2
@@ -78,68 +78,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 60 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "CodexBar"
-    title: "CodexBar"
-    description: "Show usage stats for OpenAI Codex and Claude Code, without having to login."
-    language: "Swift"
-    topics:
-      - "ai"
-      - "claude-code"
-      - "codex"
-      - "swift"
-    stars_fact: 23369
-    first_seen: null
-    last_push: "2026-11-21"
-  - name: "summarize"
-    title: "summarize"
-    description: "Point at any URL/YouTube/Podcast or file. Get the gist. CLI and Chrome Extension."
-    language: "TypeScript"
-    topics:
-      - "ai"
-      - "cli"
-      - "summarize"
-      - "typescript"
-    stars_fact: 6883
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "agent-scripts"
-    title: "agent-scripts"
-    description: "Scripts for agents, shared between my repositories."
-    language: "Shell"
-    topics:
-      - "ai-agents"
-    stars_fact: 7569
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "birdclaw"
-    title: "birdclaw"
-    description: "Stores all your tweets nicely claw-able for agents."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1680
-    first_seen: null
-    last_push: "2026-11-21"
-  - name: "eightctl"
-    title: "eightctl"
-    description: "Eight Sleep cli to fetch data and control your pods."
-    language: "Go"
-    topics:
-      - "cli"
-      - "eightsleep"
-    stars_fact: 107
-    first_seen: null
-    last_push: "2026-11-21"
-  - name: "steipete.me"
-    title: "steipete.me"
-    description: "My personal website."
-    language: "JavaScript"
-    topics:
-      - "personal"
-      - "website"
-    stars_fact: 449
-    first_seen: null
-    last_push: "2026-11-21"
+repos: []
 ---
 
 # steipete

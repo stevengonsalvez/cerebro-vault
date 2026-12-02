@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [0, 0, 4, 1, 2, 1, 2, 24, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 5, 0, 2, 1, 20, 6, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,46 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "CPyMO-Ports"
-    title: "CPyMO-Ports"
-    description: "CPyMO 视觉小说引擎的开源移植项目，首发支持 Symbian S60v3 与初代 RG35XX（GarlicOS）。"
+  - name: "psp-blue-flame-fix"
+    title: "psp-blue-flame-fix"
+    description: "Blue Flame brightness and suspend-resume fixes for PSP Street E1000 on 6.61 ARK."
     language: "C"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "grh-paper-build"
+    title: "grh-paper-build"
+    description: "Digest-pinned XeLaTeX builds, PDF checksums and page-level verification for the 331-page Dirichlet GRH manuscript."
+    language: "Python"
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-28"
+  - name: "CPyMO-Ports"
+    title: "CPyMO-Ports"
+    description: "CPyMO for Symbian S60v3 & RG35XX（初代，GarlicOS）— 视频播放与菜单优化"
+    language: "C"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "arcaea-knowledge-skill"
+    title: "arcaea-knowledge-skill"
+    description: "Arcaea 知识库 — 查询游戏机制、剧情章节与角色关系"
+    language: "Python"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-10-03"
+  - name: "maimai-knowledge-skill"
+    title: "maimai-knowledge-skill"
+    description: "舞萌 DX 知识库 — 查歌、查分、拟合难度与歌曲推荐"
+    language: "Python"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-10-03"
   - name: "Flashpoint-Uninstaller"
     title: "Flashpoint-Uninstaller"
     description: "一键彻底卸载 Flashpoint 的单文件极简工具"
@@ -93,43 +125,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-10-28"
-  - name: "Blueteemo"
-    title: "Blueteemo"
-    description: "✨ Profile README"
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "maimai-knowledge-skill"
-    title: "maimai-knowledge-skill"
-    description: "🎵 舞萌DX歌曲知识库 - 支持查分/封面图/拟合难度/歌曲推荐"
-    language: "Python"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-10-03"
-  - name: "dsh-audio-rail-macos"
-    title: "dsh-audio-rail-macos"
-    description: "macOS only: the DSH conversation rail pulses with whatever the Mac is playing — a real 12-band spectrum that only changes bar length."
-    language: "JavaScript"
-    topics:
-      - "audio"
-      - "cordis"
-      - "dsh-plugin"
-      - "macos"
-      - "spectrum"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-04"
-  - name: "ngp-localization"
-    title: "ngp-localization"
-    description: "NGP／NGPC 研究与汉化技术实践：动态调试、文本与字库分析、验证及可复现工具，基于 Pure／Cure 实战案例。"
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-02"
 ---
 
 # Blueteemo

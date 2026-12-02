@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-11-24T15:04:00.605290+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "f8a707d9ac993687"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -98,9 +98,27 @@ repos:
       - "transcription"
       - "video-analysis"
       - "whisper"
-    stars_fact: 2340
+    stars_fact: 2363
     first_seen: "2026-07-03T06:00:07.569198+00:00"
     last_push: "2026-11-20"
+  - name: "claude-memory-framework"
+    title: "claude-memory-framework"
+    description: "Give Claude Code a structured business memory — 7 categories, why+how-to-apply pattern, session hooks. 讓 Claude Code 記住你的生意，不只是 code。"
+    language: "JavaScript"
+    topics:
+      - "ai-agents"
+      - "ai-memory"
+      - "anthropic"
+      - "business-ai"
+      - "claude"
+      - "claude-code"
+      - "claude-skills"
+      - "knowledge-management"
+      - "memory-system"
+      - "solo-founder"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-04-08"
   - name: "claude-playbook-loop"
     title: "claude-playbook-loop"
     description: "A 200-line Python loop that lets Claude rewrite its own rules every night. Companion to claude-memory-framework."
@@ -117,24 +135,6 @@ repos:
       - "self-improvement"
       - "solo-founder"
     stars_fact: 2
-    first_seen: null
-    last_push: "2026-04-08"
-  - name: "claude-memory-framework"
-    title: "claude-memory-framework"
-    description: "Give Claude Code a structured business memory — 7 categories, why+how-to-apply pattern, session hooks. 讓 Claude Code 記住你的生意，不只是 code。"
-    language: "JavaScript"
-    topics:
-      - "ai-agents"
-      - "ai-memory"
-      - "anthropic"
-      - "business-ai"
-      - "claude"
-      - "claude-code"
-      - "claude-skills"
-      - "knowledge-management"
-      - "memory-system"
-      - "solo-founder"
-    stars_fact: 3
     first_seen: null
     last_push: "2026-04-08"
   - name: "RehabMate"

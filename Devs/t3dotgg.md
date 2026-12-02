@@ -9,11 +9,11 @@ provenance_repos:
   - "t3dotgg/tstack"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "dd9400311fbaa816"
-pushes_per_week: [15, 11, 4, 37, 31, 99, 49, 58, 0, 0, 0, 0, 0]
+pushes_per_week: [15, 14, 1, 37, 31, 114, 50, 42, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,61 +77,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "stripe-recommendations"
-    title: "stripe-recommendations"
-    description: "How to implement Stripe without going mad"
-    language: null
-    topics:
-      - "fullstack"
-      - "nextjs"
-      - "node"
-      - "payments"
-      - "stripe"
-      - "typescript"
-    stars_fact: 6475
-    first_seen: null
-    last_push: "2025-02-07"
-  - name: "tstack"
-    title: "tstack"
-    description: "The agent skills I use every day. Works with Claude Code and Codex."
-    language: "Python"
-    topics: []
-    stars_fact: 4366
-    first_seen: "2026-10-24T06:00:35.391503+00:00"
-    last_push: "2026-11-11"
-  - name: "t3gg-next"
-    title: "t3gg-next"
-    description: "Personal site + blog"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 7
-    first_seen: null
-    last_push: "2021-12-08"
-  - name: "lust-lang"
-    title: "lust-lang"
-    description: "lust: a Rust-subset compiler with an incremental daemon (fast dev checks for ts-rust)"
-    language: "Rust"
-    topics: []
-    stars_fact: 112
-    first_seen: null
-    last_push: "2026-10-22"
-  - name: "cf-vs-vercel-bench"
-    title: "cf-vs-vercel-bench"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 108
-    first_seen: null
-    last_push: "2025-10-15"
-  - name: "quickpic"
-    title: "quickpic"
-    description: "Turn SVGs into high resolution PNGs in 2 clicks"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1308
-    first_seen: null
-    last_push: "2024-11-24"
+repos: []
 ---
 
 # t3dotgg

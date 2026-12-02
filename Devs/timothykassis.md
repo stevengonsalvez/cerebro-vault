@@ -8,8 +8,8 @@ provenance_repos:
   - "K-Dense-AI/scientific-agent-skills"
 admitted: true
 low_n: true
-repos_populated: true
-generated_at: "2026-11-28T07:04:07.003610+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "c8f3d928a400ca53"
 pushes_per_week: [0, 0, 0, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0]

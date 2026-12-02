@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "3eacb4655aba2497"
 pushes_per_week: [1, 2, 1, 0, 1, 7, 0, 1, 0, 0, 0, 0, 0]
@@ -98,7 +98,7 @@ repos:
       - "zero-copy"
     stars_fact: 7
     first_seen: null
-    last_push: "2026-10-18"
+    last_push: "2026-11-29"
   - name: "jev-logtriage"
     title: "jev-logtriage"
     description: "Jev decides whether a batch of logs is worth acting on. Typed questions, confidence gates, nothing executed."
@@ -141,7 +141,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-30"
   - name: "jyatesdotdev-frontend"
     title: "jyatesdotdev-frontend"
     description: "React SPA frontend for jyates.dev"
@@ -149,7 +149,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-13"
+    last_push: "2026-12-01"
 ---
 
 # jyatesdotdev

@@ -8,11 +8,11 @@ provenance_repos:
   - "agavra/tuicr"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+repos_populated: false
+generated_at: "2026-12-02T07:04:57.186876+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [5, 0, 1, 0, 0, 4, 4, 24, 0, 2, 4, 0, 1]
+pushes_per_week: [5, 0, 1, 0, 0, 7, 2, 23, 1, 1, 4, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -76,60 +76,7 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "opencode-tokenscope"
-    title: "opencode-tokenscope"
-    description: "Comprehensive token usage analysis and cost tracking for opencode sessions"
-    language: "TypeScript"
-    topics:
-      - "ai-tools"
-      - "cost-tracking"
-      - "developer-tools"
-      - "opencode"
-      - "opencode-plugins"
-    stars_fact: 286
-    first_seen: null
-    last_push: "2026-11-10"
-  - name: "survive-n-conquest"
-    title: "survive-n-conquest"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-27"
-  - name: "herdr-stuff"
-    title: "herdr-stuff"
-    description: "Mods for the Herdr app"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-27"
-  - name: "first-game"
-    title: "first-game"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "nexus"
-    title: "nexus"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-27"
-  - name: "dotfiles"
-    title: "dotfiles"
-    description: "Manually managed dotfiles"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-23"
+repos: []
 ---
 
 # ramtinJ95
