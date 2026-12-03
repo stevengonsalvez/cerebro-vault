@@ -8,11 +8,11 @@ provenance_repos:
   - "anomalyco/opencode"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [0, 18, 28, 28, 28, 19, 0, 9, 0, 0, 1, 0, 0]
+pushes_per_week: [0, 18, 33, 30, 27, 13, 1, 8, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 34 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "twitter-account-location-in-username"
+    title: "twitter-account-location-in-username"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 329
+    first_seen: null
+    last_push: "2025-11-23"
+  - name: "epstein-files-browser"
+    title: "epstein-files-browser"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 761
+    first_seen: null
+    last_push: "2025-12-20"
+  - name: "cobblemon-fabric-26.3"
+    title: "cobblemon-fabric-26.3"
+    description: "Unofficial port of Cobblemon to Minecraft 26.3 Fabric (not made or supported by the Cobblemon team)"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "aeronautics-fabric-26.3"
+    title: "aeronautics-fabric-26.3"
+    description: "Unofficial Fabric 26.3 port of Sable, Simulated, Create Aeronautics and Offroad (source, without the original art)"
+    language: "Java"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "typlit"
+    title: "typlit"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 26
+    first_seen: null
+    last_push: "2025-12-14"
+  - name: "shiptalkers"
+    title: "shiptalkers"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 794
+    first_seen: null
+    last_push: "2026-10-22"
 ---
 
 # RhysSullivan

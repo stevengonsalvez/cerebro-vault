@@ -8,11 +8,11 @@ provenance_repos:
   - "abhigyanpatwari/GitNexus"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [5, 3, 18, 56, 41, 9, 2, 1, 0, 0, 0, 0, 1]
+pushes_per_week: [5, 3, 19, 69, 33, 3, 2, 1, 0, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -76,7 +76,82 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "omarchy-barber"
+    title: "omarchy-barber"
+    description: "Edit the Omarchy bar right on the bar: take widgets off, add, move and set them up in place with undo, and layouts that switch by themselves."
+    language: "QML"
+    topics:
+      - "hyprland"
+      - "omarchy"
+      - "omarchy-plugin"
+      - "quickshell"
+      - "status-bar"
+      - "wayland"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-10-16"
+  - name: "herdr-git-panel"
+    title: "herdr-git-panel"
+    description: "Git panel for the Herdr app: staged/unstaged lists, hunk staging, branches, fetch/pull/push, stashes, commits. Replaces Changes."
+    language: "JavaScript"
+    topics:
+      - "git"
+      - "herdr"
+      - "herdr-mod"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-19"
+  - name: "bearing"
+    title: "bearing"
+    description: "Your tests catch code that breaks; nothing catches an agent that has drifted about what the code means. A toolbelt for developers who already work with coding agents: north-stars that outrank stale docs, memory kept true, a task-core that survives compaction, ast-grep with its traps, review when you ask. No gates. Claude Code, Zed, Codex."
+    language: "JavaScript"
+    topics:
+      - "agentic-ai"
+      - "ai"
+      - "ai-agents"
+      - "claude"
+      - "claude-code"
+      - "code-review"
+      - "codex"
+      - "context-engineering"
+      - "developer-tools"
+      - "gitnexus"
+      - "llm"
+      - "mcp"
+      - "prompt-engineering"
+      - "zed"
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-11-20"
+  - name: "herdr-editor"
+    title: "herdr-editor"
+    description: "Herdr mod: an editor pane with file tabs beside your agents. ⌘S never overwrites an agent's changes; word wrap, format, go to line, Markdown preview."
+    language: "JavaScript"
+    topics:
+      - "herdr"
+      - "herdr-mod"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-16"
+  - name: "herdr-quick-open"
+    title: "herdr-quick-open"
+    description: "Herdr mod: fuzzy-find a file in your repo with ⌘O, then insert it as @path into your agent, view it in a pane, or open it in your editor."
+    language: "JavaScript"
+    topics:
+      - "herdr"
+      - "herdr-mod"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-16"
+  - name: "omarchy-varta"
+    title: "omarchy-varta"
+    description: "An air raid alert watch for Omarchy: your oblast in the bar, a band across the screen when it goes under alert, and an honest 'not watching' when it cannot see the feed."
+    language: "Swift"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-14"
 ---
 
 # ReidenXerx

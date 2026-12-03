@@ -8,11 +8,11 @@ provenance_repos:
   - "anthropics/anthropic-sdk-python"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [3, 2, 2, 5, 19, 8, 5, 4, 0, 2, 0, 2, 0]
+pushes_per_week: [3, 2, 2, 8, 16, 8, 7, 2, 0, 2, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,97 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "coq_nvim"
+    title: "coq_nvim"
+    description: "Fast as FUCK nvim completion. SQLite, concurrent scheduler, hundreds of hours of optimization."
+    language: "Lua"
+    topics:
+      - "completion"
+      - "neovim"
+      - "neovim-plugin"
+    stars_fact: 3813
+    first_seen: null
+    last_push: "2026-11-19"
+  - name: "gay"
+    title: "gay"
+    description: "Colour your text / terminal to be more gay. 🏳️‍🌈"
+    language: "Python"
+    topics:
+      - "asexual"
+      - "bisexual"
+      - "cli"
+      - "gay"
+      - "gay-pride"
+      - "lgbt"
+      - "lgbtq"
+      - "non-binary"
+      - "python"
+      - "queer"
+      - "terminal"
+      - "trans"
+      - "transgender"
+    stars_fact: 352
+    first_seen: null
+    last_push: "2026-11-22"
+  - name: "sad"
+    title: "sad"
+    description: "CLI search and replace | Space Age seD"
+    language: "Rust"
+    topics:
+      - "cli"
+      - "command-line"
+      - "diff"
+      - "editing"
+      - "fzf"
+      - "rust"
+      - "sed"
+      - "terminal"
+      - "tui"
+    stars_fact: 2056
+    first_seen: null
+    last_push: "2026-11-15"
+  - name: "chadtree"
+    title: "chadtree"
+    description: "File manager for Neovim. Better than NERDTree."
+    language: "Python"
+    topics:
+      - "chad"
+      - "colours"
+      - "devicons"
+      - "file-explorer"
+      - "file-manager"
+      - "github-colours"
+      - "neovim"
+      - "neovim-plugin"
+      - "nerdtree"
+      - "nvim"
+      - "python"
+      - "tree"
+    stars_fact: 1687
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "lua-async-await"
+    title: "lua-async-await"
+    description: "Async Await in 90 lines of code."
+    language: "Lua"
+    topics:
+      - "lua"
+      - "neovim"
+    stars_fact: 379
+    first_seen: null
+    last_push: "2024-11-19"
+  - name: "noact"
+    title: "noact"
+    description: "Minimalist React (< 70 lines)"
+    language: "TypeScript"
+    topics:
+      - "react"
+      - "typescript"
+      - "virtual-dom"
+    stars_fact: 320
+    first_seen: null
+    last_push: "2025-03-11"
 ---
 
 # ms-jpq

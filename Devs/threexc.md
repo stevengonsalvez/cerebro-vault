@@ -8,8 +8,8 @@ provenance_repos:
   - "AlexsJones/llmfit"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "234088bc43763aa2"
 pushes_per_week: [4, 1, 1, 5, 0, 1, 4, 2, 0, 0, 0, 0, 0]
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "boardgarden"
+    title: "boardgarden"
+    description: "tgamblin's boardfarm repo, built for testing RISC-V development boards with Labgrid and Forgejo Actions"
+    language: "Python"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "meta-testv"
+    title: "meta-testv"
+    description: "Yocto-based testing distro for (meta-)riscv, because Poky is a reference"
+    language: "C"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "webboard"
+    title: "webboard"
+    description: "A custom homepage for my browser"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-20"
+  - name: "threexc"
+    title: "threexc"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "yocto-test-durations"
+    title: "yocto-test-durations"
+    description: "Test result and duration tracker for https://git.yoctoproject.org/yocto-testresults/"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "labgrid-boardkit"
+    title: "labgrid-boardkit"
+    description: "A collection of board fixtures, strategies, and test suites for use with Labgrid"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-10"
 ---
 
 # threexc

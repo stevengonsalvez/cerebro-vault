@@ -8,8 +8,8 @@ provenance_repos:
   - "alibaba/open-code-review"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "c489e6fb5febf2ab"
 pushes_per_week: [0, 6, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "Web3Notes"
+    title: "Web3Notes"
+    description: "https://shauryasrivastava.tech/web3notes"
+    language: null
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-05-08"
+  - name: "verbatim"
+    title: "verbatim"
+    description: null
+    language: "Solidity"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-07"
+  - name: "mern-miniproject"
+    title: "mern-miniproject"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-12"
+  - name: "AIRLOCK"
+    title: "AIRLOCK"
+    description: "AIRLOCK is a release-authority layer for autonomous agents. It binds authority to one exact release, proves the release evidence cross-chain, issues bounded capabilities, and enforces every action through a typed router and vault."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-13"
+  - name: "strait-outta-hormuz"
+    title: "strait-outta-hormuz"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-18"
+  - name: "DeploySeal"
+    title: "DeploySeal"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-16"
 ---
 
 # Shaurya2k06

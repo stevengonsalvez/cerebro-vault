@@ -8,11 +8,11 @@ provenance_repos:
   - "Leonxlnx/taste-skill"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "291d5eb46511b79f"
-pushes_per_week: [1, 10, 22, 1, 11, 27, 8, 8, 0, 0, 0, 2, 0]
+pushes_per_week: [1, 15, 17, 3, 9, 27, 8, 8, 0, 0, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,83 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "taste-skill"
+    title: "taste-skill"
+    description: "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages"
+    language: "JavaScript"
+    topics:
+      - "agent-skills"
+      - "ai-agents"
+      - "anti-slop"
+      - "claude-code"
+      - "codex"
+      - "cursor"
+      - "design-system"
+      - "frontend"
+      - "landing-page"
+      - "ui-design"
+      - "web-design"
+    stars_fact: 122077
+    first_seen: "2026-07-07T06:00:04.098731+00:00"
+    last_push: "2026-11-26"
+  - name: "imagegen-skills"
+    title: "imagegen-skills"
+    description: "Design image-generation skills for coding agents: website comps, mobile app screens, brand kits, and image-to-code."
+    language: "JavaScript"
+    topics:
+      - "agent-skills"
+      - "claude-code"
+      - "codex"
+      - "design"
+      - "image-generation"
+    stars_fact: 109
+    first_seen: null
+    last_push: "2026-10-19"
+  - name: "earshot"
+    title: "earshot"
+    description: "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source."
+    language: "Python"
+    topics:
+      - "ai-agents"
+      - "audio"
+      - "claude-code"
+      - "mcp"
+      - "sfx"
+      - "sound-design"
+      - "sound-effects"
+    stars_fact: 5919
+    first_seen: null
+    last_push: "2026-11-22"
+  - name: "cook"
+    title: "cook"
+    description: "Give your agent a target, a bar and time, then let it cook. An agent skill for visual builds that have to match reference images or videos."
+    language: "JavaScript"
+    topics:
+      - "agent-skills"
+      - "claude-code"
+      - "codex"
+      - "prompting"
+      - "threejs"
+    stars_fact: 855
+    first_seen: null
+    last_push: "2026-10-31"
+  - name: "room-at-dawn"
+    title: "room-at-dawn"
+    description: "A photoreal bedroom at dawn, built entirely from code in three.js — procedural geometry and textures, path-traced baked light, 4K HDR film renderer."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 111
+    first_seen: null
+    last_push: "2026-11-12"
+  - name: "escapement"
+    title: "escapement"
+    description: "A 36s cinematic short film made by Claude Code (Opus 5.5) driving Blender 5.2 headless from Python"
+    language: "Python"
+    topics: []
+    stars_fact: 186
+    first_seen: null
+    last_push: "2026-11-08"
 ---
 
 # Leonxlnx

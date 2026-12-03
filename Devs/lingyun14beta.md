@@ -8,8 +8,8 @@ provenance_repos:
   - "AstrBotDevs/AstrBot"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "78a5846a75cc0fbb"
 pushes_per_week: [0, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0]
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "astrbot_plugin_sensitivefilter"
+    title: "astrbot_plugin_sensitivefilter"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-08-14"
+  - name: "astrbot-endfield-kb-index"
+    title: "astrbot-endfield-kb-index"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "astrbot_plugin_endfield_kb"
+    title: "astrbot_plugin_endfield_kb"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "daily-analysis-report-theme"
+    title: "daily-analysis-report-theme"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-04"
+  - name: "astrbot_plugin_video_sense"
+    title: "astrbot_plugin_video_sense"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-18"
+  - name: "astrbot_plugin_uapipro_toolbox"
+    title: "astrbot_plugin_uapipro_toolbox"
+    description: "集成 UApiPro 提供的开放接口，为bot提供可使用的工具。"
+    language: "Python"
+    topics: []
+    stars_fact: 11
+    first_seen: null
+    last_push: "2026-08-30"
 ---
 
 # lingyun14beta

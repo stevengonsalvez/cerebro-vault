@@ -8,11 +8,11 @@ provenance_repos:
   - "abi/screenshot-to-code"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "ef17663e884139a8"
-pushes_per_week: [0, 4, 7, 9, 7, 4, 5, 1, 0, 0, 0, 1, 0]
+pushes_per_week: [0, 5, 6, 11, 5, 4, 5, 1, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,82 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "Surge"
+    title: "Surge"
+    description: "Rule Snippet & Rule Set for Surge / Mihomo (Clash.Meta) / Clash Premium (Dreamacro) / sing-box / Surfboard for Android / Stash"
+    language: "TypeScript"
+    topics:
+      - "clash"
+      - "clash-meta"
+      - "clash-premium"
+      - "clash-rules"
+      - "hacktoberfest"
+      - "mihomo"
+      - "mihomo-rules"
+      - "ruleset"
+      - "sing-box"
+      - "sing-box-ruleset"
+      - "stash"
+      - "surfboard"
+      - "surge"
+      - "surge-rules"
+    stars_fact: 4767
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "zsh-proxy"
+    title: "zsh-proxy"
+    description: ":nut_and_bolt: An oh-my-zsh plugin to configure proxy"
+    language: "Shell"
+    topics:
+      - "oh-my-zsh"
+      - "oh-my-zsh-plugin"
+      - "proxy"
+      - "zsh"
+    stars_fact: 402
+    first_seen: null
+    last_push: "2025-11-19"
+  - name: "hikyaku"
+    title: "hikyaku"
+    description: "A high-performance multiplexing proxy that stays lightning fast and highly reliable everywhere, from fiber broadband to lossy in-flight Wi-Fi."
+    language: "Go"
+    topics: []
+    stars_fact: 171
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "location-guard-ng"
+    title: "location-guard-ng"
+    description: "A UserScript that hide/spoof your geographic location from websites."
+    language: "TypeScript"
+    topics:
+      - "adguard"
+      - "location-guard"
+      - "location-guard-ng"
+      - "privacy"
+      - "privacy-protection"
+      - "tampermonkey"
+      - "userscript"
+      - "violentmonkey"
+      - "violentmonkey-script"
+    stars_fact: 355
+    first_seen: null
+    last_push: "2026-08-26"
+  - name: "eslint-plugin-vibe-proof"
+    title: "eslint-plugin-vibe-proof"
+    description: "An ESLint plugin that tries its best to prevent your coding agents from pooping your bed."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 15
+    first_seen: null
+    last_push: "2026-11-18"
+  - name: "mcp-manus"
+    title: "mcp-manus"
+    description: "Integrate Manus into your favorite agent harness via a local stdio MCP server"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-05"
 ---
 
 # SukkaW

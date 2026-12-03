@@ -8,11 +8,11 @@ provenance_repos:
   - "astral-sh/uv"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [4, 6, 10, 25, 5, 17, 2, 6, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 6, 12, 23, 5, 17, 2, 6, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,93 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "awesome-cryptography"
+    title: "awesome-cryptography"
+    description: "A curated list of cryptography resources and links."
+    language: null
+    topics:
+      - "awesome"
+      - "awesome-list"
+      - "crypto"
+      - "cryptography"
+      - "encryption"
+      - "list"
+    stars_fact: 7223
+    first_seen: null
+    last_push: "2026-07-15"
+  - name: "git-secret"
+    title: "git-secret"
+    description: ":busts_in_silhouette: A bash-tool to store your private data inside a git repository."
+    language: "Shell"
+    topics:
+      - "encryption"
+      - "git"
+      - "git-addons"
+      - "git-secret"
+      - "gpg"
+      - "secret-management"
+    stars_fact: 4059
+    first_seen: null
+    last_push: "2026-09-28"
+  - name: "the-best-python-course"
+    title: "the-best-python-course"
+    description: "Все необходимые материалы для \"Лучшего курса по Питону\""
+    language: "Cooklang"
+    topics:
+      - "course"
+      - "free"
+      - "homework"
+      - "python"
+      - "python-course"
+      - "python-course-materials"
+    stars_fact: 323
+    first_seen: null
+    last_push: "2026-07-21"
+  - name: "dotfiles"
+    title: "dotfiles"
+    description: "dotfiles for the developer happiness: macos, zsh, brew, vscode, python, minimalism"
+    language: "Shell"
+    topics:
+      - "codespaces"
+      - "dotbot"
+      - "dotfiles"
+      - "elixir"
+      - "fzf"
+      - "macos"
+      - "nodejs"
+      - "python"
+      - "vscode"
+      - "zsh"
+    stars_fact: 992
+    first_seen: null
+    last_push: "2026-10-31"
+  - name: "sobole-zsh-theme"
+    title: "sobole-zsh-theme"
+    description: "Minimalistic zsh theme inspired by the old-fashioned hobbies."
+    language: "Shell"
+    topics:
+      - "terminal"
+      - "terminal-theme"
+      - "theme"
+      - "zsh"
+      - "zsh-theme"
+    stars_fact: 171
+    first_seen: null
+    last_push: "2026-06-19"
+  - name: "ship-it-boardgame"
+    title: "ship-it-boardgame"
+    description: "Social and fun boardgame about IT. Best with 🍻"
+    language: "Python"
+    topics:
+      - "boardgame"
+      - "it-boardgame"
+      - "print-and-play"
+      - "tabletop"
+      - "tabletop-simulator"
+    stars_fact: 232
+    first_seen: null
+    last_push: "2026-11-25"
 ---
 
 # sobolevn

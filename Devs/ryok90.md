@@ -8,11 +8,11 @@ provenance_repos:
   - "anthropics/claude-code-action"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [0, 4, 6, 1, 0, 0, 0, 3, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 4, 6, 1, 0, 0, 3, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,70 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "mf-metro-container-isolation-repro"
+    title: "mf-metro-container-isolation-repro"
+    description: "Reproduction: with @module-federation/metro, a remote fails to initialize on a package it doesn't share, and the host loads its own bundles from the remote"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "omp-pr-tracker"
+    title: "omp-pr-tracker"
+    description: "omp extension: track GitHub PRs opened or pushed to during a session"
+    language: "TypeScript"
+    topics:
+      - "github"
+      - "oh-my-pi"
+      - "omp"
+      - "pull-requests"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "omp-plugins"
+    title: "omp-plugins"
+    description: "oh-my-pi (omp) plugin marketplace: ryok90-omp"
+    language: null
+    topics:
+      - "oh-my-pi"
+      - "omp"
+      - "omp-marketplace"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "mf-metro-expo-repro"
+    title: "mf-metro-expo-repro"
+    description: "Reproduction for module-federation/core#5301: @module-federation/metro in an Expo SDK 58 app"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "expo-hmr-register-bundle-repro"
+    title: "expo-hmr-register-bundle-repro"
+    description: "Minimal reproduction: Expo's HMR client registers a bundle from another server, and the dev server exits"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-23"
+  - name: "guaranate"
+    title: "guaranate"
+    description: "A developer-friendly, native macOS keep-awake CLI"
+    language: "Swift"
+    topics:
+      - "caffeinate"
+      - "cli"
+      - "iokit"
+      - "keep-awake"
+      - "macos"
+      - "power-management"
+      - "swift"
+      - "swift-package-manager"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-04"
 ---
 
 # ryok90

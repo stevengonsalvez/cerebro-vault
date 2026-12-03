@@ -8,11 +8,11 @@ provenance_repos:
   - "alchaincyf/huashu-design"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "1a4e40e8e8763b4b"
-pushes_per_week: [0, 0, 5, 0, 3, 3, 3, 4, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 5, 0, 4, 2, 3, 4, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,85 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "Mirage"
+    title: "Mirage"
+    description: "Open-source tripwires and decoys against AI attack agents: see who scouts your site, waste their time, never break your traffic. Fail-open by design."
+    language: "Go"
+    topics:
+      - "ai-agents"
+      - "cloudflare-workers"
+      - "crowdsec"
+      - "deception"
+      - "go"
+      - "honeypot"
+      - "nginx"
+      - "security"
+      - "typescript"
+      - "waf"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-26"
+  - name: "whisperflow"
+    title: "whisperflow"
+    description: "WhisperFlow — open-source, local-first AI voice dictation. Your voice, your models, your machine. (whisper.cpp + llama.cpp + HuggingFace)"
+    language: "TypeScript"
+    topics:
+      - "asr"
+      - "dictation"
+      - "huggin"
+      - "huggingface-models"
+      - "llama-cpp"
+      - "local-first"
+      - "speech-to-text"
+      - "transcription"
+      - "voice-to-text"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "Shrink-toybox"
+    title: "Shrink-toybox"
+    description: "Games into a single line of data url"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-03"
+  - name: "Kirby-Desktop-pet"
+    title: "Kirby-Desktop-pet"
+    description: "(incomplete) assets only"
+    language: "GDScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-03"
+  - name: "Coding-Harness-Portfolio"
+    title: "Coding-Harness-Portfolio"
+    description: "Coding TUI Harness styles portfolio"
+    language: "JavaScript"
+    topics:
+      - "ascii-art"
+      - "coding-harness"
+      - "html-css-javascript"
+      - "minimal"
+      - "portfolio-website"
+      - "terminal-ui"
+      - "tui"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-09"
+  - name: "flexi-world-map"
+    title: "flexi-world-map"
+    description: "Half-Life , hackclub project (CAD Model)"
+    language: null
+    topics:
+      - "cad"
+      - "flexible"
+      - "hackclub"
+      - "world-map"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-19"
 ---
 
 # namandhakad712

@@ -8,11 +8,11 @@ provenance_repos:
   - "antirez/ds4"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [0, 0, 3, 9, 42, 7, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 3, 15, 38, 5, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,61 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "salon"
+    title: "salon"
+    description: "A self-hosted alternative to Claude Artifacts: pages your agent publishes, used live by several people, with comments that reach the agent"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "pi-compaction-brief"
+    title: "pi-compaction-brief"
+    description: "A pi extension that preserves user requests and writes a handoff brief during compaction."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-22"
+  - name: "issue-to-pr-demo"
+    title: "issue-to-pr-demo"
+    description: "A Flue workflow for GitHub Issues: low-risk changes go to a reviewable PR; risky requests go back to the issue for a decision."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-20"
+  - name: "pi-hydra"
+    title: "pi-hydra"
+    description: "Extra heads for your pi coding agent: live oversight through prompt-cache replay"
+    language: "TypeScript"
+    topics:
+      - "code-review"
+      - "pi"
+      - "pi-coding-agent"
+      - "pi-extension"
+      - "pi-package"
+      - "prompt-caching"
+    stars_fact: 13
+    first_seen: null
+    last_push: "2026-11-19"
+  - name: "openclaw-staging-workspace"
+    title: "openclaw-staging-workspace"
+    description: "Staging workspace for openclaw-infra phoenix test pipeline (main agent)"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-03"
+  - name: "openclaw-infra"
+    title: "openclaw-infra"
+    description: "Secure self-hosted OpenClaw deployment on Hetzner Cloud with Tailscale"
+    language: "Python"
+    topics: []
+    stars_fact: 22
+    first_seen: null
+    last_push: "2026-11-24"
 ---
 
 # pandysp

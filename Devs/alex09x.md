@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [0, 0, 31, 41, 39, 17, 4, 9, 1, 1, 0, 5, 0]
+pushes_per_week: [0, 0, 34, 42, 37, 15, 5, 8, 2, 0, 0, 5, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,24 +77,98 @@ reasons:
   - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "rust-intelligence"
-    title: "rust-intelligence"
-    description: "A Rust language server at a tenth of rust-analyzer's memory: answers from what rustc already worked out, read from an on-disk index."
+  - name: "tako"
+    title: "tako"
+    description: "Fast, lightweight GPU-accelerated terminal for macOS & iOS (Rust + Metal) 🐙"
+    language: "Swift"
+    topics:
+      - "gpu-acceleration"
+      - "ios"
+      - "macos"
+      - "metal"
+      - "rust"
+      - "swift"
+      - "terminal"
+      - "terminal-emulator"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "rapidfire"
+    title: "rapidfire"
+    description: "Async MPMC and MPSC channels for Rust: lock-free queue, receive batching, zero-dependency default build, built for latency-critical pipelines"
     language: "Rust"
     topics:
-      - "code-intelligence"
-      - "developer-tools"
-      - "language-server"
-      - "lsp"
+      - "async"
+      - "channel"
+      - "concurrency"
+      - "lock-free"
+      - "lock-free-queue"
+      - "low-latency"
+      - "message-passing"
+      - "mpmc"
+      - "mpsc"
       - "rust"
-      - "rust-analyzer"
-      - "zed"
-    stars_fact: 1
+      - "rust-library"
+      - "tokio"
+    stars_fact: 4
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-11-30"
+  - name: "ringfire"
+    title: "ringfire"
+    description: "Lock-free shared-memory IPC ring buffer for Linux in Rust, with TCP and UDP multicast/unicast mirroring"
+    language: "Rust"
+    topics:
+      - "inter-process-communication"
+      - "ipc"
+      - "linux"
+      - "lock-free"
+      - "low-latency"
+      - "multicast"
+      - "replication"
+      - "ring-buffer"
+      - "rust"
+      - "shared-memory"
+      - "zero-copy"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "hitmeup"
+    title: "hitmeup"
+    description: "Messenger and delivery system for agents: people and coding agents plan, build, review and land work together."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "mitts"
+    title: "mitts"
+    description: "Rust-first build system with a shared, content-addressed build cache across projects and worktrees, plus explicit input tracking."
+    language: "Rust"
+    topics:
+      - "action-cache"
+      - "artifact-cache"
+      - "build-cache"
+      - "build-system"
+      - "build-tool"
+      - "cargo"
+      - "ci"
+      - "compiler-cache"
+      - "content-addressable-storage"
+      - "cpp"
+      - "deduplication"
+      - "developer-tools"
+      - "git-worktree"
+      - "incremental-build"
+      - "jobserver"
+      - "monorepo"
+      - "rust"
+      - "rustc"
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "xref"
     title: "xref"
-    description: "XRef (xref): Ultra Blazing Fast x86-64 ELF/thin Mach-O analysis: constants, call paths, enum arms, error-origin candidates, build metadata and pseudo-C. Evidence-tagged JSON/MCP for agents; live CPU and mapped-memory profiling on Linux x86-64."
+    description: "XRef (xref): Ultra Blazing Fast x86-64 ELF/thin Mach-O analysis, pseudo-C and JSON/MCP. Linux x86-64: CPU, off-CPU and allocation profiling. Apple Silicon macOS: CPU profiles via sample; no ARM64 code analysis."
     language: "Rust"
     topics:
       - "ai-agents"
@@ -119,89 +193,7 @@ repos:
       - "x86-64"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-26"
-  - name: "kyb"
-    title: "kyb"
-    description: "Git-backed shared memory for AI agent fleets: searchable knowledge base, incident and task tracking, every write versioned and attributed. CLI, HTTP API and MCP server."
-    language: "Rust"
-    topics:
-      - "agent-memory"
-      - "ai-agents"
-      - "claude-code"
-      - "git-backed"
-      - "incident-management"
-      - "knowledge-base"
-      - "mcp"
-      - "mcp-server"
-      - "model-context-protocol"
-      - "persistent-memory"
-      - "rust"
-      - "search-engine"
-    stars_fact: 57
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "prod-code"
-    title: "prod-code"
-    description: "Remote code intelligence and build server for AI coding agents via MCP: semantic navigation, safe refactoring, builds and tests on remote nodes."
-    language: "Rust"
-    topics:
-      - "ai-agents"
-      - "clangd"
-      - "claude-code"
-      - "code-intelligence"
-      - "coding-agents"
-      - "developer-tools"
-      - "go"
-      - "gopls"
-      - "language-server"
-      - "lsp"
-      - "mcp"
-      - "mcp-server"
-      - "model-context-protocol"
-      - "pyright"
-      - "refactoring"
-      - "remote-development"
-      - "rust"
-      - "rust-analyzer"
-      - "semantic-search"
-      - "typescript"
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "mitts"
-    title: "mitts"
-    description: "Rust-first build system with a shared, content-addressed build cache across projects and worktrees, plus explicit input tracking."
-    language: "Rust"
-    topics:
-      - "action-cache"
-      - "artifact-cache"
-      - "build-cache"
-      - "build-system"
-      - "build-tool"
-      - "cargo"
-      - "ci"
-      - "compiler-cache"
-      - "content-addressable-storage"
-      - "cpp"
-      - "deduplication"
-      - "developer-tools"
-      - "git-worktree"
-      - "incremental-build"
-      - "jobserver"
-      - "monorepo"
-      - "rust"
-      - "rustc"
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "homebrew-apps"
-    title: "homebrew-apps"
-    description: null
-    language: "Ruby"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-11-29"
 ---
 
 # alex09x

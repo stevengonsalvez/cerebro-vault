@@ -8,11 +8,11 @@ provenance_repos:
   - "AlexsJones/llmfit"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [1, 4, 7, 9, 7, 3, 3, 1, 0, 0, 1, 1, 0]
+pushes_per_week: [1, 5, 6, 10, 6, 3, 3, 1, 0, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "zeldrisho.github.io"
+    title: "zeldrisho.github.io"
+    description: null
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "homebrew-tap"
+    title: "homebrew-tap"
+    description: "Yet another Homebrew tap"
+    language: "Ruby"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "UnityFontSync"
+    title: "UnityFontSync"
+    description: "Configurable glyph fallback and TextMeshPro font synchronization for Unity Mono games."
+    language: "C#"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-28"
+  - name: "morphe-patches"
+    title: "morphe-patches"
+    description: "Yet another Morphe Patches"
+    language: "Kotlin"
+    topics: []
+    stars_fact: 26
+    first_seen: null
+    last_push: "2026-11-21"
+  - name: "scoop-bucket"
+    title: "scoop-bucket"
+    description: "Yet another Scoop bucket"
+    language: "PowerShell"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "pi-packages"
+    title: "pi-packages"
+    description: "Yet another Pi packages"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-12-03"
 ---
 
 # zeldrisho

@@ -8,11 +8,11 @@ provenance_repos:
   - "anomalyco/opencode"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [4, 9, 26, 13, 20, 12, 3, 2, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 18, 18, 15, 17, 12, 3, 2, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,64 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "opendum"
+    title: "opendum"
+    description: "Your dummy, one proxy."
+    language: "TypeScript"
+    topics:
+      - "anthropic"
+      - "openai"
+      - "proxy"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "nimeplay"
+    title: "nimeplay"
+    description: "Minimal anime streaming."
+    language: "TypeScript"
+    topics:
+      - "cloudflare"
+      - "nuxt"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-22"
+  - name: "unroxy"
+    title: "unroxy"
+    description: "Universal rotating proxy."
+    language: "Rust"
+    topics:
+      - "ip"
+      - "proxy"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-07"
+  - name: "gphoto"
+    title: "gphoto"
+    description: "Google Photo CLI."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-06"
+  - name: "rctiplus"
+    title: "rctiplus"
+    description: "RCTI+ streaming."
+    language: "TypeScript"
+    topics:
+      - "iptv"
+      - "m3u8"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-25"
+  - name: "pi-opendum"
+    title: "pi-opendum"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-21"
 ---
 
 # sachnun

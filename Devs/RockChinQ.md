@@ -8,19 +8,19 @@ provenance_repos:
   - "AstrBotDevs/AstrBot"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [0, 1, 5, 28, 4, 6, 4, 3, 0, 0, 0, 9, 0]
+pushes_per_week: [0, 2, 7, 28, 3, 4, 6, 1, 0, 0, 0, 9, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 9
     distinct_repos: 1
@@ -49,13 +49,13 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 9
     distinct_repos: 1
@@ -76,7 +76,81 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "RockChinQ"
+    title: "RockChinQ"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 17
+    first_seen: null
+    last_push: "2026-10-22"
+  - name: "free-one-api"
+    title: "free-one-api"
+    description: "LLM 逆向工程接口管理 | 通过标准 OpenAI API 访问 ChatGPT / gpt4free / Bard / Claude / HuggingChat / 通义千问 等 AI 的破解版 || ChatGPT reverse engineering API management | Access all reverse engineered LLM libs by standard OpenAI API format || 免费 ChatGPT Free GPT LLM API | 逆向工程 转 OpenAI API | converts all llm libs to OpenAI API"
+    language: "Rust"
+    topics:
+      - "bard"
+      - "chatbot"
+      - "chatgpt"
+      - "claude"
+      - "free"
+      - "free-gpt"
+      - "freechatgpt"
+      - "gpt"
+      - "gpt4free"
+      - "huggingchat"
+      - "one-api"
+      - "openai"
+      - "proxy"
+      - "revchatgpt"
+      - "reverse-engineering"
+      - "tongyiqianwen"
+    stars_fact: 961
+    first_seen: null
+    last_push: "2026-11-21"
+  - name: "kenshi-map"
+    title: "kenshi-map"
+    description: "Kenshi 中文互动地图 · Kenshi interactive map (Chinese) — kenshi.rcpd.cc"
+    language: "TypeScript"
+    topics:
+      - "game-map"
+      - "interactive-map"
+      - "kenshi"
+      - "openlayers"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-13"
+  - name: "blog"
+    title: "blog"
+    description: "Personal blog powered by Hugo"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-11"
+  - name: "TheMostHandsome"
+    title: "TheMostHandsome"
+    description: "LangBot 插件，世界上最帅的人是谁？"
+    language: "Python"
+    topics: []
+    stars_fact: 11
+    first_seen: null
+    last_push: "2023-05-16"
+  - name: "revLibs"
+    title: "revLibs"
+    description: "【已弃用】ChatGPT、Claude QQ 机器人，以插件形式为 QChatGPT 项目接入ChatGPT、Claude、Bard、gpt4free等接口的逆向工程库"
+    language: "Python"
+    topics:
+      - "chatgpt"
+      - "claude"
+      - "gpt4free"
+      - "plugin"
+      - "qchatgpt"
+      - "qq"
+    stars_fact: 199
+    first_seen: null
+    last_push: "2024-01-23"
 ---
 
 # RockChinQ

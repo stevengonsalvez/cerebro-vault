@@ -8,11 +8,11 @@ provenance_repos:
   - "Panniantong/Agent-Reach"
 admitted: true
 low_n: true
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "b6bb9341088f0954"
-pushes_per_week: [0, 0, 3, 1, 0, 0, 0, 2, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 3, 1, 0, 0, 2, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,72 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 4 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "Agent-Reach"
+    title: "Agent-Reach"
+    description: "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
+    language: "Python"
+    topics:
+      - "agent-infrastructure"
+      - "ai-agent"
+      - "ai-search"
+      - "automation"
+      - "bilibili"
+      - "claude-code"
+      - "cli"
+      - "cursor"
+      - "free-api"
+      - "llm-tools"
+      - "mcp"
+      - "python"
+      - "reddit-scraper"
+      - "twitter-scraper"
+      - "web-scraper"
+      - "xiaohongshu"
+      - "youtube-transcript"
+    stars_fact: 115152
+    first_seen: "2026-08-03T06:00:03.956190+00:00"
+    last_push: "2026-11-24"
+  - name: "Panniantong"
+    title: "Panniantong"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 24
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "agent-vault-backup"
+    title: "agent-vault-backup"
+    description: "🔐 Automated backup for OpenClaw agents. One sentence to set up, runs forever."
+    language: "Shell"
+    topics: []
+    stars_fact: 27
+    first_seen: null
+    last_push: "2026-03-10"
+  - name: "WechatBot"
+    title: "WechatBot"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2023-01-02"
+  - name: "neoob-images"
+    title: "neoob-images"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-07-27"
+  - name: "RD_everything"
+    title: "RD_everything"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-02-21"
 ---
 
 # Panniantong

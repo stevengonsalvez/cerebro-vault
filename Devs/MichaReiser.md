@@ -8,11 +8,11 @@ provenance_repos:
   - "astral-sh/uv"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [3, 3, 12, 12, 1, 0, 2, 4, 0, 0, 0, 1, 0]
+pushes_per_week: [3, 8, 8, 12, 0, 0, 2, 4, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,65 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "llvm-node"
+    title: "llvm-node"
+    description: "LLVM 9.0+ Node Bindings"
+    language: "C++"
+    topics:
+      - "llvm"
+      - "llvm-node"
+      - "node"
+      - "v8"
+    stars_fact: 192
+    first_seen: null
+    last_push: "2023-01-07"
+  - name: "webpack-angular-translate"
+    title: "webpack-angular-translate"
+    description: "Webpack plugin for angular-translate"
+    language: "JavaScript"
+    topics:
+      - "angular"
+      - "angular-translate"
+      - "webpack"
+    stars_fact: 15
+    first_seen: null
+    last_push: "2023-01-07"
+  - name: "ESChecker"
+    title: "ESChecker"
+    description: "Type Checker for ECMAScript"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2016-11-07"
+  - name: "parallel.es"
+    title: "parallel.es"
+    description: "Parallelize your JavaScript Applications with Ease"
+    language: "TypeScript"
+    topics:
+      - "background-thread"
+      - "ease"
+      - "parallelize"
+    stars_fact: 42
+    first_seen: null
+    last_push: "2022-10-19"
+  - name: "SilverFish"
+    title: "SilverFish"
+    description: "GlamHack21"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2021-04-19"
+  - name: "simple-lambda-calculus-with-refinement-types"
+    title: "simple-lambda-calculus-with-refinement-types"
+    description: "A simple lambda calculus extension for refinement types"
+    language: "Java"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2016-10-20"
 ---
 
 # MichaReiser

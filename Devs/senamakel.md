@@ -8,11 +8,11 @@ provenance_repos:
   - "tinyhumansai/openhuman"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "8ed2cce02536b2fa"
-pushes_per_week: [5, 57, 160, 145, 125, 326, 153, 66, 0, 0, 2, 7, 0]
+pushes_per_week: [6, 64, 180, 154, 94, 320, 185, 34, 0, 0, 2, 7, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,7 +78,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 50 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "abelian-erh"
+    title: "abelian-erh"
+    description: "The extended Riemann hypothesis for abelian number fields from GRH for Dirichlet L-functions, in Lean (in progress)."
+    language: "Lean"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "erdos-770"
+    title: "erdos-770"
+    description: "GRH implies Erdős 770(iii), with an explicit bound h(n) ≤ max{P(n), C log² n}, in Lean (RH-consequence; not a resolution of Erdős 770)"
+    language: "Lean"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "erdos-233"
+    title: "erdos-233"
+    description: "Lean 4: the sum of squared prime gaps under RH (Erdős problem 233, upper bound). Work in progress."
+    language: "Lean"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "li-criterion-rh"
+    title: "li-criterion-rh"
+    description: "Lean 4: RH implies positivity of the Li coefficients. Work in progress."
+    language: "Lean"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "density-rh"
+    title: "density-rh"
+    description: "Lean 4: zero counting N(T) and the density hypothesis from RH. Work in progress."
+    language: "Lean"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "speiser-rh"
+    title: "speiser-rh"
+    description: "Speiser's theorem: RH implies zeta' has no zeros in 0 < Re s < 1/2, in Lean (in progress)."
+    language: "Lean"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-25"
 ---
 
 # senamakel

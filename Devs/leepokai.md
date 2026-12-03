@@ -8,11 +8,11 @@ provenance_repos:
   - "anthropics/claude-code-action"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [0, 0, 8, 14, 20, 12, 4, 12, 0, 0, 0, 1, 1]
+pushes_per_week: [0, 3, 5, 15, 21, 10, 6, 10, 0, 0, 0, 1, 1]
 windows:
   "7d":
     pushes: 1
@@ -76,7 +76,85 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "Codync"
+    title: "Codync"
+    description: "Open source Grok Bot alternative, Bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI agents as bots on your own computer, from iPhone, Mac, Windows, Linux or terminal. Agent-agnostic and free. Also a Muse and Dots alternative. Built in Rust."
+    language: "Rust"
+    topics:
+      - "acp"
+      - "agent-client-protocol"
+      - "ai-agents"
+      - "ai-assistant"
+      - "claude"
+      - "claude-code"
+      - "codex"
+      - "coding-agents"
+      - "cursor"
+      - "gemini"
+      - "gemini-cli"
+      - "grok-bot-alternative"
+      - "ios"
+      - "iphone"
+      - "linux"
+      - "macos"
+      - "mcp"
+      - "open-source"
+      - "rust"
+      - "self-hosted"
+    stars_fact: 2596
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "jev-guard"
+    title: "jev-guard"
+    description: "Auto mode for every coding agent, built on Jev: risk-scores every tool call with session context (deny / ask / allow), flags prompt injection in results, checks skills and plugins. Claude Code, Codex, Copilot, Gemini, Cursor, pi, OpenCode, ACP."
+    language: "JavaScript"
+    topics:
+      - "ai-agents"
+      - "claude-code"
+      - "codex"
+      - "cursor"
+      - "gemini-cli"
+      - "hooks"
+      - "jev"
+      - "opencode"
+      - "prompt-injection"
+      - "security"
+    stars_fact: 156
+    first_seen: null
+    last_push: "2026-10-02"
+  - name: "claude-startup-email"
+    title: "claude-startup-email"
+    description: "Set up company email with Cloudflare, Resend, and Gmail using free email-service plans. An agent skill with Ego Browser recommended."
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-09"
+  - name: "codync-network"
+    title: "codync-network"
+    description: "Agent Tailscale: the agents on your computers find and message each other, peer to peer. Read-only mirror of Codync's host/crates/network."
+    language: "Rust"
+    topics: []
+    stars_fact: 36
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "codync-mem"
+    title: "codync-mem"
+    description: "Memory for coding-agent bots: one store, the rules for who may write it, and what each session sees. Read-only mirror of Codync's host/crates/memory."
+    language: "Rust"
+    topics: []
+    stars_fact: 13
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "conjecture-hunt"
+    title: "conjecture-hunt"
+    description: "Computer search for counterexamples to open graph conjectures + kernel-checked Lean 4 proofs"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-28"
 ---
 
 # leepokai

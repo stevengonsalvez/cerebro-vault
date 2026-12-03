@@ -9,11 +9,11 @@ provenance_repos:
   - "t3dotgg/tstack"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "dd9400311fbaa816"
-pushes_per_week: [15, 14, 1, 37, 31, 114, 50, 42, 0, 0, 0, 0, 0]
+pushes_per_week: [15, 14, 2, 40, 36, 105, 60, 32, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,7 +77,61 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "tstack"
+    title: "tstack"
+    description: "The agent skills I use every day. Works with Claude Code and Codex."
+    language: "Python"
+    topics: []
+    stars_fact: 4501
+    first_seen: "2026-10-24T06:00:35.391503+00:00"
+    last_push: "2026-11-11"
+  - name: "quickpic"
+    title: "quickpic"
+    description: "Turn SVGs into high resolution PNGs in 2 clicks"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1307
+    first_seen: null
+    last_push: "2024-11-24"
+  - name: "stripe-recommendations"
+    title: "stripe-recommendations"
+    description: "How to implement Stripe without going mad"
+    language: null
+    topics:
+      - "fullstack"
+      - "nextjs"
+      - "node"
+      - "payments"
+      - "stripe"
+      - "typescript"
+    stars_fact: 6480
+    first_seen: null
+    last_push: "2025-02-07"
+  - name: "yerba"
+    title: "yerba"
+    description: "Electron Turborepo monorepo with Next.js, Typescript, Vite and more"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 410
+    first_seen: null
+    last_push: "2022-09-23"
+  - name: "lust-lang"
+    title: "lust-lang"
+    description: "lust: a Rust-subset compiler with an incremental daemon (fast dev checks for ts-rust)"
+    language: "Rust"
+    topics: []
+    stars_fact: 112
+    first_seen: null
+    last_push: "2026-10-22"
+  - name: "t3gg-next"
+    title: "t3gg-next"
+    description: "Personal site + blog"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2021-12-08"
 ---
 
 # t3dotgg

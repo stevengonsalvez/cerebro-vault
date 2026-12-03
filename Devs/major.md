@@ -8,11 +8,11 @@ provenance_repos:
   - "anomalyco/opencode"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [0, 0, 2, 3, 15, 7, 2, 3, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 2, 6, 15, 4, 4, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "MySQLTuner-perl"
+    title: "MySQLTuner-perl"
+    description: "MySQLTuner is a script written in Perl that will assist you with your MySQL configuration and make recommendations for increased performance and stability."
+    language: "Perl"
+    topics: []
+    stars_fact: 9479
+    first_seen: null
+    last_push: "2026-11-24"
+  - name: "major.io"
+    title: "major.io"
+    description: "Source code for major.io"
+    language: "Python"
+    topics: []
+    stars_fact: 13
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "ansible-role-cis"
+    title: "ansible-role-cis"
+    description: "DEPRECATED: Use https://github.com/major/cis-rhel-ansible"
+    language: null
+    topics: []
+    stars_fact: 41
+    first_seen: null
+    last_push: "2023-12-15"
+  - name: "earningsbot"
+    title: "earningsbot"
+    description: "Polls SEC EDGAR for 8-K earnings filings and posts alerts to Discord"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "hvcwatch"
+    title: "hvcwatch"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "tldw"
+    title: "tldw"
+    description: "Too Long; Didn't Watch. A tiny PubSubHubbub subscriber for YouTube channels that prints a one-line summary to your terminal when a followed creator uploads a new video."
+    language: "Python"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-30"
 ---
 
 # major

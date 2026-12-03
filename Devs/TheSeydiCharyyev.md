@@ -8,11 +8,11 @@ provenance_repos:
   - "ag-ui-protocol/ag-ui"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [0, 1, 6, 9, 6, 6, 1, 2, 0, 1, 0, 0, 0]
+pushes_per_week: [0, 1, 7, 10, 5, 5, 1, 2, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,80 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "kust-oyny"
+    title: "kust-oyny"
+    description: "Küşt oýny: learn chess from zero in Turkmen. Offline mobile app in Delphi (FireMonkey)."
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "build-your-own-agent"
+    title: "build-your-own-agent"
+    description: "The build-your-own-x of the AI-agent stack: the strongest from-scratch tutorial for each of 10 components, plus runnable zero-dependency reference implementations."
+    language: "JavaScript"
+    topics:
+      - "agent"
+      - "ai-agents"
+      - "ai-engineering"
+      - "awesome-list"
+      - "build-your-own"
+      - "claude-code"
+      - "coding-agent"
+      - "course"
+      - "educational"
+      - "from-scratch"
+      - "javascript"
+      - "llm"
+      - "mcp"
+      - "nodejs"
+      - "rag"
+      - "tutorial"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-10-19"
+  - name: "learn-javascript"
+    title: "learn-javascript"
+    description: null
+    language: "MDX"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "TheSeydiCharyyev"
+    title: "TheSeydiCharyyev"
+    description: "Config files for my GitHub profile."
+    language: null
+    topics:
+      - "config"
+      - "github-config"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "quotaburn"
+    title: "quotaburn"
+    description: "Find out WHERE your Claude Code quota burns - per-tool attribution, cache expiry bills, repeated reads, savings ledger. Local logs only, zero deps."
+    language: "TypeScript"
+    topics:
+      - "anthropic"
+      - "claude"
+      - "claude-code"
+      - "cli"
+      - "cost-tracking"
+      - "developer-tools"
+      - "token-usage"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-19"
+  - name: "typescript-essentials"
+    title: "typescript-essentials"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-13"
 ---
 
 # TheSeydiCharyyev

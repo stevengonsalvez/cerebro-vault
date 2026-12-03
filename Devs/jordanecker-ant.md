@@ -5,16 +5,18 @@ discovered_via: "fanout"
 discovered_via_all:
   - "fanout"
 provenance_repos:
+  - "anthropics/claude-plugins-community"
   - "anthropics/claude-plugins-official"
   - "anthropics/knowledge-work-plugins"
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "02eab667df448997"
   - "2d6ba8fc0269fd52"
-pushes_per_week: [2, 14, 5, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0]
+  - "c45b44d53914aea3"
+pushes_per_week: [2, 16, 4, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -75,7 +77,7 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
-  - "provenance: 2 vault signal(s) — pass"
+  - "provenance: 3 vault signal(s) — pass"
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos: []

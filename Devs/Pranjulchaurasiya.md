@@ -8,8 +8,8 @@ provenance_repos:
   - "abhigyanpatwari/GitNexus"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "3c90af76cbde0363"
 pushes_per_week: [0, 0, 3, 2, 6, 6, 0, 0, 0, 0, 0, 0, 0]
@@ -76,7 +76,74 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "Qc-app"
+    title: "Qc-app"
+    description: "AI QC VC app"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "PIMpulse-AI"
+    title: "PIMpulse-AI"
+    description: "Autonomous Enterprise Product Enrichment & MDM Delivery Engine for UniHack 2026."
+    language: "Python"
+    topics:
+      - "fastapi"
+      - "groq"
+      - "langgraph"
+      - "master-data-management"
+      - "product-enrichment"
+      - "python"
+      - "unihack-2026"
+      - "unilog"
+    stars_fact: 10
+    first_seen: null
+    last_push: "2026-10-26"
+  - name: "Aegis"
+    title: "Aegis"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-07"
+  - name: "company-brain"
+    title: "company-brain"
+    description: "Autonomous Multi-Agent Swarm on FalkorDB: Canonical graph memory, evidence-backed reasoning, and 3D knowledge topology."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-18"
+  - name: "TriagePulse-AI"
+    title: "TriagePulse-AI"
+    description: null
+    language: "Python"
+    topics:
+      - "clinical-ai"
+      - "deepgram"
+      - "fastapi"
+      - "fhir"
+      - "groq"
+      - "nhs"
+      - "safety-guardrails"
+      - "sip-telephony"
+      - "triage"
+      - "voice-ai"
+      - "websockets"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-16"
+  - name: "verix"
+    title: "verix"
+    description: "Cryptographically-anchored visual intelligence & counterfeit detection engine powered by SerpApi Google Lens, Merkle audit trees, and Next.js 1"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-14"
 ---
 
 # Pranjulchaurasiya

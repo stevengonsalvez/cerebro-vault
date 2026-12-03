@@ -8,11 +8,11 @@ provenance_repos:
   - "agentscope-ai/QwenPaw"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [2, 2, 13, 5, 9, 8, 7, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 8, 7, 11, 6, 5, 7, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0

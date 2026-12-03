@@ -8,16 +8,16 @@ provenance_repos:
   - "1jehuang/jcode"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [3, 6, 46, 32, 39, 20, 47, 28, 0, 2, 3, 6, 2]
+pushes_per_week: [5, 14, 40, 44, 26, 17, 57, 18, 1, 1, 3, 7, 1]
 windows:
   "7d":
-    pushes: 2
-    distinct_repos: 2
-    active_days: 2
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
-    distinct_repos: 2
+    pushes: 1
+    distinct_repos: 1
     pushes_per_repo: 1.0000
-    active_days: 2
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "lairon"
+    title: "lairon"
+    description: "Gleam API starter with Wisp, Mist, pure Cure, and PostgreSQL"
+    language: "Erlang"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "tabedit"
+    title: "tabedit"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "kunianki"
+    title: "kunianki"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "usi-json-api"
+    title: "usi-json-api"
+    description: "USI engine JSON API over WSS for the USI shogi GUI"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "usi-shogi"
+    title: "usi-shogi"
+    description: "USI shogi GUI for Mac, iPhone and iPad"
+    language: "Swift"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "ishigama-search"
+    title: "ishigama-search"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
 ---
 
 # takumi3488

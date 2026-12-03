@@ -8,37 +8,37 @@ provenance_repos:
   - "agavra/tuicr"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [0, 0, 0, 0, 0, 1, 20, 9, 0, 1, 1, 16, 2]
+pushes_per_week: [0, 0, 0, 0, 0, 1, 23, 6, 1, 0, 1, 16, 3]
 windows:
   "7d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 1
-    active_days: 2
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 20
+    pushes: 21
     distinct_repos: 4
-    active_days: 7
+    active_days: 8
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 50
+    pushes: 51
     distinct_repos: 7
-    active_days: 14
+    active_days: 15
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.5714
-  repo_per_active_day: 0.5000
+  push_per_day: 3.4000
+  repo_per_active_day: 0.4667
   not_owned_ratio: 0.2857
   basename_concentration: 0.2857
   shapes: []
@@ -49,38 +49,115 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 2
+    pushes_per_repo: 3.0000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 20
+    pushes: 21
     distinct_repos: 4
-    pushes_per_repo: 5.0000
-    active_days: 7
+    pushes_per_repo: 5.2500
+    active_days: 8
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 50
+    pushes: 51
     distinct_repos: 7
-    pushes_per_repo: 7.1429
-    active_days: 14
+    pushes_per_repo: 7.2857
+    active_days: 15
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 14 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "vastgrid"
+    title: "vastgrid"
+    description: "Open huge CSV and Parquet files like a spreadsheet. Local-first, MIT. Browser demo, VS Code, CLI, React, MCP Apps and Jupyter."
+    language: "TypeScript"
+    topics:
+      - "big-data"
+      - "canvas"
+      - "csv"
+      - "csv-viewer"
+      - "data-grid"
+      - "data-viewer"
+      - "datagrid"
+      - "duckdb"
+      - "excel"
+      - "jsonl"
+      - "jupyter"
+      - "large-files"
+      - "mcp"
+      - "parquet"
+      - "parquet-viewer"
+      - "react"
+      - "spreadsheet"
+      - "tsv"
+      - "typescript"
+      - "vscode-extension"
+    stars_fact: 13
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "tree-hardy"
+    title: "tree-hardy"
+    description: "Lean 4 formalization: TREE(n) lies between two consecutive values of the Hardy function at ϑ(Ω^ω ω)"
+    language: "Lean"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "googology"
+    title: "googology"
+    description: "Large numbers, compared by proof: a Lean 4 library of large numbers and the comparisons between them"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "pyropdf"
+    title: "pyropdf"
+    description: "Read, render, and edit PDFs in Python with a Rust core. Undo/redo, atomic transactions, and incremental saves. MIT licensed."
+    language: "Rust"
+    topics:
+      - "document-processing"
+      - "ocr"
+      - "pdf"
+      - "pdf-generation"
+      - "pdf-library"
+      - "pdf-parser"
+      - "python"
+      - "rust"
+      - "text-extraction"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "yhay81"
+    title: "yhay81"
+    description: "GitHub public profile"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "markdown-translation-preview"
+    title: "markdown-translation-preview"
+    description: "VS Code extension: Markdown preview with side-by-side LLM translation. GitHub Copilot, local models, or your own key for Anthropic, OpenAI, OpenRouter, Gemini, DeepSeek, Mistral or xAI"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-01"
 ---
 
 # yhay81
 
-50 pushes across 7 repositories on 14 active days in the last 90 days of public GitHub push activity.
+51 pushes across 7 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/yhay81

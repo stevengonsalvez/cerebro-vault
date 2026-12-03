@@ -8,11 +8,11 @@ provenance_repos:
   - "akitaonrails/ai-memory"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [4, 3, 22, 18, 17, 24, 0, 2, 0, 0, 0, 5, 0]
+pushes_per_week: [4, 13, 22, 17, 11, 21, 0, 2, 0, 0, 0, 5, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "debian-mirror"
+    title: "debian-mirror"
+    description: "Build and operation of mirror.blue3.com.br, Blue3's Debian mirror (full archive + debian-cd)"
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-24"
+  - name: "tv"
+    title: "tv"
+    description: "Our own home-screen layout and operating-system customization for smart TVs, starting with LG (webOS)"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-23"
+  - name: "shvia-desktop"
+    title: "shvia-desktop"
+    description: "ShvIA Desktop"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-26"
+  - name: "blue3-dns"
+    title: "blue3-dns"
+    description: "Reference guides for encrypted DNS, NextDNS, and DNS filtering evaluation at Blue3."
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-12"
+  - name: "tura-notes"
+    title: "tura-notes"
+    description: "A local-first Markdown note-taking app — your folder, your .md files, no proprietary format and no account"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "shvia-code"
+    title: "shvia-code"
+    description: "SHVIA-CODE — CLI agêntico de código 'anna' (Rust) sobre o gateway do ShvIA"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-16"
 ---
 
 # samirhvbr

@@ -8,11 +8,11 @@ provenance_repos:
   - "backnotprop/plannotator"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "e6357f1e7e944cc8"
-pushes_per_week: [0, 2, 11, 8, 9, 5, 4, 1, 0, 0, 4, 0, 0]
+pushes_per_week: [0, 3, 10, 8, 9, 5, 4, 1, 0, 0, 4, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,74 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "calinguero"
+    title: "calinguero"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "ronda-pa-todos"
+    title: "ronda-pa-todos"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "subpipe-"
+    title: "subpipe-"
+    description: null
+    language: "Go"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-15"
+  - name: "harmos"
+    title: "harmos"
+    description: "Meta-transpiler and ecosystem generator for Cycling '74 Max MSP & Max for Live. Transmutes external algorithms into atomic C++ Min-Devkit externals and verified patchers."
+    language: "Python"
+    topics:
+      - "audio-programming"
+      - "cycling74"
+      - "dsp"
+      - "max-msp"
+      - "max-sdk"
+      - "mcp"
+      - "min-devkit"
+      - "transpiler"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "openfolioLM"
+    title: "openfolioLM"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-09"
+  - name: "hudr2"
+    title: "hudr2"
+    description: "Sidebar reactivo de telemetría para agentes de IA en terminal."
+    language: "Rust"
+    topics:
+      - "ai-agents"
+      - "crossterm"
+      - "developer-tools"
+      - "gentle-shell-package"
+      - "git-tools"
+      - "herdr"
+      - "opencode"
+      - "rust"
+      - "telemetry"
+      - "terminal-ui"
+      - "tui"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-11-30"
 ---
 
 # Totopo27

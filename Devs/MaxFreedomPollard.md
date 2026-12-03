@@ -8,8 +8,8 @@ provenance_repos:
   - "agavra/tuicr"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "4a45ac7a449df20e"
 pushes_per_week: [4, 3, 4, 1, 0, 0, 1, 1, 0, 0, 1, 0, 0]
@@ -76,7 +76,83 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "Compartment"
+    title: "Compartment"
+    description: "Encrypted, fully offline agentic memory. One click install, GUI w/ memory map, all OS and agents. Superior memory creation, storage and retrieval."
+    language: "Python"
+    topics:
+      - "agent-memory"
+      - "ai-agents"
+      - "ai-memory"
+      - "claude"
+      - "claude-code"
+      - "claude-desktop"
+      - "encryption"
+      - "gemini-cli-extension"
+      - "hermes-agent"
+      - "local-first"
+      - "long-term-memory"
+      - "mcp"
+      - "mcp-server"
+      - "model-context-protocol"
+      - "offline-first"
+      - "openclaw"
+      - "privacy"
+      - "python"
+      - "semantic-search"
+      - "vector-database"
+    stars_fact: 472
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "ultimate-caving-app-legal"
+    title: "ultimate-caving-app-legal"
+    description: "Ultimate Caving App: privacy policy, terms of use, and demo video (100% free, ad-free offline 3D caving navigation)"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "reverse-engineer-logic"
+    title: "reverse-engineer-logic"
+    description: "Confused by some bullshit? Use this tool to discern the motivation and logic behind anything at all."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-16"
+  - name: "Max-Watch"
+    title: "Max-Watch"
+    description: "Free, 100% offline, encrypted Mac & Windows video recorder with motion detection. Records while your screen is locked into a password-protected AES-256 vault."
+    language: "C++"
+    topics:
+      - "encrypted-vault"
+      - "macos"
+      - "motion-detection"
+      - "offline"
+      - "security-camera"
+      - "swift"
+      - "video-recorder"
+      - "webcam"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-24"
+  - name: "homebrew-tap"
+    title: "homebrew-tap"
+    description: "Official Homebrew tap for Max Watch (free offline encrypted Mac video recorder with motion detection)."
+    language: "Ruby"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-17"
+  - name: "MaxFreedomPollard"
+    title: "MaxFreedomPollard"
+    description: "Portfolio: benchmark challenges for coding agents, Compartment, merged contributions"
+    language: "Dockerfile"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-27"
 ---
 
 # MaxFreedomPollard

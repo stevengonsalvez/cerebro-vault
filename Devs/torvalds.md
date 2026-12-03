@@ -8,11 +8,11 @@ provenance_repos:
   - "torvalds/linux"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "8a1948cc7f7c09c4"
-pushes_per_week: [0, 0, 3, 3, 5, 3, 1, 2, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 3, 4, 4, 3, 2, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "linux"
+    title: "linux"
+    description: "Linux kernel source tree"
+    language: "C"
+    topics: []
+    stars_fact: 257335
+    first_seen: "2026-08-23T06:00:01.522669+00:00"
+    last_push: "2026-12-03"
+  - name: "GuitarPedal"
+    title: "GuitarPedal"
+    description: "Linus learns analog circuits"
+    language: "C"
+    topics: []
+    stars_fact: 2538
+    first_seen: null
+    last_push: "2026-11-06"
+  - name: "HunspellColorize"
+    title: "HunspellColorize"
+    description: "Wrapper around 'less' to colorize spelling mistakes using Hunspell"
+    language: "C"
+    topics: []
+    stars_fact: 406
+    first_seen: null
+    last_push: "2026-01-19"
+  - name: "AudioNoise"
+    title: "AudioNoise"
+    description: "Random digital audio effects"
+    language: "C"
+    topics: []
+    stars_fact: 4540
+    first_seen: null
+    last_push: "2026-05-08"
+  - name: "uemacs"
+    title: "uemacs"
+    description: "Random version of microemacs with my private modificatons"
+    language: "C"
+    topics: []
+    stars_fact: 2211
+    first_seen: null
+    last_push: "2026-08-06"
+  - name: "test-tlb"
+    title: "test-tlb"
+    description: "Stupid memory latency and TLB tester"
+    language: "C"
+    topics: []
+    stars_fact: 1096
+    first_seen: null
+    last_push: "2024-08-19"
 ---
 
 # torvalds

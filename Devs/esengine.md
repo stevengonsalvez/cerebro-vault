@@ -9,72 +9,88 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "b5590ec052a4f771"
-pushes_per_week: [6, 9, 34, 141, 85, 140, 28, 24, 0, 2, 2, 5, 1]
+pushes_per_week: [7, 13, 42, 140, 78, 135, 35, 17, 1, 1, 2, 5, 3]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 3
+    distinct_repos: 2
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 10
-    distinct_repos: 2
-    active_days: 6
+    pushes: 12
+    distinct_repos: 3
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 477
-    distinct_repos: 7
-    active_days: 47
+    pushes: 479
+    distinct_repos: 8
+    active_days: 49
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 10.1489
-  repo_per_active_day: 0.1489
-  not_owned_ratio: 0.5714
-  basename_concentration: 0.7143
-  shapes: []
-  shape_evidence: []
+  push_per_day: 9.7755
+  repo_per_active_day: 0.1633
+  not_owned_ratio: 0.5000
+  basename_concentration: 0.6250
+  shapes:
+    - "fork_farm"
+  shape_evidence:
+    - "basename concentration 0.6250 (5 of 8 repos share one basename), 4 not owned across 1 basenames"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
-  fork_provenance: null
+  fork_provenance:
+    checked: 5
+    own_upstream: 4
+    third_party: 0
+    no_upstream: 1
+    unresolved: 0
+    truncated: false
+    sampled:
+      - "Guan0923/DeepSeek-Reasonix"
+      - "keeyangyy/DeepSeek-Reasonix"
+      - "KHG420/DeepSeek-Reasonix"
+      - "xxoingr/DeepSeek-Reasonix"
+      - "esengine/DeepSeek-Reasonix"
+    upstreams:
+      - "esengine/DeepSeek-Reasonix"
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 3
+    distinct_repos: 2
+    pushes_per_repo: 1.5000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 10
-    distinct_repos: 2
-    pushes_per_repo: 5.0000
-    active_days: 6
+    pushes: 12
+    distinct_repos: 3
+    pushes_per_repo: 4.0000
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 477
-    distinct_repos: 7
-    pushes_per_repo: 68.1429
-    active_days: 47
+    pushes: 479
+    distinct_repos: 8
+    pushes_per_repo: 59.8750
+    active_days: 49
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 47 active days in 90d — pass"
+  - "activity: 49 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "homebrew-kite"
@@ -165,6 +181,6 @@ repos:
 
 # esengine
 
-477 pushes across 7 repositories on 47 active days in the last 90 days of public GitHub push activity.
+479 pushes across 8 repositories on 49 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/esengine

@@ -8,16 +8,16 @@ provenance_repos:
   - "akitaonrails/ai-memory"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [0, 0, 0, 0, 0, 1, 0, 22, 0, 3, 8, 15, 1]
+pushes_per_week: [0, 0, 0, 0, 0, 1, 0, 22, 0, 4, 7, 15, 1]
 windows:
   "7d":
-    pushes: 4
+    pushes: 1
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 4
+    pushes: 1
     distinct_repos: 1
-    pushes_per_repo: 4.0000
-    active_days: 2
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -76,7 +76,81 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "lazysh"
+    title: "lazysh"
+    description: "Cross-platform SSH terminal and AI coding-agent workspace for Android, iOS, macOS, Linux and Windows. Built with Rust, Tauri 2, React and xterm.js."
+    language: "Rust"
+    topics:
+      - "ai-agents"
+      - "ai-terminal"
+      - "android"
+      - "claude-code"
+      - "coding-agents"
+      - "cross-platform"
+      - "ios"
+      - "remote-development"
+      - "rust"
+      - "sftp"
+      - "ssh"
+      - "ssh-client"
+      - "tauri"
+      - "terminal"
+      - "terminal-emulator"
+      - "tmux"
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "agent-harness-lab"
+    title: "agent-harness-lab"
+    description: "Evidence-driven agent harness diagnosis, process mining, and paired evaluation"
+    language: "Python"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-28"
+  - name: "oh-my-grok"
+    title: "oh-my-grok"
+    description: "oh-my-grok: Essential productivity plugin for Grok Build CLI — skill gate, Ralph & Ultrawork loops, todo/boulder continuation, handoff, unified Stop chain (oh-my-openagent inspired)"
+    language: "Go"
+    topics:
+      - "agentic-workflow"
+      - "ai-coding"
+      - "grok-build"
+      - "grok-cli"
+      - "grok-plugin"
+      - "multi-agent"
+      - "oh-my-grok"
+      - "productivity"
+      - "ralph-loop"
+      - "xai"
+    stars_fact: 11
+    first_seen: null
+    last_push: "2026-06-09"
+  - name: "lazysh-android-emulator-runner"
+    title: "lazysh-android-emulator-runner"
+    description: "Release-compatible derivative of ReactiveCircus/android-emulator-runner with an optional synthetic screen-unlock input for lazysh CI"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "awesome-llm-prompts"
+    title: "awesome-llm-prompts"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2025-07-03"
+  - name: "agmount"
+    title: "agmount"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-07-28"
 ---
 
 # mihazs

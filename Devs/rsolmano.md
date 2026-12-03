@@ -8,11 +8,11 @@ provenance_repos:
   - "JetBrains/thinkrail"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "0acf196572ceb07e"
-pushes_per_week: [0, 0, 2, 6, 3, 10, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 3, 7, 1, 10, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,15 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "datagen-intellij-plugin"
+    title: "datagen-intellij-plugin"
+    description: null
+    language: "Kotlin"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-07-17"
 ---
 
 # rsolmano

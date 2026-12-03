@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "3c90af76cbde0363"
 pushes_per_week: [0, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 24, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "KittyCafe"
+    title: "KittyCafe"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
   - name: "kennel"
     title: "kennel"
     description: "Run Claude Code and OpenCode agents side by side in real terminals, with cost tracking"

@@ -8,11 +8,11 @@ provenance_repos:
   - "BigPizzaV3/CodexPlusPlus"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "90688bf127241ceb"
-pushes_per_week: [4, 0, 7, 4, 2, 5, 5, 9, 0, 0, 0, 1, 2]
+pushes_per_week: [4, 0, 7, 4, 3, 4, 6, 8, 0, 0, 0, 1, 2]
 windows:
   "7d":
     pushes: 2
@@ -76,7 +76,67 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "antigravity-skill"
+    title: "antigravity-skill"
+    description: "Codex skill for local collaboration with Antigravity Desktop"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-26"
+  - name: "SuperWagie"
+    title: "SuperWagie"
+    description: "犇马 SuperWagie · 本地 AI 办公与编程智能体。Local AI workbench for office work and coding, with Markdown tasks, a document library, and document/PPT creation for macOS and Windows."
+    language: "JavaScript"
+    topics:
+      - "ai-agent"
+      - "benma"
+      - "coding-agent"
+      - "knowledge-base"
+      - "local-first"
+      - "macos"
+      - "markdown"
+      - "office-automation"
+      - "opencode"
+      - "productivity"
+      - "superwagie"
+      - "windows"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-26"
+  - name: "SuperPPT"
+    title: "SuperPPT"
+    description: "Create high-detail image-first PPTX decks with versioned planning and editable page revisions."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "llmrouter"
+    title: "llmrouter"
+    description: "Private LLM API aggregation and client compatibility platform"
+    language: "Go"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "UniHub"
+    title: "UniHub"
+    description: "UniHub: headless identity, accounts and billing services for independent products"
+    language: "Go"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "SuperVideo"
+    title: "SuperVideo"
+    description: "轻量视频制作技能：PPT、绘本、网页教程与教学动画，百炼配音、字幕和 BGM。"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-01"
 ---
 
 # NeoMei

@@ -8,8 +8,8 @@ provenance_repos:
   - "1jehuang/jcode"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "2a7f0fddd2dac162"
 pushes_per_week: [4, 5, 2, 0, 4, 5, 0, 1, 0, 0, 0, 0, 0]
@@ -76,7 +76,74 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "agent-bridge"
+    title: "agent-bridge"
+    description: "Go CLI client for Grok Bot cloud agents: PKCE login, bots, send, thread. Stdlib-only port of the grokbot-client wire protocol."
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "ocr-ai-translator"
+    title: "ocr-ai-translator"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "platform-labs"
+    title: "platform-labs"
+    description: "Platform engineering lab: GitOps-delivered proof-of-concept services on k3s — an agent platform with hybrid retrieval and an eval harness, progressive delivery, and observability."
+    language: "HCL"
+    topics:
+      - "argocd"
+      - "gitops"
+      - "k3s"
+      - "langgraph"
+      - "platform-engineering"
+      - "poc"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "zephyr"
+    title: "zephyr"
+    description: "Always-on personal agent runtime in Rust: agent loop, tool sandbox, permissions, subagents."
+    language: "Rust"
+    topics:
+      - "agent-runtime"
+      - "ai-agent"
+      - "ai-agents"
+      - "autonomous-agents"
+      - "cli"
+      - "llm"
+      - "mcp"
+      - "rust"
+      - "sandbox"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "yansigit"
+    title: "yansigit"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "gsd-codex-plugin"
+    title: "gsd-codex-plugin"
+    description: "Community-maintained GSD Core plugin for Codex"
+    language: "JavaScript"
+    topics:
+      - "codex"
+      - "gsd"
+      - "plugin"
+      - "spec-driven-development"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
 ---
 
 # yansigit

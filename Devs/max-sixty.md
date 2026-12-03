@@ -8,11 +8,11 @@ provenance_repos:
   - "max-sixty/worktrunk"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "d2a13eb5e04b724b"
-pushes_per_week: [30, 35, 128, 131, 127, 183, 48, 73, 0, 1, 8, 16, 3]
+pushes_per_week: [32, 48, 128, 131, 116, 179, 53, 68, 1, 0, 8, 16, 3]
 windows:
   "7d":
     pushes: 3
@@ -76,7 +76,61 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 55 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "worktrunk"
+    title: "worktrunk"
+    description: "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows"
+    language: "Rust"
+    topics:
+      - "agents"
+      - "claude-code"
+      - "codex"
+      - "developer-tools"
+      - "git"
+      - "worktrees"
+    stars_fact: 12784
+    first_seen: "2026-11-03T07:00:47.946136+00:00"
+    last_push: "2026-11-27"
+  - name: "sparkjoy-assets"
+    title: "sparkjoy-assets"
+    description: "Eval data for sparkjoy: published requests and run results"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "leaf"
+    title: "leaf"
+    description: "Generative UI for your agent"
+    language: "Python"
+    topics: []
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "sparkjoy"
+    title: "sparkjoy"
+    description: "A Claude Code plugin that delegates when to compact to the model"
+    language: "Python"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "homebrew-worktrunk"
+    title: "homebrew-worktrunk"
+    description: "Homebrew tap for worktrunk (wt) - Git worktree manager for trunk-based development"
+    language: "Ruby"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-21"
+  - name: "aoc-gpt"
+    title: "aoc-gpt"
+    description: "Solve Advent of Code puzzles with GPT-3"
+    language: "Python"
+    topics: []
+    stars_fact: 432
+    first_seen: null
+    last_push: "2022-12-13"
 ---
 
 # max-sixty

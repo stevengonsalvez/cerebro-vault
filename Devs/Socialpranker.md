@@ -8,11 +8,11 @@ provenance_repos:
   - "alirezarezvani/claude-skills"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [3, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,94 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "deepdive"
+    title: "deepdive"
+    description: "Deepdive skill for Claude Code — 12-phase research pipeline: plan-review gate, parallel sub-agent search, claims-ledger triangulation with dissent protection, relevance × authority evidence filter, multi-angle red team, four-layer citation verification. 105 blocks, 29 channels, 460+ stat sources, 47 APIs, 1072 verified endpoints."
+    language: "Python"
+    topics:
+      - "agent-skills"
+      - "agentic-workflow"
+      - "ai-research-assistant"
+      - "anthropic"
+      - "citation-verification"
+      - "claude"
+      - "claude-code"
+      - "deep-research"
+      - "llm-research"
+      - "markdown"
+      - "meta-research"
+      - "prompt-engineering"
+      - "rag"
+      - "research-automation"
+      - "research-methodology"
+    stars_fact: 252
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "design-modern-skill"
+    title: "design-modern-skill"
+    description: "Claude Code skill: pick a design direction before code, strip the AI look before handover"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-26"
+  - name: "agentburn"
+    title: "agentburn"
+    description: "Which 5-hour window took you out — and where the money goes. Local profiler for Claude Code, OpenClaw & Hermes Agent: usage windows, burn by source (cron/chats/subagents), the overnight bill, why it burns (loops, retries, idle wake-ups), ready config fixes. Zero deps, nothing leaves your machine."
+    language: "Python"
+    topics:
+      - "ai-agents"
+      - "claude-code"
+      - "cli"
+      - "cost-tracking"
+      - "hermes-agent"
+      - "llm"
+      - "mcp"
+      - "observability"
+      - "openclaw"
+      - "profiler"
+      - "python"
+      - "rate-limits"
+      - "token-usage"
+      - "usage-limits"
+    stars_fact: 78
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "zodchiy"
+    title: "zodchiy"
+    description: "An architectural audit where a finding is admissible only once its cost is measured from git history. A doctrine for coding agents plus a stdlib-only measurement CLI."
+    language: "Python"
+    topics:
+      - "ai-agents"
+      - "architecture"
+      - "claude-code"
+      - "code-analysis"
+      - "code-quality"
+      - "developer-tools"
+      - "git-history"
+      - "sarif"
+      - "static-analysis"
+      - "technical-debt"
+    stars_fact: 15
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "handoff-skill"
+    title: "handoff-skill"
+    description: "Claude Code skill: executable context handoff between sessions"
+    language: null
+    topics: []
+    stars_fact: 24
+    first_seen: null
+    last_push: "2026-11-13"
+  - name: "humanizer-ru-skill"
+    title: "humanizer-ru-skill"
+    description: "Claude Code skill: Russian prose without AI tells. Writing rules, slop scanner, editing"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-26"
 ---
 
 # Socialpranker

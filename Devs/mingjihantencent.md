@@ -8,8 +8,8 @@ provenance_repos:
   - "Tencent-Hunyuan/FlashTopK"
 admitted: true
 low_n: true
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "09eeff563c884fd5"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]

@@ -8,11 +8,11 @@ provenance_repos:
   - "anomalyco/opencode"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [0, 3, 4, 4, 8, 3, 1, 2, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 4, 4, 6, 6, 2, 1, 2, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "swiss-design-skill"
+    title: "swiss-design-skill"
+    description: "A Swiss International Style design system skill for AI agents"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 166
+    first_seen: null
+    last_push: "2026-09-24"
+  - name: "bake-a-cake"
+    title: "bake-a-cake"
+    description: "An example agent-guided course for experimenting with learning interactions"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "semantic-deployment-in-2027"
+    title: "semantic-deployment-in-2027"
+    description: "An opinionated workflow for automating releases with Conventional Commits, release-please, and npm trusted publishing. 2027 edition."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "codex-computer-use-skill"
+    title: "codex-computer-use-skill"
+    description: "Practical Codex Computer Use guidance for macOS and iPhone Mirroring"
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "package-json-to-readme"
+    title: "package-json-to-readme"
+    description: "Generate README.md from package.json contents"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 403
+    first_seen: null
+    last_push: "2022-05-25"
+  - name: "faster-chrome-devtools-skill"
+    title: "faster-chrome-devtools-skill"
+    description: "Agent skill that makes Chrome DevTools faster"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 178
+    first_seen: null
+    last_push: "2026-11-03"
 ---
 
 # zeke

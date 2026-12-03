@@ -8,16 +8,16 @@ provenance_repos:
   - "tashfeenahmed/freellmapi"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "f9d54d6e051498a6"
-pushes_per_week: [1, 4, 23, 17, 7, 5, 5, 4, 0, 0, 0, 4, 0]
+pushes_per_week: [1, 7, 23, 14, 7, 5, 6, 3, 0, 0, 0, 4, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -76,7 +76,82 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "freellmapi"
+    title: "freellmapi"
+    description: "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 61752
+    first_seen: "2026-06-25T06:00:03.189917+00:00"
+    last_push: "2026-12-03"
+  - name: "tashfeenahmed"
+    title: "tashfeenahmed"
+    description: "Profile Introduction"
+    language: null
+    topics: []
+    stars_fact: 18
+    first_seen: null
+    last_push: "2026-11-17"
+  - name: "OnePersonCompany"
+    title: "OnePersonCompany"
+    description: "Personal operations dashboard for a one-person company"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 79
+    first_seen: null
+    last_push: "2026-10-21"
+  - name: "cashmaxx"
+    title: "cashmaxx"
+    description: "Cashmaxx: an autonomous money-making agent with a guarded crypto wallet, built on a fork of HKUDS/nanobot"
+    language: "Python"
+    topics: []
+    stars_fact: 9
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "circlechat"
+    title: "circlechat"
+    description: "A group chat where your team and AI agents work together. Real CLI agents (Hermes, OpenClaw, Claude Code and more) in their own sandboxes. Self-hosted, AGPL-3.0."
+    language: "TypeScript"
+    topics:
+      - "agent-client-protocol"
+      - "agpl"
+      - "ai-agents"
+      - "claude-code"
+      - "mcp"
+      - "self-hosted"
+      - "team-chat"
+    stars_fact: 113
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "scallopbot"
+    title: "scallopbot"
+    description: "Self-hosted personal AI assistant with sleep-style memory consolidation and MCP-native memory. In maintenance mode."
+    language: "TypeScript"
+    topics:
+      - "affect-computing"
+      - "agent-memory"
+      - "ai"
+      - "ai-agent"
+      - "anthropic"
+      - "bio-inspired"
+      - "cognitive-architecture"
+      - "dream-consolidation"
+      - "llm"
+      - "mcp"
+      - "memory"
+      - "memory-systems"
+      - "multi-provider"
+      - "openai"
+      - "openclaw"
+      - "personal-ai"
+      - "proactive-agents"
+      - "self-hosted"
+      - "spreading-activation"
+      - "typescript"
+    stars_fact: 62
+    first_seen: null
+    last_push: "2026-11-17"
 ---
 
 # tashfeenahmed

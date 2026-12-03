@@ -8,11 +8,11 @@ provenance_repos:
   - "BigPizzaV3/CodexPlusPlus"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "90688bf127241ceb"
-pushes_per_week: [1, 0, 0, 0, 0, 13, 16, 39, 0, 0, 3, 0, 2]
+pushes_per_week: [1, 0, 0, 0, 0, 13, 18, 37, 0, 0, 3, 0, 2]
 windows:
   "7d":
     pushes: 2
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "accounttool-macos"
+    title: "accounttool-macos"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "pixel-hub"
+    title: "pixel-hub"
+    description: "Local-first Windows desktop workspace for multi-agent engineering teams."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "Crimson-Thread-Pilgrimage"
+    title: "Crimson-Thread-Pilgrimage"
+    description: null
+    language: "GDScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "okbot"
+    title: "okbot"
+    description: "基于 AnyModelBot 的自定义中转增强版：自填 URL/Key、获取与测试模型、Windows EXE 安装包。"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-05"
+  - name: "DeepAICode2API"
+    title: "DeepAICode2API"
+    description: "DeepAI gateway with TempMail.lol, Claude Code/Codex compatibility and web Release updates"
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-07"
+  - name: "mirasim-register"
+    title: "mirasim-register"
+    description: "Unofficial Mirasim/Mirofish email signup panel with QQ IMAP OTP and invite chaining"
+    language: "Python"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-08-09"
 ---
 
 # superman2003

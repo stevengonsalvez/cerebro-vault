@@ -8,8 +8,8 @@ provenance_repos:
   - "agentscope-ai/QwenPaw"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "541318303a272608"
 pushes_per_week: [0, 2, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0]
@@ -76,7 +76,96 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "vibecode-anything"
+    title: "vibecode-anything"
+    description: "Vibecode any app from any reference — piece by piece, differentially verified against an automated oracle at every step."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "Micromouse"
+    title: "Micromouse"
+    description: "Autonomous STM32F411 Micromouse Robot (VNU-UET ELT3240) — Top 2 Achievement: 4.28s (after Top 1: 3.88s) | Firmware Frozen v1.0"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "antigravity-motion-studio"
+    title: "antigravity-motion-studio"
+    description: "Interactive showcase & workbench for the 20-tool Antigravity + Gemini 4 Neon Video & Motion Graphics stack"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "aurora-world"
+    title: "aurora-world"
+    description: "GPU-accelerated browser-native 3D open world built with Three.js WebGPU & TSL"
+    language: "TypeScript"
+    topics:
+      - "threejs"
+      - "tsl"
+      - "webgpu"
+      - "webgpu-shaders"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "survival-venture-01"
+    title: "survival-venture-01"
+    description: "ZeroEgress DevSec Suite — 100% client-side PII/HAR/AI-prompt sanitizer (RedacTrail) & GitHub Actions/Docker/K8s security + 2026 CI cost auditor (PipeGuard)"
+    language: "TypeScript"
+    topics:
+      - "ai-security"
+      - "cicd-security"
+      - "cis-benchmark"
+      - "client-side"
+      - "devsecops"
+      - "docker-security"
+      - "dockerfile-linter"
+      - "finops"
+      - "github-actions"
+      - "har-sanitizer"
+      - "kubernetes-security"
+      - "llm-security"
+      - "local-first"
+      - "pii-redaction"
+      - "pre-commit"
+      - "privacy"
+      - "sarif"
+      - "secret-scanner"
+      - "security-tools"
+      - "zero-egress"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-28"
+  - name: "sovana"
+    title: "sovana"
+    description: "Zero-dependency NASA JPL DE440s ephemeris, bi-temporal Vietnam GIS (63<->34), lunisolar calendar, Zi Wei Dou Shu/Bazi/I-Ching kernel & MCP server (TS + Python lockstep)"
+    language: "Python"
+    topics:
+      - "agent-skills"
+      - "astronomy"
+      - "bazi"
+      - "claude-code"
+      - "codex"
+      - "cursor-plugin"
+      - "iching"
+      - "jpl-de440"
+      - "lunar-calendar"
+      - "mcp-server"
+      - "model-context-protocol"
+      - "opencode"
+      - "python"
+      - "typescript"
+      - "vietnam"
+      - "vietnam-gis"
+      - "ziwei-doushu"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-26"
 ---
 
 # nguyenthanhthe

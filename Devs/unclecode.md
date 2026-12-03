@@ -8,11 +8,11 @@ provenance_repos:
   - "unclecode/crawl4ai"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "d46d1480c37c463a"
-pushes_per_week: [1, 3, 0, 4, 5, 4, 2, 3, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 3, 2, 2, 6, 3, 3, 2, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,81 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "crawl4ai"
+    title: "crawl4ai"
+    description: "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it."
+    language: "Python"
+    topics:
+      - "ai"
+      - "ai-agents"
+      - "crawl4ai-cloud"
+      - "crawler"
+      - "data-extraction"
+      - "llm"
+      - "markdown"
+      - "mcp"
+      - "open-source"
+      - "playwright"
+      - "python"
+      - "rag"
+      - "scraper"
+      - "web-crawler"
+      - "web-crawling"
+      - "web-scraping"
+    stars_fact: 88440
+    first_seen: "2026-08-31T06:00:05.898998+00:00"
+    last_push: "2026-11-30"
+  - name: "twikit"
+    title: "twikit"
+    description: "Maintained fork of d60/twikit with 2026 patches for X (formerly Twitter) internal API changes. Drop-in replacement: pip install git+https://github.com/unclecode/twikit.git"
+    language: "Python"
+    topics: []
+    stars_fact: 22
+    first_seen: null
+    last_push: "2026-05-17"
+  - name: "groqcall"
+    title: "groqcall"
+    description: "A Function Calls Proxy for Groq, the fastest AI alive!"
+    language: "Python"
+    topics: []
+    stars_fact: 210
+    first_seen: null
+    last_push: "2024-03-20"
+  - name: "reminder-hook"
+    title: "reminder-hook"
+    description: "Your coding agent forgets your rules past ~100k tokens. This puts them back, once every 64k."
+    language: "Shell"
+    topics:
+      - "ai-agents"
+      - "claude-code"
+      - "developer-tools"
+      - "hooks"
+      - "llm"
+      - "prompt-engineering"
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-08-16"
+  - name: "groqchat"
+    title: "groqchat"
+    description: "GroqChat: Local ChatGPT-like environment in your browser using best open model LLama 3.1 Series on the Grow fastest inference engine."
+    language: "HTML"
+    topics: []
+    stars_fact: 93
+    first_seen: null
+    last_push: "2024-08-09"
+  - name: "modelprint"
+    title: "modelprint"
+    description: "Who is really behind that API? Fingerprint any OpenAI-compatible endpoint in the browser: 9 infrastructure probes, side-by-side comparison, community-extensible."
+    language: "JavaScript"
+    topics:
+      - "ai-tools"
+      - "fingerprinting"
+      - "llm"
+      - "openrouter"
+    stars_fact: 140
+    first_seen: null
+    last_push: "2026-12-03"
 ---
 
 # unclecode

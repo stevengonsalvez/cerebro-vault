@@ -9,11 +9,11 @@ provenance_repos:
   - "apache/maka"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [2, 1, 19, 9, 5, 5, 12, 16, 0, 1, 3, 2, 0]
+pushes_per_week: [2, 3, 20, 9, 2, 5, 18, 10, 0, 2, 2, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,7 +77,72 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "rigs"
+    title: "rigs"
+    description: "Rigs is an Agent orchestration framework based on Rig"
+    language: "Rust"
+    topics:
+      - "agent"
+      - "agents"
+      - "ai"
+      - "orchestration"
+      - "orchestrator"
+      - "rig"
+    stars_fact: 21
+    first_seen: null
+    last_push: "2025-04-04"
+  - name: "skills"
+    title: "skills"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-11-09"
+  - name: "agent-finance"
+    title: "agent-finance"
+    description: "AI-agent-first market intelligence CLI for evidence-driven financial research."
+    language: "Rust"
+    topics:
+      - "ai-agent"
+      - "cli"
+      - "finance"
+      - "market-data"
+      - "rust"
+      - "trading"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-07-12"
+  - name: "sprig"
+    title: "sprig"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-28"
+  - name: "sprig-benchmarks"
+    title: "sprig-benchmarks"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-28"
+  - name: "opencode-gateway"
+    title: "opencode-gateway"
+    description: "Turn OpenCode into a local automation gateway with Telegram delivery, scheduled jobs, durable memory, and conversational ops."
+    language: "TypeScript"
+    topics:
+      - "gateway"
+      - "openclaw"
+      - "opencode"
+      - "opencode-plugin"
+      - "telegram"
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-04-25"
 ---
 
 # M4n5ter

@@ -8,16 +8,16 @@ provenance_repos:
   - "anomalyco/opencode"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [0, 0, 0, 2, 2, 15, 0, 7, 1, 1, 0, 15, 3]
+pushes_per_week: [0, 0, 0, 2, 2, 15, 1, 6, 2, 0, 0, 17, 1]
 windows:
   "7d":
-    pushes: 3
+    pushes: 1
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
+    pushes: 1
     distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 2
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -76,7 +76,65 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "dashsplat"
+    title: "dashsplat"
+    description: "Turn a car's dashcam footage into a 3D world you can drive through again: Gaussian splats, a 1 cm road atlas, tracked vehicles and a diffusion-repaired chase view."
+    language: "Python"
+    topics: []
+    stars_fact: 349
+    first_seen: null
+    last_push: "2026-11-22"
+  - name: "coastcap"
+    title: "coastcap"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 10
+    first_seen: null
+    last_push: "2026-07-29"
+  - name: "skills"
+    title: "skills"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 166
+    first_seen: null
+    last_push: "2026-11-01"
+  - name: "tagalong"
+    title: "tagalong"
+    description: "Tag @tagalongbot in any thread on X and the reply chain goes to your agent."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-26"
+  - name: "hark"
+    title: "hark"
+    description: "iPhone notifications, approvals, Live Activities, on-call paging and signed-in mini apps for developers and their agents."
+    language: "TypeScript"
+    topics:
+      - "ai-agents"
+      - "ios"
+      - "mcp"
+      - "notifications"
+      - "on-call"
+      - "webhooks"
+    stars_fact: 214
+    first_seen: null
+    last_push: "2026-11-20"
+  - name: "opencode.cafe"
+    title: "opencode.cafe"
+    description: "A plugin and extension cafe for OpenCode."
+    language: "TypeScript"
+    topics:
+      - "ai"
+      - "cafe"
+      - "community"
+      - "opencode"
+    stars_fact: 206
+    first_seen: null
+    last_push: "2026-05-21"
 ---
 
 # R44VC0RP

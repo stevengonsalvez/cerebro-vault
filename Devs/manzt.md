@@ -8,11 +8,11 @@ provenance_repos:
   - "astral-sh/uv"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [0, 1, 4, 4, 1, 9, 17, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 4, 5, 1, 8, 17, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,66 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "anywidget"
+    title: "anywidget"
+    description: "reusable widgets made easy"
+    language: "Python"
+    topics:
+      - "jupyter"
+      - "marimo"
+      - "python"
+      - "widgets"
+    stars_fact: 953
+    first_seen: null
+    last_push: "2026-11-06"
+  - name: "quak"
+    title: "quak"
+    description: "a scalable data profiler"
+    language: "TypeScript"
+    topics:
+      - "database"
+      - "dataframe"
+      - "jupyter"
+      - "python"
+      - "visualization"
+    stars_fact: 413
+    first_seen: null
+    last_push: "2026-07-17"
+  - name: "zarrita.js"
+    title: "zarrita.js"
+    description: "A JavaScript toolkit for working with chunked, compressed, n-dimensional arrays"
+    language: "TypeScript"
+    topics:
+      - "typescript"
+      - "zarr"
+    stars_fact: 162
+    first_seen: null
+    last_push: "2026-11-19"
+  - name: "juv"
+    title: "juv"
+    description: "Create, manage, and run Jupyter notebooks with their dependencies"
+    language: "Python"
+    topics: []
+    stars_fact: 324
+    first_seen: null
+    last_push: "2026-03-30"
+  - name: "python-machine-learning-marimo"
+    title: "python-machine-learning-marimo"
+    description: "Editable machine-learning lessons in marimo, exported to WebAssembly with bundled dependencies."
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-06"
+  - name: "cev-metrics"
+    title: "cev-metrics"
+    description: "rusty cev metrics"
+    language: "Rust"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-26"
 ---
 
 # manzt

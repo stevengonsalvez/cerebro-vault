@@ -8,8 +8,8 @@ provenance_repos:
   - "AlexsJones/llmfit"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "234088bc43763aa2"
 pushes_per_week: [1, 0, 2, 0, 0, 0, 4, 5, 0, 0, 0, 0, 0]
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "strix-snap"
+    title: "strix-snap"
+    description: "Snap packaging for Strix, an open-source AI penetration testing tool."
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "crossdesk-snap"
+    title: "crossdesk-snap"
+    description: "Snap packaging for CrossDesk, a lightweight cross-platform remote desktop app."
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "beszel-snap"
+    title: "beszel-snap"
+    description: "Snap packaging for Beszel, a lightweight server monitoring hub and agent."
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "zedis-snap"
+    title: "zedis-snap"
+    description: "Snap packaging for Zedis, a native Redis and Valkey client."
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-22"
+  - name: "zapfast-snap"
+    title: "zapfast-snap"
+    description: "Snap packaging for ZapFast, a native WhatsApp client."
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "ziggity-snap"
+    title: "ziggity-snap"
+    description: "Snap packaging for Ziggity, a keyboard-driven terminal interface for Git."
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
 ---
 
 # sidalit

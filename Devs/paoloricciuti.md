@@ -8,8 +8,8 @@ provenance_repos:
   - "anomalyco/opencode"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "ffccace0ba14fd15"
 pushes_per_week: [1, 0, 1, 1, 5, 0, 2, 1, 0, 0, 0, 0, 0]
@@ -76,7 +76,67 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "computer-build-me-an-app-v2026"
+    title: "computer-build-me-an-app-v2026"
+    description: "Slides for my talk \"Computer build me an app v2026\""
+    language: "Svelte"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-22"
+  - name: "sveltekit-view-transition"
+    title: "sveltekit-view-transition"
+    description: "Start using view transitions without any hassle!"
+    language: "TypeScript"
+    topics:
+      - "hacktoberfest"
+      - "svelte"
+      - "sveltekit"
+      - "view-transitions"
+      - "view-transitions-api"
+    stars_fact: 189
+    first_seen: null
+    last_push: "2026-11-02"
+  - name: "sveltekit-search-params"
+    title: "sveltekit-search-params"
+    description: "The easiest way to read and WRITE from query parameters in sveltekit."
+    language: "TypeScript"
+    topics:
+      - "hacktoberfest"
+      - "query-params"
+      - "search-params"
+      - "svelte"
+      - "svelte-store"
+      - "svelte-stores"
+      - "sveltekit"
+    stars_fact: 673
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "tmcp"
+    title: "tmcp"
+    description: "Typescript SDK to build MCP servers in an agnostic way"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 207
+    first_seen: null
+    last_push: "2026-11-26"
+  - name: "ricciuti.me"
+    title: "ricciuti.me"
+    description: "my personal website"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-22"
+  - name: "mcp-add"
+    title: "mcp-add"
+    description: "Universal cli to add an MCP server to a variety of clients"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 29
+    first_seen: null
+    last_push: "2026-03-17"
 ---
 
 # paoloricciuti

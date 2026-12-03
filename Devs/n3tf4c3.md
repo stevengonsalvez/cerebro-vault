@@ -8,11 +8,11 @@ provenance_repos:
   - "akitaonrails/ai-memory"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [2, 1, 3, 2, 1, 10, 2, 5, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 3, 1, 2, 1, 10, 6, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,68 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "tokenbar"
+    title: "tokenbar"
+    description: "Cota das assinaturas Claude, Codex e Antigravity na bandeja do Windows"
+    language: "TypeScript"
+    topics:
+      - "ai"
+      - "system-tray"
+      - "typescript"
+      - "windows"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-24"
+  - name: "datfrag"
+    title: "datfrag"
+    description: "Advanced Storage Utility"
+    language: "PowerShell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "awikabot"
+    title: "awikabot"
+    description: "Agentes autônomos de IA"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "n3tf4c3"
+    title: "n3tf4c3"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-11"
+  - name: "bytehalt"
+    title: "bytehalt"
+    description: "Windows Drive & Folder Security"
+    language: "Rust"
+    topics:
+      - "bitlocker"
+      - "rust"
+      - "security"
+      - "windows"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-26"
+  - name: "netlane"
+    title: "netlane"
+    description: "Diagnóstico de rede com IA para Windows"
+    language: "Rust"
+    topics:
+      - "ai"
+      - "networking"
+      - "pcap"
+      - "rust"
+      - "windows"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-26"
 ---
 
 # n3tf4c3

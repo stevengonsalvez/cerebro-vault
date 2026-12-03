@@ -8,11 +8,11 @@ provenance_repos:
   - "santifer/career-ops"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "b68d90c0788819fd"
-pushes_per_week: [1, 1, 30, 20, 7, 22, 1, 1, 0, 0, 0, 2, 0]
+pushes_per_week: [1, 5, 26, 22, 6, 21, 1, 1, 0, 0, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -92,7 +92,98 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "cv-santiago"
+    title: "cv-santiago"
+    description: "Interactive CV with AI chat integration. Built with React 19, TypeScript, Claude API. Chat with my AI avatar about my experience."
+    language: "HTML"
+    topics:
+      - "ai"
+      - "chatbot"
+      - "claude"
+      - "langfuse"
+      - "llm"
+      - "llmops"
+      - "observability"
+      - "portfolio"
+      - "react"
+      - "tailwindcss"
+      - "typescript"
+      - "vercel"
+      - "vite"
+    stars_fact: 872
+    first_seen: null
+    last_push: "2026-11-12"
+  - name: "jacobo-workflows"
+    title: "jacobo-workflows"
+    description: "7 production n8n workflows from Jacobo, a multi-agent AI system (WhatsApp + Voice). Open source by default."
+    language: null
+    topics:
+      - "ai-agents"
+      - "elevenlabs"
+      - "hitl"
+      - "multi-agent"
+      - "n8n"
+      - "tool-calling"
+      - "voice-ai"
+      - "whatsapp"
+    stars_fact: 171
+    first_seen: null
+    last_push: "2026-08-27"
+  - name: "warpchart"
+    title: "warpchart"
+    description: "Growth telemetry for any GitHub repository. A live star chart of your repo's journey through the worldwide ranking, with sound."
+    language: "TypeScript"
+    topics:
+      - "dashboard"
+      - "github-actions"
+      - "github-stars"
+      - "nextjs"
+      - "self-hosted"
+      - "star-history"
+      - "svg"
+      - "telemetry"
+    stars_fact: 21
+    first_seen: null
+    last_push: "2026-11-26"
+  - name: "claude-pulse"
+    title: "claude-pulse"
+    description: "SwiftBar plugin for macOS. Real-time Claude API usage monitoring with rate limit predictions and smart alerts."
+    language: "Shell"
+    topics:
+      - "api-usage"
+      - "claude"
+      - "macos"
+      - "monitoring"
+      - "rate-limiting"
+      - "swiftbar"
+    stars_fact: 10
+    first_seen: null
+    last_push: "2026-01-26"
+  - name: "career-ops-plugin-template"
+    title: "career-ops-plugin-template"
+    description: "Template for a career-ops community plugin (career-ops-plugin-<name>)"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 9
+    first_seen: null
+    last_push: "2026-06-29"
+  - name: "santifer-irepair"
+    title: "santifer-irepair"
+    description: "Astro-based programmatic SEO website that generated 15,500+ unique pages from an Airtable ERP, reaching 2,000 monthly clicks in Google Spain. Full source code + Node.js image pipeline."
+    language: "Astro"
+    topics:
+      - "airtable"
+      - "astro"
+      - "nodejs"
+      - "programmatic-seo"
+      - "seo"
+      - "tailwindcss"
+      - "typescript"
+      - "vercel"
+    stars_fact: 45
+    first_seen: null
+    last_push: "2026-08-27"
 ---
 
 # santifer

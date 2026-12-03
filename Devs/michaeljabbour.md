@@ -8,11 +8,11 @@ provenance_repos:
   - "AlexsJones/llmfit"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [1, 2, 6, 13, 14, 0, 3, 1, 0, 0, 1, 0, 0]
+pushes_per_week: [1, 2, 6, 15, 12, 0, 3, 1, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,66 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "onboarding-agent"
+    title: "onboarding-agent"
+    description: "A local browser guide and companion for getting started with AI coding agents."
+    language: "HTML"
+    topics:
+      - "ai-agents"
+      - "developer-tools"
+      - "local-first"
+      - "onboarding"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-19"
+  - name: "amplifier-capability-unslopper"
+    title: "amplifier-capability-unslopper"
+    description: "Unslopper: an Amplifier smart tool that removes AI design defaults from HTML, CSS and screenshots"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-16"
+  - name: "michaeljabbour.github.io"
+    title: "michaeljabbour.github.io"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-11"
+  - name: "amplifier-capability-arxivchecker"
+    title: "amplifier-capability-arxivchecker"
+    description: "A reusable Amplifier capability for turning completed studies into traceable LaTeX papers and reviewable arXiv source packages."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-03"
+  - name: "amplifier-capability-teaserkit"
+    title: "amplifier-capability-teaserkit"
+    description: "Re-shoot your product video from one storyboard, in three formats."
+    language: "Python"
+    topics:
+      - "amplifier"
+      - "ffmpeg"
+      - "playwright"
+      - "product-demo"
+      - "screen-recording"
+      - "smart-tools"
+      - "video"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-02"
+  - name: "amplifier-capability-delivery-packager"
+    title: "amplifier-capability-delivery-packager"
+    description: "Build a bounded local delivery archive from an explicitly reviewed file plan, with integrity and handoff metadata."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-02"
 ---
 
 # michaeljabbour

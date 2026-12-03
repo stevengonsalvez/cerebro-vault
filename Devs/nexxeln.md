@@ -8,11 +8,11 @@ provenance_repos:
   - "anomalyco/opencode"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [1, 0, 3, 6, 13, 2, 0, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [1, 0, 4, 10, 9, 1, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,83 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "talktui"
+    title: "talktui"
+    description: "presentations on the terminal"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 157
+    first_seen: null
+    last_push: "2026-06-29"
+  - name: "torrential"
+    title: "torrential"
+    description: "Find films and shows, and watch them on your computer, phone, or TV while they download."
+    language: "Rust"
+    topics:
+      - "ai-agents"
+      - "bittorrent"
+      - "cli"
+      - "libtorrent"
+      - "rust"
+      - "torrent"
+      - "tui"
+    stars_fact: 149
+    first_seen: null
+    last_push: "2026-11-17"
+  - name: "nexxel.dev"
+    title: "nexxel.dev"
+    description: "my personal website and blog"
+    language: "MDX"
+    topics:
+      - "blog"
+      - "mdx"
+      - "nextjs"
+      - "personal-website"
+      - "redis"
+      - "tailwindcss"
+      - "typescript"
+      - "vercel"
+    stars_fact: 281
+    first_seen: null
+    last_push: "2026-11-01"
+  - name: "nostakes"
+    title: "nostakes"
+    description: "Poker night with friends, in the browser."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "old-nexxel.dev"
+    title: "old-nexxel.dev"
+    description: "old personal website"
+    language: "TypeScript"
+    topics:
+      - "firebase"
+      - "framer-motion"
+      - "nextjs"
+      - "personal-website"
+      - "portfolio"
+      - "portfolio-website"
+      - "tailwindcss"
+      - "typescript"
+    stars_fact: 9
+    first_seen: null
+    last_push: "2022-08-07"
+  - name: "remix-blog"
+    title: "remix-blog"
+    description: "bare-bones blog app using remix, mdx and tailwindcss for styling"
+    language: "TypeScript"
+    topics:
+      - "blog"
+      - "mdx"
+      - "remix"
+      - "tailwindcss"
+      - "typescript"
+    stars_fact: 7
+    first_seen: null
+    last_push: "2022-04-13"
 ---
 
 # nexxeln

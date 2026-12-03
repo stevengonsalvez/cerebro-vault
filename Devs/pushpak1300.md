@@ -8,26 +8,26 @@ provenance_repos:
   - "agentskills/agentskills"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+repos_populated: true
+generated_at: "2026-12-03T15:14:49.943487+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [2, 6, 13, 7, 17, 13, 2, 3, 1, 0, 0, 2, 1]
+pushes_per_week: [3, 9, 10, 7, 16, 13, 4, 1, 1, 0, 0, 3, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
+  "30d":
+    pushes: 3
+    distinct_repos: 2
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
-  "30d":
-    pushes: 4
-    distinct_repos: 3
-    active_days: 4
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
   "90d":
     pushes: 67
     distinct_repos: 26
@@ -49,21 +49,21 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
+  "30d":
+    pushes: 3
+    distinct_repos: 2
+    pushes_per_repo: 1.5000
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
-  "30d":
-    pushes: 4
-    distinct_repos: 3
-    pushes_per_repo: 1.3333
-    active_days: 4
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
   "90d":
     pushes: 67
     distinct_repos: 26
@@ -76,7 +76,44 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "ai-chat"
+    title: "ai-chat"
+    description: "A modern AI chat starter kit built with Laravel, featuring real-time streaming responses using Prism, Inertia.js, Vue.js, and TailwindCSS."
+    language: "PHP"
+    topics: []
+    stars_fact: 383
+    first_seen: null
+    last_push: "2026-06-22"
+  - name: "pushpak1300"
+    title: "pushpak1300"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "pushpak1300.me"
+    title: "pushpak1300.me"
+    description: "Personal Website built from scratch using Nuxt and Tailwind"
+    language: "Vue"
+    topics:
+      - "nuxtjs"
+      - "portfolio-website"
+      - "tailwindcss"
+      - "typescript"
+      - "vue"
+    stars_fact: 14
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "cypress-mailpit"
+    title: "cypress-mailpit"
+    description: "Cypress Commands for Mailpit ✉️"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 18
+    first_seen: null
+    last_push: "2026-11-27"
 ---
 
 # pushpak1300
