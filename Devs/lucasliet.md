@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [0, 0, 2, 8, 12, 5, 3, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 3, 9, 9, 5, 3, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -118,7 +118,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-12-04"
   - name: "opencode-mem"
     title: "opencode-mem"
     description: "Memory persistence between sessions in project scope for opencode"

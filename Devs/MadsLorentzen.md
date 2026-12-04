@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "7af184c03e7ab7a7"
 pushes_per_week: [1, 0, 3, 2, 3, 0, 9, 0, 0, 0, 0, 0, 0]
@@ -84,7 +84,7 @@ repos:
     topics:
       - "config"
       - "github-config"
-    stars_fact: 20
+    stars_fact: 23
     first_seen: null
     last_push: "2026-04-17"
   - name: "superposed-folds"

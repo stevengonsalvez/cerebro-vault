@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "ef03efa8fa36c2ae"
 pushes_per_week: [5, 0, 2, 1, 0, 0, 4, 0, 0, 0, 0, 1, 0]
@@ -102,9 +102,9 @@ repos:
       - "web-crawler"
       - "web-scraping"
       - "web-search"
-    stars_fact: 5568
+    stars_fact: 5576
     first_seen: "2026-07-19T06:00:06.180682+00:00"
-    last_push: "2026-11-26"
+    last_push: "2026-12-04"
   - name: "diffdeck"
     title: "diffdeck"
     description: "DiffDeck: 🚀 Streamline Code Reviews and Collaboration with Smart Diffs, Security Scans, and AI-Ready Outputs!"
@@ -114,7 +114,7 @@ repos:
       - "go"
       - "golang"
       - "llm"
-    stars_fact: 50
+    stars_fact: 51
     first_seen: null
     last_push: "2024-12-30"
   - name: "KnockOutEZ"
@@ -124,7 +124,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-03"
   - name: "auto-content-downloader"
     title: "auto-content-downloader"
     description: "Very simple script for downloading massive amount of data automatically. You just drop in all the links you scraped and proxies (optional)."

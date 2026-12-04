@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "01cd6a498d377caf"
   - "0307ec1244417a61"
@@ -45,6 +45,7 @@ provenance:
   - "44423c0a85b4d691"
   - "4e2b4f1543d14800"
   - "557818547b5e5732"
+  - "56d181441129aabe"
   - "5744b97e5a176886"
   - "5dc7e9d03eb17a01"
   - "637ddeb38167e8ce"
@@ -104,7 +105,7 @@ provenance:
   - "fdc4cffb6fa79465"
   - "fe9e50bf2d5b21fe"
   - "ff1ca072bf39e471"
-pushes_per_week: [0, 0, 0, 2, 6, 185, 1, 20, 1, 0, 3, 1, 0]
+pushes_per_week: [0, 0, 0, 2, 21, 170, 1, 20, 1, 0, 3, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -114,9 +115,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
+    pushes: 4
     distinct_repos: 1
-    active_days: 4
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -149,10 +150,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
+    pushes: 4
     distinct_repos: 1
-    pushes_per_repo: 5.0000
-    active_days: 4
+    pushes_per_repo: 4.0000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -165,7 +166,7 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
-  - "provenance: 93 vault signal(s) — pass"
+  - "provenance: 94 vault signal(s) — pass"
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
@@ -198,7 +199,7 @@ repos:
       - "prompt-history"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-11-06"
+    last_push: "2026-11-27"
   - name: "pi-web"
     title: "pi-web"
     description: "Web UI for the pi coding agent"
@@ -209,7 +210,7 @@ repos:
       - "ui"
     stars_fact: 8
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-03"
   - name: "pi-anthropic"
     title: "pi-anthropic"
     description: "Anthropic system prompt sanitiser extension for pi"
@@ -220,7 +221,7 @@ repos:
       - "system-prompt"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-17"
+    last_push: "2026-12-01"
   - name: "pi-rust"
     title: "pi-rust"
     description: null

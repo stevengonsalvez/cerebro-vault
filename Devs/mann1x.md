@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [1, 8, 21, 51, 32, 36, 7, 6, 1, 0, 0, 4, 2]
+pushes_per_week: [1, 10, 29, 45, 33, 31, 7, 6, 1, 0, 0, 4, 2]
 windows:
   "7d":
     pushes: 2
@@ -77,12 +77,28 @@ reasons:
   - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "xollama"
+    title: "xollama"
+    description: "xollama — an ollama fork with the fixes and PRs upstream has not merged, and the opencoti-llamafile inference engine"
+    language: "Go"
+    topics: []
+    stars_fact: 24
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "omnimergekit"
+    title: "omnimergekit"
+    description: "Tools for model merging (omnimerge_v2), Gemma 4 MoE expert pruning, differential competence-map extraction, and GGUF quantization."
+    language: "Python"
+    topics: []
+    stars_fact: 9
+    first_seen: null
+    last_push: "2026-12-03"
   - name: "CPUDoc"
     title: "CPUDoc"
     description: null
     language: "C#"
     topics: []
-    stars_fact: 146
+    stars_fact: 147
     first_seen: null
     last_push: "2025-11-01"
   - name: "omk-model-optimizer"
@@ -92,15 +108,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-26"
-  - name: "xollama"
-    title: "xollama"
-    description: "xollama — an ollama fork with the fixes and PRs upstream has not merged, and the opencoti-llamafile inference engine"
-    language: "Go"
-    topics: []
-    stars_fact: 21
-    first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-01"
   - name: "automaticum"
     title: "automaticum"
     description: "Test harness for coding agents: orchestrated lanes, verdicts from harness-run oracles, built-in diagnostics"
@@ -108,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-04"
   - name: "BSManager"
     title: "BSManager"
     description: "VR Base Stations Manager for HMD"
@@ -117,14 +125,6 @@ repos:
     stars_fact: 27
     first_seen: null
     last_push: "2026-11-10"
-  - name: "foo_dsd_trellis"
-    title: "foo_dsd_trellis"
-    description: "foobar2000 DSD Trellis SDM DSP plugin — C/MSVC/Windows"
-    language: "C"
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-04-08"
 ---
 
 # mann1x

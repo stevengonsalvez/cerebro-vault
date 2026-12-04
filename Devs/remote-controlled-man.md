@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -99,7 +99,7 @@ repos:
       - "mcp"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-11-30"
   - name: "remote-controlled-man.github.io"
     title: "remote-controlled-man.github.io"
     description: "Steven Huang — projects, agent harnesses, evaluation, and notes"

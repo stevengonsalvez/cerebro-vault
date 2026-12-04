@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [1, 3, 3, 8, 4, 6, 0, 2, 0, 0, 0, 0, 1]
+pushes_per_week: [1, 3, 6, 5, 5, 5, 0, 2, 0, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -82,15 +82,27 @@ repos:
     description: "Tool to download models from Huggingface Hub and convert them to GGML/GGUF for llama.cpp"
     language: "Python"
     topics: []
-    stars_fact: 194
+    stars_fact: 193
     first_seen: null
     last_push: "2025-04-29"
+  - name: "sembrance"
+    title: "sembrance"
+    description: "a semantic line break formatter"
+    language: "Rust"
+    topics:
+      - "formatter"
+      - "markdown"
+      - "prose"
+      - "sembr"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
   - name: "Notifications"
     title: "Notifications"
     description: "Notification sounds."
     language: "Python"
     topics: []
-    stars_fact: 99
+    stars_fact: 100
     first_seen: null
     last_push: "2020-02-24"
   - name: "dot3k-c"
@@ -121,14 +133,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-03-27"
-  - name: "cachemoney"
-    title: "cachemoney"
-    description: "Extracts files from Chrome/Chromium/Electron cache."
-    language: "Python"
-    topics: []
-    stars_fact: 20
-    first_seen: null
-    last_push: "2023-03-22"
 ---
 
 # akx

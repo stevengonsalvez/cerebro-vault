@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "a50b0e08dbaee74a"
 pushes_per_week: [0, 0, 2, 0, 3, 3, 1, 0, 0, 0, 0, 0, 0]
@@ -92,7 +92,7 @@ repos:
       - "static-website"
     stars_fact: 138
     first_seen: null
-    last_push: "2026-11-12"
+    last_push: "2026-12-01"
   - name: "jsii-struct-builder"
     title: "jsii-struct-builder"
     description: "Build jsii structs with ease."

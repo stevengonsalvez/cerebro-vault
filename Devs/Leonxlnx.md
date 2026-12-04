@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "291d5eb46511b79f"
-pushes_per_week: [1, 15, 17, 3, 9, 27, 8, 8, 0, 0, 0, 2, 0]
+pushes_per_week: [2, 15, 16, 3, 9, 27, 8, 8, 0, 0, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -93,22 +93,17 @@ repos:
       - "landing-page"
       - "ui-design"
       - "web-design"
-    stars_fact: 122077
+    stars_fact: 125315
     first_seen: "2026-07-07T06:00:04.098731+00:00"
-    last_push: "2026-11-26"
-  - name: "imagegen-skills"
-    title: "imagegen-skills"
-    description: "Design image-generation skills for coding agents: website comps, mobile app screens, brand kits, and image-to-code."
-    language: "JavaScript"
-    topics:
-      - "agent-skills"
-      - "claude-code"
-      - "codex"
-      - "design"
-      - "image-generation"
-    stars_fact: 109
+    last_push: "2026-12-04"
+  - name: "claude-launchvideo"
+    title: "claude-launchvideo"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 202
     first_seen: null
-    last_push: "2026-10-19"
+    last_push: "2026-09-27"
   - name: "earshot"
     title: "earshot"
     description: "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source."
@@ -121,7 +116,7 @@ repos:
       - "sfx"
       - "sound-design"
       - "sound-effects"
-    stars_fact: 5919
+    stars_fact: 6416
     first_seen: null
     last_push: "2026-11-22"
   - name: "cook"
@@ -134,25 +129,37 @@ repos:
       - "codex"
       - "prompting"
       - "threejs"
-    stars_fact: 855
+    stars_fact: 1038
     first_seen: null
     last_push: "2026-10-31"
-  - name: "room-at-dawn"
-    title: "room-at-dawn"
-    description: "A photoreal bedroom at dawn, built entirely from code in three.js — procedural geometry and textures, path-traced baked light, 4K HDR film renderer."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 111
+  - name: "sable"
+    title: "sable"
+    description: "A desktop agentic development environment for Claude Code and Codex"
+    language: "TypeScript"
+    topics:
+      - "ai-agents"
+      - "claude-code"
+      - "codex"
+      - "electron"
+      - "react"
+      - "typescript"
+    stars_fact: 60
     first_seen: null
-    last_push: "2026-11-12"
-  - name: "escapement"
-    title: "escapement"
-    description: "A 36s cinematic short film made by Claude Code (Opus 5.5) driving Blender 5.2 headless from Python"
-    language: "Python"
-    topics: []
-    stars_fact: 186
+    last_push: "2026-12-04"
+  - name: "cinetic"
+    title: "cinetic"
+    description: "Cinematic launch films and motion design from code, directed by your coding agent."
+    language: "TypeScript"
+    topics:
+      - "agent-skills"
+      - "claude-code"
+      - "claude-skills"
+      - "launch-video"
+      - "motion-design"
+      - "remotion"
+    stars_fact: 1686
     first_seen: null
-    last_push: "2026-11-08"
+    last_push: "2026-11-29"
 ---
 
 # Leonxlnx

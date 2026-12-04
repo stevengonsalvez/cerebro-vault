@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "9d67ce648f6a8919"
 pushes_per_week: [2, 0, 6, 4, 5, 2, 5, 0, 0, 0, 0, 0, 0]
@@ -91,17 +91,9 @@ repos:
       - "nim"
       - "nvidia"
       - "open-source"
-    stars_fact: 63
+    stars_fact: 65
     first_seen: null
-    last_push: "2026-11-27"
-  - name: "dropship-buster"
-    title: "dropship-buster"
-    description: "🛡️ Zero-click dropshipping & scam detector Chrome extension with real factory supplier finder and Dockerized telemetry server."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-04"
   - name: "Smartschool-MCP"
     title: "Smartschool-MCP"
     description: "Smartschool MCP: A Model Context Protocol (MCP) server that enables seamless communication between AI agents and the Smartschool platform. 🧠"
@@ -113,26 +105,9 @@ repos:
       - "mcp"
       - "python"
       - "smartschool"
-    stars_fact: 8
+    stars_fact: 10
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "homewizard-cloud-ha"
-    title: "homewizard-cloud-ha"
-    description: "Home Assistant integration for HomeWizard P1 energy meter cloud streaming via WebSocket"
-    language: "Python"
-    topics:
-      - "home-assistant-integration"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "homewizard-cloud"
-    title: "homewizard-cloud"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-19"
+    last_push: "2026-12-01"
   - name: "Swimrankings"
     title: "Swimrankings"
     description: "🏊‍♂️ SwimRankings is a lightweight yet powerful Python library designed to streamline access to competitive swimming data from swimrankings.net. Whether you're a coach, athlete, analyst, or developer, this tool empowers you to retrieve race results, swimmer profiles, meet details, and performance times with just a few lines of code."
@@ -144,9 +119,34 @@ repos:
       - "sports-data"
       - "swimming"
       - "web-scraper"
-    stars_fact: 5
+    stars_fact: 6
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-01"
+  - name: "dropship-buster"
+    title: "dropship-buster"
+    description: "🛡️ Zero-click dropshipping & scam detector Chrome extension with real factory supplier finder and Dockerized telemetry server."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-23"
+  - name: "homewizard-cloud-ha"
+    title: "homewizard-cloud-ha"
+    description: "Home Assistant integration for HomeWizard P1 energy meter cloud streaming via WebSocket"
+    language: "Python"
+    topics:
+      - "home-assistant-integration"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "homewizard-cloud"
+    title: "homewizard-cloud"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-19"
 ---
 
 # MauroDruwel

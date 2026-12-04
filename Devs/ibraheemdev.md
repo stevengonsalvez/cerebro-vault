@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [0, 2, 9, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 5, 7, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,18 +77,6 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "matchit"
-    title: "matchit"
-    description: "A high performance, zero-copy URL router."
-    language: "Rust"
-    topics:
-      - "prefix-tree"
-      - "radix-tree"
-      - "router"
-      - "url"
-    stars_fact: 542
-    first_seen: null
-    last_push: "2026-04-08"
   - name: "modern-unix"
     title: "modern-unix"
     description: "A collection of modern/faster/saner alternatives to common unix commands."
@@ -101,9 +89,32 @@ repos:
       - "terminal"
       - "tools"
       - "unix"
-    stars_fact: 33037
+    stars_fact: 33042
     first_seen: null
     last_push: "2024-09-10"
+  - name: "matchit"
+    title: "matchit"
+    description: "A high performance, zero-copy URL router."
+    language: "Rust"
+    topics:
+      - "prefix-tree"
+      - "radix-tree"
+      - "router"
+      - "url"
+    stars_fact: 543
+    first_seen: null
+    last_push: "2026-04-08"
+  - name: "papaya"
+    title: "papaya"
+    description: "A fast and ergonomic concurrent hashmap for read-heavy workloads."
+    language: "Rust"
+    topics:
+      - "concurrent"
+      - "hashmap"
+      - "hashtable"
+    stars_fact: 965
+    first_seen: null
+    last_push: "2026-08-21"
   - name: "seize"
     title: "seize"
     description: "Fast, efficient, and robust memory reclamation for Rust."
@@ -113,20 +124,19 @@ repos:
       - "data-structures"
       - "garbage-collection"
       - "memory-management"
-    stars_fact: 482
+    stars_fact: 483
     first_seen: null
     last_push: "2025-09-13"
-  - name: "papaya"
-    title: "papaya"
-    description: "A fast and ergonomic concurrent hashmap for read-heavy workloads."
-    language: "Rust"
+  - name: "dotfiles"
+    title: "dotfiles"
+    description: "My dotfiles for zsh, vim, i3, polybar, alacritty ..."
+    language: "Shell"
     topics:
-      - "concurrent"
-      - "hashmap"
-      - "hashtable"
-    stars_fact: 963
+      - "archlinux"
+      - "dotfiles"
+    stars_fact: 27
     first_seen: null
-    last_push: "2026-08-21"
+    last_push: "2026-08-12"
   - name: "boxcar"
     title: "boxcar"
     description: "A concurrent, append-only vector."
@@ -135,18 +145,6 @@ repos:
     stars_fact: 216
     first_seen: null
     last_push: "2026-04-30"
-  - name: "astra"
-    title: "astra"
-    description: "Rust web servers without async/await."
-    language: "Rust"
-    topics:
-      - "http"
-      - "hyper"
-      - "rust"
-      - "server"
-    stars_fact: 226
-    first_seen: null
-    last_push: "2025-01-12"
 ---
 
 # ibraheemdev

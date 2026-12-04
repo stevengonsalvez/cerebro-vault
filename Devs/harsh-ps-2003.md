@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-11-30T07:04:11.061122+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [1, 1, 1, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -109,7 +109,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-03"
   - name: "escrow"
     title: "escrow"
     description: "Fedimint Escrow Module"

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "16389f32495280ea"
 pushes_per_week: [1, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,29 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "helixent"
+    title: "helixent"
+    description: "Helixent is a small library for building ReAct-style AI agent loops based on the Bun stack."
+    language: "TypeScript"
+    topics:
+      - "agent"
+      - "agent-loop"
+      - "ai"
+      - "bun"
+      - "cli"
+      - "coding"
+      - "skills"
+    stars_fact: 693
+    first_seen: null
+    last_push: "2026-05-21"
+  - name: "cli-gpt"
+    title: "cli-gpt"
+    description: "Translate human language to command line using ChatGPT."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 117
+    first_seen: null
+    last_push: "2023-03-15"
   - name: "movie-board"
     title: "movie-board"
     description: "Re-design and implement Douban Movie with React and Redux."
@@ -90,21 +113,6 @@ repos:
     stars_fact: 135
     first_seen: null
     last_push: "2022-02-12"
-  - name: "helixent"
-    title: "helixent"
-    description: "Helixent is a small library for building ReAct-style AI agent loops based on the Bun stack."
-    language: "TypeScript"
-    topics:
-      - "agent"
-      - "agent-loop"
-      - "ai"
-      - "bun"
-      - "cli"
-      - "coding"
-      - "skills"
-    stars_fact: 690
-    first_seen: null
-    last_push: "2026-05-21"
   - name: "agentara"
     title: "agentara"
     description: "Your 24/7 personal assistant powered by Claude Code and OpenAI Codex. Multi-channel messaging, long-term memory, skills, task scheduling, session management, and more — all running locally."
@@ -131,14 +139,6 @@ repos:
     stars_fact: 672
     first_seen: null
     last_push: "2023-03-07"
-  - name: "cli-gpt"
-    title: "cli-gpt"
-    description: "Translate human language to command line using ChatGPT."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 118
-    first_seen: null
-    last_push: "2023-03-15"
   - name: "air-charger"
     title: "air-charger"
     description: "AirCharger is an ESP32 based QI wireless charger. With Bluetooth connectivity, you can always check the battery level and other useful information from the built-in display."

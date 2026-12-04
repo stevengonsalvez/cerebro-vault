@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "4a45ac7a449df20e"
 pushes_per_week: [0, 1, 1, 1, 0, 0, 0, 2, 0, 0, 1, 0, 0]
@@ -77,32 +77,6 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "summond"
-    title: "summond"
-    description: "Schedule macOS background jobs without writing plists — a friendly CLI for launchd LaunchAgents and LaunchDaemons"
-    language: "Go"
-    topics:
-      - "launchctl"
-      - "macos"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "homebrew-summond"
-    title: "homebrew-summond"
-    description: "Summond Homebrew Formula"
-    language: "Ruby"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-18"
-  - name: "homebrew-commonplace"
-    title: "homebrew-commonplace"
-    description: "Homebrew tap for commonplace"
-    language: "Ruby"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-26"
   - name: "commonplace"
     title: "commonplace"
     description: "Self-hosted Readwise alternative: import Kindle and Xteink highlights, search them by keyword or meaning, and resurface a daily shuffle."
@@ -126,7 +100,33 @@ repos:
       - "semantic-search"
       - "sqlite"
       - "xteink"
-    stars_fact: 1
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "summond"
+    title: "summond"
+    description: "Schedule macOS background jobs without writing plists — a friendly CLI for launchd LaunchAgents and LaunchDaemons"
+    language: "Go"
+    topics:
+      - "launchctl"
+      - "macos"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "homebrew-summond"
+    title: "homebrew-summond"
+    description: "Summond Homebrew Formula"
+    language: "Ruby"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-18"
+  - name: "homebrew-commonplace"
+    title: "homebrew-commonplace"
+    description: "Homebrew tap for commonplace"
+    language: "Ruby"
+    topics: []
+    stars_fact: 0
     first_seen: null
     last_push: "2026-11-26"
   - name: "ankix"
@@ -148,7 +148,7 @@ repos:
       - "youtube"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-12-02"
   - name: "homebrew-ankix"
     title: "homebrew-ankix"
     description: "Homebrew tap for ankix"

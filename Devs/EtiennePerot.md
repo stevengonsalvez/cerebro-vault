@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [0, 0, 0, 0, 3, 10, 0, 4, 0, 0, 0, 0, 1]
+pushes_per_week: [0, 0, 0, 2, 1, 10, 0, 4, 0, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,14 +77,6 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "gladosvoicegen"
-    title: "gladosvoicegen"
-    description: "GLaDOS voice generator - Windows/Melodyne GUI automation code"
-    language: "Python"
-    topics: []
-    stars_fact: 216
-    first_seen: null
-    last_push: "2014-08-01"
   - name: "safe-code-execution"
     title: "safe-code-execution"
     description: "Code execution utilities for Open WebUI & Ollama"
@@ -93,9 +85,25 @@ repos:
       - "gvisor"
       - "ollama"
       - "openwebui"
-    stars_fact: 324
+    stars_fact: 325
     first_seen: null
     last_push: "2024-11-11"
+  - name: "splitfs"
+    title: "splitfs"
+    description: "FUSE filesystem that chunks files up."
+    language: "Go"
+    topics: []
+    stars_fact: 18
+    first_seen: null
+    last_push: "2018-07-01"
+  - name: "gladosvoicegen"
+    title: "gladosvoicegen"
+    description: "GLaDOS voice generator - Windows/Melodyne GUI automation code"
+    language: "Python"
+    topics: []
+    stars_fact: 216
+    first_seen: null
+    last_push: "2014-08-01"
   - name: "fuse-jna"
     title: "fuse-jna"
     description: "No-nonsense, actually-working Java bindings to FUSE using JNA."
@@ -120,14 +128,6 @@ repos:
     stars_fact: 71
     first_seen: null
     last_push: "2017-06-04"
-  - name: "crushfs"
-    title: "crushfs"
-    description: "Minimizes files without compromising integrity"
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2012-08-20"
 ---
 
 # EtiennePerot

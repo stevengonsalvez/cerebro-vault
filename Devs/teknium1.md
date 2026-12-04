@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
   - "ec2b8bd43eefd65f"
-pushes_per_week: [25, 107, 333, 98, 128, 70, 31, 71, 4, 5, 3, 20, 5]
+pushes_per_week: [28, 157, 282, 118, 111, 65, 34, 68, 7, 2, 5, 18, 5]
 windows:
   "7d":
     pushes: 5
@@ -61,10 +61,10 @@ automation:
     truncated: false
     sampled:
       - "0x7s0lt1/hermes-agent"
-      - "aadilghani1/hermes-agent"
+      - "1nc0gn30/hermes-agent"
       - "aean0x/hermes-agent"
       - "ajensenwaud/hermes-agent"
-      - "amekala/hermes-agent"
+      - "anpicasso/hermes-agent"
     upstreams:
       - "NousResearch/hermes-agent"
   prefilter: "rest_verified"

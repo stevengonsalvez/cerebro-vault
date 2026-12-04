@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "1be978947e68d1f2"
 pushes_per_week: [1, 1, 1, 11, 12, 4, 0, 2, 0, 0, 0, 0, 0]
@@ -101,7 +101,7 @@ repos:
       - "ranger"
       - "sam"
       - "scion"
-    stars_fact: 436
+    stars_fact: 437
     first_seen: null
     last_push: "2026-11-18"
   - name: "kozistr"

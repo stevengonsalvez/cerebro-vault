@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [3, 3, 13, 16, 4, 20, 21, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [3, 5, 12, 17, 2, 20, 21, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -93,7 +93,7 @@ repos:
       - "ratsinformationssystem"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-11-29"
   - name: "pep440-rs"
     title: "pep440-rs"
     description: "A library for python version numbers and specifiers, implementing PEP 440"
@@ -117,7 +117,7 @@ repos:
     topics: []
     stars_fact: 5
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-03"
   - name: "github-wikidata-bot"
     title: "github-wikidata-bot"
     description: "Updates Wikidata entries using metadata from github"
@@ -129,7 +129,7 @@ repos:
       - "wikidata-bot"
     stars_fact: 46
     first_seen: null
-    last_push: "2026-11-18"
+    last_push: "2026-11-29"
 ---
 
 # konstin

@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [8, 22, 22, 68, 76, 34, 12, 8, 7, 4, 10, 22, 1]
+pushes_per_week: [8, 30, 20, 67, 75, 30, 12, 8, 8, 3, 10, 22, 1]
 windows:
   "7d":
     pushes: 1
@@ -23,9 +23,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 42
+    pushes: 41
     distinct_repos: 7
-    active_days: 13
+    active_days: 12
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
@@ -58,10 +58,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 42
+    pushes: 41
     distinct_repos: 7
-    pushes_per_repo: 6.0000
-    active_days: 13
+    pushes_per_repo: 5.8571
+    active_days: 12
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
@@ -78,6 +78,14 @@ reasons:
   - "activity: 54 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "script"
+    title: "script"
+    description: "JavaScript implementation of Script, Bitcoin's scripting language."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 127
+    first_seen: null
+    last_push: "2022-01-24"
   - name: "semantic"
     title: "semantic"
     description: "A Python library for extracting semantic information from text, such as dates and numbers."
@@ -110,14 +118,6 @@ repos:
     stars_fact: 176
     first_seen: null
     last_push: "2024-06-10"
-  - name: "script"
-    title: "script"
-    description: "JavaScript implementation of Script, Bitcoin's scripting language."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 126
-    first_seen: null
-    last_push: "2022-01-24"
   - name: "online_boosting"
     title: "online_boosting"
     description: "A suite of boosting algorithms for the online learning setting."

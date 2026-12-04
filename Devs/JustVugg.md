@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "8a70d410b1973fe6"
-pushes_per_week: [3, 5, 24, 10, 21, 3, 15, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 8, 22, 10, 21, 2, 15, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,96 +82,122 @@ repos:
     description: "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own."
     language: "C"
     topics: []
-    stars_fact: 53622
+    stars_fact: 54589
     first_seen: "2026-11-03T07:00:47.945544+00:00"
-    last_push: "2026-11-26"
-  - name: "mnem"
-    title: "mnem"
-    description: "Memory as state, not search — deterministic, dependency-free memory for AI agents. The memory lives in a Markdown file."
+    last_push: "2026-12-03"
+  - name: "bunshin"
+    title: "bunshin"
+    description: "Linux desktops for AI agents, on our own microVM engine: a new desktop in milliseconds by copying a running one. KVM, MCP tools, local console."
+    language: "HTML"
+    topics:
+      - "agent-infrastructure"
+      - "ai-agents"
+      - "browser-automation"
+      - "c"
+      - "computer-use"
+      - "golang"
+      - "kvm"
+      - "linux-desktop"
+      - "mcp"
+      - "microvm"
+      - "sandbox"
+      - "virtual-machine"
+    stars_fact: 20
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "cubicle"
+    title: "cubicle"
+    description: "A pixel campus for your AI staff. Hire agents that run on your own Claude Code, Codex or a local model: each gets a desk, a branch of your project and a life of their own. Runs on your computer."
+    language: "JavaScript"
+    topics:
+      - "ai-agents"
+      - "claude-code"
+      - "codex"
+      - "developer-tools"
+      - "git-worktree"
+      - "llm"
+      - "local-first"
+      - "multi-agent"
+      - "nodejs"
+      - "ollama"
+      - "open-source"
+      - "pixel-art"
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "Wiredigg"
+    title: "Wiredigg"
+    description: "Wiredigg is a comprehensive network analysis tool with advanced security features designed for network administrators, security professionals, and IT enthusiasts. It provides real-time packet capture, protocol analysis, anomaly detection, and threat identification capabilities in a modern, user-friendly interface."
     language: "Python"
     topics:
-      - "agent-memory"
-      - "ai-agents"
-      - "llm"
-      - "markdown"
-      - "memory"
+      - "anomaly-detection"
+      - "cybersecurity"
+      - "gui"
+      - "intrusion-detection"
+      - "modern-ui"
+      - "network-analysis"
+      - "network-monitoring"
+      - "network-security"
+      - "network-tools"
+      - "open-source"
+      - "packet-capture"
+      - "packet-sniffer"
+      - "protocol-analysis"
       - "python"
-      - "state-management"
-      - "zero-dependencies"
-    stars_fact: 71
+      - "real-time-monitoring"
+      - "security-tools"
+      - "sniffer"
+      - "sysadmin"
+      - "threat-detection"
+    stars_fact: 32
     first_seen: null
-    last_push: "2026-07-06"
-  - name: "lumabri"
-    title: "lumabri"
-    description: "Run large AI models across your computers and servers. Powered by Colibri. Pure C."
-    language: "C"
+    last_push: "2025-11-13"
+  - name: "coocon"
+    title: "coocon"
+    description: "Sandboxed code execution daemon with enforced memory, CPU, and output limits. JSON API for humans and AI agents."
+    language: "Rust"
     topics:
-      - "c"
-      - "cluster-computing"
-      - "colibri"
-      - "distributed-inference"
-      - "llm-inference"
-      - "local-ai"
-      - "mixture-of-experts"
-      - "peer-to-peer"
-      - "self-hosted"
-    stars_fact: 235
+      - "agent-tools"
+      - "cli"
+      - "code-runner"
+      - "code-sandbox"
+      - "daemon"
+      - "developer-tools"
+      - "hardened"
+      - "limits"
+      - "local-execution"
+      - "python"
+      - "rust"
+      - "safe-execution"
+      - "security"
+    stars_fact: 14
     first_seen: null
-    last_push: "2026-11-26"
-  - name: "anybridge"
-    title: "anybridge"
-    description: "Any website, within reach of any agent. Captures a site's native WebMCP tools and generates the bridge from the live DOM when there are none, exposing both over MCP to Claude Code, Codex and any MCP client."
+    last_push: "2026-05-21"
+  - name: "dbcli"
+    title: "dbcli"
+    description: "Lightweight, agent-optimized database CLI with one-shot schema introspection, column profiling, and ERD generation."
     language: "Python"
     topics:
       - "agentic-ai"
+      - "ai"
       - "ai-agents"
-      - "browser-automation"
-      - "claude"
-      - "claude-code"
-      - "codex"
-      - "langchain"
-      - "llm-tools"
-      - "mcp"
-      - "model-context-protocol"
-      - "playwright"
-      - "python"
-      - "textual"
-      - "tui"
-      - "web-automation"
-      - "webmcp"
-    stars_fact: 29
-    first_seen: null
-    last_push: "2026-09-03"
-  - name: "flint"
-    title: "flint"
-    description: "Help AI agents use fewer tokens and keep more useful context. Reversible code, JSON and text compression, persistent memory, focused reads and version-aware edits."
-    language: "Python"
-    topics:
-      - "agent-memory"
-      - "ai-agents"
+      - "ai-infrastructure"
       - "cli"
-      - "code-compression"
-      - "coding-agents"
-      - "context-compression"
-      - "context-engineering"
+      - "context-optimization"
+      - "data-profiling"
+      - "database"
       - "developer-tools"
+      - "devtools"
+      - "duckdb"
       - "llm"
-      - "persistent-memory"
-      - "prompt-compression"
-      - "python"
-      - "reversible-compression"
-      - "token-optimization"
+      - "mysql"
+      - "postgresql"
+      - "schema"
+      - "sql"
+      - "sqlite"
     stars_fact: 16
     first_seen: null
-    last_push: "2026-10-21"
-  - name: "JustVugg"
-    title: "JustVugg"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 38
-    first_seen: null
-    last_push: "2026-11-20"
+    last_push: "2026-03-02"
 ---
 
 # JustVugg

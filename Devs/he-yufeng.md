@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "10a12acb9645adcc"
   - "78a5846a75cc0fbb"
-pushes_per_week: [5, 10, 10, 10, 19, 15, 4, 1, 1, 0, 1, 0, 0]
+pushes_per_week: [5, 11, 10, 14, 16, 13, 4, 1, 1, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,6 +79,38 @@ reasons:
   - "activity: 34 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "FindJobs-Agent"
+    title: "FindJobs-Agent"
+    description: "LLM-powered toolkit for skill analysis, AI interviews, resume scoring, and job structuring. Automates professional skill taxonomy and interview processes with adaptive difficulty."
+    language: "Python"
+    topics:
+      - "ai-agent"
+      - "crawler"
+      - "interview"
+      - "job-search"
+      - "llm"
+      - "python"
+      - "react"
+      - "resume"
+    stars_fact: 242
+    first_seen: null
+    last_push: "2026-10-23"
+  - name: "RepoWiki"
+    title: "RepoWiki"
+    description: "Open-source DeepWiki alternative — generate comprehensive wiki documentation for any codebase from terminal or browser"
+    language: "Python"
+    topics:
+      - "cli"
+      - "deepwiki"
+      - "documentation"
+      - "llm"
+      - "pagerank"
+      - "python"
+      - "react"
+      - "wiki"
+    stars_fact: 318
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "CoreCoder"
     title: "CoreCoder"
     description: "Minimal AI coding agent (~1,000 lines of Python) inspired by Claude Code. Works with any LLM. Think NanoGPT for coding agents. Formerly NanoCoder."
@@ -94,33 +126,47 @@ repos:
       - "llm"
       - "openai"
       - "python"
-    stars_fact: 1980
+    stars_fact: 1987
     first_seen: null
-    last_push: "2026-11-27"
-  - name: "RepoWiki"
-    title: "RepoWiki"
-    description: "Open-source DeepWiki alternative — generate comprehensive wiki documentation for any codebase from terminal or browser"
+    last_push: "2026-12-01"
+  - name: "CodeABC"
+    title: "CodeABC"
+    description: "AI-powered code reader for non-programmers | 码上懂 — 不用学编程，也能读懂代码"
     language: "Python"
     topics:
-      - "cli"
-      - "deepwiki"
-      - "documentation"
+      - "ai"
+      - "chinese"
+      - "code-explanation"
+      - "code-reader"
+      - "education"
+      - "fastapi"
       - "llm"
-      - "pagerank"
+      - "non-programmer"
       - "python"
       - "react"
-      - "wiki"
-    stars_fact: 312
+    stars_fact: 21
     first_seen: null
-    last_push: "2026-11-25"
-  - name: "he-yufeng"
-    title: "he-yufeng"
-    description: "Profile README"
-    language: null
-    topics: []
-    stars_fact: 4
+    last_push: "2026-11-05"
+  - name: "IslandEscape"
+    title: "IslandEscape"
+    description: "2D pixel-art survival trading game — four LLM-powered AI agents compete to escape the island"
+    language: "TypeScript"
+    topics:
+      - "ai-agents"
+      - "deepseek"
+      - "fastify"
+      - "game"
+      - "generative-agents"
+      - "llm"
+      - "llm-agents"
+      - "multi-agent"
+      - "pixijs"
+      - "simulation"
+      - "typescript"
+      - "vue3"
+    stars_fact: 10
     first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-08-04"
   - name: "ContractGuard"
     title: "ContractGuard"
     description: "AI agent that reads the fine print so you don't have to. Upload any contract → get red flags, unfair terms, and plain-English explanations in seconds."
@@ -136,43 +182,9 @@ repos:
       - "pdf"
       - "python"
       - "risk-analysis"
-    stars_fact: 153
+    stars_fact: 154
     first_seen: null
     last_push: "2026-10-22"
-  - name: "FindJobs-Agent"
-    title: "FindJobs-Agent"
-    description: "LLM-powered toolkit for skill analysis, AI interviews, resume scoring, and job structuring. Automates professional skill taxonomy and interview processes with adaptive difficulty."
-    language: "Python"
-    topics:
-      - "ai-agent"
-      - "crawler"
-      - "interview"
-      - "job-search"
-      - "llm"
-      - "python"
-      - "react"
-      - "resume"
-    stars_fact: 243
-    first_seen: null
-    last_push: "2026-10-23"
-  - name: "GitSense"
-    title: "GitSense"
-    description: "AI-powered open source contribution finder and repo radar"
-    language: "Python"
-    topics:
-      - "ai"
-      - "cli"
-      - "contribution"
-      - "developer-tools"
-      - "github"
-      - "good-first-issue"
-      - "issue-finder"
-      - "llm"
-      - "open-source"
-      - "python"
-    stars_fact: 91
-    first_seen: null
-    last_push: "2026-10-23"
 ---
 
 # he-yufeng

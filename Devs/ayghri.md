@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-11-29T07:04:44.914068+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "46f3c1d6124190bd"
 pushes_per_week: [0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -89,9 +89,17 @@ repos:
       - "claude-skills"
       - "developer-tools"
       - "productivity"
-    stars_fact: 62657
+    stars_fact: 64087
     first_seen: "2026-08-07T06:00:04.662798+00:00"
-    last_push: "2026-11-25"
+    last_push: "2026-12-01"
+  - name: "pyremark42"
+    title: "pyremark42"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
   - name: "overleaf-mcp"
     title: "overleaf-mcp"
     description: "Overleaf MCP: let AI agents operate on your Overleaf projects as real-time collaborators."
@@ -124,14 +132,6 @@ repos:
     stars_fact: 10
     first_seen: null
     last_push: "2026-04-01"
-  - name: "gpuwork"
-    title: "gpuwork"
-    description: null
-    language: "TeX"
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-04-08"
 ---
 
 # ayghri

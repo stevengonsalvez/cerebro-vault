@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "25764ed5c03fca05"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -102,7 +102,7 @@ repos:
       - "security-automation"
       - "threat-hunting"
       - "threat-intelligence"
-    stars_fact: 36835
+    stars_fact: 37131
     first_seen: "2026-08-19T06:00:14.375290+00:00"
     last_push: "2026-08-31"
   - name: "Privacy-Data-Protection-Skills"
@@ -130,7 +130,7 @@ repos:
       - "privacy-by-design"
       - "privacy-engineering"
       - "regulatory-compliance"
-    stars_fact: 347
+    stars_fact: 360
     first_seen: null
     last_push: "2026-03-16"
   - name: "cve-mcp-server"
@@ -156,33 +156,9 @@ repos:
       - "threat-intelligence"
       - "virustotal"
       - "vulnerability-management"
-    stars_fact: 1796
+    stars_fact: 1804
     first_seen: null
     last_push: "2026-10-01"
-  - name: "Malware-Sandbox-mcp"
-    title: "Malware-Sandbox-mcp"
-    description: "Detonate files & URLs in cloud malware sandboxes (Hybrid Analysis, tria.ge, ANY.RUN) and enrich IOCs across MalwareBazaar, ThreatFox, URLhaus, Feodo, URLScan & VirusTotal — straight from Claude. BYOK, async, MITRE ATT&CK."
-    language: "Python"
-    topics:
-      - "anyrun"
-      - "claude"
-      - "cybersecurity"
-      - "dfir"
-      - "fastmcp"
-      - "hybrid-analysis"
-      - "ioc"
-      - "malware-analysis"
-      - "malwarebazaar"
-      - "mcp"
-      - "mitre-attack"
-      - "model-context-protocol"
-      - "python"
-      - "sandbox"
-      - "security-tools"
-      - "threat-intelligence"
-    stars_fact: 37
-    first_seen: null
-    last_push: "2026-08-05"
   - name: "Threatswarm"
     title: "Threatswarm"
     description: "27 scope-enforced AI agents that run the full pentest kill-chain (recon → exploit → post-ex → DFIR → report) as a one-command Claude Code plugin. Backed by 754 MITRE-mapped skills."
@@ -208,9 +184,33 @@ repos:
       - "red-team"
       - "scope-enforcement"
       - "security-tools"
-    stars_fact: 101
+    stars_fact: 102
     first_seen: null
     last_push: "2026-04-29"
+  - name: "Malware-Sandbox-mcp"
+    title: "Malware-Sandbox-mcp"
+    description: "Detonate files & URLs in cloud malware sandboxes (Hybrid Analysis, tria.ge, ANY.RUN) and enrich IOCs across MalwareBazaar, ThreatFox, URLhaus, Feodo, URLScan & VirusTotal — straight from Claude. BYOK, async, MITRE ATT&CK."
+    language: "Python"
+    topics:
+      - "anyrun"
+      - "claude"
+      - "cybersecurity"
+      - "dfir"
+      - "fastmcp"
+      - "hybrid-analysis"
+      - "ioc"
+      - "malware-analysis"
+      - "malwarebazaar"
+      - "mcp"
+      - "mitre-attack"
+      - "model-context-protocol"
+      - "python"
+      - "sandbox"
+      - "security-tools"
+      - "threat-intelligence"
+    stars_fact: 38
+    first_seen: null
+    last_push: "2026-08-05"
   - name: "mcp-web-scrape"
     title: "mcp-web-scrape"
     description: "🚀 mcp-web-scrape — Clean, cache-aware web content fetcher for AI agents. Fetch any URL → extract readable content → return Markdown/JSON with citations. ⚡ Fast caching, 🤝 robots.txt compliant, 📝 Markdown-ready output, �� works with ChatGPT/Claude Desktop."

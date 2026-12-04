@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [6, 9, 5, 6, 11, 6, 12, 1, 0, 0, 0, 1, 1]
+pushes_per_week: [6, 10, 8, 3, 10, 6, 12, 1, 0, 0, 0, 1, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,6 +77,14 @@ reasons:
   - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ultrafaster"
+    title: "ultrafaster"
+    description: "The world's fastest Python type checker, implemented in raw ARM64 assembly."
+    language: "C++"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-08-05"
   - name: "typeshed-stats"
     title: "typeshed-stats"
     description: "Library and command-line tool to gather stats on typeshed packages"
@@ -88,7 +96,7 @@ repos:
       - "typing"
     stars_fact: 15
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-03"
   - name: "ty-redundant-conditions-talk"
     title: "ty-redundant-conditions-talk"
     description: "Source code and interactive demos for a talk on ty redundant-condition rules."
@@ -97,14 +105,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-09-10"
-  - name: "ultrafaster"
-    title: "ultrafaster"
-    description: "The world's fastest Python type checker, implemented in raw ARM64 assembly."
-    language: "C++"
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-08-05"
   - name: "AlexWaygood"
     title: "AlexWaygood"
     description: null

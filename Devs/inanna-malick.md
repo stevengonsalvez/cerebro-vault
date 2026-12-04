@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [0, 0, 4, 4, 3, 5, 18, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 5, 4, 2, 5, 18, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,22 +77,22 @@ reasons:
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "metacog"
-    title: "metacog"
-    description: "mcp tools for llm metacogntition"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 100
-    first_seen: null
-    last_push: "2026-09-11"
   - name: "agent-skills"
     title: "agent-skills"
     description: "Personal skills for capable agents and agent swarms"
     language: null
     topics: []
-    stars_fact: 40
+    stars_fact: 42
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-11-30"
+  - name: "metacog"
+    title: "metacog"
+    description: "mcp tools for llm metacogntition"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 103
+    first_seen: null
+    last_push: "2026-09-11"
   - name: "portia"
     title: "portia"
     description: null
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-16"
+    last_push: "2026-12-04"
   - name: "detect"
     title: "detect"
     description: null

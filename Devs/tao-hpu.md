@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -102,7 +102,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-11-28"
   - name: "llm-from-scratch"
     title: "llm-from-scratch"
     description: "从 0 到 1 手搓大模型:逐行中文讲解,从字符级 bigram 一路复现 GPT-2 124M(含交互式可视化)。A from-scratch LLM course in Chinese — build a Transformer by hand, then reproduce GPT-2 124M."
@@ -118,7 +118,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-01"
   - name: "body-whitepaper"
     title: "body-whitepaper"
     description: "体重白皮书：减脂与维持（body.fim.ai）"
@@ -126,7 +126,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-19"
+    last_push: "2026-11-28"
   - name: "who-mortality-statistical-analysis"
     title: "who-mortality-statistical-analysis"
     description: "MSAI Course Final Project - Statistical Analysis of WHO Global Health Estimates 2021"

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "759119abe3ffdb8f"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -95,17 +95,33 @@ repos:
       - "open-source"
       - "open-source-models"
       - "qlora"
-    stars_fact: 43513
+    stars_fact: 43906
     first_seen: "2026-06-23T06:00:02.600201+00:00"
-    last_push: "2026-11-27"
+    last_push: "2026-12-04"
+  - name: "Anima"
+    title: "Anima"
+    description: "Moved to here: https://github.com/lyogavin/airllm"
+    language: null
+    topics: []
+    stars_fact: 39
+    first_seen: null
+    last_push: "2024-08-01"
   - name: "godmodeanimation"
     title: "godmodeanimation"
     description: "2D Game Animation in God Mode"
     language: "Python"
     topics: []
-    stars_fact: 291
+    stars_fact: 292
     first_seen: null
     last_push: "2025-06-29"
+  - name: "Pistachio"
+    title: "Pistachio"
+    description: "Low latency, strong consistency, fault tolerant distributed key value store. Colocate data and compute to achieve best performance cloud compute."
+    language: "Java"
+    topics: []
+    stars_fact: 115
+    first_seen: null
+    last_push: "2015-06-14"
   - name: "train_your_own_sora"
     title: "train_your_own_sora"
     description: null
@@ -114,14 +130,6 @@ repos:
     stars_fact: 231
     first_seen: null
     last_push: "2024-03-07"
-  - name: "Anima"
-    title: "Anima"
-    description: "Moved to here: https://github.com/lyogavin/airllm"
-    language: null
-    topics: []
-    stars_fact: 38
-    first_seen: null
-    last_push: "2024-08-01"
   - name: "godmodeai-sprites-skill"
     title: "godmodeai-sprites-skill"
     description: null
@@ -130,14 +138,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-07-07"
-  - name: "Pistachio"
-    title: "Pistachio"
-    description: "Low latency, strong consistency, fault tolerant distributed key value store. Colocate data and compute to achieve best performance cloud compute."
-    language: "Java"
-    topics: []
-    stars_fact: 116
-    first_seen: null
-    last_push: "2015-06-14"
 ---
 
 # lyogavin

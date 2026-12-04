@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "0b6244279772ea4c"
-pushes_per_week: [0, 3, 0, 5, 3, 1, 0, 0, 0, 0, 0, 2, 0]
+pushes_per_week: [0, 3, 2, 4, 2, 1, 0, 0, 0, 0, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,58 +82,62 @@ repos:
     description: "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables."
     language: "Shell"
     topics: []
-    stars_fact: 170504
+    stars_fact: 173018
     first_seen: "2026-08-14T06:00:04.069258+00:00"
-    last_push: "2026-11-09"
-  - name: "agency-agents-app"
-    title: "agency-agents-app"
-    description: "Agency Agents is a small, native app for browsing, installing, and tracking the agent personas from msitarzewski/agency-agents across the AI coding tools you actually use."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1042
-    first_seen: null
-    last_push: "2026-11-17"
+    last_push: "2026-12-03"
   - name: "brew-browser"
     title: "brew-browser"
     description: "Homebrew is the standard package manager on macOS. brew-browser gives it a real native GUI."
     language: "Rust"
     topics: []
-    stars_fact: 1084
+    stars_fact: 1095
     first_seen: null
-    last_push: "2026-10-12"
+    last_push: "2026-12-02"
   - name: "agent-room"
     title: "agent-room"
     description: "Human control plane for supervising AI workers"
     language: "Go"
     topics: []
-    stars_fact: 10
+    stars_fact: 12
     first_seen: null
-    last_push: "2026-11-27"
-  - name: "anomalous-mac"
-    title: "anomalous-mac"
-    description: "System anomaly detection for macOS — Activity Monitor with a 'So what?' and 'Now what?' layer. On-device judgment via Apple Intelligence, safety-tiered actions, open source."
-    language: "Swift"
-    topics:
-      - "activity-monitor"
-      - "anomaly-detection"
-      - "apple-intelligence"
-      - "foundation-models"
-      - "macos"
-      - "menu-bar"
-      - "open-source"
-      - "swift"
-      - "swiftui"
-    stars_fact: 28
-    first_seen: null
-    last_push: "2026-10-07"
-  - name: "AutoAudio"
-    title: "AutoAudio"
-    description: "AutoAudio: a personal audiobook studio for Mac. Website and RSS project updates."
-    language: "CSS"
+    last_push: "2026-12-01"
+  - name: "agency-agents-app"
+    title: "agency-agents-app"
+    description: "Agency Agents is a small, native app for browsing, installing, and tracking the agent personas from msitarzewski/agency-agents across the AI coding tools you actually use."
+    language: "TypeScript"
     topics: []
-    stars_fact: 3
+    stars_fact: 1124
     first_seen: null
-    last_push: "2026-11-09"
+    last_push: "2026-11-28"
+  - name: "oneye"
+    title: "oneye"
+    description: "oneye exists because live video should not require permission. No sign-up forms. No terms of service. No content moderation team in a corporate office deciding what counts as news. You open a browser, you go live."
+    language: "HTML"
+    topics:
+      - "broadcasting"
+      - "decentralized"
+      - "live-streaming"
+      - "p2p"
+      - "sfu"
+      - "webrtc"
+    stars_fact: 31
+    first_seen: null
+    last_push: "2026-03-14"
+  - name: "fintick"
+    title: "fintick"
+    description: "Accountable financial event intelligence: measure the gap between a fast public stream and independent news confirmation."
+    language: "Python"
+    topics:
+      - "ai"
+      - "bluesky"
+      - "event-intelligence"
+      - "finance"
+      - "hermes"
+      - "python"
+      - "sqlite"
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-08-28"
 ---
 
 # msitarzewski

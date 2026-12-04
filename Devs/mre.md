@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "1f49d0119cedbc84"
-pushes_per_week: [1, 2, 8, 3, 2, 6, 4, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 3, 7, 3, 2, 6, 4, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,30 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "idiomatic-rust"
+    title: "idiomatic-rust"
+    description: "🦀 A peer-reviewed collection of articles/talks/repos which teach concise, idiomatic Rust."
+    language: "Rust"
+    topics:
+      - "ergonomics"
+      - "idiomatic"
+      - "idiomatic-rust"
+      - "rust"
+    stars_fact: 7923
+    first_seen: null
+    last_push: "2026-02-12"
+  - name: "mos6502"
+    title: "mos6502"
+    description: "Standard-compliant, no_std MOS 6502 emulator written in Rust with support for different variants (Revision A, NMOS 6502, Ricoh 2A03, 65C02)"
+    language: "Rust"
+    topics:
+      - "6502"
+      - "cpu"
+      - "emulator"
+      - "mos6502"
+    stars_fact: 113
+    first_seen: null
+    last_push: "2026-10-22"
   - name: "vscode-snippet"
     title: "vscode-snippet"
     description: "🐤 A Visual Studio Code extension for cheat.sh. Quickly and easily find code snippets for any language right inside your IDE."
@@ -89,18 +113,6 @@ repos:
     stars_fact: 256
     first_seen: null
     last_push: "2025-11-18"
-  - name: "idiomatic-rust"
-    title: "idiomatic-rust"
-    description: "🦀 A peer-reviewed collection of articles/talks/repos which teach concise, idiomatic Rust."
-    language: "Rust"
-    topics:
-      - "ergonomics"
-      - "idiomatic"
-      - "idiomatic-rust"
-      - "rust"
-    stars_fact: 7916
-    first_seen: null
-    last_push: "2026-02-12"
   - name: "cargo-inspect"
     title: "cargo-inspect"
     description: "Pssst!... see what Rust is doing behind the curtains 🕵🤫"
@@ -136,15 +148,7 @@ repos:
       - "vim"
     stars_fact: 7
     first_seen: null
-    last_push: "2026-11-12"
-  - name: "endler.dev"
-    title: "endler.dev"
-    description: "My personal website"
-    language: "HTML"
-    topics: []
-    stars_fact: 112
-    first_seen: null
-    last_push: "2026-11-06"
+    last_push: "2026-11-30"
 ---
 
 # mre

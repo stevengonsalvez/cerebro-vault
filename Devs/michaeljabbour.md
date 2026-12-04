@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [1, 2, 6, 15, 12, 0, 3, 1, 0, 0, 1, 0, 0]
+pushes_per_week: [1, 4, 11, 10, 10, 0, 3, 1, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,26 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "amplifier-capability-security"
+    title: "amplifier-capability-security"
+    description: "A portable agent skill for evidence-based security diagnosis, safe remediation and plain-language reporting, with an Amplifier bundle, recipes, scenario fixtures and a grader."
+    language: "Python"
+    topics:
+      - "agent-skills"
+      - "amplifier"
+      - "post-quantum-cryptography"
+      - "security"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "amplifier-capability-smart-status"
+    title: "amplifier-capability-smart-status"
+    description: "A plain STATUS.md project board for any agent harness: progress grid, parallel work, blockers, what waits on you, shown when a report is due."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "onboarding-agent"
     title: "onboarding-agent"
     description: "A local browser guide and companion for getting started with AI coding agents."
@@ -86,7 +106,7 @@ repos:
       - "developer-tools"
       - "local-first"
       - "onboarding"
-    stars_fact: 0
+    stars_fact: 1
     first_seen: null
     last_push: "2026-11-19"
   - name: "amplifier-capability-unslopper"
@@ -113,29 +133,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-03"
-  - name: "amplifier-capability-teaserkit"
-    title: "amplifier-capability-teaserkit"
-    description: "Re-shoot your product video from one storyboard, in three formats."
-    language: "Python"
-    topics:
-      - "amplifier"
-      - "ffmpeg"
-      - "playwright"
-      - "product-demo"
-      - "screen-recording"
-      - "smart-tools"
-      - "video"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-02"
-  - name: "amplifier-capability-delivery-packager"
-    title: "amplifier-capability-delivery-packager"
-    description: "Build a bounded local delivery archive from an explicitly reviewed file plan, with integrity and handoff metadata."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-02"
 ---
 
 # michaeljabbour

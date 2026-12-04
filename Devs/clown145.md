@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-01T07:05:36.119326+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [0, 0, 2, 24, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 5, 21, 0, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "cardputer_adv_ssh"
+    title: "cardputer_adv_ssh"
+    description: "Native ESP-IDF SSH terminal firmware for M5Stack Cardputer-Adv"
+    language: "C"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-07-05"
+  - name: "astrbot_plugin_galplayer"
+    title: "astrbot_plugin_galplayer"
+    description: "Astrbot的推galgame插件"
+    language: "Python"
+    topics: []
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-05-02"
   - name: "qflarebot-plugin-email"
     title: "qflarebot-plugin-email"
     description: "QFlareBot 外置邮件插件，供其他插件和 Agent 通过 Cloudflare Email Sending 发信。"
@@ -110,24 +126,7 @@ repos:
       - "qflarebot-plugin"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-04"
-  - name: "qflarebot-plugin-image-info"
-    title: "qflarebot-plugin-image-info"
-    description: "QFlareBot 图片信息插件：EXIF、拍摄参数、GPS 地址查询与 T2I 信息卡片"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-01"
-  - name: "qflarebot-plugin-pixiv"
-    title: "qflarebot-plugin-pixiv"
-    description: "Pixiv 随机美图 / 作品详情查询（pixiv.yuki.sh 第三方图床）— qqbot-workers 插件"
-    language: "TypeScript"
-    topics:
-      - "qflarebot-plugin"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-01"
+    last_push: "2026-11-29"
 ---
 
 # clown145

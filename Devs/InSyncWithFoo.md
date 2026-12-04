@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "30e283a9b3f70e35"
 pushes_per_week: [1, 1, 4, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-04"
   - name: "a-n-plus-b"
     title: "a-n-plus-b"
     description: "A toy parser for the An+B CSS microsyntax"

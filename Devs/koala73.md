@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "5fce3c914fe93bcc"
-pushes_per_week: [12, 31, 56, 33, 43, 21, 27, 11, 3, 2, 4, 2, 0]
+pushes_per_week: [14, 31, 59, 33, 42, 17, 27, 11, 3, 2, 4, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,7 +79,7 @@ reasons:
 repos:
   - name: "worldmonitor"
     title: "worldmonitor"
-    description: "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface"
+    description: "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
     language: "TypeScript"
     topics:
       - "agent"
@@ -95,9 +95,17 @@ repos:
       - "osint"
       - "palantir"
       - "situation"
-    stars_fact: 91242
+    stars_fact: 91468
     first_seen: "2026-08-01T06:00:04.424073+00:00"
-    last_push: "2026-11-27"
+    last_push: "2026-12-04"
+  - name: "worldmonitor-antigravity"
+    title: "worldmonitor-antigravity"
+    description: "WorldMonitor plugin for Google Antigravity: live global intelligence MCP server and skills (MIT). Mirrored from koala73/worldmonitor/antigravity-plugin."
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "whoopskill"
     title: "whoopskill"
     description: "CLI to Get Whoop wearable data via Rest API, perfect for Agents to be taught as a SKILL"
@@ -130,14 +138,6 @@ repos:
     stars_fact: 3
     first_seen: null
     last_push: "2026-03-09"
-  - name: "reservewithgoogle-skill"
-    title: "reservewithgoogle-skill"
-    description: null
-    language: "Shell"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-02-01"
 ---
 
 # koala73

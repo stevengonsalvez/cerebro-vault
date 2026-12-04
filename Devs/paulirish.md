@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "301f2d14985e5303"
   - "a4978faa7e166cdb"
-pushes_per_week: [1, 1, 0, 2, 5, 7, 8, 0, 2, 0, 1, 0, 0]
+pushes_per_week: [1, 1, 1, 4, 2, 7, 8, 0, 2, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -24,9 +24,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
+    pushes: 2
     distinct_repos: 1
-    active_days: 3
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -59,10 +59,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
+    pushes: 2
     distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 3
+    pushes_per_repo: 2.0000
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -79,42 +79,50 @@ reasons:
   - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "headless-cat-n-mouse"
+    title: "headless-cat-n-mouse"
+    description: "Is headless chrome currently detectable? Let's pit the detections and detection evasions against eachother."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 654
+    first_seen: null
+    last_push: "2021-06-05"
   - name: "chrome-capture"
     title: "chrome-capture"
     description: "60-120fps / 2160p tab video/audio capture from Chrome"
     language: "TypeScript"
     topics: []
-    stars_fact: 565
+    stars_fact: 577
     first_seen: null
     last_push: "2026-11-17"
+  - name: "jQuery-miniplugins"
+    title: "jQuery-miniplugins"
+    description: "assorted snippets and plugins"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 49
+    first_seen: null
+    last_push: "2011-02-20"
   - name: "lite-youtube-embed"
     title: "lite-youtube-embed"
     description: "A faster youtube embed."
     language: "HTML"
     topics: []
-    stars_fact: 6355
+    stars_fact: 6357
     first_seen: null
     last_push: "2026-11-16"
-  - name: "speedline"
-    title: "speedline"
-    description: "Calculate the speed index from devtools performance trace"
+  - name: "trace.cafe"
+    title: "trace.cafe"
+    description: "easy webperf trace sharing"
     language: "JavaScript"
-    topics: []
-    stars_fact: 811
-    first_seen: null
-    last_push: "2025-11-11"
-  - name: "pwmetrics"
-    title: "pwmetrics"
-    description: "Progressive web metrics at your fingertipz"
-    language: "TypeScript"
     topics:
-      - "lighthouse"
-      - "metrics"
-      - "performance"
+      - "chrome-devtools"
+      - "profiling"
+      - "tracing"
       - "webperf"
-    stars_fact: 1236
+    stars_fact: 144
     first_seen: null
-    last_push: "2022-12-09"
+    last_push: "2026-10-31"
   - name: "git-open"
     title: "git-open"
     description: "Type `git open` to open the GitHub page or website for a repository in your browser."
@@ -125,17 +133,9 @@ repos:
       - "github"
       - "gitlab"
       - "shell"
-    stars_fact: 3466
+    stars_fact: 3468
     first_seen: null
     last_push: "2026-05-25"
-  - name: "memory-stats.js"
-    title: "memory-stats.js"
-    description: "minimal monitor for JS Heap Size via performance.memory"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 2087
-    first_seen: null
-    last_push: "2015-07-03"
 ---
 
 # paulirish

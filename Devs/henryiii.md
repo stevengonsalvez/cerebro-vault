@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [2, 3, 12, 12, 10, 3, 3, 0, 0, 0, 0, 0, 1]
+pushes_per_week: [2, 9, 9, 14, 6, 2, 3, 0, 0, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -82,38 +82,9 @@ repos:
     description: "Daily automatic mirror of SchemaStore for validate-pyproject"
     language: "Python"
     topics: []
-    stars_fact: 8
+    stars_fact: 7
     first_seen: null
-    last_push: "2026-11-26"
-  - name: "level-up-your-python"
-    title: "level-up-your-python"
-    description: "Course over intermediate Python"
-    language: "Jupyter Notebook"
-    topics:
-      - "pyhep"
-      - "pyhep-2021"
-    stars_fact: 130
-    first_seen: null
-    last_push: "2026-10-26"
-  - name: "skills"
-    title: "skills"
-    description: "Some agent skills that are useful for coding."
-    language: "Python"
-    topics: []
-    stars_fact: 10
-    first_seen: null
-    last_push: "2026-11-07"
-  - name: "flake8-lazy"
-    title: "flake8-lazy"
-    description: "Detect modules that can be lazy imported in Python 3.15+"
-    language: "Python"
-    topics:
-      - "flake8"
-      - "lazy"
-      - "python"
-    stars_fact: 25
-    first_seen: null
-    last_push: "2026-11-03"
+    last_push: "2026-12-02"
   - name: "check-sdist"
     title: "check-sdist"
     description: "Check to see if an SDist matches Git"
@@ -121,17 +92,43 @@ repos:
     topics:
       - "packaging"
       - "python"
-    stars_fact: 12
+    stars_fact: 11
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "flake8-errmsg"
+    title: "flake8-errmsg"
+    description: "Flake8 checker for raw literals inside raises."
+    language: "Python"
+    topics: []
+    stars_fact: 18
     first_seen: null
     last_push: "2026-11-02"
-  - name: "henryiii-agc"
-    title: "henryiii-agc"
-    description: "My version of the AGC, with pelican"
-    language: "Python"
+  - name: "level-up-your-python"
+    title: "level-up-your-python"
+    description: "Course over intermediate Python"
+    language: "Jupyter Notebook"
+    topics:
+      - "pyhep"
+      - "pyhep-2021"
+    stars_fact: 129
+    first_seen: null
+    last_push: "2026-10-26"
+  - name: "python-performance-minicourse"
+    title: "python-performance-minicourse"
+    description: "Mini-course at Princeton on High Performance Python"
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 82
+    first_seen: null
+    last_push: "2026-10-20"
+  - name: "aoc2026"
+    title: "aoc2026"
+    description: "Learning Go for AoC 2026"
+    language: "Go"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-10-30"
+    last_push: "2026-12-04"
 ---
 
 # henryiii

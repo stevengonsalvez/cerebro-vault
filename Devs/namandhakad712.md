@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "1a4e40e8e8763b4b"
-pushes_per_week: [0, 0, 5, 0, 4, 2, 3, 4, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 4, 1, 3, 2, 3, 4, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,41 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Chaukas"
+    title: "Chaukas"
+    description: "Offline-first scam shield for India — INT4 on-device neural model (Qwen3-0.6B, 393MB) + rule engine + optional OpenAI-compatible online second opinion. 9 Indian languages. Digital-arrest, UPI-trap, KYC-fraud detection for budget Android phones."
+    language: "Kotlin"
+    topics:
+      - "android"
+      - "cybersecurity"
+      - "digital-arrest"
+      - "edge-ai"
+      - "fraud-detection"
+      - "fraud-prevention"
+      - "frugal-ai"
+      - "india"
+      - "instant"
+      - "jetpack-compose"
+      - "kotlin"
+      - "material3"
+      - "multilingual"
+      - "on-device-ai"
+      - "onnx"
+      - "openai-compatible"
+      - "quantization"
+      - "scam-prevention"
+      - "upi-fraud"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "Subterra-SAR"
+    title: "Subterra-SAR"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
   - name: "Mirage"
     title: "Mirage"
     description: "Open-source tripwires and decoys against AI attack agents: see who scouts your site, waste their time, never break your traffic. Fail-open by design."
@@ -94,7 +129,7 @@ repos:
       - "waf"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-02"
   - name: "whisperflow"
     title: "whisperflow"
     description: "WhisperFlow — open-source, local-first AI voice dictation. Your voice, your models, your machine. (whisper.cpp + llama.cpp + HuggingFace)"
@@ -128,33 +163,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-03"
-  - name: "Coding-Harness-Portfolio"
-    title: "Coding-Harness-Portfolio"
-    description: "Coding TUI Harness styles portfolio"
-    language: "JavaScript"
-    topics:
-      - "ascii-art"
-      - "coding-harness"
-      - "html-css-javascript"
-      - "minimal"
-      - "portfolio-website"
-      - "terminal-ui"
-      - "tui"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-09"
-  - name: "flexi-world-map"
-    title: "flexi-world-map"
-    description: "Half-Life , hackclub project (CAD Model)"
-    language: null
-    topics:
-      - "cad"
-      - "flexible"
-      - "hackclub"
-      - "world-map"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-19"
 ---
 
 # namandhakad712

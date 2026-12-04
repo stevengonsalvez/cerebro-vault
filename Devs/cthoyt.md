@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [1, 11, 15, 33, 14, 21, 2, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 12, 19, 28, 17, 17, 2, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,41 @@ reasons:
   - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ssslm"
+    title: "ssslm"
+    description: "A simple standard for sharing literal mappings (SSSLM)"
+    language: "Python"
+    topics:
+      - "controlled-vocabularies"
+      - "literal-mappings"
+      - "ner"
+      - "nlp"
+      - "ontologies"
+      - "semantic-web"
+      - "thesauri"
+      - "thesaurus"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "chembl-downloader"
+    title: "chembl-downloader"
+    description: "⚗️ Write reproducible code for getting and processing ChEMBL"
+    language: "Jupyter Notebook"
+    topics:
+      - "bioinformatics"
+      - "chembl"
+      - "cheminformatics"
+      - "chemogenomics"
+      - "chemometrics"
+      - "machine-learning"
+      - "pharmacology"
+      - "proteochemometrics"
+      - "python"
+      - "reproducible-research"
+      - "toxicology"
+    stars_fact: 95
+    first_seen: null
+    last_push: "2025-09-14"
   - name: "rorio"
     title: "rorio"
     description: "Convert the Research Organization Registry (ROR) into an OWL instance ontology"
@@ -111,25 +146,6 @@ repos:
     stars_fact: 47
     first_seen: null
     last_push: "2026-04-13"
-  - name: "chembl-downloader"
-    title: "chembl-downloader"
-    description: "Write reproducible code for getting and processing ChEMBL"
-    language: "Jupyter Notebook"
-    topics:
-      - "bioinformatics"
-      - "chembl"
-      - "cheminformatics"
-      - "chemogenomics"
-      - "chemometrics"
-      - "machine-learning"
-      - "pharmacology"
-      - "proteochemometrics"
-      - "python"
-      - "reproducible-research"
-      - "toxicology"
-    stars_fact: 95
-    first_seen: null
-    last_push: "2025-09-14"
   - name: "obo-community-health"
     title: "obo-community-health"
     description: "🫀 Check the OBO Foundry repositories to see what's going on"
@@ -138,35 +154,7 @@ repos:
       - "obofoundry"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-11-22"
-  - name: "cthoyt.github.io"
-    title: "cthoyt.github.io"
-    description: "My personal website, served at https://cthoyt.com"
-    language: "HTML"
-    topics:
-      - "artificial-intelligence"
-      - "biocuration"
-      - "bioinformatics"
-      - "biological-expression-language"
-      - "cheminformatics"
-      - "deep-learning"
-      - "drug-discovery"
-      - "drug-repurposing"
-      - "drug-synergy"
-      - "knowledge-graph-embeddings"
-      - "knowledge-graphs"
-      - "machine-learning"
-      - "obofoundry"
-      - "ontologies"
-      - "proteochemometrics"
-      - "target-prioritization"
-      - "target-validation"
-      - "toxicology"
-      - "utterances"
-      - "wikidata"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-20"
+    last_push: "2026-11-29"
 ---
 
 # cthoyt

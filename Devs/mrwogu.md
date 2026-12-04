@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [3, 14, 17, 10, 6, 0, 4, 1, 1, 0, 0, 0, 0]
+pushes_per_week: [3, 17, 14, 10, 6, 0, 4, 1, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,24 +77,6 @@ reasons:
   - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "hassio-addons"
-    title: "hassio-addons"
-    description: "Home Assistant add-on wrappers around upstream projects with automated releases and security gates."
-    language: "Shell"
-    topics:
-      - "authentik"
-      - "bonds"
-      - "gluetun"
-      - "hassio"
-      - "home-assistant"
-      - "home-assistant-addon"
-      - "n8n"
-      - "stirling-pdf"
-      - "traefik"
-      - "tududi"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-23"
   - name: "promptscript"
     title: "promptscript"
     description: "Prompt-as-Code for Enterprise AI. Standardize, audit, and deploy instructions across any AI coding assistant."
@@ -116,7 +98,25 @@ repos:
       - "promptops"
       - "promptscript"
       - "typescript"
-    stars_fact: 324
+    stars_fact: 325
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "hassio-addons"
+    title: "hassio-addons"
+    description: "Home Assistant add-on wrappers around upstream projects with automated releases and security gates."
+    language: "Shell"
+    topics:
+      - "authentik"
+      - "bonds"
+      - "gluetun"
+      - "hassio"
+      - "home-assistant"
+      - "home-assistant-addon"
+      - "n8n"
+      - "stirling-pdf"
+      - "traefik"
+      - "tududi"
+    stars_fact: 3
     first_seen: null
     last_push: "2026-11-23"
   - name: "logstrip"
@@ -139,7 +139,7 @@ repos:
       - "zero-dependency"
     stars_fact: 8
     first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-12-02"
   - name: "factory-droid-openai"
     title: "factory-droid-openai"
     description: "Unofficial OpenAI-compatible bridge for Factory Droid"
@@ -174,7 +174,7 @@ repos:
       - "xiaomi"
     stars_fact: 12
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-03"
   - name: "PoolMind"
     title: "PoolMind"
     description: "PoolMind — Open-source computer vision system for pool games."

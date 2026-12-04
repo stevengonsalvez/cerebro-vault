@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "d2a13eb5e04b724b"
-pushes_per_week: [32, 48, 128, 131, 116, 179, 53, 68, 1, 0, 8, 16, 3]
+pushes_per_week: [32, 66, 121, 141, 102, 172, 53, 68, 1, 1, 7, 17, 2]
 windows:
   "7d":
     pushes: 3
@@ -88,9 +88,33 @@ repos:
       - "developer-tools"
       - "git"
       - "worktrees"
-    stars_fact: 12784
+    stars_fact: 12924
     first_seen: "2026-11-03T07:00:47.946136+00:00"
-    last_push: "2026-11-27"
+    last_push: "2026-12-04"
+  - name: "leaf"
+    title: "leaf"
+    description: "Generative UI for your agent"
+    language: "Python"
+    topics: []
+    stars_fact: 9
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "sparkjoy"
+    title: "sparkjoy"
+    description: "A Claude Code plugin that lets Claude decide when to compact"
+    language: "Python"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "cargo-affected"
+    title: "cargo-affected"
+    description: "Run only the Rust tests affected by your changes."
+    language: "Rust"
+    topics: []
+    stars_fact: 10
+    first_seen: null
+    last_push: "2026-12-03"
   - name: "sparkjoy-assets"
     title: "sparkjoy-assets"
     description: "Eval data for sparkjoy: published requests and run results"
@@ -98,23 +122,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-27"
-  - name: "leaf"
-    title: "leaf"
-    description: "Generative UI for your agent"
-    language: "Python"
-    topics: []
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-11-27"
-  - name: "sparkjoy"
-    title: "sparkjoy"
-    description: "A Claude Code plugin that delegates when to compact to the model"
-    language: "Python"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-04"
   - name: "homebrew-worktrunk"
     title: "homebrew-worktrunk"
     description: "Homebrew tap for worktrunk (wt) - Git worktree manager for trunk-based development"
@@ -123,14 +131,6 @@ repos:
     stars_fact: 3
     first_seen: null
     last_push: "2026-11-21"
-  - name: "aoc-gpt"
-    title: "aoc-gpt"
-    description: "Solve Advent of Code puzzles with GPT-3"
-    language: "Python"
-    topics: []
-    stars_fact: 432
-    first_seen: null
-    last_push: "2022-12-13"
 ---
 
 # max-sixty

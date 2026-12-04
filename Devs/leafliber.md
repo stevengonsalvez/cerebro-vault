@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [0, 0, 2, 16, 16, 18, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 2, 23, 11, 16, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "website-blog"
+    title: "website-blog"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
   - name: "bellis"
     title: "bellis"
     description: null
@@ -84,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-11-30"
   - name: "bellis-game-runtime"
     title: "bellis-game-runtime"
     description: "Bellis 游戏运行时：采集、感知、VLA 控制与输入代理"
@@ -117,14 +125,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-30"
-  - name: "astrbot_plugin_cost_control"
-    title: "astrbot_plugin_cost_control"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 10
-    first_seen: null
-    last_push: "2026-10-06"
 ---
 
 # leafliber

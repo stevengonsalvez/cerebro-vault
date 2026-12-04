@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [0, 0, 0, 6, 0, 1, 5, 0, 0, 0, 5, 1, 0]
+pushes_per_week: [0, 0, 3, 3, 0, 1, 5, 0, 0, 0, 6, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -126,7 +126,7 @@ repos:
       - "stock-data"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-02"
   - name: "roundtable-work"
     title: "roundtable-work"
     description: "An agent-guided setup and operating model for autonomous collaborative work."
@@ -140,7 +140,7 @@ repos:
       - "multi-agent"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-04"
   - name: "nuska"
     title: "nuska"
     description: "Research and experiments on autonomous agents: from human intent to verified delivery."
@@ -162,7 +162,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-04"
 ---
 
 # Liyuk

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [1, 34, 25, 39, 14, 11, 8, 1, 2, 0, 0, 1, 1]
+pushes_per_week: [1, 36, 28, 38, 16, 5, 8, 1, 2, 0, 0, 1, 1]
 windows:
   "7d":
     pushes: 1
@@ -22,9 +22,9 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 3
-    distinct_repos: 3
-    active_days: 3
+    pushes: 2
+    distinct_repos: 2
+    active_days: 2
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
@@ -57,10 +57,10 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 3
-    distinct_repos: 3
+    pushes: 2
+    distinct_repos: 2
     pushes_per_repo: 1.0000
-    active_days: 3
+    active_days: 2
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
@@ -82,9 +82,25 @@ repos:
     description: "Drop-in tmux replacement. Modern stack. Better rendering. Live upgrades."
     language: "Rust"
     topics: []
-    stars_fact: 26
+    stars_fact: 28
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-02"
+  - name: "vecgrep"
+    title: "vecgrep"
+    description: "Semantic grep — like ripgrep, but with vector search"
+    language: "Rust"
+    topics: []
+    stars_fact: 13
+    first_seen: null
+    last_push: "2026-11-12"
+  - name: "earq"
+    title: "earq"
+    description: "headphone EQ that learns your ears, and how you hear."
+    language: "Swift"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
   - name: "jj-fugitive"
     title: "jj-fugitive"
     description: "A Neovim plugin that brings vim-fugitive-style version control integration for Jujutsu (jj)."
@@ -108,25 +124,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-27"
-  - name: "vecgrep"
-    title: "vecgrep"
-    description: "Semantic grep — like ripgrep, but with vector search"
-    language: "Rust"
-    topics: []
-    stars_fact: 12
-    first_seen: null
-    last_push: "2026-11-12"
-  - name: "martintrojer"
-    title: "martintrojer"
-    description: "Config files for my GitHub profile."
-    language: null
-    topics:
-      - "config"
-      - "github-config"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-12"
+    last_push: "2026-12-03"
 ---
 
 # martintrojer

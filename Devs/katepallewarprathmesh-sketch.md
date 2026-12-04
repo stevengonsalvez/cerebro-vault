@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [0, 1, 4, 3, 15, 13, 3, 1, 0, 0, 1, 1, 0]
+pushes_per_week: [0, 1, 6, 2, 14, 13, 3, 1, 0, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,44 @@ reasons:
   - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "sensor2spike"
+    title: "sensor2spike"
+    description: "Find the spike encoding that gives you the accuracy you need for the fewest spikes. Five encoders, three SNN backends (one trained by surrogate-gradient backprop in NumPy), multi-objective search, and fully reproducible experiments."
+    language: "Python"
+    topics:
+      - "event-based"
+      - "machine-learning"
+      - "neuromorphic"
+      - "optimization"
+      - "pareto-front"
+      - "python"
+      - "sensor-data"
+      - "snn"
+      - "spike-encoding"
+      - "spiking-neural-networks"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "NeuroAudio"
+    title: "NeuroAudio"
+    description: "Event-driven audio intelligence on CPU. Sound becomes sparse spikes, a digital spiking network classifies it, and an adaptive event budget decides how much computation each moment deserves: 15% fewer synaptic operations at higher accuracy. Live dashboard, event-driven engine, INT8 fixed-point deployment."
+    language: "Python"
+    topics:
+      - "neuromorphic-computing"
+      - "pytorch"
+      - "spiking-neural-networks"
+      - "streaming-inference"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "NeuroBench"
+    title: "NeuroBench"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-29"
   - name: "SpikeForge"
     title: "SpikeForge"
     description: "Software-only SNN analysis toolkit for graph extraction, IR transforms, INT8 quantization, and resource estimates for generic hardware profiles."
@@ -98,50 +136,6 @@ repos:
     description: null
     language: "Verilog"
     topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "SpikeRoute"
-    title: "SpikeRoute"
-    description: null
-    language: "SystemVerilog"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "sensor2spike"
-    title: "sensor2spike"
-    description: "Sensor-to-spike encoding: five encoders, a NumPy LIF reference backend, and a multi-objective optimiser that measures accuracy against spike budget."
-    language: "Python"
-    topics:
-      - "event-based"
-      - "machine-learning"
-      - "neuromorphic"
-      - "optimization"
-      - "pareto-front"
-      - "python"
-      - "sensor-data"
-      - "snn"
-      - "spike-encoding"
-      - "spiking-neural-networks"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "QShield"
-    title: "QShield"
-    description: "Open-source security analysis for quantum circuits and the quantum software supply chain static scanning, equivalence checks, policy-as-code, and CI."
-    language: "Python"
-    topics:
-      - "amazon-braket"
-      - "openqasm"
-      - "python"
-      - "qasm"
-      - "qasm-compiler"
-      - "quantum-circuits"
-      - "quantum-computing"
-      - "quantum-security"
-      - "supply-chain-security"
-      - "trojan-detection"
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-23"

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [1, 4, 5, 4, 1, 4, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 4, 8, 1, 2, 3, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,54 +77,54 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "ai-sandbox-factory"
-    title: "ai-sandbox-factory"
-    description: "Run Pi, Codex, Claude Code and Antigravity in isolated coding workspaces with protected credentials and configurable access."
-    language: "Python"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "amd-strix-halo-comfyui-toolboxes"
-    title: "amd-strix-halo-comfyui-toolboxes"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 188
-    first_seen: null
-    last_push: "2026-09-02"
-  - name: "amd-strix-halo-toolboxes"
-    title: "amd-strix-halo-toolboxes"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 2041
-    first_seen: null
-    last_push: "2026-11-18"
-  - name: "intel-b70-ai-toolboxes"
-    title: "intel-b70-ai-toolboxes"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 49
-    first_seen: null
-    last_push: "2026-11-01"
   - name: "ai-toolbox-cockpit"
     title: "ai-toolbox-cockpit"
     description: null
     language: "Python"
     topics: []
-    stars_fact: 239
+    stars_fact: 254
     first_seen: null
-    last_push: "2026-11-26"
-  - name: "llama-toolboxes-cockpit"
-    title: "llama-toolboxes-cockpit"
+    last_push: "2026-12-02"
+  - name: "amd-strix-halo-toolboxes"
+    title: "amd-strix-halo-toolboxes"
     description: null
     language: "Python"
     topics: []
-    stars_fact: 110
+    stars_fact: 2047
     first_seen: null
-    last_push: "2026-08-28"
+    last_push: "2026-12-01"
+  - name: "local-llm-benchmark-runner"
+    title: "local-llm-benchmark-runner"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "amd-strix-halo-vllm-toolboxes"
+    title: "amd-strix-halo-vllm-toolboxes"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 551
+    first_seen: null
+    last_push: "2026-11-02"
+  - name: "ai-sandbox-factory"
+    title: "ai-sandbox-factory"
+    description: "Run Pi, Codex, Claude Code and Antigravity in isolated coding workspaces with protected credentials and configurable access."
+    language: "Python"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "local-agent-builder"
+    title: "local-agent-builder"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 28
+    first_seen: null
+    last_push: "2026-06-10"
 ---
 
 # kyuz0

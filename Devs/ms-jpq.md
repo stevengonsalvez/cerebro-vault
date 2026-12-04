@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [3, 2, 2, 8, 16, 8, 7, 2, 0, 2, 0, 2, 0]
+pushes_per_week: [3, 2, 2, 14, 10, 8, 7, 2, 0, 2, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,43 @@ reasons:
   - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "chadtree"
+    title: "chadtree"
+    description: "File manager for Neovim. Better than NERDTree."
+    language: "Python"
+    topics:
+      - "chad"
+      - "colours"
+      - "devicons"
+      - "file-explorer"
+      - "file-manager"
+      - "github-colours"
+      - "neovim"
+      - "neovim-plugin"
+      - "nerdtree"
+      - "nvim"
+      - "python"
+      - "tree"
+    stars_fact: 1688
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "sad"
+    title: "sad"
+    description: "CLI search and replace | Space Age seD"
+    language: "Rust"
+    topics:
+      - "cli"
+      - "command-line"
+      - "diff"
+      - "editing"
+      - "fzf"
+      - "rust"
+      - "sed"
+      - "terminal"
+      - "tui"
+    stars_fact: 2060
+    first_seen: null
+    last_push: "2026-11-15"
   - name: "coq_nvim"
     title: "coq_nvim"
     description: "Fast as FUCK nvim completion. SQLite, concurrent scheduler, hundreds of hours of optimization."
@@ -85,9 +122,17 @@ repos:
       - "completion"
       - "neovim"
       - "neovim-plugin"
-    stars_fact: 3813
+    stars_fact: 3814
     first_seen: null
     last_push: "2026-11-19"
+  - name: "deepslop"
+    title: "deepslop"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "gay"
     title: "gay"
     description: "Colour your text / terminal to be more gay. 🏳️‍🌈"
@@ -109,43 +154,6 @@ repos:
     stars_fact: 352
     first_seen: null
     last_push: "2026-11-22"
-  - name: "sad"
-    title: "sad"
-    description: "CLI search and replace | Space Age seD"
-    language: "Rust"
-    topics:
-      - "cli"
-      - "command-line"
-      - "diff"
-      - "editing"
-      - "fzf"
-      - "rust"
-      - "sed"
-      - "terminal"
-      - "tui"
-    stars_fact: 2056
-    first_seen: null
-    last_push: "2026-11-15"
-  - name: "chadtree"
-    title: "chadtree"
-    description: "File manager for Neovim. Better than NERDTree."
-    language: "Python"
-    topics:
-      - "chad"
-      - "colours"
-      - "devicons"
-      - "file-explorer"
-      - "file-manager"
-      - "github-colours"
-      - "neovim"
-      - "neovim-plugin"
-      - "nerdtree"
-      - "nvim"
-      - "python"
-      - "tree"
-    stars_fact: 1687
-    first_seen: null
-    last_push: "2026-11-27"
   - name: "lua-async-await"
     title: "lua-async-await"
     description: "Async Await in 90 lines of code."
@@ -156,17 +164,6 @@ repos:
     stars_fact: 379
     first_seen: null
     last_push: "2024-11-19"
-  - name: "noact"
-    title: "noact"
-    description: "Minimalist React (< 70 lines)"
-    language: "TypeScript"
-    topics:
-      - "react"
-      - "typescript"
-      - "virtual-dom"
-    stars_fact: 320
-    first_seen: null
-    last_push: "2025-03-11"
 ---
 
 # ms-jpq

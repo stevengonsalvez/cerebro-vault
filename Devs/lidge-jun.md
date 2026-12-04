@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-04T07:03:30.567836+00:00"
 provenance:
   - "c47cbc7eb3e22410"
-pushes_per_week: [65, 79, 201, 153, 76, 54, 51, 105, 0, 2, 13, 19, 3]
+pushes_per_week: [72, 104, 196, 139, 77, 40, 51, 105, 0, 2, 15, 17, 3]
 windows:
   "7d":
     pushes: 3
@@ -102,9 +102,25 @@ repos:
       - "openrouter"
       - "proxy"
       - "typescript"
-    stars_fact: 18770
+    stars_fact: 18876
     first_seen: "2026-08-09T06:00:06.171867+00:00"
-    last_push: "2026-11-26"
+    last_push: "2026-12-04"
+  - name: "design-isms"
+    title: "design-isms"
+    description: "35 design -isms visual reference board with AI mockups, live examples, prompts, and component-level dev notes."
+    language: "JavaScript"
+    topics:
+      - "design"
+      - "design-systems"
+      - "frontend"
+      - "github-pages"
+      - "reference"
+      - "typescript"
+      - "ui"
+      - "web-design"
+    stars_fact: 59
+    first_seen: null
+    last_push: "2026-09-22"
   - name: "agbrowse"
     title: "agbrowse"
     description: "Ultimate browser automation toolkit for AI agents. Zero MCP token tax, JS evaluate, vision-click with DPR correction."
@@ -136,7 +152,7 @@ repos:
       - "ui-ux"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-30"
   - name: "fuck-powershell"
     title: "fuck-powershell"
     description: "PowerShell landmine archive: reproducible cases where POSIX assumptions explode. With an installable agent skill + docs site."
@@ -150,26 +166,6 @@ repos:
     stars_fact: 6
     first_seen: null
     last_push: "2026-09-24"
-  - name: "codexclaw"
-    title: "codexclaw"
-    description: "Development discipline + multi-model subagents for OpenAI Codex — 13 dev skills, PABCD workflow, repo map, recall, skill search. Single plugin, no external harness."
-    language: "TypeScript"
-    topics:
-      - "ai-agents"
-      - "codex"
-      - "codex-plugin"
-      - "codex-skills"
-      - "dev-skills"
-      - "developer-tools"
-      - "multi-agent"
-      - "openai-codex"
-      - "pabcd"
-      - "repo-map"
-      - "subagents"
-      - "workflow-automation"
-    stars_fact: 56
-    first_seen: null
-    last_push: "2026-11-22"
 ---
 
 # lidge-jun
