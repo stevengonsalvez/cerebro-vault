@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "78a5846a75cc0fbb"
 pushes_per_week: [0, 0, 3, 0, 0, 1, 1, 0, 1, 0, 0, 0, 0]
@@ -22,9 +22,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -57,10 +57,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Overwatch_Stats"
+    title: "Overwatch_Stats"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-05"
   - name: "astrbot_plugin_comic_parser"
     title: "astrbot_plugin_comic_parser"
     description: null
@@ -84,7 +92,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-12-05"
   - name: "agent-templates"
     title: "agent-templates"
     description: null
@@ -92,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-04"
   - name: "mslx-plugin-cron"
     title: "mslx-plugin-cron"
     description: null
@@ -108,7 +116,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-08-15"
+    last_push: "2026-12-04"
   - name: "astrbot_plugin_llm_balance"
     title: "astrbot_plugin_llm_balance"
     description: null
@@ -116,15 +124,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-17"
-  - name: "astrbot_plugin_group_file_manager"
-    title: "astrbot_plugin_group_file_manager"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-07"
+    last_push: "2026-12-02"
 ---
 
 # XTsat

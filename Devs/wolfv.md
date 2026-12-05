@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [2, 1, 23, 28, 6, 17, 5, 2, 1, 0, 1, 1, 0]
+pushes_per_week: [2, 2, 22, 31, 3, 17, 5, 2, 1, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "pixi-wasm"
+    title: "pixi-wasm"
+    description: "Example repository to show how to build and deploy jupyterlite with pixi"
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 17
+    first_seen: null
+    last_push: "2024-07-30"
+  - name: "chordboard"
+    title: "chordboard"
+    description: "Inspired by Orchid."
+    language: "HTML"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2024-11-28"
   - name: "cycling-workout"
     title: "cycling-workout"
     description: "Indoor cycling trainer (Zwift) connected via Bluetooth"
@@ -109,22 +125,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-10-22"
-  - name: "apostrophe"
-    title: "apostrophe"
-    description: "Apostrophe Markdown editor with macOS Pixi support"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-17"
-  - name: "pixi-build-bazel"
-    title: "pixi-build-bazel"
-    description: "Experimental pixi build backend for Bazel workspaces, plus Bazel rules that produce conda packages"
-    language: "Starlark"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-14"
 ---
 
 # wolfv

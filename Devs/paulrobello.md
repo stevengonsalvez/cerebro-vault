@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [0, 2, 37, 51, 16, 2, 5, 4, 0, 0, 0, 1, 0]
+pushes_per_week: [0, 4, 46, 41, 15, 2, 6, 3, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,65 +77,47 @@ reasons:
   - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "roku-fishtank"
-    title: "roku-fishtank"
-    description: null
-    language: "Brightscript"
-    topics: []
-    stars_fact: 9
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "mux-xr"
-    title: "mux-xr"
-    description: "WebXR workspace for par-mux: monitor and control terminal panes from a browser or Meta Quest 3"
-    language: "TypeScript"
-    topics:
-      - "meta-quest-3"
-      - "mixed-reality"
-      - "par-mux"
-      - "terminal"
-      - "terminal-emulator"
-      - "threejs"
-      - "typescript"
-      - "virtual-reality"
-      - "vite"
-      - "webxr"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "voxel-world"
-    title: "voxel-world"
-    description: "GPU-accelerated voxel sandbox using Vulkan compute shaders for real-time ray marching"
-    language: "Rust"
-    topics:
-      - "compute-shaders"
-      - "creative-mode"
-      - "game-engine"
-      - "multiplayer"
-      - "procedural-generation"
-      - "ray-marching"
-      - "rust"
-      - "voxel"
-      - "vulkan"
-    stars_fact: 13
-    first_seen: null
-    last_push: "2026-07-11"
   - name: "claude-office"
     title: "claude-office"
     description: "Real-time pixel art office simulation that visualizes Claude Code operations"
     language: "TypeScript"
     topics: []
-    stars_fact: 631
+    stars_fact: 635
     first_seen: null
     last_push: "2026-11-11"
-  - name: "parsidion"
-    title: "parsidion"
-    description: "Claude Code customization toolkit — skills, agents, and hook scripts"
-    language: "Python"
+  - name: "termflix"
+    title: "termflix"
+    description: "Terminal animation player with 43 procedurally generated animations, multiple render modes, and true color support"
+    language: "Rust"
     topics: []
-    stars_fact: 11
+    stars_fact: 89
     first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-09-30"
+  - name: "par-term"
+    title: "par-term"
+    description: "Cross-platform GPU-accelerated terminal emulator with inline graphics support (Sixel, iTerm2, Kitty)"
+    language: "Rust"
+    topics: []
+    stars_fact: 21
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "parllama"
+    title: "parllama"
+    description: "TUI for Ollama and other LLM providers"
+    language: "Python"
+    topics:
+      - "ai"
+      - "anthropic"
+      - "gemini"
+      - "ollama"
+      - "ollama-tui"
+      - "openai"
+      - "python"
+      - "terminal"
+      - "tui"
+    stars_fact: 500
+    first_seen: null
+    last_push: "2026-10-16"
   - name: "small-world"
     title: "small-world"
     description: "A Three.js terrarium that grows a tiny floating-island world — biome, terrain, flora, creatures, birds, and weather — from a 16-bit seed."
@@ -151,9 +133,17 @@ repos:
       - "threejs"
       - "voxel"
       - "webgl"
-    stars_fact: 15
+    stars_fact: 16
     first_seen: null
     last_push: "2026-10-26"
+  - name: "roku-fishtank"
+    title: "roku-fishtank"
+    description: null
+    language: "Brightscript"
+    topics: []
+    stars_fact: 13
+    first_seen: null
+    last_push: "2026-12-01"
 ---
 
 # paulrobello

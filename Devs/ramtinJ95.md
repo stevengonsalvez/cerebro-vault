@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [5, 0, 1, 0, 0, 7, 2, 23, 2, 1, 3, 0, 2]
+pushes_per_week: [5, 0, 1, 0, 1, 6, 3, 22, 2, 1, 3, 0, 2]
 windows:
   "7d":
     pushes: 2
@@ -22,9 +22,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 8
+    pushes: 6
     distinct_repos: 2
-    active_days: 7
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -57,10 +57,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 8
+    pushes: 6
     distinct_repos: 2
-    pushes_per_repo: 4.0000
-    active_days: 7
+    pushes_per_repo: 3.0000
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -87,9 +87,17 @@ repos:
       - "developer-tools"
       - "opencode"
       - "opencode-plugins"
-    stars_fact: 286
+    stars_fact: 287
     first_seen: null
     last_push: "2026-11-10"
+  - name: "agy-plugins"
+    title: "agy-plugins"
+    description: "Antigravity CLI plugins monorepo"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
   - name: "survive-n-conquest"
     title: "survive-n-conquest"
     description: null
@@ -97,7 +105,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-03"
   - name: "herdr-stuff"
     title: "herdr-stuff"
     description: "Mods for the Herdr app"
@@ -113,7 +121,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-03"
   - name: "nexus"
     title: "nexus"
     description: null
@@ -121,15 +129,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-27"
-  - name: "dotfiles"
-    title: "dotfiles"
-    description: "Manually managed dotfiles"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-04"
 ---
 
 # ramtinJ95

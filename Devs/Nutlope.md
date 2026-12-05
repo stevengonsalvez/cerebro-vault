@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "56ed6f5b1a23b5b5"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -82,17 +82,33 @@ repos:
     description: "Anti-AI-slop design skill for Claude Code, Cursor, and Codex."
     language: "CSS"
     topics: []
-    stars_fact: 61774
+    stars_fact: 67000
     first_seen: "2026-09-04T06:00:17.162493+00:00"
     last_push: "2026-11-11"
-  - name: "restorePhotos"
-    title: "restorePhotos"
-    description: "Restoring old and blurry face photos with AI."
+  - name: "llamacoder"
+    title: "llamacoder"
+    description: "Open source Claude Artifacts – built with Llama 3.1 405B"
     language: "TypeScript"
     topics: []
-    stars_fact: 4443
+    stars_fact: 7164
     first_seen: null
-    last_push: "2024-06-20"
+    last_push: "2026-10-22"
+  - name: "roomGPT"
+    title: "roomGPT"
+    description: "Upload a photo of your room to generate your dream room with AI."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 10731
+    first_seen: null
+    last_push: "2024-04-20"
+  - name: "aicommits"
+    title: "aicommits"
+    description: "A CLI that writes your git commit messages for you with AI"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 9130
+    first_seen: null
+    last_push: "2026-10-27"
   - name: "llamatutor"
     title: "llamatutor"
     description: "An AI personal tutor built with Llama 3.1"
@@ -101,30 +117,14 @@ repos:
     stars_fact: 2055
     first_seen: null
     last_push: "2026-10-23"
-  - name: "logocreator"
-    title: "logocreator"
-    description: "A free + OSS logo generator powered by Flux on Together AI"
+  - name: "restorePhotos"
+    title: "restorePhotos"
+    description: "Restoring old and blurry face photos with AI."
     language: "TypeScript"
     topics: []
-    stars_fact: 9005
+    stars_fact: 4442
     first_seen: null
-    last_push: "2026-10-23"
-  - name: "llamacoder"
-    title: "llamacoder"
-    description: "Open source Claude Artifacts – built with Llama 3.1 405B"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 7166
-    first_seen: null
-    last_push: "2026-10-22"
-  - name: "gloss"
-    title: "gloss"
-    description: "A reader that writes answers in the margin. Select any line, ask, and an open model on Together AI answers beside it."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 336
-    first_seen: null
-    last_push: "2026-10-29"
+    last_push: "2024-06-20"
 ---
 
 # Nutlope

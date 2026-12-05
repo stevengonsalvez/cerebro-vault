@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "3eacb4655aba2497"
 pushes_per_week: [0, 0, 2, 5, 1, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,14 +77,25 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "pi-pkg"
+    title: "pi-pkg"
+    description: "Personal Pi package — extensions, skills, prompts, and themes."
+    language: "TypeScript"
+    topics:
+      - "pi"
+      - "pi-coding-agent"
+      - "pi-package"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
   - name: "dotfiles"
     title: "dotfiles"
     description: "User-specific application configuration is traditionally stored in so called dotfiles, these are my own."
-    language: "Lua"
+    language: "JavaScript"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-16"
+    last_push: "2026-12-03"
   - name: "pi-telemetry-opentelemetry"
     title: "pi-telemetry-opentelemetry"
     description: "OpenTelemetry adapter for pi-telemetry"
@@ -98,17 +109,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-21"
-  - name: "pi-pkg"
-    title: "pi-pkg"
-    description: "Personal Pi package — extensions, skills, prompts, and themes."
-    language: "TypeScript"
-    topics:
-      - "pi"
-      - "pi-coding-agent"
-      - "pi-package"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-17"
   - name: "website"
     title: "website"
     description: "Personal site and resume on Astro; the PDF is printed from the site."

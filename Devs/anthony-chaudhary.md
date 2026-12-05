@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [20, 35, 43, 19, 16, 35, 7, 6, 0, 1, 1, 2, 2]
+pushes_per_week: [21, 42, 31, 24, 15, 31, 8, 5, 0, 2, 1, 1, 2]
 windows:
   "7d":
     pushes: 2
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 187
+    pushes: 183
     distinct_repos: 1
-    active_days: 43
+    active_days: 42
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.3488
-  repo_per_active_day: 0.0233
+  push_per_day: 4.3571
+  repo_per_active_day: 0.0238
   not_owned_ratio: 0.0000
   basename_concentration: 1.0000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 187
+    pushes: 183
     distinct_repos: 1
-    pushes_per_repo: 187.0000
-    active_days: 43
+    pushes_per_repo: 183.0000
+    active_days: 42
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "fak"
@@ -163,6 +163,6 @@ repos:
 
 # anthony-chaudhary
 
-187 pushes across 1 repository on 43 active days in the last 90 days of public GitHub push activity.
+183 pushes across 1 repository on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/anthony-chaudhary

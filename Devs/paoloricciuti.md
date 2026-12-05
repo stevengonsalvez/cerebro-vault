@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [1, 0, 1, 1, 5, 0, 2, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 0, 1, 3, 3, 0, 2, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "opentui-svelte"
+    title: "opentui-svelte"
+    description: "A svelte custom renderer for build TUI with opentui using svelte to define the views"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 10
+    first_seen: null
+    last_push: "2026-11-28"
   - name: "computer-build-me-an-app-v2026"
     title: "computer-build-me-an-app-v2026"
     description: "Slides for my talk \"Computer build me an app v2026\""
@@ -112,7 +120,7 @@ repos:
       - "sveltekit"
     stars_fact: 673
     first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-11-30"
   - name: "tmcp"
     title: "tmcp"
     description: "Typescript SDK to build MCP servers in an agnostic way"
@@ -120,7 +128,7 @@ repos:
     topics: []
     stars_fact: 207
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-02"
   - name: "ricciuti.me"
     title: "ricciuti.me"
     description: "my personal website"
@@ -128,15 +136,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-22"
-  - name: "mcp-add"
-    title: "mcp-add"
-    description: "Universal cli to add an MCP server to a variety of clients"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 29
-    first_seen: null
-    last_push: "2026-03-17"
+    last_push: "2026-11-29"
 ---
 
 # paoloricciuti

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "78a5846a75cc0fbb"
 pushes_per_week: [0, 2, 0, 6, 0, 0, 1, 2, 0, 0, 0, 0, 0]
@@ -77,6 +77,30 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "astrbot_plugin_qq_official_plus"
+    title: "astrbot_plugin_qq_official_plus"
+    description: "AstrBot QQ Official Bot v2 API wrapper, OpenID-QQ mapping center, and dashboard"
+    language: "Python"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "astrbot_plugin_image_generation"
+    title: "astrbot_plugin_image_generation"
+    description: "通用图像生成插件"
+    language: "Python"
+    topics: []
+    stars_fact: 30
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "Dummy"
+    title: "Dummy"
+    description: "Dummy 是一个面向高版本 Paper 服务端的假人插件，通过服务端真实假玩家实体提供背包、装备、经验、动作、皮肤、持久化和区块加载能力"
+    language: "Java"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-28"
   - name: "ChainVein"
     title: "ChainVein"
     description: "A Paper plugin for configurable vein mining and tree felling."
@@ -100,31 +124,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
-  - name: "astrbot_plugin_image_generation"
-    title: "astrbot_plugin_image_generation"
-    description: "通用图像生成插件"
-    language: "Python"
-    topics: []
-    stars_fact: 29
-    first_seen: null
-    last_push: "2026-11-22"
-  - name: "Dummy"
-    title: "Dummy"
-    description: "Dummy 是一个面向高版本 Paper 服务端的假人插件，通过服务端真实假玩家实体提供背包、装备、经验、动作、皮肤、持久化和区块加载能力"
-    language: "Java"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-10"
-  - name: "VelocityAuth"
-    title: "VelocityAuth"
-    description: "Velocity 代理端的账号认证插件：账号名独立于游戏 ID，Java 端与基岩端共用同一账号"
-    language: "Java"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-05"
 ---
 
 # Railgun19457

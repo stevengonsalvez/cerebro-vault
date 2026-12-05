@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [4, 29, 21, 19, 5, 2, 2, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [5, 40, 10, 19, 3, 2, 2, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 82
+    pushes: 81
     distinct_repos: 11
-    active_days: 26
+    active_days: 25
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.1538
-  repo_per_active_day: 0.4231
+  push_per_day: 3.2400
+  repo_per_active_day: 0.4400
   not_owned_ratio: 0.0000
   basename_concentration: 0.0909
   shapes: []
@@ -65,18 +65,44 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 82
+    pushes: 81
     distinct_repos: 11
-    pushes_per_repo: 7.4545
-    active_days: 26
+    pushes_per_repo: 7.3636
+    active_days: 25
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "gh-rex"
+    title: "gh-rex"
+    description: "Connect to codespaces that have rex server installed"
+    language: "Go"
+    topics:
+      - "gh-extension"
+      - "gh-extensions"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "scarypilot"
+    title: "scarypilot"
+    description: "Copilot CLI Plugin Marketplace"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-12-05"
+  - name: "scarypi"
+    title: "scarypi"
+    description: "Vibe coded pi related projects"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-27"
   - name: "base16-opencode"
     title: "base16-opencode"
     description: "themes for opencode using tinted theming base16/24"
@@ -104,34 +130,10 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-02-19"
-  - name: "scarypilot"
-    title: "scarypilot"
-    description: "Copilot CLI Plugin Marketplace"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-11-18"
-  - name: "pi-mono"
-    title: "pi-mono"
-    description: "Vibe coded pi related projects"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-27"
-  - name: "scarydex"
-    title: "scarydex"
-    description: "personal codex marketplace"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-04"
 ---
 
 # scaryrawr
 
-82 pushes across 11 repositories on 26 active days in the last 90 days of public GitHub push activity.
+81 pushes across 11 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/scaryrawr

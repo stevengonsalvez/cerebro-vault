@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "c6ad98147159ef5c"
-pushes_per_week: [0, 1, 3, 2, 5, 1, 2, 0, 0, 0, 0, 1, 1]
+pushes_per_week: [0, 1, 3, 4, 3, 1, 2, 0, 0, 0, 1, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -82,49 +82,49 @@ repos:
     description: "Prospero coding harness"
     language: "C++"
     topics: []
-    stars_fact: 263
+    stars_fact: 336
     first_seen: "2026-11-28T07:01:17.604731+00:00"
-    last_push: "2026-11-27"
+    last_push: "2026-12-05"
   - name: "w64devkit"
     title: "w64devkit"
     description: "Portable C and C++ Development Kit for x64 (and x86) Windows"
     language: "C"
     topics: []
-    stars_fact: 5037
+    stars_fact: 5051
     first_seen: null
-    last_push: "2026-11-26"
-  - name: "endlessh"
-    title: "endlessh"
-    description: "SSH tarpit that slowly sends an endless banner"
-    language: "C"
-    topics: []
-    stars_fact: 8603
-    first_seen: null
-    last_push: "2024-06-03"
+    last_push: "2026-12-04"
   - name: "unabashed"
     title: "unabashed"
     description: "Bash rewrite from scratch in skeeto-style C++"
     language: "C++"
     topics: []
-    stars_fact: 14
+    stars_fact: 16
     first_seen: null
     last_push: "2026-11-28"
-  - name: "scratch"
-    title: "scratch"
-    description: "Personal scratch code"
+  - name: "magog"
+    title: "magog"
+    description: "GOG offline installer manager"
+    language: "C++"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "u-config"
+    title: "u-config"
+    description: "a smaller, simpler, portable pkg-config clone"
     language: "C"
     topics: []
-    stars_fact: 472
+    stars_fact: 137
     first_seen: null
-    last_push: "2026-08-07"
-  - name: "optparse"
-    title: "optparse"
-    description: "Portable, reentrant, getopt-like option parser"
-    language: "C"
+    last_push: "2026-10-19"
+  - name: "elfeed2"
+    title: "elfeed2"
+    description: "The Elfeed feed reader experience without Emacs"
+    language: "C++"
     topics: []
-    stars_fact: 382
+    stars_fact: 83
     first_seen: null
-    last_push: "2025-05-12"
+    last_push: "2026-10-30"
 ---
 
 # skeeto

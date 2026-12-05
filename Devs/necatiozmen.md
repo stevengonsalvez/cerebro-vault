@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "ccc01d626405ebd7"
   - "f9df08c201fdc4c7"
-pushes_per_week: [1, 0, 2, 3, 4, 6, 3, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 2, 3, 5, 5, 3, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -31,16 +31,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 19
+    pushes: 18
     distinct_repos: 10
-    active_days: 12
+    active_days: 11
     repos_not_owned: 10
     not_owned_basenames: 7
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 1.5833
-  repo_per_active_day: 0.8333
+  push_per_day: 1.6364
+  repo_per_active_day: 0.9091
   not_owned_ratio: 1.0000
   basename_concentration: 0.3000
   shapes: []
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 19
+    pushes: 18
     distinct_repos: 10
-    pushes_per_repo: 1.9000
-    active_days: 12
+    pushes_per_repo: 1.8000
+    active_days: 11
     repos_not_owned: 10
     not_owned_basenames: 7
     not_owned_owners: 6
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "saas-idea-generator"
@@ -168,6 +168,6 @@ repos:
 
 # necatiozmen
 
-19 pushes across 10 repositories on 12 active days in the last 90 days of public GitHub push activity.
+18 pushes across 10 repositories on 11 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/necatiozmen

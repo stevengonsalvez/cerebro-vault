@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "4a45ac7a449df20e"
 pushes_per_week: [0, 3, 1, 1, 1, 2, 3, 0, 0, 0, 0, 0, 0]
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 7
     first_seen: null
-    last_push: "2026-08-25"
+    last_push: "2026-12-02"
   - name: "pi-zellij-tab-status"
     title: "pi-zellij-tab-status"
     description: null
@@ -105,7 +105,7 @@ repos:
       - "web-annotation"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-16"
+    last_push: "2026-12-02"
   - name: "pi-ollama-decision"
     title: "pi-ollama-decision"
     description: null

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "4a45ac7a449df20e"
 pushes_per_week: [1, 1, 2, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,20 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "runj"
+    title: "runj"
+    description: "runj is an experimental, proof-of-concept OCI-compatible runtime for FreeBSD jails."
+    language: "Go"
+    topics:
+      - "containers"
+      - "freebsd"
+      - "freebsd-jail"
+      - "jails"
+      - "oci"
+      - "open-containers"
+    stars_fact: 672
+    first_seen: null
+    last_push: "2026-09-25"
   - name: "purple-docker"
     title: "purple-docker"
     description: "purple-docker: A libpurple protocol plugin for your Docker containers"
@@ -89,20 +103,6 @@ repos:
     stars_fact: 45
     first_seen: null
     last_push: "2020-06-13"
-  - name: "runj"
-    title: "runj"
-    description: "runj is an experimental, proof-of-concept OCI-compatible runtime for FreeBSD jails."
-    language: "Go"
-    topics:
-      - "containers"
-      - "freebsd"
-      - "freebsd-jail"
-      - "jails"
-      - "oci"
-      - "open-containers"
-    stars_fact: 673
-    first_seen: null
-    last_push: "2026-09-25"
   - name: "better-ghsa"
     title: "better-ghsa"
     description: null

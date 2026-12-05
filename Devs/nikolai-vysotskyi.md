@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "4f795faf4eede06c"
-pushes_per_week: [31, 12, 32, 20, 4, 8, 9, 2, 0, 0, 0, 1, 1]
+pushes_per_week: [26, 14, 34, 14, 5, 7, 10, 1, 0, 0, 0, 1, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 120
+    pushes: 113
     distinct_repos: 3
-    active_days: 38
+    active_days: 37
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.1579
-  repo_per_active_day: 0.0789
+  push_per_day: 3.0541
+  repo_per_active_day: 0.0811
   not_owned_ratio: 0.0000
   basename_concentration: 0.3333
   shapes: []
@@ -65,36 +65,18 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 120
+    pushes: 113
     distinct_repos: 3
-    pushes_per_repo: 40.0000
-    active_days: 38
+    pushes_per_repo: 37.6667
+    active_days: 37
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 38 active days in 90d — pass"
+  - "activity: 37 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "lookout"
-    title: "lookout"
-    description: "Open-source, self-hosted alternative to Laravel Nightwatch: requests, jobs, queries, exceptions, issues and MCP, on top of the NightOwl agent."
-    language: "PHP"
-    topics:
-      - "apm"
-      - "laravel"
-      - "laravel-package"
-      - "mcp"
-      - "monitoring"
-      - "nightowl"
-      - "nightwatch"
-      - "observability"
-      - "php"
-      - "self-hosted"
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-11-25"
   - name: "trace-mcp"
     title: "trace-mcp"
     description: "Framework-aware code intelligence MCP server — 91 framework integrations, 81 languages, 72.7% fewer input tokens to review a pull request, comprehension at parity"
@@ -120,37 +102,31 @@ repos:
       - "rag"
       - "static-analysis"
       - "token-savings"
-    stars_fact: 204
+    stars_fact: 207
     first_seen: null
-    last_push: "2026-11-27"
-  - name: "nikolai-vysotskyi.github.io"
-    title: "nikolai-vysotskyi.github.io"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 1
+    last_push: "2026-12-05"
+  - name: "lookout"
+    title: "lookout"
+    description: "Open-source, self-hosted alternative to Laravel Nightwatch: requests, jobs, queries, exceptions, issues and MCP, on top of the NightOwl agent."
+    language: "PHP"
+    topics:
+      - "apm"
+      - "laravel"
+      - "laravel-package"
+      - "mcp"
+      - "monitoring"
+      - "nightowl"
+      - "nightwatch"
+      - "observability"
+      - "php"
+      - "self-hosted"
+    stars_fact: 11
     first_seen: null
-    last_push: "2020-02-04"
-  - name: "voted-space"
-    title: "voted-space"
-    description: null
-    language: "SCSS"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2024-09-12"
-  - name: "redux-store"
-    title: "redux-store"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2021-12-13"
+    last_push: "2026-12-03"
 ---
 
 # nikolai-vysotskyi
 
-120 pushes across 3 repositories on 38 active days in the last 90 days of public GitHub push activity.
+113 pushes across 3 repositories on 37 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nikolai-vysotskyi

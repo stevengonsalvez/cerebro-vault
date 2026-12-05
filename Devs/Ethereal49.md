@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "4f795faf4eede06c"
   - "e6357f1e7e944cc8"
-pushes_per_week: [0, 0, 0, 1, 4, 2, 6, 1, 0, 0, 0, 1, 0]
+pushes_per_week: [0, 0, 1, 1, 3, 2, 6, 1, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,6 +79,15 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "codexy-herdr"
+    title: "codexy-herdr"
+    description: "A Codex-style workspace for Herdr Desktop: project and session history, automatic recovery, and same-thread schedules."
+    language: "JavaScript"
+    topics:
+      - "herdr-layout"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "diynow-agent"
     title: "diynow-agent"
     description: "DIYNow: read-only MCP for 2027 master's programme facts, plus the application skill (Claude Code, Codex, Agent Plugins)"
@@ -126,18 +135,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-09-23"
-  - name: "thumbglance"
-    title: "thumbglance"
-    description: "Browser-local thumbnail previews and resizing with adjustable JPG quality and actual output size."
-    language: "HTML"
-    topics:
-      - "image-processing"
-      - "javascript"
-      - "thumbnails"
-      - "youtube"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-17"
 ---
 
 # Ethereal49

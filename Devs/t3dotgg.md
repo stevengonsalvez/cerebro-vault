@@ -10,27 +10,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "dd9400311fbaa816"
-pushes_per_week: [15, 14, 13, 30, 37, 103, 61, 31, 0, 0, 0, 0, 0]
+pushes_per_week: [9, 14, 32, 26, 29, 96, 66, 26, 0, 0, 0, 0, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 304
+    pushes: 299
     distinct_repos: 7
     active_days: 36
     repos_not_owned: 5
@@ -38,7 +38,7 @@ windows:
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 8.4444
+  push_per_day: 8.3056
   repo_per_active_day: 0.1944
   not_owned_ratio: 0.7143
   basename_concentration: 0.2857
@@ -50,25 +50,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 304
+    pushes: 299
     distinct_repos: 7
-    pushes_per_repo: 43.4286
+    pushes_per_repo: 42.7143
     active_days: 36
     repos_not_owned: 5
     not_owned_basenames: 4
@@ -136,6 +136,6 @@ repos:
 
 # t3dotgg
 
-304 pushes across 7 repositories on 36 active days in the last 90 days of public GitHub push activity.
+299 pushes across 7 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/t3dotgg

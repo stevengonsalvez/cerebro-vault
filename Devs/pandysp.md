@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [0, 2, 8, 19, 28, 4, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 3, 9, 20, 26, 3, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,20 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "pi-hydra"
+    title: "pi-hydra"
+    description: "Extra heads for your pi coding agent: live oversight through prompt-cache replay"
+    language: "TypeScript"
+    topics:
+      - "code-review"
+      - "pi"
+      - "pi-coding-agent"
+      - "pi-extension"
+      - "pi-package"
+      - "prompt-caching"
+    stars_fact: 14
+    first_seen: null
+    last_push: "2026-11-28"
   - name: "salon"
     title: "salon"
     description: "A self-hosted alternative to Claude Artifacts: pages your agent publishes, used live by several people, with comments that reach the agent"
@@ -101,20 +115,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-11-20"
-  - name: "pi-hydra"
-    title: "pi-hydra"
-    description: "Extra heads for your pi coding agent: live oversight through prompt-cache replay"
-    language: "TypeScript"
-    topics:
-      - "code-review"
-      - "pi"
-      - "pi-coding-agent"
-      - "pi-extension"
-      - "pi-package"
-      - "prompt-caching"
-    stars_fact: 13
-    first_seen: null
-    last_push: "2026-11-19"
   - name: "openclaw-staging-workspace"
     title: "openclaw-staging-workspace"
     description: "Staging workspace for openclaw-infra phoenix test pipeline (main agent)"

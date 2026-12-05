@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "31b3468471cae2ac"
   - "b321d228efd2bc14"
-pushes_per_week: [2, 4, 23, 43, 209, 93, 63, 64, 4, 2, 7, 53, 1]
+pushes_per_week: [1, 4, 25, 69, 185, 89, 74, 53, 4, 2, 22, 38, 1]
 windows:
   "7d":
     pushes: 1
@@ -24,23 +24,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 65
+    pushes: 63
     distinct_repos: 6
-    active_days: 12
+    active_days: 10
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 568
+    pushes: 567
     distinct_repos: 9
-    active_days: 49
+    active_days: 48
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 11.5918
-  repo_per_active_day: 0.1837
+  push_per_day: 11.8125
+  repo_per_active_day: 0.1875
   not_owned_ratio: 0.1111
   basename_concentration: 0.1111
   shapes: []
@@ -59,24 +59,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 65
+    pushes: 63
     distinct_repos: 6
-    pushes_per_repo: 10.8333
-    active_days: 12
+    pushes_per_repo: 10.5000
+    active_days: 10
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 568
+    pushes: 567
     distinct_repos: 9
-    pushes_per_repo: 63.1111
-    active_days: 49
+    pushes_per_repo: 63.0000
+    active_days: 48
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 49 active days in 90d — pass"
+  - "activity: 48 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "gstack"
@@ -136,6 +136,6 @@ repos:
 
 # garrytan
 
-568 pushes across 9 repositories on 49 active days in the last 90 days of public GitHub push activity.
+567 pushes across 9 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/garrytan

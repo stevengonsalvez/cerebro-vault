@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "e6357f1e7e944cc8"
-pushes_per_week: [0, 4, 6, 10, 12, 18, 0, 17, 1, 0, 3, 3, 0]
+pushes_per_week: [0, 5, 5, 13, 11, 16, 0, 17, 1, 2, 3, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "omp-agent-setup"
+    title: "omp-agent-setup"
+    description: "My oh-my-pi (omp) agent setup. Bun, TypeScript."
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-05"
   - name: "icse2024-docsym-poster"
     title: "icse2024-docsym-poster"
     description: "LaTeX sources of my poster at the ICSE 2024 Doctoral Symposium"
@@ -108,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-03"
   - name: "Teralizer"
     title: "Teralizer"
     description: "Teralizer: semantics-based test generalization from conventional JUnit tests to property-based jqwik tests."
@@ -116,19 +124,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-25"
-  - name: "Teralizer-Tool-Paper"
-    title: "Teralizer-Tool-Paper"
-    description: "LaTeX sources of the Teralizer tool demonstration paper (arXiv:2611.19242)"
-    language: "TeX"
-    topics:
-      - "jqwik"
-      - "junit"
-      - "property-based-testing"
-      - "test-generalization"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-17"
+    last_push: "2026-12-04"
 ---
 
 # glockyco

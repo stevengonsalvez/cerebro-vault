@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [6, 7, 12, 8, 16, 20, 12, 0, 1, 0, 0, 1, 0]
+pushes_per_week: [6, 8, 13, 8, 14, 20, 12, 0, 1, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 33 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "skills"
+    title: "skills"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "flatpak-rs"
+    title: "flatpak-rs"
+    description: "An experimental exploration of the Flatpak Next direction in Rust"
+    language: "Rust"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-27"
   - name: "script.trakt"
     title: "script.trakt"
     description: "Trakt.tv movie and TV show scrobbler for Kodi"
@@ -100,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-30"
   - name: "flatpak-blackbox-tests"
     title: "flatpak-blackbox-tests"
     description: null
@@ -108,24 +124,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-26"
-  - name: "flatpak-sbom"
-    title: "flatpak-sbom"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "flatpak-smoke"
-    title: "flatpak-smoke"
-    description: null
-    language: "Rust"
-    topics:
-      - "flatpak"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-04"
 ---
 
 # razzeee

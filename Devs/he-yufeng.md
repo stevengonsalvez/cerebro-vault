@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "10a12acb9645adcc"
   - "78a5846a75cc0fbb"
-pushes_per_week: [5, 11, 10, 14, 16, 13, 4, 1, 1, 0, 1, 0, 0]
+pushes_per_week: [4, 12, 11, 14, 15, 12, 5, 0, 1, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -31,16 +31,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 76
+    pushes: 75
     distinct_repos: 24
-    active_days: 34
+    active_days: 33
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.2353
-  repo_per_active_day: 0.7059
+  push_per_day: 2.2727
+  repo_per_active_day: 0.7273
   not_owned_ratio: 0.0417
   basename_concentration: 0.0833
   shapes: []
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 76
+    pushes: 75
     distinct_repos: 24
-    pushes_per_repo: 3.1667
-    active_days: 34
+    pushes_per_repo: 3.1250
+    active_days: 33
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 34 active days in 90d — pass"
+  - "activity: 33 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "FindJobs-Agent"
@@ -189,6 +189,6 @@ repos:
 
 # he-yufeng
 
-76 pushes across 24 repositories on 34 active days in the last 90 days of public GitHub push activity.
+75 pushes across 24 repositories on 33 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/he-yufeng

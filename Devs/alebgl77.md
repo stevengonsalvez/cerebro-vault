@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "4f795faf4eede06c"
-pushes_per_week: [3, 0, 0, 8, 5, 7, 4, 1, 0, 0, 1, 1, 0]
+pushes_per_week: [1, 0, 3, 5, 5, 7, 5, 0, 0, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 30
-    distinct_repos: 12
-    active_days: 17
+    pushes: 28
+    distinct_repos: 10
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.7647
-  repo_per_active_day: 0.7059
+  push_per_day: 1.7500
+  repo_per_active_day: 0.6250
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0833
+  basename_concentration: 0.1000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 30
-    distinct_repos: 12
-    pushes_per_repo: 2.5000
-    active_days: 17
+    pushes: 28
+    distinct_repos: 10
+    pushes_per_repo: 2.8000
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 17 active days in 90d — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "claude-inc"
@@ -202,6 +202,6 @@ repos:
 
 # alebgl77
 
-30 pushes across 12 repositories on 17 active days in the last 90 days of public GitHub push activity.
+28 pushes across 10 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/alebgl77

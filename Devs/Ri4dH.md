@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "8a80ff7a1f732ff5"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,9 +77,36 @@ reasons:
   - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "failtrace"
+    title: "failtrace"
+    description: "Stop guessing why CI failed. Reproduce it locally."
+    language: "Go"
+    topics:
+      - "ci"
+      - "cli"
+      - "debugging"
+      - "developer-tools"
+      - "github-actions"
+      - "golang"
+    stars_fact: 35
+    first_seen: "2026-11-19T07:00:47.104391+00:00"
+    last_push: "2026-11-19"
+  - name: "disablebar"
+    title: "disablebar"
+    description: "Turn off a flickering MacBook Pro Touch Bar with one click — and stop ghost touches. Menu bar app for macOS."
+    language: "Swift"
+    topics:
+      - "macbook-pro"
+      - "macos"
+      - "menubar-app"
+      - "swiftui"
+      - "touchbar"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-23"
   - name: "ramgod"
     title: "ramgod"
-    description: "Run Mixture-of-Experts LLMs bigger than your RAM on a Mac, 2–4× faster than llama.cpp"
+    description: "Run Mixture-of-Experts LLMs bigger than your RAM on a Mac, 3–5× faster than llama.cpp"
     language: "C++"
     topics:
       - "apple-silicon"
@@ -91,7 +118,7 @@ repos:
       - "macos"
       - "mixture-of-experts"
       - "qwen3"
-    stars_fact: 0
+    stars_fact: 7
     first_seen: null
     last_push: "2026-11-27"
   - name: "gauntlet"
@@ -101,7 +128,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-11-28"
   - name: "ostinato"
     title: "ostinato"
     description: "A free, private practice journal for musicians: time per piece, Apple Watch, Live Activity. SwiftUI + SwiftData."
@@ -117,7 +144,7 @@ repos:
       - "widgetkit"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-11-28"
   - name: "homebrew-tap"
     title: "homebrew-tap"
     description: "Homebrew tap for Ri4dH's apps (DisableBar)"
@@ -126,27 +153,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-23"
-  - name: "disablebar"
-    title: "disablebar"
-    description: "Turn off a flickering MacBook Pro Touch Bar with one click — and stop ghost touches. Menu bar app for macOS."
-    language: "Swift"
-    topics:
-      - "macbook-pro"
-      - "macos"
-      - "menubar-app"
-      - "swiftui"
-      - "touchbar"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "Redrep"
-    title: "Redrep"
-    description: "A free, account-free workout tracker for iPhone: plan your week, log every set, and get a Redline score for every workout. A fork of openGym."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-14"
 ---
 
 # Ri4dH

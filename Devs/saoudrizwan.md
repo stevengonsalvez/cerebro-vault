@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "533d51d9d3dea76f"
-pushes_per_week: [3, 3, 10, 5, 0, 2, 2, 3, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 4, 9, 5, 0, 2, 2, 3, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Disk"
+    title: "Disk"
+    description: "Easily persist structs, images, and data on iOS"
+    language: "Swift"
+    topics:
+      - "ios"
+      - "ios-swift"
+      - "ios10"
+      - "ios11"
+      - "ios9"
+      - "swift"
+      - "swift4"
+      - "xcode"
+    stars_fact: 3108
+    first_seen: null
+    last_push: "2024-08-08"
   - name: "DynamicJSON"
     title: "DynamicJSON"
     description: "Access JSON properties dynamically like JavaScript using Swift 4.2's new @dynamicMemberLookup feature"
@@ -106,22 +122,6 @@ repos:
     stars_fact: 1192
     first_seen: null
     last_push: "2022-06-13"
-  - name: "Disk"
-    title: "Disk"
-    description: "Easily persist structs, images, and data on iOS"
-    language: "Swift"
-    topics:
-      - "ios"
-      - "ios-swift"
-      - "ios10"
-      - "ios11"
-      - "ios9"
-      - "swift"
-      - "swift4"
-      - "xcode"
-    stars_fact: 3110
-    first_seen: null
-    last_push: "2024-08-08"
   - name: "Dance"
     title: "Dance"
     description: "Swifty wrapper over UIViewPropertyAnimator"

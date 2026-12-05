@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [1, 2, 9, 12, 3, 7, 2, 3, 1, 0, 0, 0, 0]
+pushes_per_week: [1, 4, 10, 9, 5, 5, 3, 2, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "pi-auto-web-search"
+    title: "pi-auto-web-search"
+    description: "Multi-provider web search and page fetch extension for pi coding agent — failover, key pools, proxy support, and TUI settings"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
   - name: "astrbot_plugin_simple_long_memory"
     title: "astrbot_plugin_simple_long_memory"
     description: "为 AstrBot 提供简易的长期记忆能力，基于内置知识库实现用户偏好、历史交互和重要事实的记忆存储与召回。"
@@ -85,9 +93,9 @@ repos:
       - "astrbot-plugin"
       - "long-term-memory"
       - "memory"
-    stars_fact: 23
+    stars_fact: 24
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-03"
   - name: "astrbot_plugin_gemini_image_generation"
     title: "astrbot_plugin_gemini_image_generation"
     description: "图像生成插件，支持生图和改图，可以自动获取头像作为参考等。"
@@ -103,7 +111,7 @@ repos:
       - "xai-api"
     stars_fact: 55
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-03"
   - name: "astrbot_plugin_rg2"
     title: "astrbot_plugin_rg2"
     description: "群聊抽奖游戏插件，提供刺激的对决体验。"
@@ -123,7 +131,7 @@ repos:
       - "mail"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-01"
   - name: "astrbot_plugin_cloudflare_browser_run"
     title: "astrbot_plugin_cloudflare_browser_run"
     description: "基于 Cloudflare Browser Run / Browser Rendering 的网页抓取 LLM Tool 插件。"
@@ -132,17 +140,6 @@ repos:
       - "astrbot-plugin"
       - "cloudflare-browser-run"
     stars_fact: 4
-    first_seen: null
-    last_push: "2026-11-20"
-  - name: "astrbot_plugin_exa_web_search"
-    title: "astrbot_plugin_exa_web_search"
-    description: "把exa.ai接入astrbot"
-    language: "Python"
-    topics:
-      - "astrbot-plugin"
-      - "exa-research"
-      - "exa-search"
-    stars_fact: 7
     first_seen: null
     last_push: "2026-11-20"
 ---

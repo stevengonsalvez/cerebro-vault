@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [0, 3, 7, 17, 5, 6, 3, 1, 0, 0, 2, 0, 0]
+pushes_per_week: [2, 5, 5, 15, 6, 5, 4, 0, 0, 1, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,6 +78,22 @@ reasons:
   - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "StarIsle"
+    title: "StarIsle"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-16"
+  - name: "astrbot_plugin_essential"
+    title: "astrbot_plugin_essential"
+    description: "AstrBot Q群插件 | 随机动漫图片、以图搜番、Minecraft服务器、一言、今天吃什么、群早晚安记录、EPIC喜加一。"
+    language: "Python"
+    topics: []
+    stars_fact: 55
+    first_seen: null
+    last_push: "2026-01-19"
   - name: "helloworld"
     title: "helloworld"
     description: "AstrBot Plugin Template"
@@ -86,14 +102,6 @@ repos:
     stars_fact: 193
     first_seen: null
     last_push: "2026-04-12"
-  - name: "astrbot_plugin_essential"
-    title: "astrbot_plugin_essential"
-    description: "AstrBot Q群插件 | 随机动漫图片、以图搜番、Minecraft服务器、一言、今天吃什么、群早晚安记录、EPIC喜加一。"
-    language: "Python"
-    topics: []
-    stars_fact: 56
-    first_seen: null
-    last_push: "2026-01-19"
   - name: "astrbot_plugin_rss"
     title: "astrbot_plugin_rss"
     description: "AstrBot 插件 | 群聊/私聊 RSS 订阅推送"
@@ -118,14 +126,6 @@ repos:
     stars_fact: 11
     first_seen: null
     last_push: "2026-11-20"
-  - name: "one-sponsor-list"
-    title: "one-sponsor-list"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-25"
 ---
 
 # Soulter

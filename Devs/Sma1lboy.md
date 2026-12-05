@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [2, 7, 18, 35, 21, 8, 21, 4, 1, 0, 0, 0, 0]
+pushes_per_week: [2, 14, 15, 39, 13, 8, 21, 4, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,16 @@ reasons:
   - "activity: 33 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "rove-plugins"
+    title: "rove-plugins"
+    description: "Official plugins for kobe — install with: kobe plugin install Sma1lboy/kobe-plugins/<name>"
+    language: "JavaScript"
+    topics:
+      - "kobe-plugin"
+      - "rove-plugin"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
   - name: "rove"
     title: "rove"
     description: "All your coding agents, in one place. Claude Code, Codex, Copilot and more, side by side in your terminal."
@@ -102,9 +112,9 @@ repos:
       - "terminal"
       - "tui"
       - "typescript"
-    stars_fact: 190
+    stars_fact: 192
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-05"
   - name: "Unlimited-DeepL-Pro"
     title: "Unlimited-DeepL-Pro"
     description: null
@@ -128,7 +138,7 @@ repos:
     topics: []
     stars_fact: 4
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-04"
   - name: "pua-what-game"
     title: "pua-what-game"
     description: "PUA话术识别 — 沉浸式微信聊天模拟器，识别9种常见PUA操控手法的互动游戏"
@@ -137,14 +147,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-04-06"
-  - name: "sma1lboy.me"
-    title: "sma1lboy.me"
-    description: "personal introduction website"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-10-28"
 ---
 
 # Sma1lboy

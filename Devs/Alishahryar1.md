@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [3, 3, 6, 14, 8, 6, 0, 2, 0, 0, 1, 4, 0]
+pushes_per_week: [3, 2, 10, 14, 4, 6, 0, 2, 0, 0, 3, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 47
+    pushes: 46
     distinct_repos: 10
-    active_days: 26
+    active_days: 25
     repos_not_owned: 7
     not_owned_basenames: 1
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 1.8077
-  repo_per_active_day: 0.3846
+  push_per_day: 1.8400
+  repo_per_active_day: 0.4000
   not_owned_ratio: 0.7000
   basename_concentration: 0.8000
   shapes:
@@ -82,16 +82,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 47
+    pushes: 46
     distinct_repos: 10
-    pushes_per_repo: 4.7000
-    active_days: 26
+    pushes_per_repo: 4.6000
+    active_days: 25
     repos_not_owned: 7
     not_owned_basenames: 1
     not_owned_owners: 7
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "free-claude-code"
@@ -130,6 +130,6 @@ repos:
 
 # Alishahryar1
 
-47 pushes across 10 repositories on 26 active days in the last 90 days of public GitHub push activity.
+46 pushes across 10 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Alishahryar1

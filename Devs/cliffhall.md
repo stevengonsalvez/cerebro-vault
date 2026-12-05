@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "cb8f252ccaaf10b0"
-pushes_per_week: [10, 8, 11, 25, 30, 11, 5, 5, 2, 0, 0, 0, 1]
+pushes_per_week: [10, 8, 17, 18, 31, 10, 6, 4, 2, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 3
-    distinct_repos: 2
-    active_days: 3
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 108
+    pushes: 107
     distinct_repos: 3
-    active_days: 31
+    active_days: 30
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.4839
-  repo_per_active_day: 0.0968
+  push_per_day: 3.5667
+  repo_per_active_day: 0.1000
   not_owned_ratio: 1.0000
   basename_concentration: 0.3333
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 3
-    distinct_repos: 2
-    pushes_per_repo: 1.5000
-    active_days: 3
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 108
+    pushes: 107
     distinct_repos: 3
-    pushes_per_repo: 36.0000
-    active_days: 31
+    pushes_per_repo: 35.6667
+    active_days: 30
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 31 active days in 90d — pass"
+  - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "cliffhall"
@@ -144,6 +144,6 @@ repos:
 
 # cliffhall
 
-108 pushes across 3 repositories on 31 active days in the last 90 days of public GitHub push activity.
+107 pushes across 3 repositories on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cliffhall

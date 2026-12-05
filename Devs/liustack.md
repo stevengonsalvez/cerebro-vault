@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "6df1aababb3856e0"
-pushes_per_week: [0, 0, 4, 18, 4, 5, 3, 1, 1, 0, 2, 3, 0]
+pushes_per_week: [0, 0, 4, 18, 6, 3, 3, 1, 1, 0, 2, 3, 2]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 2
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
+    pushes: 8
     distinct_repos: 5
-    active_days: 5
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 41
+    pushes: 43
     distinct_repos: 9
-    active_days: 21
+    active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.9524
-  repo_per_active_day: 0.4286
+  push_per_day: 1.9545
+  repo_per_active_day: 0.4091
   not_owned_ratio: 0.0000
   basename_concentration: 0.1111
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 2
+    distinct_repos: 1
+    pushes_per_repo: 2.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
+    pushes: 8
     distinct_repos: 5
-    pushes_per_repo: 1.2000
-    active_days: 5
+    pushes_per_repo: 1.6000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 41
+    pushes: 43
     distinct_repos: 9
-    pushes_per_repo: 4.5556
-    active_days: 21
+    pushes_per_repo: 4.7778
+    active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "tifa"
@@ -220,6 +220,6 @@ repos:
 
 # liustack
 
-41 pushes across 9 repositories on 21 active days in the last 90 days of public GitHub push activity.
+43 pushes across 9 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/liustack

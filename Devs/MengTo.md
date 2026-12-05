@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "1efa03e8f85a6a4f"
 pushes_per_week: [0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -82,9 +82,9 @@ repos:
     description: "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents"
     language: "HTML"
     topics: []
-    stars_fact: 8513
+    stars_fact: 9155
     first_seen: "2026-11-28T07:01:28.078926+00:00"
-    last_push: "2026-11-26"
+    last_push: "2026-12-05"
   - name: "threeui"
     title: "threeui"
     description: "Open-source ThreeUI Community catalog with live interactive components and complete Community source."
@@ -95,45 +95,9 @@ repos:
       - "threejs"
       - "ui-components"
       - "webgl"
-    stars_fact: 7516
+    stars_fact: 7617
     first_seen: null
     last_push: "2026-11-17"
-  - name: "Spring"
-    title: "Spring"
-    description: "A library to simplify iOS animations in Swift."
-    language: "Swift"
-    topics: []
-    stars_fact: 14053
-    first_seen: null
-    last_push: "2023-07-03"
-  - name: "complete-shelf"
-    title: "complete-shelf"
-    description: "An original single-file Three.js library of seven interactive clothbound hardcovers."
-    language: "HTML"
-    topics:
-      - "book-design"
-      - "creative-coding"
-      - "github-pages"
-      - "interactive-design"
-      - "threejs"
-      - "webgl"
-    stars_fact: 726
-    first_seen: null
-    last_push: "2026-08-15"
-  - name: "sketchbook"
-    title: "sketchbook"
-    description: "A page-flipping sketchbook of Singapore. One static HTML file: drag to turn the page, drag the magnifier across it."
-    language: "HTML"
-    topics:
-      - "css"
-      - "html"
-      - "javascript"
-      - "no-build"
-      - "page-turn"
-      - "sketchbook"
-    stars_fact: 711
-    first_seen: null
-    last_push: "2026-08-06"
   - name: "kage"
     title: "kage"
     description: "An interactive five-chapter night walk through a Kyoto mountain temple, rendered live in Three.js."
@@ -145,9 +109,39 @@ repos:
       - "japanese-design"
       - "threejs"
       - "webgl"
-    stars_fact: 1806
+    stars_fact: 1811
     first_seen: null
     last_push: "2026-08-09"
+  - name: "complete-shelf"
+    title: "complete-shelf"
+    description: "An original single-file Three.js library of seven interactive clothbound hardcovers."
+    language: "HTML"
+    topics:
+      - "book-design"
+      - "creative-coding"
+      - "github-pages"
+      - "interactive-design"
+      - "threejs"
+      - "webgl"
+    stars_fact: 729
+    first_seen: null
+    last_push: "2026-08-15"
+  - name: "Spring"
+    title: "Spring"
+    description: "A library to simplify iOS animations in Swift."
+    language: "Swift"
+    topics: []
+    stars_fact: 14057
+    first_seen: null
+    last_push: "2023-07-03"
+  - name: "DesignerNewsApp"
+    title: "DesignerNewsApp"
+    description: "Build a Swift App as a designer"
+    language: "Objective-C"
+    topics: []
+    stars_fact: 2411
+    first_seen: null
+    last_push: "2019-02-11"
 ---
 
 # MengTo

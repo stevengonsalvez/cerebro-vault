@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "8ed2cce02536b2fa"
-pushes_per_week: [12, 92, 169, 154, 93, 298, 186, 33, 0, 1, 1, 7, 0]
+pushes_per_week: [27, 123, 124, 190, 103, 251, 196, 23, 0, 2, 0, 7, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,6 +79,14 @@ reasons:
   - "activity: 50 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "lls-grh"
+    title: "lls-grh"
+    description: "Lean 4: explicit least-prime and L(1,chi) bounds under GRH (Lamzouri–Li–Soundararajan 2015). Work in progress."
+    language: "Lean"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-25"
   - name: "abelian-erh"
     title: "abelian-erh"
     description: "The extended Riemann hypothesis for abelian number fields from GRH for Dirichlet L-functions, in Lean (in progress)."
@@ -114,14 +122,6 @@ repos:
   - name: "density-rh"
     title: "density-rh"
     description: "Lean 4: zero counting N(T) and the density hypothesis from RH. Work in progress."
-    language: "Lean"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "speiser-rh"
-    title: "speiser-rh"
-    description: "Speiser's theorem: RH implies zeta' has no zeros in 0 < Re s < 1/2, in Lean (in progress)."
     language: "Lean"
     topics: []
     stars_fact: 1

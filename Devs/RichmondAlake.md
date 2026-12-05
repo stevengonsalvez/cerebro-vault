@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "1f49d0119cedbc84"
-pushes_per_week: [0, 0, 0, 1, 1, 2, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 1, 2, 1, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "llmcamp_ai_hub"
+    title: "llmcamp_ai_hub"
+    description: "Hands-on agent memory notebooks and an interactive appbook for context engineering."
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-11-28"
   - name: "memorizz"
     title: "memorizz"
     description: "MemoRizz: A Python library serving as a memory layer for AI applications. Leverages popular databases and storage solutions to optimize memory usage. Provides utility classes and methods for efficient data management."
@@ -90,9 +98,9 @@ repos:
       - "oracle-database"
       - "python"
       - "semantic-search"
-    stars_fact: 795
+    stars_fact: 801
     first_seen: null
-    last_push: "2026-11-16"
+    last_push: "2026-12-05"
   - name: "agent_harness_course"
     title: "agent_harness_course"
     description: "Technical companion to the O'Reilly Harness Engineering for AI Agents workshop"
@@ -103,7 +111,7 @@ repos:
       - "harness-engineering"
       - "langgraph"
       - "python"
-    stars_fact: 48
+    stars_fact: 52
     first_seen: null
     last_push: "2026-11-23"
   - name: "agent_memory_course"
@@ -129,15 +137,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-21"
-  - name: "llmcamp_ai_hub"
-    title: "llmcamp_ai_hub"
-    description: "Hands-on agent memory notebooks and an interactive appbook for context engineering."
-    language: "Jupyter Notebook"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-11-06"
+    last_push: "2026-12-05"
 ---
 
 # RichmondAlake

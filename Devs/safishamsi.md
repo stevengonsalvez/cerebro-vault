@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "c290a2acf859c75b"
-pushes_per_week: [0, 0, 2, 2, 3, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 3, 1, 3, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,24 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "FirstSight"
+    title: "FirstSight"
+    description: "Meta Ray-Ban first-aid guidance: contactless heart rate (rPPG), facial droop detection, and Gemini voice agent with JRCALC 2022 clinical GraphRAG. 🏆 3rd place UnicornMafia To The Americas 2026."
+    language: "Kotlin"
+    topics:
+      - "computer-vision"
+      - "fastapi"
+      - "first-aid"
+      - "gemini"
+      - "heart-rate"
+      - "mediapipe"
+      - "meta-glasses"
+      - "meta-ray-ban"
+      - "rppg"
+      - "stroke-detection"
+    stars_fact: 33
+    first_seen: null
+    last_push: "2026-04-27"
   - name: "safishamsi"
     title: "safishamsi"
     description: null
@@ -93,24 +111,6 @@ repos:
     stars_fact: 34
     first_seen: null
     last_push: "2025-10-29"
-  - name: "FirstSight"
-    title: "FirstSight"
-    description: "Meta Ray-Ban first-aid guidance: contactless heart rate (rPPG), facial droop detection, and Gemini voice agent with JRCALC 2022 clinical GraphRAG. 🏆 3rd place UnicornMafia To The Americas 2026."
-    language: "Kotlin"
-    topics:
-      - "computer-vision"
-      - "fastapi"
-      - "first-aid"
-      - "gemini"
-      - "heart-rate"
-      - "mediapipe"
-      - "meta-glasses"
-      - "meta-ray-ban"
-      - "rppg"
-      - "stroke-detection"
-    stars_fact: 32
-    first_seen: null
-    last_push: "2026-04-27"
   - name: "Knowledge-Graph-Based-Hybrid-RAG-System"
     title: "Knowledge-Graph-Based-Hybrid-RAG-System"
     description: "Knowledge Graph-RAG system using Neo4j, LangChain, LangGraph, Claude-3.5-Sonnet. Hybrid retrieval: SBERT embeddings + graph traversal + BM25. 61K papers, 190K authors from Scopus. 50% NDCG improvement, 57% bias reduction. Includes notebooks, evaluation scripts, benchmark queries. Python/Jupyter."

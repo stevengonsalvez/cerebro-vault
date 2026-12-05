@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "234088bc43763aa2"
 pushes_per_week: [0, 14, 15, 4, 0, 4, 1, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,22 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "samans-useful-skills-library"
+    title: "samans-useful-skills-library"
+    description: "A library of useful agent skills — frontend, local LLM runtimes, and more."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "neap"
+    title: "neap"
+    description: "One packed prompt, one action, for a small model on a phone."
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
   - name: "homebrew-tap"
     title: "homebrew-tap"
     description: "Homebrew tap for Shipmates CLI"
@@ -110,7 +126,7 @@ repos:
       - "workflow-automation"
     stars_fact: 6
     first_seen: null
-    last_push: "2026-11-09"
+    last_push: "2026-11-30"
   - name: "better-mtplx-ui"
     title: "better-mtplx-ui"
     description: "A lightweight, parallel-first desktop GUI for MTPLX — browse packs, launch multiple models on their own ports, watch them side by side."
@@ -134,22 +150,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-28"
-  - name: "pi-cuttle"
-    title: "pi-cuttle"
-    description: "Hybrid local/cloud model routing for pi: a local classifier picks the model per turn, with a cross-process memory governor so subagent fanout cannot exhaust local VRAM."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-28"
-  - name: "cuttle"
-    title: "cuttle"
-    description: "Frontier mind. Local hands. Agentic coding harness that plans on a frontier model and executes on local/cheap hands."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-28"
 ---
 
 # saman-mb

@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "d2a13eb5e04b724b"
-pushes_per_week: [32, 66, 121, 141, 102, 172, 53, 68, 1, 1, 7, 17, 2]
+pushes_per_week: [42, 72, 124, 136, 106, 153, 56, 65, 1, 3, 6, 16, 2]
 windows:
   "7d":
-    pushes: 3
+    pushes: 2
     distinct_repos: 2
-    active_days: 3
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 783
+    pushes: 782
     distinct_repos: 12
     active_days: 55
     repos_not_owned: 4
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 14.2364
+  push_per_day: 14.2182
   repo_per_active_day: 0.2182
   not_owned_ratio: 0.3333
   basename_concentration: 0.1667
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
+    pushes: 2
     distinct_repos: 2
-    pushes_per_repo: 1.5000
-    active_days: 3
+    pushes_per_repo: 1.0000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 783
+    pushes: 782
     distinct_repos: 12
-    pushes_per_repo: 65.2500
+    pushes_per_repo: 65.1667
     active_days: 55
     repos_not_owned: 4
     not_owned_basenames: 4
@@ -135,6 +135,6 @@ repos:
 
 # max-sixty
 
-783 pushes across 12 repositories on 55 active days in the last 90 days of public GitHub push activity.
+782 pushes across 12 repositories on 55 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/max-sixty

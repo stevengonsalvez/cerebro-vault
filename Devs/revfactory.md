@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "7def51b1549aee4a"
 pushes_per_week: [0, 0, 2, 0, 1, 0, 0, 0, 0, 0, 2, 1, 0]
@@ -77,24 +77,6 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "showreel"
-    title: "showreel"
-    description: "Claude Code skill that produces Korean motion-graphics videos end to end: brief, research, script, ElevenLabs narration, music, images, deterministic HTML render, mix and automated QA."
-    language: "Python"
-    topics:
-      - "agent-skills"
-      - "claude-code"
-      - "claude-skills"
-      - "elevenlabs"
-      - "ffmpeg"
-      - "korean"
-      - "motion-graphics"
-      - "playwright"
-      - "showreel"
-      - "video-generation"
-    stars_fact: 76
-    first_seen: null
-    last_push: "2026-10-30"
   - name: "harness"
     title: "harness"
     description: "A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates the skills they use."
@@ -104,41 +86,61 @@ repos:
       - "claude-code-plugin"
       - "harness"
       - "harness-engineering"
-    stars_fact: 9406
+    stars_fact: 9430
     first_seen: "2026-06-25T06:00:02.443471+00:00"
     last_push: "2026-09-28"
-  - name: "skills"
-    title: "skills"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 164
-    first_seen: null
-    last_push: "2026-10-12"
-  - name: "ai-secret-note"
-    title: "ai-secret-note"
-    description: "AI 시대를 위한 수석 엔지니어의 비밀노트: 하네스 엔지니어링으로 에이전트 팀을 설계하다 — 모션 슬라이드 덱"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-17"
-  - name: "pusan-univ-ax-deck"
-    title: "pusan-univ-ax-deck"
-    description: "부산대 공공기관 AX 업무혁신 전문가과정 강의 슬라이드 덱"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-27"
   - name: "harness-100"
     title: "harness-100"
     description: null
     language: null
     topics: []
-    stars_fact: 1330
+    stars_fact: 1332
     first_seen: null
     last_push: "2026-03-22"
+  - name: "codex-harness"
+    title: "codex-harness"
+    description: "Codex-native harness with reusable agents, persistent multi-agent orchestration, and communication logs."
+    language: "Python"
+    topics: []
+    stars_fact: 72
+    first_seen: null
+    last_push: "2026-09-24"
+  - name: "mdview"
+    title: "mdview"
+    description: "한글 친화 블록 기반 마크다운 에디터 — HWP/HWPX 임포트·내보내기 지원"
+    language: "TypeScript"
+    topics:
+      - "block-editor"
+      - "hwp"
+      - "hwpx"
+      - "indexeddb"
+      - "korean"
+      - "local-first"
+      - "markdown"
+      - "markdown-editor"
+      - "nextjs"
+      - "react"
+      - "tiptap"
+      - "wysiwyg"
+    stars_fact: 17
+    first_seen: null
+    last_push: "2026-12-05"
+  - name: "pixel-editor"
+    title: "pixel-editor"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-29"
+  - name: "webtoon-harness"
+    title: "webtoon-harness"
+    description: "트렌드 조사부터 세로 스크롤 뷰어 완성까지, 웹툰 한 회차를 27개 AI 에이전트 팀이 만들어내는 Claude Code 하네스"
+    language: "HTML"
+    topics: []
+    stars_fact: 342
+    first_seen: null
+    last_push: "2026-06-28"
 ---
 
 # revfactory

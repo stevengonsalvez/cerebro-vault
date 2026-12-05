@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [5, 4, 31, 66, 23, 3, 2, 1, 0, 0, 0, 0, 1]
+pushes_per_week: [4, 6, 44, 59, 15, 3, 2, 1, 0, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 136
+    pushes: 135
     distinct_repos: 19
-    active_days: 30
+    active_days: 29
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.5333
-  repo_per_active_day: 0.6333
+  push_per_day: 4.6552
+  repo_per_active_day: 0.6552
   not_owned_ratio: 0.0000
   basename_concentration: 0.0526
   shapes: []
@@ -65,18 +65,31 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 136
+    pushes: 135
     distinct_repos: 19
-    pushes_per_repo: 7.1579
-    active_days: 30
+    pushes_per_repo: 7.1053
+    active_days: 29
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 30 active days in 90d — pass"
+  - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "lowgear"
+    title: "lowgear"
+    description: "Menu bar app for Apple Silicon Macs: keep dev servers, indexers and other background work on the efficiency cores, by rules that persist."
+    language: "Swift"
+    topics:
+      - "apple-silicon"
+      - "efficiency-cores"
+      - "macos"
+      - "menu-bar"
+      - "swiftui"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
   - name: "omarchy-barber"
     title: "omarchy-barber"
     description: "Edit the Omarchy bar right on the bar: take widgets off, add, move and set them up in place with undo, and layouts that switch by themselves."
@@ -88,42 +101,32 @@ repos:
       - "quickshell"
       - "status-bar"
       - "wayland"
-    stars_fact: 2
+    stars_fact: 3
     first_seen: null
     last_push: "2026-10-16"
-  - name: "herdr-git-panel"
-    title: "herdr-git-panel"
-    description: "Git panel for the Herdr app: staged/unstaged lists, hunk staging, branches, fetch/pull/push, stashes, commits. Replaces Changes."
-    language: "JavaScript"
+  - name: "omarchy-emoji-picker"
+    title: "omarchy-emoji-picker"
+    description: "Emoji, symbols, kaomoji and GIFs for Omarchy — typed straight into the focused app. Searches English, Ukrainian and Russian at once."
+    language: "Python"
     topics:
-      - "git"
-      - "herdr"
-      - "herdr-mod"
+      - "emoji-picker"
+      - "hyprland"
+      - "kaomoji"
+      - "omarchy"
+      - "omarchy-plugin"
+      - "quickshell"
+      - "wayland"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-10-16"
+  - name: "omarchy-telltale"
+    title: "omarchy-telltale"
+    description: "Omarchy bar widget: a hardware cockpit that stays dark until something needs you"
+    language: "QML"
+    topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-19"
-  - name: "bearing"
-    title: "bearing"
-    description: "Your tests catch code that breaks; nothing catches an agent that has drifted about what the code means. A toolbelt for developers who already work with coding agents: north-stars that outrank stale docs, memory kept true, a task-core that survives compaction, ast-grep with its traps, review when you ask. No gates. Claude Code, Zed, Codex."
-    language: "JavaScript"
-    topics:
-      - "agentic-ai"
-      - "ai"
-      - "ai-agents"
-      - "claude"
-      - "claude-code"
-      - "code-review"
-      - "codex"
-      - "context-engineering"
-      - "developer-tools"
-      - "gitnexus"
-      - "llm"
-      - "mcp"
-      - "prompt-engineering"
-      - "zed"
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-11-20"
+    last_push: "2026-11-30"
   - name: "herdr-editor"
     title: "herdr-editor"
     description: "Herdr mod: an editor pane with file tabs beside your agents. ⌘S never overwrites an agent's changes; word wrap, format, go to line, Markdown preview."
@@ -131,31 +134,29 @@ repos:
     topics:
       - "herdr"
       - "herdr-mod"
-    stars_fact: 0
+    stars_fact: 3
     first_seen: null
     last_push: "2026-11-16"
-  - name: "herdr-quick-open"
-    title: "herdr-quick-open"
-    description: "Herdr mod: fuzzy-find a file in your repo with ⌘O, then insert it as @path into your agent, view it in a pane, or open it in your editor."
-    language: "JavaScript"
+  - name: "omarchy-omagram"
+    title: "omarchy-omagram"
+    description: "Omagram: an unofficial Telegram client that lives in your Omarchy desktop. Reply from the bar with voice, round video or stickers, know who wrote by a sound of their own, act on notifications. Built on TDLib; not affiliated with Telegram."
+    language: "Python"
     topics:
-      - "herdr"
-      - "herdr-mod"
-    stars_fact: 0
+      - "hyprland"
+      - "messenger"
+      - "omarchy"
+      - "omarchy-plugin"
+      - "quickshell"
+      - "tdlib"
+      - "telegram-client"
+      - "wayland"
+    stars_fact: 6
     first_seen: null
-    last_push: "2026-11-16"
-  - name: "omarchy-varta"
-    title: "omarchy-varta"
-    description: "An air raid alert watch for Omarchy: your oblast in the bar, a band across the screen when it goes under alert, and an honest 'not watching' when it cannot see the feed."
-    language: "Swift"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-14"
+    last_push: "2026-11-30"
 ---
 
 # ReidenXerx
 
-136 pushes across 19 repositories on 30 active days in the last 90 days of public GitHub push activity.
+135 pushes across 19 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ReidenXerx

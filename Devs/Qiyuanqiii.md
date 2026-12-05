@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [1, 2, 4, 5, 6, 8, 17, 0, 0, 4, 1, 0, 0]
+pushes_per_week: [1, 4, 3, 4, 7, 7, 17, 0, 0, 4, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "aah-studio"
+    title: "aah-studio"
+    description: "A native Android coding agent that edits code, runs tests, and builds APKs on-device."
+    language: "Kotlin"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "Qiyuanqiii"
     title: "Qiyuanqiii"
     description: "Profile README · Go · AI Agents · Cybersecurity · Open Source"
@@ -84,7 +92,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-05"
   - name: "ocr-behavior-review"
     title: "ocr-behavior-review"
     description: "An opt-in behavior contract and counterexample review policy for OpenCodeReview."
@@ -117,14 +125,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-08-29"
-  - name: "Jump-Terminator"
-    title: "Jump-Terminator"
-    description: "Jump Terminator Android 跨应用跳转控制工具（S0 技术可行性验证）"
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-08-09"
 ---
 
 # Qiyuanqiii

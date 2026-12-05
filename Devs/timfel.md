@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "30e283a9b3f70e35"
 pushes_per_week: [0, 2, 2, 6, 0, 3, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "asr.el"
+    title: "asr.el"
+    description: "Say a wake word, watch text stream into Emacs: funasr-wakeword-mode for Emacs (FunASR paraformer-en + openwakeword + silero-vad)"
+    language: "Emacs Lisp"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
   - name: "copperline.el"
     title: "copperline.el"
     description: null
@@ -101,7 +109,7 @@ repos:
       - "emacs"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-12-04"
   - name: "nasrpi"
     title: "nasrpi"
     description: null
@@ -117,15 +125,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-18"
-  - name: "emacs-builder"
-    title: "emacs-builder"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-03"
 ---
 
 # timfel

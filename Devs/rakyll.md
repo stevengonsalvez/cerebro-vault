@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [0, 4, 7, 1, 0, 0, 1, 4, 1, 0, 0, 2, 0]
+pushes_per_week: [4, 0, 8, 0, 0, 0, 4, 1, 1, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,54 +82,55 @@ repos:
     description: "HTTP load generator, ApacheBench (ab) replacement"
     language: "Go"
     topics: []
-    stars_fact: 20815
+    stars_fact: 20819
     first_seen: null
     last_push: "2026-01-10"
-  - name: "ax-studio"
-    title: "ax-studio"
-    description: "A desktop studio application for AX"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 17
-    first_seen: null
-    last_push: "2026-11-04"
-  - name: "axel"
-    title: "axel"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "go-hardware"
-    title: "go-hardware"
-    description: "A directory of hardware related libs, tools, and tutorials for Go"
+  - name: "portmidi"
+    title: "portmidi"
+    description: "Go bindings for libportmidi"
     language: "Go"
-    topics:
-      - "cgo"
-      - "embedded"
-      - "go"
-      - "hardware"
-      - "tutorials"
-    stars_fact: 1388
-    first_seen: null
-    last_push: "2019-07-31"
-  - name: "gemini-api-substrate"
-    title: "gemini-api-substrate"
-    description: null
-    language: "Makefile"
     topics: []
-    stars_fact: 1
+    stars_fact: 290
     first_seen: null
-    last_push: "2026-11-16"
+    last_push: "2022-03-20"
   - name: "axo"
     title: "axo"
     description: null
     language: "Go"
     topics: []
-    stars_fact: 0
+    stars_fact: 2
     first_seen: null
     last_push: "2026-11-26"
+  - name: "ax-studio"
+    title: "ax-studio"
+    description: "A desktop studio application for AX"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 19
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "agent-swarm"
+    title: "agent-swarm"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "statik"
+    title: "statik"
+    description: "Embed files into a Go executable"
+    language: "Go"
+    topics:
+      - "files"
+      - "go"
+      - "golang"
+      - "http"
+      - "http-server"
+      - "static"
+    stars_fact: 3829
+    first_seen: null
+    last_push: "2026-01-10"
 ---
 
 # rakyll

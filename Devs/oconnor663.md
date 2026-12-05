@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [3, 8, 11, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [5, 13, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,9 +82,25 @@ repos:
     description: "Python bindings for the BLAKE3 cryptographic hash function"
     language: "Python"
     topics: []
-    stars_fact: 208
+    stars_fact: 209
     first_seen: null
-    last_push: "2026-11-01"
+    last_push: "2026-12-01"
+  - name: "duct.rs"
+    title: "duct.rs"
+    description: "a Rust library for running child processes"
+    language: "Rust"
+    topics: []
+    stars_fact: 1048
+    first_seen: null
+    last_push: "2026-09-20"
+  - name: "bao"
+    title: "bao"
+    description: "an implementation of BLAKE3 verified streaming"
+    language: "Rust"
+    topics: []
+    stars_fact: 594
+    first_seen: null
+    last_push: "2025-05-07"
   - name: "clinacl"
     title: "clinacl"
     description: "a command line tool for playing with NaCl"
@@ -109,22 +125,6 @@ repos:
     stars_fact: 53
     first_seen: null
     last_push: "2026-09-03"
-  - name: "duct.py"
-    title: "duct.py"
-    description: "a Python library for running child processes"
-    language: "Python"
-    topics: []
-    stars_fact: 140
-    first_seen: null
-    last_push: "2026-03-17"
-  - name: "duct.rs"
-    title: "duct.rs"
-    description: "a Rust library for running child processes"
-    language: "Rust"
-    topics: []
-    stars_fact: 1050
-    first_seen: null
-    last_push: "2026-09-20"
 ---
 
 # oconnor663

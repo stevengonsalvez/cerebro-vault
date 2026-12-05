@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "422d724d1779eadb"
 pushes_per_week: [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,27 @@ reasons:
   - "activity: 1 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "fresh-ada"
+    title: "fresh-ada"
+    description: "Ada, SPARK and Alire support for the Fresh editor: highlighting, Ada Language Server, Alire/GPR build and gnatprove commands"
+    language: "TypeScript"
+    topics:
+      - "ada"
+      - "alire"
+      - "fresh-editor"
+      - "spark"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "thunderchez"
+    title: "thunderchez"
+    description: "libraries for chez scheme productivity"
+    language: "Common Lisp"
+    topics:
+      - "scheme"
+    stars_fact: 172
+    first_seen: null
+    last_push: "2024-09-27"
   - name: "adi2"
     title: "adi2"
     description: "A modern GUI library for Ada: CSS styling, XML UI, SDL3"
@@ -93,7 +114,7 @@ repos:
       - "widgets"
     stars_fact: 62
     first_seen: "2026-08-25T06:00:02.050180+00:00"
-    last_push: "2026-11-16"
+    last_push: "2026-12-01"
   - name: "wuffada"
     title: "wuffada"
     description: "Memory-safe image and data decoders in pure Ada: Wuffs compiled to Ada, on a SPARK-proved base library"
@@ -101,16 +122,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "thunderchez"
-    title: "thunderchez"
-    description: "libraries for chez scheme productivity"
-    language: "Common Lisp"
-    topics:
-      - "scheme"
-    stars_fact: 170
-    first_seen: null
-    last_push: "2024-09-27"
+    last_push: "2026-12-04"
   - name: "alire-index-gnat-llvm"
     title: "alire-index-gnat-llvm"
     description: "Alire index for the gnat_llvm toolchain (GNAT-LLVM, WebAssembly)"
@@ -127,14 +139,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-08-22"
-  - name: "aht"
-    title: "aht"
-    description: "Ada HTTP/1.1 and WebSocket client with TLS via OpenSSL or mbedTLS"
-    language: "Ada"
-    topics: []
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-11-20"
 ---
 
 # ovenpasta

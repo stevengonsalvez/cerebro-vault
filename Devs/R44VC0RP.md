@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [0, 0, 0, 2, 2, 15, 1, 6, 2, 0, 0, 17, 1]
+pushes_per_week: [0, 0, 0, 3, 1, 15, 4, 3, 2, 0, 5, 12, 1]
 windows:
   "7d":
     pushes: 1
@@ -22,9 +22,9 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 19
-    distinct_repos: 4
-    active_days: 6
+    pushes: 18
+    distinct_repos: 3
+    active_days: 5
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
@@ -57,10 +57,10 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 19
-    distinct_repos: 4
-    pushes_per_repo: 4.7500
-    active_days: 6
+    pushes: 18
+    distinct_repos: 3
+    pushes_per_repo: 6.0000
+    active_days: 5
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
@@ -77,64 +77,54 @@ reasons:
   - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "rune.recipes"
+    title: "rune.recipes"
+    description: "Apps made with Rune: source, site and signed releases."
+    language: "Rust"
+    topics: []
+    stars_fact: 9
+    first_seen: null
+    last_push: "2026-12-04"
   - name: "dashsplat"
     title: "dashsplat"
     description: "Turn a car's dashcam footage into a 3D world you can drive through again: Gaussian splats, a 1 cm road atlas, tracked vehicles and a diffusion-repaired chase view."
     language: "Python"
     topics: []
-    stars_fact: 349
+    stars_fact: 417
     first_seen: null
     last_push: "2026-11-22"
-  - name: "coastcap"
-    title: "coastcap"
-    description: null
-    language: "HTML"
+  - name: "wrapped"
+    title: "wrapped"
+    description: "Your year with coding agents as three cards, made on your own machine."
+    language: "JavaScript"
     topics: []
-    stars_fact: 10
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-07-29"
-  - name: "skills"
-    title: "skills"
-    description: null
-    language: "HTML"
+    last_push: "2026-12-03"
+  - name: "amcli"
+    title: "amcli"
+    description: "Direct Bluetooth mesh control of amaran studio lights — no desktop app required (macOS CLI + agent skill)"
+    language: "Python"
     topics: []
-    stars_fact: 166
+    stars_fact: 2
     first_seen: null
-    last_push: "2026-11-01"
-  - name: "tagalong"
-    title: "tagalong"
-    description: "Tag @tagalongbot in any thread on X and the reply chain goes to your agent."
+    last_push: "2026-08-01"
+  - name: "pgrok"
+    title: "pgrok"
+    description: "Personal ngrok alternative. Expose local ports to the internet with automatic HTTPS via SSH tunnels + Caddy."
     language: "TypeScript"
     topics: []
-    stars_fact: 1
+    stars_fact: 1170
     first_seen: null
-    last_push: "2026-11-26"
-  - name: "hark"
-    title: "hark"
-    description: "iPhone notifications, approvals, Live Activities, on-call paging and signed-in mini apps for developers and their agents."
-    language: "TypeScript"
-    topics:
-      - "ai-agents"
-      - "ios"
-      - "mcp"
-      - "notifications"
-      - "on-call"
-      - "webhooks"
-    stars_fact: 214
+    last_push: "2026-02-11"
+  - name: "ferry"
+    title: "ferry"
+    description: "Send files and run commands between your own machines over your tailnet. One binary for macOS, Linux and Windows."
+    language: "Rust"
+    topics: []
+    stars_fact: 5
     first_seen: null
-    last_push: "2026-11-20"
-  - name: "opencode.cafe"
-    title: "opencode.cafe"
-    description: "A plugin and extension cafe for OpenCode."
-    language: "TypeScript"
-    topics:
-      - "ai"
-      - "cafe"
-      - "community"
-      - "opencode"
-    stars_fact: 206
-    first_seen: null
-    last_push: "2026-05-21"
+    last_push: "2026-11-17"
 ---
 
 # R44VC0RP

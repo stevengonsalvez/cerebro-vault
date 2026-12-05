@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "1f49d0119cedbc84"
-pushes_per_week: [1, 4, 2, 1, 0, 0, 0, 0, 0, 0, 3, 3, 0]
+pushes_per_week: [2, 5, 0, 1, 0, 0, 0, 0, 0, 1, 2, 3, 0]
 windows:
   "7d":
     pushes: 0
@@ -104,7 +104,54 @@ repos:
       - "youtube2mp3"
     stars_fact: 405
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-11-28"
+  - name: "crepes"
+    title: "crepes"
+    description: "🥞 Adaptive achievement engine that compares routes, exposes assumptions, and turns ambition into the best evidence-backed next move."
+    language: "JavaScript"
+    topics:
+      - "adaptive-systems"
+      - "decision-making"
+      - "decision-support"
+      - "goal-setting"
+      - "javascript"
+      - "local-first"
+      - "pathfinding"
+      - "personal-development"
+      - "productivity"
+      - "vite"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-17"
+  - name: "sauna-effect"
+    title: "sauna-effect"
+    description: "A local-first method generator for designing, testing, and compiling ways to live."
+    language: "JavaScript"
+    topics:
+      - "ai-systems"
+      - "sauna"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-17"
+  - name: "Simple-Java-Calculator"
+    title: "Simple-Java-Calculator"
+    description: ":1234: Simple calculator is written in Java with Eclipse. This calculator is simple with an easy code to help novices learn how to operate a calculator."
+    language: "Java"
+    topics:
+      - "calculator"
+      - "java"
+      - "java-calculator"
+      - "java-learning"
+      - "java-simple-project"
+      - "java-study"
+      - "java-swing"
+      - "learn"
+      - "learning-java"
+      - "simple-java-calculator"
+      - "teaching"
+    stars_fact: 243
+    first_seen: null
+    last_push: "2024-02-22"
   - name: "what-is-my-ip"
     title: "what-is-my-ip"
     description: "A simple site that displays the public IP address as the many similar sites to \"What's My IP Address\" What Is My IP V2 is here: https://github.com/pH-7/What-Is-Your-IP-Address-V2.0"
@@ -152,80 +199,6 @@ repos:
     stars_fact: 14
     first_seen: null
     last_push: "2012-06-26"
-  - name: "Obfuscator-Class"
-    title: "Obfuscator-Class"
-    description: ":man_technologist: Simple and effective Obfuscator PHP class (this is not a stupid base64 encoding script, but a real and effective obfuscation script)"
-    language: "PHP"
-    topics:
-      - "code-obfuscator"
-      - "encode"
-      - "encryption"
-      - "hide-code"
-      - "obfuscate"
-      - "obfuscate-code"
-      - "obfuscation"
-      - "obfuscator"
-      - "php"
-      - "php-encoder"
-      - "php-encryption"
-      - "php-obfuscation"
-      - "php-obfuscator"
-    stars_fact: 371
-    first_seen: null
-    last_push: "2021-05-10"
-  - name: "Simple-Java-Text-Editor"
-    title: "Simple-Java-Text-Editor"
-    description: ":memo: PHNotepad is a simple Java text/code editor (notepad) written in Java. It has also nice features such as Search tool, Find/Replace text/code, Auto-completion, Nice Image Buttons for better UX, etc."
-    language: "Java"
-    topics:
-      - "editor"
-      - "java"
-      - "java-editor"
-      - "java-learning"
-      - "java-note"
-      - "java-simple-project"
-      - "java-simple-text-editor"
-      - "java-study"
-      - "java-text"
-      - "java-text-editor"
-      - "learning-java"
-      - "notepad"
-      - "simple-java-editor"
-      - "simple-java-ide"
-      - "simple-java-text-editor"
-      - "simple-text-editor"
-      - "teaching"
-      - "text-editor"
-      - "text-editor-java"
-      - "texteditor"
-    stars_fact: 174
-    first_seen: null
-    last_push: "2022-06-22"
-  - name: "Html2Text"
-    title: "Html2Text"
-    description: "A very simple (but efficient) \"HTML to plain text\" converter ✍️"
-    language: "PHP"
-    topics:
-      - "converter"
-      - "convertor"
-      - "email-text-parsing"
-      - "html"
-      - "html-converter"
-      - "html-convertor"
-      - "html-text-conversion"
-      - "html2text"
-      - "html2text-converter"
-      - "htmltotext"
-      - "php"
-      - "php7"
-      - "plain-text"
-      - "symfony-mailer"
-      - "text"
-      - "text-converter"
-      - "text-convertor"
-    stars_fact: 14
-    first_seen: null
-    last_push: "2026-09-07"
 ---
 
 # pH-7

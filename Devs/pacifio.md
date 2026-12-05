@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "4930e4f9e24bb204"
-pushes_per_week: [0, 2, 4, 3, 0, 1, 2, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 2, 5, 2, 0, 1, 2, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,14 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "ui"
-    title: "ui"
-    description: "The shadcn for agent UI. A framework-agnostic design language for dense, AMOLED-black, multi-surface interfaces"
-    language: "TypeScript"
+  - name: "gpui-flow"
+    title: "gpui-flow"
+    description: "visual node editor react flow for gpui"
+    language: "Rust"
     topics: []
-    stars_fact: 153
+    stars_fact: 57
     first_seen: null
-    last_push: "2026-04-24"
+    last_push: "2026-03-23"
   - name: "cersei"
     title: "cersei"
     description: "The Rust SDK for building coding agents. Tools, streaming, graph, sub-agent orchestration, MCP — as composable functions"
@@ -98,17 +98,38 @@ repos:
       - "openai"
       - "opencode"
       - "rust"
-    stars_fact: 466
+    stars_fact: 464
     first_seen: null
     last_push: "2026-08-06"
-  - name: "gpui-flow"
-    title: "gpui-flow"
-    description: "visual node editor react flow for gpui"
-    language: "Rust"
+  - name: "usearch-zig"
+    title: "usearch-zig"
+    description: "USearch binding for zig"
+    language: "C++"
     topics: []
-    stars_fact: 53
+    stars_fact: 4
     first_seen: null
-    last_push: "2026-03-23"
+    last_push: "2025-10-28"
+  - name: "flutter_art"
+    title: "flutter_art"
+    description: "Flutter art is a collection of apps where I try to build generative art projects ."
+    language: "JavaScript"
+    topics:
+      - "flutter"
+      - "flutter-art"
+      - "flutter-canvas"
+      - "flutter-web"
+      - "generative-art"
+    stars_fact: 27
+    first_seen: null
+    last_push: "2021-08-17"
+  - name: "ui"
+    title: "ui"
+    description: "The shadcn for agent UI. A framework-agnostic design language for dense, AMOLED-black, multi-surface interfaces"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 153
+    first_seen: null
+    last_push: "2026-04-24"
   - name: "flutter_apps"
     title: "flutter_apps"
     description: "A collection of beautiful apps using flutter , inspired by dribble or youtube UI projects :heart: :heart:"
@@ -123,22 +144,6 @@ repos:
     stars_fact: 772
     first_seen: null
     last_push: "2021-02-05"
-  - name: "noni"
-    title: "noni"
-    description: "Flexible deep learning framework for humans"
-    language: "Python"
-    topics: []
-    stars_fact: 12
-    first_seen: null
-    last_push: "2026-03-02"
-  - name: "libembedding"
-    title: "libembedding"
-    description: "A C/C++ header-only library for generating text embeddings, sparse embeddings, image embeddings, and document reranking using ONNX Runtime"
-    language: "C++"
-    topics: []
-    stars_fact: 15
-    first_seen: null
-    last_push: "2026-04-01"
 ---
 
 # pacifio

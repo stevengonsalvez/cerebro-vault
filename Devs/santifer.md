@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "b68d90c0788819fd"
-pushes_per_week: [1, 20, 14, 20, 8, 18, 1, 1, 0, 0, 0, 2, 0]
+pushes_per_week: [1, 21, 16, 19, 8, 16, 1, 1, 0, 0, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -111,9 +111,33 @@ repos:
       - "typescript"
       - "vercel"
       - "vite"
-    stars_fact: 872
+    stars_fact: 878
     first_seen: null
     last_push: "2026-11-12"
+  - name: "warpchart"
+    title: "warpchart"
+    description: "Growth telemetry for any GitHub repository. A live star chart of your repo's journey through the worldwide ranking, with sound."
+    language: "TypeScript"
+    topics:
+      - "dashboard"
+      - "github-actions"
+      - "github-stars"
+      - "nextjs"
+      - "self-hosted"
+      - "star-history"
+      - "svg"
+      - "telemetry"
+    stars_fact: 22
+    first_seen: null
+    last_push: "2026-12-05"
+  - name: "career-ops-plugin-template"
+    title: "career-ops-plugin-template"
+    description: "Template for a career-ops community plugin (career-ops-plugin-<name>)"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 10
+    first_seen: null
+    last_push: "2026-06-29"
   - name: "jacobo-workflows"
     title: "jacobo-workflows"
     description: "7 production n8n workflows from Jacobo, a multi-agent AI system (WhatsApp + Voice). Open source by default."
@@ -130,22 +154,6 @@ repos:
     stars_fact: 171
     first_seen: null
     last_push: "2026-08-27"
-  - name: "warpchart"
-    title: "warpchart"
-    description: "Growth telemetry for any GitHub repository. A live star chart of your repo's journey through the worldwide ranking, with sound."
-    language: "TypeScript"
-    topics:
-      - "dashboard"
-      - "github-actions"
-      - "github-stars"
-      - "nextjs"
-      - "self-hosted"
-      - "star-history"
-      - "svg"
-      - "telemetry"
-    stars_fact: 21
-    first_seen: null
-    last_push: "2026-11-26"
   - name: "claude-pulse"
     title: "claude-pulse"
     description: "SwiftBar plugin for macOS. Real-time Claude API usage monitoring with rate limit predictions and smart alerts."
@@ -160,14 +168,6 @@ repos:
     stars_fact: 10
     first_seen: null
     last_push: "2026-01-26"
-  - name: "career-ops-plugin-template"
-    title: "career-ops-plugin-template"
-    description: "Template for a career-ops community plugin (career-ops-plugin-<name>)"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 9
-    first_seen: null
-    last_push: "2026-06-29"
   - name: "santifer-irepair"
     title: "santifer-irepair"
     description: "Astro-based programmatic SEO website that generated 15,500+ unique pages from an Airtable ERP, reaching 2,000 monthly clicks in Google Spain. Full source code + Node.js image pipeline."

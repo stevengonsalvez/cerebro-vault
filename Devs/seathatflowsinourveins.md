@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [0, 0, 72, 107, 118, 77, 3, 0, 0, 5, 12, 1, 1]
+pushes_per_week: [0, 2, 89, 115, 97, 71, 3, 0, 0, 8, 9, 1, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,6 +77,23 @@ reasons:
   - "activity: 35 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "mac-sota-ecosystem"
+    title: "mac-sota-ecosystem"
+    description: "Sovereign Apple Silicon Mac SOTA Ecosystem — Clean-Perspective General & Creative AGY 2.0 Harness, Local Metal RAG, Multi-Model Research Convergence, Full LaunchAgent Automation & Optional Noesis Orca Federation"
+    language: "Python"
+    topics:
+      - "adr"
+      - "antigravity"
+      - "apple-silicon"
+      - "macos"
+      - "mcp"
+      - "orca"
+      - "rag"
+      - "sota"
+      - "touchdesigner"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-05"
   - name: "agy-sota-convergence"
     title: "agy-sota-convergence"
     description: "Definitive Google Antigravity (AGY 2.0) SOTA Practice, Disjoint L0-L10 Ecosystem, Bounded MADR 4.0.0 ADRs & Cryptographically Sealed Compounding Manifest (v3.1.0)"
@@ -84,7 +101,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-05"
   - name: "noesis"
     title: "noesis"
     description: "Noesis — Tier-0 SOTA Upstream-Only Quantitative Research, Single-Engine NautilusTrader v2, and 4-Lane Compounding Harness"
@@ -92,31 +109,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-26"
-  - name: "week11-sound-lab"
-    title: "week11-sound-lab"
-    description: "Week 11 algorithmic sound: three experiments, a 60-second composition, explanations and measured results"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-19"
-  - name: "week10-sound-studio"
-    title: "week10-sound-studio"
-    description: "Week 10 sound foundations: illustrated line-by-line p5 practice, worksheet map, scales, microphone, FFT and ear training"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-12"
-  - name: "week9-pixel-studio"
-    title: "week9-pixel-studio"
-    description: "An illustrated Week 9 p5.js learning studio: seven stages, plain-language code and an interactive guide beside the real editor."
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-04"
+    last_push: "2026-12-05"
 ---
 
 # seathatflowsinourveins

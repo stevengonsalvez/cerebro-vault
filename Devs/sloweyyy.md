@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [0, 0, 0, 16, 1, 2, 1, 12, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 16, 1, 2, 4, 9, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,15 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "orca-codex-import-cleanup"
+    title: "orca-codex-import-cleanup"
+    description: "Orca plugin: archive Codex chats imported from Claude Code when Orca removes a worktree"
+    language: "JavaScript"
+    topics:
+      - "orca-plugin"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
   - name: "cloud-native-ecommerce-platform"
     title: "cloud-native-ecommerce-platform"
     description: "Cloud-native e-commerce on .NET 10 LTS microservices with React + Nx Module Federation microfrontends, deployed to AWS EKS via Terraform with Istio service mesh. MongoDB / Redis / PostgreSQL / SQL Server, RabbitMQ, Ocelot gateway. Legacy Angular UI in /client."
@@ -104,7 +113,7 @@ repos:
       - "terraform"
     stars_fact: 24
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-04"
   - name: "scriptorium"
     title: "scriptorium"
     description: "Open-source AI teammate for Slack, Jira, Confluence and GitHub that asks before it acts: cited answers, approval-gated writes, a hash-chained audit log."
@@ -127,7 +136,7 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-05"
   - name: "Trustify-Frontend"
     title: "Trustify-Frontend"
     description: "This repository contains the frontend code for Trustify, a platform for online notarization services that leverages blockchain and NFT for document storage. This frontend interacts with the provided backend to facilitate the user experience."
@@ -144,14 +153,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-01"
-  - name: "3d-portfolio"
-    title: "3d-portfolio"
-    description: "This repository contains the source code for my 3D portfolio website, showcasing my projects and skills in a three-dimensional web environment."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-10-26"
 ---
 
 # sloweyyy

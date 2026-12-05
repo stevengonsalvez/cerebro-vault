@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "9e2ff10d772b1e71"
-pushes_per_week: [1, 0, 0, 2, 9, 3, 3, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 0, 0, 3, 8, 3, 3, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ramarket"
+    title: "ramarket"
+    description: "RAM market observatory for Japan — dated DDR5 price observations, illustrated (zh-Hant / ja / en)"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "psycho-sleuth-subtitles"
     title: "psycho-sleuth-subtitles"
     description: "Browser Web Patcher & Windows x64 dual-subtitle tool for Steam's Psycho-Sleuth (病能探偵 / 異病偵探 / 异病侦探) — mix any 2 of EN, JA, 繁體, 简体 (12 orders), zero CMD, zero uploads, byte-exact restore."
@@ -165,14 +173,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-24"
-  - name: "emojikit"
-    title: "emojikit"
-    description: "Turn any character image into a high-quality animated emoji pack (Slack/Discord/Twitch) — 2D puppet engine, auto-rigging, web studio."
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-06-22"
 ---
 
 # snowyukitty

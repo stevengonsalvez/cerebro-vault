@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "30e283a9b3f70e35"
 pushes_per_week: [3, 2, 3, 2, 0, 0, 1, 0, 0, 0, 0, 3, 0]
@@ -77,6 +77,17 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "awesome-korean-newsletters"
+    title: "awesome-korean-newsletters"
+    description: "한국어 뉴스레터 모음 / A curated list of awesome korean newsletters"
+    language: null
+    topics:
+      - "awesome"
+      - "korean"
+      - "newsletter"
+    stars_fact: 53
+    first_seen: null
+    last_push: "2026-11-09"
   - name: "micropip-uv-resolver"
     title: "micropip-uv-resolver"
     description: null
@@ -84,7 +95,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-12-02"
   - name: "uv-emscripten"
     title: "uv-emscripten"
     description: "Experimental uv resolver running on web browser"
@@ -106,17 +117,6 @@ repos:
     stars_fact: 210
     first_seen: null
     last_push: "2023-02-27"
-  - name: "awesome-korean-newsletters"
-    title: "awesome-korean-newsletters"
-    description: "한국어 뉴스레터 모음 / A curated list of awesome korean newsletters"
-    language: null
-    topics:
-      - "awesome"
-      - "korean"
-      - "newsletter"
-    stars_fact: 53
-    first_seen: null
-    last_push: "2026-11-09"
   - name: "ctf-cheatsheet"
     title: "ctf-cheatsheet"
     description: "CTF, wargame cheatsheet"

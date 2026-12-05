@@ -1,19 +1,18 @@
 ---
 login: "thdxr"
 name: null
-discovered_via: "vault"
+discovered_via: "fanout"
 discovered_via_all:
   - "fanout"
-  - "vault"
 provenance_repos:
   - "anomalyco/opencode"
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [1, 7, 6, 0, 1, 7, 6, 4, 2, 2, 3, 21, 0]
+pushes_per_week: [2, 10, 2, 0, 1, 7, 7, 3, 2, 2, 6, 18, 0]
 windows:
   "7d":
     pushes: 0

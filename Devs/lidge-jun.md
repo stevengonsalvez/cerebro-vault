@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "c47cbc7eb3e22410"
-pushes_per_week: [72, 104, 196, 139, 77, 40, 51, 105, 0, 2, 15, 17, 3]
+pushes_per_week: [68, 167, 159, 118, 69, 35, 96, 60, 0, 5, 18, 11, 6]
 windows:
   "7d":
-    pushes: 3
+    pushes: 6
     distinct_repos: 1
-    active_days: 2
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 37
+    pushes: 40
     distinct_repos: 4
-    active_days: 12
+    active_days: 13
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
   "90d":
-    pushes: 821
+    pushes: 812
     distinct_repos: 42
     active_days: 57
     repos_not_owned: 31
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 24
 automation:
   state: "clear"
-  push_per_day: 14.4035
+  push_per_day: 14.2456
   repo_per_active_day: 0.7368
   not_owned_ratio: 0.7381
   basename_concentration: 0.5476
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
+    pushes: 6
     distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 2
+    pushes_per_repo: 6.0000
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 37
+    pushes: 40
     distinct_repos: 4
-    pushes_per_repo: 9.2500
-    active_days: 12
+    pushes_per_repo: 10.0000
+    active_days: 13
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
   "90d":
-    pushes: 821
+    pushes: 812
     distinct_repos: 42
-    pushes_per_repo: 19.5476
+    pushes_per_repo: 19.3333
     active_days: 57
     repos_not_owned: 31
     not_owned_basenames: 10
@@ -170,6 +170,6 @@ repos:
 
 # lidge-jun
 
-821 pushes across 42 repositories on 57 active days in the last 90 days of public GitHub push activity.
+812 pushes across 42 repositories on 57 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/lidge-jun

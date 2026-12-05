@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "1f49d0119cedbc84"
-pushes_per_week: [2, 10, 14, 9, 3, 5, 8, 2, 0, 0, 0, 0, 0]
+pushes_per_week: [5, 10, 11, 9, 3, 5, 8, 2, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,9 +82,9 @@ repos:
     description: "+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++"
     language: null
     topics: []
-    stars_fact: 4
+    stars_fact: 5
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-05"
   - name: "multimodal-brain-computer-interface-inference"
     title: "multimodal-brain-computer-interface-inference"
     description: "🧠 Real-time multi-modal inference system fusing EEG, PPG & CV signals for neural state estimation | Made at MIT"

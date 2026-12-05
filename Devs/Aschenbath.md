@@ -5,16 +5,14 @@ discovered_via: "fanout"
 discovered_via_all:
   - "fanout"
 provenance_repos:
-  - "ag-ui-protocol/ag-ui"
   - "akitaonrails/ai-memory"
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
-  - "10a12acb9645adcc"
   - "4138778ebbc75ba6"
-pushes_per_week: [0, 2, 0, 1, 2, 3, 2, 2, 1, 0, 1, 1, 0]
+pushes_per_week: [0, 2, 0, 1, 2, 3, 3, 1, 1, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -75,7 +73,7 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
-  - "provenance: 2 vault signal(s) — pass"
+  - "provenance: 1 vault signal(s) — pass"
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:

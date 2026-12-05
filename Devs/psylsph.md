@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [0, 2, 0, 3, 4, 2, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 2, 1, 4, 2, 2, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,22 +77,6 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "home-energy-manager"
-    title: "home-energy-manager"
-    description: "Desktop app for monitoring and controlling GivEnergy solar inverters over your local network — no cloud account needed"
-    language: "Rust"
-    topics:
-      - "battery"
-      - "energy-monitoring"
-      - "givenergy"
-      - "home-automation"
-      - "inverter"
-      - "modbus"
-      - "solar"
-      - "tauri"
-    stars_fact: 36
-    first_seen: null
-    last_push: "2026-11-26"
   - name: "opencv-image-edit"
     title: "opencv-image-edit"
     description: "Mobile-first AI image editor powered by OpenCV 5 — background blur/remove, film grain, AI upscale, color filters. Vanilla HTML/CSS/JS PWA + FastAPI. ~1.3GB Docker image, no torch."
@@ -108,7 +92,23 @@ repos:
       - "python"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-11-29"
+  - name: "home-energy-manager"
+    title: "home-energy-manager"
+    description: "Desktop app for monitoring and controlling GivEnergy solar inverters over your local network — no cloud account needed"
+    language: "Rust"
+    topics:
+      - "battery"
+      - "energy-monitoring"
+      - "givenergy"
+      - "home-automation"
+      - "inverter"
+      - "modbus"
+      - "solar"
+      - "tauri"
+    stars_fact: 36
+    first_seen: null
+    last_push: "2026-12-04"
   - name: "book-writer"
     title: "book-writer"
     description: "A seed prompt in, a drafted, reviewed and polished book out - multi-agent pipeline for local LLMs, with story state, continuity checks, EPUB export and a web GUI"
@@ -156,7 +156,7 @@ repos:
       - "typescript"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-14"
+    last_push: "2026-11-28"
   - name: "flashlearn"
     title: "flashlearn"
     description: "AI-powered flashcard app. Snap photos of notes, AI creates quizzes. Spaced repetition + gamification for students."

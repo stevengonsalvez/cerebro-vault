@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [13, 17, 39, 31, 24, 10, 9, 13, 1, 0, 2, 6, 0]
+pushes_per_week: [13, 26, 33, 33, 23, 5, 11, 11, 1, 2, 0, 6, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,14 +22,14 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 9
+    pushes: 8
     distinct_repos: 6
-    active_days: 4
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 165
+    pushes: 164
     distinct_repos: 24
     active_days: 43
     repos_not_owned: 5
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.8372
+  push_per_day: 3.8140
   repo_per_active_day: 0.5581
   not_owned_ratio: 0.2083
   basename_concentration: 0.0417
@@ -57,17 +57,17 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 9
+    pushes: 8
     distinct_repos: 6
-    pushes_per_repo: 1.5000
-    active_days: 4
+    pushes_per_repo: 1.3333
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 165
+    pushes: 164
     distinct_repos: 24
-    pushes_per_repo: 6.8750
+    pushes_per_repo: 6.8333
     active_days: 43
     repos_not_owned: 5
     not_owned_basenames: 5
@@ -143,6 +143,6 @@ repos:
 
 # Eric-Guo
 
-165 pushes across 24 repositories on 43 active days in the last 90 days of public GitHub push activity.
+164 pushes across 24 repositories on 43 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Eric-Guo

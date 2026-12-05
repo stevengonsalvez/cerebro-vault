@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [0, 3, 1, 8, 5, 5, 1, 2, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 3, 1, 9, 4, 5, 1, 2, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,29 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "webperf-snippets-action"
+    title: "webperf-snippets-action"
+    description: "Performance report on every pull request: Core Web Vitals and audits of the preview deploy compared with production, with regressions, budgets and a single comment. Powered by WebPerf Snippets."
+    language: null
+    topics:
+      - "ci"
+      - "cls"
+      - "core-web-vitals"
+      - "github-actions"
+      - "inp"
+      - "lcp"
+      - "lighthouse-alternative"
+      - "performance-budget"
+      - "performance-testing"
+      - "playwright"
+      - "preview-deployments"
+      - "pull-request"
+      - "regression-testing"
+      - "web-performance"
+      - "webperf"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
   - name: "webperf-snippets"
     title: "webperf-snippets"
     description: "Tested JavaScript snippets that measure and debug web performance. Your AI agent runs them for you, or you run them yourself in DevTools: the same code every time."
@@ -99,17 +122,49 @@ repos:
       - "webperf"
       - "webperformance"
       - "webvitals"
-    stars_fact: 1459
+    stars_fact: 1461
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-04"
+  - name: "extreme-web-performance"
+    title: "extreme-web-performance"
+    description: "Extreme web performance: deep trace analysis with Chrome DevTools and Perfetto, Core Web Vitals, and modern frontend standards with Modern Web Guidance. DevFest Menorca 2026 (CA/ES/EN)."
+    language: null
+    topics:
+      - "core-web-vitals"
+      - "devfest"
+      - "devfest-menorca"
+      - "slides"
+      - "web-development"
+      - "web-performance"
+      - "webperf"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "el-arbol-de-accesibilidad-fragil"
     title: "el-arbol-de-accesibilidad-fragil"
-    description: "El árbol de accesibilidad frágil: por qué el HTML semántico es clave para el rendimiento web. Charla A11y Conf 2026"
+    description: "Slides, benchmark and data for \"The fragile accessibility tree\": why semantic HTML is key to web performance and to screen readers. A11y Conf 2026 talk, in English, Spanish and Catalan."
     language: "TypeScript"
-    topics: []
+    topics:
+      - "a11y"
+      - "accessibility"
+      - "accessibility-tree"
+      - "benchmark"
+      - "chrome-devtools"
+      - "conference-talk"
+      - "core-web-vitals"
+      - "inp"
+      - "mui"
+      - "react"
+      - "screen-reader"
+      - "semantic-html"
+      - "shadcn-ui"
+      - "slides"
+      - "voiceover"
+      - "web-performance"
+      - "webperf"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-11-28"
   - name: "People-You-Should-Follow-on-CodePen"
     title: "People-You-Should-Follow-on-CodePen"
     description: "People You Should Follow on CodePen"
@@ -146,41 +201,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-19"
-  - name: "agent-first-perf-audits"
-    title: "agent-first-perf-audits"
-    description: "Workshop: a performance gate for pull requests with agents and MCP. Subagents measure Core Web Vitals, deterministic rules decide the verdict and a local LLM explains the cause. Runs on your laptop with Docker Compose, offline."
-    language: "JavaScript"
-    topics:
-      - "agents"
-      - "ai"
-      - "ci"
-      - "corewebvitals"
-      - "llm"
-      - "multi-agent"
-      - "performance"
-      - "webperf"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-18"
-  - name: "har-trace-viewer"
-    title: "har-trace-viewer"
-    description: "HAR analyzer and viewer: see how a page load travels through CDN, origin and third parties, with cache analysis and Core Web Vitals. Terminal, HTML and JSON."
-    language: "TypeScript"
-    topics:
-      - "ai-agents"
-      - "cache"
-      - "cdn"
-      - "chrome-trace"
-      - "cli"
-      - "core-web-vitals"
-      - "har"
-      - "har-analyzer"
-      - "har-viewer"
-      - "web-performance"
-      - "webpagetest"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-27"
 ---
 
 # nucliweb

@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [55, 64, 82, 228, 151, 131, 119, 80, 18, 9, 21, 33, 10]
+pushes_per_week: [60, 61, 94, 268, 111, 116, 133, 66, 18, 12, 21, 30, 12]
 windows:
   "7d":
-    pushes: 10
+    pushes: 12
     distinct_repos: 5
-    active_days: 2
+    active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 90
+    pushes: 84
     distinct_repos: 6
     active_days: 18
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 1001
+    pushes: 1002
     distinct_repos: 38
     active_days: 67
     repos_not_owned: 24
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 17
 automation:
   state: "clear"
-  push_per_day: 14.9403
+  push_per_day: 14.9552
   repo_per_active_day: 0.5672
   not_owned_ratio: 0.6316
   basename_concentration: 0.2632
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 10
+    pushes: 12
     distinct_repos: 5
-    pushes_per_repo: 2.0000
-    active_days: 2
+    pushes_per_repo: 2.4000
+    active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 90
+    pushes: 84
     distinct_repos: 6
-    pushes_per_repo: 15.0000
+    pushes_per_repo: 14.0000
     active_days: 18
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 1001
+    pushes: 1002
     distinct_repos: 38
-    pushes_per_repo: 26.3421
+    pushes_per_repo: 26.3684
     active_days: 67
     repos_not_owned: 24
     not_owned_basenames: 8
@@ -204,6 +204,6 @@ repos:
 
 # code-yeongyu
 
-1001 pushes across 38 repositories on 67 active days in the last 90 days of public GitHub push activity.
+1002 pushes across 38 repositories on 67 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/code-yeongyu

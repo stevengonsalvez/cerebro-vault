@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [6, 7, 14, 18, 5, 17, 2, 6, 0, 0, 0, 0, 0]
+pushes_per_week: [6, 11, 16, 12, 5, 17, 3, 5, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -88,7 +88,7 @@ repos:
       - "cryptography"
       - "encryption"
       - "list"
-    stars_fact: 7223
+    stars_fact: 7229
     first_seen: null
     last_push: "2026-07-15"
   - name: "git-secret"
@@ -102,23 +102,9 @@ repos:
       - "git-secret"
       - "gpg"
       - "secret-management"
-    stars_fact: 4059
+    stars_fact: 4062
     first_seen: null
     last_push: "2026-09-28"
-  - name: "the-best-python-course"
-    title: "the-best-python-course"
-    description: "Все необходимые материалы для \"Лучшего курса по Питону\""
-    language: "Cooklang"
-    topics:
-      - "course"
-      - "free"
-      - "homework"
-      - "python"
-      - "python-course"
-      - "python-course-materials"
-    stars_fact: 323
-    first_seen: null
-    last_push: "2026-07-21"
   - name: "dotfiles"
     title: "dotfiles"
     description: "dotfiles for the developer happiness: macos, zsh, brew, vscode, python, minimalism"
@@ -137,6 +123,33 @@ repos:
     stars_fact: 992
     first_seen: null
     last_push: "2026-10-31"
+  - name: "ship-it-boardgame"
+    title: "ship-it-boardgame"
+    description: "Social and fun boardgame about IT. Best with 🍻"
+    language: "Python"
+    topics:
+      - "boardgame"
+      - "it-boardgame"
+      - "print-and-play"
+      - "tabletop"
+      - "tabletop-simulator"
+    stars_fact: 233
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "the-best-python-course"
+    title: "the-best-python-course"
+    description: "Все необходимые материалы для \"Лучшего курса по Питону\""
+    language: "Cooklang"
+    topics:
+      - "course"
+      - "free"
+      - "homework"
+      - "python"
+      - "python-course"
+      - "python-course-materials"
+    stars_fact: 323
+    first_seen: null
+    last_push: "2026-07-21"
   - name: "sobole-zsh-theme"
     title: "sobole-zsh-theme"
     description: "Minimalistic zsh theme inspired by the old-fashioned hobbies."
@@ -150,19 +163,6 @@ repos:
     stars_fact: 171
     first_seen: null
     last_push: "2026-06-19"
-  - name: "ship-it-boardgame"
-    title: "ship-it-boardgame"
-    description: "Social and fun boardgame about IT. Best with 🍻"
-    language: "Python"
-    topics:
-      - "boardgame"
-      - "it-boardgame"
-      - "print-and-play"
-      - "tabletop"
-      - "tabletop-simulator"
-    stars_fact: 232
-    first_seen: null
-    last_push: "2026-11-25"
 ---
 
 # sobolevn

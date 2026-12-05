@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [0, 2, 1, 1, 2, 1, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 1, 1, 2, 1, 1, 0, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -123,7 +123,7 @@ repos:
     topics: []
     stars_fact: 13
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-11-30"
   - name: "orbital"
     title: "orbital"
     description: "High level orbital mechanics package."

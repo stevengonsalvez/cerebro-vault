@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "78a5846a75cc0fbb"
 pushes_per_week: [2, 0, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1]
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-12-04"
   - name: "dsh-aurabot-qq-market-dev"
     title: "dsh-aurabot-qq-market-dev"
     description: "AuraBot 插件市场：索引与镜像构建（fork 自 aureth-labs/dsh-aurabot-qq-market-dev）"
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-04"
   - name: "moreduomoreduogreen"
     title: "moreduomoreduogreen"
     description: null
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-05"
   - name: "TRSSLauncher-Setup"
     title: "TRSSLauncher-Setup"
     description: "在Windows上可以直接使用的TRSS-yunzai安装器，无需linux指令"

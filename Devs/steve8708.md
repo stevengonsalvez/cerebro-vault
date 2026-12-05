@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "745308b2b7085095"
-pushes_per_week: [58, 716, 902, 254, 103, 84, 55, 29, 1, 1, 3, 6, 0]
+pushes_per_week: [76, 992, 682, 193, 104, 70, 62, 22, 1, 1, 5, 4, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,9 +22,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 11
+    pushes: 10
     distinct_repos: 1
-    active_days: 8
+    active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -59,10 +59,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 11
+    pushes: 10
     distinct_repos: 1
-    pushes_per_repo: 11.0000
-    active_days: 8
+    pushes_per_repo: 10.0000
+    active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -110,7 +110,7 @@ repos:
     topics: []
     stars_fact: 9
     first_seen: null
-    last_push: "2026-01-29"
+    last_push: "2026-12-04"
   - name: "finance-tracker"
     title: "finance-tracker"
     description: "Created with Builder.io"

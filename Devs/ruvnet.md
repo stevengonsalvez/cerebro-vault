@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "c60b77ce50fb8910"
-pushes_per_week: [13, 32, 8, 77, 43, 66, 18, 17, 2, 2, 1, 0, 0]
+pushes_per_week: [12, 32, 42, 52, 37, 62, 26, 9, 2, 2, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
-    distinct_repos: 5
+    pushes: 4
+    distinct_repos: 4
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 279
+    pushes: 277
     distinct_repos: 29
-    active_days: 45
+    active_days: 44
     repos_not_owned: 7
     not_owned_basenames: 3
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 6.2000
-  repo_per_active_day: 0.6444
+  push_per_day: 6.2955
+  repo_per_active_day: 0.6591
   not_owned_ratio: 0.2414
   basename_concentration: 0.2069
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
-    distinct_repos: 5
+    pushes: 4
+    distinct_repos: 4
     pushes_per_repo: 1.0000
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 279
+    pushes: 277
     distinct_repos: 29
-    pushes_per_repo: 9.6207
-    active_days: 45
+    pushes_per_repo: 9.5517
+    active_days: 44
     repos_not_owned: 7
     not_owned_basenames: 3
     not_owned_owners: 7
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 45 active days in 90d — pass"
+  - "activity: 44 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ruflo"
@@ -102,9 +102,9 @@ repos:
       - "swarm-intelligence"
       - "typescript"
       - "vector-search"
-    stars_fact: 82517
+    stars_fact: 82878
     first_seen: "2026-08-22T06:00:04.021788+00:00"
-    last_push: "2026-11-26"
+    last_push: "2026-12-05"
   - name: "RuView"
     title: "RuView"
     description: "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video."
@@ -129,83 +129,69 @@ repos:
       - "webassembly"
       - "wifi"
       - "wifi-security"
-    stars_fact: 105315
+    stars_fact: 106149
     first_seen: null
-    last_push: "2026-11-27"
-  - name: "RuVector"
-    title: "RuVector"
-    description: "RuVector provides High Performance, Real-Time decisions and agent memory , Self-Learning Ai, Vector GNN DB built in Rust."
+    last_push: "2026-12-05"
+  - name: "open-claude-code"
+    title: "open-claude-code"
+    description: "Nightly Claude Code CLI Decompile — Reverse Engineered & Rebuilt"
+    language: "JavaScript"
+    topics:
+      - "agentic-ai"
+      - "ai"
+      - "claude"
+      - "claude-code"
+      - "clean-room"
+      - "cli"
+      - "decompiler"
+    stars_fact: 586
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "FACT"
+    title: "FACT"
+    description: "FACT – Fast Augmented Context Tools: FACT is a lean retrieval pattern that skips vector search. We cache every static token inside Claude Sonnet‑4 and fetch live facts only through authenticated tools hosted on Arcade.dev. The result is deterministic answers, fresh data, and sub‑100 ms latency."
+    language: "Python"
+    topics: []
+    stars_fact: 184
+    first_seen: null
+    last_push: "2026-11-11"
+  - name: "worldgraph"
+    title: "worldgraph"
+    description: "Privacy-aware environmental digital twin for ambient/RF sensing in Rust — a typed, provenance-tracked graph of rooms, sensors, people & beliefs, geospatially grounded with predictive occupancy (OccWorld). ADR-139."
     language: "Rust"
     topics:
-      - "ai"
-      - "ai-ocr"
-      - "attention-mechanism"
-      - "gnn"
-      - "gnn-model"
-      - "gnns"
+      - "ambient-intelligence"
+      - "digital-twin"
+      - "edge-computing"
+      - "environmental-monitoring"
+      - "geospatial"
       - "graph"
-      - "graph-embeddings"
-      - "graph-neural-networks"
       - "knowledge-graph"
-      - "link-prediction"
-      - "llm-inference"
-      - "low-latency"
-      - "mincut"
-      - "neo4j"
-      - "ocr"
-      - "onnx"
+      - "occupancy-grid"
+      - "petgraph"
+      - "provenance"
+      - "robotics"
       - "rust"
-      - "vector"
-      - "wasm"
-    stars_fact: 4721
+      - "sensor-fusion"
+      - "smart-home"
+      - "spatial-computing"
+      - "wifi-sensing"
+      - "world-model"
+    stars_fact: 31
     first_seen: null
-    last_push: "2026-11-26"
-  - name: "ruPet"
-    title: "ruPet"
-    description: "A friendly animated robot pet for the ChatGPT and Codex desktop pet system."
-    language: null
+    last_push: "2026-11-23"
+  - name: "APx"
+    title: "APx"
+    description: "APx, or Agentic Power, is a framework for measuring the useful work produced by agent systems—not just how long agents run or how many tasks they complete. It evaluates output by task, quality, cost, safety, and the amount of human effort required."
+    language: "TypeScript"
     topics: []
     stars_fact: 11
     first_seen: null
     last_push: "2026-10-10"
-  - name: "chatgpt-openai-api-plugin"
-    title: "chatgpt-openai-api-plugin"
-    description: "A powerful ChatGPT plugin that integrates with the OpenAI API, enabling creative text generation, conversational AI, model fine-tuning, and more. Enhance ChatGPT's capabilities with seamless access to OpenAI's language models."
-    language: "Python"
-    topics: []
-    stars_fact: 151
-    first_seen: null
-    last_push: "2023-05-02"
-  - name: "ruvllm"
-    title: "ruvllm"
-    description: "Governed neural weight editing and coding model adaptation. Native Rust patches, exact rollback, LoRA, Claude Code routing, and reproducible benchmarks."
-    language: "Python"
-    topics:
-      - "agentic-ai"
-      - "ai"
-      - "ai-governance"
-      - "benchmarks"
-      - "claude-code"
-      - "evals"
-      - "gpu"
-      - "llm"
-      - "lora"
-      - "mlx"
-      - "model-editing"
-      - "model-routing"
-      - "qwen"
-      - "reproducible-research"
-      - "ruflo"
-      - "rust"
-      - "rvf"
-      - "safetensors"
-    stars_fact: 15
-    first_seen: null
-    last_push: "2026-11-06"
 ---
 
 # ruvnet
 
-279 pushes across 29 repositories on 45 active days in the last 90 days of public GitHub push activity.
+277 pushes across 29 repositories on 44 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ruvnet

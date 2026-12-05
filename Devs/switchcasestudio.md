@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "4f795faf4eede06c"
 pushes_per_week: [0, 0, 0, 0, 8, 0, 0, 1, 0, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "by-the-sea"
+    title: "by-the-sea"
+    description: "By the Sea — modern website for a non-invasive med spa in Annapolis (rebrand of Ora Sempre)"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
   - name: "prodani-miami"
     title: "prodani-miami"
     description: null
@@ -92,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-03"
   - name: "fl-energy-savings-assistance-program"
     title: "fl-energy-savings-assistance-program"
     description: null
@@ -108,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-11-30"
   - name: "renewedbodyworks-website"
     title: "renewedbodyworks-website"
     description: null
@@ -117,18 +125,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-13"
-  - name: "portfolio2024"
-    title: "portfolio2024"
-    description: "My portfolio repo"
-    language: "JavaScript"
-    topics:
-      - "javascript"
-      - "portfolio"
-      - "react"
-      - "sass"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-30"
 ---
 
 # switchcasestudio

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "3c90af76cbde0363"
 pushes_per_week: [0, 1, 2, 1, 0, 1, 1, 0, 0, 0, 0, 1, 0]
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-11"
+    last_push: "2026-11-29"
   - name: "persona-grokbot"
     title: "persona-grokbot"
     description: "Grok Bot as a Persona personal agents source (agent_sources plugin)"

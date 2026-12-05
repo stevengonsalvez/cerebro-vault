@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "beef767476532531"
-pushes_per_week: [1, 4, 4, 5, 6, 4, 2, 1, 1, 0, 1, 0, 0]
+pushes_per_week: [1, 4, 4, 5, 6, 4, 2, 1, 1, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -102,9 +102,9 @@ repos:
       - "pakistan"
       - "pakistani-developer"
       - "vibe-coding"
-    stars_fact: 69448
+    stars_fact: 69664
     first_seen: "2026-06-26T06:00:06.940898+00:00"
-    last_push: "2026-11-27"
+    last_push: "2026-12-05"
   - name: "codex-cli-best-practice"
     title: "codex-cli-best-practice"
     description: "from vibe coding to agentic engineering - practice makes codex perfect"
@@ -130,7 +130,7 @@ repos:
       - "pakistan"
       - "pakistani-developer"
       - "vibe-coding"
-    stars_fact: 1034
+    stars_fact: 1042
     first_seen: null
     last_push: "2026-11-23"
   - name: "claude-code-hooks"
@@ -158,23 +158,9 @@ repos:
       - "pakistan"
       - "pakistani-developer"
       - "vibe-coding"
-    stars_fact: 575
+    stars_fact: 576
     first_seen: null
     last_push: "2026-06-04"
-  - name: "gemini-cli-best-practice"
-    title: "gemini-cli-best-practice"
-    description: "from vibe coding to agentic engineering - practice makes gemini perfect"
-    language: "Python"
-    topics:
-      - "agentic-ai"
-      - "agentic-engineering"
-      - "agentic-workflows"
-      - "ai"
-      - "pakistan"
-      - "vibe-coding"
-    stars_fact: 84
-    first_seen: null
-    last_push: "2026-05-26"
   - name: "codex-cli-hooks"
     title: "codex-cli-hooks"
     description: "codex cli hooks - adding voice on each hook"
@@ -200,37 +186,39 @@ repos:
       - "pakistan"
       - "pakistani-developer"
       - "vibe-coding"
-    stars_fact: 75
+    stars_fact: 76
     first_seen: null
     last_push: "2026-06-04"
-  - name: "shanraisshan"
-    title: "shanraisshan"
-    description: "Software Architect @ disrupt.com | Agentic Workflows - Claude Code / Codex CLI | AI-First Spec-Driven Development | GCP (Firebase, Cloud Run, Cloud Functions, Pub/Sub) | Mobile (React Native, Kotlin)"
+  - name: "draw-json-architecture-skill"
+    title: "draw-json-architecture-skill"
+    description: "A skill that explains any code architecture as an interactive viewer — Graph + JSON + HTML, 100% driven by JSON — and saves the self-contained `.html` to your repo's root `architecture/` folder."
+    language: "HTML"
+    topics:
+      - "ai"
+      - "ai-skills"
+      - "claude"
+      - "claude-code"
+      - "codex"
+      - "codex-cli"
+      - "pakistan"
+      - "skilla"
+    stars_fact: 13
+    first_seen: null
+    last_push: "2026-06-01"
+  - name: "gemini-cli-best-practice"
+    title: "gemini-cli-best-practice"
+    description: "from vibe coding to agentic engineering - practice makes gemini perfect"
     language: "Python"
     topics:
       - "agentic-ai"
-      - "agentic-coding"
-      - "agentic-development"
-      - "agentic-workflow"
+      - "agentic-engineering"
+      - "agentic-workflows"
       - "ai"
-      - "ai-agents"
-      - "ai-development"
-      - "ai-engineer"
-      - "backend"
-      - "claude-code-best-practice"
-      - "claude-code-hooks"
-      - "codex-cli-best-practice"
-      - "codex-cli-hooks"
-      - "firebase"
-      - "mobile"
       - "pakistan"
-      - "pakistan-developer"
-      - "product-engineering"
-      - "pyhton"
-      - "spec-driven-development"
-    stars_fact: 35
+      - "vibe-coding"
+    stars_fact: 88
     first_seen: null
-    last_push: "2026-08-05"
+    last_push: "2026-05-26"
 ---
 
 # shanraisshan

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [1, 5, 10, 21, 18, 5, 10, 2, 1, 0, 3, 1, 0]
+pushes_per_week: [2, 4, 10, 22, 17, 5, 10, 2, 1, 0, 3, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,19 +77,6 @@ reasons:
   - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "steg86"
-    title: "steg86"
-    description: "Hiding messages in x86 programs using semantic duals"
-    language: "Rust"
-    topics:
-      - "amd64"
-      - "binary-translation"
-      - "hacktoberfest"
-      - "steganography"
-      - "x86"
-    stars_fact: 324
-    first_seen: null
-    last_push: "2026-11-26"
   - name: "ff2mpv"
     title: "ff2mpv"
     description: "A Firefox/Chrome add-on for playing URLs in mpv."
@@ -102,9 +89,34 @@ repos:
       - "hacktoberfest"
       - "mpv"
       - "webextension"
-    stars_fact: 653
+    stars_fact: 654
     first_seen: null
     last_push: "2026-10-08"
+  - name: "steg86"
+    title: "steg86"
+    description: "Hiding messages in x86 programs using semantic duals"
+    language: "Rust"
+    topics:
+      - "amd64"
+      - "binary-translation"
+      - "hacktoberfest"
+      - "steganography"
+      - "x86"
+    stars_fact: 325
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "toml2json"
+    title: "toml2json"
+    description: "A very small CLI for converting TOML to JSON"
+    language: "Rust"
+    topics:
+      - "cli"
+      - "json"
+      - "serde"
+      - "toml"
+    stars_fact: 103
+    first_seen: null
+    last_push: "2026-12-04"
   - name: "pyrage"
     title: "pyrage"
     description: "Python bindings for rage (age in Rust)"
@@ -116,7 +128,7 @@ repos:
       - "rust"
       - "ssh"
       - "x25519"
-    stars_fact: 95
+    stars_fact: 96
     first_seen: null
     last_push: "2026-11-02"
   - name: "vulnbrocards.com"
@@ -138,14 +150,6 @@ repos:
     stars_fact: 32
     first_seen: null
     last_push: "2026-10-28"
-  - name: "openssl-dockerfiles"
-    title: "openssl-dockerfiles"
-    description: "Dockerfiles for a few versions of OpenSSL. Not suitable for production use."
-    language: "Dockerfile"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-12"
 ---
 
 # woodruffw

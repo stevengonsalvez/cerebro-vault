@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [1, 4, 4, 2, 2, 1, 1, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [1, 4, 4, 2, 2, 1, 1, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,43 +77,6 @@ reasons:
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "holocron"
-    title: "holocron"
-    description: "Open source drop-in replacement for Mintlify as a Vite plugin"
-    language: "TypeScript"
-    topics:
-      - "documentation"
-      - "mdx"
-      - "mintlify"
-    stars_fact: 817
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "zele"
-    title: "zele"
-    description: "Email & Calendar CLI. Gmail, Outlook, iCloud, IMAP/SMTP and Google Calendar from your terminal. For humans & agents"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 306
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "sigillo"
-    title: "sigillo"
-    description: "Self-hostable secrets management platform. Open source Doppler alternative"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 123
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "playwriter"
-    title: "playwriter"
-    description: "Chrome extension & CLI to let agents control your browser. Runs Playwright snippets in a stateful sandbox. Available as CLI or MCP"
-    language: "TypeScript"
-    topics:
-      - "mcp"
-      - "playwright"
-    stars_fact: 4133
-    first_seen: null
-    last_push: "2026-11-25"
   - name: "gpuix"
     title: "gpuix"
     description: "Node.js & Bun bindings for Zed’s GPUI. Build memory efficient native apps with React or Solid.js"
@@ -123,21 +86,61 @@ repos:
       - "react"
       - "solid"
       - "zed"
-    stars_fact: 2995
+    stars_fact: 3040
     first_seen: null
-    last_push: "2026-11-01"
-  - name: "kimaki"
-    title: "kimaki"
-    description: "all opencode features deeply integrated inside Discord. each project is a channel. each session a thread"
+    last_push: "2026-11-28"
+  - name: "playwriter"
+    title: "playwriter"
+    description: "Chrome extension & CLI to let agents control your browser. Runs Playwright snippets in a stateful sandbox. Available as CLI or MCP"
     language: "TypeScript"
     topics:
-      - "clawdbot"
-      - "discord"
-      - "openclaw-alternative"
-      - "opencode"
-    stars_fact: 1457
+      - "mcp"
+      - "playwright"
+    stars_fact: 4156
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "usecomputer"
+    title: "usecomputer"
+    description: "Fast computer automation CLI for AI agents. Control any desktop with screenshots, clicks, typing, scrolling, and more."
+    language: "Zig"
+    topics: []
+    stars_fact: 352
+    first_seen: null
+    last_push: "2026-09-08"
+  - name: "holocron"
+    title: "holocron"
+    description: "Open source drop-in replacement for Mintlify as a Vite plugin"
+    language: "TypeScript"
+    topics:
+      - "documentation"
+      - "mdx"
+      - "mintlify"
+    stars_fact: 826
     first_seen: null
     last_push: "2026-11-24"
+  - name: "castle-valley"
+    title: "castle-valley"
+    description: "A playable three.js game painted in oil brush strokes: the \"omw\" pixel-art post by @de5imulate, recreated in the browser"
+    language: "TypeScript"
+    topics:
+      - "cloudflare-workers"
+      - "game"
+      - "oil-painting"
+      - "painterly"
+      - "threejs"
+      - "typescript"
+      - "webgl"
+    stars_fact: 100
+    first_seen: null
+    last_push: "2026-11-15"
+  - name: "termcast"
+    title: "termcast"
+    description: "Turn any Raycast extension into a terminal user interface (TUI). Powered by opentui & react"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 344
+    first_seen: null
+    last_push: "2026-09-01"
 ---
 
 # remorses

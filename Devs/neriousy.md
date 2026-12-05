@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [0, 1, 1, 2, 2, 2, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 1, 3, 1, 2, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "opencode-github-browser"
+    title: "opencode-github-browser"
+    description: "Read GitHub issues and pull requests inside the OpenCode TUI"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 9
+    first_seen: null
+    last_push: "2026-09-06"
   - name: "opencode-github-panel"
     title: "opencode-github-panel"
     description: "Git and GitHub side panel for OpenCode Desktop: graph, PRs, reviews, CI, issues, triage, and agent tools with an approval queue"
@@ -88,7 +96,7 @@ repos:
       - "opencode"
       - "opencode-plugin"
       - "triage"
-    stars_fact: 26
+    stars_fact: 25
     first_seen: null
     last_push: "2026-11-05"
   - name: "opentui-math"
@@ -120,14 +128,6 @@ repos:
     stars_fact: 30
     first_seen: null
     last_push: "2026-08-01"
-  - name: "opencode-github-browser"
-    title: "opencode-github-browser"
-    description: "Read GitHub issues and pull requests inside the OpenCode TUI"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-09-06"
   - name: "compact-plugin"
     title: "compact-plugin"
     description: "Agent-callable session inspection and compaction tools for OpenCode V2."

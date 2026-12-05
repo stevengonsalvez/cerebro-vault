@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "fef1723d0079f86e"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,12 +77,20 @@ reasons:
   - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "big-paper-audit"
+    title: "big-paper-audit"
+    description: "Evidence, methods and reproducible findings from an audit of 1,000 research papers."
+    language: "HTML"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-03"
   - name: "3d-prompt-collection"
     title: "3d-prompt-collection"
     description: "A presentation-order collection of 3D prompts for copying and reuse."
     language: null
     topics: []
-    stars_fact: 431
+    stars_fact: 440
     first_seen: null
     last_push: "2026-07-02"
   - name: "bullshit-benchmark"
@@ -90,9 +98,25 @@ repos:
     description: "BullshitBench measures whether AI models challenge nonsensical prompts instead of confidently answering them, created by Peter Gostev."
     language: "Python"
     topics: []
-    stars_fact: 1919
+    stars_fact: 1927
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-05"
+  - name: "Live-YT-Translator"
+    title: "Live-YT-Translator"
+    description: "A Chrome extension for live YouTube translation with OpenAI Realtime."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 63
+    first_seen: null
+    last_push: "2026-05-07"
+  - name: "transformer-architecture"
+    title: "transformer-architecture"
+    description: "Explore the original Transformer and DeepSeek V4.1 Flash in interactive 3D."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 87
+    first_seen: null
+    last_push: "2026-09-11"
   - name: "model-survey-evaluation"
     title: "model-survey-evaluation"
     description: "Reproducible 3,400-call evaluation of forced-choice LLM response distributions against YouGov GB surveys"
@@ -101,40 +125,6 @@ repos:
     stars_fact: 6
     first_seen: null
     last_push: "2026-07-20"
-  - name: "claude-interview"
-    title: "claude-interview"
-    description: "A hands-free, recorded video call with Claude: Claude Code for the thinking, ElevenLabs for voice, generated visuals, edit-ready recordings."
-    language: "JavaScript"
-    topics:
-      - "claude"
-      - "claude-code"
-      - "elevenlabs"
-      - "voice"
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-09-26"
-  - name: "doomql"
-    title: "doomql"
-    description: "A playable terminal FPS whose simulation and framebuffer are calculated in SQLite."
-    language: "Python"
-    topics: []
-    stars_fact: 65
-    first_seen: "2026-07-14T06:00:04.766426+00:00"
-    last_push: "2026-07-13"
-  - name: "lean-3d-game-axiom"
-    title: "lean-3d-game-axiom"
-    description: "A playable 3D voxel game built in Lean 4."
-    language: "Lean"
-    topics:
-      - "3d"
-      - "game"
-      - "lean"
-      - "lean4"
-      - "raylib"
-      - "voxel"
-    stars_fact: 24
-    first_seen: null
-    last_push: "2026-07-12"
 ---
 
 # petergpt

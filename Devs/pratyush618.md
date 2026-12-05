@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [2, 3, 8, 3, 8, 2, 1, 0, 0, 0, 2, 1, 0]
+pushes_per_week: [2, 4, 9, 2, 7, 2, 1, 0, 0, 0, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -98,7 +98,7 @@ repos:
       - "rust"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-12-03"
   - name: "pratyush618"
     title: "pratyush618"
     description: null
@@ -106,7 +106,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-05"
   - name: "singularity-fm"
     title: "singularity-fm"
     description: null

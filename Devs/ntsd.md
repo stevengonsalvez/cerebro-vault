@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "ef17663e884139a8"
-pushes_per_week: [1, 21, 12, 15, 8, 18, 1, 1, 0, 0, 0, 3, 0]
+pushes_per_week: [4, 22, 9, 17, 9, 14, 1, 1, 0, 0, 1, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,19 @@ reasons:
   - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "github-profile-repositories"
+    title: "github-profile-repositories"
+    description: "Automatically create repositories list for your Github Profile."
+    language: "TypeScript"
+    topics:
+      - "github"
+      - "github-actions"
+      - "github-api"
+      - "github-profile"
+      - "hacktoberfest"
+    stars_fact: 6
+    first_seen: null
+    last_push: "2022-12-12"
   - name: "zero-share"
     title: "zero-share"
     description: "A secure P2P file sharing using WebRTC without server-side need."
@@ -133,20 +146,7 @@ repos:
       - "github-profile-readme"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
-  - name: "ntsd.dev"
-    title: "ntsd.dev"
-    description: "My website created by Jekyll and Tailwind"
-    language: "Astro"
-    topics:
-      - "blog"
-      - "giscus"
-      - "gulp"
-      - "jekyll"
-      - "tailwind"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-11-29"
 ---
 
 # ntsd

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "61a57c93de29a252"
-pushes_per_week: [36, 15, 63, 3, 21, 0, 3, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [36, 15, 65, 1, 21, 0, 3, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -83,9 +83,18 @@ repos:
     language: null
     topics:
       - "mcp"
-    stars_fact: 4213
+    stars_fact: 4923
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-03"
+  - name: "mcp-remote"
+    title: "mcp-remote"
+    description: "Connect an MCP Client that only supports local (stdio) servers to a Remote MCP Server."
+    language: "TypeScript"
+    topics:
+      - "mcp"
+    stars_fact: 1697
+    first_seen: null
+    last_push: "2026-12-03"
   - name: "awesome-mcp-servers"
     title: "awesome-mcp-servers"
     description: "A collection of MCP servers."
@@ -93,9 +102,9 @@ repos:
     topics:
       - "ai"
       - "mcp"
-    stars_fact: 98554
+    stars_fact: 98826
     first_seen: "2026-08-31T06:00:05.900744+00:00"
-    last_push: "2026-11-26"
+    last_push: "2026-12-03"
   - name: "awesome-mcp-clients"
     title: "awesome-mcp-clients"
     description: "A collection of MCP clients."
@@ -103,28 +112,9 @@ repos:
     topics:
       - "clients"
       - "mcp"
-    stars_fact: 6645
+    stars_fact: 6649
     first_seen: null
     last_push: "2026-06-07"
-  - name: "mcp-remote"
-    title: "mcp-remote"
-    description: "Connect an MCP Client that only supports local (stdio) servers to a Remote MCP Server."
-    language: "TypeScript"
-    topics:
-      - "mcp"
-    stars_fact: 1686
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "awesome-mcp-devtools"
-    title: "awesome-mcp-devtools"
-    description: "A curated list of developer tools, SDKs, libraries, and testing utilities for Model Context Protocol (MCP) server development."
-    language: null
-    topics:
-      - "devtools"
-      - "mcp"
-    stars_fact: 490
-    first_seen: null
-    last_push: "2026-08-04"
   - name: "fastmcp"
     title: "fastmcp"
     description: "A TypeScript framework for building MCP servers."
@@ -132,9 +122,17 @@ repos:
     topics:
       - "mcp"
       - "sse"
-    stars_fact: 3290
+    stars_fact: 3289
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-04"
+  - name: "pipenet"
+    title: "pipenet"
+    description: "Expose your local server to the public internet instantly"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 536
+    first_seen: null
+    last_push: "2026-09-07"
 ---
 
 # punkpeye

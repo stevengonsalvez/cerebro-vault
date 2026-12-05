@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "fae31da6c227cfde"
-pushes_per_week: [1, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 2, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -87,9 +87,9 @@ repos:
       - "llms"
       - "python"
       - "rag"
-    stars_fact: 145882
+    stars_fact: 146923
     first_seen: "2026-07-13T06:00:03.578926+00:00"
-    last_push: "2026-11-18"
+    last_push: "2026-12-05"
   - name: "google-memorybank-plugin"
     title: "google-memorybank-plugin"
     description: "Vertex AI Memory Bank Plugin for OpenClaw"

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [1, 0, 1, 1, 3, 5, 2, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 0, 2, 1, 2, 5, 2, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,62 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "SkillCheck-Free"
+    title: "SkillCheck-Free"
+    description: "Validate Claude Code skills against the agentskills specification (Free tier)"
+    language: null
+    topics:
+      - "agentskills"
+      - "ai-tools"
+      - "claude-code"
+      - "claude-skills"
+      - "linter"
+      - "mcp"
+      - "skill-validation"
+      - "skillsmp"
+    stars_fact: 47
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "linkedin-rs"
+    title: "linkedin-rs"
+    description: "LinkedIn in the terminal. Inbox, messages, feed, search, jobs, profile audit, network overlap; no browser needed. Fork of eisbaw/linkedin-rs."
+    language: "Rust"
+    topics:
+      - "cli"
+      - "linkedin"
+      - "rust"
+      - "terminal"
+    stars_fact: 9
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "tilbudstrolden-mcp"
+    title: "tilbudstrolden-mcp"
+    description: "MCP server for Nordic grocery deal hunting via the Tjek API (Denmark, Norway, Sweden, Finland)"
+    language: "TypeScript"
+    topics:
+      - "anthropic"
+      - "claude"
+      - "danish"
+      - "deals"
+      - "etilbudsavis"
+      - "finland"
+      - "grocery"
+      - "grocery-deals"
+      - "mcp"
+      - "mcp-server"
+      - "meal-planning"
+      - "model-context-protocol"
+      - "nordic"
+      - "norway"
+      - "price-comparison"
+      - "recipe-manager"
+      - "shopping-list"
+      - "sweden"
+      - "tilbud"
+      - "typescript"
+    stars_fact: 52
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "miro-cli"
     title: "miro-cli"
     description: "Single-binary CLI that wraps the Miro REST API as shell commands, with a local SQLite mirror for offline search."
@@ -94,7 +150,7 @@ repos:
       - "whiteboard"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-11-18"
+    last_push: "2026-11-30"
   - name: "ridge"
     title: "ridge"
     description: "MCP server that reverse-engineers architecture from code (Go, TypeScript, Python) and markdown into a structured graph. Detects drift between any two branches, tags, or commits"
@@ -121,7 +177,7 @@ repos:
       - "tree-sitter"
     stars_fact: 8
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-11-30"
   - name: "mediawiki-mcp-server"
     title: "mediawiki-mcp-server"
     description: "MCP server for MediaWiki wikis - search, read, and edit wiki content from AI assistants"
@@ -140,70 +196,7 @@ repos:
       - "wikipedia"
     stars_fact: 25
     first_seen: null
-    last_push: "2026-11-23"
-  - name: "miro-mcp-server"
-    title: "miro-mcp-server"
-    description: "MCP server for controlling Miro whiteboards with AI assistants"
-    language: "Go"
-    topics:
-      - "anthropic"
-      - "claude"
-      - "collaboration"
-      - "go"
-      - "golang"
-      - "mcp"
-      - "mcp-server"
-      - "miro"
-      - "miro-api"
-      - "model-context-protocol"
-      - "whiteboard"
-    stars_fact: 33
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "SkillCheck-Free"
-    title: "SkillCheck-Free"
-    description: "Validate Claude Code skills against the agentskills specification (Free tier)"
-    language: null
-    topics:
-      - "agentskills"
-      - "ai-tools"
-      - "claude-code"
-      - "claude-skills"
-      - "linter"
-      - "mcp"
-      - "skill-validation"
-      - "skillsmp"
-    stars_fact: 45
-    first_seen: null
-    last_push: "2026-10-11"
-  - name: "tilbudstrolden-mcp"
-    title: "tilbudstrolden-mcp"
-    description: "MCP server for Nordic grocery deal hunting via the Tjek API (Denmark, Norway, Sweden, Finland)"
-    language: "TypeScript"
-    topics:
-      - "anthropic"
-      - "claude"
-      - "danish"
-      - "deals"
-      - "etilbudsavis"
-      - "finland"
-      - "grocery"
-      - "grocery-deals"
-      - "mcp"
-      - "mcp-server"
-      - "meal-planning"
-      - "model-context-protocol"
-      - "nordic"
-      - "norway"
-      - "price-comparison"
-      - "recipe-manager"
-      - "shopping-list"
-      - "sweden"
-      - "tilbud"
-      - "typescript"
-    stars_fact: 50
-    first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-11-30"
 ---
 
 # olgasafonova

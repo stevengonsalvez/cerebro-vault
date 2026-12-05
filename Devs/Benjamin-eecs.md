@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [11, 2, 13, 11, 0, 0, 0, 0, 8, 0, 0, 0, 0]
+pushes_per_week: [9, 2, 13, 11, 0, 0, 0, 0, 8, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,14 +22,14 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 7
+    pushes: 1
     distinct_repos: 1
     active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 45
+    pushes: 43
     distinct_repos: 3
     active_days: 13
     repos_not_owned: 2
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.4615
+  push_per_day: 3.3077
   repo_per_active_day: 0.2308
   not_owned_ratio: 0.6667
   basename_concentration: 0.6667
@@ -57,17 +57,17 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 7
+    pushes: 1
     distinct_repos: 1
-    pushes_per_repo: 7.0000
+    pushes_per_repo: 1.0000
     active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 45
+    pushes: 43
     distinct_repos: 3
-    pushes_per_repo: 15.0000
+    pushes_per_repo: 14.3333
     active_days: 13
     repos_not_owned: 2
     not_owned_basenames: 1
@@ -97,6 +97,6 @@ repos:
 
 # Benjamin-eecs
 
-45 pushes across 3 repositories on 13 active days in the last 90 days of public GitHub push activity.
+43 pushes across 3 repositories on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Benjamin-eecs

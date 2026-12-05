@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "b6bb9341088f0954"
 pushes_per_week: [0, 1, 2, 1, 0, 0, 2, 0, 0, 0, 0, 0, 0]
@@ -99,9 +99,9 @@ repos:
       - "web-scraper"
       - "xiaohongshu"
       - "youtube-transcript"
-    stars_fact: 115152
+    stars_fact: 117256
     first_seen: "2026-08-03T06:00:03.956190+00:00"
-    last_push: "2026-11-24"
+    last_push: "2026-12-04"
   - name: "Panniantong"
     title: "Panniantong"
     description: null
@@ -109,7 +109,7 @@ repos:
     topics: []
     stars_fact: 24
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-05"
   - name: "agent-vault-backup"
     title: "agent-vault-backup"
     description: "🔐 Automated backup for OpenClaw agents. One sentence to set up, runs forever."

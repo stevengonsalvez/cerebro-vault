@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "419a4253687fd7a1"
-pushes_per_week: [12, 12, 24, 47, 25, 0, 15, 3, 2, 0, 2, 1, 0]
+pushes_per_week: [13, 14, 22, 46, 24, 0, 17, 1, 2, 2, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,14 +22,14 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 4
+    pushes: 3
     distinct_repos: 1
-    active_days: 3
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 143
+    pushes: 142
     distinct_repos: 4
     active_days: 35
     repos_not_owned: 4
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 4.0857
+  push_per_day: 4.0571
   repo_per_active_day: 0.1143
   not_owned_ratio: 1.0000
   basename_concentration: 0.7500
@@ -57,17 +57,17 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 4
+    pushes: 3
     distinct_repos: 1
-    pushes_per_repo: 4.0000
-    active_days: 3
+    pushes_per_repo: 3.0000
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 143
+    pushes: 142
     distinct_repos: 4
-    pushes_per_repo: 35.7500
+    pushes_per_repo: 35.5000
     active_days: 35
     repos_not_owned: 4
     not_owned_basenames: 2
@@ -132,6 +132,6 @@ repos:
 
 # ymichael
 
-143 pushes across 4 repositories on 35 active days in the last 90 days of public GitHub push activity.
+142 pushes across 4 repositories on 35 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ymichael

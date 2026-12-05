@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-05T08:01:57.649608+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [1, 1, 4, 1, 0, 16, 11, 16, 0, 0, 0, 3, 0]
+pushes_per_week: [1, 1, 4, 1, 0, 16, 20, 7, 0, 0, 1, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,24 @@ reasons:
   - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "nab"
-    title: "nab"
-    description: "PubGrub-based dependency resolver for Python packages"
+  - name: "pip-timemachine"
+    title: "pip-timemachine"
+    description: "A tool for serving pip (or any Python package installer) a Simple Index (1.1+) at a particular point in time"
     language: "Python"
     topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-01-24"
+  - name: "nab"
+    title: "nab"
+    description: "Safe sound universal lock file generator for Python projects - pylock.toml, uv.lock, poetry.lock, and pdm.lock"
+    language: "Python"
+    topics:
+      - "lockfile"
+      - "python"
     stars_fact: 32
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-04"
   - name: "fall_guys_ping_estimate"
     title: "fall_guys_ping_estimate"
     description: null
@@ -101,14 +111,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-08-29"
-  - name: "pip-timemachine"
-    title: "pip-timemachine"
-    description: "A tool for serving pip (or any Python package installer) a Simple Index (1.1+) at a particular point in time"
-    language: "Python"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-01-24"
   - name: "prime_gaps"
     title: "prime_gaps"
     description: "Tally Prime Gaps, quickly?"
