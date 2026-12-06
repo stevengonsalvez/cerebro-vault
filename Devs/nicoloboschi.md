@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "ef1d62b18b98cdd0"
-pushes_per_week: [20, 14, 37, 21, 30, 16, 13, 2, 0, 0, 1, 2, 0]
+pushes_per_week: [19, 15, 36, 21, 30, 16, 14, 1, 0, 0, 1, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 156
+    pushes: 155
     distinct_repos: 20
     active_days: 38
     repos_not_owned: 14
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 11
 automation:
   state: "clear"
-  push_per_day: 4.1053
+  push_per_day: 4.0789
   repo_per_active_day: 0.5263
   not_owned_ratio: 0.7000
   basename_concentration: 0.5500
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 156
+    pushes: 155
     distinct_repos: 20
-    pushes_per_repo: 7.8000
+    pushes_per_repo: 7.7500
     active_days: 38
     repos_not_owned: 14
     not_owned_basenames: 4
@@ -129,6 +129,6 @@ repos:
 
 # nicoloboschi
 
-156 pushes across 20 repositories on 38 active days in the last 90 days of public GitHub push activity.
+155 pushes across 20 repositories on 38 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nicoloboschi

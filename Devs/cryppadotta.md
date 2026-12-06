@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "a5e43b1572bfaf36"
-pushes_per_week: [28, 34, 23, 107, 60, 111, 63, 13, 10, 4, 4, 1, 0]
+pushes_per_week: [33, 30, 31, 97, 73, 97, 75, 1, 11, 5, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 15
+    pushes: 10
     distinct_repos: 1
-    active_days: 9
+    active_days: 8
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 458
+    pushes: 456
     distinct_repos: 4
-    active_days: 52
+    active_days: 51
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 8.8077
-  repo_per_active_day: 0.0769
+  push_per_day: 8.9412
+  repo_per_active_day: 0.0784
   not_owned_ratio: 0.7500
   basename_concentration: 0.2500
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 15
+    pushes: 10
     distinct_repos: 1
-    pushes_per_repo: 15.0000
-    active_days: 9
+    pushes_per_repo: 10.0000
+    active_days: 8
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 458
+    pushes: 456
     distinct_repos: 4
-    pushes_per_repo: 114.5000
-    active_days: 52
+    pushes_per_repo: 114.0000
+    active_days: 51
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 52 active days in 90d — pass"
+  - "activity: 51 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dotta-license"
@@ -129,6 +129,6 @@ repos:
 
 # cryppadotta
 
-458 pushes across 4 repositories on 52 active days in the last 90 days of public GitHub push activity.
+456 pushes across 4 repositories on 51 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cryppadotta

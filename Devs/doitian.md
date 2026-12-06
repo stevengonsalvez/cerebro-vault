@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [4, 4, 20, 11, 7, 4, 1, 2, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 5, 20, 15, 1, 4, 3, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 53
+    pushes: 52
     distinct_repos: 17
-    active_days: 25
+    active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.1200
-  repo_per_active_day: 0.6800
+  push_per_day: 2.1667
+  repo_per_active_day: 0.7083
   not_owned_ratio: 0.0000
   basename_concentration: 0.0588
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 53
+    pushes: 52
     distinct_repos: 17
-    pushes_per_repo: 3.1176
-    active_days: 25
+    pushes_per_repo: 3.0588
+    active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ulanzi-studio-niri"
@@ -138,6 +138,6 @@ repos:
 
 # doitian
 
-53 pushes across 17 repositories on 25 active days in the last 90 days of public GitHub push activity.
+52 pushes across 17 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/doitian

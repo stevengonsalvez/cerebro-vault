@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [20, 22, 20, 7, 15, 1, 5, 11, 1, 0, 0, 2, 0]
+pushes_per_week: [22, 26, 13, 12, 9, 1, 9, 7, 1, 0, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 104
+    pushes: 102
     distinct_repos: 19
-    active_days: 32
+    active_days: 31
     repos_not_owned: 15
     not_owned_basenames: 6
     not_owned_owners: 11
 automation:
   state: "clear"
-  push_per_day: 3.2500
-  repo_per_active_day: 0.5938
+  push_per_day: 3.2903
+  repo_per_active_day: 0.6129
   not_owned_ratio: 0.7895
   basename_concentration: 0.5263
   shapes: []
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 104
+    pushes: 102
     distinct_repos: 19
-    pushes_per_repo: 5.4737
-    active_days: 32
+    pushes_per_repo: 5.3684
+    active_days: 31
     repos_not_owned: 15
     not_owned_basenames: 6
     not_owned_owners: 11
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 32 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "narsil"
@@ -136,6 +136,6 @@ repos:
 
 # AlexsJones
 
-104 pushes across 19 repositories on 32 active days in the last 90 days of public GitHub push activity.
+102 pushes across 19 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AlexsJones

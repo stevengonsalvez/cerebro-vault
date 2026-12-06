@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [12, 23, 27, 33, 15, 25, 54, 12, 2, 1, 3, 7, 6]
+pushes_per_week: [11, 23, 28, 31, 16, 23, 57, 9, 2, 1, 6, 4, 6]
 windows:
   "7d":
     pushes: 6
@@ -23,23 +23,23 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 18
+    pushes: 17
     distinct_repos: 3
-    active_days: 11
+    active_days: 10
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 220
+    pushes: 217
     distinct_repos: 8
-    active_days: 54
+    active_days: 53
     repos_not_owned: 7
     not_owned_basenames: 5
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 4.0741
-  repo_per_active_day: 0.1481
+  push_per_day: 4.0943
+  repo_per_active_day: 0.1509
   not_owned_ratio: 0.8750
   basename_concentration: 0.3750
   shapes: []
@@ -58,24 +58,24 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 18
+    pushes: 17
     distinct_repos: 3
-    pushes_per_repo: 6.0000
-    active_days: 11
+    pushes_per_repo: 5.6667
+    active_days: 10
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 220
+    pushes: 217
     distinct_repos: 8
-    pushes_per_repo: 27.5000
-    active_days: 54
+    pushes_per_repo: 27.1250
+    active_days: 53
     repos_not_owned: 7
     not_owned_basenames: 5
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 54 active days in 90d — pass"
+  - "activity: 53 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "skills"
@@ -138,6 +138,6 @@ repos:
 
 # rekram1-node
 
-220 pushes across 8 repositories on 54 active days in the last 90 days of public GitHub push activity.
+217 pushes across 8 repositories on 53 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rekram1-node

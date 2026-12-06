@@ -12,13 +12,13 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "4138778ebbc75ba6"
   - "4f795faf4eede06c"
   - "c489e6fb5febf2ab"
   - "dae9f02535f7c22f"
-pushes_per_week: [1, 42, 10, 6, 2, 0, 8, 3, 1, 0, 0, 0, 0]
+pushes_per_week: [36, 9, 7, 8, 0, 0, 10, 1, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -35,18 +35,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 73
-    distinct_repos: 25
-    active_days: 19
+    pushes: 72
+    distinct_repos: 24
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.8421
-  repo_per_active_day: 1.3158
+  push_per_day: 4.0000
+  repo_per_active_day: 1.3333
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0400
+  basename_concentration: 0.0417
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -71,16 +71,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 73
-    distinct_repos: 25
-    pushes_per_repo: 2.9200
-    active_days: 19
+    pushes: 72
+    distinct_repos: 24
+    pushes_per_repo: 3.0000
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 4 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "houseguard-mcp"
@@ -135,6 +135,6 @@ repos:
 
 # kevin9327
 
-73 pushes across 25 repositories on 19 active days in the last 90 days of public GitHub push activity.
+72 pushes across 24 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kevin9327

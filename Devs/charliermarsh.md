@@ -10,36 +10,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [10, 30, 19, 88, 52, 30, 18, 2, 8, 7, 15, 13, 2]
+pushes_per_week: [12, 28, 30, 76, 52, 29, 20, 0, 9, 11, 17, 6, 7]
 windows:
   "7d":
-    pushes: 2
-    distinct_repos: 2
-    active_days: 2
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    pushes: 7
+    distinct_repos: 3
+    active_days: 3
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 40
+    pushes: 43
     distinct_repos: 8
     active_days: 13
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 2
   "90d":
-    pushes: 294
+    pushes: 297
     distinct_repos: 34
-    active_days: 54
+    active_days: 55
     repos_not_owned: 33
     not_owned_basenames: 30
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 5.4444
-  repo_per_active_day: 0.6296
+  push_per_day: 5.4000
+  repo_per_active_day: 0.6182
   not_owned_ratio: 0.9706
   basename_concentration: 0.0882
   shapes: []
@@ -50,32 +50,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
-    distinct_repos: 2
-    pushes_per_repo: 1.0000
-    active_days: 2
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    pushes: 7
+    distinct_repos: 3
+    pushes_per_repo: 2.3333
+    active_days: 3
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 40
+    pushes: 43
     distinct_repos: 8
-    pushes_per_repo: 5.0000
+    pushes_per_repo: 5.3750
     active_days: 13
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 2
   "90d":
-    pushes: 294
+    pushes: 297
     distinct_repos: 34
-    pushes_per_repo: 8.6471
-    active_days: 54
+    pushes_per_repo: 8.7353
+    active_days: 55
     repos_not_owned: 33
     not_owned_basenames: 30
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 54 active days in 90d — pass"
+  - "activity: 55 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "script"
@@ -130,6 +130,6 @@ repos:
 
 # charliermarsh
 
-294 pushes across 34 repositories on 54 active days in the last 90 days of public GitHub push activity.
+297 pushes across 34 repositories on 55 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/charliermarsh

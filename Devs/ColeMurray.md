@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "8311cfc3055f8fea"
-pushes_per_week: [8, 11, 25, 25, 5, 8, 4, 5, 0, 0, 0, 0, 0]
+pushes_per_week: [8, 21, 16, 27, 1, 7, 6, 3, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 91
+    pushes: 89
     distinct_repos: 2
     active_days: 29
     repos_not_owned: 1
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.1379
+  push_per_day: 3.0690
   repo_per_active_day: 0.0690
   not_owned_ratio: 0.5000
   basename_concentration: 1.0000
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 91
+    pushes: 89
     distinct_repos: 2
-    pushes_per_repo: 45.5000
+    pushes_per_repo: 44.5000
     active_days: 29
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -139,6 +139,6 @@ repos:
 
 # ColeMurray
 
-91 pushes across 2 repositories on 29 active days in the last 90 days of public GitHub push activity.
+89 pushes across 2 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ColeMurray

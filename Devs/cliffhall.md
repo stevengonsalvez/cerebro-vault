@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "cb8f252ccaaf10b0"
-pushes_per_week: [10, 8, 17, 18, 31, 10, 6, 4, 2, 0, 0, 0, 1]
+pushes_per_week: [9, 5, 18, 24, 24, 10, 10, 0, 2, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 107
+    pushes: 103
     distinct_repos: 3
     active_days: 30
     repos_not_owned: 3
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.5667
+  push_per_day: 3.4333
   repo_per_active_day: 0.1000
   not_owned_ratio: 1.0000
   basename_concentration: 0.3333
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 107
+    pushes: 103
     distinct_repos: 3
-    pushes_per_repo: 35.6667
+    pushes_per_repo: 34.3333
     active_days: 30
     repos_not_owned: 3
     not_owned_basenames: 3
@@ -144,6 +144,6 @@ repos:
 
 # cliffhall
 
-107 pushes across 3 repositories on 30 active days in the last 90 days of public GitHub push activity.
+103 pushes across 3 repositories on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cliffhall

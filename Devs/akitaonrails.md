@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "4138778ebbc75ba6"
   - "f135712f91f710c6"
-pushes_per_week: [8, 24, 30, 26, 15, 33, 26, 14, 0, 0, 1, 1, 0]
+pushes_per_week: [7, 32, 27, 21, 17, 33, 37, 0, 0, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -32,18 +32,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 178
-    distinct_repos: 36
-    active_days: 43
+    pushes: 176
+    distinct_repos: 35
+    active_days: 42
     repos_not_owned: 10
     not_owned_basenames: 2
     not_owned_owners: 10
 automation:
   state: "clear"
-  push_per_day: 4.1395
-  repo_per_active_day: 0.8372
-  not_owned_ratio: 0.2778
-  basename_concentration: 0.2778
+  push_per_day: 4.1905
+  repo_per_active_day: 0.8333
+  not_owned_ratio: 0.2857
+  basename_concentration: 0.2857
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -68,16 +68,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 178
-    distinct_repos: 36
-    pushes_per_repo: 4.9444
-    active_days: 43
+    pushes: 176
+    distinct_repos: 35
+    pushes_per_repo: 5.0286
+    active_days: 42
     repos_not_owned: 10
     not_owned_basenames: 2
     not_owned_owners: 10
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "my-skills"
@@ -132,6 +132,6 @@ repos:
 
 # akitaonrails
 
-178 pushes across 36 repositories on 43 active days in the last 90 days of public GitHub push activity.
+176 pushes across 35 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/akitaonrails

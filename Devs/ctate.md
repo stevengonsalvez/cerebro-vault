@@ -11,38 +11,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "0dadaefdea9260e5"
   - "23746973c38c4e68"
   - "401c6af5b51d16a5"
-pushes_per_week: [2, 7, 33, 33, 39, 35, 76, 40, 2, 1, 8, 10, 2]
+pushes_per_week: [3, 7, 36, 34, 37, 37, 102, 9, 2, 1, 12, 6, 6]
 windows:
   "7d":
-    pushes: 2
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    pushes: 6
+    distinct_repos: 2
+    active_days: 2
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 22
-    distinct_repos: 1
+    pushes: 25
+    distinct_repos: 2
     active_days: 9
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 288
+    pushes: 292
     distinct_repos: 9
-    active_days: 47
+    active_days: 48
     repos_not_owned: 9
     not_owned_basenames: 9
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.1277
-  repo_per_active_day: 0.1915
+  push_per_day: 6.0833
+  repo_per_active_day: 0.1875
   not_owned_ratio: 1.0000
   basename_concentration: 0.1111
   shapes: []
@@ -53,32 +53,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
-    distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    pushes: 6
+    distinct_repos: 2
+    pushes_per_repo: 3.0000
+    active_days: 2
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 22
-    distinct_repos: 1
-    pushes_per_repo: 22.0000
+    pushes: 25
+    distinct_repos: 2
+    pushes_per_repo: 12.5000
     active_days: 9
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 288
+    pushes: 292
     distinct_repos: 9
-    pushes_per_repo: 32.0000
-    active_days: 47
+    pushes_per_repo: 32.4444
+    active_days: 48
     repos_not_owned: 9
     not_owned_basenames: 9
     not_owned_owners: 1
 reasons:
   - "provenance: 3 vault signal(s) — pass"
-  - "activity: 47 active days in 90d — pass"
+  - "activity: 48 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "3d-model-generator"
@@ -142,6 +142,6 @@ repos:
 
 # ctate
 
-288 pushes across 9 repositories on 47 active days in the last 90 days of public GitHub push activity.
+292 pushes across 9 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ctate

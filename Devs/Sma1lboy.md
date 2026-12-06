@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [2, 14, 15, 39, 13, 8, 21, 4, 1, 0, 0, 0, 0]
+pushes_per_week: [2, 13, 27, 32, 10, 6, 24, 1, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 117
+    pushes: 116
     distinct_repos: 13
-    active_days: 33
+    active_days: 32
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.5455
-  repo_per_active_day: 0.3939
+  push_per_day: 3.6250
+  repo_per_active_day: 0.4062
   not_owned_ratio: 0.2308
   basename_concentration: 0.0769
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 117
+    pushes: 116
     distinct_repos: 13
-    pushes_per_repo: 9.0000
-    active_days: 33
+    pushes_per_repo: 8.9231
+    active_days: 32
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 33 active days in 90d — pass"
+  - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "rove-plugins"
@@ -151,6 +151,6 @@ repos:
 
 # Sma1lboy
 
-117 pushes across 13 repositories on 33 active days in the last 90 days of public GitHub push activity.
+116 pushes across 13 repositories on 32 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Sma1lboy

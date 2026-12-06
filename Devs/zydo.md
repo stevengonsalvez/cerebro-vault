@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [135, 7, 24, 4, 7, 3, 9, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [133, 7, 23, 5, 7, 2, 10, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 190
-    distinct_repos: 15
-    active_days: 23
-    repos_not_owned: 7
-    not_owned_basenames: 7
-    not_owned_owners: 4
+    pushes: 187
+    distinct_repos: 14
+    active_days: 22
+    repos_not_owned: 6
+    not_owned_basenames: 6
+    not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 8.2609
-  repo_per_active_day: 0.6522
-  not_owned_ratio: 0.4667
-  basename_concentration: 0.0667
+  push_per_day: 8.5000
+  repo_per_active_day: 0.6364
+  not_owned_ratio: 0.4286
+  basename_concentration: 0.0714
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 190
-    distinct_repos: 15
-    pushes_per_repo: 12.6667
-    active_days: 23
-    repos_not_owned: 7
-    not_owned_basenames: 7
-    not_owned_owners: 4
+    pushes: 187
+    distinct_repos: 14
+    pushes_per_repo: 13.3571
+    active_days: 22
+    repos_not_owned: 6
+    not_owned_basenames: 6
+    not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "homebrew-tap"
@@ -186,6 +186,6 @@ repos:
 
 # zydo
 
-190 pushes across 15 repositories on 23 active days in the last 90 days of public GitHub push activity.
+187 pushes across 14 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/zydo

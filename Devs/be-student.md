@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "9e2ff10d772b1e71"
-pushes_per_week: [3, 3, 4, 0, 0, 2, 0, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [2, 3, 4, 0, 0, 2, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 13
-    distinct_repos: 11
-    active_days: 10
+    pushes: 12
+    distinct_repos: 10
+    active_days: 9
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.3000
-  repo_per_active_day: 1.1000
-  not_owned_ratio: 0.0909
-  basename_concentration: 0.0909
+  push_per_day: 1.3333
+  repo_per_active_day: 1.1111
+  not_owned_ratio: 0.1000
+  basename_concentration: 0.1000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 13
-    distinct_repos: 11
-    pushes_per_repo: 1.1818
-    active_days: 10
+    pushes: 12
+    distinct_repos: 10
+    pushes_per_repo: 1.2000
+    active_days: 9
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 10 active days in 90d — pass"
+  - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "titan"
@@ -129,6 +129,6 @@ repos:
 
 # be-student
 
-13 pushes across 11 repositories on 10 active days in the last 90 days of public GitHub push activity.
+12 pushes across 10 repositories on 9 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/be-student

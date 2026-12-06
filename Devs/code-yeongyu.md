@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [60, 61, 94, 268, 111, 116, 133, 66, 18, 12, 21, 30, 12]
+pushes_per_week: [68, 54, 143, 258, 95, 90, 164, 29, 19, 16, 37, 9, 21]
 windows:
   "7d":
-    pushes: 12
-    distinct_repos: 5
-    active_days: 3
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 1
+    pushes: 21
+    distinct_repos: 6
+    active_days: 4
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 2
   "30d":
-    pushes: 84
+    pushes: 86
     distinct_repos: 6
     active_days: 18
     repos_not_owned: 3
     not_owned_basenames: 3
-    not_owned_owners: 1
+    not_owned_owners: 2
   "90d":
-    pushes: 1002
-    distinct_repos: 38
+    pushes: 1003
+    distinct_repos: 37
     active_days: 67
-    repos_not_owned: 24
+    repos_not_owned: 23
     not_owned_basenames: 8
     not_owned_owners: 17
 automation:
   state: "clear"
-  push_per_day: 14.9552
-  repo_per_active_day: 0.5672
-  not_owned_ratio: 0.6316
-  basename_concentration: 0.2632
+  push_per_day: 14.9701
+  repo_per_active_day: 0.5522
+  not_owned_ratio: 0.6216
+  basename_concentration: 0.2703
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,27 +49,27 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 12
-    distinct_repos: 5
-    pushes_per_repo: 2.4000
-    active_days: 3
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 1
-  "30d":
-    pushes: 84
+    pushes: 21
     distinct_repos: 6
-    pushes_per_repo: 14.0000
+    pushes_per_repo: 3.5000
+    active_days: 4
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 2
+  "30d":
+    pushes: 86
+    distinct_repos: 6
+    pushes_per_repo: 14.3333
     active_days: 18
     repos_not_owned: 3
     not_owned_basenames: 3
-    not_owned_owners: 1
+    not_owned_owners: 2
   "90d":
-    pushes: 1002
-    distinct_repos: 38
-    pushes_per_repo: 26.3684
+    pushes: 1003
+    distinct_repos: 37
+    pushes_per_repo: 27.1081
     active_days: 67
-    repos_not_owned: 24
+    repos_not_owned: 23
     not_owned_basenames: 8
     not_owned_owners: 17
 reasons:
@@ -204,6 +204,6 @@ repos:
 
 # code-yeongyu
 
-1002 pushes across 38 repositories on 67 active days in the last 90 days of public GitHub push activity.
+1003 pushes across 37 repositories on 67 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/code-yeongyu

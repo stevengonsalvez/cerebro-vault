@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "61a57c93de29a252"
-pushes_per_week: [36, 15, 65, 1, 21, 0, 3, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [32, 10, 65, 1, 21, 0, 3, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 141
+    pushes: 132
     distinct_repos: 5
     active_days: 15
     repos_not_owned: 2
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 9.4000
+  push_per_day: 8.8000
   repo_per_active_day: 0.3333
   not_owned_ratio: 0.4000
   basename_concentration: 0.4000
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 141
+    pushes: 132
     distinct_repos: 5
-    pushes_per_repo: 28.2000
+    pushes_per_repo: 26.4000
     active_days: 15
     repos_not_owned: 2
     not_owned_basenames: 2
@@ -137,6 +137,6 @@ repos:
 
 # punkpeye
 
-141 pushes across 5 repositories on 15 active days in the last 90 days of public GitHub push activity.
+132 pushes across 5 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/punkpeye

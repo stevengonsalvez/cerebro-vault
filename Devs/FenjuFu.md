@@ -11,13 +11,13 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "46f3c1d6124190bd"
   - "c489e6fb5febf2ab"
   - "edb3a626875732de"
-pushes_per_week: [4, 2, 0, 7, 1, 11, 3, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [3, 2, 1, 6, 1, 11, 3, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -34,7 +34,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 29
+    pushes: 28
     distinct_repos: 18
     active_days: 13
     repos_not_owned: 3
@@ -42,7 +42,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.2308
+  push_per_day: 2.1538
   repo_per_active_day: 1.3846
   not_owned_ratio: 0.1667
   basename_concentration: 0.1111
@@ -70,9 +70,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 29
+    pushes: 28
     distinct_repos: 18
-    pushes_per_repo: 1.6111
+    pushes_per_repo: 1.5556
     active_days: 13
     repos_not_owned: 3
     not_owned_basenames: 3
@@ -135,6 +135,6 @@ repos:
 
 # FenjuFu
 
-29 pushes across 18 repositories on 13 active days in the last 90 days of public GitHub push activity.
+28 pushes across 18 repositories on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/FenjuFu

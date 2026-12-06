@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "e2f800cf55605b30"
-pushes_per_week: [1, 6, 11, 6, 1, 13, 2, 1, 0, 0, 1, 0, 0]
+pushes_per_week: [1, 8, 9, 6, 4, 11, 2, 0, 0, 0, 1, 0, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
     pushes: 1
     distinct_repos: 1
     active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
+  "30d":
+    pushes: 2
+    distinct_repos: 2
+    active_days: 2
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
   "90d":
-    pushes: 42
+    pushes: 43
     distinct_repos: 12
-    active_days: 23
+    active_days: 24
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.8261
-  repo_per_active_day: 0.5217
+  push_per_day: 1.7917
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.5833
   basename_concentration: 0.1667
   shapes: []
@@ -49,14 +49,6 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
     pushes: 1
     distinct_repos: 1
     pushes_per_repo: 1.0000
@@ -64,17 +56,25 @@ facets:
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
+  "30d":
+    pushes: 2
+    distinct_repos: 2
+    pushes_per_repo: 1.0000
+    active_days: 2
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
   "90d":
-    pushes: 42
+    pushes: 43
     distinct_repos: 12
-    pushes_per_repo: 3.5000
-    active_days: 23
+    pushes_per_repo: 3.5833
+    active_days: 24
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "homelab"
@@ -129,6 +129,6 @@ repos:
 
 # bradfitz
 
-42 pushes across 12 repositories on 23 active days in the last 90 days of public GitHub push activity.
+43 pushes across 12 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/bradfitz

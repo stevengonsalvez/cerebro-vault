@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [8, 5, 6, 6, 2, 5, 2, 0, 0, 0, 0, 1, 1]
+pushes_per_week: [7, 5, 6, 6, 2, 5, 2, 0, 0, 0, 1, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 36
+    pushes: 35
     distinct_repos: 5
     active_days: 24
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.5000
+  push_per_day: 1.4583
   repo_per_active_day: 0.2083
   not_owned_ratio: 0.0000
   basename_concentration: 0.2000
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 36
+    pushes: 35
     distinct_repos: 5
-    pushes_per_repo: 7.2000
+    pushes_per_repo: 7.0000
     active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -129,6 +129,6 @@ repos:
 
 # CAICAIIs
 
-36 pushes across 5 repositories on 24 active days in the last 90 days of public GitHub push activity.
+35 pushes across 5 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/CAICAIIs

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [3, 12, 16, 16, 0, 2, 1, 1, 0, 0, 1, 1, 0]
+pushes_per_week: [3, 15, 17, 10, 0, 2, 2, 0, 0, 1, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -34,18 +34,18 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 53
-    distinct_repos: 18
-    active_days: 21
-    repos_not_owned: 16
-    not_owned_basenames: 16
+    pushes: 51
+    distinct_repos: 17
+    active_days: 20
+    repos_not_owned: 15
+    not_owned_basenames: 15
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.5238
-  repo_per_active_day: 0.8571
-  not_owned_ratio: 0.8889
-  basename_concentration: 0.0556
+  push_per_day: 2.5500
+  repo_per_active_day: 0.8500
+  not_owned_ratio: 0.8824
+  basename_concentration: 0.0588
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -70,16 +70,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 53
-    distinct_repos: 18
-    pushes_per_repo: 2.9444
-    active_days: 21
-    repos_not_owned: 16
-    not_owned_basenames: 16
+    pushes: 51
+    distinct_repos: 17
+    pushes_per_repo: 3.0000
+    active_days: 20
+    repos_not_owned: 15
+    not_owned_basenames: 15
     not_owned_owners: 2
 reasons:
   - "provenance: 6 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "deterministic-builds-google"
@@ -134,6 +134,6 @@ repos:
 
 # smorin
 
-53 pushes across 18 repositories on 21 active days in the last 90 days of public GitHub push activity.
+51 pushes across 17 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/smorin

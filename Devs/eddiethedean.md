@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "e1f0381c8cfc61e3"
-pushes_per_week: [12, 26, 20, 34, 15, 15, 7, 9, 1, 0, 1, 1, 0]
+pushes_per_week: [20, 16, 26, 33, 10, 15, 15, 1, 1, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 141
-    distinct_repos: 21
-    active_days: 39
+    pushes: 139
+    distinct_repos: 19
+    active_days: 38
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.6154
-  repo_per_active_day: 0.5385
+  push_per_day: 3.6579
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0476
+  basename_concentration: 0.0526
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 141
-    distinct_repos: 21
-    pushes_per_repo: 6.7143
-    active_days: 39
+    pushes: 139
+    distinct_repos: 19
+    pushes_per_repo: 7.3158
+    active_days: 38
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 39 active days in 90d — pass"
+  - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "licanius"
@@ -134,6 +134,6 @@ repos:
 
 # eddiethedean
 
-141 pushes across 21 repositories on 39 active days in the last 90 days of public GitHub push activity.
+139 pushes across 19 repositories on 38 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/eddiethedean

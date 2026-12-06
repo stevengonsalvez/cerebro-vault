@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [1, 10, 2, 31, 6, 2, 3, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 9, 6, 27, 6, 2, 3, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 55
+    pushes: 54
     distinct_repos: 12
-    active_days: 17
+    active_days: 16
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.2353
-  repo_per_active_day: 0.7059
+  push_per_day: 3.3750
+  repo_per_active_day: 0.7500
   not_owned_ratio: 0.3333
   basename_concentration: 0.0833
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 55
+    pushes: 54
     distinct_repos: 12
-    pushes_per_repo: 4.5833
-    active_days: 17
+    pushes_per_repo: 4.5000
+    active_days: 16
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 17 active days in 90d — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Soundpost"
@@ -129,6 +129,6 @@ repos:
 
 # JasonYeYuhe
 
-55 pushes across 12 repositories on 17 active days in the last 90 days of public GitHub push activity.
+54 pushes across 12 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/JasonYeYuhe

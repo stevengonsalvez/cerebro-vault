@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [13, 26, 33, 33, 23, 5, 11, 11, 1, 2, 0, 6, 0]
+pushes_per_week: [13, 25, 32, 37, 18, 3, 18, 4, 1, 2, 4, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 164
-    distinct_repos: 24
-    active_days: 43
+    pushes: 159
+    distinct_repos: 22
+    active_days: 42
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.8140
-  repo_per_active_day: 0.5581
-  not_owned_ratio: 0.2083
-  basename_concentration: 0.0417
+  push_per_day: 3.7857
+  repo_per_active_day: 0.5238
+  not_owned_ratio: 0.2273
+  basename_concentration: 0.0455
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 164
-    distinct_repos: 24
-    pushes_per_repo: 6.8333
-    active_days: 43
+    pushes: 159
+    distinct_repos: 22
+    pushes_per_repo: 7.2273
+    active_days: 42
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "opencode-electron-desktop-debug"
@@ -143,6 +143,6 @@ repos:
 
 # Eric-Guo
 
-164 pushes across 24 repositories on 43 active days in the last 90 days of public GitHub push activity.
+159 pushes across 22 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Eric-Guo

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "98a99d0df7599b35"
-pushes_per_week: [19, 74, 41, 11, 24, 16, 14, 1, 2, 1, 6, 3, 1]
+pushes_per_week: [24, 72, 37, 10, 24, 15, 14, 1, 2, 2, 7, 1, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 213
+    pushes: 210
     distinct_repos: 44
-    active_days: 48
+    active_days: 47
     repos_not_owned: 9
     not_owned_basenames: 9
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 4.4375
-  repo_per_active_day: 0.9167
+  push_per_day: 4.4681
+  repo_per_active_day: 0.9362
   not_owned_ratio: 0.2045
   basename_concentration: 0.0455
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 213
+    pushes: 210
     distinct_repos: 44
-    pushes_per_repo: 4.8409
-    active_days: 48
+    pushes_per_repo: 4.7727
+    active_days: 47
     repos_not_owned: 9
     not_owned_basenames: 9
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 48 active days in 90d — pass"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "claude-howto"
@@ -144,6 +144,6 @@ repos:
 
 # luongnv89
 
-213 pushes across 44 repositories on 48 active days in the last 90 days of public GitHub push activity.
+210 pushes across 44 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/luongnv89

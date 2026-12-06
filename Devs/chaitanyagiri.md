@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-06T07:03:48.192748+00:00"
 provenance:
   - "e5b23adc376a62a9"
-pushes_per_week: [1, 1, 2, 3, 6, 10, 1, 1, 0, 0, 1, 0, 0]
+pushes_per_week: [0, 1, 2, 4, 8, 7, 1, 1, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 26
+    pushes: 25
     distinct_repos: 2
-    active_days: 15
+    active_days: 14
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.7333
-  repo_per_active_day: 0.1333
+  push_per_day: 1.7857
+  repo_per_active_day: 0.1429
   not_owned_ratio: 0.5000
   basename_concentration: 1.0000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 26
+    pushes: 25
     distinct_repos: 2
-    pushes_per_repo: 13.0000
-    active_days: 15
+    pushes_per_repo: 12.5000
+    active_days: 14
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "launch-video-skill"
@@ -138,6 +138,6 @@ repos:
 
 # chaitanyagiri
 
-26 pushes across 2 repositories on 15 active days in the last 90 days of public GitHub push activity.
+25 pushes across 2 repositories on 14 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/chaitanyagiri
