@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-07T07:03:52.090401+00:00"
 provenance:
   - "7216827ad52eded1"
-pushes_per_week: [5, 11, 4, 6, 15, 10, 6, 0, 0, 0, 1, 1, 1]
+pushes_per_week: [3, 12, 3, 15, 9, 7, 6, 0, 0, 1, 0, 1, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 60
+    pushes: 58
     distinct_repos: 6
-    active_days: 26
+    active_days: 25
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.3077
-  repo_per_active_day: 0.2308
+  push_per_day: 2.3200
+  repo_per_active_day: 0.2400
   not_owned_ratio: 1.0000
   basename_concentration: 0.1667
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 60
+    pushes: 58
     distinct_repos: 6
-    pushes_per_repo: 10.0000
-    active_days: 26
+    pushes_per_repo: 9.6667
+    active_days: 25
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "aos-dj"
@@ -129,6 +129,6 @@ repos:
 
 # joshuajbouw
 
-60 pushes across 6 repositories on 26 active days in the last 90 days of public GitHub push activity.
+58 pushes across 6 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/joshuajbouw

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-07T07:03:52.090401+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [6, 25, 39, 82, 45, 35, 36, 1, 6, 10, 24, 5, 3]
+pushes_per_week: [4, 25, 53, 77, 45, 36, 27, 3, 3, 11, 27, 1, 3]
 windows:
   "7d":
     pushes: 3
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 317
+    pushes: 315
     distinct_repos: 26
-    active_days: 53
+    active_days: 52
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 5.9811
-  repo_per_active_day: 0.4906
+  push_per_day: 6.0577
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.3846
   basename_concentration: 0.0769
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 317
+    pushes: 315
     distinct_repos: 26
-    pushes_per_repo: 12.1923
-    active_days: 53
+    pushes_per_repo: 12.1154
+    active_days: 52
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 53 active days in 90d — pass"
+  - "activity: 52 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "1g1r-romset-generator"
@@ -140,6 +140,6 @@ repos:
 
 # andrebrait
 
-317 pushes across 26 repositories on 53 active days in the last 90 days of public GitHub push activity.
+315 pushes across 26 repositories on 52 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/andrebrait

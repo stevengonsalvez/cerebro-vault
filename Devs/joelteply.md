@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-07T07:03:52.090401+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [19, 49, 71, 96, 41, 31, 86, 28, 3, 9, 7, 3, 2]
+pushes_per_week: [10, 52, 94, 86, 38, 25, 107, 1, 2, 10, 8, 1, 3]
 windows:
   "7d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 2
-    active_days: 1
+    active_days: 2
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 21
+    pushes: 22
     distinct_repos: 3
-    active_days: 9
+    active_days: 10
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 445
+    pushes: 437
     distinct_repos: 8
     active_days: 51
     repos_not_owned: 7
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 8.7255
+  push_per_day: 8.5686
   repo_per_active_day: 0.1569
   not_owned_ratio: 0.8750
   basename_concentration: 0.1250
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 2
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes_per_repo: 1.5000
+    active_days: 2
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 21
+    pushes: 22
     distinct_repos: 3
-    pushes_per_repo: 7.0000
-    active_days: 9
+    pushes_per_repo: 7.3333
+    active_days: 10
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 445
+    pushes: 437
     distinct_repos: 8
-    pushes_per_repo: 55.6250
+    pushes_per_repo: 54.6250
     active_days: 51
     repos_not_owned: 7
     not_owned_basenames: 7
@@ -121,6 +121,6 @@ repos:
 
 # joelteply
 
-445 pushes across 8 repositories on 51 active days in the last 90 days of public GitHub push activity.
+437 pushes across 8 repositories on 51 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/joelteply

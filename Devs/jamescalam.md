@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-07T07:03:52.090401+00:00"
 provenance:
   - "1f49d0119cedbc84"
-pushes_per_week: [6, 0, 0, 1, 1, 0, 18, 0, 0, 0, 2, 1, 0]
+pushes_per_week: [5, 0, 0, 1, 1, 2, 16, 0, 0, 0, 2, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 29
-    distinct_repos: 18
-    active_days: 13
+    pushes: 28
+    distinct_repos: 17
+    active_days: 12
     repos_not_owned: 15
     not_owned_basenames: 12
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 2.2308
-  repo_per_active_day: 1.3846
-  not_owned_ratio: 0.8333
-  basename_concentration: 0.2222
+  push_per_day: 2.3333
+  repo_per_active_day: 1.4167
+  not_owned_ratio: 0.8824
+  basename_concentration: 0.2353
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 29
-    distinct_repos: 18
-    pushes_per_repo: 1.6111
-    active_days: 13
+    pushes: 28
+    distinct_repos: 17
+    pushes_per_repo: 1.6471
+    active_days: 12
     repos_not_owned: 15
     not_owned_basenames: 12
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 13 active days in 90d — pass"
+  - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pysqlplus"
@@ -130,6 +130,6 @@ repos:
 
 # jamescalam
 
-29 pushes across 18 repositories on 13 active days in the last 90 days of public GitHub push activity.
+28 pushes across 17 repositories on 12 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jamescalam

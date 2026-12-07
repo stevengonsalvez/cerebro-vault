@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-07T07:03:52.090401+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [2, 13, 27, 32, 10, 6, 24, 1, 1, 0, 0, 0, 0]
+pushes_per_week: [2, 12, 27, 33, 12, 10, 18, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 116
+    pushes: 115
     distinct_repos: 13
-    active_days: 32
+    active_days: 31
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.6250
-  repo_per_active_day: 0.4062
+  push_per_day: 3.7097
+  repo_per_active_day: 0.4194
   not_owned_ratio: 0.2308
   basename_concentration: 0.0769
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 116
+    pushes: 115
     distinct_repos: 13
-    pushes_per_repo: 8.9231
-    active_days: 32
+    pushes_per_repo: 8.8462
+    active_days: 31
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 32 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "rove-plugins"
@@ -151,6 +151,6 @@ repos:
 
 # Sma1lboy
 
-116 pushes across 13 repositories on 32 active days in the last 90 days of public GitHub push activity.
+115 pushes across 13 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Sma1lboy

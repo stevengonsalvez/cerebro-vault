@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-07T07:03:52.090401+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [3, 12, 9, 11, 5, 2, 3, 0, 0, 0, 0, 0, 1]
+pushes_per_week: [2, 12, 10, 10, 5, 3, 2, 0, 0, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 46
+    pushes: 45
     distinct_repos: 24
-    active_days: 23
+    active_days: 22
     repos_not_owned: 17
     not_owned_basenames: 16
     not_owned_owners: 11
 automation:
   state: "clear"
-  push_per_day: 2.0000
-  repo_per_active_day: 1.0435
+  push_per_day: 2.0455
+  repo_per_active_day: 1.0909
   not_owned_ratio: 0.7083
   basename_concentration: 0.0833
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 46
+    pushes: 45
     distinct_repos: 24
-    pushes_per_repo: 1.9167
-    active_days: 23
+    pushes_per_repo: 1.8750
+    active_days: 22
     repos_not_owned: 17
     not_owned_basenames: 16
     not_owned_owners: 11
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "validate-pyproject-schema-store"
@@ -133,6 +133,6 @@ repos:
 
 # henryiii
 
-46 pushes across 24 repositories on 23 active days in the last 90 days of public GitHub push activity.
+45 pushes across 24 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/henryiii

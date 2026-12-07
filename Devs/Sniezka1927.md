@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-07T07:03:52.090401+00:00"
 provenance:
   - "59f086ad2f833f7e"
-pushes_per_week: [4, 4, 8, 28, 16, 14, 19, 0, 1, 1, 13, 8, 4]
+pushes_per_week: [3, 5, 16, 22, 16, 15, 14, 0, 1, 3, 18, 3, 2]
 windows:
   "7d":
     pushes: 4
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 120
+    pushes: 118
     distinct_repos: 4
-    active_days: 41
+    active_days: 40
     repos_not_owned: 4
     not_owned_basenames: 2
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 2.9268
-  repo_per_active_day: 0.0976
+  push_per_day: 2.9500
+  repo_per_active_day: 0.1000
   not_owned_ratio: 1.0000
   basename_concentration: 0.7500
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 120
+    pushes: 118
     distinct_repos: 4
-    pushes_per_repo: 30.0000
-    active_days: 41
+    pushes_per_repo: 29.5000
+    active_days: 40
     repos_not_owned: 4
     not_owned_basenames: 2
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "agentic-marketplace"
@@ -121,6 +121,6 @@ repos:
 
 # Sniezka1927
 
-120 pushes across 4 repositories on 41 active days in the last 90 days of public GitHub push activity.
+118 pushes across 4 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Sniezka1927

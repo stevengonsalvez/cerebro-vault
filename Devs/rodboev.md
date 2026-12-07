@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-07T07:03:52.090401+00:00"
 provenance:
   - "68551dc8cb2a5ed6"
-pushes_per_week: [4, 14, 18, 52, 51, 64, 69, 4, 2, 3, 5, 1, 2]
+pushes_per_week: [4, 13, 19, 61, 55, 67, 55, 1, 1, 4, 4, 1, 2]
 windows:
   "7d":
     pushes: 2
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 12
+    pushes: 11
     distinct_repos: 8
-    active_days: 11
+    active_days: 10
     repos_not_owned: 7
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 289
+    pushes: 287
     distinct_repos: 29
-    active_days: 51
+    active_days: 50
     repos_not_owned: 21
     not_owned_basenames: 8
     not_owned_owners: 11
 automation:
   state: "clear"
-  push_per_day: 5.6667
-  repo_per_active_day: 0.5686
+  push_per_day: 5.7400
+  repo_per_active_day: 0.5800
   not_owned_ratio: 0.7241
   basename_concentration: 0.3103
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 12
+    pushes: 11
     distinct_repos: 8
-    pushes_per_repo: 1.5000
-    active_days: 11
+    pushes_per_repo: 1.3750
+    active_days: 10
     repos_not_owned: 7
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 289
+    pushes: 287
     distinct_repos: 29
-    pushes_per_repo: 9.9655
-    active_days: 51
+    pushes_per_repo: 9.8966
+    active_days: 50
     repos_not_owned: 21
     not_owned_basenames: 8
     not_owned_owners: 11
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 51 active days in 90d — pass"
+  - "activity: 50 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "basedin.nyc"
@@ -129,6 +129,6 @@ repos:
 
 # rodboev
 
-289 pushes across 29 repositories on 51 active days in the last 90 days of public GitHub push activity.
+287 pushes across 29 repositories on 50 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rodboev

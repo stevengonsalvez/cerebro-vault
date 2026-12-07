@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-07T07:03:52.090401+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [7, 7, 13, 12, 14, 1, 25, 0, 1, 1, 0, 0, 0]
+pushes_per_week: [4, 12, 8, 18, 8, 3, 23, 0, 1, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 81
+    pushes: 78
     distinct_repos: 17
-    active_days: 24
+    active_days: 23
     repos_not_owned: 12
     not_owned_basenames: 10
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.3750
-  repo_per_active_day: 0.7083
+  push_per_day: 3.3913
+  repo_per_active_day: 0.7391
   not_owned_ratio: 0.7059
   basename_concentration: 0.1765
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 81
+    pushes: 78
     distinct_repos: 17
-    pushes_per_repo: 4.7647
-    active_days: 24
+    pushes_per_repo: 4.5882
+    active_days: 23
     repos_not_owned: 12
     not_owned_basenames: 10
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 24 active days in 90d — pass"
+  - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "SkySim.rs"
@@ -132,6 +132,6 @@ repos:
 
 # CahidArda
 
-81 pushes across 17 repositories on 24 active days in the last 90 days of public GitHub push activity.
+78 pushes across 17 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/CahidArda

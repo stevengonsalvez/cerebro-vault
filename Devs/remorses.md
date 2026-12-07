@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-07T07:03:52.090401+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [2, 3, 5, 1, 2, 1, 1, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [1, 3, 5, 1, 2, 1, 1, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 16
+    pushes: 15
     distinct_repos: 10
-    active_days: 13
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.2308
-  repo_per_active_day: 0.7692
+  push_per_day: 1.2500
+  repo_per_active_day: 0.8333
   not_owned_ratio: 0.0000
   basename_concentration: 0.1000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 16
+    pushes: 15
     distinct_repos: 10
-    pushes_per_repo: 1.6000
-    active_days: 13
+    pushes_per_repo: 1.5000
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 13 active days in 90d — pass"
+  - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "gpuix"
@@ -145,6 +145,6 @@ repos:
 
 # remorses
 
-16 pushes across 10 repositories on 13 active days in the last 90 days of public GitHub push activity.
+15 pushes across 10 repositories on 12 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/remorses

@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-07T07:03:52.090401+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [22, 33, 66, 45, 23, 10, 13, 2, 1, 2, 4, 2, 1]
+pushes_per_week: [24, 30, 73, 47, 18, 6, 13, 0, 1, 2, 5, 1, 2]
 windows:
   "7d":
-    pushes: 1
+    pushes: 2
     distinct_repos: 1
-    active_days: 1
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 9
+    pushes: 10
     distinct_repos: 7
-    active_days: 7
+    active_days: 8
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 224
+    pushes: 222
     distinct_repos: 19
     active_days: 48
     repos_not_owned: 7
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 4.6667
+  push_per_day: 4.6250
   repo_per_active_day: 0.3958
   not_owned_ratio: 0.3684
   basename_concentration: 0.1579
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
+    pushes: 2
     distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes_per_repo: 2.0000
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 9
+    pushes: 10
     distinct_repos: 7
-    pushes_per_repo: 1.2857
-    active_days: 7
+    pushes_per_repo: 1.4286
+    active_days: 8
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 224
+    pushes: 222
     distinct_repos: 19
-    pushes_per_repo: 11.7895
+    pushes_per_repo: 11.6842
     active_days: 48
     repos_not_owned: 7
     not_owned_basenames: 6
@@ -133,6 +133,6 @@ repos:
 
 # jerome-benoit
 
-224 pushes across 19 repositories on 48 active days in the last 90 days of public GitHub push activity.
+222 pushes across 19 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jerome-benoit

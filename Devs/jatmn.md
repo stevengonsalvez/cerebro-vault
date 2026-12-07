@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-07T07:03:52.090401+00:00"
 provenance:
   - "3876228ad226052b"
-pushes_per_week: [1, 4, 4, 4, 12, 28, 15, 6, 1, 2, 11, 7, 0]
+pushes_per_week: [1, 4, 5, 4, 13, 26, 21, 0, 1, 2, 16, 2, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 20
+    pushes: 21
     distinct_repos: 6
-    active_days: 5
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 95
+    pushes: 96
     distinct_repos: 24
-    active_days: 29
+    active_days: 30
     repos_not_owned: 7
     not_owned_basenames: 1
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 3.2759
-  repo_per_active_day: 0.8276
+  push_per_day: 3.2000
+  repo_per_active_day: 0.8000
   not_owned_ratio: 0.2917
   basename_concentration: 0.3333
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 20
+    pushes: 21
     distinct_repos: 6
-    pushes_per_repo: 3.3333
-    active_days: 5
+    pushes_per_repo: 3.5000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 95
+    pushes: 96
     distinct_repos: 24
-    pushes_per_repo: 3.9583
-    active_days: 29
+    pushes_per_repo: 4.0000
+    active_days: 30
     repos_not_owned: 7
     not_owned_basenames: 1
     not_owned_owners: 7
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 29 active days in 90d — pass"
+  - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "MagicKites"
@@ -139,6 +139,6 @@ repos:
 
 # jatmn
 
-95 pushes across 24 repositories on 29 active days in the last 90 days of public GitHub push activity.
+96 pushes across 24 repositories on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jatmn

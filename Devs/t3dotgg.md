@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-07T07:03:52.090401+00:00"
 provenance:
   - "dd9400311fbaa816"
-pushes_per_week: [3, 14, 34, 26, 60, 68, 85, 2, 0, 0, 0, 0, 1]
+pushes_per_week: [8, 6, 36, 32, 84, 51, 72, 0, 0, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -30,18 +30,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 293
-    distinct_repos: 6
-    active_days: 35
+    pushes: 290
+    distinct_repos: 5
+    active_days: 33
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 8.3714
-  repo_per_active_day: 0.1714
-  not_owned_ratio: 0.6667
-  basename_concentration: 0.3333
+  push_per_day: 8.7879
+  repo_per_active_day: 0.1515
+  not_owned_ratio: 0.8000
+  basename_concentration: 0.4000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 293
-    distinct_repos: 6
-    pushes_per_repo: 48.8333
-    active_days: 35
+    pushes: 290
+    distinct_repos: 5
+    pushes_per_repo: 58.0000
+    active_days: 33
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 35 active days in 90d — pass"
+  - "activity: 33 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "tstack"
@@ -136,6 +136,6 @@ repos:
 
 # t3dotgg
 
-293 pushes across 6 repositories on 35 active days in the last 90 days of public GitHub push activity.
+290 pushes across 5 repositories on 33 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/t3dotgg

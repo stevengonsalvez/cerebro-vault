@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-07T07:03:52.090401+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [18, 44, 43, 52, 14, 24, 14, 0, 1, 0, 1, 0, 0]
+pushes_per_week: [18, 43, 52, 47, 15, 17, 11, 0, 1, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 211
+    pushes: 205
     distinct_repos: 20
-    active_days: 39
+    active_days: 38
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 5.4103
-  repo_per_active_day: 0.5128
+  push_per_day: 5.3947
+  repo_per_active_day: 0.5263
   not_owned_ratio: 0.2500
   basename_concentration: 0.1000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 211
+    pushes: 205
     distinct_repos: 20
-    pushes_per_repo: 10.5500
-    active_days: 39
+    pushes_per_repo: 10.2500
+    active_days: 38
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 39 active days in 90d — pass"
+  - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "evm-decompile"
@@ -191,6 +191,6 @@ repos:
 
 # aaronjmars
 
-211 pushes across 20 repositories on 39 active days in the last 90 days of public GitHub push activity.
+205 pushes across 20 repositories on 38 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/aaronjmars

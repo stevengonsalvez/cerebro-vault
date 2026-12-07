@@ -9,39 +9,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-07T07:03:52.090401+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [16, 10, 9, 3, 7, 0, 3, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [20, 6, 9, 10, 0, 0, 3, 0, 0, 0, 0, 0, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 48
-    distinct_repos: 25
-    active_days: 19
-    repos_not_owned: 2
+    pushes: 49
+    distinct_repos: 26
+    active_days: 20
+    repos_not_owned: 3
     not_owned_basenames: 2
-    not_owned_owners: 2
+    not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.5263
-  repo_per_active_day: 1.3158
-  not_owned_ratio: 0.0800
-  basename_concentration: 0.0400
+  push_per_day: 2.4500
+  repo_per_active_day: 1.3000
+  not_owned_ratio: 0.1154
+  basename_concentration: 0.0769
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -50,32 +50,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 48
-    distinct_repos: 25
-    pushes_per_repo: 1.9200
-    active_days: 19
-    repos_not_owned: 2
+    pushes: 49
+    distinct_repos: 26
+    pushes_per_repo: 1.8846
+    active_days: 20
+    repos_not_owned: 3
     not_owned_basenames: 2
-    not_owned_owners: 2
+    not_owned_owners: 3
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "carbonglobe-solution"
@@ -118,6 +118,6 @@ repos:
 
 # L4XB
 
-48 pushes across 25 repositories on 19 active days in the last 90 days of public GitHub push activity.
+49 pushes across 26 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/L4XB

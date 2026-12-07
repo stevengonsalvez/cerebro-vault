@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-07T07:03:52.090401+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [6, 11, 9, 13, 8, 11, 5, 0, 1, 0, 1, 2, 0]
+pushes_per_week: [4, 13, 7, 15, 9, 9, 4, 1, 0, 0, 2, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 67
+    pushes: 65
     distinct_repos: 26
-    active_days: 31
+    active_days: 30
     repos_not_owned: 23
     not_owned_basenames: 18
     not_owned_owners: 9
 automation:
   state: "clear"
-  push_per_day: 2.1613
-  repo_per_active_day: 0.8387
+  push_per_day: 2.1667
+  repo_per_active_day: 0.8667
   not_owned_ratio: 0.8846
   basename_concentration: 0.1538
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 67
+    pushes: 65
     distinct_repos: 26
-    pushes_per_repo: 2.5769
-    active_days: 31
+    pushes_per_repo: 2.5000
+    active_days: 30
     repos_not_owned: 23
     not_owned_basenames: 18
     not_owned_owners: 9
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 31 active days in 90d — pass"
+  - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ai-chat"
@@ -118,6 +118,6 @@ repos:
 
 # pushpak1300
 
-67 pushes across 26 repositories on 31 active days in the last 90 days of public GitHub push activity.
+65 pushes across 26 repositories on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/pushpak1300

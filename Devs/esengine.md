@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-07T07:03:52.090401+00:00"
 provenance:
   - "b5590ec052a4f771"
-pushes_per_week: [9, 18, 115, 108, 76, 86, 46, 4, 2, 2, 5, 1, 3]
+pushes_per_week: [8, 23, 125, 102, 81, 78, 44, 0, 2, 2, 5, 1, 3]
 windows:
   "7d":
     pushes: 3
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 475
+    pushes: 474
     distinct_repos: 8
-    active_days: 49
+    active_days: 48
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 9.6939
-  repo_per_active_day: 0.1633
+  push_per_day: 9.8750
+  repo_per_active_day: 0.1667
   not_owned_ratio: 0.5000
   basename_concentration: 0.6250
   shapes:
@@ -81,16 +81,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 475
+    pushes: 474
     distinct_repos: 8
-    pushes_per_repo: 59.3750
-    active_days: 49
+    pushes_per_repo: 59.2500
+    active_days: 48
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 49 active days in 90d — pass"
+  - "activity: 48 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "homebrew-kite"
@@ -181,6 +181,6 @@ repos:
 
 # esengine
 
-475 pushes across 8 repositories on 49 active days in the last 90 days of public GitHub push activity.
+474 pushes across 8 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/esengine

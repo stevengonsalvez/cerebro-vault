@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-07T07:03:52.090401+00:00"
 provenance:
   - "0eec722f11509f67"
   - "3cb7ff1cdcf97c6b"
@@ -19,7 +19,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [16, 47, 31, 27, 0, 0, 4, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [19, 41, 34, 24, 0, 0, 4, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -36,16 +36,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 125
+    pushes: 122
     distinct_repos: 44
-    active_days: 21
+    active_days: 20
     repos_not_owned: 32
     not_owned_basenames: 32
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.9524
-  repo_per_active_day: 2.0952
+  push_per_day: 6.1000
+  repo_per_active_day: 2.2000
   not_owned_ratio: 0.7273
   basename_concentration: 0.0455
   shapes: []
@@ -72,16 +72,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 125
+    pushes: 122
     distinct_repos: 44
-    pushes_per_repo: 2.8409
-    active_days: 21
+    pushes_per_repo: 2.7727
+    active_days: 20
     repos_not_owned: 32
     not_owned_basenames: 32
     not_owned_owners: 1
 reasons:
   - "provenance: 7 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "claude-router"
@@ -221,6 +221,6 @@ repos:
 
 # roli-lpci
 
-125 pushes across 44 repositories on 21 active days in the last 90 days of public GitHub push activity.
+122 pushes across 44 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/roli-lpci

@@ -7,16 +7,14 @@ discovered_via_all:
   - "vault"
 provenance_repos:
   - "ag-ui-protocol/ag-ui"
-  - "BigPizzaV3/CodexPlusPlus"
   - "get-bb/bb"
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-07T07:03:52.090401+00:00"
 provenance:
   - "10a12acb9645adcc"
   - "5296c7a0f81cc1ae"
-  - "90688bf127241ceb"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
@@ -78,7 +76,7 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
-  - "provenance: 3 vault signal(s) — pass"
+  - "provenance: 2 vault signal(s) — pass"
   - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos: []

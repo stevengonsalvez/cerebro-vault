@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-07T07:03:52.090401+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [68, 54, 143, 258, 95, 90, 164, 29, 19, 16, 37, 9, 21]
+pushes_per_week: [57, 52, 182, 223, 136, 77, 153, 0, 23, 23, 31, 12, 15]
 windows:
   "7d":
-    pushes: 21
+    pushes: 23
     distinct_repos: 6
-    active_days: 4
+    active_days: 5
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 1003
+    pushes: 984
     distinct_repos: 37
     active_days: 67
     repos_not_owned: 23
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 17
 automation:
   state: "clear"
-  push_per_day: 14.9701
+  push_per_day: 14.6866
   repo_per_active_day: 0.5522
   not_owned_ratio: 0.6216
   basename_concentration: 0.2703
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 21
+    pushes: 23
     distinct_repos: 6
-    pushes_per_repo: 3.5000
-    active_days: 4
+    pushes_per_repo: 3.8333
+    active_days: 5
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 1003
+    pushes: 984
     distinct_repos: 37
-    pushes_per_repo: 27.1081
+    pushes_per_repo: 26.5946
     active_days: 67
     repos_not_owned: 23
     not_owned_basenames: 8
@@ -204,6 +204,6 @@ repos:
 
 # code-yeongyu
 
-1003 pushes across 37 repositories on 67 active days in the last 90 days of public GitHub push activity.
+984 pushes across 37 repositories on 67 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/code-yeongyu

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-07T07:03:52.090401+00:00"
 provenance:
   - "a50b0e08dbaee74a"
-pushes_per_week: [4, 1, 3, 9, 0, 0, 5, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 1, 6, 6, 0, 0, 5, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 22
+    pushes: 19
     distinct_repos: 4
-    active_days: 11
+    active_days: 10
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.0000
-  repo_per_active_day: 0.3636
+  push_per_day: 1.9000
+  repo_per_active_day: 0.4000
   not_owned_ratio: 1.0000
   basename_concentration: 0.2500
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 22
+    pushes: 19
     distinct_repos: 4
-    pushes_per_repo: 5.5000
-    active_days: 11
+    pushes_per_repo: 4.7500
+    active_days: 10
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "nextjs-firefox-loading-loop-repro"
@@ -129,6 +129,6 @@ repos:
 
 # soberm
 
-22 pushes across 4 repositories on 11 active days in the last 90 days of public GitHub push activity.
+19 pushes across 4 repositories on 10 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/soberm

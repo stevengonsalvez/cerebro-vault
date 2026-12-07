@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-07T07:03:52.090401+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [3, 10, 59, 45, 9, 4, 2, 0, 0, 0, 0, 0, 1]
+pushes_per_week: [1, 11, 61, 44, 10, 1, 2, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 1
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 133
-    distinct_repos: 19
-    active_days: 28
+    pushes: 131
+    distinct_repos: 18
+    active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.7500
-  repo_per_active_day: 0.6786
+  push_per_day: 4.8519
+  repo_per_active_day: 0.6667
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0526
+  basename_concentration: 0.0556
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 133
-    distinct_repos: 19
-    pushes_per_repo: 7.0000
-    active_days: 28
+    pushes: 131
+    distinct_repos: 18
+    pushes_per_repo: 7.2778
+    active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 28 active days in 90d — pass"
+  - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "lowgear"
@@ -157,6 +157,6 @@ repos:
 
 # ReidenXerx
 
-133 pushes across 19 repositories on 28 active days in the last 90 days of public GitHub push activity.
+131 pushes across 18 repositories on 27 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ReidenXerx

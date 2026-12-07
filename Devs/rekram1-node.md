@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-07T07:03:52.090401+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [11, 23, 28, 31, 16, 23, 57, 9, 2, 1, 6, 4, 6]
+pushes_per_week: [12, 18, 31, 32, 19, 23, 58, 0, 2, 2, 8, 2, 5]
 windows:
   "7d":
     pushes: 6
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 217
+    pushes: 212
     distinct_repos: 8
-    active_days: 53
+    active_days: 51
     repos_not_owned: 7
     not_owned_basenames: 5
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 4.0943
-  repo_per_active_day: 0.1509
+  push_per_day: 4.1569
+  repo_per_active_day: 0.1569
   not_owned_ratio: 0.8750
   basename_concentration: 0.3750
   shapes: []
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 217
+    pushes: 212
     distinct_repos: 8
-    pushes_per_repo: 27.1250
-    active_days: 53
+    pushes_per_repo: 26.5000
+    active_days: 51
     repos_not_owned: 7
     not_owned_basenames: 5
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 53 active days in 90d — pass"
+  - "activity: 51 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "skills"
@@ -138,6 +138,6 @@ repos:
 
 # rekram1-node
 
-217 pushes across 8 repositories on 53 active days in the last 90 days of public GitHub push activity.
+212 pushes across 8 repositories on 51 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rekram1-node
