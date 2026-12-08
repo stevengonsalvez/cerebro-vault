@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-08T07:03:40.710630+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [1, 5, 14, 3, 5, 6, 4, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [2, 4, 16, 2, 8, 2, 4, 1, 0, 0, 0, 0, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 39
-    distinct_repos: 14
-    active_days: 23
+    pushes: 40
+    distinct_repos: 15
+    active_days: 24
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.6957
-  repo_per_active_day: 0.6087
-  not_owned_ratio: 0.1429
-  basename_concentration: 0.0714
+  push_per_day: 1.6667
+  repo_per_active_day: 0.6250
+  not_owned_ratio: 0.1333
+  basename_concentration: 0.0667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 39
-    distinct_repos: 14
-    pushes_per_repo: 2.7857
-    active_days: 23
+    pushes: 40
+    distinct_repos: 15
+    pushes_per_repo: 2.6667
+    active_days: 24
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pi-auto-web-search"
@@ -146,6 +146,6 @@ repos:
 
 # piexian
 
-39 pushes across 14 repositories on 23 active days in the last 90 days of public GitHub push activity.
+40 pushes across 15 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/piexian

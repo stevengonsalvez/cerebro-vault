@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-08T07:03:40.710630+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [16, 89, 43, 59, 19, 11, 45, 0, 3, 4, 7, 5, 1]
+pushes_per_week: [18, 86, 43, 63, 22, 7, 41, 0, 3, 4, 7, 6, 0]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 302
+    pushes: 300
     distinct_repos: 2
-    active_days: 48
+    active_days: 47
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.2917
-  repo_per_active_day: 0.0417
+  push_per_day: 6.3830
+  repo_per_active_day: 0.0426
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 302
+    pushes: 300
     distinct_repos: 2
-    pushes_per_repo: 151.0000
-    active_days: 48
+    pushes_per_repo: 150.0000
+    active_days: 47
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 48 active days in 90d — pass"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "homesodamachine"
@@ -129,6 +129,6 @@ repos:
 
 # derekbreden
 
-302 pushes across 2 repositories on 48 active days in the last 90 days of public GitHub push activity.
+300 pushes across 2 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/derekbreden

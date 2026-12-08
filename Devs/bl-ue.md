@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-08T07:03:40.710630+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [1, 1, 6, 6, 3, 2, 1, 0, 0, 0, 2, 0, 2]
+pushes_per_week: [0, 1, 6, 6, 4, 1, 1, 0, 0, 0, 2, 0, 2]
 windows:
   "7d":
     pushes: 2
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 24
+    pushes: 23
     distinct_repos: 5
-    active_days: 19
+    active_days: 18
     repos_not_owned: 5
     not_owned_basenames: 3
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 1.2632
-  repo_per_active_day: 0.2632
+  push_per_day: 1.2778
+  repo_per_active_day: 0.2778
   not_owned_ratio: 1.0000
   basename_concentration: 0.6000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 24
+    pushes: 23
     distinct_repos: 5
-    pushes_per_repo: 4.8000
-    active_days: 19
+    pushes_per_repo: 4.6000
+    active_days: 18
     repos_not_owned: 5
     not_owned_basenames: 3
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "temp_release"
@@ -89,6 +89,6 @@ repos:
 
 # bl-ue
 
-24 pushes across 5 repositories on 19 active days in the last 90 days of public GitHub push activity.
+23 pushes across 5 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/bl-ue

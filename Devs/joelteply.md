@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-08T07:03:40.710630+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [10, 52, 94, 86, 38, 25, 107, 1, 2, 10, 8, 1, 3]
+pushes_per_week: [12, 53, 94, 87, 36, 28, 99, 1, 2, 10, 8, 1, 3]
 windows:
   "7d":
     pushes: 3
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 437
+    pushes: 434
     distinct_repos: 8
-    active_days: 51
+    active_days: 50
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 8.5686
-  repo_per_active_day: 0.1569
+  push_per_day: 8.6800
+  repo_per_active_day: 0.1600
   not_owned_ratio: 0.8750
   basename_concentration: 0.1250
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 437
+    pushes: 434
     distinct_repos: 8
-    pushes_per_repo: 54.6250
-    active_days: 51
+    pushes_per_repo: 54.2500
+    active_days: 50
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 51 active days in 90d — pass"
+  - "activity: 50 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "llm-interrogation"
@@ -121,6 +121,6 @@ repos:
 
 # joelteply
 
-437 pushes across 8 repositories on 51 active days in the last 90 days of public GitHub push activity.
+434 pushes across 8 repositories on 50 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/joelteply

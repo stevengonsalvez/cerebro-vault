@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-08T07:03:40.710630+00:00"
 provenance:
   - "745308b2b7085095"
-pushes_per_week: [196, 984, 635, 147, 115, 48, 76, 0, 1, 4, 4, 2, 0]
+pushes_per_week: [287, 974, 607, 102, 128, 49, 47, 0, 1, 4, 4, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,22 +29,22 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 2212
+    pushes: 2205
     distinct_repos: 5
-    active_days: 52
+    active_days: 51
     repos_not_owned: 5
     not_owned_basenames: 1
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 42.5385
-  repo_per_active_day: 0.0962
+  push_per_day: 43.2353
+  repo_per_active_day: 0.0980
   not_owned_ratio: 1.0000
   basename_concentration: 1.0000
   shapes:
     - "high_push_rate"
   shape_evidence:
-    - "42.54 pushes per active day over 90d (2212 pushes / 52 active days), above the 15 review line"
+    - "43.24 pushes per active day over 90d (2205 pushes / 51 active days), above the 15 review line"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance: null
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 2212
+    pushes: 2205
     distinct_repos: 5
-    pushes_per_repo: 442.4000
-    active_days: 52
+    pushes_per_repo: 441.0000
+    active_days: 51
     repos_not_owned: 5
     not_owned_basenames: 1
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 52 active days in 90d — pass"
+  - "activity: 51 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "jev-browser-benchmark"
@@ -131,6 +131,6 @@ repos:
 
 # steve8708
 
-2212 pushes across 5 repositories on 52 active days in the last 90 days of public GitHub push activity.
+2205 pushes across 5 repositories on 51 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/steve8708

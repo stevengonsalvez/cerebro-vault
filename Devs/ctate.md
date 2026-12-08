@@ -11,40 +11,40 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-08T07:03:40.710630+00:00"
 provenance:
   - "0dadaefdea9260e5"
   - "23746973c38c4e68"
   - "401c6af5b51d16a5"
-pushes_per_week: [3, 8, 46, 29, 46, 30, 103, 0, 2, 6, 9, 6, 5]
+pushes_per_week: [2, 8, 49, 27, 51, 51, 76, 0, 2, 6, 9, 6, 6]
 windows:
   "7d":
-    pushes: 7
+    pushes: 6
     distinct_repos: 3
     active_days: 3
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
-    pushes: 26
+    pushes: 27
     distinct_repos: 3
-    active_days: 10
+    active_days: 11
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
     pushes: 293
-    distinct_repos: 10
+    distinct_repos: 9
     active_days: 49
-    repos_not_owned: 10
-    not_owned_basenames: 10
+    repos_not_owned: 9
+    not_owned_basenames: 9
     not_owned_owners: 1
 automation:
   state: "clear"
   push_per_day: 5.9796
-  repo_per_active_day: 0.2041
+  repo_per_active_day: 0.1837
   not_owned_ratio: 1.0000
-  basename_concentration: 0.1000
+  basename_concentration: 0.1111
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -53,28 +53,28 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 7
+    pushes: 6
     distinct_repos: 3
-    pushes_per_repo: 2.3333
+    pushes_per_repo: 2.0000
     active_days: 3
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
-    pushes: 26
+    pushes: 27
     distinct_repos: 3
-    pushes_per_repo: 8.6667
-    active_days: 10
+    pushes_per_repo: 9.0000
+    active_days: 11
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
     pushes: 293
-    distinct_repos: 10
-    pushes_per_repo: 29.3000
+    distinct_repos: 9
+    pushes_per_repo: 32.5556
     active_days: 49
-    repos_not_owned: 10
-    not_owned_basenames: 10
+    repos_not_owned: 9
+    not_owned_basenames: 9
     not_owned_owners: 1
 reasons:
   - "provenance: 3 vault signal(s) — pass"
@@ -142,6 +142,6 @@ repos:
 
 # ctate
 
-293 pushes across 10 repositories on 49 active days in the last 90 days of public GitHub push activity.
+293 pushes across 9 repositories on 49 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ctate

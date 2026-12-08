@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-08T07:03:40.710630+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [9, 40, 31, 39, 21, 19, 62, 0, 2, 3, 6, 2, 0]
+pushes_per_week: [6, 45, 30, 42, 19, 33, 43, 0, 2, 3, 6, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 234
+    pushes: 231
     distinct_repos: 58
-    active_days: 47
+    active_days: 45
     repos_not_owned: 19
     not_owned_basenames: 19
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.9787
-  repo_per_active_day: 1.2340
+  push_per_day: 5.1333
+  repo_per_active_day: 1.2889
   not_owned_ratio: 0.3276
   basename_concentration: 0.0172
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 234
+    pushes: 231
     distinct_repos: 58
-    pushes_per_repo: 4.0345
-    active_days: 47
+    pushes_per_repo: 3.9828
+    active_days: 45
     repos_not_owned: 19
     not_owned_basenames: 19
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 47 active days in 90d — pass"
+  - "activity: 45 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "lairon"
@@ -129,6 +129,6 @@ repos:
 
 # takumi3488
 
-234 pushes across 58 repositories on 47 active days in the last 90 days of public GitHub push activity.
+231 pushes across 58 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/takumi3488

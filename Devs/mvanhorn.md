@@ -19,7 +19,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-08T07:03:40.710630+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "234088bc43763aa2"
@@ -32,7 +32,7 @@ provenance:
   - "dae9f02535f7c22f"
   - "e6357f1e7e944cc8"
   - "edb3a626875732de"
-pushes_per_week: [8, 26, 47, 71, 259, 11, 18, 0, 1, 4, 11, 2, 4]
+pushes_per_week: [8, 27, 50, 73, 255, 10, 16, 0, 1, 5, 10, 2, 4]
 windows:
   "7d":
     pushes: 4
@@ -49,7 +49,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 462
+    pushes: 461
     distinct_repos: 109
     active_days: 49
     repos_not_owned: 1
@@ -57,14 +57,14 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 9.4286
+  push_per_day: 9.4082
   repo_per_active_day: 2.2245
   not_owned_ratio: 0.0092
   basename_concentration: 0.0183
   shapes:
     - "mass_self_repo"
   shape_evidence:
-    - "109 distinct repos, 1 not owned (ratio 0.0092), 9.43 pushes per active day"
+    - "109 distinct repos, 1 not owned (ratio 0.0092), 9.41 pushes per active day"
   cleared_by: "e01-fixer"
   cleared_on: "2026-08-26"
   fork_provenance: null
@@ -87,9 +87,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 462
+    pushes: 461
     distinct_repos: 109
-    pushes_per_repo: 4.2385
+    pushes_per_repo: 4.2294
     active_days: 49
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -191,6 +191,6 @@ repos:
 
 # mvanhorn
 
-462 pushes across 109 repositories on 49 active days in the last 90 days of public GitHub push activity.
+461 pushes across 109 repositories on 49 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mvanhorn

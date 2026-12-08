@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-08T07:03:40.710630+00:00"
 provenance:
   - "0b22ca37fd3884c9"
   - "c489e6fb5febf2ab"
-pushes_per_week: [26, 27, 7, 29, 2, 9, 21, 0, 0, 0, 6, 0, 0]
+pushes_per_week: [32, 21, 8, 26, 3, 9, 20, 0, 0, 0, 6, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -31,16 +31,16 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 127
+    pushes: 125
     distinct_repos: 17
-    active_days: 32
+    active_days: 31
     repos_not_owned: 16
     not_owned_basenames: 15
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 3.9688
-  repo_per_active_day: 0.5312
+  push_per_day: 4.0323
+  repo_per_active_day: 0.5484
   not_owned_ratio: 0.9412
   basename_concentration: 0.1176
   shapes: []
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 127
+    pushes: 125
     distinct_repos: 17
-    pushes_per_repo: 7.4706
-    active_days: 32
+    pushes_per_repo: 7.3529
+    active_days: 31
     repos_not_owned: 16
     not_owned_basenames: 15
     not_owned_owners: 4
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 32 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "yoonmoon"
@@ -140,6 +140,6 @@ repos:
 
 # amondnet
 
-127 pushes across 17 repositories on 32 active days in the last 90 days of public GitHub push activity.
+125 pushes across 17 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/amondnet

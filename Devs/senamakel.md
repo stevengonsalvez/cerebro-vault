@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-08T07:03:40.710630+00:00"
 provenance:
   - "8ed2cce02536b2fa"
-pushes_per_week: [42, 133, 140, 170, 252, 119, 177, 0, 0, 2, 7, 0, 0]
+pushes_per_week: [42, 147, 155, 143, 299, 118, 128, 0, 0, 2, 7, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,22 +29,22 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 1042
+    pushes: 1041
     distinct_repos: 101
-    active_days: 48
+    active_days: 47
     repos_not_owned: 66
     not_owned_basenames: 45
     not_owned_owners: 22
 automation:
   state: "clear"
-  push_per_day: 21.7083
-  repo_per_active_day: 2.1042
+  push_per_day: 22.1489
+  repo_per_active_day: 2.1489
   not_owned_ratio: 0.6535
   basename_concentration: 0.1683
   shapes:
     - "high_push_rate"
   shape_evidence:
-    - "21.71 pushes per active day over 90d (1042 pushes / 48 active days), above the 15 review line"
+    - "22.15 pushes per active day over 90d (1041 pushes / 47 active days), above the 15 review line"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance: null
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 1042
+    pushes: 1041
     distinct_repos: 101
-    pushes_per_repo: 10.3168
-    active_days: 48
+    pushes_per_repo: 10.3069
+    active_days: 47
     repos_not_owned: 66
     not_owned_basenames: 45
     not_owned_owners: 22
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 48 active days in 90d — pass"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "lls-grh"
@@ -131,6 +131,6 @@ repos:
 
 # senamakel
 
-1042 pushes across 101 repositories on 48 active days in the last 90 days of public GitHub push activity.
+1041 pushes across 101 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/senamakel

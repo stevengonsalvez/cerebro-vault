@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-08T07:03:40.710630+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [7, 4, 45, 67, 30, 47, 43, 1, 1, 7, 6, 0, 1]
+pushes_per_week: [6, 7, 42, 74, 41, 41, 30, 1, 1, 7, 6, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 259
+    pushes: 257
     distinct_repos: 23
-    active_days: 45
+    active_days: 44
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.7556
-  repo_per_active_day: 0.5111
+  push_per_day: 5.8409
+  repo_per_active_day: 0.5227
   not_owned_ratio: 0.4348
   basename_concentration: 0.0435
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 259
+    pushes: 257
     distinct_repos: 23
-    pushes_per_repo: 11.2609
-    active_days: 45
+    pushes_per_repo: 11.1739
+    active_days: 44
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 45 active days in 90d — pass"
+  - "activity: 44 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "boardstate-hermes-plugin"
@@ -178,6 +178,6 @@ repos:
 
 # 100yenadmin
 
-259 pushes across 23 repositories on 45 active days in the last 90 days of public GitHub push activity.
+257 pushes across 23 repositories on 44 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/100yenadmin

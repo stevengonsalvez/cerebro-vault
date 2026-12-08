@@ -9,17 +9,17 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-08T07:03:40.710630+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [57, 52, 182, 223, 136, 77, 153, 0, 23, 23, 31, 12, 15]
+pushes_per_week: [53, 68, 190, 213, 134, 81, 133, 1, 22, 23, 31, 14, 13]
 windows:
   "7d":
-    pushes: 23
-    distinct_repos: 6
-    active_days: 5
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    pushes: 13
+    distinct_repos: 4
+    active_days: 3
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
     pushes: 86
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 984
+    pushes: 976
     distinct_repos: 37
-    active_days: 67
+    active_days: 66
     repos_not_owned: 23
     not_owned_basenames: 8
     not_owned_owners: 17
 automation:
   state: "clear"
-  push_per_day: 14.6866
-  repo_per_active_day: 0.5522
+  push_per_day: 14.7879
+  repo_per_active_day: 0.5606
   not_owned_ratio: 0.6216
   basename_concentration: 0.2703
   shapes: []
@@ -49,12 +49,12 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 23
-    distinct_repos: 6
-    pushes_per_repo: 3.8333
-    active_days: 5
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    pushes: 13
+    distinct_repos: 4
+    pushes_per_repo: 3.2500
+    active_days: 3
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
     pushes: 86
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 984
+    pushes: 976
     distinct_repos: 37
-    pushes_per_repo: 26.5946
-    active_days: 67
+    pushes_per_repo: 26.3784
+    active_days: 66
     repos_not_owned: 23
     not_owned_basenames: 8
     not_owned_owners: 17
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 67 active days in 90d — pass"
+  - "activity: 66 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "oh-my-openagent"
@@ -204,6 +204,6 @@ repos:
 
 # code-yeongyu
 
-984 pushes across 37 repositories on 67 active days in the last 90 days of public GitHub push activity.
+976 pushes across 37 repositories on 66 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/code-yeongyu
