@@ -13,13 +13,13 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "00b3deb7a8bc08be"
   - "25a420d2612019d0"
   - "637c99109af31ed2"
   - "b22ecd25e4a0f368"
-pushes_per_week: [1, 1, 13, 12, 51, 4, 0, 0, 1, 1, 3, 2, 1]
+pushes_per_week: [1, 1, 13, 12, 53, 2, 0, 0, 1, 1, 3, 2, 1]
 windows:
   "7d":
     pushes: 1
@@ -89,49 +89,49 @@ repos:
     description: "Skills for Real Engineers. Straight from my .agents directory."
     language: "Shell"
     topics: []
-    stars_fact: 337351
+    stars_fact: 343118
     first_seen: "2026-07-31T06:00:08.910931+00:00"
-    last_push: "2026-11-30"
-  - name: "sandcastle"
-    title: "sandcastle"
-    description: "Orchestrate sandboxed coding agents in TypeScript with sandcastle.run()"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 9367
-    first_seen: "2026-10-03T06:01:20.490195+00:00"
-    last_push: "2026-12-01"
-  - name: "ai-engineer-workshop-2026-project"
-    title: "ai-engineer-workshop-2026-project"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 242
-    first_seen: null
-    last_push: "2026-04-01"
+    last_push: "2026-12-08"
   - name: "dictionary-of-ai-coding"
     title: "dictionary-of-ai-coding"
     description: "AI coding jargon, explained in plain English."
     language: "TypeScript"
     topics: []
-    stars_fact: 5770
+    stars_fact: 5860
     first_seen: null
     last_push: "2026-11-12"
+  - name: "mattpocock"
+    title: "mattpocock"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 794
+    first_seen: null
+    last_push: "2026-06-22"
   - name: "cookout"
     title: "cookout"
     description: null
     language: "TypeScript"
     topics: []
-    stars_fact: 409
+    stars_fact: 441
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "sextant"
-    title: "sextant"
-    description: "A development tool to chart application flows, then implement them in code"
+    last_push: "2026-12-08"
+  - name: "sandcastle"
+    title: "sandcastle"
+    description: "Orchestrate sandboxed coding agents in TypeScript with sandcastle.run()"
     language: "TypeScript"
     topics: []
-    stars_fact: 177
+    stars_fact: 9474
+    first_seen: "2026-10-03T06:01:20.490195+00:00"
+    last_push: "2026-12-08"
+  - name: "course-video-manager"
+    title: "course-video-manager"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 977
     first_seen: null
-    last_push: "2020-11-25"
+    last_push: "2026-12-07"
 ---
 
 # mattpocock

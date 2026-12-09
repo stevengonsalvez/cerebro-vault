@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [15, 28, 28, 24, 14, 7, 4, 0, 2, 2, 6, 0, 0]
+pushes_per_week: [21, 22, 28, 24, 18, 3, 4, 0, 3, 1, 6, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,9 +22,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 9
-    distinct_repos: 3
-    active_days: 6
+    pushes: 8
+    distinct_repos: 2
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -57,10 +57,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 9
-    distinct_repos: 3
-    pushes_per_repo: 3.0000
-    active_days: 6
+    pushes: 8
+    distinct_repos: 2
+    pushes_per_repo: 4.0000
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-09"
   - name: "cq-fixtures"
     title: "cq-fixtures"
     description: "Scored per-role task suites, fixtures, schemas and eval runner for cq-toolkit (plan §3.2; ws-j). Public MIT from day one."

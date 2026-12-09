@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [4, 9, 34, 11, 6, 11, 8, 0, 0, 0, 2, 0, 0]
+pushes_per_week: [4, 10, 33, 11, 17, 4, 4, 0, 0, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,6 +78,14 @@ reasons:
   - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "zero-to-serve"
+    title: "zero-to-serve"
+    description: "Kubernetes 기반 서버리스 LLM 추론 플랫폼 구축 및 운영 실험 (KServe, llm-d, KEDA, Kueue)"
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
   - name: "toy"
     title: "toy"
     description: null
@@ -93,7 +101,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-04"
   - name: "order-fulfillment-sync"
     title: "order-fulfillment-sync"
     description: null
@@ -118,14 +126,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-29"
-  - name: "internal-ai-chatbot"
-    title: "internal-ai-chatbot"
-    description: "사내 문서 기반으로 답변을 생성하는 RAG 기반 AI 챗봇 서비스"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-24"
 ---
 
 # gumwoo

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "e6357f1e7e944cc8"
-pushes_per_week: [1, 0, 1, 2, 1, 1, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 0, 1, 2, 2, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Mnemora"
+    title: "Mnemora"
+    description: "A local-first Retrieval-Augmented Generation (RAG) chatbot that ingests PDFs, embeds and stores them locally using Chroma DB, and answers queries via Google Gemini. Features batch PDF upload, FastAPI backend, Flask UI, and voice interaction—all document data and embeddings remain on your machine."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-03-09"
   - name: "Aayushyaash"
     title: "Aayushyaash"
     description: null
@@ -84,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
   - name: "pr-showcase"
     title: "pr-showcase"
     description: null
@@ -93,14 +101,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-16"
-  - name: "Rag-chatbot"
-    title: "Rag-chatbot"
-    description: "A local-first Retrieval-Augmented Generation (RAG) chatbot that ingests PDFs, embeds and stores them locally using Chroma DB, and answers queries via Google Gemini. Features batch PDF upload, FastAPI backend, Flask UI, and voice interaction—all document data and embeddings remain on your machine."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-03-09"
   - name: "Bharat-ID-Validator"
     title: "Bharat-ID-Validator"
     description: "Personal learning project: FastAPI service for Indian ID document validation using YOLO and PaddleOCR. Classifies and extracts fields from Aadhaar, PAN, Passport, Voter ID, and Driving License."
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-03-09"
+    last_push: "2026-12-05"
   - name: "portfolio"
     title: "portfolio"
     description: null

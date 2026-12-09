@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
@@ -83,17 +83,9 @@ repos:
     description: "Focus Queue for managed agent workflows"
     language: "Swift"
     topics: []
-    stars_fact: 32
+    stars_fact: 40
     first_seen: null
-    last_push: "2026-11-27"
-  - name: "Mandarin-Pronunciation-Coach"
-    title: "Mandarin-Pronunciation-Coach"
-    description: "Uses HelixDB to store multiple embeddings for each sound in Mandarin, allowing us to model the full acoustic range of its initial, final, and tone. User input is embedded and matched against these tone-specific clusters, giving a detailed picture of how closely the user’s pitch curve resembles the native pattern."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2025-11-24"
+    last_push: "2026-12-03"
   - name: "Mandarin-to-English-Transformer"
     title: "Mandarin-to-English-Transformer"
     description: "Neural machine translation model built with PyTorch. Includes data preprocessing, vocabulary construction, and training pipeline."
@@ -107,9 +99,17 @@ repos:
     description: "Always-on usage bar for Claude Code and Codex CLI — quota, cost, and what you have enabled"
     language: "JavaScript"
     topics: []
-    stars_fact: 4
+    stars_fact: 5
     first_seen: null
     last_push: "2026-08-11"
+  - name: "Mandarin-Pronunciation-Coach"
+    title: "Mandarin-Pronunciation-Coach"
+    description: "Uses HelixDB to store multiple embeddings for each sound in Mandarin, allowing us to model the full acoustic range of its initial, final, and tone. User input is embedded and matched against these tone-specific clusters, giving a detailed picture of how closely the user’s pitch curve resembles the native pattern."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2025-11-24"
   - name: "SHA-256-Hardware-Accelerator"
     title: "SHA-256-Hardware-Accelerator"
     description: "A hardware SHA-256 hashing core in SystemVerilog as part of a Bitcoin style block hashing pipeline. Includes message scheduling, compression rounds, and control logic. Verified correctness using known test vectors and simulation, with a focus on clean RTL structure and predictable timing behavior."

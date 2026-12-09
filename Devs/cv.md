@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [10, 24, 20, 14, 19, 17, 3, 0, 0, 1, 4, 0, 1]
+pushes_per_week: [14, 23, 20, 11, 24, 15, 0, 0, 0, 1, 4, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,6 +77,22 @@ reasons:
   - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "pi-action"
+    title: "pi-action"
+    description: "GitHub Action to invoke the PI coding agent on issues and PRs via comment triggers"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 46
+    first_seen: null
+    last_push: "2026-11-24"
+  - name: "music-assistant-mqtt"
+    title: "music-assistant-mqtt"
+    description: "Music Assistant's players and plays (skips included, with catalog ids) published to MQTT. Written in Bend, with proven laws."
+    language: "Bend"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-07"
   - name: "pit"
     title: "pit"
     description: "Give Pi one typed tool instead of a toolbox."
@@ -89,17 +105,9 @@ repos:
       - "pi-package"
       - "sandbox"
       - "typescript"
-    stars_fact: 22
+    stars_fact: 23
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "pi-action"
-    title: "pi-action"
-    description: "GitHub Action to invoke the PI coding agent on issues and PRs via comment triggers"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 45
-    first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-06"
   - name: "kotatsu"
     title: "kotatsu"
     description: "Glue-free, hardware-free kotatsu (Japanese heated table) CNC-cut from 18 mm birch plywood: parametric Python generator, DXFs, web viewer"
@@ -110,15 +118,7 @@ repos:
       - "furniture"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-16"
-  - name: "music-assistant-mqtt"
-    title: "music-assistant-mqtt"
-    description: "Music Assistant's players and plays (skips included, with catalog ids) published to MQTT. Written in Bend, with proven laws."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-10"
+    last_push: "2026-12-09"
   - name: "homebrew-taps"
     title: "homebrew-taps"
     description: "Homebrew taps"
@@ -126,7 +126,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-10"
+    last_push: "2026-12-07"
   - name: "mcs"
     title: "mcs"
     description: "CLI tool for controlling Mazda Connected Services vehicles"
@@ -134,7 +134,7 @@ repos:
     topics: []
     stars_fact: 6
     first_seen: null
-    last_push: "2026-11-10"
+    last_push: "2026-12-07"
 ---
 
 # cv

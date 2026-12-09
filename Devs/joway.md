@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "dbbcb182b33b2dd8"
 pushes_per_week: [1, 2, 2, 0, 3, 1, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,22 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "web2mcp"
+    title: "web2mcp"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-09-04"
+  - name: "ego-plugin-taobao"
+    title: "ego-plugin-taobao"
+    description: "ego-browser site plugin for Taobao search"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
   - name: "fonts"
     title: "fonts"
     description: "https://fonts.joway.io/"
@@ -113,22 +129,6 @@ repos:
     stars_fact: 5
     first_seen: null
     last_push: "2019-04-09"
-  - name: "utc8times"
-    title: "utc8times"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-02"
-  - name: "sheetsql"
-    title: "sheetsql"
-    description: "Google Spreadsheet as a Database"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 196
-    first_seen: null
-    last_push: "2022-06-25"
 ---
 
 # joway

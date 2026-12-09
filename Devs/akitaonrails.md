@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "4138778ebbc75ba6"
   - "f135712f91f710c6"
-pushes_per_week: [8, 33, 35, 13, 40, 15, 29, 0, 0, 0, 2, 0, 0]
+pushes_per_week: [10, 39, 29, 11, 44, 14, 26, 0, 0, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -80,54 +80,54 @@ reasons:
   - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "my-skills"
-    title: "my-skills"
-    description: "akitaonrails' personal skills (not tailored for general usage)"
-    language: "Python"
-    topics: []
-    stars_fact: 334
-    first_seen: null
-    last_push: "2026-11-27"
-  - name: "rea-godot-streets-of-rage-2"
-    title: "rea-godot-streets-of-rage-2"
-    description: "Attempt at converting the Genesis ROM to a Godot project"
-    language: "GDScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-01"
   - name: "ai-memory"
     title: "ai-memory"
     description: "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors"
     language: "Rust"
     topics: []
-    stars_fact: 16694
+    stars_fact: 16908
     first_seen: "2026-08-18T06:00:11.655353+00:00"
-    last_push: "2026-12-01"
-  - name: "rea-teknoparrot-initial-d-series"
-    title: "rea-teknoparrot-initial-d-series"
-    description: "Experimental Launcher for Teknoparrot's Initial D games to work in modern PCs easily"
+    last_push: "2026-12-08"
+  - name: "Batch-Anime-Upscaler-Video2K-Docker-CUDA"
+    title: "Batch-Anime-Upscaler-Video2K-Docker-CUDA"
+    description: "Video2K improved to support CUDA on Docker and automatic batch processing of several videos"
+    language: "Shell"
+    topics: []
+    stars_fact: 33
+    first_seen: null
+    last_push: "2025-11-07"
+  - name: "ai-jail"
+    title: "ai-jail"
+    description: "Multi-OS sandbox to run AI agents with better constraints (it is not 100% secure, but enough)"
     language: "Rust"
     topics: []
-    stars_fact: 11
+    stars_fact: 1562
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-07"
   - name: "tiktok_analysis"
     title: "tiktok_analysis"
     description: "Claude Fable 5 based source code analysis of TikTok app - does it leak your privacy? how?"
     language: "Java"
     topics: []
-    stars_fact: 78
+    stars_fact: 81
     first_seen: null
     last_push: "2026-11-04"
-  - name: "rea-colin-mcrae-recomp"
-    title: "rea-colin-mcrae-recomp"
-    description: "Experimental attempt at using REA to recreate the original Colin McRae Rally in Rust"
+  - name: "ai-usagebar"
+    title: "ai-usagebar"
+    description: "Rust-based waybar widget to monitor status of Claude, GPT, GLM, OpenRouter plans/credits - inspired by claudebar/codexbar"
     language: "Rust"
     topics: []
-    stars_fact: 9
+    stars_fact: 829
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-07"
+  - name: "ai-book-2026"
+    title: "ai-book-2026"
+    description: "e-book version of the akitaonrails.com blog."
+    language: "Ruby"
+    topics: []
+    stars_fact: 416
+    first_seen: null
+    last_push: "2026-12-07"
 ---
 
 # akitaonrails

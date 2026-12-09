@@ -9,22 +9,22 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [18, 86, 43, 63, 22, 7, 41, 0, 3, 4, 7, 6, 0]
+pushes_per_week: [27, 101, 21, 61, 23, 10, 37, 0, 3, 4, 7, 6, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 19
+    pushes: 17
     distinct_repos: 1
-    active_days: 8
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,18 +49,18 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 19
+    pushes: 17
     distinct_repos: 1
-    pushes_per_repo: 19.0000
-    active_days: 8
+    pushes_per_repo: 17.0000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -77,6 +77,38 @@ reasons:
   - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "shuffler"
+    title: "shuffler"
+    description: "Quiet, drop-in, appliance-grade card shuffler — market research, cross-domain mechanisms, and architecture options"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "harness"
+    title: "harness"
+    description: "Agent harness setup across Claude Code, Codex, OpenCode, and Antigravity: hooks, relay, rules, and shared global/project memory."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "polite-confessions"
+    title: "polite-confessions"
+    description: "Polite Confessions: A human guide to AI folly — a 30-page illustrated coffee-table picture book."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-07"
+  - name: "shortbigwords"
+    title: "shortbigwords"
+    description: "Short Big Words — Picture books for young minds about the small, everyday words that shape clear thinking. Book 1: It's Getting Dark."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
   - name: "homesodamachine"
     title: "homesodamachine"
     description: "Soda flavor injector to be paired with cold carbonated water machine to make soda"
@@ -84,15 +116,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "claude-code-setup"
-    title: "claude-code-setup"
-    description: "My Claude Code customizations: guardrail hooks, the jsonl2md session-relay tool, the /relay command, and the Salon Protocol."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-08"
   - name: "truce-web"
     title: "truce-web"
     description: "Truce. No escalations. No judgments. No name calling."
@@ -101,30 +125,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-10-23"
-  - name: "truce-android"
-    title: "truce-android"
-    description: "Truce. No escalations. No judgments. No name-calling."
-    language: "Java"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-08-16"
-  - name: "PersistentLog"
-    title: "PersistentLog"
-    description: "Ring buffer logger with automatic rotation on LittleFS. Persistent across reboots. Printf-style API. ESP32, ESP8266, RP2040."
-    language: "C++"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-03-20"
-  - name: "flint.js"
-    title: "flint.js"
-    description: "Flint.js - A minimalistic DOM manipulation library"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2025-07-25"
 ---
 
 # derekbreden

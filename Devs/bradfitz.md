@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "e2f800cf55605b30"
-pushes_per_week: [2, 8, 9, 6, 12, 3, 1, 0, 0, 0, 1, 0, 1]
+pushes_per_week: [3, 9, 9, 4, 13, 2, 1, 0, 0, 1, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,54 +77,57 @@ reasons:
   - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "homelab"
-    title: "homelab"
-    description: "Brad's homelab setup"
-    language: null
-    topics: []
-    stars_fact: 2056
-    first_seen: null
-    last_push: "2020-01-30"
-  - name: "tswipoexp"
-    title: "tswipoexp"
-    description: "an experimental & unmaintained & unofficial portable Windows Tailscale client"
+  - name: "yardparty"
+    title: "yardparty"
+    description: null
     language: "Go"
     topics: []
-    stars_fact: 6
+    stars_fact: 8
     first_seen: null
-    last_push: "2026-09-23"
-  - name: "shotizam"
-    title: "shotizam"
-    description: "Shotizam analyzes the size of Go binaries"
+    last_push: "2026-12-08"
+  - name: "sotot"
+    title: "sotot"
+    description: "Stay On Top Of Things: a dashboard of what needs your attention, fed by separate source programs over tailcat"
     language: "Go"
     topics: []
-    stars_fact: 614
+    stars_fact: 14
     first_seen: null
-    last_push: "2026-09-30"
-  - name: "tsatic"
-    title: "tsatic"
-    description: "Publish static sites on a Tailscale tailnet from Google Drive folders"
-    language: "Go"
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-11-14"
-  - name: "goimports"
-    title: "goimports"
-    description: "(old repo) Tool to fix (add, remove) your Go imports automatically."
-    language: "Go"
-    topics: []
-    stars_fact: 1041
-    first_seen: null
-    last_push: "2021-03-31"
+    last_push: "2026-12-01"
   - name: "forkyou"
     title: "forkyou"
     description: "code review tool"
     language: "Go"
     topics: []
-    stars_fact: 6
+    stars_fact: 7
     first_seen: null
     last_push: "2026-11-20"
+  - name: "flakestress"
+    title: "flakestress"
+    description: null
+    language: "Go"
+    topics: []
+    stars_fact: 19
+    first_seen: null
+    last_push: "2026-04-13"
+  - name: "gomemcache"
+    title: "gomemcache"
+    description: "Go Memcached client library #golang"
+    language: "Go"
+    topics:
+      - "golang"
+      - "memcache"
+      - "memcached-clients"
+    stars_fact: 1888
+    first_seen: null
+    last_push: "2026-07-12"
+  - name: "livecore"
+    title: "livecore"
+    description: "Linux low-pause core file dumper from an existing running process"
+    language: "Go"
+    topics: []
+    stars_fact: 48
+    first_seen: null
+    last_push: "2026-09-03"
 ---
 
 # bradfitz

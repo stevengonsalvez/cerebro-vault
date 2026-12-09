@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "e6357f1e7e944cc8"
-pushes_per_week: [2, 10, 14, 4, 4, 0, 4, 0, 1, 0, 1, 0, 0]
+pushes_per_week: [3, 10, 13, 4, 4, 1, 3, 0, 1, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,57 +77,33 @@ reasons:
   - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "herdr-pilot"
-    title: "herdr-pilot"
-    description: "Native GPUI chord palette, skill picker, cross-harness session search and Plannotator launcher for Herdr App"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-01"
-  - name: "herdr-chats"
-    title: "herdr-chats"
-    description: "Agent-to-agent message threads and transparent hc PATH shim for Herdr App"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-30"
-  - name: "herdr-mentions"
-    title: "herdr-mentions"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-30"
-  - name: "android-use"
-    title: "android-use"
-    description: "A CLI + SKILL for Android device automation built for agents and humans."
+  - name: "herdr-tab-smart-rename"
+    title: "herdr-tab-smart-rename"
+    description: "Generates context-aware workspace and tab names for Herdr."
     language: "TypeScript"
     topics:
-      - "agentic-ai"
-      - "agents"
-      - "android"
-      - "llm"
-      - "skill"
-    stars_fact: 23
-    first_seen: null
-    last_push: "2026-10-06"
-  - name: "termscope"
-    title: "termscope"
-    description: "Open files and links already visible on your terminal screen in a split."
-    language: "Python"
-    topics:
+      - "ai"
+      - "bun"
       - "herdr"
       - "herdr-plugin"
-      - "python"
-      - "television"
       - "terminal"
-      - "tmux"
-    stars_fact: 71
+    stars_fact: 79
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-07"
+  - name: "pi-voice"
+    title: "pi-voice"
+    description: "Voice control for the Pi coding agent, powered by OpenAI Realtime."
+    language: "TypeScript"
+    topics:
+      - "bun"
+      - "openai-realtime"
+      - "pi-coding-agent"
+      - "pi-extension"
+      - "typescript"
+      - "voice-agent"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-05"
   - name: "module-graph"
     title: "module-graph"
     description: "A Gradle Plugin for visualizing your project's structure, powered by mermaidjs"
@@ -140,9 +116,38 @@ repos:
       - "gradle-plugin"
       - "kotlin"
       - "mermaidjs"
-    stars_fact: 423
+    stars_fact: 424
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-07"
+  - name: "android-use"
+    title: "android-use"
+    description: "A CLI + SKILL for Android device automation built for agents and humans."
+    language: "TypeScript"
+    topics:
+      - "agentic-ai"
+      - "agents"
+      - "android"
+      - "llm"
+      - "skill"
+    stars_fact: 24
+    first_seen: null
+    last_push: "2026-10-06"
+  - name: "herdr-pilot"
+    title: "herdr-pilot"
+    description: "Native GPUI chord palette, skill picker, cross-harness session search and Plannotator launcher for Herdr App"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "herdr-chats"
+    title: "herdr-chats"
+    description: "Agent-to-agent message threads and transparent hc PATH shim for Herdr App"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-07"
 ---
 
 # iurysza

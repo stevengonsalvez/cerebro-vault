@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [0, 3, 1, 9, 0, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 3, 2, 8, 0, 2, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -96,9 +96,9 @@ repos:
       - "worldbuilding"
       - "writing-app"
       - "writing-tool"
-    stars_fact: 84
+    stars_fact: 88
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-08"
   - name: "persimmon-reader"
     title: "persimmon-reader"
     description: "Official website for the Persimmon EPUB reader"

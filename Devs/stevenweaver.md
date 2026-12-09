@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -82,6 +82,14 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "bircon"
+    title: "bircon"
+    description: "Read-level primer soft-masking, codon/MNM calling, mixture-aware consensus, cis/trans phasing, and Beta-Binomial MDL lineage deconvolution"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-07"
   - name: "hyphy-wasm-benchmark"
     title: "hyphy-wasm-benchmark"
     description: "HyPhy WASM benchmark suite with Snakemake and SLURM support"
@@ -115,7 +123,7 @@ repos:
       - "subsampling"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-19"
+    last_push: "2026-12-04"
   - name: "hyphy-scope"
     title: "hyphy-scope"
     description: "Visualizations for HyPhy methods and related selection analysis tools"
@@ -132,14 +140,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-07-03"
-  - name: "LabSite"
-    title: "LabSite"
-    description: "ACME Lab — multi-era web interface for computational molecular evolution"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-05-13"
 ---
 
 # stevenweaver

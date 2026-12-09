@@ -19,16 +19,18 @@ provenance_repos:
   - "simonw/llm-openrouter"
   - "simonw/python-lib-template-repository"
   - "simonw/research"
+  - "simonw/shot-scraper"
   - "simonw/sqlite-utils"
   - "simonw/tools"
   - "simonw/ttok"
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "0726bc457d4dcf89"
   - "0eec722f11509f67"
+  - "183f4b4e43113c1d"
   - "1be978947e68d1f2"
   - "3eacb4655aba2497"
   - "481b19745d66d642"
@@ -50,7 +52,7 @@ provenance:
   - "e9879ff70aa53e1e"
   - "f37003b32e1952f4"
   - "f5034dade94eb802"
-pushes_per_week: [7, 7, 3, 4, 12, 4, 1, 0, 0, 0, 6, 0, 0]
+pushes_per_week: [9, 5, 3, 4, 13, 3, 1, 0, 0, 0, 6, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -111,21 +113,29 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
-  - "provenance: 23 vault signal(s) — pass"
+  - "provenance: 24 vault signal(s) — pass"
   - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "llm"
-    title: "llm"
-    description: "Access large language models from the command-line"
+  - name: "cohere-transcribe-ui"
+    title: "cohere-transcribe-ui"
+    description: "A web UI for running the Cohere Transcribe 2 models on a Mac"
+    language: "HTML"
+    topics: []
+    stars_fact: 47
+    first_seen: null
+    last_push: "2026-12-07"
+  - name: "datasette-lite"
+    title: "datasette-lite"
+    description: "Datasette running in your browser using WebAssembly and Pyodide"
     language: "Python"
     topics:
-      - "ai"
-      - "llms"
-      - "openai"
-    stars_fact: 12880
-    first_seen: "2026-07-31T06:00:06.780986+00:00"
-    last_push: "2026-11-25"
+      - "datasette"
+      - "pyodide"
+      - "webassembly"
+    stars_fact: 423
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "datasette"
     title: "datasette"
     description: "An open source multi-tool for exploring and publishing data"
@@ -142,44 +152,46 @@ repos:
       - "python"
       - "sql"
       - "sqlite"
-    stars_fact: 11724
+    stars_fact: 11872
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "rodney"
-    title: "rodney"
-    description: "CLI tool for interacting with the web"
-    language: "Go"
-    topics: []
-    stars_fact: 770
-    first_seen: null
-    last_push: "2026-03-12"
-  - name: "python-lib"
-    title: "python-lib"
-    description: "Opinionated cookiecutter template for creating a new Python library"
+    last_push: "2026-12-09"
+  - name: "datasette-graphql"
+    title: "datasette-graphql"
+    description: "Datasette plugin providing an automatic GraphQL API for your SQLite databases"
     language: "Python"
     topics:
-      - "cookiecutter-template"
-      - "pypi"
-    stars_fact: 233
+      - "datasette"
+      - "datasette-io"
+      - "datasette-plugin"
+      - "graphql"
+      - "sqlite"
+    stars_fact: 113
     first_seen: null
-    last_push: "2026-10-23"
-  - name: "tools"
-    title: "tools"
-    description: "Assorted useful tools, almost entirely generated using LLMs"
-    language: "HTML"
-    topics: []
-    stars_fact: 1945
-    first_seen: "2026-11-14T07:00:49.186545+00:00"
-    last_push: "2026-11-30"
-  - name: "scrape-hacker-news-by-domain"
-    title: "scrape-hacker-news-by-domain"
-    description: "Scrape HN to track links from specific domains"
+    last_push: "2026-12-03"
+  - name: "shot-scraper"
+    title: "shot-scraper"
+    description: "A CLI utility for taking screenshots of websites, recording video demos and scraping sites using JavaScript"
     language: "Python"
     topics:
-      - "git-scraping"
-    stars_fact: 90
+      - "playwright"
+      - "playwright-python"
+      - "scraping"
+      - "screenshot-utility"
+      - "screenshots"
+    stars_fact: 2620
+    first_seen: "2026-12-09T07:03:19.716531+00:00"
+    last_push: "2026-12-07"
+  - name: "simonwillisonblog"
+    title: "simonwillisonblog"
+    description: "The source code behind my blog"
+    language: "Python"
+    topics:
+      - "blogging"
+      - "django"
+      - "python"
+    stars_fact: 435
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-01"
 ---
 
 # simonw

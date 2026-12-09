@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "9612918e3494c974"
-pushes_per_week: [0, 1, 4, 5, 5, 0, 1, 0, 1, 0, 0, 0, 1]
+pushes_per_week: [0, 1, 6, 3, 5, 1, 0, 0, 1, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 1
@@ -77,6 +77,30 @@ reasons:
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "gnucash-jammy"
+    title: "gnucash-jammy"
+    description: "GnuCash 5.16 built from the upstream release for Ubuntu 22.04 (amd64)"
+    language: "Dockerfile"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-07"
+  - name: "jumpy.nvim"
+    title: "jumpy.nvim"
+    description: "Min-maxing AI assisted programming."
+    language: "Lua"
+    topics: []
+    stars_fact: 27
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "payme"
+    title: "payme"
+    description: "Personal finance tracking application."
+    language: "Rust"
+    topics: []
+    stars_fact: 389
+    first_seen: null
+    last_push: "2026-12-09"
   - name: "rustup-update-cleanup-race"
     title: "rustup-update-cleanup-race"
     description: "Reproduction: rustup update wipes downloads/ and tmp/ under other rustup processes"
@@ -93,22 +117,6 @@ repos:
     stars_fact: 14
     first_seen: null
     last_push: "2026-08-12"
-  - name: "relay"
-    title: "relay"
-    description: "Job scheduler for volunteer compute pools built from consumer hardware."
-    language: "Go"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-12-01"
-  - name: "payme"
-    title: "payme"
-    description: "Personal finance tracking application."
-    language: "Rust"
-    topics: []
-    stars_fact: 388
-    first_seen: null
-    last_push: "2026-11-26"
   - name: "dotfiles"
     title: "dotfiles"
     description: null
@@ -117,14 +125,6 @@ repos:
     stars_fact: 4
     first_seen: null
     last_push: "2026-11-29"
-  - name: "wallpapers"
-    title: "wallpapers"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-13"
 ---
 
 # cachebag

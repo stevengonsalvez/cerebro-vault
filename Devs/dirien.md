@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
 pushes_per_week: [3, 2, 0, 0, 4, 0, 2, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "rex-sandbox-kit"
+    title: "rex-sandbox-kit"
+    description: null
+    language: "Shell"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-07"
   - name: "herdr-sbx-plugin"
     title: "herdr-sbx-plugin"
     description: "Herdr plugin that runs coding agents inside Docker Sandboxes (sbx), one microVM per agent"
@@ -86,7 +94,7 @@ repos:
       - "docker-sandboxes"
       - "herdr"
       - "herdr-plugin"
-    stars_fact: 21
+    stars_fact: 22
     first_seen: null
     last_push: "2026-09-13"
   - name: "acme-commerce"
@@ -96,7 +104,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-05"
   - name: "jev-router"
     title: "jev-router"
     description: "Pass-through model router for Claude Code and Codex CLI that picks a model tier per human turn with Jev, TypeSafe AI's decision model"
@@ -119,7 +127,7 @@ repos:
     topics: []
     stars_fact: 9
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
   - name: "stop-wasting-gpus-how-we-built-a-golden-path-for-gpu-sharing-on-kubernetes"
     title: "stop-wasting-gpus-how-we-built-a-golden-path-for-gpu-sharing-on-kubernetes"
     description: null
@@ -128,31 +136,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-11-10"
-  - name: "minectl"
-    title: "minectl"
-    description: "minectl 🗺 is a cli for creating Minecraft server on different cloud provider."
-    language: "Go"
-    topics:
-      - "azure"
-      - "civo"
-      - "digitalocean"
-      - "equinix"
-      - "fabricmc"
-      - "gce"
-      - "golang"
-      - "hacktoberfest"
-      - "hetzner"
-      - "hetzner-cloud"
-      - "minecraft"
-      - "oracle-cloud-infrastructure"
-      - "ovh"
-      - "ovhcloud"
-      - "scaleway"
-      - "spigotmc"
-      - "vultr"
-    stars_fact: 179
-    first_seen: null
-    last_push: "2026-11-28"
 ---
 
 # dirien

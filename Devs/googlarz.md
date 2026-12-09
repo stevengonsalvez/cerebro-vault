@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [0, 4, 6, 12, 7, 2, 2, 1, 0, 0, 1, 0, 1]
+pushes_per_week: [0, 5, 7, 10, 8, 3, 0, 1, 0, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 1
@@ -77,24 +77,20 @@ reasons:
   - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "finance-assistant"
-    title: "finance-assistant"
-    description: "Personal finance copilot — real math, not AI guesses. 6 locales · 36 bank formats · Monte Carlo FIRE. claude.ai · Claude Code · Cowork. Open source, free."
-    language: "Python"
+  - name: "fashion-skill"
+    title: "fashion-skill"
+    description: "Personal AI stylist skill for Claude Code and Claude Cowork — wardrobe inventory, outfit recommendations, pre-purchase checks, in-store mode, and more."
+    language: null
     topics:
       - "anthropic"
-      - "budgeting"
       - "claude-code"
-      - "claude-cowork"
-      - "claude-skill"
-      - "mcp"
-      - "personal-finance"
-      - "productivity"
-      - "skill"
-      - "tax"
-    stars_fact: 56
+      - "claude-code-skill"
+      - "fashion"
+      - "style"
+      - "wardrobe"
+    stars_fact: 26
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-05-18"
   - name: "proton-mail-bridge-client"
     title: "proton-mail-bridge-client"
     description: "Local-first Proton Mail MCP server and CLI via Proton Bridge. Search, draft, send and organize mail from Claude Desktop, Claude Code or any MCP client. Over 100 tools, read-only and drafts modes, audit log, undo for bulk actions."
@@ -120,9 +116,9 @@ repos:
       - "smtp"
       - "sqlite"
       - "typescript"
-    stars_fact: 102
+    stars_fact: 103
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
   - name: "signal-mcp"
     title: "signal-mcp"
     description: "Signal for AI assistants: an MCP server + CLI with searchable local message history, groups, polls, @mentions and 80+ tools on top of signal-cli. 100% local, read-only mode available."
@@ -145,23 +141,9 @@ repos:
       - "signal-cli"
       - "signal-messenger"
       - "sqlite"
-    stars_fact: 19
+    stars_fact: 22
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "fashion-skill"
-    title: "fashion-skill"
-    description: "Personal AI stylist skill for Claude Code and Claude Cowork — wardrobe inventory, outfit recommendations, pre-purchase checks, in-store mode, and more."
-    language: null
-    topics:
-      - "anthropic"
-      - "claude-code"
-      - "claude-code-skill"
-      - "fashion"
-      - "style"
-      - "wardrobe"
-    stars_fact: 26
-    first_seen: null
-    last_push: "2026-05-18"
+    last_push: "2026-12-03"
   - name: "vinted-mcp-cli"
     title: "vinted-mcp-cli"
     description: "Browse, search, and manage Vinted listings from Claude or the terminal — buy, sell, track items, and automate your secondhand workflow"
@@ -175,7 +157,7 @@ repos:
       - "model-context-protocol"
       - "secondhand"
       - "vinted"
-    stars_fact: 23
+    stars_fact: 24
     first_seen: null
     last_push: "2026-11-09"
   - name: "suunto-mcp"
@@ -191,9 +173,35 @@ repos:
       - "running"
       - "sleep-tracking"
       - "suunto"
-    stars_fact: 42
+    stars_fact: 43
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-03"
+  - name: "LLMessenger"
+    title: "LLMessenger"
+    description: "Mac menu-bar app that turns iMessage, WhatsApp, Signal, Telegram and Slack into one AI digest and a short reply queue. On-device AI, optional MCP server, no telemetry. Open source."
+    language: "Swift"
+    topics:
+      - "ai"
+      - "apple-intelligence"
+      - "imessage"
+      - "llm"
+      - "local-first"
+      - "macos"
+      - "mcp"
+      - "menubar-app"
+      - "notifications"
+      - "ollama"
+      - "privacy"
+      - "productivity"
+      - "signal"
+      - "slack"
+      - "swift"
+      - "swiftui"
+      - "telegram"
+      - "whatsapp"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-02"
 ---
 
 # googlarz

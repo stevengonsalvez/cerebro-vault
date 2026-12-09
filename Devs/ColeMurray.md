@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "8311cfc3055f8fea"
-pushes_per_week: [8, 23, 20, 19, 2, 6, 9, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [9, 24, 19, 18, 8, 4, 5, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "claude-code-otel"
+    title: "claude-code-otel"
+    description: "A comprehensive observability solution for monitoring Claude Code usage, performance, and costs."
+    language: "Makefile"
+    topics: []
+    stars_fact: 528
+    first_seen: null
+    last_push: "2025-06-17"
   - name: "aws-rag-application"
     title: "aws-rag-application"
     description: "An example AWS RAG application using Bedrock embeddings and LLMs"
@@ -85,14 +93,6 @@ repos:
     stars_fact: 44
     first_seen: null
     last_push: "2026-01-16"
-  - name: "claude-code-otel"
-    title: "claude-code-otel"
-    description: "A comprehensive observability solution for monitoring Claude Code usage, performance, and costs."
-    language: "Makefile"
-    topics: []
-    stars_fact: 526
-    first_seen: null
-    last_push: "2025-06-17"
   - name: "medium-facenet-tutorial"
     title: "medium-facenet-tutorial"
     description: "Facial Recognition Pipeline using Dlib and Tensorflow"

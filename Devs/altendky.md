@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [2, 9, 7, 3, 18, 6, 2, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [4, 10, 4, 3, 20, 5, 1, 0, 0, 0, 1, 0, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
     pushes: 1
     distinct_repos: 1
     active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
+  "30d":
+    pushes: 2
+    distinct_repos: 2
+    active_days: 2
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 48
+    pushes: 49
     distinct_repos: 9
-    active_days: 22
+    active_days: 23
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.1818
-  repo_per_active_day: 0.4091
+  push_per_day: 2.1304
+  repo_per_active_day: 0.3913
   not_owned_ratio: 0.1111
   basename_concentration: 0.1111
   shapes: []
@@ -49,14 +49,6 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
     pushes: 1
     distinct_repos: 1
     pushes_per_repo: 1.0000
@@ -64,19 +56,39 @@ facets:
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
+  "30d":
+    pushes: 2
+    distinct_repos: 2
+    pushes_per_repo: 1.0000
+    active_days: 2
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 48
+    pushes: 49
     distinct_repos: 9
-    pushes_per_repo: 5.3333
-    active_days: 22
+    pushes_per_repo: 5.4444
+    active_days: 23
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "onshape-mcp"
+    title: "onshape-mcp"
+    description: "AI-assisted access to your Onshape CAD documents"
+    language: "Rust"
+    topics:
+      - "cad"
+      - "mcp"
+      - "onshape"
+      - "rust"
+    stars_fact: 24
+    first_seen: null
+    last_push: "2026-12-09"
   - name: "scansor"
     title: "scansor"
     description: "Research toward constrained parametric geometric model fitting with explicit topology and correspondence"
@@ -90,19 +102,7 @@ repos:
       - "python"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "onshape-mcp"
-    title: "onshape-mcp"
-    description: "AI-assisted access to your Onshape CAD documents"
-    language: "Rust"
-    topics:
-      - "cad"
-      - "mcp"
-      - "onshape"
-      - "rust"
-    stars_fact: 21
-    first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-08"
   - name: "motley"
     title: "motley"
     description: "Configurable ESP32-C6 Matter-over-Thread firmware and hardware"
@@ -110,7 +110,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-08"
   - name: "openapi-mcp"
     title: "openapi-mcp"
     description: "Reusable Rust libraries and a standalone MCP server for OpenAPI specifications"
@@ -121,7 +121,7 @@ repos:
       - "rust"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-09"
   - name: "stoat"
     title: "stoat"
     description: "Streaming OAuth Transformer — a config-driven local reverse proxy for OAuth token lifecycle management"
@@ -133,7 +133,7 @@ repos:
       - "rust"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-09"
   - name: "mujou"
     title: "mujou"
     description: "Convert raster images to vector paths for sand tables, pen plotters, and CNC devices"
@@ -148,11 +148,11 @@ repos:
       - "wasm"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-08"
 ---
 
 # altendky
 
-48 pushes across 9 repositories on 22 active days in the last 90 days of public GitHub push activity.
+49 pushes across 9 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/altendky

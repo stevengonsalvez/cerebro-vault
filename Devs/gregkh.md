@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [1, 2, 0, 1, 3, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 2, 0, 1, 5, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "kernel-tutorial"
+    title: "kernel-tutorial"
+    description: "Basic \"How to write a Linux kernel patch and submit it\" tutorial"
+    language: null
+    topics: []
+    stars_fact: 1266
+    first_seen: null
+    last_push: "2021-03-26"
   - name: "linux"
     title: "linux"
     description: "Linux kernel stable tree mirror"
@@ -84,7 +92,23 @@ repos:
     topics:
       - "kernel"
       - "linux"
-    stars_fact: 757
+    stars_fact: 761
+    first_seen: null
+    last_push: "2026-12-07"
+  - name: "kernel-development"
+    title: "kernel-development"
+    description: "Presentation on how the Linux kernel is developed"
+    language: "TeX"
+    topics: []
+    stars_fact: 694
+    first_seen: null
+    last_push: "2026-11-03"
+  - name: "usbutils"
+    title: "usbutils"
+    description: "USB utilities for Linux, including lsusb"
+    language: "C"
+    topics: []
+    stars_fact: 468
     first_seen: null
     last_push: "2026-12-01"
   - name: "usbview"
@@ -103,30 +127,6 @@ repos:
     stars_fact: 260
     first_seen: null
     last_push: "2017-01-19"
-  - name: "kernel-tutorial"
-    title: "kernel-tutorial"
-    description: "Basic \"How to write a Linux kernel patch and submit it\" tutorial"
-    language: null
-    topics: []
-    stars_fact: 1264
-    first_seen: null
-    last_push: "2021-03-26"
-  - name: "usbutils"
-    title: "usbutils"
-    description: "USB utilities for Linux, including lsusb"
-    language: "C"
-    topics: []
-    stars_fact: 467
-    first_seen: null
-    last_push: "2026-12-01"
-  - name: "usb_tutorial"
-    title: "usb_tutorial"
-    description: "My \"Write a Real, Working, Linux Driver\" talk and source code"
-    language: "C"
-    topics: []
-    stars_fact: 170
-    first_seen: null
-    last_push: "2015-02-26"
 ---
 
 # gregkh

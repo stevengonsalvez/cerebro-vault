@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [3, 4, 12, 3, 3, 0, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [3, 6, 11, 2, 3, 0, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -90,9 +90,33 @@ repos:
       - "dsh-plugin"
       - "plugin"
       - "web-ui"
-    stars_fact: 215
+    stars_fact: 216
     first_seen: null
     last_push: "2026-12-01"
+  - name: "GlyphWeave"
+    title: "GlyphWeave"
+    description: "Infinite-canvas ASCII roguelike tilemap editor. Paint dungeons, weave glyphs. Multi-layer editing, preset rooms, dual themes, minimap, render API, support jev/deepseek generate map realtime."
+    language: "Rust"
+    topics:
+      - "ascii-art"
+      - "canvas"
+      - "dungeon-editor"
+      - "gen-ui"
+      - "glyphweave"
+      - "jev"
+      - "jev-ai"
+      - "konva"
+      - "react"
+      - "roguelike"
+      - "shadcn-ui"
+      - "tailwindcss"
+      - "tilemap-editor"
+      - "typescript"
+      - "vite"
+      - "zustand"
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-09-20"
   - name: "Yapshire"
     title: "Yapshire"
     description: "Yapshire — a cozy pixel town to walk, jump, and chat together. Rust + Bevy, LAN and online multiplayer."
@@ -131,15 +155,7 @@ repos:
     topics: []
     stars_fact: 7
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "HsiangNianian"
-    title: "HsiangNianian"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-05"
 ---
 
 # HsiangNianian

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [0, 0, 1, 2, 20, 13, 13, 0, 1, 2, 2, 0, 3]
+pushes_per_week: [0, 1, 0, 2, 28, 5, 13, 0, 1, 2, 2, 0, 3]
 windows:
   "7d":
     pushes: 3
@@ -77,6 +77,22 @@ reasons:
   - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "eramesh-releases"
+    title: "eramesh-releases"
+    description: "Signed public releases and auto-update feed for EraMesh"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "wechat-local"
+    title: "wechat-local"
+    description: "Read-only macOS local WeChat 4.x CLI with cursor-based real-time watch"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
   - name: "agent-screen"
     title: "agent-screen"
     description: "Give each AI agent its own Mac screen: Claude Code and Codex work on virtual displays while your mouse and keyboard stay yours."
@@ -92,7 +108,7 @@ repos:
       - "virtual-display"
     stars_fact: 7
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-09"
   - name: "convex-localfirst"
     title: "convex-localfirst"
     description: "DX-first local-first framework for Convex — optimistic, offline-capable React hooks with Convex as the source of truth."
@@ -117,33 +133,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-20"
-  - name: "erainfra"
-    title: "erainfra"
-    description: "EraInfra: a self-hosted CI fleet for GitHub Actions"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-30"
-  - name: "openmail"
-    title: "openmail"
-    description: "Keyboard-first macOS mail client that keeps your mail in a local SQLite database. AI agents read it over MCP and change it only with your approval."
-    language: "TypeScript"
-    topics:
-      - "effect-ts"
-      - "electron"
-      - "email"
-      - "gmail"
-      - "imap"
-      - "local-first"
-      - "macos"
-      - "mail-client"
-      - "mcp"
-      - "outlook"
-      - "sqlite"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-01"
 ---
 
 # Fanzzzd

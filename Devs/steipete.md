@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "0b5c4741d1c147be"
-pushes_per_week: [475, 1096, 1204, 917, 1018, 462, 655, 1, 9, 10, 10, 2, 2]
+pushes_per_week: [552, 1144, 1166, 825, 1210, 455, 470, 1, 9, 10, 10, 2, 2]
 windows:
   "7d":
     pushes: 2
@@ -29,22 +29,22 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 3
   "90d":
-    pushes: 5861
+    pushes: 5856
     distinct_repos: 220
-    active_days: 58
+    active_days: 57
     repos_not_owned: 186
     not_owned_basenames: 72
     not_owned_owners: 113
 automation:
   state: "clear"
-  push_per_day: 101.0517
-  repo_per_active_day: 3.7931
+  push_per_day: 102.7368
+  repo_per_active_day: 3.8596
   not_owned_ratio: 0.8455
   basename_concentration: 0.2545
   shapes:
     - "high_push_rate"
   shape_evidence:
-    - "101.05 pushes per active day over 90d (5861 pushes / 58 active days), above the 15 review line"
+    - "102.74 pushes per active day over 90d (5856 pushes / 57 active days), above the 15 review line"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance: null
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 3
   "90d":
-    pushes: 5861
+    pushes: 5856
     distinct_repos: 220
-    pushes_per_repo: 26.6409
-    active_days: 58
+    pushes_per_repo: 26.6182
+    active_days: 57
     repos_not_owned: 186
     not_owned_basenames: 72
     not_owned_owners: 113
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 58 active days in 90d — pass"
+  - "activity: 57 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "CodexBar"
@@ -150,6 +150,6 @@ repos:
 
 # steipete
 
-5861 pushes across 220 repositories on 58 active days in the last 90 days of public GitHub push activity.
+5856 pushes across 220 repositories on 57 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/steipete

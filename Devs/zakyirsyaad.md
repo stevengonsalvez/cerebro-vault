@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [0, 0, 3, 7, 1, 5, 4, 0, 1, 0, 2, 0, 0]
+pushes_per_week: [0, 0, 3, 7, 1, 6, 3, 0, 1, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -93,7 +93,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-02"
   - name: "sealflare"
     title: "sealflare"
     description: null
@@ -101,7 +101,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
   - name: "zorvo"
     title: "zorvo"
     description: "A free, open-source Mac app for Claude Code, Codex, Qwen Code and every ACP agent. Compare agents on one prompt and review their diffs."
@@ -119,7 +119,7 @@ repos:
       - "tauri"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-06"
   - name: "homebrew-tap"
     title: "homebrew-tap"
     description: "Homebrew tap for Zorvo, a Mac app for Claude Code, Codex, Qwen Code and other ACP agents"
@@ -147,7 +147,7 @@ repos:
       - "unichain"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
 ---
 
 # zakyirsyaad

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [1, 7, 3, 2, 3, 3, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 7, 3, 2, 4, 2, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,24 +77,6 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "hyperpwn"
-    title: "hyperpwn"
-    description: "A hyper plugin to provide a flexible GDB GUI frontend with the help of GEF, pwndbg or peda"
-    language: "JavaScript"
-    topics:
-      - "ctf"
-      - "debugging"
-      - "exploit"
-      - "gdb"
-      - "gef"
-      - "hyper"
-      - "peda"
-      - "pwn"
-      - "pwndbg"
-      - "reverse-engineering"
-    stars_fact: 642
-    first_seen: null
-    last_push: "2025-04-28"
   - name: "udbserver"
     title: "udbserver"
     description: "Unicorn Emulator Debug Server - Written in Rust, with bindings for C, Go, Java and Python"
@@ -114,20 +96,9 @@ repos:
       - "riscv"
       - "rust-ffi"
       - "x86"
-    stars_fact: 436
+    stars_fact: 437
     first_seen: null
     last_push: "2026-07-27"
-  - name: "hyperinator"
-    title: "hyperinator"
-    description: "Layout automation plugin for Hyper. Inspired by tmuxinator"
-    language: "JavaScript"
-    topics:
-      - "hyper"
-      - "layout"
-      - "terminal"
-    stars_fact: 25
-    first_seen: null
-    last_push: "2025-04-27"
   - name: "gdbserver"
     title: "gdbserver"
     description: "A tiny debugger implement the GDB Remote Serial Protocol. Can work on i386, x86_64, ARM and PowerPC."
@@ -139,9 +110,38 @@ repos:
       - "gdbserver"
       - "powerpc"
       - "x86"
-    stars_fact: 185
+    stars_fact: 184
     first_seen: null
     last_push: "2026-02-23"
+  - name: "hyperpwn"
+    title: "hyperpwn"
+    description: "A hyper plugin to provide a flexible GDB GUI frontend with the help of GEF, pwndbg or peda"
+    language: "JavaScript"
+    topics:
+      - "ctf"
+      - "debugging"
+      - "exploit"
+      - "gdb"
+      - "gef"
+      - "hyper"
+      - "peda"
+      - "pwn"
+      - "pwndbg"
+      - "reverse-engineering"
+    stars_fact: 642
+    first_seen: null
+    last_push: "2025-04-28"
+  - name: "hyperinator"
+    title: "hyperinator"
+    description: "Layout automation plugin for Hyper. Inspired by tmuxinator"
+    language: "JavaScript"
+    topics:
+      - "hyper"
+      - "layout"
+      - "terminal"
+    stars_fact: 25
+    first_seen: null
+    last_push: "2025-04-27"
   - name: "build-an-efficient-pwn-environment"
     title: "build-an-efficient-pwn-environment"
     description: "How to build an efficient pwn development environment in 2020"
@@ -161,7 +161,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-09"
 ---
 
 # bet4it

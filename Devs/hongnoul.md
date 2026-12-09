@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [0, 5, 16, 3, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [0, 21, 0, 3, 0, 0, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,29 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "gwae"
+    title: "gwae"
+    description: "Infinite scroll terminal multiplexer and agent orchestrator for macOS"
+    language: "Rust"
+    topics:
+      - "ai-agents"
+      - "claude-code"
+      - "cli-agents"
+      - "conpty"
+      - "developer-tools"
+      - "gwae"
+      - "macos"
+      - "multiplexer"
+      - "niri"
+      - "rust"
+      - "terminal"
+      - "terminal-multiplexer"
+      - "tiling-window-manager"
+      - "tui"
+      - "windows"
+    stars_fact: 18
+    first_seen: null
+    last_push: "2026-12-03"
   - name: "mangap"
     title: "mangap"
     description: "Read manga in your terminal. Real images via kitty graphics, live search, Anilist sync. Maintained fork of mangal."
@@ -137,29 +160,6 @@ repos:
     stars_fact: 3
     first_seen: null
     last_push: "2026-09-22"
-  - name: "gwae"
-    title: "gwae"
-    description: "Infinite scroll terminal multiplexer and agent orchestrator for macOS"
-    language: "Rust"
-    topics:
-      - "ai-agents"
-      - "claude-code"
-      - "cli-agents"
-      - "conpty"
-      - "developer-tools"
-      - "gwae"
-      - "macos"
-      - "multiplexer"
-      - "niri"
-      - "rust"
-      - "terminal"
-      - "terminal-multiplexer"
-      - "tiling-window-manager"
-      - "tui"
-      - "windows"
-    stars_fact: 17
-    first_seen: null
-    last_push: "2026-11-29"
   - name: "hongnoul.github.io"
     title: "hongnoul.github.io"
     description: null

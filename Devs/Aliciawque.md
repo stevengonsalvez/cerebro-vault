@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1a4e40e8e8763b4b"
   - "dae9f02535f7c22f"
-pushes_per_week: [0, 0, 2, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 2, 0, 1, 2, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,6 +79,38 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "udim-delivery-check"
+    title: "udim-delivery-check"
+    description: "Verify every required UDIM texture file before handing off an asset."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "obj-udim-set-check"
+    title: "obj-udim-set-check"
+    description: "Check that a triangulated OBJ assigns the approved UDIM tiles to each material."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "glb-meshopt-footprint"
+    title: "glb-meshopt-footprint"
+    description: "Offline GLB audit for embedded Meshopt data, stored fallback bytes, and logical fallback placeholders."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "terrain-seam-audit"
+    title: "terrain-seam-audit"
+    description: "Check paired terrain tile seams for position gaps and normal jumps."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-05"
   - name: "gltf-anchor-contract"
     title: "gltf-anchor-contract"
     description: "Check named glTF scene anchors for world-space position drift."
@@ -95,53 +127,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-29"
-  - name: "paired-benchmark-gate"
-    title: "paired-benchmark-gate"
-    description: "An offline Python CLI for evaluating paired benchmark results."
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-29"
-  - name: "svg-bar-audit"
-    title: "svg-bar-audit"
-    description: "A dependency-free Python CLI that checks SVG bar-chart geometry against source data."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-29"
-  - name: "digital-garden-showcase"
-    title: "digital-garden-showcase"
-    description: "Digital Garden by Alicia: a free interactive 3D flower garden with four seasons, nature sounds and flower photography. Made with Houdini and Three.js."
-    language: null
-    topics:
-      - "digital-art"
-      - "flower-photography"
-      - "houdini"
-      - "interactive-art"
-      - "threejs"
-      - "virtual-garden"
-      - "webgpu"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-29"
-  - name: "dsh-big-whale"
-    title: "dsh-big-whale"
-    description: "大鲸鱼 / Big Whale / 大クジラ — a trilingual DSH desktop companion with lip sync, expressions, idle motions and context-compaction rice."
-    language: "JavaScript"
-    topics:
-      - "2d-avatar"
-      - "deepseek-harness"
-      - "desktop-pet"
-      - "dsh-plugin"
-      - "lip-sync"
-      - "mesh-avatar"
-      - "trilingual"
-      - "windows"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-08"
 ---
 
 # Aliciawque

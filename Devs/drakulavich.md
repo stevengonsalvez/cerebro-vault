@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [15, 18, 72, 24, 2, 7, 9, 0, 0, 0, 4, 0, 0]
+pushes_per_week: [14, 18, 73, 23, 7, 3, 8, 0, 0, 0, 4, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 151
+    pushes: 150
     distinct_repos: 7
-    active_days: 28
+    active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 5.3929
-  repo_per_active_day: 0.2500
+  push_per_day: 5.5556
+  repo_per_active_day: 0.2593
   not_owned_ratio: 0.0000
   basename_concentration: 0.1429
   shapes: []
@@ -65,37 +65,42 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 151
+    pushes: 150
     distinct_repos: 7
-    pushes_per_repo: 21.5714
-    active_days: 28
+    pushes_per_repo: 21.4286
+    active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 28 active days in 90d — pass"
+  - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "oura-cli"
-    title: "oura-cli"
-    description: "Own your Oura Ring data — local CLI with TTY-aware output and JSON manifest, built for humans and AI agents"
+  - name: "cogload"
+    title: "cogload"
+    description: "Wellbeing for Claude Code. The Claude apps have break reminders, quiet hours and a monthly recap; cogload brings them to Claude Code: a ten-minute rest that holds your prompts, active hours, a two-week card, and every hour scored 0 to 100 from the transcripts on your disk. Nothing leaves your machine."
     language: "TypeScript"
     topics:
-      - "ai-agent"
+      - "agentic-coding"
+      - "ai-agents"
+      - "break-reminder"
       - "bun"
+      - "burnout"
+      - "claude"
+      - "claude-code"
+      - "claude-code-plugin"
+      - "claude-mod"
       - "cli"
-      - "health"
-      - "mcp"
-      - "openclaw"
-      - "oura"
-      - "oura-ring"
-      - "quantified-self"
-      - "sleep"
-      - "typescript"
-    stars_fact: 8
+      - "cognitive-load"
+      - "decision-fatigue"
+      - "developer-experience"
+      - "developer-productivity"
+      - "developer-wellbeing"
+      - "statusline"
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-09"
   - name: "kesha-voice-kit"
     title: "kesha-voice-kit"
     description: "Kesha listens and talks back: local speech to text and text to speech for agents and scripts, fastest on Apple Silicon."
@@ -121,9 +126,28 @@ repos:
       - "transcription"
       - "tts"
       - "voice"
-    stars_fact: 82
+    stars_fact: 83
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-09"
+  - name: "oura-cli"
+    title: "oura-cli"
+    description: "Own your Oura Ring data — local CLI with TTY-aware output and JSON manifest, built for humans and AI agents"
+    language: "TypeScript"
+    topics:
+      - "ai-agent"
+      - "bun"
+      - "cli"
+      - "health"
+      - "mcp"
+      - "openclaw"
+      - "oura"
+      - "oura-ring"
+      - "quantified-self"
+      - "sleep"
+      - "typescript"
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-12-07"
   - name: "bite-the-diff"
     title: "bite-the-diff"
     description: "🐘 bite-the-diff flags a PR that is too big to review and says how to cut it into bites: one comment, a soft status, a red check at the top."
@@ -141,7 +165,7 @@ repos:
       - "typescript"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-04"
   - name: "uae-news-digest"
     title: "uae-news-digest"
     description: "Ranked UAE news briefings for terminals, scripts, and agents. Google News RSS in, deduped digest or JSON out."
@@ -156,26 +180,7 @@ repos:
       - "uae"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-23"
-  - name: "cogload"
-    title: "cogload"
-    description: "Keep your head cold. A thermometer for your Claude Code days: every hour scored 0 to 100 from the transcripts already on your disk, and a plugin that trips a ten-minute break before you burn out. Nothing leaves your machine."
-    language: "TypeScript"
-    topics:
-      - "agentic-coding"
-      - "ai-agents"
-      - "burnout"
-      - "claude"
-      - "claude-code"
-      - "claude-mod"
-      - "cognitive-load"
-      - "decision-fatigue"
-      - "developer-experience"
-      - "developer-productivity"
-      - "statusline"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-07"
   - name: "bowser"
     title: "bowser"
     description: "bowser gives your AI agent a browser on your Mac: nothing to install beyond Bun, and snapshots never show a password's value."
@@ -183,11 +188,11 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-08"
 ---
 
 # drakulavich
 
-151 pushes across 7 repositories on 28 active days in the last 90 days of public GitHub push activity.
+150 pushes across 7 repositories on 27 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/drakulavich

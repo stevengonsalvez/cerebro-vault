@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [3, 15, 49, 32, 16, 8, 13, 0, 0, 6, 0, 0, 0]
+pushes_per_week: [3, 37, 33, 26, 21, 6, 10, 0, 0, 6, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,6 +82,30 @@ reasons:
   - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "lazycodecommit"
+    title: "lazycodecommit"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "wisp-and-lantern"
+    title: "wisp-and-lantern"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "chokkin"
+    title: "chokkin"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-04"
   - name: "cdk-likec4"
     title: "cdk-likec4"
     description: "Credential-free AWS CDK + LikeC4 TypeScript baseline with PBT, mutation testing and tla-ts formal checks"
@@ -89,7 +113,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-06"
   - name: "seminar-agentic-coding-handson-public"
     title: "seminar-agentic-coding-handson-public"
     description: "Agentic Coding講座（SBクリエイティブ）ハンズオン用リポジトリ"
@@ -106,30 +130,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-19"
-  - name: "lazycodecommit"
-    title: "lazycodecommit"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-29"
-  - name: "book-agentic-coding-examples"
-    title: "book-agentic-coding-examples"
-    description: "「Agentic Coding 生成AI時代のシステム開発入門」の読者向けリポジトリ"
-    language: "Shell"
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-04-30"
-  - name: "wisp-and-lantern"
-    title: "wisp-and-lantern"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-02"
 ---
 
 # watany-dev

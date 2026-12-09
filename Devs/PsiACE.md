@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [4, 5, 7, 21, 5, 5, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [3, 8, 6, 19, 5, 5, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 48
+    pushes: 47
     distinct_repos: 12
-    active_days: 21
+    active_days: 20
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.2857
-  repo_per_active_day: 0.5714
+  push_per_day: 2.3500
+  repo_per_active_day: 0.6000
   not_owned_ratio: 0.6667
   basename_concentration: 0.1667
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 48
+    pushes: 47
     distinct_repos: 12
-    pushes_per_repo: 4.0000
-    active_days: 21
+    pushes_per_repo: 3.9167
+    active_days: 20
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dohnuts"
@@ -156,6 +156,6 @@ repos:
 
 # PsiACE
 
-48 pushes across 12 repositories on 21 active days in the last 90 days of public GitHub push activity.
+47 pushes across 12 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/PsiACE

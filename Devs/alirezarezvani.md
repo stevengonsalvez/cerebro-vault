@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -103,9 +103,9 @@ repos:
       - "openclaw-plugins"
       - "openclaw-skills"
       - "prompt-engineering"
-    stars_fact: 30790
+    stars_fact: 31088
     first_seen: "2026-08-10T06:00:04.550142+00:00"
-    last_push: "2026-12-02"
+    last_push: "2026-12-05"
   - name: "ClaudeForge"
     title: "ClaudeForge"
     description: "A CLAUDE.md Generator and Maintenance tool for for Claude Code to create high-quality CLAUDE.md instruction files — aligned with Anthropic’s best practices for Claude Code."
@@ -116,9 +116,23 @@ repos:
       - "claude-code"
       - "claude-skill"
       - "claude-subagents"
-    stars_fact: 436
+    stars_fact: 437
     first_seen: null
     last_push: "2026-05-19"
+  - name: "claude-code-skill-factory"
+    title: "claude-code-skill-factory"
+    description: "Claude Code Skill Factory — A powerful open-source toolkit for building and deploying production-ready Claude Skills, Code Agents, custom Slash Commands, and LLM Prompts at scale. Easily generate structured skill templates, automate workflow integration, and accelerate AI agent development with a clean, developer-friendly setup."
+    language: "Python"
+    topics:
+      - "ai-agents"
+      - "ai-tools"
+      - "claude-ai"
+      - "claude-code"
+      - "claude-skills"
+      - "claude-skills-creator"
+    stars_fact: 922
+    first_seen: null
+    last_push: "2025-11-12"
   - name: "claude-code-aso-skill"
     title: "claude-code-aso-skill"
     description: "AEO Automation Framework for Claude Code One-click, beginner friendly automation for GitHub. Includes a dedicated fleet of AEO sub-agents handling planning, execution, reports, actionable items, and executive summaries. Trigger work instantly with AEO slash-commands. Fully integrated as a Claude Code Skill and usable across Claude AI App"
@@ -134,53 +148,52 @@ repos:
       - "claude-skill"
       - "ios"
       - "playstore"
-    stars_fact: 477
+    stars_fact: 478
     first_seen: null
     last_push: "2026-05-25"
-  - name: "alirezarezvani"
-    title: "alirezarezvani"
-    description: "Alireza Rezvani CTO and AI enthusiast - Addicted to Claude Code and Openclaw"
-    language: null
+  - name: "claude-code-tresor"
+    title: "claude-code-tresor"
+    description: "A world-class collection of Claude Code utilities: autonomous skills, expert agents, slash commands, and prompts that supercharge your development workflow"
+    language: "Shell"
     topics:
-      - "anthropic-skills"
-      - "claude-ai"
+      - "agent-development-kit"
+      - "agentic-ai"
+      - "agentic-coding"
+      - "agentic-workflow"
+      - "agents"
+      - "anthropic-claude"
       - "claude-code"
-      - "claude-code-plugin"
+    stars_fact: 791
+    first_seen: null
+    last_push: "2026-11-10"
+  - name: "gaios"
+    title: "gaios"
+    description: "Open-source AI Operating System (AIOS) blueprint for Claude Code & Codex — turn any agent into your personal second brain + Chief of Staff: skills, self-verifying workflows, a second-brain wiki, and deterministic tools. Fork it for any role or domain."
+    language: "Python"
+    topics:
+      - "agentic-workflows"
+      - "agents-md"
+      - "ai-agents"
+      - "ai-automation"
+      - "ai-chief-of-staff"
+      - "ai-operating-system"
+      - "aios"
+      - "anthropic"
+      - "blueprint"
+      - "claude-code"
       - "claude-skills"
       - "codex"
       - "codex-cli"
-      - "codex-skills"
-      - "gemini-cli"
-      - "gemini-pro"
-      - "medium-articles"
-      - "openclaw"
-      - "openclaw-security"
-      - "openclaw-skills"
-    stars_fact: 31
+      - "knowledge-management"
+      - "llm"
+      - "mcp"
+      - "openai"
+      - "personal-assistant"
+      - "productivity"
+      - "second-brain"
+    stars_fact: 52
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "claude-code-skill-factory"
-    title: "claude-code-skill-factory"
-    description: "Claude Code Skill Factory — A powerful open-source toolkit for building and deploying production-ready Claude Skills, Code Agents, custom Slash Commands, and LLM Prompts at scale. Easily generate structured skill templates, automate workflow integration, and accelerate AI agent development with a clean, developer-friendly setup."
-    language: "Python"
-    topics:
-      - "ai-agents"
-      - "ai-tools"
-      - "claude-ai"
-      - "claude-code"
-      - "claude-skills"
-      - "claude-skills-creator"
-    stars_fact: 918
-    first_seen: null
-    last_push: "2025-11-12"
-  - name: "icd-11-nextjs-nestjs-boilerplate"
-    title: "icd-11-nextjs-nestjs-boilerplate"
-    description: "ICD-11 NextJS NestJS Boilerplate project"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 9
-    first_seen: null
-    last_push: "2025-11-06"
+    last_push: "2026-11-10"
 ---
 
 # alirezarezvani

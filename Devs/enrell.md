@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [0, 4, 6, 7, 1, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 7, 4, 6, 1, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,20 +77,34 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "lain"
-    title: "lain"
-    description: "Self-hosted media server in Rust: films, shows, anime, comics and manga in one binary, with a web client and an Android app."
+  - name: "rustquty-coexist-test"
+    title: "rustquty-coexist-test"
+    description: null
     language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "rustquty-example"
+    title: "rustquty-example"
+    description: "Example repository demonstrating rustquty quality gates in CI"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "nebula"
+    title: "nebula"
+    description: "Native Qt Quick workspace for terminal AI agents (Claude Code, Codex, opencode...) with a built-in operator"
+    language: "C++"
     topics:
-      - "home-media"
-      - "local-first"
-      - "media-server"
-      - "plugin-architecture"
-      - "rust"
-      - "rust-lang"
-      - "self-hosted"
-      - "streaming"
-      - "svelte"
+      - "ai-agents"
+      - "claude-code"
+      - "codex"
+      - "omarchy"
+      - "qml"
+      - "qt6"
+      - "terminal"
     stars_fact: 2
     first_seen: null
     last_push: "2026-11-29"
@@ -120,7 +134,7 @@ repos:
       - "github-config"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-08"
+    last_push: "2026-12-06"
   - name: "nexo"
     title: "nexo"
     description: "Chat, voz e lives P2P entre amigos, com cara de Discord e sem servidor central"
@@ -128,30 +142,7 @@ repos:
     topics: []
     stars_fact: 4
     first_seen: null
-    last_push: "2026-11-30"
-  - name: "animesubs"
-    title: "animesubs"
-    description: "Desktop app to extract, translate and embed subtitles into videos."
-    language: "Rust"
-    topics:
-      - "ai"
-      - "lib"
-      - "library"
-      - "llm"
-      - "python"
-      - "subtitles"
-      - "translation"
-    stars_fact: 9
-    first_seen: null
-    last_push: "2026-11-09"
-  - name: "openvfs"
-    title: "openvfs"
-    description: "Layered, pluggable virtual file system for Rust: memory, host dir, mounts and copy-on-write overlays. Zero dependencies, MIT."
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-08"
+    last_push: "2026-12-07"
 ---
 
 # enrell

@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "e1f0381c8cfc61e3"
-pushes_per_week: [0, 0, 0, 0, 7, 16, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 0, 23, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,21 +78,6 @@ reasons:
   - "activity: 4 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
-  - name: "unref"
-    title: "unref"
-    description: "An extremely fast Python dead code finder, written in Rust."
-    language: "Rust"
-    topics:
-      - "code-quality"
-      - "dead-code"
-      - "linter"
-      - "python"
-      - "ruff"
-      - "static-analysis"
-      - "unused-code"
-    stars_fact: 169
-    first_seen: "2026-11-18T07:00:33.085223+00:00"
-    last_push: "2026-12-01"
   - name: "unref-pre-commit"
     title: "unref-pre-commit"
     description: "A pre-commit hook for unref, installed from the prebuilt wheels on PyPI."
@@ -105,7 +90,22 @@ repos:
       - "unused-code"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-08"
+  - name: "unref"
+    title: "unref"
+    description: "An extremely fast Python dead code finder, written in Rust."
+    language: "Rust"
+    topics:
+      - "code-quality"
+      - "dead-code"
+      - "linter"
+      - "python"
+      - "ruff"
+      - "static-analysis"
+      - "unused-code"
+    stars_fact: 176
+    first_seen: "2026-11-18T07:00:33.085223+00:00"
+    last_push: "2026-12-08"
   - name: "pgmig"
     title: "pgmig"
     description: "Generate migrations between Postgres databases"
@@ -121,7 +121,7 @@ repos:
       - "schema-diff"
     stars_fact: 13
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-02"
   - name: "shpyx"
     title: "shpyx"
     description: "Run shell commands in Python"

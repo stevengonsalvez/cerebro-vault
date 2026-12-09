@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [53, 68, 190, 213, 134, 81, 133, 1, 22, 23, 31, 14, 13]
+pushes_per_week: [62, 75, 187, 195, 149, 101, 98, 2, 22, 22, 31, 14, 14]
 windows:
   "7d":
-    pushes: 13
+    pushes: 14
     distinct_repos: 4
-    active_days: 3
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 86
+    pushes: 82
     distinct_repos: 6
-    active_days: 18
+    active_days: 17
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 976
+    pushes: 972
     distinct_repos: 37
     active_days: 66
     repos_not_owned: 23
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 17
 automation:
   state: "clear"
-  push_per_day: 14.7879
+  push_per_day: 14.7273
   repo_per_active_day: 0.5606
   not_owned_ratio: 0.6216
   basename_concentration: 0.2703
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 13
+    pushes: 14
     distinct_repos: 4
-    pushes_per_repo: 3.2500
-    active_days: 3
+    pushes_per_repo: 3.5000
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 86
+    pushes: 82
     distinct_repos: 6
-    pushes_per_repo: 14.3333
-    active_days: 18
+    pushes_per_repo: 13.6667
+    active_days: 17
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 976
+    pushes: 972
     distinct_repos: 37
-    pushes_per_repo: 26.3784
+    pushes_per_repo: 26.2703
     active_days: 66
     repos_not_owned: 23
     not_owned_basenames: 8
@@ -97,9 +97,9 @@ repos:
       - "orchestration"
       - "tui"
       - "typescript"
-    stars_fact: 71266
+    stars_fact: 71400
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-09"
   - name: "lazycodex"
     title: "lazycodex"
     description: "The one and only agent harness for complex codebases. Project memory, planning, execution, and verified completion inside Codex."
@@ -119,9 +119,17 @@ repos:
       - "openai"
       - "orchestration"
       - "typescript"
-    stars_fact: 3971
+    stars_fact: 3987
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-06"
+  - name: "ultimate-web-search-skill"
+    title: "ultimate-web-search-skill"
+    description: "LLM-neutral web search skill for AI coding agents. 12 providers behind one CLI - cross-platform, stdlib-only Python, with sequential fallback chain."
+    language: "Python"
+    topics: []
+    stars_fact: 14
+    first_seen: null
+    last_push: "2026-06-12"
   - name: "senpi"
     title: "senpi"
     description: "pi had nothing (nothing), so I made something (something) — sorry mariozechner-senpai, I went ahead and lovingly soiled your pure pi for you. opinionated fork of badlogic/pi-mono with extension-first additions. ganbare ganbare senpi 頑張れ頑張れ先輩"
@@ -139,71 +147,54 @@ repos:
       - "senpi"
       - "tui"
       - "typescript"
-    stars_fact: 530
+    stars_fact: 535
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "pi-nested-agents-md"
-    title: "pi-nested-agents-md"
-    description: "Nested AGENTS.md context injection for pi-mono coding-agent — ported from omo (oh-my-openagent). Walks up from any read file, injects nearby AGENTS.md into the tool result, with TUI status line, optional widget, /nested-agents toggle, --no-nested-agents flag, realpath-based root containment, code-point-safe truncation."
+    last_push: "2026-12-09"
+  - name: "AiShell"
+    title: "AiShell"
+    description: "AiShell: A Natural Language Shell like GitHub Copilot X, Powered by ChatGPT"
+    language: "Python"
+    topics:
+      - "aishell"
+      - "artificial-intelligence"
+      - "chatgpt"
+      - "copilot"
+      - "gpt3"
+      - "openai"
+      - "openai-api"
+      - "python"
+      - "revchatgpt"
+      - "shell"
+    stars_fact: 186
+    first_seen: null
+    last_push: "2023-10-18"
+  - name: "omowright"
+    title: "omowright"
+    description: "Playwright, but built for AI agents: the browser API models already know, token-efficient a11y snapshots, and scroll-driven collection over the network. Zero-port CDP underneath."
     language: "TypeScript"
     topics:
-      - "agents-md"
-      - "claude-md"
-      - "coding-agent"
-      - "extension"
-      - "omo"
-      - "pi"
-      - "pi-coding-agent"
-      - "pi-extension"
-      - "pi-mono"
-      - "pi-package"
-      - "typescript"
-    stars_fact: 17
+      - "accessibility-tree"
+      - "agent-browser"
+      - "agent-skills"
+      - "ai-agents"
+      - "browser-agent"
+      - "browser-automation"
+      - "bun"
+      - "cdp"
+      - "chrome-devtools-protocol"
+      - "chromium"
+      - "cloakbrowser"
+      - "headless-chrome"
+      - "llm"
+      - "omowright"
+      - "web-automation"
+    stars_fact: 21
     first_seen: null
-    last_push: "2026-11-04"
-  - name: "pi-rules"
-    title: "pi-rules"
-    description: "Rule context loader extension for the pi coding agent"
-    language: "TypeScript"
-    topics:
-      - "agent-rules"
-      - "agents-md"
-      - "claude-md"
-      - "coding-agent"
-      - "context-injection"
-      - "extension"
-      - "oh-my-openagent"
-      - "omo"
-      - "pi"
-      - "pi-coding-agent"
-      - "pi-extension"
-      - "pi-mono"
-      - "pi-package"
-      - "rules"
-      - "typescript"
-    stars_fact: 18
-    first_seen: null
-    last_push: "2026-10-28"
-  - name: "pi-ast-grep"
-    title: "pi-ast-grep"
-    description: "AST-aware code search and rewrite for the pi coding agent. Faithful port of the ast-grep tools from oh-my-openagent."
-    language: "TypeScript"
-    topics:
-      - "ast"
-      - "ast-grep"
-      - "code-search"
-      - "coding-agent"
-      - "pi-extension"
-      - "pi-package"
-      - "refactor"
-      - "typescript"
-    stars_fact: 25
-    first_seen: null
-    last_push: "2026-10-25"
+    last_push: "2026-12-08"
 ---
 
 # code-yeongyu
 
-976 pushes across 37 repositories on 66 active days in the last 90 days of public GitHub push activity.
+972 pushes across 37 repositories on 66 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/code-yeongyu

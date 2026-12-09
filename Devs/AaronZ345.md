@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [1, 4, 7, 1, 0, 2, 0, 0, 0, 1, 0, 1, 0]
+pushes_per_week: [1, 4, 7, 1, 2, 0, 0, 0, 1, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,49 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "GTSinger"
+    title: "GTSinger"
+    description: "Dataset and code of GTSinger(NeurIPS 2024 Spotlight): A Global Multi-Technique Singing Corpus with Realistic Music Scores for All Singing Tasks"
+    language: "Python"
+    topics:
+      - "dataset"
+      - "multilingual"
+      - "music"
+      - "singing"
+      - "singing-voice-synthesis"
+      - "speech-to-sing"
+      - "style-control"
+      - "style-transfer"
+      - "technique-detection"
+    stars_fact: 542
+    first_seen: null
+    last_push: "2026-11-09"
+  - name: "douban-cli"
+    title: "douban-cli"
+    description: "豆瓣命令行工具：书影查询、豆列、评分与短评管理；提供供 Dots 使用的本地技能和 MCP 接口"
+    language: "TypeScript"
+    topics:
+      - "cli"
+      - "douban"
+      - "mcp"
+    stars_fact: 65
+    first_seen: null
+    last_push: "2026-10-22"
+  - name: "TCSinger"
+    title: "TCSinger"
+    description: "PyTorch Implementation of TCSinger(EMNLP 2024): Zero-Shot Singing Voice Synthesis with Style Transfer and Multi-Level Style Control"
+    language: "Python"
+    topics:
+      - "cross-lingual"
+      - "singing"
+      - "singing-voice-synthesis"
+      - "speech-to-sing"
+      - "style-control"
+      - "style-transfer"
+      - "zero-shot"
+    stars_fact: 389
+    first_seen: null
+    last_push: "2026-11-09"
   - name: "StyleSinger"
     title: "StyleSinger"
     description: "PyTorch Implementation of StyleSinger(AAAI 2024): Style Transfer for Out-of-Domain Singing Voice Synthesis"
@@ -103,34 +146,6 @@ repos:
     stars_fact: 67
     first_seen: null
     last_push: "2026-10-22"
-  - name: "douban-cli"
-    title: "douban-cli"
-    description: "豆瓣命令行工具：书影查询、豆列、评分与短评管理；提供供 Dots 使用的本地技能和 MCP 接口"
-    language: "TypeScript"
-    topics:
-      - "cli"
-      - "douban"
-      - "mcp"
-    stars_fact: 63
-    first_seen: null
-    last_push: "2026-10-22"
-  - name: "GTSinger"
-    title: "GTSinger"
-    description: "Dataset and code of GTSinger(NeurIPS 2024 Spotlight): A Global Multi-Technique Singing Corpus with Realistic Music Scores for All Singing Tasks"
-    language: "Python"
-    topics:
-      - "dataset"
-      - "multilingual"
-      - "music"
-      - "singing"
-      - "singing-voice-synthesis"
-      - "speech-to-sing"
-      - "style-control"
-      - "style-transfer"
-      - "technique-detection"
-    stars_fact: 540
-    first_seen: null
-    last_push: "2026-11-09"
   - name: "ISDrama"
     title: "ISDrama"
     description: "Dataset and evaluation code of ISDrama(ACM-MM 2025): Immersive Spatial Drama Generation through Multimodal Prompting"
@@ -143,21 +158,6 @@ repos:
       - "spatial-audio"
       - "video"
     stars_fact: 238
-    first_seen: null
-    last_push: "2026-11-09"
-  - name: "TCSinger"
-    title: "TCSinger"
-    description: "PyTorch Implementation of TCSinger(EMNLP 2024): Zero-Shot Singing Voice Synthesis with Style Transfer and Multi-Level Style Control"
-    language: "Python"
-    topics:
-      - "cross-lingual"
-      - "singing"
-      - "singing-voice-synthesis"
-      - "speech-to-sing"
-      - "style-control"
-      - "style-transfer"
-      - "zero-shot"
-    stars_fact: 388
     first_seen: null
     last_push: "2026-11-09"
 ---

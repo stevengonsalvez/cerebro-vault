@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [0, 1, 2, 4, 11, 3, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 2, 4, 14, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "nailong-vault"
+    title: "nailong-vault"
+    description: "Curated local-first knowledge vault on Cloudflare D1 + Workers + Remote MCP"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "nailong-gallery"
+    title: "nailong-gallery"
+    description: "https://nailong-gallery.vercel.app"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-11-09"
   - name: "nailong-bot"
     title: "nailong-bot"
     description: "Personal Agent"
@@ -101,14 +117,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-28"
-  - name: "nailong-gallery"
-    title: "nailong-gallery"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-11-09"
   - name: "nailong-share"
     title: "nailong-share"
     description: "https://nailong-share.vercel.app/"
@@ -116,15 +124,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-28"
-  - name: "Blog"
-    title: "Blog"
-    description: "My Blog"
-    language: "Astro"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-25"
+    last_push: "2026-12-06"
 ---
 
 # CxHsin

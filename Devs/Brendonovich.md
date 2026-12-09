@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "ffccace0ba14fd15"
 pushes_per_week: [0, 16, 5, 2, 7, 0, 0, 0, 0, 0, 0, 1, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "swift-rs"
+    title: "swift-rs"
+    description: "Call Swift functions from Rust with ease!"
+    language: "Rust"
+    topics: []
+    stars_fact: 343
+    first_seen: null
+    last_push: "2026-10-10"
   - name: "vite-plugin-opencode"
     title: "vite-plugin-opencode"
     description: "Select UI elements in a Vite app and send contextual feedback to OpenCode"
@@ -119,14 +127,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-01"
-  - name: "swift-rs"
-    title: "swift-rs"
-    description: "Call Swift functions from Rust with ease!"
-    language: "Rust"
-    topics: []
-    stars_fact: 341
-    first_seen: null
-    last_push: "2026-10-10"
   - name: "apps"
     title: "apps"
     description: "vibe coded personal apps"

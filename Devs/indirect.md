@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [0, 3, 7, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [0, 3, 7, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,14 +82,22 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "growlnotify"
+    title: "growlnotify"
+    description: "I am lazy and don't want to download a DMG to install growlnotify"
+    language: "Shell"
+    topics: []
+    stars_fact: 19
+    first_seen: null
+    last_push: "2020-06-27"
   - name: "rails-footnotes"
     title: "rails-footnotes"
     description: "Every Rails page has footnotes that gives information about your application and links back to your editor"
     language: "Ruby"
     topics: []
-    stars_fact: 1522
+    stars_fact: 1521
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-09"
   - name: "dotfiles"
     title: "dotfiles"
     description: null
@@ -106,7 +114,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-07"
   - name: "feedyour.email"
     title: "feedyour.email"
     description: "(rss) feed your emails"
@@ -114,7 +122,7 @@ repos:
     topics: []
     stars_fact: 49
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-08"
   - name: "andre.arko.net"
     title: "andre.arko.net"
     description: "blog"
@@ -123,14 +131,6 @@ repos:
     stars_fact: 3
     first_seen: null
     last_push: "2026-09-17"
-  - name: "actually.men"
-    title: "actually.men"
-    description: "is tech a meritocracy? actually, men,"
-    language: "CSS"
-    topics: []
-    stars_fact: 8
-    first_seen: null
-    last_push: "2018-06-13"
 ---
 
 # indirect

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [5, 16, 24, 11, 18, 4, 1, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [8, 11, 24, 11, 22, 1, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 80
+    pushes: 78
     distinct_repos: 43
-    active_days: 23
+    active_days: 22
     repos_not_owned: 14
     not_owned_basenames: 13
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 3.4783
-  repo_per_active_day: 1.8696
+  push_per_day: 3.5455
+  repo_per_active_day: 1.9545
   not_owned_ratio: 0.3256
   basename_concentration: 0.0465
   shapes: []
@@ -65,45 +65,18 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 80
+    pushes: 78
     distinct_repos: 43
-    pushes_per_repo: 1.8605
-    active_days: 23
+    pushes_per_repo: 1.8140
+    active_days: 22
     repos_not_owned: 14
     not_owned_basenames: 13
     not_owned_owners: 7
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "libsodium"
-    title: "libsodium"
-    description: "A modern, portable, easy to use crypto library."
-    language: "C"
-    topics:
-      - "c"
-      - "crypto"
-      - "cryptography"
-      - "zig-package"
-    stars_fact: 14096
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "rust-aegis"
-    title: "rust-aegis"
-    description: "AEGIS high performance ciphers for Rust."
-    language: "Rust"
-    topics:
-      - "aead"
-      - "aegis"
-      - "aegis128"
-      - "aegis128l"
-      - "aegis256"
-      - "cipher"
-      - "crypto"
-    stars_fact: 56
-    first_seen: null
-    last_push: "2026-11-30"
   - name: "minisign"
     title: "minisign"
     description: "A dead simple tool to sign files and verify digital signatures."
@@ -116,44 +89,78 @@ repos:
       - "pgp"
       - "signatures"
       - "zig-package"
-    stars_fact: 2906
+    stars_fact: 2977
     first_seen: null
-    last_push: "2026-10-11"
-  - name: "libsodium.js"
-    title: "libsodium.js"
-    description: "libsodium compiled to Webassembly and pure JavaScript, with convenient wrappers."
-    language: "HTML"
-    topics:
-      - "crypto"
-      - "cryptography"
-      - "javascript"
-      - "libsodium"
-      - "webassembly"
-    stars_fact: 1168
-    first_seen: null
-    last_push: "2026-10-28"
-  - name: "twice"
-    title: "twice"
-    description: "A high-performance VPN."
+    last_push: "2026-12-08"
+  - name: "dsvpn"
+    title: "dsvpn"
+    description: "A Dead Simple VPN."
     language: "C"
     topics:
-      - "hiae"
+      - "privacy"
+      - "reallysimple"
+      - "simple"
       - "vpn"
-    stars_fact: 19
+    stars_fact: 5931
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "dsvpn-ios"
-    title: "dsvpn-ios"
-    description: "iOS client for DSVPN."
-    language: "Swift"
-    topics: []
-    stars_fact: 11
+    last_push: "2026-12-02"
+  - name: "zig-minisign"
+    title: "zig-minisign"
+    description: "Minisign 2 (Zig implementation)"
+    language: "Zig"
+    topics:
+      - "crypto"
+      - "minisign"
+      - "minisign2"
+      - "post-quantum-cryptography"
+      - "signatures"
+      - "zig"
+      - "zig-package"
+    stars_fact: 191
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-07"
+  - name: "libsodium"
+    title: "libsodium"
+    description: "A modern, portable, easy to use crypto library."
+    language: "C"
+    topics:
+      - "c"
+      - "crypto"
+      - "cryptography"
+      - "zig-package"
+    stars_fact: 14111
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "boringssl-wasm"
+    title: "boringssl-wasm"
+    description: "BoringSSL for WebAssembly/WASI"
+    language: "Zig"
+    topics:
+      - "boringssl"
+      - "wasi"
+      - "wasm"
+      - "webassembly"
+    stars_fact: 76
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "iptoasn-webservice"
+    title: "iptoasn-webservice"
+    description: "Web service to map IP addresses to AS information, using iptoasn.com"
+    language: "Rust"
+    topics:
+      - "as"
+      - "asn"
+      - "bgp"
+      - "ip"
+      - "ip2asn"
+      - "iptoasn"
+    stars_fact: 340
+    first_seen: null
+    last_push: "2026-11-26"
 ---
 
 # jedisct1
 
-80 pushes across 43 repositories on 23 active days in the last 90 days of public GitHub push activity.
+78 pushes across 43 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jedisct1

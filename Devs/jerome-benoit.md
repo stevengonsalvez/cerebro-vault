@@ -9,22 +9,22 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [24, 34, 76, 40, 20, 7, 10, 0, 1, 2, 5, 1, 2]
+pushes_per_week: [28, 33, 76, 36, 21, 7, 9, 0, 1, 2, 6, 0, 3]
 windows:
   "7d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 1
-    active_days: 2
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 10
+    pushes: 11
     distinct_repos: 7
-    active_days: 8
+    active_days: 9
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -49,18 +49,18 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 2
+    pushes_per_repo: 3.0000
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 10
+    pushes: 11
     distinct_repos: 7
-    pushes_per_repo: 1.4286
-    active_days: 8
+    pushes_per_repo: 1.5714
+    active_days: 9
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 65
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-09"
   - name: "ts-eslint-no-unsafe-class-instance-assignment-repro"
     title: "ts-eslint-no-unsafe-class-instance-assignment-repro"
     description: "Minimal reproduction: @typescript-eslint/no-unsafe-class-instance-assignment false positive on winston transports"
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-07"
   - name: "dotfiles"
     title: "dotfiles"
     description: "dotfiles"
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-09"
   - name: "sap-ai-provider"
     title: "sap-ai-provider"
     description: "Vercel AI Provider for running LLMs on SAP BTP using AI Core"
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 6
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-08"
   - name: "benchmarks-js"
     title: "benchmarks-js"
     description: "JS code pattern benchmarks"
@@ -116,7 +116,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-05"
   - name: "e-mobility-charging-stations-simulator"
     title: "e-mobility-charging-stations-simulator"
     description: "OCPP-J charging stations simulator"

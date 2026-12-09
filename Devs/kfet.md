@@ -9,14 +9,14 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1be978947e68d1f2"
   - "98a2deac3e2f9725"
   - "9a8fde6cfa9ab68c"
   - "b949a65ff91f9791"
   - "e9879ff70aa53e1e"
-pushes_per_week: [3, 12, 6, 11, 7, 3, 9, 0, 0, 0, 2, 0, 0]
+pushes_per_week: [3, 13, 5, 11, 7, 4, 8, 0, 0, 1, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -81,6 +81,14 @@ reasons:
   - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "zulip-seal"
+    title: "zulip-seal"
+    description: "Sealed Zulip content: zb1 envelopes, topic tokens, key files (Go library)"
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
   - name: "agent"
     title: "agent"
     description: "Small, model-agnostic coding-agent runtime in Go: LLM event loop with retries, steering, follow-ups, abort, thinking-budget clamping, and a standard coding toolbox."
@@ -88,7 +96,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-08"
   - name: "homebrew-ai"
     title: "homebrew-ai"
     description: "Homebrew tap for fir, poe-acp, slack-acp"
@@ -96,7 +104,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
   - name: "slack-acp"
     title: "slack-acp"
     description: "Standalone Slack bot relaying threads to ACP-speaking agents (fir, claude-code, etc.)"
@@ -104,7 +112,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-12"
+    last_push: "2026-12-08"
   - name: "poe-acp"
     title: "poe-acp"
     description: "HTTP relay between Poe server bots and ACP-speaking agents"
@@ -112,7 +120,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-12"
+    last_push: "2026-12-08"
   - name: "zulip-acp"
     title: "zulip-acp"
     description: "Zulip relay for ACP coding agents — bridges a self-hosted Zulip server to fir/Claude Code over stdio"
@@ -125,15 +133,7 @@ repos:
       - "zulip"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "acp-kit"
-    title: "acp-kit"
-    description: "Reusable Go packages for ACP-backed chat relays (client, skills, attachments, state, sysprompt, log, paths)."
-    language: "Go"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
 ---
 
 # kfet

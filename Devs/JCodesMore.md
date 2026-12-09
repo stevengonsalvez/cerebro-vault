@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "624efc8fafcad404"
 pushes_per_week: [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -101,9 +101,9 @@ repos:
       - "typescript"
       - "web-scraping"
       - "website-clone"
-    stars_fact: 40216
+    stars_fact: 40908
     first_seen: "2026-06-23T06:00:02.599193+00:00"
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
   - name: "youtube-for-ai-agents"
     title: "youtube-for-ai-agents"
     description: "Your AI agent can now search Youtube, watch videos, create highlight reels, and more"
@@ -116,9 +116,24 @@ repos:
       - "mcp"
       - "plugin"
       - "youtube"
-    stars_fact: 78
+    stars_fact: 81
     first_seen: null
     last_push: "2026-11-27"
+  - name: "ai-chrome-extension-template"
+    title: "ai-chrome-extension-template"
+    description: "Make any Chrome extension with AI agents — autonomous dev loop: plan, build, test in a real browser, iterate, package, release."
+    language: "JavaScript"
+    topics:
+      - "ai-agents"
+      - "chrome-extension"
+      - "claude-code"
+      - "codex"
+      - "mv3"
+      - "skills"
+      - "template"
+    stars_fact: 16
+    first_seen: null
+    last_push: "2026-08-15"
   - name: "ai-animated-website"
     title: "ai-animated-website"
     description: null
@@ -141,21 +156,6 @@ repos:
     stars_fact: 13
     first_seen: null
     last_push: "2026-05-07"
-  - name: "ai-chrome-extension-template"
-    title: "ai-chrome-extension-template"
-    description: "Make any Chrome extension with AI agents — autonomous dev loop: plan, build, test in a real browser, iterate, package, release."
-    language: "JavaScript"
-    topics:
-      - "ai-agents"
-      - "chrome-extension"
-      - "claude-code"
-      - "codex"
-      - "mv3"
-      - "skills"
-      - "template"
-    stars_fact: 15
-    first_seen: null
-    last_push: "2026-08-15"
   - name: "Powerful-Websites-You-Should-Know-About"
     title: "Powerful-Websites-You-Should-Know-About"
     description: null

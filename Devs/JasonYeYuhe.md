@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [1, 9, 15, 23, 1, 3, 2, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 7, 25, 12, 3, 3, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,53 @@ reasons:
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "vibing-video"
+    title: "vibing-video"
+    description: "Motion films in one take: effects are interchangeable acts, one thread is handed from each to the next, and a checker measures whether anything jumps, pops or flickers. Canvas, HTML, WebGL and Three.js under one contract; no dependencies."
+    language: "JavaScript"
+    topics:
+      - "animation"
+      - "canvas"
+      - "headless-chrome"
+      - "motion-blur"
+      - "motion-graphics"
+      - "one-take"
+      - "threejs"
+      - "video"
+      - "webgl"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "antigravity-hub"
+    title: "antigravity-hub"
+    description: "Clean, lightweight context & token dashboard for Google Antigravity (macOS-first, cross-platform)"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-07"
+  - name: "second-lantern"
+    title: "second-lantern"
+    description: "A second lantern goes and looks when an agent says it's live. A Kiro Crew app."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "onibi"
+    title: "onibi"
+    description: "When the network dies, the messages walk. Offline-first PWA that passes signed messages phone to phone by QR code. Kiroween 2026, Resurrection."
+    language: "TypeScript"
+    topics:
+      - "disaster-response"
+      - "fidonet"
+      - "kiroween"
+      - "offline-first"
+      - "pwa"
+      - "qr-code"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
   - name: "Soundpost"
     title: "Soundpost"
     description: "Soundpost — capture how a moment sounds, seal it, and let your future self open it like a postcard. SwiftUI / SwiftData / StoreKit 2 / CloudKit."
@@ -84,7 +131,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
   - name: "nihongo-ride"
     title: "nihongo-ride"
     description: "Nihongo Ride — macOS Japanese typing-practice app. Site, privacy policy & support."
@@ -93,38 +140,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-12"
-  - name: "Stride"
-    title: "Stride"
-    description: "Stride - Habit tracker for iOS & macOS with widgets, notifications, and StoreKit subscriptions"
-    language: "Swift"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-02"
-  - name: "RoastMate"
-    title: "RoastMate"
-    description: "RoastMate — On-device AI for witty, safe self-expression"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-01"
-  - name: "stride-site"
-    title: "stride-site"
-    description: "Stride - Habit Tracker legal and support pages"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-18"
-  - name: "soundpost-site"
-    title: "soundpost-site"
-    description: "Soundpost — landing page & privacy policy"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-15"
 ---
 
 # JasonYeYuhe

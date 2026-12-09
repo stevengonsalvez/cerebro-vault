@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "4138778ebbc75ba6"
 pushes_per_week: [0, 2, 3, 2, 1, 0, 1, 0, 0, 0, 0, 0, 1]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "bonsai25-m6"
+    title: "bonsai25-m6"
+    description: "Ternary Bonsai 2.5 27B with MTP on a 24 GB Mac mini M6: patches and measurements"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-25"
   - name: "partiu-casa"
     title: "partiu-casa"
     description: "Redireciona partiu.casa para o servidor do Partiu"
@@ -101,14 +109,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-25"
-  - name: "bonsai25-m6"
-    title: "bonsai25-m6"
-    description: "Ternary Bonsai 2.5 27B with MTP on a 24 GB Mac mini M6: patches and measurements"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-25"
   - name: "tinymap"
     title: "tinymap"
     description: "Mapa isométrico pixel art da Tríplice Fronteira (maquete OSM/Overture + satélite, Qwen na Modal, oficina de edição)"
@@ -124,7 +124,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-04"
 ---
 
 # carl0sfelipe

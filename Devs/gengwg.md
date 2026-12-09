@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [2, 2, 5, 3, 3, 2, 2, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 3, 3, 3, 3, 2, 2, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -93,68 +93,71 @@ repos:
       - "sre"
       - "terminal"
       - "tui"
-    stars_fact: 25
+    stars_fact: 26
     first_seen: null
-    last_push: "2026-11-21"
-  - name: "beeper-relay"
-    title: "beeper-relay"
-    description: "Safety-first manual cross-service message forwarding through Beeper Desktop"
-    language: "Python"
+    last_push: "2026-12-03"
+  - name: "stackline"
+    title: "stackline"
+    description: "Independent open-source Linux desktop shell for Substack"
+    language: "JavaScript"
     topics: []
-    stars_fact: 0
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-11-22"
-  - name: "ci-workflows"
-    title: "ci-workflows"
-    description: "Reusable GitHub Actions workflows"
-    language: null
-    topics: []
-    stars_fact: 0
+    last_push: "2026-12-09"
+  - name: "dsh-session-nav"
+    title: "dsh-session-nav"
+    description: "DeepSeek Harness plugin: Alt+Up/Down for sessions, Alt+Shift+Up/Down for workspaces"
+    language: "JavaScript"
+    topics:
+      - "deepseek-harness"
+      - "dsh"
+      - "dsh-plugin"
+      - "keyboard-navigation"
+      - "keyboard-shortcuts"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "dsh-message-links"
+    title: "dsh-message-links"
+    description: "DeepSeek Harness plugin: clickable links in the messages you send, without unmasking secrets"
+    language: "JavaScript"
+    topics:
+      - "deepseek-harness"
+      - "dsh"
+      - "dsh-plugin"
+      - "links"
+      - "markdown"
+      - "url"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "dsh-kubectl-guard"
+    title: "dsh-kubectl-guard"
+    description: "A dsh policy plugin that gates kubectl by kubeconfig context: deny irreversible verbs outside local clusters, ask for the rest."
+    language: "JavaScript"
+    topics:
+      - "deepseek-harness"
+      - "dsh"
+      - "dsh-plugin"
+      - "kubectl"
+      - "kubernetes"
+      - "safety"
+    stars_fact: 2
     first_seen: null
     last_push: "2026-11-20"
-  - name: "kubecon-mcp"
-    title: "kubecon-mcp"
-    description: "Unofficial MCP server for the KubeCon NA 2026 schedule"
+  - name: "dsh-agent-router"
+    title: "dsh-agent-router"
+    description: "Deterministic, inspectable delegation-time model routing for DeepSeek Harness (dsh) subagents"
     language: "TypeScript"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-02"
-  - name: "dsh-android"
-    title: "dsh-android"
-    description: "Native Android client for DeepSeek Harness (DSH), built with Expo and React Native."
-    language: "HTML"
     topics:
-      - "android"
-      - "android-client"
       - "deepseek-harness"
-      - "expo"
-      - "mobile-app"
-      - "react-native"
-      - "typescript"
+      - "dsh"
+      - "dsh-plugin"
+      - "model-routing"
+      - "subagent"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-08"
-  - name: "school-helper"
-    title: "school-helper"
-    description: "Personal agent for busy parents: turns class WhatsApp chats, screenshots, and school emails into Google Calendar events, catches conflicts, replies in plain English"
-    language: "TypeScript"
-    topics:
-      - "agentmail"
-      - "ai-agent"
-      - "claude"
-      - "exa"
-      - "fly-sprites"
-      - "google-calendar"
-      - "hackathon"
-      - "mastra"
-      - "parents"
-      - "personal-agent"
-      - "school"
-      - "whatsapp"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-19"
+    last_push: "2026-12-06"
 ---
 
 # gengwg

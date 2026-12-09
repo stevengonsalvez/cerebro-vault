@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [1, 2, 3, 3, 1, 1, 1, 0, 0, 0, 0, 0, 1]
+pushes_per_week: [1, 3, 3, 2, 1, 2, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 1
@@ -77,6 +77,14 @@ reasons:
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "bsky-play"
+    title: "bsky-play"
+    description: "Playing with BlueSky/ATProto"
+    language: "Rust"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2024-11-27"
   - name: "nat46"
     title: "nat46"
     description: "OpenWRT feed with stateless NAT46 kernel module"
@@ -117,14 +125,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-27"
-  - name: "checksum"
-    title: "checksum"
-    description: "test"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-19"
 ---
 
 # ayourtch

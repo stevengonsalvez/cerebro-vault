@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "0b22ca37fd3884c9"
 pushes_per_week: [0, 1, 4, 4, 6, 0, 1, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,50 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "boki-algebra-book"
+    title: "boki-algebra-book"
+    description: "A textbook that teaches university mathematics through double-entry bookkeeping, with the main theorems formalized in Lean 4."
+    language: "TeX"
+    topics:
+      - "abstract-algebra"
+      - "accounting"
+      - "bookkeeping"
+      - "category-theory"
+      - "double-entry-accounting"
+      - "double-entry-bookkeeping"
+      - "education"
+      - "formal-verification"
+      - "graph-theory"
+      - "group-theory"
+      - "lean4"
+      - "linear-algebra"
+      - "mathematics"
+      - "mathlib"
+      - "open-textbook"
+      - "quarto"
+      - "quarto-book"
+      - "textbook"
+      - "theorem-proving"
+      - "undergraduate"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "dotfiles"
+    title: "dotfiles"
+    description: "my macOS development environment — Stow-managed, one-line installer."
+    language: "Lua"
+    topics:
+      - "aerospace"
+      - "brewfile"
+      - "dotfiles"
+      - "lua"
+      - "macos"
+      - "neovim"
+      - "stow"
+      - "wezterm"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-03"
   - name: "kakei-kessan"
     title: "kakei-kessan"
     description: "家計を上場企業の開示書類の様式で書く Typst テンプレート集"
@@ -87,7 +131,6 @@ repos:
       - "bookkeeping"
       - "budgeting"
       - "cash-flow"
-      - "claude-code"
       - "claude-skills"
       - "financial-report"
       - "financial-statements"
@@ -99,10 +142,9 @@ repos:
       - "personal-finance"
       - "typst"
       - "typst-template"
-      - "yaml"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-03"
   - name: "llm-sakura"
     title: "llm-sakura"
     description: "LLM plugin for chat and embedding models hosted by Sakura Internet's Sakura AI Engine (さくらのAI Engine): GLM, DeepSeek, gpt-oss, Qwen, Kimi"
@@ -150,34 +192,6 @@ repos:
     stars_fact: 8
     first_seen: null
     last_push: "2026-11-03"
-  - name: "dotfiles"
-    title: "dotfiles"
-    description: "my macOS development environment — Stow-managed, one-line installer."
-    language: "Lua"
-    topics:
-      - "aerospace"
-      - "brewfile"
-      - "dotfiles"
-      - "lua"
-      - "macos"
-      - "neovim"
-      - "stow"
-      - "wezterm"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-30"
-  - name: "image2grid"
-    title: "image2grid"
-    description: "Grid-like images/gifs for Pinned Gists"
-    language: "Python"
-    topics:
-      - "crop-image"
-      - "github-readme"
-      - "pinned-gist"
-      - "profile"
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-05-19"
 ---
 
 # kiwamizamurai

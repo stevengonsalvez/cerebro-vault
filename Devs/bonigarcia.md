@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [3, 1, 1, 6, 0, 1, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [3, 2, 0, 6, 0, 1, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,22 +77,6 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "webdrivermanager"
-    title: "webdrivermanager"
-    description: "Automated driver management and other helper features for Selenium WebDriver in Java"
-    language: "Java"
-    topics:
-      - "chromedriver"
-      - "docker"
-      - "geckodriver"
-      - "java"
-      - "maven"
-      - "selenium"
-      - "selenium-webdriver"
-      - "webdriver"
-    stars_fact: 2688
-    first_seen: null
-    last_push: "2026-12-02"
   - name: "context-engineering"
     title: "context-engineering"
     description: "Context Engineering: Build Consistent, Accurate, Predictable AI Systems"
@@ -110,9 +94,51 @@ repos:
       - "prompting"
       - "rag"
       - "spec-driven-development"
-    stars_fact: 197
+    stars_fact: 200
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-09"
+  - name: "webdrivermanager"
+    title: "webdrivermanager"
+    description: "Automated driver management and other helper features for Selenium WebDriver in Java"
+    language: "Java"
+    topics:
+      - "chromedriver"
+      - "docker"
+      - "geckodriver"
+      - "java"
+      - "maven"
+      - "selenium"
+      - "selenium-webdriver"
+      - "webdriver"
+    stars_fact: 2687
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "KidCut"
+    title: "KidCut"
+    description: "AI-powered CLI tool that detects and removes adult scenes from movies, creating kid-friendly versions of MKV files."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-23"
+  - name: "selenium-jupiter"
+    title: "selenium-jupiter"
+    description: "JUnit extension for Selenium WebDriver"
+    language: "Java"
+    topics:
+      - "appium"
+      - "docker"
+      - "java"
+      - "jenkins"
+      - "junit5"
+      - "selenium"
+      - "selenium-grid"
+      - "selenium-webdriver"
+      - "testing"
+      - "vnc"
+    stars_fact: 236
+    first_seen: null
+    last_push: "2026-12-07"
   - name: "vibium-demo"
     title: "vibium-demo"
     description: "Basic demo using Vibium"
@@ -139,33 +165,7 @@ repos:
       - "spring-boot"
     stars_fact: 429
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "selenium-jupiter"
-    title: "selenium-jupiter"
-    description: "JUnit extension for Selenium WebDriver"
-    language: "Java"
-    topics:
-      - "appium"
-      - "docker"
-      - "java"
-      - "jenkins"
-      - "junit5"
-      - "selenium"
-      - "selenium-grid"
-      - "selenium-webdriver"
-      - "testing"
-      - "vnc"
-    stars_fact: 237
-    first_seen: null
-    last_push: "2026-11-30"
-  - name: "webdrivermanager-basic"
-    title: "webdrivermanager-basic"
-    description: "Basic project with JUnit tests using Selenium Webdriver and WebDriverManager"
-    language: "Java"
-    topics: []
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-11-18"
+    last_push: "2026-12-04"
 ---
 
 # bonigarcia

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [2, 7, 5, 0, 6, 1, 4, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 7, 5, 0, 7, 0, 4, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "auto-contribute"
+    title: "auto-contribute"
+    description: "Autonomous open-source contribution skill for AI coding agents"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-05"
   - name: "xiaohongshu-research-notes"
     title: "xiaohongshu-research-notes"
     description: null
@@ -108,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-08"
   - name: "Medical-Agent-Swarm"
     title: "Medical-Agent-Swarm"
     description: "基于 LangGraph 的医疗问答多智能体原型：Orchestrator–Worker 编排 + 确定性安全层"
@@ -117,14 +125,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-08-12"
-  - name: "auto-contribute"
-    title: "auto-contribute"
-    description: "Autonomous open-source contribution skill for AI coding agents"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-04"
 ---
 
 # BlueX888

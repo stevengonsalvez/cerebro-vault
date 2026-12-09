@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "e6357f1e7e944cc8"
-pushes_per_week: [0, 4, 10, 27, 20, 8, 4, 0, 0, 1, 3, 0, 0]
+pushes_per_week: [0, 4, 14, 23, 25, 3, 4, 0, 0, 1, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "herdr-web"
+    title: "herdr-web"
+    description: "Web-based client for https://herdr.dev/ terminal session manager"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 169
+    first_seen: null
+    last_push: "2026-10-07"
   - name: "sedes"
     title: "sedes"
     description: "An opinionated, personal ADE that supports remote backends, agent tools exposed over a control plane and scriptable notification hooks including 2-way voice on Android."
@@ -84,15 +92,7 @@ repos:
     topics: []
     stars_fact: 18
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "herdr-web"
-    title: "herdr-web"
-    description: "Web-based client for https://herdr.dev/ terminal session manager"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 168
-    first_seen: null
-    last_push: "2026-10-07"
+    last_push: "2026-12-08"
   - name: "pi-extensions"
     title: "pi-extensions"
     description: "A collection of extensions for badlogic/pi-mono coding agent."
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 4
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-08"
   - name: "assistant"
     title: "assistant"
     description: "Panel-based personal assistant with a plugin architecture for productivity workflows. AI agents share a workspace of notes, lists and other panels with the user. Supports Claude Code, Codex, and pi CLI agents with text and voice interfaces. Extend with custom plugins or use built-in plugins exported as skills with CLIs."
@@ -116,7 +116,7 @@ repos:
     topics: []
     stars_fact: 92
     first_seen: null
-    last_push: "2026-11-15"
+    last_push: "2026-12-06"
   - name: "workbench-ui"
     title: "workbench-ui"
     description: "Shared UI kit: plain CSS and React components for dense, desktop-first tool UIs"
@@ -124,7 +124,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-08"
 ---
 
 # kcosr

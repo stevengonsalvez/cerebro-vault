@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [0, 3, 5, 3, 1, 1, 1, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [0, 5, 3, 3, 1, 2, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -80,11 +80,11 @@ repos:
   - name: "DIY"
     title: "DIY"
     description: "Repositório de projetos DIY para resolver problemas reais com tecnologia de baixo custo. Sem frescura, só solução. 🛠️💡🚀"
-    language: "JavaScript"
+    language: "Shell"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-28"
+    last_push: "2026-12-06"
   - name: "drive-sync"
     title: "drive-sync"
     description: "Omarchy app (Qt 6, QML) that shows and controls the rclone bisync of ~/Drive with Google Drive: a window, a bar widget and a CLI"
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-06"
   - name: "cateim.github.io"
     title: "cateim.github.io"
     description: "User site: project list and the Search Console check for cateim.github.io"
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 4
     first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-06"
   - name: "waveshares3"
     title: "waveshares3"
     description: "Jade DIY Waveshare S3"

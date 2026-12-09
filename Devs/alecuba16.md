@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [5, 21, 38, 35, 14, 16, 29, 0, 1, 0, 2, 3, 2]
+pushes_per_week: [5, 24, 36, 34, 15, 23, 21, 0, 1, 1, 3, 1, 2]
 windows:
   "7d":
-    pushes: 3
+    pushes: 2
     distinct_repos: 2
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
+    pushes: 2
     distinct_repos: 2
-    pushes_per_repo: 1.5000
-    active_days: 2
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -77,18 +77,18 @@ reasons:
   - "activity: 37 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "KotlinArena"
+    title: "KotlinArena"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-06"
   - name: "deps-buildscripts-standalone-old"
     title: "deps-buildscripts-standalone-old"
     description: "IINA dependency build scripts (fork)"
     language: "Shell"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-29"
-  - name: "KotlinArena"
-    title: "KotlinArena"
-    description: null
-    language: "JavaScript"
     topics: []
     stars_fact: 0
     first_seen: null
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-05"
   - name: "rust-vmnet-proxy"
     title: "rust-vmnet-proxy"
     description: "Rootless macOS proxy: direct SOCKS5 via bridged socket_vmnet plus supervised SSH tunnels"
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-05"
   - name: "businessbar"
     title: "businessbar"
     description: "A unified macOS menu bar application combining three essential functionalities: Next Meeting->Shows upcoming calendar events with countdown, one-click join, and notifications 2.Notification Badges->icon badges for selected apps as menu bar icons. 3->NoSleep, Prevents the computer from sleeping"
@@ -124,7 +124,7 @@ repos:
     topics: []
     stars_fact: 44
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-04"
 ---
 
 # alecuba16

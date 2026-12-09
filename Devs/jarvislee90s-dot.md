@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "90688bf127241ceb"
-pushes_per_week: [2, 4, 2, 8, 5, 2, 4, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 6, 0, 8, 6, 4, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "dsh-deepseek-harness-StudyDocs"
+    title: "dsh-deepseek-harness-StudyDocs"
+    description: "DeepSeek Harness (dsh) 源码学习文档：需求驱动四维范式（WHY→WHAT→HOW→EXAMPLE），12 篇详解覆盖框架/主干/能力族/多智能体/应用层/工程体系，产物全部来自真实快照，链接直达源码"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-08-16"
   - name: "bond-observatory"
     title: "bond-observatory"
     description: "信用事件行情图览｜比较信用债成交、估值、换手率与筹码分布，支持按券筛选和历史行情复核。"
@@ -108,7 +116,7 @@ repos:
       - "usage-tracking"
     stars_fact: 101
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-09"
   - name: "local-datasource"
     title: "local-datasource"
     description: "通过本地MCP，调用免费 API 查询金融市场、宏观经济与学术论文数据"
@@ -116,7 +124,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-09-07"
+    last_push: "2026-12-06"
   - name: "tuvis-website"
     title: "tuvis-website"
     description: null
@@ -133,19 +141,6 @@ repos:
     stars_fact: 3
     first_seen: null
     last_push: "2026-11-02"
-  - name: "dsh-foxbell-pet"
-    title: "dsh-foxbell-pet"
-    description: "Foxbell 桌宠：DSH Web 右下角可拖拽小狐狸，多项目状态监控 + 完成语音提醒 + 显隐开关"
-    language: "JavaScript"
-    topics:
-      - "deepseek-harness"
-      - "desktop-companion"
-      - "desktop-pet"
-      - "dsh"
-      - "dsh-plugin"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
 ---
 
 # jarvislee90s-dot

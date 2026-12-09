@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [29, 118, 187, 93, 25, 35, 49, 1, 2, 1, 15, 1, 2]
+pushes_per_week: [34, 151, 175, 66, 25, 47, 37, 1, 2, 2, 14, 1, 2]
 windows:
   "7d":
     pushes: 2
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 9
     not_owned_owners: 2
   "90d":
-    pushes: 558
+    pushes: 557
     distinct_repos: 101
-    active_days: 49
+    active_days: 48
     repos_not_owned: 95
     not_owned_basenames: 90
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 11.3878
-  repo_per_active_day: 2.0612
+  push_per_day: 11.6042
+  repo_per_active_day: 2.1042
   not_owned_ratio: 0.9406
   basename_concentration: 0.0297
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 9
     not_owned_owners: 2
   "90d":
-    pushes: 558
+    pushes: 557
     distinct_repos: 101
-    pushes_per_repo: 5.5248
-    active_days: 49
+    pushes_per_repo: 5.5149
+    active_days: 48
     repos_not_owned: 95
     not_owned_basenames: 90
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 49 active days in 90d — pass"
+  - "activity: 48 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "engineering-notes"
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
   - name: "wow-quickroute"
     title: "wow-quickroute"
     description: "World of Warcraft addon for optimal travel routing using teleports, portals, spells and items"
@@ -110,7 +110,7 @@ repos:
       - "wow-addon"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-04"
   - name: "cv"
     title: "cv"
     description: "CV-as-Code for Sebastian Mendel — CTO, engineering governance, platform engineering, and AI enablement."
@@ -161,6 +161,6 @@ repos:
 
 # CybotTM
 
-558 pushes across 101 repositories on 49 active days in the last 90 days of public GitHub push activity.
+557 pushes across 101 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/CybotTM

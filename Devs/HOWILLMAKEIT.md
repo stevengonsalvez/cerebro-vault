@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "c489e6fb5febf2ab"
 pushes_per_week: [1, 1, 1, 0, 2, 0, 1, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,21 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "skills"
+    title: "skills"
+    description: "howill 个人维护的 Agent Skills 合集"
+    language: "JavaScript"
+    topics:
+      - "agent-skills"
+      - "ai-agents"
+      - "claude-code"
+      - "coding-agent"
+      - "deepseek-harness"
+      - "llm"
+      - "skills"
+    stars_fact: 10
+    first_seen: null
+    last_push: "2026-10-27"
   - name: "Sparrow"
     title: "Sparrow"
     description: "麻雀虽小。五脏俱全。基于 Decoder-only + MoE 架构的轻量级大语言模型实验项目(196M/A106M)，完整覆盖 Pretrain → SFT → DPO 三阶段训练流程。支持 DeepSpeed ZeRO-1/2/3 分布式训练，提供基于 Reward Model 的自动化评测与 DPO 数据合成方案。"
@@ -116,7 +131,7 @@ repos:
       - "pi-ai"
     stars_fact: 30
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
   - name: "football-mcp"
     title: "football-mcp"
     description: "面向 Claude、Codex、Cursor 和 DeepSeek Harness 的足球数据 MCP Server，支持 18 个欧洲联赛、8 个杯赛，以及比赛、积分榜、交锋、赔率和近期状态查询。"
@@ -159,21 +174,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-10-13"
-  - name: "skills"
-    title: "skills"
-    description: "howill 个人维护的 Agent Skills 合集"
-    language: "JavaScript"
-    topics:
-      - "agent-skills"
-      - "ai-agents"
-      - "claude-code"
-      - "coding-agent"
-      - "deepseek-harness"
-      - "llm"
-      - "skills"
-    stars_fact: 9
-    first_seen: null
-    last_push: "2026-10-27"
 ---
 
 # HOWILLMAKEIT

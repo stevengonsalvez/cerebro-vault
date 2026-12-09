@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [0, 4, 2, 9, 4, 0, 1, 0, 0, 1, 3, 0, 0]
+pushes_per_week: [0, 4, 3, 8, 4, 0, 1, 0, 0, 1, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "oci-litellm-routing"
+    title: "oci-litellm-routing"
+    description: "LiteLLM routing on OCI Generative AI: one gateway, twenty models, a router trained on judged outcomes; Codex as a routed client and as the agent that builds it"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-22"
   - name: "hermes-oci-provider"
     title: "hermes-oci-provider"
     description: "Oracle Cloud Infrastructure (OCI) Generative AI model provider plugin for Hermes Agent"
@@ -101,14 +109,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-03"
-  - name: "oci-litellm-routing"
-    title: "oci-litellm-routing"
-    description: "LiteLLM routing on OCI Generative AI: one gateway, twenty models, a router trained on judged outcomes; Codex as a routed client and as the agent that builds it"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-22"
   - name: "deep-agents-oracle-ai-database"
     title: "deep-agents-oracle-ai-database"
     description: "LangChain Deep Agents on Oracle AI Database 26ai, run in an NVIDIA OpenShell sandbox: a cited pre-visit brief for synthetic patients, agent-proposed care actions approved by a clinician and executed by the database, memory and checkpoints on Oracle, driven by Codex or a web app"

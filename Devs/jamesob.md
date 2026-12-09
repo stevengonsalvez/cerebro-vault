@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "fda2072231b00dde"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -82,9 +82,44 @@ repos:
     description: "Everything I know about running LLMs locally"
     language: "Shell"
     topics: []
-    stars_fact: 1897
+    stars_fact: 1903
     first_seen: "2026-07-04T06:00:03.825011+00:00"
     last_push: "2026-07-10"
+  - name: "opvault-demo"
+    title: "opvault-demo"
+    description: "An example wallet using OP_VAULT"
+    language: "Python"
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2025-01-28"
+  - name: "cbip32"
+    title: "cbip32"
+    description: "A fast, secure, low-dependency C implementation of BIP32"
+    language: "C"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-08-13"
+  - name: "simple-ctv-vault"
+    title: "simple-ctv-vault"
+    description: "A simple vault structure using OP_CTV"
+    language: "Python"
+    topics: []
+    stars_fact: 49
+    first_seen: null
+    last_push: "2022-04-27"
+  - name: "coldcore"
+    title: "coldcore"
+    description: "Trust-minimized Bitcoin wallet"
+    language: "Python"
+    topics:
+      - "bitcoin"
+      - "bitcoin-wallet"
+      - "no-dependencies"
+    stars_fact: 139
+    first_seen: null
+    last_push: "2026-07-31"
   - name: "delving-bitcoin-archive"
     title: "delving-bitcoin-archive"
     description: "A public archive of delvingbitcoin.org"
@@ -92,52 +127,7 @@ repos:
     topics: []
     stars_fact: 5
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "desk"
-    title: "desk"
-    description: "A lightweight workspace manager for the shell"
-    language: "Shell"
-    topics:
-      - "bash"
-      - "desk"
-      - "shell"
-      - "shell-script"
-      - "workspace-manager"
-      - "zsh"
-    stars_fact: 2570
-    first_seen: null
-    last_push: "2022-07-07"
-  - name: "tinychain"
-    title: "tinychain"
-    description: "A pocket-sized implementation of Bitcoin"
-    language: "Python"
-    topics: []
-    stars_fact: 1440
-    first_seen: null
-    last_push: "2021-04-23"
-  - name: "stt-go"
-    title: "stt-go"
-    description: "Good, local, cross-platform speech-to-text harness"
-    language: "Go"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-27"
-  - name: "clii"
-    title: "clii"
-    description: "Python 3.7+ function annotations -> CLI"
-    language: "Python"
-    topics:
-      - "cli"
-      - "command-line-interface"
-      - "command-line-parser"
-      - "minimal"
-      - "no-dependencies"
-      - "python-cli"
-      - "python3"
-    stars_fact: 45
-    first_seen: null
-    last_push: "2022-09-20"
+    last_push: "2026-12-09"
 ---
 
 # jamesob

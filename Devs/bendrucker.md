@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "4a45ac7a449df20e"
   - "e6357f1e7e944cc8"
-pushes_per_week: [5, 14, 44, 1, 15, 20, 4, 0, 0, 0, 3, 0, 0]
+pushes_per_week: [6, 18, 39, 1, 21, 14, 4, 0, 0, 0, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -86,9 +86,9 @@ repos:
     topics:
       - "nodejs"
       - "postgresql"
-    stars_fact: 39
+    stars_fact: 40
     first_seen: null
-    last_push: "2026-06-30"
+    last_push: "2026-12-05"
   - name: "postgres-date"
     title: "postgres-date"
     description: "Postgres date column parser"

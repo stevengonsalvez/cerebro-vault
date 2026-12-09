@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [0, 4, 0, 1, 1, 3, 0, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [0, 4, 0, 1, 2, 2, 0, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -88,17 +88,9 @@ repos:
       - "playwright"
       - "stealth"
       - "web-scraping"
-    stars_fact: 218
+    stars_fact: 221
     first_seen: null
     last_push: "2026-11-30"
-  - name: "Viruagent"
-    title: "Viruagent"
-    description: "AI-powered Tistory blog automation from the CLI: an AI Agent handles the entire process from writing and editing to publishing."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 17
-    first_seen: null
-    last_push: "2026-02-20"
   - name: "rever-browser"
     title: "rever-browser"
     description: "AI agent browser for web reverse engineering"
@@ -116,9 +108,25 @@ repos:
       - "mcp"
       - "reverse-engineering"
       - "web-scraping"
-    stars_fact: 63
+    stars_fact: 75
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-09"
+  - name: "amped-web"
+    title: "amped-web"
+    description: "싱글 겟앰프드(GetAmped 1.0.12)를 CheerpJ+WebGL로 브라우저에서 돌리는 포팅"
+    language: "Java"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-10-14"
+  - name: "Viruagent"
+    title: "Viruagent"
+    description: "AI-powered Tistory blog automation from the CLI: an AI Agent handles the entire process from writing and editing to publishing."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 17
+    first_seen: null
+    last_push: "2026-02-20"
   - name: "viruagent-cli"
     title: "viruagent-cli"
     description: "AI agent-powered CLI for blog publishing, Naver Cafe, Instagram, X (Twitter) & Reddit automation"
@@ -154,14 +162,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-08-20"
-  - name: "nba-r"
-    title: "nba-r"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-15"
 ---
 
 # greekr4

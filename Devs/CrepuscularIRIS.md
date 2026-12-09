@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "4f795faf4eede06c"
-pushes_per_week: [3, 0, 0, 3, 2, 14, 31, 0, 0, 1, 1, 0, 0]
+pushes_per_week: [2, 0, 0, 3, 2, 20, 25, 0, 0, 1, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 55
-    distinct_repos: 9
+    pushes: 54
+    distinct_repos: 8
     active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.9286
-  repo_per_active_day: 0.6429
+  push_per_day: 3.8571
+  repo_per_active_day: 0.5714
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1111
+  basename_concentration: 0.1250
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 55
-    distinct_repos: 9
-    pushes_per_repo: 6.1111
+    pushes: 54
+    distinct_repos: 8
+    pushes_per_repo: 6.7500
     active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -108,7 +108,7 @@ repos:
       - "vla"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
   - name: "open-scientist"
     title: "open-scientist"
     description: "Open Scientist 0.4: ResearchStudio idea_spark backbone + research-taste selection layers (innovation lens, gap-code filter, problem selection) for Claude Code"
@@ -144,7 +144,7 @@ repos:
       - "skill-library"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
   - name: "ugra-rgbd-robust"
     title: "ugra-rgbd-robust"
     description: "Missing Is Not Zero: well-posed modality removal for RGB-D segmentation robustness. A removal-equivalence criterion with an inference-time test, plus 293 SHA-256-verified result artifacts the paper's headline table recomputes from."
@@ -174,11 +174,11 @@ repos:
       - "webgl"
     stars_fact: 5
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
 ---
 
 # CrepuscularIRIS
 
-55 pushes across 9 repositories on 14 active days in the last 90 days of public GitHub push activity.
+54 pushes across 8 repositories on 14 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/CrepuscularIRIS

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [0, 0, 14, 1, 4, 0, 3, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 8, 6, 1, 4, 0, 3, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,6 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "tv_exporter"
-    title: "tv_exporter"
-    description: "Prometheus exporter for smart TVs. LG webOS first, no root needed."
-    language: "Go"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-01"
   - name: "platen"
     title: "platen"
     description: "Your printer and scanner for people, programs and AI agents: web UI, REST API and a built-in MCP server. Prints PDFs on raster-only printers, scans to Paperless-ngx. One Go binary, no CUPS."
@@ -101,9 +93,25 @@ repos:
       - "printing"
       - "scanner"
       - "self-hosted"
-    stars_fact: 6
+    stars_fact: 8
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-05"
+  - name: "esp32-webremote"
+    title: "esp32-webremote"
+    description: "Wi-Fi web remote for Android TV, smart projectors and stubborn set-top boxes. Flash an ESP32-S3, plug it into the HDMI device's USB port, open the device's web UI from any phone or laptop, control it like a remote: arrows, OK, home, back, media keys, mouse, keyboard, custom buttons."
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "tv_exporter"
+    title: "tv_exporter"
+    description: "Prometheus exporter for smart TVs. LG webOS first, no root needed."
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "cpa-prometheus-plugin"
     title: "cpa-prometheus-plugin"
     description: "CLIProxyAPI plugin: Prometheus metrics for usage and provider quota"
@@ -135,14 +143,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-13"
-  - name: "giovanni-dev-br-public"
-    title: "giovanni-dev-br-public"
-    description: "A compact Three.js orrery portfolio. Fly between projects, read their dossiers, and talk to COMM about where you are."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-29"
 ---
 
 # giovannirco

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [1, 5, 5, 6, 0, 0, 3, 0, 1, 0, 4, 0, 0]
+pushes_per_week: [3, 4, 4, 6, 0, 0, 3, 0, 1, 0, 4, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,42 +77,22 @@ reasons:
   - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "kauko"
-    title: "kauko"
-    description: "Follow and direct your coding agents from any browser. End-to-end encrypted, self-hostable, works with any ACP agent."
+  - name: "mails-gtm-agent"
+    title: "mails-gtm-agent"
+    description: "Open-source AI SDR agent on Cloudflare Workers. Generates personalized cold outreach, classifies replies, adapts strategy. Built on mails-agent."
     language: "TypeScript"
     topics:
-      - "acp"
+      - "ai-agent"
+      - "anthropic-claude"
       - "cloudflare-workers"
-      - "coding-agents"
-      - "end-to-end-encryption"
-      - "pwa"
-      - "self-hosted"
-    stars_fact: 1
+      - "cold-email"
+      - "d1-database"
+      - "email"
+      - "open-source"
+      - "sdr"
+    stars_fact: 2
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "niche-jobs-atlas"
-    title: "niche-jobs-atlas"
-    description: "小众职业图鉴：把冷门职业当成稀有物种来观察的野外手册。30 种少有人知的职业，每一条事实都注明来源。"
-    language: "Astro"
-    topics:
-      - "astro"
-      - "careers"
-      - "chinese"
-      - "field-guide"
-      - "niche-jobs"
-      - "open-content"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "samare"
-    title: "samare"
-    description: "A local Markdown and data editor for macOS with editable document links for agents."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-05-31"
   - name: "product-manager-skills"
     title: "product-manager-skills"
     description: "PM skill for Claude Code, Codex, Cursor, and Windsurf: diagnose SaaS metrics, critique PRDs, plan roadmaps, run discovery, and coach PM career transitions."
@@ -138,9 +118,45 @@ repos:
       - "saas-metrics"
       - "skill-md"
       - "windsurf-skill"
-    stars_fact: 208
+    stars_fact: 212
     first_seen: null
     last_push: "2026-04-12"
+  - name: "niche-jobs-atlas"
+    title: "niche-jobs-atlas"
+    description: "小众职业图鉴：把冷门职业当成稀有物种来观察的野外手册。48 种少有人知的职业，每一条事实都注明来源。"
+    language: "Astro"
+    topics:
+      - "astro"
+      - "careers"
+      - "chinese"
+      - "field-guide"
+      - "niche-jobs"
+      - "open-content"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "kauko"
+    title: "kauko"
+    description: "Follow and direct your coding agents from any browser. End-to-end encrypted, self-hostable, works with any ACP agent."
+    language: "TypeScript"
+    topics:
+      - "acp"
+      - "cloudflare-workers"
+      - "coding-agents"
+      - "end-to-end-encryption"
+      - "pwa"
+      - "self-hosted"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "samare"
+    title: "samare"
+    description: "A local Markdown and data editor for macOS with editable document links for agents."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-22"
   - name: "metix-reports"
     title: "metix-reports"
     description: "Public catalog of Metix AI talent reports (canonical links to metix.ai)"
@@ -148,15 +164,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "genedai.md"
-    title: "genedai.md"
-    description: "Gene Dai — Personal Homepage"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
 ---
 
 # Digidai

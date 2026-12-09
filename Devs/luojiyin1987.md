@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "234088bc43763aa2"
   - "4d1450729e6ff44d"
-pushes_per_week: [5, 7, 8, 7, 7, 2, 7, 0, 0, 0, 2, 0, 1]
+pushes_per_week: [5, 6, 8, 7, 8, 3, 5, 0, 0, 0, 2, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -31,18 +31,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 46
-    distinct_repos: 18
-    active_days: 27
+    pushes: 45
+    distinct_repos: 17
+    active_days: 26
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.7037
-  repo_per_active_day: 0.6667
-  not_owned_ratio: 0.2222
-  basename_concentration: 0.1111
+  push_per_day: 1.7308
+  repo_per_active_day: 0.6538
+  not_owned_ratio: 0.2353
+  basename_concentration: 0.1176
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 46
-    distinct_repos: 18
-    pushes_per_repo: 2.5556
-    active_days: 27
+    pushes: 45
+    distinct_repos: 17
+    pushes_per_repo: 2.6471
+    active_days: 26
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 27 active days in 90d — pass"
+  - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "socketIOChat"
@@ -86,7 +86,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-12"
+    last_push: "2026-12-05"
   - name: "learnNodejs"
     title: "learnNodejs"
     description: "learn nodejs"
@@ -132,6 +132,6 @@ repos:
 
 # luojiyin1987
 
-46 pushes across 18 repositories on 27 active days in the last 90 days of public GitHub push activity.
+45 pushes across 17 repositories on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/luojiyin1987

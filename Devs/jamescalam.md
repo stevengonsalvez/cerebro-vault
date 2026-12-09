@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1f49d0119cedbc84"
-pushes_per_week: [5, 0, 1, 0, 1, 5, 13, 0, 0, 0, 2, 1, 0]
+pushes_per_week: [5, 0, 1, 0, 1, 8, 10, 0, 0, 0, 2, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "hackerman-review"
+    title: "hackerman-review"
+    description: "Code review that teaches, in a phosphor-terminal style: every part defined in plain words, why this and not that, numbers and architecture drawn as pictures. Learn the code while you review it, or just to learn it."
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "pr-review"
+    title: "pr-review"
+    description: "An agent skill for reviewing GitHub pull requests: labelled line comments plus a decision page."
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
   - name: "pysqlplus"
     title: "pysqlplus"
     description: null
@@ -92,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-07"
   - name: "ecommerce-agent"
     title: "ecommerce-agent"
     description: null
@@ -109,23 +125,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-16"
-  - name: "transformers"
-    title: "transformers"
-    description: null
-    language: "Jupyter Notebook"
-    topics: []
-    stars_fact: 596
-    first_seen: null
-    last_push: "2023-10-30"
-  - name: "pointman-youtube"
-    title: "pointman-youtube"
-    description: "Message Board behaviour: research, titles, description, chapters, tags and thumbnails for a YouTube upload"
-    language: "Rust"
-    topics:
-      - "pointman-extension"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-30"
 ---
 
 # jamescalam

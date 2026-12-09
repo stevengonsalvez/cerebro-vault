@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [1, 9, 6, 2, 0, 3, 5, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 11, 4, 1, 2, 1, 5, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,40 +78,6 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "ResearchScope"
-    title: "ResearchScope"
-    description: "Open-source research intelligence for CS papers — track what matters, who drives it, what to read first, and where the research gaps are."
-    language: "Python"
-    topics:
-      - "academic"
-      - "academic-search"
-      - "arxiv"
-      - "bibliometrics"
-      - "citation-analysis"
-      - "conference-deadlines"
-      - "javascript"
-      - "literature-review"
-      - "machine-learning"
-      - "nlp"
-      - "open-source"
-      - "paper-ranking"
-      - "paper-tracking"
-      - "python"
-      - "research-dashboard"
-      - "research-gaps"
-      - "research-intelligence"
-      - "research-tools"
-    stars_fact: 113
-    first_seen: null
-    last_push: "2026-12-02"
-  - name: "nirmito"
-    title: "nirmito"
-    description: "Software agents that take an idea to deployed, maintained software, with no human involvement after the idea. Free and open source."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-23"
   - name: "cli-faq-shortcuts"
     title: "cli-faq-shortcuts"
     description: "Turn repeated Claude Code, Codex, and Cursor prompts into reusable slash commands. Local Python history extractor + Agent Skill."
@@ -137,59 +103,94 @@ repos:
       - "skill"
       - "slash-commands"
       - "workflow-automation"
-    stars_fact: 135
+    stars_fact: 134
     first_seen: null
-    last_push: "2026-10-29"
-  - name: "out-of-tokens"
-    title: "out-of-tokens"
-    description: "Great ideas, empty wallets. Share an idea you can't afford to build (LLM API or GPU costs) and keep the credit."
+    last_push: "2026-12-09"
+  - name: "nightaudit"
+    title: "nightaudit"
+    description: "Your AI works the night shift — read-only reviews of your projects while you're busy, one digest every morning."
     language: "Python"
     topics:
-      - "attribution"
-      - "gpu"
-      - "ideas"
-      - "llm"
-      - "open-source"
-      - "startup-ideas"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-01"
-  - name: "promptlean"
-    title: "promptlean"
-    description: "Open-source library of token-efficient prompts — 120 prompts, 14 categories, 3 variants each (Lean/Balanced/Max Quality). Covers code, research, creative writing, career, mental health, and more."
-    language: "JavaScript"
-    topics:
-      - "ai-tools"
-      - "career"
-      - "chatgpt"
+      - "ai"
+      - "ai-agents"
+      - "ai-code-review"
+      - "automation"
       - "claude"
-      - "creative-writing"
+      - "claude-code"
+      - "cli"
+      - "code-review"
+      - "codex"
+      - "cron"
       - "developer-tools"
-      - "education"
-      - "gemini"
-      - "gpt"
       - "llm"
-      - "open-source"
-      - "prompt-engineering"
-      - "prompt-library"
-      - "prompts"
-      - "token-optimization"
-    stars_fact: 15
+      - "python"
+      - "security-audit"
+      - "static-analysis"
+    stars_fact: 30
     first_seen: null
-    last_push: "2026-09-18"
-  - name: "ineedsilence"
-    title: "ineedsilence"
-    description: "Three AI judges from three vendors review a document over three rounds until all sign off. An Agent Skill for Claude Code."
+    last_push: "2026-12-09"
+  - name: "thinkdiff"
+    title: "thinkdiff"
+    description: "Comparative visualization of LLM reasoning traces — see how Claude, DeepSeek, and GPT think about the same problem"
+    language: "TypeScript"
+    topics:
+      - "chain-of-thought"
+      - "claude"
+      - "deepseek"
+      - "hci"
+      - "llm"
+      - "nextjs"
+      - "openai"
+      - "reasoning"
+      - "visualization"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "song2sheet"
+    title: "song2sheet"
+    description: "Any song → readable sheet music, MIDI and playable guitar tab. Built on open models."
     language: "Python"
+    topics:
+      - "audio"
+      - "gradio"
+      - "guitar-tabs"
+      - "huggingface"
+      - "machine-learning"
+      - "midi"
+      - "music-transcription"
+      - "sheet-music"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-30"
+  - name: "blast-radius"
+    title: "blast-radius"
+    description: "An Agent Skill for the moment before a bulk write: classify every affected row before touching any of them."
+    language: "Shell"
     topics:
       - "agent-skills"
+      - "ai-agents"
+      - "claude"
       - "claude-code"
-      - "llm"
-      - "multi-agent"
-      - "peer-review"
-    stars_fact: 8
+      - "skill"
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-11-10"
+    last_push: "2026-09-17"
+  - name: "alexa-language-bridge"
+    title: "alexa-language-bridge"
+    description: "An Alexa+ MCP add-on that gives a household member who does not speak English the run of the house — lists, reminders, devices and messages, each rendered in the language and script of whoever is asking."
+    language: "TypeScript"
+    topics:
+      - "accessibility"
+      - "alexa"
+      - "amazon-bedrock"
+      - "hackathon"
+      - "mcp"
+      - "model-context-protocol"
+      - "oauth2"
+      - "typescript"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-27"
 ---
 
 # kishormorol

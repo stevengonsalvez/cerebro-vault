@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [17, 47, 51, 45, 23, 9, 9, 0, 1, 0, 1, 0, 0]
+pushes_per_week: [17, 56, 46, 41, 24, 9, 8, 0, 1, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,48 +77,22 @@ reasons:
   - "activity: 37 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "evm-decompile"
-    title: "evm-decompile"
-    description: "Agent skill: rebuild byte-identical Solidity for unverified contracts on any EVM chain and verify them on Sourcify"
-    language: "Python"
+  - name: "proven-tokens"
+    title: "proven-tokens"
+    description: "Math proofs, checked by a computer, that 15 top Ethereum tokens (WBTC, LINK, DAI, UNI, SHIB, PEPE...) do what they promise. Proved in Lean 4 on the exact deployed bytecode, for every input and caller."
+    language: "Lean"
     topics:
-      - "agent-skills"
-      - "ai-agents"
-      - "blockchain"
       - "bytecode"
-      - "claude-code"
-      - "codex"
-      - "contract-verification"
-      - "decompiler"
+      - "erc20"
       - "ethereum"
       - "evm"
-      - "foundry"
-      - "reverse-engineering"
-      - "security"
+      - "formal-verification"
+      - "lean4"
       - "smart-contract-security"
-      - "smart-contracts"
-      - "solidity"
-      - "sourcify"
-      - "web3"
-    stars_fact: 1
+      - "theorem-proving"
+    stars_fact: 7
     first_seen: null
-    last_push: "2026-11-30"
-  - name: "soul-aaronjmars"
-    title: "soul-aaronjmars"
-    description: "AI soul file of Aaron Elijah Mars: identity, voice, examples and source data that let an LLM speak and think as him"
-    language: "JavaScript"
-    topics:
-      - "agent-skills"
-      - "ai"
-      - "claude-code"
-      - "digital-twin"
-      - "llm"
-      - "persona"
-      - "prompt-engineering"
-      - "soul"
-    stars_fact: 14
-    first_seen: null
-    last_push: "2026-11-28"
+    last_push: "2026-11-13"
   - name: "web3-research-mcp"
     title: "web3-research-mcp"
     description: "Local MCP server for deep crypto token research across CoinGecko, DeFiLlama and web search. Free, no API key."
@@ -134,59 +108,70 @@ repos:
       - "model-context-protocol"
       - "typescript"
       - "web3"
-    stars_fact: 172
+    stars_fact: 173
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "agent-credit"
+    title: "agent-credit"
+    description: "Give your AI agent a credit line: it borrows and repays on Aave V3 via credit delegation, within limits you set."
+    language: "Shell"
+    topics:
+      - "aave"
+      - "agent-credit"
+      - "bankr"
+      - "claude-code-skills"
+      - "claude-skills"
+      - "credit-delegation"
+      - "credit-line"
+      - "defi"
+      - "openclaw"
+      - "openclaw-skills"
+    stars_fact: 26
     first_seen: null
     last_push: "2026-11-28"
-  - name: "proven-tokens"
-    title: "proven-tokens"
-    description: "Math proofs, checked by a computer, that 15 top Ethereum tokens (WBTC, LINK, DAI, UNI, SHIB, PEPE...) do what they promise. Proved in Lean 4 on the exact deployed bytecode, for every input and caller."
-    language: "Lean"
-    topics:
-      - "bytecode"
-      - "erc20"
-      - "ethereum"
-      - "evm"
-      - "formal-verification"
-      - "lean4"
-      - "smart-contract-security"
-      - "theorem-proving"
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-11-13"
-  - name: "soldecomp"
-    title: "soldecomp"
-    description: "Local workbench to reverse-engineer, replay, and probe deployed Solana sBPF programs from bytecode, with a labeled bug-detector benchmark"
-    language: "Python"
-    topics:
-      - "blockchain"
-      - "bpf"
-      - "decompiler"
-      - "ebpf"
-      - "ghidra"
-      - "litesvm"
-      - "reverse-engineering"
-      - "sbpf"
-      - "security-research"
-      - "solana"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-28"
-  - name: "openroutercli"
-    title: "openroutercli"
-    description: "Unofficial CLI for every OpenRouter API endpoint, with OAuth login and --json output for humans and LLM agents."
+  - name: "farcaster-scraper"
+    title: "farcaster-scraper"
+    description: "Node CLI that scrapes a Farcaster channel via the Neynar API and prints popular image URLs, filtered by likes and followers."
     language: "JavaScript"
     topics:
-      - "ai-agents"
       - "cli"
-      - "llm"
+      - "farcaster"
+      - "farcaster-protocol"
+      - "memes"
+      - "neynar"
       - "nodejs"
-      - "oauth"
-      - "openrouter"
-      - "openrouter-api"
-      - "openrouter-integration"
-    stars_fact: 15
+      - "scraper"
+    stars_fact: 14
     first_seen: null
-    last_push: "2026-11-28"
+    last_push: "2026-12-03"
+  - name: ".github"
+    title: ".github"
+    description: "Org-wide community-health defaults (SECURITY, CONTRIBUTING) for @aaronjmars repositories"
+    language: null
+    topics:
+      - "community-health"
+      - "security-policy"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-07-03"
+  - name: "tweazy"
+    title: "tweazy"
+    description: "Pay-per-query AI chat app: users pay 0.01 USDC on Base per question with a Smart Wallet or any wallet. Tambo AI + MCP"
+    language: "TypeScript"
+    topics:
+      - "base"
+      - "cdp"
+      - "coinbase"
+      - "mcp"
+      - "nextjs"
+      - "passkeys"
+      - "smartwallet"
+      - "tambo"
+      - "usdc"
+      - "x402"
+    stars_fact: 48
+    first_seen: null
+    last_push: "2026-12-06"
 ---
 
 # aaronjmars

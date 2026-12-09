@@ -12,7 +12,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "47417b643909abb5"
   - "afe9ef77456d9360"
@@ -86,7 +86,7 @@ repos:
     description: "Codex++ tweak system for the Codex desktop app"
     language: "JavaScript"
     topics: []
-    stars_fact: 3771
+    stars_fact: 3774
     first_seen: "2026-10-16T08:25:05.455247+00:00"
     last_push: "2026-10-15"
   - name: "codex-subscription-router"
@@ -94,7 +94,7 @@ repos:
     description: null
     language: "Go"
     topics: []
-    stars_fact: 410
+    stars_fact: 409
     first_seen: "2026-09-04T06:00:06.750937+00:00"
     last_push: "2026-10-11"
   - name: "codexplusplus-horizontal-tabs"

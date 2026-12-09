@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [0, 1, 4, 2, 1, 1, 4, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 4, 2, 1, 2, 3, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-08"
   - name: "pi-config"
     title: "pi-config"
     description: null

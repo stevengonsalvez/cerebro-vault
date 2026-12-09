@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "c7d59e96ede9112e"
-pushes_per_week: [0, 4, 21, 15, 6, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 14, 15, 11, 6, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -102,9 +102,9 @@ repos:
       - "terminal-multiplexer"
       - "tmux"
       - "workspace-manager"
-    stars_fact: 2596
+    stars_fact: 2602
     first_seen: "2026-08-23T06:00:02.975209+00:00"
-    last_push: "2026-12-02"
+    last_push: "2026-12-08"
   - name: "raw-motion"
     title: "raw-motion"
     description: "Motion graphics an AI can actually write. No animation library — one seek(t) function, rendered at 60fps with real motion blur and a synthesized soundtrack."

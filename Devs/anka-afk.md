@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [0, 1, 2, 0, 0, 0, 4, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [1, 0, 2, 0, 0, 2, 2, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -87,20 +87,9 @@ repos:
       - "meme"
       - "python"
       - "webui"
-    stars_fact: 577
+    stars_fact: 581
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "Inferring-Intelligence"
-    title: "Inferring-Intelligence"
-    description: "《推断智能》资源仓库"
-    language: null
-    topics:
-      - "ai"
-      - "llm"
-      - "resources"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-09"
   - name: "astrbot_sowing_discord"
     title: "astrbot_sowing_discord"
     description: "搬史自动化新时代!"
@@ -111,9 +100,42 @@ repos:
       - "automation"
       - "python"
       - "qq-bot"
-    stars_fact: 619
+    stars_fact: 617
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-02"
+  - name: "blue-fat-fish-meme-pack"
+    title: "blue-fat-fish-meme-pack"
+    description: "蓝色大肥鱼动态表情包，适配 AstrBot Meme Manager"
+    language: null
+    topics:
+      - "astrbot"
+      - "astrbot-meme-pack"
+      - "meme-pack"
+    stars_fact: 16
+    first_seen: null
+    last_push: "2026-09-06"
+  - name: "clover-days-meme-pack"
+    title: "clover-days-meme-pack"
+    description: "Clover Days 鹰仓杏铃表情包，适配 AstrBot Meme Manager"
+    language: null
+    topics:
+      - "astrbot"
+      - "astrbot-meme-pack"
+      - "meme-pack"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-09-04"
+  - name: "Inferring-Intelligence"
+    title: "Inferring-Intelligence"
+    description: "《推断智能》资源仓库"
+    language: null
+    topics:
+      - "ai"
+      - "llm"
+      - "resources"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-06"
   - name: "anka-afk.github.io"
     title: "anka-afk.github.io"
     description: "Anka 的个人博客源码（mxts.jiujiuer.xyz）。"
@@ -124,28 +146,7 @@ repos:
       - "personal-website"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-29"
-  - name: "sowing-discord-hub"
-    title: "sowing-discord-hub"
-    description: "搬史自动化 2.0 中心站：FastAPI Hub、Vue 3 极速审核台（浏览器 Canvas 切片）与单号投稿群采集器"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-27"
-  - name: "foliotex"
-    title: "foliotex"
-    description: "Editorial-paper workbench for AI answers — render full Markdown, LaTeX & tables, click or select to copy cleanly into Obsidian & Typora."
-    language: "HTML"
-    topics:
-      - "latex"
-      - "markdown"
-      - "math"
-      - "obsidian"
-      - "typora"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-12-05"
 ---
 
 # anka-afk

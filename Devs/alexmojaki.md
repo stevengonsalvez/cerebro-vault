@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [0, 0, 0, 1, 3, 6, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 1, 0, 3, 6, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -86,9 +86,46 @@ repos:
       - "learning"
       - "learning-by-doing"
       - "python"
-    stars_fact: 1563
+    stars_fact: 1566
     first_seen: null
     last_push: "2026-05-09"
+  - name: "executing"
+    title: "executing"
+    description: "Get information about what a Python frame is currently doing, particularly the AST node being executed"
+    language: "Python"
+    topics:
+      - "python"
+    stars_fact: 406
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "snoop"
+    title: "snoop"
+    description: "A powerful set of Python debugging tools, based on PySnooper"
+    language: "Python"
+    topics:
+      - "debugger"
+      - "debugging"
+      - "debugging-tools"
+      - "logging"
+      - "python"
+    stars_fact: 1462
+    first_seen: null
+    last_push: "2026-07-18"
+  - name: "sorcery"
+    title: "sorcery"
+    description: "Dark magic delights in Python"
+    language: "Python"
+    topics:
+      - "ast"
+      - "language-extension"
+      - "language-extensions"
+      - "magic"
+      - "python"
+      - "python-ast"
+      - "python3"
+    stars_fact: 430
+    first_seen: null
+    last_push: "2021-11-11"
   - name: "birdseye"
     title: "birdseye"
     description: "Graphical Python debugger which lets you easily view the values of all evaluated expressions"
@@ -100,7 +137,7 @@ repos:
       - "debugging"
       - "python"
       - "python-debugger"
-    stars_fact: 1773
+    stars_fact: 1774
     first_seen: null
     last_push: "2026-01-11"
   - name: "quiggles"
@@ -121,39 +158,6 @@ repos:
     stars_fact: 7
     first_seen: null
     last_push: "2024-12-07"
-  - name: "executing"
-    title: "executing"
-    description: "Get information about what a Python frame is currently doing, particularly the AST node being executed"
-    language: "Python"
-    topics:
-      - "python"
-    stars_fact: 405
-    first_seen: null
-    last_push: "2026-11-30"
-  - name: "heartrate"
-    title: "heartrate"
-    description: "Simple real time visualisation of the execution of a Python program."
-    language: "Python"
-    topics:
-      - "debugger"
-      - "python"
-      - "visualization"
-    stars_fact: 1842
-    first_seen: null
-    last_push: "2021-11-13"
-  - name: "snoop"
-    title: "snoop"
-    description: "A powerful set of Python debugging tools, based on PySnooper"
-    language: "Python"
-    topics:
-      - "debugger"
-      - "debugging"
-      - "debugging-tools"
-      - "logging"
-      - "python"
-    stars_fact: 1460
-    first_seen: null
-    last_push: "2026-07-18"
 ---
 
 # alexmojaki

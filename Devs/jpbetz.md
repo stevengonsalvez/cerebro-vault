@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [0, 2, 1, 1, 2, 3, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 2, 1, 1, 2, 4, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "validation-admission-policy-examples"
+    title: "validation-admission-policy-examples"
+    description: "A directory of various validating admission policies"
+    language: "Shell"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2022-12-02"
+  - name: "validation-gen"
+    title: "validation-gen"
+    description: "Dev branch for declarative validation"
+    language: "Go"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-02-20"
   - name: "atepg-change-feed-perf"
     title: "atepg-change-feed-perf"
     description: null
@@ -109,22 +125,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-25"
-  - name: "synthesis.js"
-    title: "synthesis.js"
-    description: "A content synthesis library for for WebGL and three.js."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 8
-    first_seen: null
-    last_push: "2015-01-30"
-  - name: "apiserver-storm"
-    title: "apiserver-storm"
-    description: null
-    language: "Go"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-19"
 ---
 
 # jpbetz

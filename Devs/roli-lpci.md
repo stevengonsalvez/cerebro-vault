@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "0eec722f11509f67"
   - "3cb7ff1cdcf97c6b"
@@ -19,7 +19,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [24, 36, 51, 7, 0, 4, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [27, 44, 40, 7, 0, 4, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -109,7 +109,35 @@ repos:
       - "python"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-09-29"
+    last_push: "2026-12-08"
+  - name: "quick-gate-python"
+    title: "quick-gate-python"
+    description: "quick-gate-python (PyPI: pygate-ci) is a deterministic Python CI quality gate that normalizes Ruff, Pyright, and pytest results into one fail-fast decision, attempts bounded auto-repair, and escalates with machine-readable evidence for humans or agents when it cannot finish safely. A gate-and-escalate wrapper, not a lint dashboard."
+    language: "Python"
+    topics:
+      - "agent-skills"
+      - "ai-agents"
+      - "ai-reliability"
+      - "auto-repair"
+      - "ci"
+      - "ci-cd"
+      - "claude-code-plugin"
+      - "cli"
+      - "code-quality"
+      - "gemini-cli-extension"
+      - "github-actions"
+      - "hermes-labs"
+      - "linting"
+      - "llmops"
+      - "pre-commit"
+      - "pypi"
+      - "pyright"
+      - "pytest"
+      - "python"
+      - "quality-gate"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-08"
   - name: "roli-lpci"
     title: "roli-lpci"
     description: "Roli Bosch, founder of Hermes Labs. Philosophy of language applied to how AI systems are instructed and evaluated. Research, open-source tools, upstream fixes."
@@ -117,7 +145,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-10-20"
+    last_push: "2026-12-08"
   - name: "agent-trash-guard"
     title: "agent-trash-guard"
     description: "Recoverable deletion guard and trash workflow for Claude Code, Codex, and Gemini CLI agents"
@@ -186,34 +214,6 @@ repos:
       - "preflight"
       - "python"
       - "quality-gate"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-09-29"
-  - name: "intent-verify"
-    title: "intent-verify"
-    description: "intent-verify is a deterministic, zero-LLM CLI that checks whether a repo's source still lexically covers the acceptance items in a markdown spec, INTENT.md, or handoff doc, returning verified, partial, or missing. A fast guardrail for catching spec-vs-code drift before review, release, or handoff. Lexical coverage, not semantic proof."
-    language: "Python"
-    topics:
-      - "agent-skills"
-      - "ai-agents"
-      - "ai-reliability"
-      - "ci"
-      - "claude-code-plugin"
-      - "cli"
-      - "code-quality"
-      - "developer-tools"
-      - "drift-detection"
-      - "gemini-cli-extension"
-      - "github-actions"
-      - "hermes-labs"
-      - "llm"
-      - "python"
-      - "requirements-traceability"
-      - "spec"
-      - "spec-drift"
-      - "static-analysis"
-      - "verification"
-      - "zero-llm"
     stars_fact: 1
     first_seen: null
     last_push: "2026-09-29"

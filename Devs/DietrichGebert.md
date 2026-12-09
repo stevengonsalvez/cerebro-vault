@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "38c3408d933af173"
 pushes_per_week: [0, 0, 0, 12, 5, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -92,7 +92,7 @@ repos:
       - "llm"
       - "prompt-engineering"
       - "yagni"
-    stars_fact: 203165
+    stars_fact: 207449
     first_seen: "2026-08-26T06:00:04.229087+00:00"
     last_push: "2026-11-22"
   - name: "DietrichGebert"
@@ -102,7 +102,7 @@ repos:
     topics: []
     stars_fact: 49
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
 ---
 
 # DietrichGebert

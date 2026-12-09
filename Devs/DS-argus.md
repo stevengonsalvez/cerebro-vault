@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [2, 13, 3, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 11, 3, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,25 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "dotfiles"
+    title: "dotfiles"
+    description: "Nord macOS dotfiles with Ghostty, tmux, Neovim, AeroSpace, and SketchyBar."
+    language: "Shell"
+    topics:
+      - "aerospace"
+      - "dotfiles"
+      - "ghostty"
+      - "macos"
+      - "neovim"
+      - "nord"
+      - "sketchybar"
+      - "starship"
+      - "tmux"
+      - "yazi"
+      - "zsh"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-10-25"
   - name: "herdr-selection-actions"
     title: "herdr-selection-actions"
     description: "Herdr plugin for opening selected HTTP(S) URLs and explicitly searching selected text"
@@ -101,25 +120,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-08"
-  - name: "dotfiles"
-    title: "dotfiles"
-    description: "Nord macOS dotfiles with Ghostty, tmux, Neovim, AeroSpace, and SketchyBar."
-    language: "Shell"
-    topics:
-      - "aerospace"
-      - "dotfiles"
-      - "ghostty"
-      - "macos"
-      - "neovim"
-      - "nord"
-      - "sketchybar"
-      - "starship"
-      - "tmux"
-      - "yazi"
-      - "zsh"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-10-25"
   - name: "finance-digest"
     title: "finance-digest"
     description: "Telegram finance digest collector and AI summarizer"

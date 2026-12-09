@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "635453fe3b6ecc12"
-pushes_per_week: [2, 76, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 75, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -93,9 +93,9 @@ repos:
       - "memory"
       - "nous-research"
       - "skills"
-    stars_fact: 6105
+    stars_fact: 6148
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-07"
   - name: "council-of-high-intelligence"
     title: "council-of-high-intelligence"
     description: "Structured multi-perspective deliberation for hard decisions. Run full councils, focused triads, or duo debates across Claude Code, Codex, Gemini CLI, and OpenCode."
@@ -115,37 +115,17 @@ repos:
       - "opencode"
       - "prompt-engineering"
       - "structured-debate"
-    stars_fact: 4936
+    stars_fact: 4951
     first_seen: "2026-06-30T06:00:04.278254+00:00"
-    last_push: "2026-12-02"
-  - name: "lacp"
-    title: "lacp"
-    description: "Local-first policy, evidence, memory, and recovery controls for Claude, Codex, Hermes, and other CLI coding agents."
-    language: "Shell"
-    topics:
-      - "agent-harness"
-      - "ai-agents"
-      - "claude-code"
-      - "codex"
-      - "control-plane"
-      - "hermes"
-      - "local-first"
-    stars_fact: 311
+    last_push: "2026-12-07"
+  - name: "llmquota"
+    title: "llmquota"
+    description: "Fun terminal roster for Claude / Codex / Cursor / Grok rate limits"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 54
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "unmachined"
-    title: "unmachined"
-    description: "Anti-AI-slop agent skill: makes text read written and UI look made, not generated. Deterministic scanners + severity-tiered tell catalogs."
-    language: "Python"
-    topics:
-      - "ai-writing"
-      - "anti-slop"
-      - "claude-code"
-      - "llm"
-      - "skill"
-    stars_fact: 14
-    first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-03"
   - name: "awesome-agent-cortex"
     title: "awesome-agent-cortex"
     description: "Curated map of AI agent frameworks, protocols, runtimes, skills, memory, identity, security, evaluation, and commerce."
@@ -160,22 +140,39 @@ repos:
       - "knowledge-graphs"
       - "mcp"
       - "solana"
-    stars_fact: 235
+    stars_fact: 238
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "agent-security"
-    title: "agent-security"
-    description: "Deterministic safety gates for repositories touched by coding agents and automation."
+    last_push: "2026-12-07"
+  - name: "xint-rs"
+    title: "xint-rs"
+    description: "X Intelligence CLI — search, monitor, analyze, and engage on X/Twitter. Single Rust binary, 2.5MB, <5ms startup. AI agent skill."
+    language: "Rust"
+    topics:
+      - "ai-agents"
+      - "cli"
+      - "osint"
+      - "rust"
+      - "solana"
+      - "twitter"
+      - "x"
+    stars_fact: 31
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "lacp"
+    title: "lacp"
+    description: "Local-first policy, evidence, memory, and recovery controls for Claude, Codex, Hermes, and other CLI coding agents."
     language: "Shell"
     topics:
-      - "agent-security"
-      - "github-cli"
-      - "prompt-injection"
-      - "secret-scanning"
-      - "supply-chain-security"
-    stars_fact: 8
+      - "agent-harness"
+      - "ai-agents"
+      - "claude-code"
+      - "codex"
+      - "control-plane"
+      - "hermes"
+      - "local-first"
+    stars_fact: 312
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-02"
 ---
 
 # 0xNyk

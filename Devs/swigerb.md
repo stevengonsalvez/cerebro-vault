@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [0, 5, 45, 241, 81, 37, 6, 0, 0, 0, 2, 0, 1]
+pushes_per_week: [0, 7, 44, 240, 87, 34, 3, 0, 0, 0, 2, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -94,7 +94,7 @@ repos:
       - "wslc"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-08"
   - name: "gh-ledger"
     title: "gh-ledger"
     description: "A local ledger of what GitHub Copilot costs you, by repository, branch, PR, model, agent, and prompt: AI credits, Foundry BYOK spend, and local-model savings. A GitHub CLI extension with no Docker or cloud service, and no prompt content stored."
@@ -136,7 +136,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-18"
+    last_push: "2026-12-03"
   - name: "squad-pod"
     title: "squad-pod"
     description: "Pixel art office where your Squad AI agents come to life as animated characters — adapted from pixel-agents for Brady Gaster's Squad"

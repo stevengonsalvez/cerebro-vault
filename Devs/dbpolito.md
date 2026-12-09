@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [0, 0, 8, 3, 0, 1, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [0, 0, 9, 2, 1, 0, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "opencode-board"
+    title: "opencode-board"
+    description: "A global Kanban task board for OpenCode Desktop"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "opencode-before-after"
+    title: "opencode-before-after"
+    description: "Before-and-after screenshot comparisons for OpenCode Desktop and Rune"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-07"
   - name: "opencode-server-stats"
     title: "opencode-server-stats"
     description: "Live server health and project activity for OpenCode Desktop"
@@ -84,15 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-11"
-  - name: "opencode-board"
-    title: "opencode-board"
-    description: "A global Kanban task board for OpenCode Desktop"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-11"
+    last_push: "2026-12-04"
   - name: "opencode-ci"
     title: "opencode-ci"
     description: "OpenCode V2 runner for CI with subagent logs"
@@ -108,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-04"
   - name: "cardapiocidade-app"
     title: "cardapiocidade-app"
     description: null
@@ -117,14 +125,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2025-10-11"
-  - name: "Fuel-Message"
-    title: "Fuel-Message"
-    description: "Handle all system messages (alerts) easily with this lightweight package."
-    language: "PHP"
-    topics: []
-    stars_fact: 20
-    first_seen: null
-    last_push: "2013-10-01"
 ---
 
 # dbpolito

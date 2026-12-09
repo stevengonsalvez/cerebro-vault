@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [1, 0, 3, 5, 1, 0, 3, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 1, 2, 5, 1, 3, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,67 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "lyric-card-maker"
+    title: "lyric-card-maker"
+    description: "[ENG] Browser-based vertical scrolling lyric card, transparent video, and subtitle (.srt / .exo) generator from .lrc files / [JPN] .lrc 歌詞ファイルから縦スクロール歌詞カード・透過動画・字幕 (.srt / .exo) をブラウザ上で生成・書き出しできる静的 Web アプリ"
+    language: "JavaScript"
+    topics:
+      - "aviutl"
+      - "canvas"
+      - "exo"
+      - "github-pages"
+      - "lrc"
+      - "lyric-video"
+      - "lyrics"
+      - "srt"
+      - "subtitle"
+      - "transparent-video"
+      - "webcodecs"
+      - "webm"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-07"
+  - name: "DocsAuditor"
+    title: "DocsAuditor"
+    description: "[ENG] An LSP-based tool to automatically audit and sync markdown specifications with code. / [JPN] Markdown仕様書とコードの整合性をASTで自動監査・同期するLSPツール。"
+    language: "Rust"
+    topics:
+      - "agentic-coding"
+      - "ast"
+      - "l21m"
+      - "language-server"
+      - "lsp"
+      - "markdown"
+      - "rust"
+      - "tree-sitter"
+      - "typescript"
+      - "vscode-extension"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-08-11"
+  - name: "keison"
+    title: "keison"
+    description: "[ENG]A 2D box-drawing tree config format (.kkf) built for human readability, with zero-dependency Python parser, CST formatter, semantic diff, and wired viewer. / [JPN]目に優しく手に優しくない罫線構造化フォーマット（.kkf）。外部依存ゼロのPythonパーサ・CST保持フォーマッタ・構造diff・物理配線ビューア"
+    language: "Python"
+    topics:
+      - "box-drawing"
+      - "cli"
+      - "config-format"
+      - "configuration"
+      - "cst"
+      - "data-format"
+      - "formatter"
+      - "keison"
+      - "kkf"
+      - "linter"
+      - "parser"
+      - "python"
+      - "semantic-diff"
+      - "tree"
+      - "unicode"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
   - name: "ggrks"
     title: "ggrks"
     description: "[ENG]An AI agent skill that enforces web search, primary-source verification, and dead-link checking instead of relying on outdated internal knowledge. / [JPN]古い内部知識に頼らずWeb検索・一次ソースの裏付け・リンク生存確認を徹底させるAIエージェントスキル"
@@ -112,7 +173,7 @@ repos:
       - "prompt-engineering"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-06"
   - name: "Windows-Gosk-Manager"
     title: "Windows-Gosk-Manager"
     description: "[ENG]Lightweight TUI task manager for Windows written in Go / [JPN]Go製のWindows向け軽量TUIタスクマネージャー"
@@ -133,60 +194,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-29"
-  - name: "windmill-branch-mining-support"
-    title: "windmill-branch-mining-support"
-    description: "[ENG]Client-side Fabric mod providing 3D visual guides and distance HUD for windmill-style branch mining. / [JPN]風車型ブランチマイニングの3Dガイドと残り距離HUDを表示するクライアントサイドFabric MOD"
-    language: "Kotlin"
-    topics:
-      - "branch-mining"
-      - "client-side"
-      - "fabric"
-      - "fabric-mod"
-      - "fabricmc"
-      - "hud"
-      - "kotlin"
-      - "minecraft"
-      - "minecraft-java-edition"
-      - "minecraft-mod"
-      - "mining"
-      - "qol"
-      - "utility-mod"
-      - "windmill-mining"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-29"
-  - name: "absolutely-ui-text-rules"
-    title: "absolutely-ui-text-rules"
-    description: "UIテキスト作成時に開発環境向け情報とユーザー向け公開情報を整理するためのAgent Skill"
-    language: null
-    topics:
-      - "agent-skills"
-      - "cli"
-      - "gui"
-      - "tui"
-      - "ui-text"
-      - "ux-writing"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-28"
-  - name: "explorations-in-documentation"
-    title: "explorations-in-documentation"
-    description: "[ENG]A research inquiry and agent skill on information architecture, cognitive engineering, and evidence-based documentation design / [JPN]認知工学・形式論理学・説得工学の知見に基づくドキュメント設計原則の探求とエージェントスキル"
-    language: "Python"
-    topics:
-      - "agent-skill"
-      - "cognitive-load"
-      - "document-design"
-      - "documentation"
-      - "guidelines"
-      - "information-architecture"
-      - "llm"
-      - "readme"
-      - "research"
-      - "technical-writing"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-23"
 ---
 
 # DovahkiinYuzuko

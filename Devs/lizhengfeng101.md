@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "c489e6fb5febf2ab"
   - "d1946b21c02e5fa5"
-pushes_per_week: [2, 7, 6, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 7, 5, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -80,6 +80,14 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "contributor-christmas-tree"
+    title: "contributor-christmas-tree"
+    description: "Turn the people behind a GitHub project into a shareable Christmas tree. Built for GitHub Pages, with no backend or tokens."
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
   - name: "open-source-maintainer-skills"
     title: "open-source-maintainer-skills"
     description: "Reusable skills and commands for maintaining open-source projects, with one-command sync to keep them up to date."

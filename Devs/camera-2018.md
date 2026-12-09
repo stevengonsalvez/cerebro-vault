@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "78a5846a75cc0fbb"
 pushes_per_week: [3, 5, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,40 +77,6 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "FastBrain-9B"
-    title: "FastBrain-9B"
-    description: "FastBrain-9B: Non-autoregressive System-1 structured decision model — inference, training and evaluation code."
-    language: null
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-12"
-  - name: "camera-2018"
-    title: "camera-2018"
-    description: "Config files for my GitHub profile."
-    language: null
-    topics:
-      - "config"
-      - "github-config"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-30"
-  - name: "astrbot_plugin_fastbrain_proactive"
-    title: "astrbot_plugin_fastbrain_proactive"
-    description: "AstrBot 主动回复判断插件：FastBrain-9B SystemOne 分类，沿用会话模型，默认观察模式"
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-16"
-  - name: "astrbot_plugin_eyewitness_memory"
-    title: "astrbot_plugin_eyewitness_memory"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-14"
   - name: "hdu-cs-wiki"
     title: "hdu-cs-wiki"
     description: "HDU 计算机科学讲义 如果对你🫵的学习📚有帮助，还请点亮一下 Star 🌟 哦~ 万分感谢！"
@@ -131,9 +97,43 @@ repos:
       - "technical"
       - "typescript"
       - "vitepress"
-    stars_fact: 265
+    stars_fact: 266
     first_seen: null
     last_push: "2026-11-29"
+  - name: "FastBrain-9B"
+    title: "FastBrain-9B"
+    description: "FastBrain-9B: Non-autoregressive System-1 structured decision model — inference, training and evaluation code."
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-12"
+  - name: "camera-2018"
+    title: "camera-2018"
+    description: "Config files for my GitHub profile."
+    language: null
+    topics:
+      - "config"
+      - "github-config"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-07"
+  - name: "astrbot_plugin_fastbrain_proactive"
+    title: "astrbot_plugin_fastbrain_proactive"
+    description: "AstrBot 主动回复判断插件：FastBrain-9B SystemOne 分类，沿用会话模型，默认观察模式"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-16"
+  - name: "astrbot_plugin_eyewitness_memory"
+    title: "astrbot_plugin_eyewitness_memory"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-14"
   - name: "astrbot_plugin_animatedemoji"
     title: "astrbot_plugin_animatedemoji"
     description: null

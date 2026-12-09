@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "576c6507cbdd1cf3"
   - "c87b77df69f1bb71"
-pushes_per_week: [5, 3, 7, 5, 3, 1, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [5, 3, 7, 5, 4, 0, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,14 +79,43 @@ reasons:
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "herdr-browser"
+    title: "herdr-browser"
+    description: "Render a real Chromium view inside a Herdr pane and drive it over CDP."
+    language: "TypeScript"
+    topics:
+      - "browser"
+      - "browser-automation"
+      - "cdp"
+      - "chromium"
+      - "herdr-plugin"
+      - "kitty-graphics"
+      - "terminal"
+    stars_fact: 364
+    first_seen: null
+    last_push: "2026-08-22"
   - name: "pi-extensions"
     title: "pi-extensions"
     description: "Extensions for pi, the terminal-based coding agent"
     language: "TypeScript"
     topics: []
-    stars_fact: 580
+    stars_fact: 586
     first_seen: null
     last_push: "2026-11-04"
+  - name: "claudify"
+    title: "claudify"
+    description: "AI-powered Spotify playlist generator using Claude API. Create personalized playlists from text prompts or transform your liked songs into curated collections. Seamlessly blends AI creativity with music discovery."
+    language: "TypeScript"
+    topics:
+      - "ai"
+      - "claude"
+      - "claude-ai"
+      - "claude-api"
+      - "spotify"
+      - "spotify-api"
+    stars_fact: 35
+    first_seen: null
+    last_push: "2024-07-22"
   - name: "unity-bridge"
     title: "unity-bridge"
     description: "Minimal HTTP bridge for AI-driven Unity Editor control. Single C# file, no dependencies."
@@ -103,21 +132,6 @@ repos:
     stars_fact: 84
     first_seen: null
     last_push: "2026-10-23"
-  - name: "herdr-browser"
-    title: "herdr-browser"
-    description: "Render a real Chromium view inside a Herdr pane and drive it over CDP."
-    language: "TypeScript"
-    topics:
-      - "browser"
-      - "browser-automation"
-      - "cdp"
-      - "chromium"
-      - "herdr-plugin"
-      - "kitty-graphics"
-      - "terminal"
-    stars_fact: 363
-    first_seen: null
-    last_push: "2026-08-22"
   - name: "herdr-plugin-github-start"
     title: "herdr-plugin-github-start"
     description: "Herdr plugin that starts Codex or Claude from a GitHub issue, PR, or discussion"
@@ -127,20 +141,6 @@ repos:
     stars_fact: 17
     first_seen: null
     last_push: "2026-08-31"
-  - name: "claudify"
-    title: "claudify"
-    description: "AI-powered Spotify playlist generator using Claude API. Create personalized playlists from text prompts or transform your liked songs into curated collections. Seamlessly blends AI creativity with music discovery."
-    language: "TypeScript"
-    topics:
-      - "ai"
-      - "claude"
-      - "claude-ai"
-      - "claude-api"
-      - "spotify"
-      - "spotify-api"
-    stars_fact: 36
-    first_seen: null
-    last_push: "2024-07-22"
 ---
 
 # ogulcancelik

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [1, 0, 1, 2, 6, 1, 5, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 0, 1, 2, 7, 1, 4, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,65 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "diabetes-prediction-stacking"
+    title: "diabetes-prediction-stacking"
+    description: "Predicts diabetes from 8 health measurements by stacking six classifiers. Code for our 2021 paper."
+    language: "Jupyter Notebook"
+    topics:
+      - "classification"
+      - "diabetes-prediction"
+      - "ensemble-learning"
+      - "jupyter-notebook"
+      - "machine-learning"
+      - "pima-indians-diabetes"
+      - "python"
+      - "scikit-learn"
+      - "stacking"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "cpu-scheduling-algorithms"
+    title: "cpu-scheduling-algorithms"
+    description: "CPU Scheduling Algorithms Visualization - IEEE Research Paper Implementation"
+    language: "JavaScript"
+    topics:
+      - "algorithms"
+      - "cpu-scheduling"
+      - "educational"
+      - "gantt-chart"
+      - "javascript"
+      - "operating-systems"
+      - "round-robin"
+      - "visualization"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "rubiks-cube"
+    title: "rubiks-cube"
+    description: "A speedcubing timer in your browser that shows each scramble on a 3D cube, from 2x2 to 7x7."
+    language: "JavaScript"
+    topics:
+      - "javascript"
+      - "pwa"
+      - "rubiks-cube"
+      - "speedcubing"
+      - "threejs"
+      - "timer"
+      - "visualizer"
+      - "vite"
+      - "wca"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "confidence-weighted-kg"
+    title: "confidence-weighted-kg"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
 ---
 
 # jayhemnani9910

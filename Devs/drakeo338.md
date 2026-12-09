@@ -10,12 +10,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "4d1450729e6ff44d"
   - "edb3a626875732de"
-pushes_per_week: [0, 1, 8, 14, 3, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 9, 13, 3, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -87,7 +87,51 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-09"
+  - name: "quotafit"
+    title: "quotafit"
+    description: "Learn what each Claude model/token kind costs against your Claude Code subscription limits, fitted from your own usage data"
+    language: "Python"
+    topics:
+      - "claude"
+      - "claude-code"
+      - "cli"
+      - "python"
+      - "rate-limit"
+      - "usage"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-09-25"
+  - name: "skillprobe"
+    title: "skillprobe"
+    description: "Lint agent skills for triggering quality, per-turn context cost, and name collisions."
+    language: "Python"
+    topics:
+      - "agent-skills"
+      - "ai-agents"
+      - "claude-code"
+      - "developer-tools"
+      - "linter"
+      - "python"
+      - "static-analysis"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-25"
+  - name: "hookprobe"
+    title: "hookprobe"
+    description: "Lint Claude Code hooks against the real 33-event schema — unknown events, tool-name casing that silently never matches, matchers on events that ignore them."
+    language: "Python"
+    topics:
+      - "ai-agents"
+      - "claude-code"
+      - "developer-tools"
+      - "hooks"
+      - "linter"
+      - "python"
+      - "static-analysis"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-17"
 ---
 
 # drakeo338

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [3, 0, 13, 22, 14, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 0, 13, 22, 15, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "agents"
+    title: "agents"
+    description: "Shared configuration and a sync tool for AI coding agents on macOS and Linux."
+    language: "Python"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-09"
   - name: "raydian-releases"
     title: "raydian-releases"
     description: null
@@ -84,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-05"
   - name: "nurpkgs"
     title: "nurpkgs"
     description: "annt's personal NUR (nixpkgs) repository"
@@ -92,15 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "agents"
-    title: "agents"
-    description: "Configurations for LLM Harnesses"
-    language: "Python"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
   - name: "_nixrice"
     title: "_nixrice"
     description: "@anntnzrb's *nix environment; managed by the Nix ecosystem"
@@ -110,7 +110,7 @@ repos:
       - "nix"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
   - name: "xi"
     title: "xi"
     description: "Deterministic EA SPORTS FC 27 lineup picker: CLI and static site"

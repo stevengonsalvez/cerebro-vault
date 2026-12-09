@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
@@ -78,14 +78,14 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "devtwin-git-coverage"
-    title: "devtwin-git-coverage"
-    description: "DevTwin: benchmark spec and harness for 'A Git-Coverage Metric Saturates When Scoring a Developer Twin' (code and cohort-level aggregates only; no per-person data)"
+  - name: "mcp-patterns-icsme2026"
+    title: "mcp-patterns-icsme2026"
+    description: "Replication package for: MCP Server Architecture Patterns for LLM-Integrated Applications (ICSME 2026 Industry Track)"
     language: "Python"
     topics: []
-    stars_fact: 0
+    stars_fact: 6
     first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-10-19"
   - name: "okc-muse-spark-evidence"
     title: "okc-muse-spark-evidence"
     description: "Carson Rodrigues' evidence record for the paper \"Matching the Judge's Inputs Changes Which Kernel Gains Read True\": ledger, committed gates, judged profiles and scripts from an agent-driven kernel campaign (Open Kernel Challenge 2026)"
@@ -100,6 +100,14 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-28"
+  - name: "devtwin-git-coverage"
+    title: "devtwin-git-coverage"
+    description: "DevTwin: benchmark spec and harness for 'A Git-Coverage Metric Saturates When Scoring a Developer Twin' (code and cohort-level aggregates only; no per-person data)"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-29"
   - name: "k12-misconception-vlm"
     title: "k12-misconception-vlm"
     description: "Open-weights students, reader and fusion for the Kaggle K-12 misconception competition: code and synthetic tests only (no data, weights or labels). Apache-2.0."
@@ -132,14 +140,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-25"
-  - name: "pf-nikaalo"
-    title: "pf-nikaalo"
-    description: "Reject-proof your PF claim — independent civic prototype for Build What Moves India (Aug 2026). Not EPFO."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
 ---
 
 # rodriguescarson

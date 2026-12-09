@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "541318303a272608"
   - "d1946b21c02e5fa5"
-pushes_per_week: [0, 8, 2, 0, 3, 0, 4, 0, 0, 2, 0, 0, 0]
+pushes_per_week: [0, 9, 1, 0, 3, 1, 3, 0, 0, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -104,9 +104,9 @@ repos:
       - "reinforcement-learning"
       - "transformers"
       - "tutorial"
-    stars_fact: 1382
+    stars_fact: 1398
     first_seen: null
-    last_push: "2026-11-28"
+    last_push: "2026-12-07"
   - name: "goofish-cli"
     title: "goofish-cli"
     description: "闲鱼 CLI · 原生支持 MCP · 为 AI Agent 而生 | Goofish (Xianyu) automation CLI · MCP-ready · Built for AI Agents"
@@ -123,34 +123,25 @@ repos:
       - "typer"
       - "websocket"
       - "xianyu"
-    stars_fact: 526
+    stars_fact: 548
     first_seen: null
     last_push: "2026-12-01"
-  - name: "open-tag"
-    title: "open-tag"
-    description: "Open-source, self-hostable alternative to Claude Tag — a Slack-style workspace where your team and its AI agents (Claude Code, Codex, GitHub Copilot, and more) work as teammates in channels, threads, DMs, and shared tasks. Your data stays on your machines."
-    language: "TypeScript"
-    topics:
-      - "agentic-workflows"
-      - "agents"
-      - "ai-agents"
-      - "chatops"
-      - "claude-code"
-      - "claude-tag"
-      - "codex"
-      - "collaboration"
-      - "llm"
-      - "local-first"
-      - "loop-engineering"
-      - "multi-agent"
-      - "openai-codex"
-      - "self-hosted"
-      - "slack-alternative"
-      - "typescript"
-      - "websocket"
-    stars_fact: 221
+  - name: "self-hosted-vpn"
+    title: "self-hosted-vpn"
+    description: "Domainless single-tenant VPS proxy skill (VLESS Reality + Hysteria2, Let's Encrypt IP cert subscriptions, and slot-decoupled desktop/mobile routing)"
+    language: "Python"
+    topics: []
+    stars_fact: 3
     first_seen: null
-    last_push: "2026-08-22"
+    last_push: "2026-11-17"
+  - name: "weixin_search_mcp"
+    title: "weixin_search_mcp"
+    description: "微信公众号搜索，及文章内容获取，大模型mcp服务"
+    language: "Python"
+    topics: []
+    stars_fact: 208
+    first_seen: null
+    last_push: "2026-08-17"
   - name: "Loomic"
     title: "Loomic"
     description: "Open-source AI canvas design agent — alternative to Lovart / CapCut Video Studio / Canva AI. Chat-driven image & video generation on an infinite canvas."
@@ -176,25 +167,34 @@ repos:
       - "text-to-video"
       - "typescript"
       - "video-generation"
-    stars_fact: 328
+    stars_fact: 333
     first_seen: null
     last_push: "2026-09-30"
-  - name: "self-hosted-vpn"
-    title: "self-hosted-vpn"
-    description: "Domainless single-tenant VPS proxy skill (VLESS Reality + Hysteria2, Let's Encrypt IP cert subscriptions, and slot-decoupled desktop/mobile routing)"
-    language: "Python"
-    topics: []
-    stars_fact: 2
+  - name: "open-tag"
+    title: "open-tag"
+    description: "Open-source, self-hostable alternative to Claude Tag — a Slack-style workspace where your team and its AI agents (Claude Code, Codex, GitHub Copilot, and more) work as teammates in channels, threads, DMs, and shared tasks. Your data stays on your machines."
+    language: "TypeScript"
+    topics:
+      - "agentic-workflows"
+      - "agents"
+      - "ai-agents"
+      - "chatops"
+      - "claude-code"
+      - "claude-tag"
+      - "codex"
+      - "collaboration"
+      - "llm"
+      - "local-first"
+      - "loop-engineering"
+      - "multi-agent"
+      - "openai-codex"
+      - "self-hosted"
+      - "slack-alternative"
+      - "typescript"
+      - "websocket"
+    stars_fact: 221
     first_seen: null
-    last_push: "2026-11-17"
-  - name: "weixin_search_mcp"
-    title: "weixin_search_mcp"
-    description: "微信公众号搜索，及文章内容获取，大模型mcp服务"
-    language: "Python"
-    topics: []
-    stars_fact: 206
-    first_seen: null
-    last_push: "2026-08-17"
+    last_push: "2026-08-22"
 ---
 
 # fancyboi999

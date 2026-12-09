@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [0, 0, 0, 0, 38, 3, 19, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 0, 41, 2, 17, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -101,7 +101,7 @@ repos:
       - "typescript"
     stars_fact: 17
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-08"
   - name: "ondocs"
     title: "ondocs"
     description: "Open-source Ask AI for your docs, with an MCP server for agents: cited answers on your own model key, from one static index built with your site. No vendor, no vector database. Starlight, Docusaurus and VitePress plugins, Next.js, or one script tag."
@@ -129,7 +129,7 @@ repos:
       - "withastro"
     stars_fact: 13
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
   - name: "onsystem"
     title: "onsystem"
     description: "Keeps coding agents on your design system: catches palette colors, native elements and APIs your system lacks, at every edit and pull request, with the fix. Set it up once in your design-system package; every app in your monorepo gets it."
@@ -174,7 +174,7 @@ repos:
       - "skills"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-06"
   - name: ".github"
     title: ".github"
     description: "Default community files for @dgesteves's public repositories"
@@ -190,7 +190,7 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
 ---
 
 # dgesteves

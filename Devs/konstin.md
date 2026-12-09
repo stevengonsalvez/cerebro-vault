@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [4, 11, 13, 7, 16, 21, 6, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [3, 13, 12, 6, 22, 21, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 79
+    pushes: 78
     distinct_repos: 8
-    active_days: 24
+    active_days: 23
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.2917
-  repo_per_active_day: 0.3333
+  push_per_day: 3.3913
+  repo_per_active_day: 0.3478
   not_owned_ratio: 0.5000
   basename_concentration: 0.2500
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 79
+    pushes: 78
     distinct_repos: 8
-    pushes_per_repo: 9.8750
-    active_days: 24
+    pushes_per_repo: 9.7500
+    active_days: 23
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 24 active days in 90d — pass"
+  - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pep508_rs"
@@ -134,6 +134,6 @@ repos:
 
 # konstin
 
-79 pushes across 8 repositories on 24 active days in the last 90 days of public GitHub push activity.
+78 pushes across 8 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/konstin

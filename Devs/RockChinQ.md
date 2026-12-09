@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [0, 5, 27, 6, 5, 4, 4, 0, 0, 0, 8, 1, 2]
+pushes_per_week: [1, 5, 28, 4, 6, 4, 3, 0, 0, 0, 9, 0, 3]
 windows:
   "7d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 1
-    active_days: 2
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 11
+    pushes: 12
     distinct_repos: 1
-    active_days: 5
+    active_days: 6
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 62
+    pushes: 63
     distinct_repos: 7
-    active_days: 28
+    active_days: 29
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.2143
-  repo_per_active_day: 0.2500
+  push_per_day: 2.1724
+  repo_per_active_day: 0.2414
   not_owned_ratio: 0.8571
   basename_concentration: 0.1429
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 2
+    pushes_per_repo: 3.0000
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 11
+    pushes: 12
     distinct_repos: 1
-    pushes_per_repo: 11.0000
-    active_days: 5
+    pushes_per_repo: 12.0000
+    active_days: 6
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 62
+    pushes: 63
     distinct_repos: 7
-    pushes_per_repo: 8.8571
-    active_days: 28
+    pushes_per_repo: 9.0000
+    active_days: 29
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 28 active days in 90d — pass"
+  - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "free-one-api"
@@ -155,6 +155,6 @@ repos:
 
 # RockChinQ
 
-62 pushes across 7 repositories on 28 active days in the last 90 days of public GitHub push activity.
+63 pushes across 7 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/RockChinQ

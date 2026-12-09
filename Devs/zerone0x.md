@@ -13,14 +13,14 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
   - "4a45ac7a449df20e"
   - "dae9f02535f7c22f"
   - "e6357f1e7e944cc8"
   - "ffccace0ba14fd15"
-pushes_per_week: [0, 1, 0, 1, 1, 1, 1, 0, 1, 2, 2, 0, 0]
+pushes_per_week: [1, 0, 0, 1, 1, 1, 1, 0, 1, 2, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -30,9 +30,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
-    distinct_repos: 4
-    active_days: 4
+    pushes: 4
+    distinct_repos: 3
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,10 +65,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
-    distinct_repos: 4
-    pushes_per_repo: 1.2500
-    active_days: 4
+    pushes: 4
+    distinct_repos: 3
+    pushes_per_repo: 1.3333
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -92,7 +92,25 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-07"
+  - name: "Echo-Backend"
+    title: "Echo-Backend"
+    description: "Echo Social API using Node.JS and Express.JS"
+    language: "JavaScript"
+    topics:
+      - "authentication"
+      - "backend-api"
+      - "expressjs"
+      - "flyio"
+      - "full-stack"
+      - "javascript"
+      - "jwt"
+      - "nodejs"
+      - "passport"
+      - "social-media"
+    stars_fact: 5
+    first_seen: null
+    last_push: "2025-02-25"
   - name: "hearth"
     title: "hearth"
     description: "Self-hosted personal agent host: one isolated cloud desktop per session, built on pi"
@@ -124,24 +142,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-22"
-  - name: "Movie4fun"
-    title: "Movie4fun"
-    description: "Frontend Website like IMDB using React.JS and Redux, TMDB"
-    language: "TypeScript"
-    topics:
-      - "frontend"
-      - "imdb"
-      - "movie-rating-app"
-      - "movie-recommendation-app"
-      - "movies-app-react"
-      - "reactjs"
-      - "redux"
-      - "scss"
-      - "tmdb-api"
-      - "typescript"
-    stars_fact: 10
-    first_seen: null
-    last_push: "2025-04-12"
   - name: "Echo-Frontend"
     title: "Echo-Frontend"
     description: "Echo Social Frontend using Next.JS and TailwindCSS"

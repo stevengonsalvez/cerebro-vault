@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "fb0827c68cc0b5d0"
-pushes_per_week: [4, 2, 4, 24, 1, 0, 10, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 3, 5, 22, 1, 2, 8, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -100,9 +100,20 @@ repos:
       - "qwen"
       - "qwen3"
       - "swift"
-    stars_fact: 677
+    stars_fact: 681
     first_seen: "2026-09-02T06:00:06.666008+00:00"
-    last_push: "2026-11-30"
+    last_push: "2026-12-07"
+  - name: "figma-community-plugins"
+    title: "figma-community-plugins"
+    description: "A collection of trusted community plugins for Figma."
+    language: null
+    topics:
+      - "figma"
+      - "figma-plugins"
+      - "list"
+    stars_fact: 5
+    first_seen: null
+    last_push: "2018-09-15"
   - name: "xstate-react-router"
     title: "xstate-react-router"
     description: "XState connector to React Router."
@@ -131,7 +142,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-02"
   - name: "aven"
     title: "aven"
     description: "Claude Computer Use desktop app built with Tauri and the Vercel AI SDK."
@@ -145,17 +156,6 @@ repos:
     stars_fact: 16
     first_seen: null
     last_push: "2024-10-28"
-  - name: "make-your-own-js-runtime"
-    title: "make-your-own-js-runtime"
-    description: "Run JavaScript from Rust using the Deno Runtime crate"
-    language: "Rust"
-    topics:
-      - "deno"
-      - "js-runtime"
-      - "rust"
-    stars_fact: 29
-    first_seen: null
-    last_push: "2024-12-07"
 ---
 
 # carloslfu

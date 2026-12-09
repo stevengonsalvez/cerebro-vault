@@ -5,40 +5,42 @@ discovered_via: "vault"
 discovered_via_all:
   - "vault"
 provenance_repos:
+  - "get-bb/bb"
   - "ymichael/bb"
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "419a4253687fd7a1"
-pushes_per_week: [8, 11, 28, 60, 2, 12, 6, 1, 1, 2, 1, 0, 0]
+  - "5296c7a0f81cc1ae"
+pushes_per_week: [8, 15, 29, 55, 2, 15, 3, 2, 0, 2, 1, 0, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 3
+    pushes: 1
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "30d":
+    pushes: 4
+    distinct_repos: 1
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 132
+    pushes: 133
     distinct_repos: 3
-    active_days: 31
+    active_days: 32
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 4.2581
-  repo_per_active_day: 0.0968
+  push_per_day: 4.1562
+  repo_per_active_day: 0.0938
   not_owned_ratio: 1.0000
   basename_concentration: 1.0000
   shapes: []
@@ -49,32 +51,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 3
+    pushes: 1
     distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 2
+    pushes_per_repo: 1.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "30d":
+    pushes: 4
+    distinct_repos: 1
+    pushes_per_repo: 4.0000
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 132
+    pushes: 133
     distinct_repos: 3
-    pushes_per_repo: 44.0000
-    active_days: 31
+    pushes_per_repo: 44.3333
+    active_days: 32
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 reasons:
-  - "provenance: 1 vault signal(s) — pass"
-  - "activity: 31 active days in 90d — pass"
+  - "provenance: 2 vault signal(s) — pass"
+  - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "bb-plugins"
@@ -132,6 +134,6 @@ repos:
 
 # ymichael
 
-132 pushes across 3 repositories on 31 active days in the last 90 days of public GitHub push activity.
+133 pushes across 3 repositories on 32 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ymichael

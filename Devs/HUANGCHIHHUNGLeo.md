@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "f8a707d9ac993687"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -82,12 +82,15 @@ repos:
     description: "Let Claude (or any LLM) actually watch a video — scene-aware, deduplicated frames + transcript, from a URL or local file. Runs locally, MIT."
     language: "Python"
     topics:
+      - "agent-skills"
+      - "chatgpt"
       - "claude"
       - "claude-code"
       - "cli"
       - "codex"
       - "codex-cli"
       - "ffmpeg"
+      - "gemini"
       - "keyframe-extraction"
       - "llm"
       - "multimodal"
@@ -97,10 +100,11 @@ repos:
       - "scene-detection"
       - "transcription"
       - "video-analysis"
+      - "video-understanding"
       - "whisper"
-    stars_fact: 2363
+    stars_fact: 2396
     first_seen: "2026-07-03T06:00:07.569198+00:00"
-    last_push: "2026-11-20"
+    last_push: "2026-12-04"
   - name: "claude-memory-framework"
     title: "claude-memory-framework"
     description: "Give Claude Code a structured business memory — 7 categories, why+how-to-apply pattern, session hooks. 讓 Claude Code 記住你的生意，不只是 code。"

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [0, 0, 0, 18, 6, 3, 17, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 18, 9, 1, 16, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ajr_layanqate3"
+    title: "ajr_layanqate3"
+    description: "أجر لا ينقطع - Endless Reward: Arabic-first community platform for dhikr, dua, ayah, and hadith"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-06"
   - name: "nlp-en-de-seq2seq-attention"
     title: "nlp-en-de-seq2seq-attention"
     description: null
@@ -85,14 +93,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-25"
-  - name: "ajr_layanqate3"
-    title: "ajr_layanqate3"
-    description: "أجر لا ينقطع - Endless Reward: Arabic-first community platform for dhikr, dua, ayah, and hadith"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-01"
   - name: "nlp-word-embeddings-assignment2"
     title: "nlp-word-embeddings-assignment2"
     description: "NLP Assignment 2 — Word2Vec Skip-gram vs GloVe, Visualization, and Evaluation"
@@ -124,7 +124,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-06"
 ---
 
 # FekyBaz

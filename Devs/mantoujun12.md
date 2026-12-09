@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [2, 3, 4, 1, 7, 1, 2, 0, 1, 0, 4, 0, 0]
+pushes_per_week: [2, 2, 4, 1, 8, 0, 2, 0, 1, 0, 4, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 25
-    distinct_repos: 9
-    active_days: 17
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    pushes: 24
+    distinct_repos: 8
+    active_days: 16
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.4706
-  repo_per_active_day: 0.5294
-  not_owned_ratio: 0.4444
-  basename_concentration: 0.1111
+  push_per_day: 1.5000
+  repo_per_active_day: 0.5000
+  not_owned_ratio: 0.3750
+  basename_concentration: 0.1250
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 25
-    distinct_repos: 9
-    pushes_per_repo: 2.7778
-    active_days: 17
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    pushes: 24
+    distinct_repos: 8
+    pushes_per_repo: 3.0000
+    active_days: 16
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 17 active days in 90d — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "astrbot_plugin_qqbot_tools"
@@ -143,6 +143,6 @@ repos:
 
 # mantoujun12
 
-25 pushes across 9 repositories on 17 active days in the last 90 days of public GitHub push activity.
+24 pushes across 8 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mantoujun12

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "2a7f0fddd2dac162"
 pushes_per_week: [0, 2, 5, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Kenmege"
+    title: "Kenmege"
+    description: "GitHub profile for Dr Kennedy Umege (NextWave Creators Ltd / The Educating GP)"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
   - name: "hermes-desktop-guide"
     title: "hermes-desktop-guide"
     description: null

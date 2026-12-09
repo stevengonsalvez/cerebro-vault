@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "4a45ac7a449df20e"
 pushes_per_week: [0, 1, 1, 1, 4, 1, 2, 0, 0, 0, 0, 0, 0]
@@ -84,7 +84,7 @@ repos:
     topics:
       - "developer-tools"
       - "git"
-    stars_fact: 784
+    stars_fact: 789
     first_seen: null
     last_push: "2026-11-30"
   - name: "requiredfield"
@@ -117,7 +117,7 @@ repos:
       - "mermaidjs"
     stars_fact: 63
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-09"
   - name: "cardamom"
     title: "cardamom"
     description: "Work tracker for agents with visibility for humans."
@@ -135,7 +135,7 @@ repos:
       - "markdown"
     stars_fact: 5
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-07"
 ---
 
 # abhinav

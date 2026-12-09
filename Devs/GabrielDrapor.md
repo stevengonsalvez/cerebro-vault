@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [2, 10, 0, 18, 1, 11, 1, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [3, 9, 1, 17, 11, 2, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,6 @@ reasons:
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "jcores"
-    title: "jcores"
-    description: "Easily discover and enjoy classic podcast episodes on Gcores"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-06-11"
   - name: "ovid"
     title: "ovid"
     description: "A bilingual Reader. Two languages, one tap."
@@ -93,9 +85,17 @@ repos:
       - "bilingual-reader"
       - "bilingualism"
       - "reader"
-    stars_fact: 66
+    stars_fact: 67
     first_seen: null
     last_push: "2026-11-09"
+  - name: "jcores"
+    title: "jcores"
+    description: "Easily discover and enjoy classic podcast episodes on Gcores"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-06-11"
   - name: "worldtime"
     title: "worldtime"
     description: "See your multi timezones side by side and pick a time range. Single HTML file."

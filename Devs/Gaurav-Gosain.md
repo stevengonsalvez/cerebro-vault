@@ -9,22 +9,22 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "a8880d67c967e370"
-pushes_per_week: [5, 8, 31, 66, 29, 29, 50, 0, 3, 4, 6, 3, 3]
+pushes_per_week: [8, 9, 30, 63, 40, 34, 34, 1, 5, 1, 7, 2, 3]
 windows:
   "7d":
-    pushes: 4
+    pushes: 3
     distinct_repos: 2
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 17
+    pushes: 16
     distinct_repos: 4
-    active_days: 9
+    active_days: 8
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -49,18 +49,18 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 4
+    pushes: 3
     distinct_repos: 2
-    pushes_per_repo: 2.0000
-    active_days: 2
+    pushes_per_repo: 1.5000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 17
+    pushes: 16
     distinct_repos: 4
-    pushes_per_repo: 4.2500
-    active_days: 9
+    pushes_per_repo: 4.0000
+    active_days: 8
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -89,9 +89,9 @@ repos:
       - "llvm"
       - "mlir"
       - "native-code"
-    stars_fact: 137
+    stars_fact: 194
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-09"
   - name: "tuios"
     title: "tuios"
     description: "A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this repo. tuios has no X/Twitter account."
@@ -117,46 +117,51 @@ repos:
       - "tui"
       - "window-manager"
       - "zellij-alternative"
-    stars_fact: 6874
+    stars_fact: 6936
     first_seen: "2026-10-06T06:00:56.718163+00:00"
-    last_push: "2026-12-02"
-  - name: "golars"
-    title: "golars"
-    description: "Pure-Go DataFrames modeled on polars, built on Apache Arrow. No cgo."
+    last_push: "2026-12-09"
+  - name: "goplz"
+    title: "goplz"
+    description: "A fast, light Go language server: one shared daemon for every editor"
     language: "Go"
     topics: []
-    stars_fact: 28
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-10-09"
-  - name: "tuios-5k"
-    title: "tuios-5k"
-    description: "tuios hit 5,000 stars. A night sky with one star per stargazer. Find yours: go run github.com/Gaurav-Gosain/tuios-5k@latest"
+    last_push: "2026-12-09"
+  - name: "quickjs"
+    title: "quickjs"
+    description: "CGO-free Go bindings for QuickJS-ng, a modern ES2023+ JavaScript engine. Uses WebAssembly and wazero for pure Go execution without any C dependencies."
+    language: "C"
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2025-12-29"
+  - name: "goated"
+    title: "goated"
+    description: "Go stdlib bindings for Python - Write Python, Get Go Speed"
+    language: "Python"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-03-27"
+  - name: "scraped"
+    title: "scraped"
+    description: "A fast, parallelized CLI tool that scrapes web pages and converts them to markdown with an interactive TUI browser."
     language: "Go"
     topics:
       - "bubbletea"
+      - "cli"
+      - "go"
       - "golang"
+      - "html-to-markdown"
+      - "markdown"
+      - "scraper"
       - "terminal"
       - "tui"
-      - "tuios"
-    stars_fact: 3
+      - "web-scraper"
+    stars_fact: 21
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "wlterm"
-    title: "wlterm"
-    description: "A Wayland compositor that runs inside a terminal pane, in pure Go"
-    language: "Go"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-10-08"
-  - name: "tuiffects"
-    title: "tuiffects"
-    description: "Terminal text effects for Go. A port of ttfx, itself a port of TerminalTextEffects by ChrisBuilds."
-    language: "Go"
-    topics: []
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-10-08"
+    last_push: "2026-04-24"
 ---
 
 # Gaurav-Gosain

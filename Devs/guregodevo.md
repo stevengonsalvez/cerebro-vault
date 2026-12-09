@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "6725a773cbcfd0fd"
-pushes_per_week: [0, 0, 0, 6, 7, 3, 4, 1, 0, 0, 1, 0, 1]
+pushes_per_week: [0, 0, 0, 6, 7, 5, 2, 1, 0, 0, 1, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,17 +77,9 @@ reasons:
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "mario"
-    title: "mario"
-    description: "Task Orchestration Engine"
-    language: "Go"
-    topics: []
-    stars_fact: 11
-    first_seen: null
-    last_push: "2026-11-24"
   - name: "memdoor"
     title: "memdoor"
-    description: "Open Coding agent. Shift + Tab Go Team Mode: a team of small models, frontier results."
+    description: "Open Coding agent. Frontier results at the cost of small models"
     language: "Go"
     topics:
       - "agentic-workflows"
@@ -100,12 +92,12 @@ repos:
       - "terminal"
       - "tui"
       - "workflow"
-    stars_fact: 446
+    stars_fact: 456
     first_seen: "2026-11-01T07:00:46.615373+00:00"
-    last_push: "2026-11-30"
-  - name: "janis"
-    title: "janis"
-    description: "Fast Open LLM inference in Go"
+    last_push: "2026-12-06"
+  - name: "memdoorllm"
+    title: "memdoorllm"
+    description: "Fast LLM inference in Go"
     language: "Go"
     topics:
       - "apple-silicon"
@@ -120,7 +112,15 @@ repos:
       - "qwen"
     stars_fact: 6
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-09"
+  - name: "mario"
+    title: "mario"
+    description: "Task Orchestration Engine"
+    language: "Go"
+    topics: []
+    stars_fact: 11
+    first_seen: null
+    last_push: "2026-11-24"
   - name: "hyperscalr"
     title: "hyperscalr"
     description: "Rent GPU machines on vast.ai from the command line. One Go binary, standard library only."
@@ -128,7 +128,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
   - name: "swe-bench"
     title: "swe-bench"
     description: "swe-bench"

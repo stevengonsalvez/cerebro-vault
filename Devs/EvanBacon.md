@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "e5d5ae888a47e4c2"
 pushes_per_week: [0, 1, 1, 5, 5, 0, 1, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,28 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "expo-apple-targets"
+    title: "expo-apple-targets"
+    description: "Config Plugin to setup Apple targets"
+    language: "JavaScript"
+    topics:
+      - "app-clip"
+      - "app-extension"
+      - "apple-watch"
+      - "expo"
+      - "keyboard-extension"
+      - "live-activity"
+      - "network-extension"
+      - "safari-extension"
+      - "screen-time"
+      - "siri"
+      - "swiftui"
+      - "watchos"
+      - "widget"
+      - "widgetkit"
+    stars_fact: 1415
+    first_seen: null
+    last_push: "2026-11-08"
   - name: "serve-sim"
     title: "serve-sim"
     description: "The `npx serve` of Apple Simulators."
@@ -85,49 +107,88 @@ repos:
       - "agent"
       - "headless"
       - "ios"
-    stars_fact: 2963
+    stars_fact: 2997
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "expo-router-layouts-example"
-    title: "expo-router-layouts-example"
-    description: "Example of using custom layouts with Expo Router"
+    last_push: "2026-12-08"
+  - name: "firebase-instagram"
+    title: "firebase-instagram"
+    description: "📸 Instagram clone with Firebase Cloud Firestore, Expo, and React Native 😁😍"
+    language: "JavaScript"
+    topics:
+      - "android"
+      - "auth"
+      - "camera"
+      - "clone"
+      - "database"
+      - "example"
+      - "expo"
+      - "firebase"
+      - "firestore"
+      - "instagram"
+      - "ios"
+      - "javascript"
+      - "mobile"
+      - "native"
+      - "nodejs"
+      - "react-native"
+      - "reactjs"
+      - "social-network"
+      - "storage"
+      - "tutorial"
+    stars_fact: 444
+    first_seen: null
+    last_push: "2019-10-05"
+  - name: "expo-router-spotify"
+    title: "expo-router-spotify"
+    description: "Spotify API demo built with Universal React Server Components in Expo Router"
     language: "TypeScript"
-    topics: []
-    stars_fact: 413
+    topics:
+      - "demo"
+      - "expo"
+      - "mobile"
+      - "oauth"
+      - "react-native"
+      - "react-server-components"
+      - "template"
+    stars_fact: 173
     first_seen: null
-    last_push: "2024-07-26"
-  - name: "crispy"
-    title: "crispy"
-    description: "Free UI components I use for building Expo Router apps"
+    last_push: "2025-12-09"
+  - name: "expo-quick-actions"
+    title: "expo-quick-actions"
+    description: "Add home screen quick actions / shortcuts and custom icons to your Expo app"
     language: "TypeScript"
-    topics: []
-    stars_fact: 577
+    topics:
+      - "expo"
+      - "kotlin"
+      - "react-native"
+      - "swift"
+    stars_fact: 666
     first_seen: null
-    last_push: "2026-08-11"
-  - name: "expo-mdx"
-    title: "expo-mdx"
-    description: "Render MDX universally across platforms"
+    last_push: "2026-09-25"
+  - name: "pillar-valley"
+    title: "pillar-valley"
+    description: "👾A cross-platform video game built with Expo and three.js"
     language: "TypeScript"
-    topics: []
-    stars_fact: 308
+    topics:
+      - "android"
+      - "app"
+      - "cross-platform"
+      - "expo"
+      - "game"
+      - "gsap"
+      - "ios"
+      - "react-native"
+      - "react-native-web"
+      - "react-navigation"
+      - "reactjs"
+      - "rematch"
+      - "threejs"
+      - "tutorial"
+      - "tween"
+      - "website"
+    stars_fact: 775
     first_seen: null
-    last_push: "2026-03-29"
-  - name: "chat-template"
-    title: "chat-template"
-    description: "Universal chat app template built with Expo Router"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 334
-    first_seen: null
-    last_push: "2026-06-19"
-  - name: "apple-health"
-    title: "apple-health"
-    description: "Apple HealthKit bindings for Expo"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 43
-    first_seen: null
-    last_push: "2026-05-22"
+    last_push: "2026-05-26"
 ---
 
 # EvanBacon

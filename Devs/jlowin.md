@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "2bd11e9b6557176e"
 pushes_per_week: [0, 0, 0, 21, 6, 0, 7, 0, 0, 0, 0, 0, 0]
@@ -93,6 +93,19 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "vibecheck"
+    title: "vibecheck"
+    description: "✨✅ The easiest decisions your code will ever make."
+    language: "Python"
+    topics:
+      - "ai"
+      - "decision-model"
+      - "jev"
+      - "llm"
+      - "python"
+    stars_fact: 45
+    first_seen: null
+    last_push: "2026-09-24"
   - name: "copychat"
     title: "copychat"
     description: "📋💬 Simple code-to-context utility"
@@ -141,14 +154,6 @@ repos:
     stars_fact: 45
     first_seen: null
     last_push: "2025-07-07"
-  - name: "wmata_mcp"
-    title: "wmata_mcp"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2025-08-21"
 ---
 
 # jlowin

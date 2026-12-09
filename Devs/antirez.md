@@ -11,7 +11,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "3eacb4655aba2497"
   - "f0fa1fe670d03028"
@@ -80,54 +80,54 @@ reasons:
   - "activity: 1 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
-  - name: "ds4"
-    title: "ds4"
-    description: "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm"
-    language: "C"
-    topics: []
-    stars_fact: 24506
-    first_seen: "2026-08-04T06:00:05.826189+00:00"
-    last_push: "2026-11-08"
-  - name: "botlib"
-    title: "botlib"
-    description: "C Telegram bot framework"
-    language: "C"
-    topics: []
-    stars_fact: 845
-    first_seen: null
-    last_push: "2026-02-02"
   - name: "kilo"
     title: "kilo"
     description: "A text editor in less than 1000 LOC with syntax highlight and search."
     language: "C"
     topics: []
-    stars_fact: 9270
+    stars_fact: 9285
     first_seen: null
     last_push: "2025-01-04"
-  - name: "smallchat"
-    title: "smallchat"
-    description: "A minimal programming example for a chat server"
+  - name: "dump1090"
+    title: "dump1090"
+    description: "Dump1090 is a simple Mode S decoder for RTLSDR devices"
     language: "C"
     topics: []
-    stars_fact: 7478
+    stars_fact: 2990
     first_seen: null
-    last_push: "2024-01-27"
-  - name: "qwen-asr"
-    title: "qwen-asr"
-    description: "C inference for Qwen3-ASR 0.6b and 1.7b transcriptions models"
+    last_push: "2026-02-15"
+  - name: "botlib"
+    title: "botlib"
+    description: "C Telegram bot framework"
     language: "C"
     topics: []
-    stars_fact: 641
+    stars_fact: 846
     first_seen: null
-    last_push: "2026-10-01"
-  - name: "h3.c"
-    title: "h3.c"
-    description: "MiniMax H3 inference engine for Mac computers"
+    last_push: "2026-02-02"
+  - name: "anotherworld-zx-spectrum-48k"
+    title: "anotherworld-zx-spectrum-48k"
+    description: "Actual VM implementation of Another World game, with intro"
+    language: "C++"
+    topics: []
+    stars_fact: 37
+    first_seen: null
+    last_push: "2026-09-28"
+  - name: "sds"
+    title: "sds"
+    description: "Simple Dynamic Strings library for C"
     language: "C"
     topics: []
-    stars_fact: 3108
-    first_seen: "2026-08-11T06:00:08.519332+00:00"
-    last_push: "2026-08-11"
+    stars_fact: 5606
+    first_seen: null
+    last_push: "2025-04-18"
+  - name: "c64-hw-simulator"
+    title: "c64-hw-simulator"
+    description: "Commodore 64 hardware simulator"
+    language: "C"
+    topics: []
+    stars_fact: 455
+    first_seen: null
+    last_push: "2026-11-21"
 ---
 
 # antirez

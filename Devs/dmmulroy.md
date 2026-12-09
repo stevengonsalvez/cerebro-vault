@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "e6357f1e7e944cc8"
 pushes_per_week: [1, 0, 0, 1, 1, 0, 0, 0, 0, 2, 1, 0, 0]
@@ -86,54 +86,55 @@ repos:
       - "linting"
       - "oxlint"
       - "typescript"
-    stars_fact: 6578
+    stars_fact: 6677
     first_seen: null
     last_push: "2026-11-20"
-  - name: "shaledb"
-    title: "shaledb"
-    description: "SlateDB-style LSM key-value store on Cloudflare R2 and Durable Objects, built with Effect and Alchemy"
+  - name: "cf-workflow-pool"
+    title: "cf-workflow-pool"
+    description: "A pre-started instance pool for Cloudflare Workflows (Effect + Alchemy). Results: https://cf-workflow-pool.mulroy.dev"
     language: "TypeScript"
     topics: []
-    stars_fact: 47
+    stars_fact: 76
     first_seen: null
-    last_push: "2026-11-27"
-  - name: "pi-claude-cli"
-    title: "pi-claude-cli"
-    description: "pi provider that runs Claude models through the official Claude Code CLI on your Claude subscription"
-    language: "TypeScript"
+    last_push: "2026-10-09"
+  - name: ".dotfiles"
+    title: ".dotfiles"
+    description: null
+    language: "Shell"
     topics: []
-    stars_fact: 89
+    stars_fact: 1025
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-03"
+  - name: "dillonis.online"
+    title: "dillonis.online"
+    description: null
+    language: "Svelte"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-08-07"
+  - name: "tsc.nvim"
+    title: "tsc.nvim"
+    description: "A Neovim plugin for seamless, asynchronous project-wide TypeScript type-checking using the TypeScript compiler (tsc)"
+    language: "Lua"
+    topics:
+      - "lua"
+      - "neovim"
+      - "nvim"
+      - "nvim-plugin"
+      - "typescript"
+      - "vim"
+    stars_fact: 552
+    first_seen: null
+    last_push: "2026-01-14"
   - name: "cf-ctx-access-concurrency-repro"
     title: "cf-ctx-access-concurrency-repro"
     description: "Repro: Cloudflare Workers ctx.access is undefined for Access-admitted requests when the script is slow to start"
     language: "JavaScript"
     topics: []
-    stars_fact: 1
+    stars_fact: 2
     first_seen: null
     last_push: "2026-11-30"
-  - name: "herdr-ts-sdk"
-    title: "herdr-ts-sdk"
-    description: "Effect-native TypeScript SDK for Herdr's local protocol-21 socket API"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 59
-    first_seen: null
-    last_push: "2026-10-28"
-  - name: "better-result"
-    title: "better-result"
-    description: "Lightweight Result type for TypeScript with generator-based composition."
-    language: "TypeScript"
-    topics:
-      - "error-handling"
-      - "result-type"
-      - "rust"
-      - "try-catch"
-      - "typescript"
-    stars_fact: 2028
-    first_seen: null
-    last_push: "2026-08-23"
 ---
 
 # dmmulroy

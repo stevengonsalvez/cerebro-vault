@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "51d6155061d60774"
-pushes_per_week: [14, 41, 102, 66, 69, 21, 18, 0, 0, 5, 7, 0, 1]
+pushes_per_week: [14, 44, 98, 66, 74, 20, 14, 0, 1, 4, 7, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 344
+    pushes: 343
     distinct_repos: 5
-    active_days: 47
+    active_days: 46
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 7.3191
-  repo_per_active_day: 0.1064
+  push_per_day: 7.4565
+  repo_per_active_day: 0.1087
   not_owned_ratio: 1.0000
   basename_concentration: 0.4000
   shapes: []
@@ -65,18 +65,31 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 344
+    pushes: 343
     distinct_repos: 5
-    pushes_per_repo: 68.8000
-    active_days: 47
+    pushes_per_repo: 68.6000
+    active_days: 46
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 47 active days in 90d — pass"
+  - "activity: 46 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "dumi-theme-antd-style"
+    title: "dumi-theme-antd-style"
+    description: "dumi-theme for antd-style site"
+    language: "TypeScript"
+    topics:
+      - "antd"
+      - "antd-design"
+      - "antd-style"
+      - "dumi"
+      - "dumi-theme"
+    stars_fact: 87
+    first_seen: null
+    last_push: "2026-02-01"
   - name: "zotero-engine-list"
     title: "zotero-engine-list"
     description: "一份实用的 Zotero 检索引擎"
@@ -100,19 +113,6 @@ repos:
     stars_fact: 238
     first_seen: null
     last_push: "2024-08-23"
-  - name: "dumi-theme-antd-style"
-    title: "dumi-theme-antd-style"
-    description: "dumi-theme for antd-style site"
-    language: "TypeScript"
-    topics:
-      - "antd"
-      - "antd-design"
-      - "antd-style"
-      - "dumi"
-      - "dumi-theme"
-    stars_fact: 86
-    first_seen: null
-    last_push: "2026-02-01"
   - name: "user-journey-map-template"
     title: "user-journey-map-template"
     description: "用户旅程地图使用模板"
@@ -141,6 +141,6 @@ repos:
 
 # arvinxx
 
-344 pushes across 5 repositories on 47 active days in the last 90 days of public GitHub push activity.
+343 pushes across 5 repositories on 46 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/arvinxx

@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [6, 16, 33, 40, 15, 13, 18, 0, 2, 0, 2, 1, 1]
+pushes_per_week: [7, 18, 30, 40, 16, 12, 18, 0, 2, 0, 2, 1, 3]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
-  "30d":
-    pushes: 4
-    distinct_repos: 4
-    active_days: 3
+    pushes: 3
+    distinct_repos: 3
+    active_days: 2
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
+  "30d":
+    pushes: 6
+    distinct_repos: 5
+    active_days: 4
+    repos_not_owned: 4
+    not_owned_basenames: 4
+    not_owned_owners: 1
   "90d":
-    pushes: 147
+    pushes: 149
     distinct_repos: 31
-    active_days: 32
+    active_days: 33
     repos_not_owned: 26
     not_owned_basenames: 26
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 4.5938
-  repo_per_active_day: 0.9688
+  push_per_day: 4.5152
+  repo_per_active_day: 0.9394
   not_owned_ratio: 0.8387
   basename_concentration: 0.0645
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
+    pushes: 3
+    distinct_repos: 3
     pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
-  "30d":
-    pushes: 4
-    distinct_repos: 4
-    pushes_per_repo: 1.0000
-    active_days: 3
+    active_days: 2
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
+  "30d":
+    pushes: 6
+    distinct_repos: 5
+    pushes_per_repo: 1.2000
+    active_days: 4
+    repos_not_owned: 4
+    not_owned_basenames: 4
+    not_owned_owners: 1
   "90d":
-    pushes: 147
+    pushes: 149
     distinct_repos: 31
-    pushes_per_repo: 4.7419
-    active_days: 32
+    pushes_per_repo: 4.8065
+    active_days: 33
     repos_not_owned: 26
     not_owned_basenames: 26
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 32 active days in 90d — pass"
+  - "activity: 33 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "grafana-orgswitch-repro"
@@ -129,6 +129,6 @@ repos:
 
 # QuentinBisson
 
-147 pushes across 31 repositories on 32 active days in the last 90 days of public GitHub push activity.
+149 pushes across 31 repositories on 33 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/QuentinBisson

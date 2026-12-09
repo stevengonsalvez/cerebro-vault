@@ -11,12 +11,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1be978947e68d1f2"
   - "1f49d0119cedbc84"
   - "ef17663e884139a8"
-pushes_per_week: [0, 1, 0, 3, 0, 0, 7, 0, 1, 1, 0, 0, 0]
+pushes_per_week: [0, 1, 1, 2, 0, 0, 7, 0, 1, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -81,22 +81,6 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "hf-code-audit"
-    title: "hf-code-audit"
-    description: "Scan the Python Hugging Face runs under trust_remote_code=True before you load it: AST-based, weights findings by when code runs (import/init/runtime), follows auto_map. Zero-dep. Calibrated on 1,499 custom_code models."
-    language: "Python"
-    topics:
-      - "ai-security"
-      - "huggingface"
-      - "malware-detection"
-      - "security"
-      - "static-analysis"
-      - "supply-chain-security"
-      - "transformers"
-      - "trust-remote-code"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-27"
   - name: "awesome-AI-driven-development"
     title: "awesome-AI-driven-development"
     description: "Awesome list of AI-Driven Development."
@@ -116,9 +100,41 @@ repos:
       - "spec-driven-development"
       - "vibe-coding"
       - "vibecoding"
-    stars_fact: 582
+    stars_fact: 584
     first_seen: null
     last_push: "2026-12-01"
+  - name: "x402-approval-guard"
+    title: "x402-approval-guard"
+    description: "Stop your AI agent from signing dangerous ERC20 approvals. Calls contract-guard (x402) to flag unlimited/risky allowances before approve(). Forkable x402 example agent."
+    language: "JavaScript"
+    topics:
+      - "ai-agents"
+      - "base"
+      - "erc20"
+      - "mcp"
+      - "security"
+      - "usdc"
+      - "web3"
+      - "x402"
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-12-07"
+  - name: "hf-code-audit"
+    title: "hf-code-audit"
+    description: "Scan the Python Hugging Face runs under trust_remote_code=True before you load it: AST-based, weights findings by when code runs (import/init/runtime), follows auto_map. Zero-dep. Calibrated on 1,499 custom_code models."
+    language: "Python"
+    topics:
+      - "ai-security"
+      - "huggingface"
+      - "malware-detection"
+      - "security"
+      - "static-analysis"
+      - "supply-chain-security"
+      - "transformers"
+      - "trust-remote-code"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-27"
   - name: "supply-chain-audit"
     title: "supply-chain-audit"
     description: "One CLI over 24 zero-dependency supply-chain malware scanners (npm, PyPI, crates, Go, Actions, VS Code, browser extensions, HF models, ...): auto-detect, normalised JSON + SARIF, CI gate"
@@ -159,15 +175,7 @@ repos:
       - "me-network"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-28"
-  - name: "gomod-audit"
-    title: "gomod-audit"
-    description: "Scan Go modules for malicious import-time code (init(), go:generate, cgo) before you import them: string-array/concat-obfuscated loaders, wipers, C2 shells, key exfil. Zero-dep Python."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-02"
 ---
 
 # eltociear

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [2, 2, 17, 2, 1, 0, 5, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 6, 13, 2, 1, 3, 2, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -91,9 +91,9 @@ repos:
       - "menu-bar-app"
       - "sample-rate"
       - "swift"
-    stars_fact: 12
+    stars_fact: 14
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-08"
   - name: "overflow"
     title: "overflow"
     description: "OBS Studio plugin that sends program video and audio to Apple TVs and Roku TVs in other rooms over AirPlay. For overflow rooms, lobbies and multi-room church AV."

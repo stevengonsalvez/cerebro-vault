@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "b1a4604cc570de42"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,22 @@ reasons:
   - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "snowpack"
+    title: "snowpack"
+    description: "ESM-powered frontend build tool. Instant, lightweight, unbundled development. ✌️"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 19252
+    first_seen: null
+    last_push: "2023-03-05"
+  - name: "the-node-way"
+    title: "the-node-way"
+    description: "Design patterns and best practices for building scaleable, maintainable and beautiful Node.js applications. Now with website! -->"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1489
+    first_seen: null
+    last_push: "2016-01-19"
   - name: "rollup-plugin-polyfill-node"
     title: "rollup-plugin-polyfill-node"
     description: "A modern Node.js polyfill for your Rollup bundle."
@@ -85,22 +101,6 @@ repos:
     stars_fact: 194
     first_seen: null
     last_push: "2024-05-27"
-  - name: "snowpack"
-    title: "snowpack"
-    description: "ESM-powered frontend build tool. Instant, lightweight, unbundled development. ✌️"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 19257
-    first_seen: null
-    last_push: "2023-03-05"
-  - name: "the-node-way"
-    title: "the-node-way"
-    description: "Design patterns and best practices for building scaleable, maintainable and beautiful Node.js applications. Now with website! -->"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 1490
-    first_seen: null
-    last_push: "2016-01-19"
   - name: "esm-hmr"
     title: "esm-hmr"
     description: "a Hot Module Replacement (HMR) API for your ESM-based dev server."

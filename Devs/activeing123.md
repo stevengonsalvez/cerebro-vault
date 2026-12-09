@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "69d1a861b67c373a"
-pushes_per_week: [0, 1, 2, 8, 2, 2, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 2, 8, 2, 3, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -80,7 +80,7 @@ reasons:
 repos:
   - name: "mcptoon"
     title: "mcptoon"
-    description: "One zero-dependency MCP gateway CLI for every server and agent skill. Token optimization, tool discovery and context compression: 71,929 -> 581 tokens (-99.2%, measured), schemas stay out of context. One config for Claude Code, Codex, Cursor, every agent. 561KB, pure Python. | 零依赖 CLI：管所有 MCP 工具与技能，工具发现省 99.2% token。"
+    description: "All agents share one set of skills and MCP. Built-in compression, measured with tiktoken: MCP tool schemas -99.2% tokens, 1,838,061 tokens of skill text -> a 39-token pointer. Zero-dependency CLI, one config for Claude Code, Codex, Cursor and 103+ other agents. 561KB, pure Python. | 零依赖 CLI：所有 Agent 共用一套 skills 和 MCP，自带压缩。"
     language: "Python"
     topics:
       - "agent-skills"
@@ -103,9 +103,9 @@ repos:
       - "tool-discovery"
       - "windsurf"
       - "zero-dependencies"
-    stars_fact: 447
+    stars_fact: 449
     first_seen: "2026-08-11T06:00:08.519377+00:00"
-    last_push: "2026-12-02"
+    last_push: "2026-12-06"
   - name: "scoop-mcptoon"
     title: "scoop-mcptoon"
     description: "Scoop bucket for mcptoon - zero-dependency MCP gateway CLI that keeps tool and skill schemas out of your context window."
@@ -113,7 +113,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-06"
   - name: "zhanting-hero-720"
     title: "zhanting-hero-720"
     description: "样板间展厅可拖动展示(用确认的透视效果图)"
@@ -145,7 +145,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-06"
 ---
 
 # activeing123

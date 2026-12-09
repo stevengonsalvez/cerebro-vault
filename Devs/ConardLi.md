@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "593d8a1dc9504a09"
 pushes_per_week: [0, 0, 3, 6, 1, 0, 0, 0, 0, 1, 0, 0, 0]
@@ -88,7 +88,7 @@ repos:
       - "rag"
       - "skills"
       - "web-design"
-    stars_fact: 16118
+    stars_fact: 16456
     first_seen: "2026-08-27T06:00:05.568199+00:00"
     last_push: "2026-11-19"
   - name: "easy-dataset"
@@ -101,7 +101,7 @@ repos:
       - "javascript"
       - "llm"
       - "rag"
-    stars_fact: 15159
+    stars_fact: 15170
     first_seen: null
     last_push: "2026-05-01"
   - name: "easy-llm-cli"
@@ -109,7 +109,7 @@ repos:
     description: "An open-source AI agent that is compatible with multiple LLM models"
     language: "TypeScript"
     topics: []
-    stars_fact: 1314
+    stars_fact: 1315
     first_seen: null
     last_push: "2026-02-05"
   - name: "easy-learn-ai"
@@ -117,7 +117,7 @@ repos:
     description: "Easy-to-understand AI learning resources for beginners."
     language: "HTML"
     topics: []
-    stars_fact: 1458
+    stars_fact: 1463
     first_seen: null
     last_push: "2026-07-12"
   - name: "rag-skill"
@@ -128,14 +128,14 @@ repos:
     stars_fact: 727
     first_seen: null
     last_push: "2026-04-25"
-  - name: "codex-rhythm"
-    title: "codex-rhythm"
-    description: "A native macOS menu bar app for monitoring Codex usage and starting the 5-hour reset countdown earlier."
-    language: "Swift"
+  - name: "electron-react"
+    title: "electron-react"
+    description: "Scaffolding project built by electron + react + React-Router + mobx + webpack (with example DEMO)"
+    language: "JavaScript"
     topics: []
-    stars_fact: 0
+    stars_fact: 635
     first_seen: null
-    last_push: "2026-09-13"
+    last_push: "2020-07-07"
 ---
 
 # ConardLi

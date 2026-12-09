@@ -11,13 +11,13 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "46f3c1d6124190bd"
   - "c489e6fb5febf2ab"
   - "edb3a626875732de"
-pushes_per_week: [0, 2, 4, 3, 4, 10, 1, 0, 0, 0, 1, 0, 1]
+pushes_per_week: [0, 2, 4, 3, 12, 2, 1, 0, 0, 0, 1, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -82,6 +82,20 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ScentMate"
+    title: "ScentMate"
+    description: "记录嗅觉记忆，把香水收藏变成可视化的气味星云。Capture olfactory memories — turn your perfume collection into a scent nebula."
+    language: "JavaScript"
+    topics:
+      - "d3js"
+      - "data-visualization"
+      - "firebase"
+      - "perfume-fragrance-scent"
+      - "vanilla-js"
+      - "vercel"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-05"
   - name: "goodaction-ocean-classroom"
     title: "goodaction-ocean-classroom"
     description: "蓝海课堂 · A bilingual 3D ocean conservation classroom with AI-generated lessons powered by Astron Agent and Spark-X2.6-4B. https://goodaction-ocean-classroom.vercel.app"
@@ -98,7 +112,7 @@ repos:
       - "agent"
     stars_fact: 17
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-09"
   - name: "xhtoken-images"
     title: "xhtoken-images"
     description: "Public image library for xhtoken-trending-content distribution (file name = title, model picks images by content)"
@@ -106,7 +120,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
   - name: "astron-images"
     title: "astron-images"
     description: null
@@ -114,7 +128,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-09"
   - name: "FenjuFu"
     title: "FenjuFu"
     description: "GitHub profile README"
@@ -122,15 +136,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "rtthread-training-site"
-    title: "rtthread-training-site"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-28"
+    last_push: "2026-12-04"
 ---
 
 # FenjuFu

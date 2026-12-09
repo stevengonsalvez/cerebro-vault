@@ -11,12 +11,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
   - "46f3c1d6124190bd"
   - "c489e6fb5febf2ab"
-pushes_per_week: [6, 5, 5, 8, 1, 0, 1, 0, 0, 0, 2, 0, 3]
+pushes_per_week: [6, 8, 2, 8, 1, 0, 1, 0, 0, 0, 2, 0, 3]
 windows:
   "7d":
     pushes: 3
@@ -112,7 +112,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-28"
+    last_push: "2026-12-05"
   - name: "backend-devsecops-skills"
     title: "backend-devsecops-skills"
     description: "Backend, API, caching, database performance and DevSecOps skills for AI coding agents, with evals"

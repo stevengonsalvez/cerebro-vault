@@ -11,7 +11,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "01cd6a498d377caf"
   - "02eab667df448997"
@@ -102,6 +102,7 @@ provenance:
   - "e58a3ce1f17ad846"
   - "e75aaf1e12900808"
   - "ed610e0dc54be0b1"
+  - "f1ebec7dc1c05ced"
   - "f3d370a5121afbf2"
   - "f672838de330e86f"
   - "f9a1870648a6375a"
@@ -171,30 +172,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
-  - "provenance: 97 vault signal(s) — pass"
+  - "provenance: 98 vault signal(s) — pass"
   - "activity: 1 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
-  - name: "programming-typescript-answers"
-    title: "programming-typescript-answers"
-    description: "Official answers for exercises from Orielly's Programming TypeScript"
-    language: "TypeScript"
-    topics:
-      - "typescript"
-    stars_fact: 563
-    first_seen: null
-    last_push: "2021-08-10"
-  - name: "draggable"
-    title: "draggable"
-    description: "High performance, fully cross browser, full featured drag and drop in a tiny (2k gzipped), dependency-free package"
-    language: "JavaScript"
-    topics:
-      - "drag-and-drop"
-      - "microlib"
-      - "vanilla-javascript"
-    stars_fact: 207
-    first_seen: null
-    last_push: "2022-12-08"
   - name: "json-schema-to-typescript"
     title: "json-schema-to-typescript"
     description: "Compile JSON Schema to TypeScript type declarations"
@@ -202,21 +183,37 @@ repos:
     topics:
       - "json-schema"
       - "typescript"
-    stars_fact: 3355
+    stars_fact: 3359
     first_seen: null
     last_push: "2026-09-07"
-  - name: "frontend-interview-questions"
-    title: "frontend-interview-questions"
-    description: "Answers for https://borischerny.com/javascript/%22functional/programming%22/2017/06/09/Frontend-Interview-Questions.html"
-    language: "JavaScript"
+  - name: "flow-to-typescript"
+    title: "flow-to-typescript"
+    description: "Convert Flow-annotated files to TypeScript"
+    language: "TypeScript"
     topics:
-      - "frontend"
-      - "interview-practice"
-      - "interview-questions"
+      - "compiler"
+      - "flow"
+      - "flowtype"
       - "javascript"
-    stars_fact: 1147
+      - "typescript"
+    stars_fact: 440
     first_seen: null
-    last_push: "2023-01-21"
+    last_push: "2022-12-06"
+  - name: "typed-rx-emitter"
+    title: "typed-rx-emitter"
+    description: "Typesafe RxJS-based EventEmitter"
+    language: "TypeScript"
+    topics:
+      - "emitter"
+      - "event"
+      - "eventemitter"
+      - "javascript"
+      - "rx"
+      - "rxjs"
+      - "typescript"
+    stars_fact: 32
+    first_seen: null
+    last_push: "2018-11-14"
   - name: "undux"
     title: "undux"
     description: "⚡️ Dead simple state for React. Now with Hooks support."
@@ -227,17 +224,30 @@ repos:
       - "redux"
       - "typesafe"
       - "typescript"
-    stars_fact: 1560
+    stars_fact: 1562
     first_seen: null
     last_push: "2025-05-08"
-  - name: "skymaps"
-    title: "skymaps"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 2
+  - name: "frontend-interview-questions"
+    title: "frontend-interview-questions"
+    description: "Answers for https://borischerny.com/javascript/%22functional/programming%22/2017/06/09/Frontend-Interview-Questions.html"
+    language: "JavaScript"
+    topics:
+      - "frontend"
+      - "interview-practice"
+      - "interview-questions"
+      - "javascript"
+    stars_fact: 1149
     first_seen: null
-    last_push: "2022-03-08"
+    last_push: "2023-01-21"
+  - name: "programming-typescript-answers"
+    title: "programming-typescript-answers"
+    description: "Official answers for exercises from Orielly's Programming TypeScript"
+    language: "TypeScript"
+    topics:
+      - "typescript"
+    stars_fact: 563
+    first_seen: null
+    last_push: "2021-08-10"
 ---
 
 # bcherny

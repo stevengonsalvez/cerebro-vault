@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [0, 0, 0, 2, 2, 0, 2, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [0, 0, 0, 2, 2, 0, 2, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,21 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "jellyfin-plugin-subloom"
+    title: "jellyfin-plugin-subloom"
+    description: "On-demand bilingual SRT subtitle generator for Jellyfin, powered by OpenAI-compatible LLMs."
+    language: "C#"
+    topics:
+      - "bilingual-subtitles"
+      - "dotnet"
+      - "jellyfin"
+      - "jellyfin-plugin"
+      - "llm"
+      - "rx-net"
+      - "subtitles"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-05"
   - name: "works-on-my-agent"
     title: "works-on-my-agent"
     description: null
@@ -117,14 +132,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-14"
-  - name: "LoonPlugins"
-    title: "LoonPlugins"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-24"
 ---
 
 # DaVinci42

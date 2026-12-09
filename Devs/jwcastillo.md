@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
@@ -78,6 +78,14 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "spring-cloud-config-treeset-regression"
+    title: "spring-cloud-config-treeset-regression"
+    description: "Evidence for 'A TreeSet per request': the Spring Cloud Config 5.0.7 regression (gh-3421, PR #3422)"
+    language: "Java"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
   - name: "k6-enterprise-framework"
     title: "k6-enterprise-framework"
     description: "Production-grade TypeScript k6 load testing framework — two-layer architecture, helpers, patterns, observability, multi-client isolation"
@@ -85,7 +93,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-13"
+    last_push: "2026-12-07"
   - name: "ndc-mock"
     title: "ndc-mock"
     description: "Synthetic IATA NDC mock for load testing, with CLI and MCP server"
@@ -101,7 +109,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-08"
   - name: "k6_workshops"
     title: "k6_workshops"
     description: "Code of k6 workshops"
@@ -118,14 +126,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-26"
-  - name: "performance360-observabilidad-workshop"
-    title: "performance360-observabilidad-workshop"
-    description: "Repo del workshop de observabilidad de Performance 360"
-    language: "Python"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-11-13"
 ---
 
 # jwcastillo

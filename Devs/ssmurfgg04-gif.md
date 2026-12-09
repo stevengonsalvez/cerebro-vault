@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [8, 54, 15, 85, 7, 2, 3, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [9, 53, 16, 84, 8, 3, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,6 +82,30 @@ reasons:
   - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "runner-verify-openreview"
+    title: "runner-verify-openreview"
+    description: "Temporary verification repo for openreview self-hosted runner support"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "kimbatch"
+    title: "kimbatch"
+    description: "kimbatch: typed batch verification wrapper for AI-generated Lean 4 proofs over Kimina (v1.0.0)"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "mr-bean-motion-swap"
+    title: "mr-bean-motion-swap"
+    description: "Full-body character swap pipeline: Jackie Chan -> Mr. Bean via Wan2.2-Animate (no local GPU). Includes GitHub Actions orchestration."
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-09-24"
   - name: "pos-system"
     title: "pos-system"
     description: "White-label multi-terminal POS: Go + React single binary. M-Pesa STK + manual receipt fallback, dynamic RBAC, offline sync, ESC/POS printing, shifts & reports. Built for Kenyan retail."
@@ -89,7 +113,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-12-08"
   - name: "cairn"
     title: "cairn"
     description: "Cairn v4 - content-addressed chunked sync & storage engine for professional video teams (Rust)"
@@ -105,64 +129,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "context-m"
-    title: "context-m"
-    description: "Deterministic agent memory. μ=0. Free, local, forever. Mem0-compatible."
-    language: "Python"
-    topics:
-      - "agent-memory"
-      - "bi-temporal"
-      - "chroma"
-      - "context-engineering"
-      - "deterministic-ai"
-      - "hippocampus"
-      - "letta"
-      - "llm-memory"
-      - "local-first"
-      - "long-term-memory"
-      - "mcp"
-      - "mem0"
-      - "memgpt"
-      - "provenance"
-      - "rag"
-      - "self-hosted"
-      - "vector-symbolic-architecture"
-      - "zep"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-01"
-  - name: "startups-co-ke"
-    title: "startups-co-ke"
-    description: "startups.co.ke — Kenya Startup Ecosystem & Business Intelligence Hub. Single-file app (no build step) + Supabase backend. Deployed via GitHub Pages."
-    language: "Astro"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-01"
-  - name: "smart-vat-kenya"
-    title: "smart-vat-kenya"
-    description: "SmartVAT Kenya — Kenya VAT & eTIMS guidance, calculators and open data: VAT registration, iTax filing deadlines, KRA penalties, amnesty 2026. Maintains the vatkenya npm library. https://smartvatkenya.co.ke"
-    language: "TypeScript"
-    topics:
-      - "astro"
-      - "east-africa"
-      - "etims"
-      - "fintech"
-      - "invoicing"
-      - "itax"
-      - "javascript"
-      - "kenya"
-      - "kra"
-      - "open-data"
-      - "penalty-calculator"
-      - "tax"
-      - "tax-calculator"
-      - "typescript"
-      - "vat"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-16"
+    last_push: "2026-12-06"
 ---
 
 # ssmurfgg04-gif

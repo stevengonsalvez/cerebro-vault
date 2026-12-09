@@ -10,38 +10,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [0, 31, 53, 9, 56, 52, 23, 0, 3, 3, 10, 0, 0]
+pushes_per_week: [0, 55, 29, 9, 81, 35, 15, 0, 3, 3, 10, 0, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
     pushes: 14
-    distinct_repos: 2
+    distinct_repos: 3
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 240
-    distinct_repos: 11
-    active_days: 37
+    pushes: 241
+    distinct_repos: 12
+    active_days: 38
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.4865
-  repo_per_active_day: 0.2973
-  not_owned_ratio: 0.0909
-  basename_concentration: 0.1818
+  push_per_day: 6.3421
+  repo_per_active_day: 0.3158
+  not_owned_ratio: 0.0833
+  basename_concentration: 0.1667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -50,32 +50,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
     pushes: 14
-    distinct_repos: 2
-    pushes_per_repo: 7.0000
+    distinct_repos: 3
+    pushes_per_repo: 4.6667
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 240
-    distinct_repos: 11
-    pushes_per_repo: 21.8182
-    active_days: 37
+    pushes: 241
+    distinct_repos: 12
+    pushes_per_repo: 20.0833
+    active_days: 38
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 37 active days in 90d — pass"
+  - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "jcode"
@@ -95,9 +95,9 @@ repos:
       - "rust"
       - "terminal"
       - "tui"
-    stars_fact: 22221
+    stars_fact: 22415
     first_seen: "2026-07-25T06:00:06.342169+00:00"
-    last_push: "2026-12-02"
+    last_push: "2026-12-09"
   - name: "mermaid-rs-renderer"
     title: "mermaid-rs-renderer"
     description: "A fast native Rust Mermaid diagram renderer. No browser required. 500-1000x faster than mermaid-cli."
@@ -109,35 +109,35 @@ repos:
       - "mermaid"
       - "rust"
       - "svg"
-    stars_fact: 1838
+    stars_fact: 1841
     first_seen: null
     last_push: "2026-10-04"
-  - name: "niri-workspaces-rs"
-    title: "niri-workspaces-rs"
-    description: "Fast Rust waybar module for niri workspace visualization with app-colored window indicators"
-    language: "Rust"
-    topics: []
-    stars_fact: 20
-    first_seen: null
-    last_push: "2026-05-01"
-  - name: "agentgrep"
-    title: "agentgrep"
-    description: "CLI-first code search and retrieval for agents"
-    language: "Rust"
-    topics: []
-    stars_fact: 54
-    first_seen: null
-    last_push: "2026-11-17"
   - name: "jcode-desktop"
     title: "jcode-desktop"
     description: "Native spatial desktop client for Jcode"
     language: "Rust"
     topics: []
-    stars_fact: 41
+    stars_fact: 44
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "rust-kernel"
-    title: "rust-kernel"
+    last_push: "2026-12-09"
+  - name: "justrust"
+    title: "justrust"
+    description: "Fast hosted Rust compile for coding agents"
+    language: "Rust"
+    topics: []
+    stars_fact: 36
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "firefox-agent-bridge"
+    title: "firefox-agent-bridge"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 39
+    first_seen: null
+    last_push: "2026-10-06"
+  - name: "framekernel"
+    title: "framekernel"
     description: "Formally verified Rust kernel for bare-metal cloud. Multi-tenant isolation without VMs or Linux's C attack surface."
     language: "Rust"
     topics:
@@ -151,11 +151,11 @@ repos:
       - "sandbox"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-09"
 ---
 
 # 1jehuang
 
-240 pushes across 11 repositories on 37 active days in the last 90 days of public GitHub push activity.
+241 pushes across 12 repositories on 38 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/1jehuang

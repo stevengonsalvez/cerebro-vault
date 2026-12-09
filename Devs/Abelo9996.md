@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -82,58 +82,111 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "weight-space-programming-survey"
-    title: "weight-space-programming-survey"
-    description: "Weight-Space Programming: A Survey and Roadmap. Paper, reading notes for 101 records, taxonomy-organized paper list and generator scripts."
-    language: "TeX"
+  - name: "skill-trial"
+    title: "skill-trial"
+    description: "Does an agent skill help on your repo? Compare it with no skill and neutral text, then explore the results task by task."
+    language: "JavaScript"
     topics:
-      - "llm"
-      - "model-editing"
-      - "survey"
-      - "weight-space-programming"
+      - "agent-skills"
+      - "coding-agents"
+      - "developer-tools"
+      - "evaluation"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-30"
-  - name: "sampling-or-coordination"
-    title: "sampling-or-coordination"
-    description: "Code, prompts and per-record logs for 'Sampling or Coordination?' (self-consistency vs multi-agent workflows at matched token, price and energy cost, Qwen2.5-3B)"
+    last_push: "2026-12-09"
+  - name: "cuda-anything"
+    title: "cuda-anything"
+    description: "Verify and benchmark GPU ports of Python functions. On an RTX 4060, one scikit-learn MDS program went from 41.29 s to 5.21 s end to end. Explore five recorded runs."
     language: "Python"
-    topics: []
+    topics:
+      - "agent-skills"
+      - "claude-code"
+      - "cuda"
+      - "cupy"
+      - "developer-tools"
+      - "gpu"
+      - "numba"
+      - "numpy"
+      - "performance"
+      - "profiling"
+      - "python"
+      - "pytorch"
+      - "testing"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-25"
-  - name: "integrity-agent"
-    title: "integrity-agent"
-    description: "Evidence-first research integrity screening for expert human review"
+    last_push: "2026-12-09"
+  - name: "quantum-anything"
+    title: "quantum-anything"
+    description: "Test crypto agility in Python and Node.js. Run a vault under three algorithm profiles and see which signing and encryption operations change."
     language: "Python"
-    topics: []
+    topics:
+      - "agent-skills"
+      - "claude-code"
+      - "crypto-agility"
+      - "cryptography"
+      - "developer-tools"
+      - "javascript"
+      - "ml-dsa"
+      - "ml-kem"
+      - "nodejs"
+      - "post-quantum-cryptography"
+      - "pqc"
+      - "python"
+      - "security"
+      - "testing"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "weight-space-programming"
-    title: "weight-space-programming"
-    description: "Reproducible experiments for weight-space editing, symmetry audits, and matched search baselines."
-    language: "Python"
-    topics: []
+    last_push: "2026-12-09"
+  - name: "agent-fence"
+    title: "agent-fence"
+    description: "See what your coding agent tried: replay your existing Claude Code and Codex logs against one permission policy, then block force pushes, secret reads and rm -rf for real."
+    language: "TypeScript"
+    topics:
+      - "audit-log"
+      - "claude-code"
+      - "cli"
+      - "codex"
+      - "coding-agents"
+      - "hooks"
+      - "permissions"
+      - "policy-engine"
+      - "security"
+      - "typescript"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-20"
-  - name: "readback-test"
-    title: "readback-test"
-    description: "Claim-only grader probes, backend read-back conformance checks, and reproducible phantom-action evidence examples"
-    language: "Python"
-    topics: []
+    last_push: "2026-12-09"
+  - name: "snap-back"
+    title: "snap-back"
+    description: "Undo what your coding agent did, including what built-in checkpoints miss: overwritten .env files, deleted untracked or gitignored files, and shell side effects."
+    language: "TypeScript"
+    topics:
+      - "agent-skills"
+      - "claude-code"
+      - "cli"
+      - "codex"
+      - "coding-agents"
+      - "developer-tools"
+      - "snapshots"
+      - "undo"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-12"
-  - name: "abelo9996.github.io"
-    title: "abelo9996.github.io"
-    description: null
-    language: "HTML"
-    topics: []
+    last_push: "2026-12-08"
+  - name: "nerf-watch"
+    title: "nerf-watch"
+    description: "See what loads into every Claude Code session before you type, cut the parts you never use in one command, and prove it from your own logs. Also flags silent regressions."
+    language: "TypeScript"
+    topics:
+      - "agent-skills"
+      - "claude-code"
+      - "cli"
+      - "codex"
+      - "coding-agents"
+      - "llm-evaluation"
+      - "observability"
+      - "regression-detection"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-09"
 ---
 
 # Abelo9996

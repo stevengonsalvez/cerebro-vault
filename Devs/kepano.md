@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "83e0e833f0504fcd"
-pushes_per_week: [0, 4, 6, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 3, 6, 1, 3, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "40-questions"
+    title: "40-questions"
+    description: "Questions that I ask myself at the end of each year and each decade."
+    language: null
+    topics: []
+    stars_fact: 1987
+    first_seen: null
+    last_push: "2026-03-09"
   - name: "kepano-obsidian"
     title: "kepano-obsidian"
     description: "My personal Obsidian vault template. A bottom-up approach to note-taking and organizing things I am interested in."
@@ -86,34 +94,9 @@ repos:
       - "obsidian"
       - "obsidian-md"
       - "obsidian-vault"
-    stars_fact: 6754
+    stars_fact: 6894
     first_seen: null
     last_push: "2026-01-09"
-  - name: "obsidian-minimal"
-    title: "obsidian-minimal"
-    description: "A distraction-free and highly customizable theme for Obsidian."
-    language: "CSS"
-    topics:
-      - "dark-mode"
-      - "dark-theme"
-      - "light-theme"
-      - "obsidian"
-      - "obsidian-md"
-      - "obsidian-theme"
-      - "theme"
-    stars_fact: 5862
-    first_seen: null
-    last_push: "2026-11-12"
-  - name: "clipper-templates"
-    title: "clipper-templates"
-    description: "Obsidian Web Clipper templates for various sites."
-    language: null
-    topics:
-      - "markdown"
-      - "obsidian"
-    stars_fact: 1597
-    first_seen: null
-    last_push: "2026-03-13"
   - name: "defuddle"
     title: "defuddle"
     description: "Get the main content of any page as Markdown."
@@ -126,44 +109,48 @@ repos:
       - "md"
       - "obsidian"
       - "readability"
-    stars_fact: 10254
+    stars_fact: 10305
     first_seen: null
     last_push: "2026-11-21"
-  - name: "flexoki"
-    title: "flexoki"
-    description: "An inky color scheme for prose and code."
+  - name: "interoperable"
+    title: "interoperable"
+    description: "Interoperability requires no permission."
+    language: "JavaScript"
+    topics:
+      - "atproto"
+      - "git"
+      - "json"
+      - "markdown"
+      - "yaml"
+    stars_fact: 102
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "obsidian-minimal"
+    title: "obsidian-minimal"
+    description: "A distraction-free and highly customizable theme for Obsidian."
     language: "CSS"
     topics:
-      - "alacritty"
-      - "color"
-      - "color-scheme"
-      - "colors"
-      - "ghostty"
-      - "intellij"
-      - "iterm2"
-      - "kitty"
-      - "neovim"
-      - "neovim-colorscheme"
+      - "dark-mode"
+      - "dark-theme"
+      - "light-theme"
       - "obsidian"
-      - "sublime-text"
-      - "tailwind"
-      - "terminal-colors"
+      - "obsidian-md"
+      - "obsidian-theme"
       - "theme"
-      - "vscode"
-      - "vscode-theme"
-      - "wezterm"
-      - "xresources"
-    stars_fact: 3883
+    stars_fact: 5904
     first_seen: null
-    last_push: "2026-03-07"
-  - name: "40-questions"
-    title: "40-questions"
-    description: "Questions that I ask myself at the end of each year and each decade."
-    language: null
-    topics: []
-    stars_fact: 1958
+    last_push: "2026-11-12"
+  - name: "obsidian-minimal-settings"
+    title: "obsidian-minimal-settings"
+    description: "Settings plugin to control colors and fonts in Minimal Theme"
+    language: "TypeScript"
+    topics:
+      - "obsidian-md"
+      - "obsidian-plugin"
+      - "obsidian-theme"
+    stars_fact: 835
     first_seen: null
-    last_push: "2026-03-09"
+    last_push: "2026-09-20"
 ---
 
 # kepano

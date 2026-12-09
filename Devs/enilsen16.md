@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "3eacb4655aba2497"
 pushes_per_week: [0, 0, 0, 0, 3, 1, 5, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,22 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "llm-playground"
+    title: "llm-playground"
+    description: "Small experiments for learning how LLMs work. First: sparse attention (MoBA) on a laptop."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "prq"
+    title: "prq"
+    description: "Tells a coding agent whose turn each pull request is and what it changes"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
   - name: "netlify-test"
     title: "netlify-test"
     description: null
@@ -109,22 +125,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2015-09-13"
-  - name: "delayed_task"
-    title: "delayed_task"
-    description: "GenStage DelayedTask example from José's talk at Elixir London"
-    language: "Elixir"
-    topics: []
-    stars_fact: 13
-    first_seen: null
-    last_push: "2016-10-18"
-  - name: "awesome-hedwig"
-    title: "awesome-hedwig"
-    description: "A curated list of amazingly awesome Hedwig adapters, responders, and resources"
-    language: null
-    topics: []
-    stars_fact: 42
-    first_seen: null
-    last_push: "2019-10-22"
 ---
 
 # enilsen16

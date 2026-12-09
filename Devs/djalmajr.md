@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [1, 5, 25, 24, 14, 10, 9, 0, 1, 0, 2, 0, 0]
+pushes_per_week: [0, 5, 26, 23, 15, 11, 7, 0, 1, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 91
+    pushes: 90
     distinct_repos: 14
-    active_days: 34
+    active_days: 33
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.6765
-  repo_per_active_day: 0.4118
+  push_per_day: 2.7273
+  repo_per_active_day: 0.4242
   not_owned_ratio: 0.0000
   basename_concentration: 0.0714
   shapes: []
@@ -65,18 +65,26 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 91
+    pushes: 90
     distinct_repos: 14
-    pushes_per_repo: 6.5000
-    active_days: 34
+    pushes_per_repo: 6.4286
+    active_days: 33
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 34 active days in 90d — pass"
+  - "activity: 33 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ai-memory-ui"
+    title: "ai-memory-ui"
+    description: "Custom SolidJS web UI for ai-memory — read-only knowledge browser over /api/v1, served via --web-ui-dir"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 10
+    first_seen: null
+    last_push: "2026-12-02"
   - name: "edger"
     title: "edger"
     description: "Secure, versioned edge runtime in Rust with Deno, WebAssembly, cPanel observability, and Kubernetes deployment."
@@ -99,7 +107,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-09"
   - name: "soho"
     title: "soho"
     description: "Role-based coding agents in Herdr with an optional local plugin"
@@ -107,7 +115,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-09"
   - name: "scoop-bucket"
     title: "scoop-bucket"
     description: "Personal Scoop bucket: ai-usagebar and friends"
@@ -116,7 +124,7 @@ repos:
       - "scoop-bucket"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-07"
   - name: "openpencil-capture"
     title: "openpencil-capture"
     description: "Capture rendered web UI as editable OpenPencil layers"
@@ -125,18 +133,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-07"
-  - name: "nau"
-    title: "nau"
-    description: "Two-way bridge between a remote job dispatcher and Herdr nodes (CLI, plugin, skill)"
-    language: "Go"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-06"
 ---
 
 # djalmajr
 
-91 pushes across 14 repositories on 34 active days in the last 90 days of public GitHub push activity.
+90 pushes across 14 repositories on 33 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/djalmajr

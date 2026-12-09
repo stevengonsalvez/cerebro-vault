@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "9e2ff10d772b1e71"
-pushes_per_week: [3, 4, 2, 2, 2, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 5, 1, 2, 2, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,46 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "helio-asesores-ai"
+    title: "helio-asesores-ai"
+    description: "Helio Asesores (ficticia): corrección de borradores de factura y búsqueda híbrida BM25 + embeddings + RRF medida. Datos inventados."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-07"
+  - name: "Healthcore"
+    title: "Healthcore"
+    description: "Academic AI Engineering project developed at 4Geeks Academy. HealthCore simulates a real healthcare company where students design scalable software solutions, including web applications, backend services, APIs, AI-powered workflows, and data processing, following modern software engineering and healthcare compliance practices."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-07"
+  - name: "Portafolio"
+    title: "Portafolio"
+    description: "Con este repo pienso ir creando mi página web."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "invoice-review-automation"
+    title: "invoice-review-automation"
+    description: "Prototipo: revisión automática de borradores de facturas con reglas configurables (FastAPI + n8n + pandas). Ninguna factura con errores pasa sin revisión humana."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "neetcode-submissions"
+    title: "neetcode-submissions"
+    description: "My NeetCode.io problem submissions"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
   - name: "ProgramingLogic"
     title: "ProgramingLogic"
     description: null
@@ -85,63 +125,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-29"
-  - name: "GallaDev_workspace"
-    title: "GallaDev_workspace"
-    description: "GallaDev Workspace — CRM to review, qualify and manage leads for asesorias y gestorias. Supabase (PostgreSQL) is the source of truth (Notion legacy); n8n prospecting, web ingest with Resend emails."
-    language: "TypeScript"
-    topics:
-      - "crm"
-      - "n8n"
-      - "nextjs"
-      - "resend"
-      - "supabase"
-      - "tailwindcss"
-      - "typescript"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-30"
-  - name: "dsmora-aie-pt-02resume-clase"
-    title: "dsmora-aie-pt-02resume-clase"
-    description: "Esto es un resume de las clases en 4Geeks"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-04"
-  - name: "resume-AI-Engineer"
-    title: "resume-AI-Engineer"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-31"
-  - name: "GallaIA"
-    title: "GallaIA"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "Dwell_Havanna"
-    title: "Dwell_Havanna"
-    description: "Revista editorial digital sobre arquitectura y casas de La Habana. Next.js 16 + Supabase, con moderación humana."
-    language: "TypeScript"
-    topics:
-      - "editorial"
-      - "magazine"
-      - "nextjs"
-      - "portfolio"
-      - "postgresql"
-      - "react"
-      - "supabase"
-      - "tailwindcss"
-      - "typescript"
-      - "vercel"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-11"
 ---
 
 # GallaGit

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [1, 5, 24, 1, 1, 10, 11, 0, 0, 0, 2, 0, 0]
+pushes_per_week: [1, 5, 24, 1, 4, 8, 10, 0, 0, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,7 +82,7 @@ repos:
     description: "Curated list of AI-powered developer tools."
     language: null
     topics: []
-    stars_fact: 4001
+    stars_fact: 4005
     first_seen: null
     last_push: "2026-08-27"
   - name: "background-agents"
@@ -96,7 +96,7 @@ repos:
       - "opencode"
     stars_fact: 94
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
   - name: "sagemath-notebook-setup"
     title: "sagemath-notebook-setup"
     description: null

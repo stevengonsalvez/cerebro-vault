@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [0, 2, 4, 1, 0, 0, 4, 0, 2, 0, 0, 0, 0]
+pushes_per_week: [0, 4, 2, 1, 0, 0, 4, 0, 2, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,17 +82,33 @@ repos:
     description: "The Swiss army knife of vanilla Hackintoshing"
     language: "Swift"
     topics: []
-    stars_fact: 3571
+    stars_fact: 3577
     first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-05"
   - name: "OpenSWOS"
     title: "OpenSWOS"
     description: "An open-source C port of Sensible World of Soccer (Amiga), for Windows, macOS, Linux, Amiga and the web, with online multiplayer."
     language: "C"
     topics: []
-    stars_fact: 96
+    stars_fact: 101
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-07"
+  - name: "femto8"
+    title: "femto8"
+    description: "femto8 is an open-source reimplementation of the PICO-8 fantasy console, designed specifically for embedded systems."
+    language: "C"
+    topics: []
+    stars_fact: 56
+    first_seen: null
+    last_push: "2026-10-21"
+  - name: "metrics-filter"
+    title: "metrics-filter"
+    description: "Simple service to filter prometheus metrics using allow/block-list"
+    language: "Go"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2022-12-06"
   - name: "SWOS-RE"
     title: "SWOS-RE"
     description: "Reverse engineering of Sensible World of Soccer (Amiga): IDA/Ghidra scripts, annotated disassembly and docs."
@@ -109,22 +125,6 @@ repos:
     stars_fact: 7
     first_seen: null
     last_push: "2026-08-25"
-  - name: "Pigtail"
-    title: "Pigtail"
-    description: "Anti-stalker and surveillance detection software"
-    language: "C++"
-    topics: []
-    stars_fact: 62
-    first_seen: null
-    last_push: "2026-05-14"
-  - name: "EFI-Agent"
-    title: "EFI-Agent"
-    description: "Simple, low resource, efficient and no frills tool to mount EFI partitions."
-    language: "Objective-C"
-    topics: []
-    stars_fact: 130
-    first_seen: null
-    last_push: "2023-06-06"
 ---
 
 # benbaker76

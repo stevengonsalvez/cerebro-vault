@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [1, 0, 0, 4, 8, 9, 2, 0, 0, 2, 1, 1, 0]
+pushes_per_week: [1, 0, 0, 4, 12, 7, 0, 0, 1, 1, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -88,9 +88,22 @@ repos:
       - "golang"
       - "golang-library"
       - "hacktoberfest"
-    stars_fact: 197125
+    stars_fact: 198541
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
+  - name: "mads"
+    title: "mads"
+    description: "Run your Google Ads account from a text file. Open source, built for real accounts that spend real money"
+    language: "Rust"
+    topics:
+      - "ad-management"
+      - "ad-manager"
+      - "ads"
+      - "campaign-management"
+      - "google-ads"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-08"
   - name: "mcp"
     title: "mcp"
     description: "CLI that turns MCP servers into terminal commands, single binary"
@@ -99,9 +112,9 @@ repos:
       - "cli"
       - "mcp"
       - "mcp-server"
-    stars_fact: 84
+    stars_fact: 86
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-07"
   - name: "jbundle"
     title: "jbundle"
     description: "Package JVM applications (Clojure, Java) into self-contained binaries. No JVM installation required to run the output."
@@ -113,30 +126,9 @@ repos:
       - "jlink"
       - "jvm"
       - "rust"
-    stars_fact: 186
+    stars_fact: 188
     first_seen: null
-    last_push: "2026-11-30"
-  - name: "mads"
-    title: "mads"
-    description: "Run your Google Ads account from a text file. Open source, built for real accounts that spend real money"
-    language: "Rust"
-    topics:
-      - "ad-management"
-      - "ad-manager"
-      - "ads"
-      - "campaign-management"
-      - "google-ads"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-01"
-  - name: "flexoki-logseq"
-    title: "flexoki-logseq"
-    description: "A beautifully crafted, accessible theme for Logseq inspired by Steph Ango's Flexoki color scheme. Enhanced with professional design system, accessibility features, and performance optimizations"
-    language: "CSS"
-    topics: []
-    stars_fact: 19
-    first_seen: null
-    last_push: "2026-05-08"
+    last_push: "2026-12-07"
   - name: "awesome-racket"
     title: "awesome-racket"
     description: "A curated list of awesome Racket frameworks, libraries and software, maintained by Community"
@@ -148,9 +140,17 @@ repos:
       - "racket-lang"
       - "racket-language"
       - "racket-library"
-    stars_fact: 508
+    stars_fact: 506
     first_seen: null
     last_push: "2023-06-24"
+  - name: "flexoki-logseq"
+    title: "flexoki-logseq"
+    description: "A beautifully crafted, accessible theme for Logseq inspired by Steph Ango's Flexoki color scheme. Enhanced with professional design system, accessibility features, and performance optimizations"
+    language: "CSS"
+    topics: []
+    stars_fact: 19
+    first_seen: null
+    last_push: "2026-05-08"
 ---
 
 # avelino

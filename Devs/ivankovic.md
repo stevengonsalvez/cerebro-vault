@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1c2c00360e1569ed"
-pushes_per_week: [1, 4, 6, 8, 3, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 3, 7, 7, 3, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -97,15 +97,23 @@ repos:
       - "ratatui"
       - "structural-diff"
       - "syntax-aware-diff"
-    stars_fact: 1575
+    stars_fact: 1595
     first_seen: "2026-11-02T07:00:34.552516+00:00"
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
+  - name: "detect-big-tech"
+    title: "detect-big-tech"
+    description: "Library that tries its best to detect if it is running on a Big Tech machine"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-07"
   - name: "omnidiff-vscode"
     title: "omnidiff-vscode"
     description: "VSCode Plugin for OmniDiff"
     language: "TypeScript"
     topics: []
-    stars_fact: 6
+    stars_fact: 8
     first_seen: null
     last_push: "2026-12-02"
   - name: "gentoo-overlay"
@@ -115,7 +123,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-28"
+    last_push: "2026-12-07"
   - name: "stop-bots"
     title: "stop-bots"
     description: "Automate stopping bad bots from accessing your server"
@@ -123,7 +131,7 @@ repos:
     topics: []
     stars_fact: 12
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-07"
   - name: "omnidiff.nvim"
     title: "omnidiff.nvim"
     description: "NeoVim plugin for omnidiff"
@@ -132,14 +140,6 @@ repos:
     stars_fact: 6
     first_seen: null
     last_push: "2026-10-10"
-  - name: "agentic-gentoo"
-    title: "agentic-gentoo"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-30"
 ---
 
 # ivankovic

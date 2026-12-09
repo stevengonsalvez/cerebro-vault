@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [18, 21, 12, 21, 1, 2, 14, 0, 1, 0, 2, 0, 0]
+pushes_per_week: [19, 20, 12, 21, 1, 4, 12, 0, 1, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,14 +78,6 @@ reasons:
   - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "narsil"
-    title: "narsil"
-    description: "Just enough harness: a daemon that runs your agents and a terminal UI that attaches to it"
-    language: "Rust"
-    topics: []
-    stars_fact: 34
-    first_seen: null
-    last_push: "2026-12-01"
   - name: "llmfit"
     title: "llmfit"
     description: "Hundreds of models & providers. One command to find what runs on your hardware."
@@ -97,9 +89,41 @@ repos:
       - "mlx"
       - "skill"
       - "unsloth"
-    stars_fact: 39528
+    stars_fact: 39688
     first_seen: "2026-08-18T06:00:11.656121+00:00"
-    last_push: "2026-12-01"
+    last_push: "2026-12-09"
+  - name: "llmserve"
+    title: "llmserve"
+    description: "A simple TUI for serving local LLM models. Pick a model, pick a backend, serve it"
+    language: "Rust"
+    topics: []
+    stars_fact: 432
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "narsil"
+    title: "narsil"
+    description: "An Agent Session Engine that keeps your agents working through crashes, reboots and closed terminals, on any model, with every step on record."
+    language: "Rust"
+    topics: []
+    stars_fact: 38
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "axjns-k8s-local-llm"
+    title: "axjns-k8s-local-llm"
+    description: "From zero to serving a model on Kubernetes, on your own machine: kind, llmfit, Ollama, GPUs (Intel Arc, NVIDIA, AMD) and k8sgpt. Tested, with real output."
+    language: "HTML"
+    topics: []
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-11-03"
+  - name: "narsil-demo-pack"
+    title: "narsil-demo-pack"
+    description: "A demo pack for narsil: tools, slash commands and context from a git repository. Copy it to make your own."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-07"
   - name: "llama-panel"
     title: "llama-panel"
     description: "A MacOS llama-server command centre"
@@ -108,30 +132,6 @@ repos:
     stars_fact: 77
     first_seen: null
     last_push: "2026-11-23"
-  - name: "llmserve"
-    title: "llmserve"
-    description: "A simple TUI for serving local LLM models. Pick a model, pick a backend, serve it"
-    language: "Rust"
-    topics: []
-    stars_fact: 430
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "homebrew-narsil"
-    title: "homebrew-narsil"
-    description: "Homebrew tap for narsil"
-    language: "Ruby"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-01"
-  - name: "website"
-    title: "website"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-04"
 ---
 
 # AlexsJones

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [0, 0, 5, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 6, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -88,9 +88,25 @@ repos:
       - "metrics"
       - "telemetry"
       - "wired"
-    stars_fact: 2672
+    stars_fact: 2675
     first_seen: null
     last_push: "2026-06-27"
+  - name: "stars"
+    title: "stars"
+    description: "Automatically indexed GitHub stars"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 36
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "aws-profile-manager"
+    title: "aws-profile-manager"
+    description: "GUI for managing AWS profile credentials."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 59
+    first_seen: null
+    last_push: "2018-09-30"
   - name: "awesome-stoicism"
     title: "awesome-stoicism"
     description: "💆‍♂️ Stoic philosophy resources"
@@ -120,33 +136,6 @@ repos:
     stars_fact: 498
     first_seen: null
     last_push: "2025-08-23"
-  - name: "types-with-jsdocs"
-    title: "types-with-jsdocs"
-    description: "Using JSDoc for Typescript Types"
-    language: "JavaScript"
-    topics:
-      - "example"
-      - "jsdoc"
-      - "types"
-      - "typescript"
-      - "typescript-library"
-    stars_fact: 252
-    first_seen: null
-    last_push: "2024-04-16"
-  - name: "markdown-magic"
-    title: "markdown-magic"
-    description: "💫 Automatically format markdown files via comment blocks using source code, external data & custom transforms."
-    language: "JavaScript"
-    topics:
-      - "docs"
-      - "docs-generator"
-      - "dx"
-      - "markdown"
-      - "readme"
-      - "wired"
-    stars_fact: 872
-    first_seen: null
-    last_push: "2026-11-23"
 ---
 
 # DavidWells

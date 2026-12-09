@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
@@ -78,6 +78,33 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "BarePDF"
+    title: "BarePDF"
+    description: "An ultra-fast, lightweight, and modern native PDF reader for Windows built with Rust and Slint."
+    language: "Rust"
+    topics:
+      - "pdf-reader"
+      - "rust"
+      - "slint-ui"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "turev-yayi"
+    title: "turev-yayi"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "PathoAI"
+    title: "PathoAI"
+    description: "AI-powered histopathology image analysis system. Automated tissue classification (Benign/Adenocarcinoma/Squamous Cell Carcinoma) with Grad-CAM visualization, nucleus segmentation, morphometric analysis & PDF reports. Built with TensorFlow, Streamlit & Docker. AGPL-3.0 licensed."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
   - name: "system-design-compass"
     title: "system-design-compass"
     description: "Agent Skill for system design, architecture reviews, and migrations: forces coding agents to name state owners, trace failure sequences, and define pass/fail validation tests."
@@ -93,17 +120,6 @@ repos:
     stars_fact: 4
     first_seen: null
     last_push: "2026-11-28"
-  - name: "BarePDF"
-    title: "BarePDF"
-    description: "An ultra-fast, lightweight, and modern native PDF reader for Windows built with Rust and Slint."
-    language: "Rust"
-    topics:
-      - "pdf-reader"
-      - "rust"
-      - "slint-ui"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-26"
   - name: "uncord"
     title: "uncord"
     description: "Ultra-low-latency, minimal-footprint multi-route Windows audio bridge (Rust WASAPI + Tauri v2 + CLI)"
@@ -120,22 +136,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-03-01"
-  - name: "unpeek"
-    title: "unpeek"
-    description: "Zero-config, call-graph-aware client-side JavaScript protection & anti-reverse-engineering toolkit"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-28"
-  - name: "Balkon-Magazine"
-    title: "Balkon-Magazine"
-    description: "A modern digital platform for Balkon Magazine, built with Next.js 15 and featuring interactive flipbook reading, responsive design, and admin content management."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-22"
 ---
 
 # Woffluon

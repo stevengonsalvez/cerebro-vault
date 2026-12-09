@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1be978947e68d1f2"
   - "98a2deac3e2f9725"
@@ -81,6 +81,14 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "personal_code"
+    title: "personal_code"
+    description: "random code that I have lying around"
+    language: "HTML"
+    topics: []
+    stars_fact: 50
+    first_seen: null
+    last_push: "2026-12-07"
   - name: "obsidian_notes"
     title: "obsidian_notes"
     description: "Code to turn my obsidian folder into notes.billmill.org"
@@ -96,15 +104,7 @@ repos:
     topics: []
     stars_fact: 16
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "personal_code"
-    title: "personal_code"
-    description: "random code that I have lying around"
-    language: "HTML"
-    topics: []
-    stars_fact: 51
-    first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-04"
   - name: "limbo"
     title: "limbo"
     description: "A simple, clean, easy to modify Slack chatbot"

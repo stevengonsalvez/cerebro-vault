@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [2, 0, 5, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 0, 7, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,20 +82,12 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "Inkloom"
-    title: "Inkloom"
-    description: null
-    language: "Kotlin"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-25"
   - name: "Transoria-Agent-Lab"
     title: "Transoria-Agent-Lab"
     description: null
     language: "Python"
     topics: []
-    stars_fact: 1
+    stars_fact: 2
     first_seen: null
     last_push: "2026-07-11"
   - name: "Transoria"
@@ -103,9 +95,17 @@ repos:
     description: "AI desktop toolkit for novel translation, glossary management, and batch text replacement."
     language: "Python"
     topics: []
-    stars_fact: 76
+    stars_fact: 78
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-08"
+  - name: "Inkloom"
+    title: "Inkloom"
+    description: null
+    language: "Kotlin"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-06"
   - name: "Tools"
     title: "Tools"
     description: "perosonal tools"

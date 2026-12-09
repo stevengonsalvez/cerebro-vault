@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [0, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 2, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -89,17 +89,34 @@ repos:
       - "codex"
       - "cursor"
       - "skills"
-    stars_fact: 121921
+    stars_fact: 123633
     first_seen: "2026-06-19T17:17:12.671343+00:00"
-    last_push: "2026-11-24"
-  - name: "psi-gulp-sample"
-    title: "psi-gulp-sample"
-    description: "Sample Gulp project using PSI"
+    last_push: "2026-12-03"
+  - name: "clarity"
+    title: "clarity"
+    description: "Clarity - an Agent skill for clearer writing"
     language: "JavaScript"
-    topics: []
-    stars_fact: 126
+    topics:
+      - "ai-writing"
+      - "ai-writing-assistant"
+      - "writing"
+      - "writing-assistant"
+      - "writing-tools"
+    stars_fact: 424
     first_seen: null
-    last_push: "2019-06-05"
+    last_push: "2026-11-24"
+  - name: "factory"
+    title: "factory"
+    description: "A reference software factory for Claude Code and Codex"
+    language: "Shell"
+    topics:
+      - "agentic-engineering"
+      - "claude-code"
+      - "codex"
+      - "software-factory"
+    stars_fact: 429
+    first_seen: null
+    last_push: "2026-08-21"
   - name: "web-quality-skills"
     title: "web-quality-skills"
     description: "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals."
@@ -113,46 +130,38 @@ repos:
       - "skills"
       - "testing"
       - "web-performance"
-    stars_fact: 3164
+    stars_fact: 3189
     first_seen: null
     last_push: "2026-08-24"
-  - name: "critical"
-    title: "critical"
-    description: "Extract & Inline Critical-path CSS in HTML pages"
-    language: "JavaScript"
-    topics:
-      - "critical-css"
-      - "critical-path-css"
-      - "critical-path-styles"
-      - "css"
-      - "inline-css"
-      - "inline-styles"
-    stars_fact: 10312
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "factory"
-    title: "factory"
-    description: "A reference software factory for Claude Code and Codex"
-    language: "Shell"
-    topics:
-      - "agentic-engineering"
-      - "claude-code"
-      - "codex"
-      - "software-factory"
-    stars_fact: 415
-    first_seen: null
-    last_push: "2026-08-21"
-  - name: "gemini-cli-tips"
-    title: "gemini-cli-tips"
-    description: "Gemini CLI Tips and Tricks"
-    language: null
+  - name: "jarvis"
+    title: "jarvis"
+    description: "JARVIS built using the Gemini Live API"
+    language: "TypeScript"
     topics:
       - "gemini"
       - "gemini-api"
-      - "gemini-cli"
-    stars_fact: 2350
+      - "gemini-live"
+      - "gemini-live-api"
+      - "google-cloud"
+      - "jarvis"
+      - "jarvis-assistant"
+      - "vertex-ai"
+    stars_fact: 64
     first_seen: null
-    last_push: "2025-10-19"
+    last_push: "2025-12-14"
+  - name: "agentic-seo"
+    title: "agentic-seo"
+    description: "Agentic SEO / Agentic Engine Optimization (AEO) tools"
+    language: "JavaScript"
+    topics:
+      - "agent-seo"
+      - "agentic-seo"
+      - "agents"
+      - "seo"
+      - "seo-optimization"
+    stars_fact: 360
+    first_seen: null
+    last_push: "2026-04-12"
 ---
 
 # addyosmani

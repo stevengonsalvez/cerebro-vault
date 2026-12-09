@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "3876228ad226052b"
-pushes_per_week: [1, 5, 6, 3, 23, 17, 19, 0, 1, 2, 16, 2, 1]
+pushes_per_week: [1, 5, 6, 3, 35, 8, 16, 0, 1, 2, 16, 2, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,6 +77,30 @@ reasons:
   - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Yuoki-PFW-Factorio-2.x"
+    title: "Yuoki-PFW-Factorio-2.x"
+    description: "Yuoki Industries - Profit from War: original 0.4.15 archive and Factorio 2.x restoration research"
+    language: "Python"
+    topics:
+      - "factorio"
+      - "factorio-mod"
+      - "factorio-modding"
+      - "yuoki"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "YIR-Yuoki-Industries-Railroads-2.0"
+    title: "YIR-Yuoki-Industries-Railroads-2.0"
+    description: "adds Cargo-Wagons and Locomotives Yuoki-Railroads Themed"
+    language: "Python"
+    topics:
+      - "factorio"
+      - "factorio-mod"
+      - "factorio-modding"
+      - "yuoki"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
   - name: "MagicKites"
     title: "MagicKites"
     description: "Self-hosted Buildkite agents on Bunny Magic Containers"
@@ -92,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-07"
   - name: "jatmn"
     title: "jatmn"
     description: null
@@ -100,7 +124,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-08"
   - name: "jModGuard"
     title: "jModGuard"
     description: null
@@ -113,28 +137,7 @@ repos:
       - "discord-moderation-bot"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "jatz-distribution"
-    title: "jatz-distribution"
-    description: "Jat'z Distribution: automated freight trucks and depots for Factorio (in development)"
-    language: "HTML"
-    topics:
-      - "factorio"
-      - "factorio-mod"
-      - "factorio-modding"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "Codex-warp"
-    title: "Codex-warp"
-    description: "Tiny Rust proxy that lets Codex CLI talk to OpenAI-compatible providers through a local Responses API surface."
-    language: "Rust"
-    topics:
-      - "codex"
-      - "codex-cli"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-28"
+    last_push: "2026-12-09"
 ---
 
 # jatmn

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [0, 3, 8, 2, 10, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 4, 7, 2, 11, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -94,25 +94,41 @@ repos:
       - "python"
       - "skills"
       - "tui"
-    stars_fact: 3983
+    stars_fact: 3986
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "mcp-hfspace"
-    title: "mcp-hfspace"
-    description: "MCP Server to Use HuggingFace spaces, easy configuration and Claude Desktop mode."
-    language: "TypeScript"
+    last_push: "2026-12-09"
+  - name: "fast-agent-docs"
+    title: "fast-agent-docs"
+    description: "Documentation site for fast-agent"
+    language: "Python"
     topics: []
-    stars_fact: 387
+    stars_fact: 34
     first_seen: null
-    last_push: "2025-06-13"
+    last_push: "2026-05-10"
+  - name: "birch-html"
+    title: "birch-html"
+    description: "SKILL.md, Benchmark, GEPA Loop and Evaluation Data for an HTML generation skill"
+    language: "HTML"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-05-24"
   - name: "mcp-webcam"
     title: "mcp-webcam"
     description: "Capture live images from your webcam with a tool or resource request"
     language: "TypeScript"
     topics: []
-    stars_fact: 125
+    stars_fact: 126
     first_seen: null
     last_push: "2026-12-01"
+  - name: "mcp-hfspace"
+    title: "mcp-hfspace"
+    description: "MCP Server to Use HuggingFace spaces, easy configuration and Claude Desktop mode."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 386
+    first_seen: null
+    last_push: "2025-06-13"
   - name: "mcp-miro"
     title: "mcp-miro"
     description: null
@@ -121,22 +137,6 @@ repos:
     stars_fact: 112
     first_seen: null
     last_push: "2024-12-23"
-  - name: "miscellany"
-    title: "miscellany"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-12"
-  - name: "fast-agent-docs"
-    title: "fast-agent-docs"
-    description: "Documentation site for fast-agent"
-    language: "Python"
-    topics: []
-    stars_fact: 33
-    first_seen: null
-    last_push: "2026-05-10"
 ---
 
 # evalstate

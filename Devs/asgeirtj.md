@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "716cf9e2237ac9db"
-pushes_per_week: [0, 1, 3, 3, 0, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 5, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -103,9 +103,9 @@ repos:
       - "prompt-engineering"
       - "system-prompt"
       - "system-prompts"
-    stars_fact: 73927
+    stars_fact: 74309
     first_seen: "2026-07-14T06:00:06.632654+00:00"
-    last_push: "2026-11-29"
+    last_push: "2026-12-07"
 ---
 
 # asgeirtj

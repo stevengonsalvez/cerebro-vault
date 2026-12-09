@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [3, 5, 0, 3, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [6, 1, 0, 3, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 12
+    pushes: 11
     distinct_repos: 3
-    active_days: 7
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.7143
-  repo_per_active_day: 0.4286
+  push_per_day: 1.8333
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.0000
   basename_concentration: 0.3333
   shapes: []
@@ -65,18 +65,68 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 12
+    pushes: 11
     distinct_repos: 3
-    pushes_per_repo: 4.0000
-    active_days: 7
+    pushes_per_repo: 3.6667
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 7 active days in 90d — pass"
+  - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "op-fast"
+    title: "op-fast"
+    description: "1Password CLI proxy for instant access to secrets."
+    language: "Rust"
+    topics:
+      - "1password"
+      - "keyring"
+      - "password-manager"
+      - "rust-cli"
+    stars_fact: 42
+    first_seen: null
+    last_push: "2026-12-05"
+  - name: "asdf-bun"
+    title: "asdf-bun"
+    description: "asdf-vm plugin for installing Bun"
+    language: "Shell"
+    topics:
+      - "asdf"
+      - "asdf-plugin"
+      - "bun"
+      - "bunjs"
+      - "mise"
+    stars_fact: 152
+    first_seen: null
+    last_push: "2025-06-17"
+  - name: "vite-plugin-relay-lite"
+    title: "vite-plugin-relay-lite"
+    description: "Vite plugin for more convenient Relay experience."
+    language: "TypeScript"
+    topics:
+      - "graphql"
+      - "relay"
+      - "vite"
+      - "vite-plugin"
+    stars_fact: 55
+    first_seen: null
+    last_push: "2026-12-07"
+  - name: "rescript-vitest"
+    title: "rescript-vitest"
+    description: "ReScript bindings to Vitest"
+    language: "ReScript"
+    topics:
+      - "rescript"
+      - "rescript-bindings"
+      - "testing"
+      - "vite"
+      - "vitest"
+    stars_fact: 55
+    first_seen: null
+    last_push: "2026-10-06"
   - name: "espub"
     title: "espub"
     description: "Perfect build tool for libraries, powered by esbuild"
@@ -91,19 +141,7 @@ repos:
       - "typescript"
     stars_fact: 172
     first_seen: null
-    last_push: "2026-11-30"
-  - name: "op-fast"
-    title: "op-fast"
-    description: "1Password CLI proxy for instant access to secrets."
-    language: "Rust"
-    topics:
-      - "1password"
-      - "keyring"
-      - "password-manager"
-      - "rust-cli"
-    stars_fact: 41
-    first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-07"
   - name: "unicode-segmenter"
     title: "unicode-segmenter"
     description: "A lightweight implementation of the Unicode Text Segmentation (UAX #29)"
@@ -117,43 +155,10 @@ repos:
     stars_fact: 115
     first_seen: null
     last_push: "2026-07-29"
-  - name: "ulottie"
-    title: "ulottie"
-    description: "AOT compiler to target lightweight Lottie animation for Web"
-    language: "Rust"
-    topics:
-      - "compiler"
-      - "lottie"
-      - "lottie-web"
-    stars_fact: 19
-    first_seen: null
-    last_push: "2026-08-20"
-  - name: "dotfiles"
-    title: "dotfiles"
-    description: "My OS configuration files"
-    language: "Shell"
-    topics:
-      - "dotfiles"
-      - "macos"
-      - "ubuntu"
-    stars_fact: 18
-    first_seen: null
-    last_push: "2026-11-02"
-  - name: "cc-monitor-worker"
-    title: "cc-monitor-worker"
-    description: "Claude Code monitoring with Cloudflare Workers & Workers Analytics Engine"
-    language: "TypeScript"
-    topics:
-      - "claude-code"
-      - "cloudflare-workers"
-      - "opentelemetry"
-    stars_fact: 23
-    first_seen: null
-    last_push: "2026-08-12"
 ---
 
 # cometkim
 
-12 pushes across 3 repositories on 7 active days in the last 90 days of public GitHub push activity.
+11 pushes across 3 repositories on 6 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cometkim

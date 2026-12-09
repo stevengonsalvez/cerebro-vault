@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "f467fac388ed8e8c"
 pushes_per_week: [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -91,20 +91,9 @@ repos:
       - "playwright"
       - "puppeteer"
       - "rust"
-    stars_fact: 38592
+    stars_fact: 39427
     first_seen: "2026-08-09T06:00:06.171858+00:00"
-    last_push: "2026-11-30"
-  - name: "reCaptchaV3-Invisible-Solver"
-    title: "reCaptchaV3-Invisible-Solver"
-    description: "reCaptcha V3 Invisible Solver"
-    language: "Python"
-    topics:
-      - "captcha"
-      - "recaptcha"
-      - "solver"
-    stars_fact: 65
-    first_seen: null
-    last_push: "2026-04-04"
+    last_push: "2026-12-09"
   - name: "awesome-ai-web-scraping"
     title: "awesome-ai-web-scraping"
     description: "A curated list of AI-powered web scraping tools, LLM-friendly crawlers, MCP servers, and infrastructure for turning the web into data."
@@ -116,7 +105,7 @@ repos:
       - "llm"
       - "scraping"
       - "web-scraping"
-    stars_fact: 136
+    stars_fact: 140
     first_seen: null
     last_push: "2026-05-18"
   - name: "obscura-benchmark"
@@ -132,9 +121,20 @@ repos:
     description: null
     language: null
     topics: []
-    stars_fact: 5
+    stars_fact: 6
     first_seen: null
     last_push: "2026-05-16"
+  - name: "reCaptchaV3-Invisible-Solver"
+    title: "reCaptchaV3-Invisible-Solver"
+    description: "reCaptcha V3 Invisible Solver"
+    language: "Python"
+    topics:
+      - "captcha"
+      - "recaptcha"
+      - "solver"
+    stars_fact: 65
+    first_seen: null
+    last_push: "2026-04-04"
 ---
 
 # h4ckf0r0day

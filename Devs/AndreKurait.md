@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "a50b0e08dbaee74a"
-pushes_per_week: [0, 2, 2, 2, 18, 16, 78, 0, 5, 12, 53, 4, 0]
+pushes_per_week: [0, 3, 3, 0, 23, 25, 64, 0, 6, 11, 55, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "acp-traces"
+    title: "acp-traces"
+    description: "Proof of concept: a Rust proxy adding OpenTelemetry traces and metrics to Agent Client Protocol traffic."
+    language: "Rust"
+    topics:
+      - "acp"
+      - "agent-client-protocol"
+      - "observability"
+      - "opentelemetry"
+      - "otlp"
+      - "proof-of-concept"
+      - "rust"
+      - "tracing"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-02"
   - name: "asagiri"
     title: "asagiri"
     description: "Asagiri (朝霧): a fast Docker-compatible engine for macOS, Linux and Windows. An independent, Apache-2.0 fork of Kiri."
@@ -92,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-28"
+    last_push: "2026-12-05"
   - name: "homebrew-asagiri"
     title: "homebrew-asagiri"
     description: "Homebrew cask for Asagiri, updated automatically from verified GitHub releases."
@@ -101,22 +117,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-01"
-  - name: "acp-traces"
-    title: "acp-traces"
-    description: "Proof of concept: a Rust proxy adding OpenTelemetry traces and metrics to Agent Client Protocol traffic."
-    language: "Rust"
-    topics:
-      - "acp"
-      - "agent-client-protocol"
-      - "observability"
-      - "opentelemetry"
-      - "otlp"
-      - "proof-of-concept"
-      - "rust"
-      - "tracing"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-02"
   - name: "AndreKurait"
     title: "AndreKurait"
     description: "AWS emulation, distributed systems, and developer tooling — Andre Kurait"

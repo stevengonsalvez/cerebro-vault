@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [2, 2, 19, 16, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 3, 18, 16, 3, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "aster"
+    title: "aster"
+    description: "A local-first Electron browser with an embedded agent panel — clean-room implementation"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-07"
   - name: "wecom-alert-suite"
     title: "wecom-alert-suite"
     description: "WeCom (企业微信) local chat history read-only decrypt & query toolkit for Windows — agent skill included. For personal backup & security research only."
@@ -107,7 +115,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-07"
   - name: "talk2role"
     title: "talk2role"
     description: "Talk2Role: Doubao-powered real-time voice role agent"
@@ -124,14 +132,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-06-21"
-  - name: "qwen-lora-intent-lab"
-    title: "qwen-lora-intent-lab"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-06-10"
 ---
 
 # 99Gaoxiaoqi

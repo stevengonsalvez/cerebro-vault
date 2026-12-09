@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [2, 4, 11, 17, 7, 0, 4, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [2, 4, 12, 16, 7, 0, 4, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,9 +22,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -57,10 +57,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -82,9 +82,17 @@ repos:
     description: "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression."
     language: "Zig"
     topics: []
-    stars_fact: 557
+    stars_fact: 647
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-09"
+  - name: "homebrew-tap"
+    title: "homebrew-tap"
+    description: "Homebrew tap for sushi"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-05"
   - name: "diskglance"
     title: "diskglance"
     description: "macOS menubar app and CLI that shows where disk space went and frees selected items"
@@ -117,14 +125,6 @@ repos:
     stars_fact: 6
     first_seen: null
     last_push: "2026-10-03"
-  - name: "homebrew-tap"
-    title: "homebrew-tap"
-    description: "Homebrew tap for sushi"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-26"
 ---
 
 # beamivalice

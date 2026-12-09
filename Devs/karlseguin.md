@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "3fbb0d0462685f17"
-pushes_per_week: [2, 7, 14, 20, 13, 8, 8, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [4, 9, 11, 19, 18, 6, 5, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,17 +77,18 @@ reasons:
   - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "validate.zig"
-    title: "validate.zig"
-    description: "A validation framework for Zig"
-    language: "Zig"
+  - name: "zqlite.zig"
+    title: "zqlite.zig"
+    description: "A thin SQLite wrapper for Zig"
+    language: "C"
     topics:
-      - "validation-library"
+      - "sqlite3"
       - "zig"
       - "zig-library"
-    stars_fact: 40
+      - "zig-package"
+    stars_fact: 219
     first_seen: null
-    last_push: "2026-04-18"
+    last_push: "2026-11-19"
   - name: "cache.zig"
     title: "cache.zig"
     description: "A thread-safe, expiration-aware, LRU cache for Zig"
@@ -102,43 +103,30 @@ repos:
     stars_fact: 96
     first_seen: null
     last_push: "2026-10-05"
-  - name: "zqlite.zig"
-    title: "zqlite.zig"
-    description: "A thin SQLite wrapper for Zig"
+  - name: "zuckdb.zig"
+    title: "zuckdb.zig"
+    description: "A DuckDB driver for Zig"
     language: "C"
     topics:
-      - "sqlite3"
+      - "duckdb"
+      - "duckdb-driver"
       - "zig"
       - "zig-library"
       - "zig-package"
-    stars_fact: 218
+    stars_fact: 192
     first_seen: null
-    last_push: "2026-11-19"
-  - name: "log.zig"
-    title: "log.zig"
-    description: "A structured logger for Zig"
+    last_push: "2026-10-04"
+  - name: "validate.zig"
+    title: "validate.zig"
+    description: "A validation framework for Zig"
     language: "Zig"
     topics:
-      - "logging-library"
-      - "structured-logging"
+      - "validation-library"
       - "zig"
       - "zig-library"
-      - "zig-package"
-    stars_fact: 209
+    stars_fact: 39
     first_seen: null
-    last_push: "2026-11-11"
-  - name: "pg.zig"
-    title: "pg.zig"
-    description: "Native PostgreSQL driver / client for Zig"
-    language: "Zig"
-    topics:
-      - "postgresql-client"
-      - "zig"
-      - "zig-library"
-      - "zig-package"
-    stars_fact: 609
-    first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-04-18"
   - name: "http.zig"
     title: "http.zig"
     description: "An HTTP/1.1 server for zig"
@@ -148,9 +136,20 @@ repos:
       - "zig"
       - "zig-library"
       - "zig-package"
-    stars_fact: 1643
+    stars_fact: 1645
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-07"
+  - name: "facetdb"
+    title: "facetdb"
+    description: "An embedded database for faceted search"
+    language: "Zig"
+    topics:
+      - "embedded-database"
+      - "search-engine"
+      - "zig"
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-12-08"
 ---
 
 # karlseguin

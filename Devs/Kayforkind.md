@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -105,17 +105,9 @@ repos:
       - "svg"
       - "threejs"
       - "webgl"
-    stars_fact: 218
+    stars_fact: 219
     first_seen: null
-    last_push: "2026-11-28"
-  - name: "navigators-site"
-    title: "navigators-site"
-    description: "NavigatorsLab landing site — one static file, zero external fetches, 19/19 on the lab's own design audit. navigatorslab.com"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-10"
+    last_push: "2026-12-05"
   - name: "NavigatorsLab-PDF-Studio"
     title: "NavigatorsLab-PDF-Studio"
     description: "PDF Studio by NavigatorsLab — the free, open-source PDF editor that edits the text inside your PDF, fills forms, OCRs scans, signs, redacts, diffs revisions, and runs an on-device AI. 100% in-browser. No uploads, no accounts, no watermarks, no page caps."
@@ -134,7 +126,7 @@ repos:
       - "wasm"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-17"
+    last_push: "2026-12-08"
   - name: "NavigatorsLab-Tools"
     title: "NavigatorsLab-Tools"
     description: "🧭 24 free in-browser tools — zero uploads, zero accounts. EXIF strip, image shrink, scan clean, PDF sign/pages, OCR, QR, diff, stats, password breach check + an MCP endpoint for AI agents. MIT."
@@ -142,7 +134,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-04"
   - name: "Kayforkind"
     title: "Kayforkind"
     description: "Local-first agent tooling · founder of NavigatorsLab — private-by-default software, built in public"
@@ -150,7 +142,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-07"
   - name: "NavigatorsLab-Text-Stats"
     title: "NavigatorsLab-Text-Stats"
     description: "NavigatorsLab - Text Stats: runs free on GitHub Pages AND navigatorslab.com — 100% in-browser, no uploads. MIT."
@@ -171,7 +163,27 @@ repos:
       - "word-count"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-08"
+    last_push: "2026-12-04"
+  - name: "NavigatorsLab-Text-Diff"
+    title: "NavigatorsLab-Text-Diff"
+    description: "NavigatorsLab - Text Diff: runs free on GitHub Pages AND navigatorslab.com — 100% in-browser, no uploads. MIT."
+    language: "HTML"
+    topics:
+      - "browser"
+      - "client-side"
+      - "diff"
+      - "javascript"
+      - "lcs"
+      - "mit-license"
+      - "navigatorslab-tools"
+      - "no-upload"
+      - "offline-first"
+      - "privacy-tools"
+      - "text-comparison"
+      - "textdiff"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
 ---
 
 # Kayforkind

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [20, 51, 23, 19, 33, 3, 13, 0, 0, 2, 2, 1, 2]
+pushes_per_week: [23, 52, 19, 19, 36, 6, 7, 0, 1, 1, 2, 2, 1]
 windows:
   "7d":
     pushes: 2
@@ -77,37 +77,6 @@ reasons:
   - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "fak"
-    title: "fak"
-    description: "Agentic Runtime (Inference Engine)"
-    language: "Go"
-    topics:
-      - "agentic-ai"
-      - "ai-agents"
-      - "inference-engine"
-      - "inference-optimization"
-      - "inference-server"
-      - "kv-cache"
-      - "llama-cpp"
-      - "local-llm"
-      - "metal"
-      - "nvidia"
-      - "prompt-cache"
-      - "self-hosted"
-      - "sglang"
-      - "token-optimization"
-      - "vllm"
-    stars_fact: 50
-    first_seen: null
-    last_push: "2026-12-02"
-  - name: "anthony-chaudhary.github.io"
-    title: "anthony-chaudhary.github.io"
-    description: "Anthony Chaudhary — personal site (GitHub Pages root)"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-07-07"
   - name: "dos-kernel"
     title: "dos-kernel"
     description: "Catch your AI agents when they lie about what they shipped — verifies claims against git instead of believing the agent."
@@ -132,9 +101,40 @@ repos:
       - "python"
       - "trust"
       - "verification"
-    stars_fact: 21
+    stars_fact: 22
     first_seen: null
     last_push: "2026-10-27"
+  - name: "fak"
+    title: "fak"
+    description: "Inference for Agents"
+    language: "Go"
+    topics:
+      - "agentic-ai"
+      - "ai-agents"
+      - "inference-engine"
+      - "inference-optimization"
+      - "inference-server"
+      - "kv-cache"
+      - "llama-cpp"
+      - "local-llm"
+      - "metal"
+      - "nvidia"
+      - "prompt-cache"
+      - "self-hosted"
+      - "sglang"
+      - "token-optimization"
+      - "vllm"
+    stars_fact: 51
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "anthony-chaudhary.github.io"
+    title: "anthony-chaudhary.github.io"
+    description: "Anthony Chaudhary — personal site (GitHub Pages root)"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-07-07"
   - name: "deployprompt"
     title: "deployprompt"
     description: null

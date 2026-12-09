@@ -1,22 +1,22 @@
 ---
 title: "v2.1.330"
 category: coding-agents-llm
-tags: [cerebro/signal, release-notes]
-topic_tags: [release-notes]
+tags: [ai/agents, cerebro/signal, release-notes]
+topic_tags: [ai/agents, release-notes]
 source_tags: []
 entity_tags: []
 artifact_tags: [cerebro/signal]
 workflow_tags: []
 source: rss
 url: https://github.com/anthropics/claude-code/releases/tag/v2.1.330
-score: 0.70
-reason: "Claude Code release: enterprise org sign-in and settings"
+score: 0.75
+reason: "Claude Code changelog: enterprise console sign-in, managed settings."
 captured: 2026-11-24T14:59:40.697994+00:00
 rating:
 ---
 # v2.1.330
 
-> Claude Code release: enterprise org sign-in and settings
+> Claude Code changelog: enterprise console sign-in, managed settings.
 
 <h2>What's changed</h2>
 <ul>

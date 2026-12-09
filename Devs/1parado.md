@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "c489e6fb5febf2ab"
 pushes_per_week: [0, 2, 3, 14, 2, 2, 0, 0, 0, 0, 0, 0, 0]
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 203
     first_seen: null
-    last_push: "2026-10-28"
+    last_push: "2026-12-05"
   - name: "little-atlas"
     title: "little-atlas"
     description: "小小星图 · 读一张他未来的星图"

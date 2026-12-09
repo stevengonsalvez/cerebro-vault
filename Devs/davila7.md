@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "25bff0b4a0ece6bc"
-pushes_per_week: [1, 6, 6, 8, 6, 4, 6, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 5, 7, 7, 7, 5, 4, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -92,9 +92,33 @@ repos:
       - "cli"
       - "mcp"
       - "registry"
-    stars_fact: 34671
+    stars_fact: 34912
     first_seen: "2026-07-11T06:00:03.582945+00:00"
-    last_push: "2026-12-02"
+    last_push: "2026-12-09"
+  - name: "claude-managed-agents-cookbook"
+    title: "claude-managed-agents-cookbook"
+    description: "Claude Managed Agents Cookbook"
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 48
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "claude_subagents"
+    title: "claude_subagents"
+    description: "Claude SubAgents"
+    language: "CSS"
+    topics: []
+    stars_fact: 120
+    first_seen: null
+    last_push: "2026-06-21"
+  - name: "model_context_protocol_associate_exam_prep"
+    title: "model_context_protocol_associate_exam_prep"
+    description: "MCPA Exam Prep - Linux Foundation Global Certification"
+    language: "MDX"
+    topics: []
+    stars_fact: 26
+    first_seen: null
+    last_push: "2026-08-01"
   - name: "chaos-monkey-coding-agents"
     title: "chaos-monkey-coding-agents"
     description: "Chaos Monkey Benchmark for Coding Agents"
@@ -108,25 +132,9 @@ repos:
       - "llm-evaluation"
       - "mcp"
       - "robustness"
-    stars_fact: 7
+    stars_fact: 8
     first_seen: null
     last_push: "2026-11-26"
-  - name: "claude-managed-agents-cookbook"
-    title: "claude-managed-agents-cookbook"
-    description: "Claude Managed Agents Cookbook"
-    language: "Jupyter Notebook"
-    topics: []
-    stars_fact: 44
-    first_seen: null
-    last_push: "2026-11-29"
-  - name: "claude_subagents"
-    title: "claude_subagents"
-    description: "Claude SubAgents"
-    language: "CSS"
-    topics: []
-    stars_fact: 119
-    first_seen: null
-    last_push: "2026-06-21"
   - name: "langchain-101"
     title: "langchain-101"
     description: "Langchain 101 en Español"
@@ -135,14 +143,6 @@ repos:
     stars_fact: 82
     first_seen: null
     last_push: "2023-12-12"
-  - name: "jev-explained"
-    title: "jev-explained"
-    description: "Jev Explained"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 44
-    first_seen: null
-    last_push: "2026-09-20"
 ---
 
 # davila7

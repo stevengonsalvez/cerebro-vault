@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "f135712f91f710c6"
-pushes_per_week: [0, 0, 2, 0, 0, 0, 0, 0, 0, 1, 3, 0, 1]
+pushes_per_week: [0, 0, 2, 0, 0, 0, 0, 0, 0, 2, 2, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -94,9 +94,17 @@ repos:
       - "tmux-plugin"
       - "tmux-plugins"
       - "tmux-resurrect"
-    stars_fact: 85
+    stars_fact: 84
     first_seen: "2026-11-07T07:01:18.877927+00:00"
     last_push: "2026-11-24"
+  - name: "raw-materials-atlas"
+    title: "raw-materials-atlas"
+    description: "Raw Materials Atlas — local Tauri desktop app for first-principles hardware design"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-06"
   - name: "dibs"
     title: "dibs"
     description: "A job queue for one machine: Claude Code, Codex, opencode, pi and other agents reserve GPU, CPU and RAM, short jobs go first, and nothing uses the GPU behind its back."
@@ -121,7 +129,7 @@ repos:
       - "slurm"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-12-09"
   - name: "obsidian-vault-sync"
     title: "obsidian-vault-sync"
     description: "Streaming REST-based GitHub sync for Obsidian. Works on iOS for vaults of any size including images."
@@ -156,14 +164,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-19"
-  - name: "zotero-relink"
-    title: "zotero-relink"
-    description: "Keeps Zotero's linked files linked when you move or rename them"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-16"
 ---
 
 # andrewboldi

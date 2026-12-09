@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "26de699d3e5c651e"
   - "4d1450729e6ff44d"
-pushes_per_week: [7, 17, 12, 25, 11, 11, 14, 0, 0, 1, 3, 0, 2]
+pushes_per_week: [13, 13, 11, 24, 21, 1, 14, 0, 0, 1, 3, 0, 2]
 windows:
   "7d":
     pushes: 2
@@ -105,32 +105,23 @@ repos:
       - "software-architecture"
       - "system-design"
       - "visualization"
-    stars_fact: 102255
+    stars_fact: 106447
     first_seen: "2026-08-15T06:00:05.480092+00:00"
-    last_push: "2026-12-01"
-  - name: "tokenmeter"
-    title: "tokenmeter"
-    description: "htop for AI Agents — monitor token usage, costs & tool calls across Claude Code and Codex in real time"
-    language: "Go"
-    topics: []
-    stars_fact: 47
-    first_seen: null
-    last_push: "2026-11-30"
-  - name: "agent-worker"
-    title: "agent-worker"
-    description: "An Agent Skill to orchestrate local Codex, Claude Code, Qoder, Kimi, and Devin CLIs as background coding workers and cross-model reviewers with live progress and zero context bloat."
-    language: "Python"
+    last_push: "2026-12-09"
+  - name: "skillroster"
+    title: "skillroster"
+    description: "Turn scattered, duplicated AI-agent Skills into per-Agent Rosters—with evidence, receipts, and exact undo."
+    language: "Rust"
     topics:
-      - "agent-skills"
-      - "claude-code"
-      - "codex"
-      - "coding-agents"
-      - "devin"
-      - "kimi"
-      - "qoder"
-    stars_fact: 9
+      - "ai-agents"
+      - "cli"
+      - "developer-tools"
+      - "local-first"
+      - "rust"
+      - "skill-management"
+    stars_fact: 55
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-11-28"
   - name: "simplify-codebase"
     title: "simplify-codebase"
     description: "Prove and remove accidental codebase complexity without breaking behavior."
@@ -143,23 +134,24 @@ repos:
       - "codex"
       - "developer-tools"
       - "refactoring"
-    stars_fact: 530
+    stars_fact: 532
     first_seen: null
     last_push: "2026-09-04"
-  - name: "skillroster"
-    title: "skillroster"
-    description: "Turn scattered, duplicated AI-agent Skills into per-Agent Rosters—with evidence, receipts, and exact undo."
-    language: "Rust"
+  - name: "matt-skills-with-to-goal"
+    title: "matt-skills-with-to-goal"
+    description: "Planning → verifiable goals → fresh-session implementation for AI coding agents. Based on mattpocock/skills v1.1."
+    language: "JavaScript"
     topics:
+      - "agent-skills"
       - "ai-agents"
-      - "cli"
+      - "claude-code"
+      - "codex"
+      - "coding-agents"
       - "developer-tools"
-      - "local-first"
-      - "rust"
-      - "skill-management"
-    stars_fact: 54
+      - "workflow"
+    stars_fact: 199
     first_seen: null
-    last_push: "2026-11-28"
+    last_push: "2026-10-30"
   - name: "hive"
     title: "hive"
     description: "Browser-native hive-mind for CLI coding agents — Claude Code, Codex, Gemini, and OpenCode collaborate as real PTY processes via a team protocol."
@@ -177,9 +169,23 @@ repos:
       - "nodejs"
       - "pty"
       - "typescript"
-    stars_fact: 609
+    stars_fact: 616
     first_seen: null
     last_push: "2026-11-16"
+  - name: "copy-path-finder"
+    title: "copy-path-finder"
+    description: "A tiny native macOS Finder extension for copying absolute POSIX paths."
+    language: "HTML"
+    topics:
+      - "finder"
+      - "finder-extension"
+      - "macos"
+      - "open-source"
+      - "productivity"
+      - "swift"
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-12-07"
 ---
 
 # tt-a1i

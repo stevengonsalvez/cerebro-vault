@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "ef1d62b18b98cdd0"
-pushes_per_week: [7, 21, 33, 40, 20, 9, 7, 0, 0, 1, 2, 0, 1]
+pushes_per_week: [6, 34, 23, 37, 21, 10, 5, 0, 0, 1, 2, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 141
+    pushes: 140
     distinct_repos: 17
-    active_days: 37
+    active_days: 36
     repos_not_owned: 11
     not_owned_basenames: 4
     not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 3.8108
-  repo_per_active_day: 0.4595
+  push_per_day: 3.8889
+  repo_per_active_day: 0.4722
   not_owned_ratio: 0.6471
   basename_concentration: 0.4706
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 141
+    pushes: 140
     distinct_repos: 17
-    pushes_per_repo: 8.2941
-    active_days: 37
+    pushes_per_repo: 8.2353
+    active_days: 36
     repos_not_owned: 11
     not_owned_basenames: 4
     not_owned_owners: 8
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 37 active days in 90d — pass"
+  - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ciak"
@@ -129,6 +129,6 @@ repos:
 
 # nicoloboschi
 
-141 pushes across 17 repositories on 37 active days in the last 90 days of public GitHub push activity.
+140 pushes across 17 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nicoloboschi

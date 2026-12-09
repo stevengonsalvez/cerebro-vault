@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
@@ -122,7 +122,7 @@ repos:
       - "pwa"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-06"
   - name: "recordatorios"
     title: "recordatorios"
     description: "PWA de gestión de tareas y recordatorios offline-first con React, TypeScript, IndexedDB y backend Express."
@@ -131,7 +131,7 @@ repos:
       - "offline-first"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-05"
 ---
 
 # eneekoruiz

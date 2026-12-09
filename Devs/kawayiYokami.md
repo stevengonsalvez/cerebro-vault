@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [0, 8, 2, 0, 1, 0, 0, 0, 0, 0, 2, 0, 0]
+pushes_per_week: [0, 8, 2, 0, 1, 0, 0, 0, 0, 0, 2, 0, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 2
-    active_days: 2
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 13
+    pushes: 14
     distinct_repos: 5
-    active_days: 11
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.1818
-  repo_per_active_day: 0.4545
+  push_per_day: 1.1667
+  repo_per_active_day: 0.4167
   not_owned_ratio: 0.0000
   basename_concentration: 0.2000
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 2
-    pushes_per_repo: 1.0000
-    active_days: 2
+    pushes_per_repo: 1.5000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 13
+    pushes: 14
     distinct_repos: 5
-    pushes_per_repo: 2.6000
-    active_days: 11
+    pushes_per_repo: 2.8000
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "P-ai"
@@ -95,15 +95,39 @@ repos:
       - "tauri"
       - "vue"
       - "windows"
-    stars_fact: 110
+    stars_fact: 111
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-09"
+  - name: "astrbot_plugin_angel_memory"
+    title: "astrbot_plugin_angel_memory"
+    description: "为AstrBot赋予真正的记忆能力：让AI不仅能记住，还能主动思考、自主进化"
+    language: "Python"
+    topics: []
+    stars_fact: 217
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "astrbot_plugin_angel_heart"
+    title: "astrbot_plugin_angel_heart"
+    description: "告别“人工智障”式群聊！本插件用【4状态机】教会AI观察时机、判断气氛，实现真人般社交直觉；再以【轻重双AI核】分离思考与决策，保证回复质量的同时大幅降低API成本。"
+    language: "Python"
+    topics: []
+    stars_fact: 156
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "p-memory"
+    title: "p-memory"
+    description: "Embedded memory, knowledge graph, and note storage for Rust and Python"
+    language: "Rust"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-08"
   - name: "astrbot_plugin_angel_smile"
     title: "astrbot_plugin_angel_smile"
     description: "你的表情很可爱，可她接下来就是我的了—— “不知名的表情包大盗天使留言”"
     language: "Python"
     topics: []
-    stars_fact: 15
+    stars_fact: 16
     first_seen: null
     last_push: "2026-11-26"
   - name: "astrbot_plugin_angel_eye"
@@ -113,35 +137,11 @@ repos:
     topics: []
     stars_fact: 27
     first_seen: null
-    last_push: "2026-11-27"
-  - name: "astrbot_plugin_angel_heart"
-    title: "astrbot_plugin_angel_heart"
-    description: "告别“人工智障”式群聊！本插件用【4状态机】教会AI观察时机、判断气氛，实现真人般社交直觉；再以【轻重双AI核】分离思考与决策，保证回复质量的同时大幅降低API成本。"
-    language: "Python"
-    topics: []
-    stars_fact: 154
-    first_seen: null
-    last_push: "2026-11-29"
-  - name: "astrbot_plugin_angel_memory"
-    title: "astrbot_plugin_angel_memory"
-    description: "为AstrBot赋予真正的记忆能力：让AI不仅能记住，还能主动思考、自主进化"
-    language: "Python"
-    topics: []
-    stars_fact: 214
-    first_seen: null
-    last_push: "2026-11-30"
-  - name: "zzz_optimizer"
-    title: "zzz_optimizer"
-    description: "绝区零驱动盘优化，伤害计算网站的源代码"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-03-20"
+    last_push: "2026-12-06"
 ---
 
 # kawayiYokami
 
-13 pushes across 5 repositories on 11 active days in the last 90 days of public GitHub push activity.
+14 pushes across 5 repositories on 12 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kawayiYokami

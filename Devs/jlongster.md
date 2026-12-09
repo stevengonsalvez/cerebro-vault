@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [1, 4, 2, 3, 2, 3, 6, 0, 0, 0, 0, 1, 1]
+pushes_per_week: [1, 4, 2, 3, 2, 6, 3, 0, 0, 0, 1, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,6 +77,46 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "absurd-sql"
+    title: "absurd-sql"
+    description: "sqlite3 in ur indexeddb (hopefully a better backend soon)"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 4315
+    first_seen: null
+    last_push: "2023-08-06"
+  - name: "five-cleanroom"
+    title: "five-cleanroom"
+    description: "Five: a clean-room, black-box-measured Prophet-style polysynth in Rust (Rune UI, MCP server)"
+    language: "Rust"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "grunt-nunjucks"
+    title: "grunt-nunjucks"
+    description: "A grunt plugin for nunjucks."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 39
+    first_seen: null
+    last_push: "2024-05-05"
+  - name: "jlongster.com"
+    title: "jlongster.com"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-01-29"
+  - name: "prepack-revived"
+    title: "prepack-revived"
+    description: "Experimental revival of Facebook's archived Prepack JS partial evaluator, driven by AI coding agents"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 22
+    first_seen: null
+    last_push: "2026-11-05"
   - name: "openeval"
     title: "openeval"
     description: "an opencode-native eval framework"
@@ -85,46 +125,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-08-20"
-  - name: "gambit-iphone-example"
-    title: "gambit-iphone-example"
-    description: "An example iphone app which uses Gambit Scheme."
-    language: "Scheme"
-    topics: []
-    stars_fact: 102
-    first_seen: null
-    last_push: "2010-03-10"
-  - name: "freezedry"
-    title: "freezedry"
-    description: "Run JS initialization at build time in V8, capture the heap via the inspector, and emit plain JS that rebuilds it — with guarded environment assumptions, volatile-read bailouts, a heap-isomorphism verifier, and a trace-based React SSR specializer"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-11-05"
-  - name: "opencode-session-note"
-    title: "opencode-session-note"
-    description: "Live per-session Markdown note in the OpenCode Desktop side panel, powered by Grim's editor."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "tigma"
-    title: "tigma"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 562
-    first_seen: null
-    last_push: "2025-12-25"
-  - name: "transducers.js"
-    title: "transducers.js"
-    description: "A small library for generalized transformation of data (inspired by Clojure's transducers)"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 1721
-    first_seen: null
-    last_push: "2017-06-12"
 ---
 
 # jlongster

@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [1, 3, 12, 26, 7, 1, 16, 0, 0, 7, 15, 5, 1]
+pushes_per_week: [1, 6, 12, 23, 8, 0, 16, 0, 0, 7, 15, 5, 3]
 windows:
   "7d":
     pushes: 3
     distinct_repos: 2
-    active_days: 2
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 28
+    pushes: 30
     distinct_repos: 3
-    active_days: 8
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 94
+    pushes: 96
     distinct_repos: 15
-    active_days: 27
+    active_days: 29
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.4815
-  repo_per_active_day: 0.5556
+  push_per_day: 3.3103
+  repo_per_active_day: 0.5172
   not_owned_ratio: 0.1333
   basename_concentration: 0.2000
   shapes: []
@@ -52,97 +52,88 @@ facets:
     pushes: 3
     distinct_repos: 2
     pushes_per_repo: 1.5000
-    active_days: 2
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 28
+    pushes: 30
     distinct_repos: 3
-    pushes_per_repo: 9.3333
-    active_days: 8
+    pushes_per_repo: 10.0000
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 94
+    pushes: 96
     distinct_repos: 15
-    pushes_per_repo: 6.2667
-    active_days: 27
+    pushes_per_repo: 6.4000
+    active_days: 29
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 27 active days in 90d — pass"
+  - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "omarchy-radio-atlas"
-    title: "omarchy-radio-atlas"
-    description: "Explore live radio on a rotatable globe from the Omarchy bar."
-    language: "Python"
-    topics:
-      - "internet-radio"
-      - "linux"
-      - "mpv"
-      - "omarchy"
-      - "omarchy-plugin"
-      - "quickshell"
-      - "radio-browser"
-      - "wayland"
-    stars_fact: 113
-    first_seen: null
-    last_push: "2026-11-13"
-  - name: "skillsync"
-    title: "skillsync"
-    description: "Local-first GitHub-backed skill manager for AI agent skills"
-    language: "JavaScript"
+  - name: "portfolio"
+    title: "portfolio"
+    description: null
+    language: "HTML"
     topics: []
-    stars_fact: 4
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "blippy"
-    title: "blippy"
-    description: "GitHub in your terminal"
-    language: "Rust"
+    last_push: "2026-01-13"
+  - name: "cohall"
+    title: "cohall"
+    description: "Let coding agents delegate work across your own devices."
+    language: "TypeScript"
     topics: []
-    stars_fact: 26
+    stars_fact: 14
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "yt-music-gpui"
-    title: "yt-music-gpui"
-    description: "Native YouTube Music client for Linux, built with Rust and GPUI"
-    language: "Rust"
-    topics:
-      - "gpui"
-      - "linux"
-      - "music-player"
-      - "omarchy"
-      - "rust"
-      - "youtube-music"
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-04"
   - name: "hyfrme"
     title: "hyfrme"
     description: "Cinematic motion components ported from Remotion to HyperFrames"
     language: "HTML"
     topics: []
-    stars_fact: 8
+    stars_fact: 10
     first_seen: null
-    last_push: "2026-10-23"
-  - name: "cutroom"
-    title: "cutroom"
-    description: "A local video studio with native agents, visual review, script editing, and MCP."
-    language: "TypeScript"
+    last_push: "2026-12-03"
+  - name: "blippy"
+    title: "blippy"
+    description: "GitHub in your terminal"
+    language: "Rust"
     topics: []
-    stars_fact: 2
+    stars_fact: 28
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-01"
+  - name: "apstack"
+    title: "apstack"
+    description: "Agent skills for writing restrained code and finding real bugs to fix"
+    language: null
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "relay"
+    title: "relay"
+    description: "Carry one coding task between Codex and OpenCode."
+    language: "TypeScript"
+    topics:
+      - "cli"
+      - "codex"
+      - "coding-agents"
+      - "effect-ts"
+      - "opencode"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-07"
 ---
 
 # AksharP5
 
-94 pushes across 15 repositories on 27 active days in the last 90 days of public GitHub push activity.
+96 pushes across 15 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AksharP5

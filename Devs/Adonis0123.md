@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "d1946b21c02e5fa5"
-pushes_per_week: [0, 1, 1, 3, 2, 2, 5, 0, 0, 0, 3, 0, 0]
+pushes_per_week: [0, 2, 0, 3, 3, 2, 4, 0, 0, 0, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -99,7 +99,7 @@ repos:
       - "usage-monitor"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-09"
   - name: "npm-release-guide"
     title: "npm-release-guide"
     description: "Publish npm packages without getting stuck on two-factor prompts: an agent skill and a plain-language guide (EN/中文)"

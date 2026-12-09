@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [0, 0, 9, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 10, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,6 +78,14 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "pointcloud-walk"
+    title: "pointcloud-walk"
+    description: "Two scenes drawn live from points in the browser, in plain WebGL and in three.js (MIT)"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
   - name: "kinari-choir-characters"
     title: "kinari-choir-characters"
     description: "Prym, Basso and Echo: the three wooden puppets of Choir Rehearsals (kinari.church). Rigged glTF characters, CC BY 4.0."
@@ -109,7 +117,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-05"
   - name: "exocortex-public"
     title: "exocortex-public"
     description: "Exocortex engine and lab: public record of AI R&D (PL/EN). Private until the publishing gate is proven."
@@ -118,14 +126,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-15"
-  - name: "recipe-shopping-list"
-    title: "recipe-shopping-list"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-07"
 ---
 
 # hretheum

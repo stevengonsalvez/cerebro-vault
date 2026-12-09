@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [1, 1, 5, 3, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 1, 6, 2, 0, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,21 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "bitcoin-protocol-guide"
+    title: "bitcoin-protocol-guide"
+    description: "Bitcoin protocol internals — UTXOs, Script, SegWit, Taproot, Ordinals. Real transaction examples with CLI verification."
+    language: null
+    topics:
+      - "bitcoin"
+      - "education"
+      - "ordinals"
+      - "protocol"
+      - "segwit"
+      - "taproot"
+      - "utxo"
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-03-22"
   - name: "bitcoin-api"
     title: "bitcoin-api"
     description: "Self-hostable Bitcoin fee intelligence API with optional MCP and x402 integrations. Former public hosting is paused."
@@ -104,21 +119,6 @@ repos:
     stars_fact: 6
     first_seen: null
     last_push: "2026-11-04"
-  - name: "bitcoin-protocol-guide"
-    title: "bitcoin-protocol-guide"
-    description: "Bitcoin protocol internals — UTXOs, Script, SegWit, Taproot, Ordinals. Real transaction examples with CLI verification."
-    language: null
-    topics:
-      - "bitcoin"
-      - "education"
-      - "ordinals"
-      - "protocol"
-      - "segwit"
-      - "taproot"
-      - "utxo"
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-03-22"
   - name: "hypelens"
     title: "hypelens"
     description: "Open-source Hyperliquid wallet analyzer"
@@ -186,7 +186,7 @@ repos:
       - "x402"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
 ---
 
 # Bortlesboat

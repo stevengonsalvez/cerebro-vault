@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "4f795faf4eede06c"
-pushes_per_week: [0, 0, 4, 9, 7, 0, 5, 0, 0, 1, 1, 0, 0]
+pushes_per_week: [0, 0, 4, 9, 7, 1, 4, 0, 0, 1, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,27 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "VerifyLoop"
+    title: "VerifyLoop"
+    description: "Git-aware checks for AI coding agents. Hooks for Claude Code, Codex, Gemini, Kimi and Qwen. Muse Code wrapper, bounded retries and local HTML reports. No runtime dependencies."
+    language: "JavaScript"
+    topics:
+      - "ai-agents"
+      - "claude-code"
+      - "codex-cli"
+      - "coding-agents"
+      - "developer-tools"
+      - "gemini-cli"
+      - "git-hooks"
+      - "kimi-code"
+      - "muse-code"
+      - "nodejs"
+      - "qwen-code"
+      - "test-automation"
+      - "verification"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-07"
   - name: "claude-inc"
     title: "claude-inc"
     description: "Structured project workflows for Claude Code. Published v1.5.1: 54 skill manuals / 8 departments. Development source: 64 / 9, with peer CEO, CTO and CAIO."
@@ -99,7 +120,7 @@ repos:
       - "productivity"
     stars_fact: 23
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-06"
   - name: "open-shadow-ai"
     title: "open-shadow-ai"
     description: "Self-hosted Shadow AI discovery and governance. Evidence-first visibility across network, endpoints, Active Directory and Entra ID."
@@ -143,7 +164,7 @@ repos:
       - "threejs"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-07"
   - name: "ftp-deploy-mcp"
     title: "ftp-deploy-mcp"
     description: "MCP server for FTP/FTPS/SFTP deployment, inspection and transfer. Local confinement, host-key pinning, read-only mode and dry runs; optional durable workflow with verified promotion, confirmation and rollback. EN/FR."
@@ -180,24 +201,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-24"
-  - name: "awesome-ai-architect"
-    title: "awesome-ai-architect"
-    description: "A self-updating, auto-classified map of the GenAI engineering stack: agents, MCP, memory, RAG, evals, LLMOps, AI security"
-    language: "Python"
-    topics:
-      - "ai-agents"
-      - "ai-engineering"
-      - "awesome"
-      - "awesome-list"
-      - "claude-code"
-      - "generative-ai"
-      - "github-actions"
-      - "llmops"
-      - "mcp"
-      - "rag"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-01"
 ---
 
 # alebgl77

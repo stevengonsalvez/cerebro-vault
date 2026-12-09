@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [0, 0, 1, 1, 9, 14, 28, 0, 0, 2, 7, 1, 9]
+pushes_per_week: [0, 0, 1, 1, 11, 29, 11, 0, 0, 2, 7, 2, 8]
 windows:
   "7d":
-    pushes: 10
+    pushes: 9
     distinct_repos: 1
-    active_days: 5
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 10
+    pushes: 9
     distinct_repos: 1
-    pushes_per_repo: 10.0000
-    active_days: 5
+    pushes_per_repo: 9.0000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "PingFang-SF"
+    title: "PingFang-SF"
+    description: "超集合并字体 — 以苹方为底本，合并 SF Pro + MiSans + Source Han Sans"
+    language: "Python"
+    topics: []
+    stars_fact: 30
+    first_seen: null
+    last_push: "2026-10-26"
   - name: "Zephyr"
     title: "Zephyr"
     description: "Zephyr: A modern, lightweight, and secure Mihomo / Clash Meta GUI client built with Tauri and Rust."
@@ -102,36 +110,9 @@ repos:
       - "vibe-coding"
       - "vpn"
       - "windows"
-    stars_fact: 754
+    stars_fact: 759
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "moonerfa"
-    title: "moonerfa"
-    description: "Pure MoonBit port of ERFA (Essential Routines for Fundamental Astronomy), verified against the official t_erfa_c tests"
-    language: "MoonBit"
-    topics:
-      - "astronomy"
-      - "erfa"
-      - "moonbit"
-      - "wasm"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-01"
-  - name: "Autoqqpet"
-    title: "Autoqqpet"
-    description: "QQ 宠物自动托管 · LSPosed/Vector 模块（免费使用，源码公开，仅限非商业 · PolyForm Noncommercial 1.0.0）"
-    language: "Kotlin"
-    topics:
-      - "android"
-      - "kotlin"
-      - "lsposed"
-      - "qq"
-      - "qqpet"
-      - "source-available"
-      - "xposed-module"
-    stars_fact: 44
-    first_seen: null
-    last_push: "2026-11-18"
+    last_push: "2026-12-09"
   - name: "macOS27-Cursors"
     title: "macOS27-Cursors"
     description: "The complete macOS 27 Golden Gate cursor set, extracted from Apple's restore image and packaged for older macOS, Windows and Linux."
@@ -143,25 +124,53 @@ repos:
       - "mousecape"
       - "windows-cursors"
       - "xcursor"
-    stars_fact: 32
+    stars_fact: 41
     first_seen: null
     last_push: "2026-11-07"
+  - name: "Autoqqpet"
+    title: "Autoqqpet"
+    description: "QQ 宠物自动托管 · LSPosed/Vector 模块（停止维护，源码公开，仅限非商业 · PolyForm Noncommercial 1.0.0）"
+    language: "Kotlin"
+    topics:
+      - "android"
+      - "kotlin"
+      - "lsposed"
+      - "qq"
+      - "qqpet"
+      - "source-available"
+      - "xposed-module"
+    stars_fact: 51
+    first_seen: null
+    last_push: "2026-11-18"
+  - name: "omni2api"
+    title: "omni2api"
+    description: "Anything to API (万物皆可2API): put an AI agent, a script, or even yourself behind an OpenAI-compatible API"
+    language: "Rust"
+    topics:
+      - "ai-agents"
+      - "ai-tools"
+      - "anthropic"
+      - "api"
+      - "automation"
+      - "cli"
+      - "developer-tools"
+      - "llm"
+      - "openai-api"
+      - "reverse-proxy"
+      - "rust"
+      - "self-hosted"
+      - "terminal"
+    stars_fact: 59
+    first_seen: null
+    last_push: "2026-11-03"
   - name: "KK2Blender"
     title: "KK2Blender"
     description: "One-click Koikatsu CharaStudio to Blender pipeline: export, import, auto-lighting, headless batch render"
     language: "Python"
     topics: []
-    stars_fact: 0
+    stars_fact: 1
     first_seen: null
     last_push: "2026-12-01"
-  - name: "PingFang-SF"
-    title: "PingFang-SF"
-    description: "超集合并字体 — 以苹方为底本，合并 SF Pro + MiSans + Source Han Sans"
-    language: "Python"
-    topics: []
-    stars_fact: 27
-    first_seen: null
-    last_push: "2026-10-26"
 ---
 
 # Juwan-Hwang

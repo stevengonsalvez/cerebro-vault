@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "5ae8aede20b52732"
-pushes_per_week: [1, 3, 20, 24, 4, 15, 6, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 3, 27, 16, 6, 16, 3, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,9 +82,17 @@ repos:
     description: "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local"
     language: "TypeScript"
     topics: []
-    stars_fact: 79378
+    stars_fact: 79888
     first_seen: "2026-10-01T06:00:50.112518+00:00"
-    last_push: "2026-12-02"
+    last_push: "2026-12-09"
+  - name: "frontend-audit-skill"
+    title: "frontend-audit-skill"
+    description: "Measured visual-regression gate for frontends. Compares live renders to design PNGs."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 27
+    first_seen: null
+    last_push: "2026-05-13"
   - name: "claude-context-menu"
     title: "claude-context-menu"
     description: null
@@ -117,14 +125,6 @@ repos:
     stars_fact: 23
     first_seen: null
     last_push: "2026-03-24"
-  - name: "hoblets"
-    title: "hoblets"
-    description: "Hoblets downloads, release notes, and automatic update feeds."
-    language: null
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-11-20"
 ---
 
 # colbymchenry

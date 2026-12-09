@@ -10,12 +10,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "4d1450729e6ff44d"
   - "edb3a626875732de"
-pushes_per_week: [7, 12, 14, 24, 7, 6, 3, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [10, 11, 15, 21, 11, 3, 2, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -85,7 +85,7 @@ repos:
     description: "《Pi Agent从入门到精通》：面向零基础的中文开源书，基于源码拆解上下文、记忆、工具、扩展与持续进化，附可复现实验。"
     language: "JavaScript"
     topics: []
-    stars_fact: 78
+    stars_fact: 82
     first_seen: null
     last_push: "2026-11-19"
   - name: "Dante-dan"
@@ -95,7 +95,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-09"
   - name: "dayweave"
     title: "dayweave"
     description: "Dayweave · 拾日 — An ambient personal secretary: everyday conversations to lasting text archives and thoughtful insights."

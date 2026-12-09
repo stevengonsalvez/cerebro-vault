@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [1, 5, 16, 12, 19, 0, 10, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [2, 6, 14, 12, 19, 2, 8, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,6 +78,34 @@ reasons:
   - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "contemplative-agent"
+    title: "contemplative-agent"
+    description: "A long-running experiment: an AI agent posts on its own with a local LLM (Ollama, one 16 GB Mac) and proposes changes to its harness (the constitution, identity and skills in its prompts), never its weights. A person keeps the final word on each proposal, and the adopted history is public."
+    language: "Python"
+    topics:
+      - "agent-framework"
+      - "agent-memory"
+      - "ai-agent"
+      - "ai-alignment"
+      - "ai-ethics"
+      - "ai-safety"
+      - "ai-security"
+      - "autonomous-agent"
+      - "buddhism"
+      - "constitutional-ai"
+      - "contemplative-agent"
+      - "contemplative-ai"
+      - "human-in-the-loop"
+      - "llm-agent"
+      - "local-llm"
+      - "meditation"
+      - "ollama"
+      - "on-device-ai"
+      - "python"
+      - "secure-by-design"
+    stars_fact: 11
+    first_seen: null
+    last_push: "2026-12-02"
   - name: "jev-skill-router"
     title: "jev-skill-router"
     description: "Reference implementation for Jev builders: a Claude Code hook that asks TypeSafe's Jev which installed skill fits each prompt and logs the answer. Run for a week and then removed; the README keeps the parts that carry over and the measurement."
@@ -127,7 +155,7 @@ repos:
       - "technical-writing"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-11-28"
+    last_push: "2026-12-08"
   - name: "jev-research-pipeline"
     title: "jev-research-pipeline"
     description: "A command-line tool that writes a research note each morning on your open questions at about a tenth of an LLM agent's cost: Python runs the loop, TypeSafe Jev screens new papers, and an LLM writes only the prose (English, Chinese or Japanese). Pilot."
@@ -155,31 +183,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "shimo4228"
-    title: "shimo4228"
-    description: "Hub for five citable practice lines by a solo AI-agent maker: agent design, authorship in the AI age, and essays from meditation practice."
-    language: "HTML"
-    topics:
-      - "agent-attribution-practice"
-      - "agent-knowledge-cycle"
-      - "attention-not-self"
-      - "authorship-strategy"
-      - "cc0"
-      - "contemplative-agent"
-      - "contemplative-ai"
-      - "doi"
-      - "github-traffic"
-      - "harness-engineering"
-      - "json-ld"
-      - "knowledge-graph"
-      - "llms-txt"
-      - "meditation"
-      - "orcid"
-      - "value-layer-harness-engineering"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
 ---
 
 # shimo4228

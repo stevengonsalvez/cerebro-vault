@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "dae9f02535f7c22f"
 pushes_per_week: [0, 0, 0, 1, 3, 0, 1, 0, 0, 0, 3, 0, 0]
@@ -77,6 +77,20 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "acp-template"
+    title: "acp-template"
+    description: "Agent control plane (ACP)"
+    language: "Python"
+    topics:
+      - "acp"
+      - "agent-control-plane"
+      - "agents-md"
+      - "git-submodules"
+      - "pi-agent"
+      - "template"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-08"
   - name: "pi-questions"
     title: "pi-questions"
     description: "A Pi extension that asks focused questions with text, single-select, and multi-select answers."
@@ -88,7 +102,7 @@ repos:
       - "questions"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-03"
   - name: "pi-watch"
     title: "pi-watch"
     description: "Pi input and completion alerts across Kitty panes."
@@ -134,18 +148,6 @@ repos:
       - "pi-extension"
       - "pi-package"
       - "prompt-filter"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-02"
-  - name: "pi-aws-assume"
-    title: "pi-aws-assume"
-    description: "Pi extension for selecting project-allowed AWS profiles through Granted, with per-session approval and a dedicated credentialed shell tool."
-    language: "JavaScript"
-    topics:
-      - "aws-assume"
-      - "pi-coding-agent"
-      - "pi-extension"
-      - "pi-package"
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-02"

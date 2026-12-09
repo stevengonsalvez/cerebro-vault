@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [5, 6, 5, 4, 7, 2, 5, 0, 0, 2, 2, 0, 0]
+pushes_per_week: [3, 6, 6, 3, 8, 5, 1, 0, 0, 2, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -30,18 +30,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 38
-    distinct_repos: 13
-    active_days: 24
+    pushes: 36
+    distinct_repos: 12
+    active_days: 23
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.5833
-  repo_per_active_day: 0.5417
-  not_owned_ratio: 0.0769
-  basename_concentration: 0.0769
+  push_per_day: 1.5652
+  repo_per_active_day: 0.5217
+  not_owned_ratio: 0.0833
+  basename_concentration: 0.0833
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 38
-    distinct_repos: 13
-    pushes_per_repo: 2.9231
-    active_days: 24
+    pushes: 36
+    distinct_repos: 12
+    pushes_per_repo: 3.0000
+    active_days: 23
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 24 active days in 90d — pass"
+  - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "toolcage"
@@ -85,7 +85,7 @@ repos:
     topics: []
     stars_fact: 13
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-03"
   - name: "AstralProject"
     title: "AstralProject"
     description: "An open, reproducible measurement layer for crypto markets. Deterministic replay, honest cost models, reproducible results."
@@ -101,7 +101,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
   - name: "regime-classifier"
     title: "regime-classifier"
     description: null
@@ -109,7 +109,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-08"
   - name: "GeoMind"
     title: "GeoMind"
     description: "AI-powered geospatial intelligence API that converts satellite imagery and geographic datasets into structured, actionable intelligence."
@@ -117,19 +117,19 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-27"
-  - name: "DepLens"
-    title: "DepLens"
-    description: "DepLens is an investigation into dependency-change impact prediction. The objective is not to assume that reliable prediction is possible, but to determine how far it can be pushed using empirical evidence."
-    language: "Python"
+    last_push: "2026-12-06"
+  - name: "Wardline-x64"
+    title: "Wardline-x64"
+    description: "Multi-OS Zero-Trust Capability Broker, Host-Sealed Secret Vault, Anti-SSRF Egress Proxy, Kernel Process Sandbox (L0-L2, C-ABI v2) & Merkle Audit Runtime for x86_64 (Windows, Linux, macOS, FreeBSD)"
+    language: null
     topics: []
-    stars_fact: 3
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-09-11"
+    last_push: "2026-11-20"
 ---
 
 # VarunGore36
 
-38 pushes across 13 repositories on 24 active days in the last 90 days of public GitHub push activity.
+36 pushes across 12 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/VarunGore36

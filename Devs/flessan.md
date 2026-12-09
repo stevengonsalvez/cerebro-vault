@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [4, 11, 45, 9, 6, 1, 48, 0, 0, 0, 2, 0, 0]
+pushes_per_week: [4, 15, 43, 7, 7, 1, 47, 0, 0, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,66 +77,62 @@ reasons:
   - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "303"
-    title: "303"
-    description: "Tools OSINT simpel untuk Hackathon303 IMPHNEN Berantas Web Ilegal"
-    language: "JavaScript"
-    topics:
-      - "imphnen"
-      - "imphnen-event"
-      - "imphnen-hackathon"
+  - name: "iqro"
+    title: "iqro"
+    description: "Daily Quran verse on your lock screen wallpaper. Based on DaKlok/BibleLockScreen"
+    language: null
+    topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "RECQR"
-    title: "RECQR"
-    description: "Realtaim QR Scanner, For Devs and End-Users"
-    language: "TypeScript"
-    topics:
-      - "qrcode"
-      - "qrcode-generator"
-      - "qrcode-scanner"
-      - "webapp"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-08"
   - name: "girlfriend"
     title: "girlfriend"
-    description: "A proactive AI companion powered by multiple AI providers."
+    description: "An AI that greets you first~ | A proactive AI companion powered by multiple AI providers."
     language: "TypeScript"
     topics: []
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-26"
-  - name: "kontekstual"
-    title: "kontekstual"
-    description: "Word-based Indonesian programming language. Terinspirasi dari cara penyampaian Tenaga Pendidik kami di SMKN 4 Banjarmasin, Bapak Hidayatullah, S.Kom."
-    language: "CSS"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-01"
-  - name: "linuxcrackgaming"
-    title: "linuxcrackgaming"
-    description: "LCG! | Not Crack, Really."
+  - name: "rekaluna-dev"
+    title: "rekaluna-dev"
+    description: "tempat kerdja boeat nge-print print sesoeatoe tanpa haroes ketjekang banjak software gak djelas, tjoekoep browser sadja, dan ini lotjal-first (WIP still -dev)"
     language: "TypeScript"
     topics:
-      - "gaming"
-      - "linux"
+      - "photo-editing"
+      - "printing"
+      - "work"
+      - "workshop"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-26"
-  - name: "joging"
-    title: "joging"
-    description: "Joging Yuk! | Pemlari Hamdal, atlet baru kita"
-    language: "TypeScript"
+    last_push: "2026-12-07"
+  - name: "laravel"
+    title: "laravel"
+    description: "Gudang proyek flessan selama menggunakan framework larapel"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-19"
+  - name: "github-mobile"
+    title: "github-mobile"
+    description: "An open-source unofficial GitHub mobile client. (NamanShergill/diohub fork)"
+    language: null
     topics:
-      - "pwa-app"
-      - "running"
-      - "strava-alternative"
+      - "github"
+      - "github-mobile"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-07-12"
+  - name: "slate-script"
+    title: "slate-script"
+    description: "💥 Blazing fast terminal TUI command environment written in Rust, based on async I/O."
+    language: "Rust"
+    topics:
+      - "tty"
+      - "tui"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-06"
 ---
 
 # flessan

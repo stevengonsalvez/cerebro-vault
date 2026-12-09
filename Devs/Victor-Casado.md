@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
@@ -82,18 +82,57 @@ repos:
     title: "neetcode-submissions"
     description: "My NeetCode.io problem submissions"
     language: "Python"
-    topics: []
+    topics:
+      - "algorithms"
+      - "python"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-10-23"
+    last_push: "2026-12-04"
   - name: "phase2-E2"
     title: "phase2-E2"
     description: null
     language: "C"
-    topics: []
+    topics:
+      - "c"
+      - "embedded"
+      - "esp32"
+      - "zephyr"
     stars_fact: 0
     first_seen: null
     last_push: "2026-09-22"
+  - name: "S2-Loop"
+    title: "S2-Loop"
+    description: null
+    language: "Python"
+    topics:
+      - "gazebo"
+      - "python"
+      - "robotics"
+      - "ros2"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-15"
+  - name: "Victor-Casado"
+    title: "Victor-Casado"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "atreides"
+    title: "atreides"
+    description: "Atreides, a Scrabble bot for the SpacetimeDB hackathon"
+    language: "TypeScript"
+    topics:
+      - "game-ai"
+      - "hackathon"
+      - "scrabble"
+      - "spacetimedb"
+      - "typescript"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
   - name: "if-ai"
     title: "if-ai"
     description: "Plain-English pull request checks powered by Jev. One condition, a minimum confidence, one check."
@@ -106,23 +145,7 @@ repos:
       - "typescript"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-10-31"
-  - name: "S1-Navigation-PyQT-GUI"
-    title: "S1-Navigation-PyQT-GUI"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-17"
-  - name: "S2-Loop"
-    title: "S2-Loop"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-15"
+    last_push: "2026-12-05"
 ---
 
 # Victor-Casado

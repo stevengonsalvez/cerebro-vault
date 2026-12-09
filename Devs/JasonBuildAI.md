@@ -11,12 +11,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-09T07:07:16.045844+00:00"
 provenance:
   - "4d1450729e6ff44d"
   - "541318303a272608"
   - "c489e6fb5febf2ab"
-pushes_per_week: [0, 3, 2, 4, 30, 7, 4, 0, 1, 0, 0, 0, 1]
+pushes_per_week: [0, 3, 4, 2, 34, 3, 4, 0, 1, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -26,9 +26,9 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 2
+    pushes: 1
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -61,10 +61,10 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 2
+    pushes: 1
     distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 2
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -86,9 +86,17 @@ repos:
     description: "AI-powered gold market analysis platform. 基于 LangChain Multi-Agent 架构 的黄金市场智能分析平台"
     language: "Python"
     topics: []
-    stars_fact: 73
+    stars_fact: 74
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-03"
+  - name: "pilearning"
+    title: "pilearning"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-06"
   - name: "JasonBuildAI.github.io"
     title: "JasonBuildAI.github.io"
     description: null
@@ -112,7 +120,7 @@ repos:
       - "starlight"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-01"
+    last_push: "2026-12-08"
   - name: "JasonBuildAI"
     title: "JasonBuildAI"
     description: "My GitHub profile - AI Agent Runtime & Execution Safety | 专注 AI Agent 运行时与执行安全"
@@ -123,7 +131,7 @@ repos:
       - "profile"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
   - name: "agents-md-playbook"
     title: "agents-md-playbook"
     description: "AGENTS.md playbook: a general-purpose how-to-work charter for AI coding agents (Codex, Claude Code, etc.) - single source of truth, commit only when green, gates and a staged process. Bilingual: Chinese and English."
@@ -142,14 +150,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-09-29"
-  - name: "touchstone"
-    title: "touchstone"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-27"
 ---
 
 # JasonBuildAI
