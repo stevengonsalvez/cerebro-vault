@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-10T07:07:22.797624+00:00"
 provenance:
   - "8ed2cce02536b2fa"
-pushes_per_week: [57, 160, 145, 125, 326, 153, 66, 0, 0, 2, 7, 0, 0]
+pushes_per_week: [64, 180, 154, 94, 320, 185, 34, 0, 0, 2, 7, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,22 +29,22 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 1041
-    distinct_repos: 101
-    active_days: 47
+    pushes: 1040
+    distinct_repos: 100
+    active_days: 46
     repos_not_owned: 66
     not_owned_basenames: 45
     not_owned_owners: 22
 automation:
   state: "clear"
-  push_per_day: 22.1489
-  repo_per_active_day: 2.1489
-  not_owned_ratio: 0.6535
-  basename_concentration: 0.1683
+  push_per_day: 22.6087
+  repo_per_active_day: 2.1739
+  not_owned_ratio: 0.6600
+  basename_concentration: 0.1700
   shapes:
     - "high_push_rate"
   shape_evidence:
-    - "22.15 pushes per active day over 90d (1041 pushes / 47 active days), above the 15 review line"
+    - "22.61 pushes per active day over 90d (1040 pushes / 46 active days), above the 15 review line"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance: null
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 1041
-    distinct_repos: 101
-    pushes_per_repo: 10.3069
-    active_days: 47
+    pushes: 1040
+    distinct_repos: 100
+    pushes_per_repo: 10.4000
+    active_days: 46
     repos_not_owned: 66
     not_owned_basenames: 45
     not_owned_owners: 22
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 47 active days in 90d — pass"
+  - "activity: 46 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "lls-grh"
@@ -131,6 +131,6 @@ repos:
 
 # senamakel
 
-1041 pushes across 101 repositories on 47 active days in the last 90 days of public GitHub push activity.
+1040 pushes across 100 repositories on 46 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/senamakel

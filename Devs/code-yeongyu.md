@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-10T07:07:22.797624+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [62, 75, 187, 195, 149, 101, 98, 2, 22, 22, 31, 14, 14]
+pushes_per_week: [62, 86, 201, 170, 140, 118, 81, 16, 11, 19, 34, 11, 14]
 windows:
   "7d":
     pushes: 14
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 972
-    distinct_repos: 37
-    active_days: 66
-    repos_not_owned: 23
+    pushes: 963
+    distinct_repos: 36
+    active_days: 65
+    repos_not_owned: 22
     not_owned_basenames: 8
-    not_owned_owners: 17
+    not_owned_owners: 16
 automation:
   state: "clear"
-  push_per_day: 14.7273
-  repo_per_active_day: 0.5606
-  not_owned_ratio: 0.6216
-  basename_concentration: 0.2703
+  push_per_day: 14.8154
+  repo_per_active_day: 0.5538
+  not_owned_ratio: 0.6111
+  basename_concentration: 0.2500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 972
-    distinct_repos: 37
-    pushes_per_repo: 26.2703
-    active_days: 66
-    repos_not_owned: 23
+    pushes: 963
+    distinct_repos: 36
+    pushes_per_repo: 26.7500
+    active_days: 65
+    repos_not_owned: 22
     not_owned_basenames: 8
-    not_owned_owners: 17
+    not_owned_owners: 16
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 66 active days in 90d — pass"
+  - "activity: 65 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "oh-my-openagent"
@@ -195,6 +195,6 @@ repos:
 
 # code-yeongyu
 
-972 pushes across 37 repositories on 66 active days in the last 90 days of public GitHub push activity.
+963 pushes across 36 repositories on 65 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/code-yeongyu

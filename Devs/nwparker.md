@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-10T07:07:22.797624+00:00"
 provenance:
   - "0a8884baa5f55aa6"
   - "2a7f0fddd2dac162"
-pushes_per_week: [60, 114, 106, 175, 126, 85, 129, 0, 2, 11, 19, 2, 7]
+pushes_per_week: [63, 115, 105, 173, 122, 116, 98, 0, 2, 11, 19, 3, 6]
 windows:
   "7d":
     pushes: 7
@@ -32,16 +32,16 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 13
   "90d":
-    pushes: 836
+    pushes: 833
     distinct_repos: 39
-    active_days: 58
+    active_days: 57
     repos_not_owned: 38
     not_owned_basenames: 5
     not_owned_owners: 35
 automation:
   state: "clear"
-  push_per_day: 14.4138
-  repo_per_active_day: 0.6724
+  push_per_day: 14.6140
+  repo_per_active_day: 0.6842
   not_owned_ratio: 0.9744
   basename_concentration: 0.8974
   shapes:
@@ -84,16 +84,16 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 13
   "90d":
-    pushes: 836
+    pushes: 833
     distinct_repos: 39
-    pushes_per_repo: 21.4359
-    active_days: 58
+    pushes_per_repo: 21.3590
+    active_days: 57
     repos_not_owned: 38
     not_owned_basenames: 5
     not_owned_owners: 35
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 58 active days in 90d — pass"
+  - "activity: 57 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "orca-mirror"
@@ -148,6 +148,6 @@ repos:
 
 # nwparker
 
-836 pushes across 39 repositories on 58 active days in the last 90 days of public GitHub push activity.
+833 pushes across 39 repositories on 57 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nwparker

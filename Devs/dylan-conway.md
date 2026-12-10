@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-10T07:07:22.797624+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [27, 57, 21, 17, 18, 21, 14, 1, 3, 3, 5, 0, 0]
+pushes_per_week: [34, 51, 24, 12, 18, 29, 6, 1, 3, 3, 5, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 187
-    distinct_repos: 5
+    pushes: 186
+    distinct_repos: 4
     active_days: 41
-    repos_not_owned: 5
-    not_owned_basenames: 5
+    repos_not_owned: 4
+    not_owned_basenames: 4
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.5610
-  repo_per_active_day: 0.1220
+  push_per_day: 4.5366
+  repo_per_active_day: 0.0976
   not_owned_ratio: 1.0000
-  basename_concentration: 0.2000
+  basename_concentration: 0.2500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,12 +65,12 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 187
-    distinct_repos: 5
-    pushes_per_repo: 37.4000
+    pushes: 186
+    distinct_repos: 4
+    pushes_per_repo: 46.5000
     active_days: 41
-    repos_not_owned: 5
-    not_owned_basenames: 5
+    repos_not_owned: 4
+    not_owned_basenames: 4
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
@@ -137,6 +137,6 @@ repos:
 
 # dylan-conway
 
-187 pushes across 5 repositories on 41 active days in the last 90 days of public GitHub push activity.
+186 pushes across 4 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/dylan-conway

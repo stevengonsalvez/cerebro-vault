@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-10T07:07:22.797624+00:00"
 provenance:
   - "feacb1c4ff8cc40f"
-pushes_per_week: [10, 19, 62, 24, 24, 17, 6, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [10, 18, 67, 18, 23, 18, 5, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 163
+    pushes: 160
     distinct_repos: 14
-    active_days: 34
+    active_days: 32
     repos_not_owned: 14
     not_owned_basenames: 3
     not_owned_owners: 13
 automation:
   state: "clear"
-  push_per_day: 4.7941
-  repo_per_active_day: 0.4118
+  push_per_day: 5.0000
+  repo_per_active_day: 0.4375
   not_owned_ratio: 1.0000
   basename_concentration: 0.8571
   shapes:
@@ -81,16 +81,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 163
+    pushes: 160
     distinct_repos: 14
-    pushes_per_repo: 11.6429
-    active_days: 34
+    pushes_per_repo: 11.4286
+    active_days: 32
     repos_not_owned: 14
     not_owned_basenames: 3
     not_owned_owners: 13
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 34 active days in 90d — pass"
+  - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "johto-autumn"
@@ -105,6 +105,6 @@ repos:
 
 # f-trycua
 
-163 pushes across 14 repositories on 34 active days in the last 90 days of public GitHub push activity.
+160 pushes across 14 repositories on 32 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/f-trycua

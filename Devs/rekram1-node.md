@@ -10,15 +10,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-10T07:07:22.797624+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [16, 21, 35, 25, 29, 44, 22, 1, 1, 3, 8, 2, 4]
+pushes_per_week: [15, 30, 32, 20, 27, 52, 14, 2, 1, 2, 8, 2, 4]
 windows:
   "7d":
-    pushes: 5
+    pushes: 4
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -30,7 +30,7 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 211
+    pushes: 209
     distinct_repos: 8
     active_days: 50
     repos_not_owned: 7
@@ -38,7 +38,7 @@ windows:
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 4.2200
+  push_per_day: 4.1800
   repo_per_active_day: 0.1600
   not_owned_ratio: 0.8750
   basename_concentration: 0.3750
@@ -50,10 +50,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
+    pushes: 4
     distinct_repos: 1
-    pushes_per_repo: 5.0000
-    active_days: 2
+    pushes_per_repo: 4.0000
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -66,9 +66,9 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 211
+    pushes: 209
     distinct_repos: 8
-    pushes_per_repo: 26.3750
+    pushes_per_repo: 26.1250
     active_days: 50
     repos_not_owned: 7
     not_owned_basenames: 5
@@ -138,6 +138,6 @@ repos:
 
 # rekram1-node
 
-211 pushes across 8 repositories on 50 active days in the last 90 days of public GitHub push activity.
+209 pushes across 8 repositories on 50 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rekram1-node

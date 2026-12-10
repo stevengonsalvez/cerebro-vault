@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-10T07:07:22.797624+00:00"
 provenance:
   - "335e94a0914635a1"
-pushes_per_week: [2, 16, 10, 8, 14, 8, 0, 0, 0, 0, 4, 0, 0]
+pushes_per_week: [6, 14, 8, 8, 13, 8, 0, 0, 0, 0, 4, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 62
+    pushes: 61
     distinct_repos: 10
-    active_days: 20
+    active_days: 19
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.1000
-  repo_per_active_day: 0.5000
+  push_per_day: 3.2105
+  repo_per_active_day: 0.5263
   not_owned_ratio: 1.0000
   basename_concentration: 0.1000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 62
+    pushes: 61
     distinct_repos: 10
-    pushes_per_repo: 6.2000
-    active_days: 20
+    pushes_per_repo: 6.1000
+    active_days: 19
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "SceneKitVR"
@@ -137,6 +137,6 @@ repos:
 
 # NathanFlurry
 
-62 pushes across 10 repositories on 20 active days in the last 90 days of public GitHub push activity.
+61 pushes across 10 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/NathanFlurry

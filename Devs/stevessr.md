@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-10T07:07:22.797624+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [39, 60, 22, 145, 231, 12, 73, 0, 3, 8, 4, 0, 0]
+pushes_per_week: [36, 63, 36, 135, 224, 20, 65, 3, 0, 8, 4, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 597
+    pushes: 594
     distinct_repos: 22
-    active_days: 43
+    active_days: 41
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 13.8837
-  repo_per_active_day: 0.5116
+  push_per_day: 14.4878
+  repo_per_active_day: 0.5366
   not_owned_ratio: 0.0000
   basename_concentration: 0.0455
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 597
+    pushes: 594
     distinct_repos: 22
-    pushes_per_repo: 27.1364
-    active_days: 43
+    pushes_per_repo: 27.0000
+    active_days: 41
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "astrbot_plugin_matrix_adapter"
@@ -131,6 +131,6 @@ repos:
 
 # stevessr
 
-597 pushes across 22 repositories on 43 active days in the last 90 days of public GitHub push activity.
+594 pushes across 22 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/stevessr

@@ -26,7 +26,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-10T07:07:22.797624+00:00"
 provenance:
   - "0726bc457d4dcf89"
   - "0eec722f11509f67"
@@ -52,7 +52,7 @@ provenance:
   - "e9879ff70aa53e1e"
   - "f37003b32e1952f4"
   - "f5034dade94eb802"
-pushes_per_week: [9, 5, 3, 4, 13, 3, 1, 0, 0, 0, 6, 0, 0]
+pushes_per_week: [8, 7, 2, 4, 12, 3, 1, 0, 0, 0, 6, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -69,16 +69,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 44
+    pushes: 43
     distinct_repos: 24
-    active_days: 22
+    active_days: 21
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.0000
-  repo_per_active_day: 1.0909
+  push_per_day: 2.0476
+  repo_per_active_day: 1.1429
   not_owned_ratio: 0.1250
   basename_concentration: 0.0833
   shapes: []
@@ -105,16 +105,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 44
+    pushes: 43
     distinct_repos: 24
-    pushes_per_repo: 1.8333
-    active_days: 22
+    pushes_per_repo: 1.7917
+    active_days: 21
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 24 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "cohere-transcribe-ui"
@@ -196,6 +196,6 @@ repos:
 
 # simonw
 
-44 pushes across 24 repositories on 22 active days in the last 90 days of public GitHub push activity.
+43 pushes across 24 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/simonw

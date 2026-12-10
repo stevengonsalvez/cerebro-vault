@@ -6,12 +6,14 @@ discovered_via_all:
   - "fanout"
 provenance_repos:
   - "alirezarezvani/claude-skills"
+  - "Asymptote-Labs/agent-beacon"
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-10T07:07:22.797624+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
+  - "b3a86eabb5b1d17b"
 pushes_per_week: [5, 0, 0, 0, 5, 0, 0, 0, 0, 1, 1, 0, 0]
 windows:
   "7d":
@@ -73,7 +75,7 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
-  - "provenance: 1 vault signal(s) — pass"
+  - "provenance: 2 vault signal(s) — pass"
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos: []

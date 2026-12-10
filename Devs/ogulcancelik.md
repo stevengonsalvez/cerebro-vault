@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-10T07:07:22.797624+00:00"
 provenance:
   - "576c6507cbdd1cf3"
   - "c87b77df69f1bb71"
-pushes_per_week: [5, 3, 7, 5, 4, 0, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [4, 4, 6, 6, 3, 0, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -31,16 +31,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 25
+    pushes: 24
     distinct_repos: 4
-    active_days: 16
+    active_days: 15
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.5625
-  repo_per_active_day: 0.2500
+  push_per_day: 1.6000
+  repo_per_active_day: 0.2667
   not_owned_ratio: 0.7500
   basename_concentration: 0.2500
   shapes: []
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 25
+    pushes: 24
     distinct_repos: 4
-    pushes_per_repo: 6.2500
-    active_days: 16
+    pushes_per_repo: 6.0000
+    active_days: 15
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "herdr-browser"
@@ -145,6 +145,6 @@ repos:
 
 # ogulcancelik
 
-25 pushes across 4 repositories on 16 active days in the last 90 days of public GitHub push activity.
+24 pushes across 4 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ogulcancelik

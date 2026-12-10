@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-10T07:07:22.797624+00:00"
 provenance:
   - "c60b77ce50fb8910"
-pushes_per_week: [29, 14, 64, 48, 75, 16, 19, 0, 3, 1, 1, 0, 1]
+pushes_per_week: [33, 9, 69, 44, 73, 18, 17, 2, 2, 1, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 271
-    distinct_repos: 29
-    active_days: 43
+    pushes: 269
+    distinct_repos: 28
+    active_days: 42
     repos_not_owned: 7
     not_owned_basenames: 3
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 6.3023
-  repo_per_active_day: 0.6744
-  not_owned_ratio: 0.2414
-  basename_concentration: 0.2069
+  push_per_day: 6.4048
+  repo_per_active_day: 0.6667
+  not_owned_ratio: 0.2500
+  basename_concentration: 0.2143
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 271
-    distinct_repos: 29
-    pushes_per_repo: 9.3448
-    active_days: 43
+    pushes: 269
+    distinct_repos: 28
+    pushes_per_repo: 9.6071
+    active_days: 42
     repos_not_owned: 7
     not_owned_basenames: 3
     not_owned_owners: 7
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ruflo"
@@ -192,6 +192,6 @@ repos:
 
 # ruvnet
 
-271 pushes across 29 repositories on 43 active days in the last 90 days of public GitHub push activity.
+269 pushes across 28 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ruvnet

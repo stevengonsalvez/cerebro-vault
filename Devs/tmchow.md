@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-10T07:07:22.797624+00:00"
 provenance:
   - "47dca59f5e85d3b9"
-pushes_per_week: [8, 14, 12, 14, 4, 7, 2, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [8, 14, 13, 13, 3, 7, 2, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 62
+    pushes: 61
     distinct_repos: 11
-    active_days: 28
+    active_days: 27
     repos_not_owned: 7
     not_owned_basenames: 4
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 2.2143
-  repo_per_active_day: 0.3929
+  push_per_day: 2.2593
+  repo_per_active_day: 0.4074
   not_owned_ratio: 0.6364
   basename_concentration: 0.2727
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 62
+    pushes: 61
     distinct_repos: 11
-    pushes_per_repo: 5.6364
-    active_days: 28
+    pushes_per_repo: 5.5455
+    active_days: 27
     repos_not_owned: 7
     not_owned_basenames: 4
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 28 active days in 90d — pass"
+  - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "illo-skill"
@@ -144,6 +144,6 @@ repos:
 
 # tmchow
 
-62 pushes across 11 repositories on 28 active days in the last 90 days of public GitHub push activity.
+61 pushes across 11 repositories on 27 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tmchow

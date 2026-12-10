@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-10T07:07:22.797624+00:00"
 provenance:
   - "e6357f1e7e944cc8"
-pushes_per_week: [6, 31, 49, 29, 16, 16, 6, 0, 0, 0, 3, 1, 0]
+pushes_per_week: [13, 30, 54, 17, 16, 20, 2, 0, 0, 0, 3, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 157
+    pushes: 156
     distinct_repos: 23
-    active_days: 36
+    active_days: 35
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.3611
-  repo_per_active_day: 0.6389
+  push_per_day: 4.4571
+  repo_per_active_day: 0.6571
   not_owned_ratio: 0.0435
   basename_concentration: 0.0870
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 157
+    pushes: 156
     distinct_repos: 23
-    pushes_per_repo: 6.8261
-    active_days: 36
+    pushes_per_repo: 6.7826
+    active_days: 35
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 36 active days in 90d — pass"
+  - "activity: 35 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "acceptance-test-driven-development-skill"
@@ -156,6 +156,6 @@ repos:
 
 # xz-dev
 
-157 pushes across 23 repositories on 36 active days in the last 90 days of public GitHub push activity.
+156 pushes across 23 repositories on 35 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/xz-dev

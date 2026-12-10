@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-10T07:07:22.797624+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [16, 168, 204, 85, 122, 34, 35, 0, 6, 3, 7, 2, 2]
+pushes_per_week: [11, 189, 202, 81, 107, 47, 22, 4, 2, 4, 6, 2, 2]
 windows:
   "7d":
     pushes: 2
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 684
+    pushes: 679
     distinct_repos: 60
-    active_days: 54
+    active_days: 53
     repos_not_owned: 31
     not_owned_basenames: 31
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 12.6667
-  repo_per_active_day: 1.1111
+  push_per_day: 12.8113
+  repo_per_active_day: 1.1321
   not_owned_ratio: 0.5167
   basename_concentration: 0.0167
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 684
+    pushes: 679
     distinct_repos: 60
-    pushes_per_repo: 11.4000
-    active_days: 54
+    pushes_per_repo: 11.3167
+    active_days: 53
     repos_not_owned: 31
     not_owned_basenames: 31
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 54 active days in 90d — pass"
+  - "activity: 53 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "memra"
@@ -171,6 +171,6 @@ repos:
 
 # avifenesh
 
-684 pushes across 60 repositories on 54 active days in the last 90 days of public GitHub push activity.
+679 pushes across 60 repositories on 53 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/avifenesh

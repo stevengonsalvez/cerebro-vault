@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-10T07:07:22.797624+00:00"
 provenance:
   - "745308b2b7085095"
-pushes_per_week: [371, 995, 514, 88, 140, 48, 36, 0, 1, 4, 5, 1, 0]
+pushes_per_week: [415, 1065, 397, 96, 112, 53, 31, 1, 0, 4, 5, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,22 +29,22 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 2203
+    pushes: 2180
     distinct_repos: 5
-    active_days: 50
+    active_days: 49
     repos_not_owned: 5
     not_owned_basenames: 1
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 44.0600
-  repo_per_active_day: 0.1000
+  push_per_day: 44.4898
+  repo_per_active_day: 0.1020
   not_owned_ratio: 1.0000
   basename_concentration: 1.0000
   shapes:
     - "high_push_rate"
   shape_evidence:
-    - "44.06 pushes per active day over 90d (2203 pushes / 50 active days), above the 15 review line"
+    - "44.49 pushes per active day over 90d (2180 pushes / 49 active days), above the 15 review line"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance: null
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 2203
+    pushes: 2180
     distinct_repos: 5
-    pushes_per_repo: 440.6000
-    active_days: 50
+    pushes_per_repo: 436.0000
+    active_days: 49
     repos_not_owned: 5
     not_owned_basenames: 1
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 50 active days in 90d — pass"
+  - "activity: 49 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "jev-browser-benchmark"
@@ -131,6 +131,6 @@ repos:
 
 # steve8708
 
-2203 pushes across 5 repositories on 50 active days in the last 90 days of public GitHub push activity.
+2180 pushes across 5 repositories on 49 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/steve8708

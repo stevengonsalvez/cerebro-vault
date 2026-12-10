@@ -9,16 +9,18 @@ provenance_repos:
   - "AgriciDaniel/claude-seo"
   - "akitaonrails/ai-memory"
   - "alibaba/open-code-review"
+  - "Asymptote-Labs/agent-beacon"
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-10T07:07:22.797624+00:00"
 provenance:
   - "4138778ebbc75ba6"
   - "4f795faf4eede06c"
+  - "b3a86eabb5b1d17b"
   - "c489e6fb5febf2ab"
   - "dae9f02535f7c22f"
-pushes_per_week: [38, 10, 10, 2, 0, 5, 6, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [39, 10, 9, 2, 0, 5, 6, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,7 +81,7 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
-  - "provenance: 4 vault signal(s) — pass"
+  - "provenance: 5 vault signal(s) — pass"
   - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
