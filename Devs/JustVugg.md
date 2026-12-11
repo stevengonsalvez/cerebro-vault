@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "8a70d410b1973fe6"
-pushes_per_week: [5, 24, 10, 21, 3, 15, 0, 0, 0, 0, 0, 0, 1]
+pushes_per_week: [8, 22, 10, 21, 2, 15, 0, 0, 0, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -82,122 +82,102 @@ repos:
     description: "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own."
     language: "C"
     topics: []
-    stars_fact: 54589
+    stars_fact: 55822
     first_seen: "2026-11-03T07:00:47.945544+00:00"
-    last_push: "2026-12-03"
-  - name: "bunshin"
-    title: "bunshin"
-    description: "Linux desktops for AI agents, on our own microVM engine: a new desktop in milliseconds by copying a running one. KVM, MCP tools, local console."
-    language: "HTML"
+    last_push: "2026-12-09"
+  - name: "lumabri"
+    title: "lumabri"
+    description: "Run large AI models across your computers and servers. Powered by Colibri. Pure C."
+    language: "C"
     topics:
-      - "agent-infrastructure"
-      - "ai-agents"
-      - "browser-automation"
       - "c"
-      - "computer-use"
-      - "golang"
-      - "kvm"
-      - "linux-desktop"
-      - "mcp"
-      - "microvm"
-      - "sandbox"
-      - "virtual-machine"
-    stars_fact: 20
+      - "cluster-computing"
+      - "colibri"
+      - "distributed-inference"
+      - "llm-inference"
+      - "local-ai"
+      - "mixture-of-experts"
+      - "peer-to-peer"
+      - "self-hosted"
+    stars_fact: 243
     first_seen: null
-    last_push: "2026-11-29"
-  - name: "cubicle"
-    title: "cubicle"
-    description: "A pixel campus for your AI staff. Hire agents that run on your own Claude Code, Codex or a local model: each gets a desk, a branch of your project and a life of their own. Runs on your computer."
-    language: "JavaScript"
-    topics:
-      - "ai-agents"
-      - "claude-code"
-      - "codex"
-      - "developer-tools"
-      - "git-worktree"
-      - "llm"
-      - "local-first"
-      - "multi-agent"
-      - "nodejs"
-      - "ollama"
-      - "open-source"
-      - "pixel-art"
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-12-02"
-  - name: "Wiredigg"
-    title: "Wiredigg"
-    description: "Wiredigg is a comprehensive network analysis tool with advanced security features designed for network administrators, security professionals, and IT enthusiasts. It provides real-time packet capture, protocol analysis, anomaly detection, and threat identification capabilities in a modern, user-friendly interface."
-    language: "Python"
-    topics:
-      - "anomaly-detection"
-      - "cybersecurity"
-      - "gui"
-      - "intrusion-detection"
-      - "modern-ui"
-      - "network-analysis"
-      - "network-monitoring"
-      - "network-security"
-      - "network-tools"
-      - "open-source"
-      - "packet-capture"
-      - "packet-sniffer"
-      - "protocol-analysis"
-      - "python"
-      - "real-time-monitoring"
-      - "security-tools"
-      - "sniffer"
-      - "sysadmin"
-      - "threat-detection"
-    stars_fact: 32
-    first_seen: null
-    last_push: "2025-11-13"
-  - name: "coocon"
-    title: "coocon"
-    description: "Sandboxed code execution daemon with enforced memory, CPU, and output limits. JSON API for humans and AI agents."
-    language: "Rust"
+    last_push: "2026-12-09"
+  - name: "tools-factory"
+    title: "tools-factory"
+    description: "From any API surface to verified AI agent tools: Go CLI + MCP + skills + SQLite + policy + proofs."
+    language: "Go"
     topics:
       - "agent-tools"
-      - "cli"
-      - "code-runner"
-      - "code-sandbox"
-      - "daemon"
-      - "developer-tools"
-      - "hardened"
-      - "limits"
-      - "local-execution"
-      - "python"
-      - "rust"
-      - "safe-execution"
-      - "security"
-    stars_fact: 14
-    first_seen: null
-    last_push: "2026-05-21"
-  - name: "dbcli"
-    title: "dbcli"
-    description: "Lightweight, agent-optimized database CLI with one-shot schema introspection, column profiling, and ERD generation."
-    language: "Python"
-    topics:
-      - "agentic-ai"
-      - "ai"
       - "ai-agents"
-      - "ai-infrastructure"
+      - "api-tools"
+      - "automation"
       - "cli"
-      - "context-optimization"
-      - "data-profiling"
-      - "database"
+      - "code-generation"
       - "developer-tools"
-      - "devtools"
-      - "duckdb"
+      - "go"
+      - "graphql"
+      - "har"
       - "llm"
-      - "mysql"
-      - "postgresql"
-      - "schema"
-      - "sql"
+      - "local-first"
+      - "mcp"
+      - "model-context-protocol"
+      - "openapi"
+      - "playwright"
+      - "policy"
+      - "scorecard"
       - "sqlite"
-    stars_fact: 16
+      - "verification"
+    stars_fact: 66
     first_seen: null
-    last_push: "2026-03-02"
+    last_push: "2026-07-06"
+  - name: "JustVugg"
+    title: "JustVugg"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 38
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "nanoeuler"
+    title: "nanoeuler"
+    description: "GPT-2-style LLM built from scratch in C/CUDA with hand-written backprop, BPE tokenizer, FlashAttention, pretraining, and SFT."
+    language: "Cuda"
+    topics:
+      - "bpe-tokenizer"
+      - "byte-pair-encoding"
+      - "c"
+      - "cublas"
+      - "cuda"
+      - "deep-learning"
+      - "flashattention"
+      - "from-scratch"
+      - "gpt2"
+      - "language-model"
+      - "llm"
+      - "machine-learning"
+      - "neural-network"
+      - "nlp"
+      - "openmp"
+      - "training"
+      - "trasformer"
+    stars_fact: 128
+    first_seen: null
+    last_push: "2026-06-18"
+  - name: "nalo"
+    title: "nalo"
+    description: "Open-source Durable Objects for live applications."
+    language: "JavaScript"
+    topics:
+      - "durable-objects"
+      - "live-apps"
+      - "nodejs"
+      - "realtime"
+      - "stateful-runtime"
+      - "websocket"
+      - "zero-dependencies"
+    stars_fact: 18
+    first_seen: null
+    last_push: "2026-06-30"
 ---
 
 # JustVugg

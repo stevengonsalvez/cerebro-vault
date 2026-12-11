@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "46f3c1d6124190bd"
 pushes_per_week: [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -89,9 +89,9 @@ repos:
       - "claude-skills"
       - "developer-tools"
       - "productivity"
-    stars_fact: 64087
+    stars_fact: 66006
     first_seen: "2026-08-07T06:00:04.662798+00:00"
-    last_push: "2026-12-01"
+    last_push: "2026-12-10"
   - name: "pyremark42"
     title: "pyremark42"
     description: null
@@ -107,7 +107,7 @@ repos:
     topics: []
     stars_fact: 6
     first_seen: null
-    last_push: "2026-10-19"
+    last_push: "2026-12-09"
   - name: "tweet_rss"
     title: "tweet_rss"
     description: null

@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "10a12acb9645adcc"
   - "78a5846a75cc0fbb"
-pushes_per_week: [10, 10, 10, 19, 15, 4, 1, 1, 0, 1, 0, 0, 0]
+pushes_per_week: [11, 10, 14, 16, 13, 4, 1, 1, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,38 +79,6 @@ reasons:
   - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "FindJobs-Agent"
-    title: "FindJobs-Agent"
-    description: "LLM-powered toolkit for skill analysis, AI interviews, resume scoring, and job structuring. Automates professional skill taxonomy and interview processes with adaptive difficulty."
-    language: "Python"
-    topics:
-      - "ai-agent"
-      - "crawler"
-      - "interview"
-      - "job-search"
-      - "llm"
-      - "python"
-      - "react"
-      - "resume"
-    stars_fact: 242
-    first_seen: null
-    last_push: "2026-10-23"
-  - name: "RepoWiki"
-    title: "RepoWiki"
-    description: "Open-source DeepWiki alternative — generate comprehensive wiki documentation for any codebase from terminal or browser"
-    language: "Python"
-    topics:
-      - "cli"
-      - "deepwiki"
-      - "documentation"
-      - "llm"
-      - "pagerank"
-      - "python"
-      - "react"
-      - "wiki"
-    stars_fact: 318
-    first_seen: null
-    last_push: "2026-12-01"
   - name: "CoreCoder"
     title: "CoreCoder"
     description: "Minimal AI coding agent (~1,000 lines of Python) inspired by Claude Code. Works with any LLM. Think NanoGPT for coding agents. Formerly NanoCoder."
@@ -126,9 +94,61 @@ repos:
       - "llm"
       - "openai"
       - "python"
-    stars_fact: 1987
+    stars_fact: 1994
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-10"
+  - name: "RepoWiki"
+    title: "RepoWiki"
+    description: "Open-source DeepWiki alternative — generate comprehensive wiki documentation for any codebase from terminal or browser"
+    language: "Python"
+    topics:
+      - "cli"
+      - "deepwiki"
+      - "documentation"
+      - "llm"
+      - "pagerank"
+      - "python"
+      - "react"
+      - "wiki"
+    stars_fact: 322
+    first_seen: null
+    last_push: "2026-12-10"
+  - name: "FindJobs-Agent"
+    title: "FindJobs-Agent"
+    description: "LLM-powered toolkit for skill analysis, AI interviews, resume scoring, and job structuring. Automates professional skill taxonomy and interview processes with adaptive difficulty."
+    language: "Python"
+    topics:
+      - "ai-agent"
+      - "crawler"
+      - "interview"
+      - "job-search"
+      - "llm"
+      - "python"
+      - "react"
+      - "resume"
+    stars_fact: 243
+    first_seen: null
+    last_push: "2026-12-07"
+  - name: "AnyCoder"
+    title: "AnyCoder"
+    description: "AI coding agent in your terminal. Works with any LLM - DeepSeek, Qwen, GPT-5, Claude, Gemini, Kimi, Ollama. 100+ models via litellm. ~1300 lines of Python."
+    language: "Python"
+    topics:
+      - "ai"
+      - "anycoder"
+      - "claude"
+      - "cli"
+      - "coding-agent"
+      - "deepseek"
+      - "gpt"
+      - "litellm"
+      - "llm"
+      - "python"
+      - "qwen"
+      - "terminal"
+    stars_fact: 31
+    first_seen: null
+    last_push: "2026-10-22"
   - name: "CodeABC"
     title: "CodeABC"
     description: "AI-powered code reader for non-programmers | 码上懂 — 不用学编程，也能读懂代码"
@@ -167,24 +187,6 @@ repos:
     stars_fact: 10
     first_seen: null
     last_push: "2026-08-04"
-  - name: "ContractGuard"
-    title: "ContractGuard"
-    description: "AI agent that reads the fine print so you don't have to. Upload any contract → get red flags, unfair terms, and plain-English explanations in seconds."
-    language: "Python"
-    topics:
-      - "ai-agent"
-      - "cli"
-      - "contract-review"
-      - "document-analysis"
-      - "legal-tech"
-      - "llm"
-      - "openai"
-      - "pdf"
-      - "python"
-      - "risk-analysis"
-    stars_fact: 154
-    first_seen: null
-    last_push: "2026-10-22"
 ---
 
 # he-yufeng

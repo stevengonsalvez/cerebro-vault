@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "c489e6fb5febf2ab"
 pushes_per_week: [2, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0]
@@ -119,24 +119,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-09-18"
-  - name: "Blockchain_Service"
-    title: "Blockchain_Service"
-    description: "A Go backend that provisions full Ethereum proof-of-stake networks (Geth + Lighthouse) on Kubernetes via a REST API"
-    language: "Go"
-    topics:
-      - "ansible"
-      - "blockchain"
-      - "devops"
-      - "ethereum"
-      - "geth"
-      - "go"
-      - "kubernetes"
-      - "lighthouse"
-      - "proof-of-stake"
-      - "rest-api"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2024-10-06"
   - name: "qrag-rust"
     title: "qrag-rust"
     description: "A complete Retrieval-Augmented Generation (RAG) system in Rust with Qdrant, Rig, and gRPC"
@@ -153,6 +135,14 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-01"
+  - name: "HL-Besu-Clique-proof-of-authority"
+    title: "HL-Besu-Clique-proof-of-authority"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2023-02-11"
 ---
 
 # Parikalp-Bhardwaj

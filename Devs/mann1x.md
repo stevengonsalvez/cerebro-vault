@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [8, 21, 51, 32, 36, 7, 6, 1, 0, 0, 4, 2, 2]
+pushes_per_week: [10, 29, 45, 33, 31, 7, 6, 1, 0, 0, 4, 3, 1]
 windows:
   "7d":
     pushes: 2
@@ -77,6 +77,14 @@ reasons:
   - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "omk-model-optimizer"
+    title: "omk-model-optimizer"
+    description: "Private fork of NVIDIA/Model-Optimizer: model-agnostic 2-bit QAD (IQ2 family) to GGUF"
+    language: "Python"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "xollama"
     title: "xollama"
     description: "xollama — an ollama fork with the fixes and PRs upstream has not merged, and the opencoti-llamafile inference engine"
@@ -84,7 +92,7 @@ repos:
     topics: []
     stars_fact: 24
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-11"
   - name: "omnimergekit"
     title: "omnimergekit"
     description: "Tools for model merging (omnimerge_v2), Gemma 4 MoE expert pruning, differential competence-map extraction, and GGUF quantization."
@@ -92,7 +100,7 @@ repos:
     topics: []
     stars_fact: 9
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-09"
   - name: "CPUDoc"
     title: "CPUDoc"
     description: null
@@ -101,14 +109,6 @@ repos:
     stars_fact: 147
     first_seen: null
     last_push: "2025-11-01"
-  - name: "omk-model-optimizer"
-    title: "omk-model-optimizer"
-    description: "Private fork of NVIDIA/Model-Optimizer: model-agnostic 2-bit QAD (IQ2 family) to GGUF"
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-01"
   - name: "automaticum"
     title: "automaticum"
     description: "Test harness for coding agents: orchestrated lanes, verdicts from harness-run oracles, built-in diagnostics"

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "9d67ce648f6a8919"
 pushes_per_week: [0, 6, 4, 5, 2, 5, 0, 0, 0, 0, 0, 0, 0]
@@ -91,9 +91,9 @@ repos:
       - "nim"
       - "nvidia"
       - "open-source"
-    stars_fact: 65
+    stars_fact: 64
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-11"
   - name: "Smartschool-MCP"
     title: "Smartschool-MCP"
     description: "Smartschool MCP: A Model Context Protocol (MCP) server that enables seamless communication between AI agents and the Smartschool platform. 🧠"
@@ -105,9 +105,9 @@ repos:
       - "mcp"
       - "python"
       - "smartschool"
-    stars_fact: 10
+    stars_fact: 11
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-07"
   - name: "Swimrankings"
     title: "Swimrankings"
     description: "🏊‍♂️ SwimRankings is a lightweight yet powerful Python library designed to streamline access to competitive swimming data from swimrankings.net. Whether you're a coach, athlete, analyst, or developer, this tool empowers you to retrieve race results, swimmer profiles, meet details, and performance times with just a few lines of code."

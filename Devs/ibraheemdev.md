@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [2, 9, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [5, 7, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -89,9 +89,32 @@ repos:
       - "terminal"
       - "tools"
       - "unix"
-    stars_fact: 33042
+    stars_fact: 33045
     first_seen: null
     last_push: "2024-09-10"
+  - name: "astra"
+    title: "astra"
+    description: "Rust web servers without async/await."
+    language: "Rust"
+    topics:
+      - "http"
+      - "hyper"
+      - "rust"
+      - "server"
+    stars_fact: 227
+    first_seen: null
+    last_push: "2025-01-12"
+  - name: "papaya"
+    title: "papaya"
+    description: "A fast and ergonomic concurrent hashmap for read-heavy workloads."
+    language: "Rust"
+    topics:
+      - "concurrent"
+      - "hashmap"
+      - "hashtable"
+    stars_fact: 966
+    first_seen: null
+    last_push: "2026-08-21"
   - name: "matchit"
     title: "matchit"
     description: "A high performance, zero-copy URL router."
@@ -104,17 +127,6 @@ repos:
     stars_fact: 543
     first_seen: null
     last_push: "2026-04-08"
-  - name: "papaya"
-    title: "papaya"
-    description: "A fast and ergonomic concurrent hashmap for read-heavy workloads."
-    language: "Rust"
-    topics:
-      - "concurrent"
-      - "hashmap"
-      - "hashtable"
-    stars_fact: 965
-    first_seen: null
-    last_push: "2026-08-21"
   - name: "seize"
     title: "seize"
     description: "Fast, efficient, and robust memory reclamation for Rust."
@@ -137,14 +149,6 @@ repos:
     stars_fact: 27
     first_seen: null
     last_push: "2026-08-12"
-  - name: "boxcar"
-    title: "boxcar"
-    description: "A concurrent, append-only vector."
-    language: "Rust"
-    topics: []
-    stars_fact: 216
-    first_seen: null
-    last_push: "2026-04-30"
 ---
 
 # ibraheemdev

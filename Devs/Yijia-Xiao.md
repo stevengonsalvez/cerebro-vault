@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "626a5e4fcb233d8d"
 pushes_per_week: [0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -85,7 +85,7 @@ repos:
       - "agentic-framework"
       - "finance"
       - "harness"
-    stars_fact: 239
+    stars_fact: 242
     first_seen: null
     last_push: "2026-11-18"
   - name: "Yijia-Xiao"
@@ -93,7 +93,7 @@ repos:
     description: null
     language: null
     topics: []
-    stars_fact: 6
+    stars_fact: 9
     first_seen: null
     last_push: "2023-12-26"
   - name: "Protein-LLM-Survey"
@@ -109,7 +109,7 @@ repos:
       - "papers-with-code"
       - "protein"
       - "survey"
-    stars_fact: 200
+    stars_fact: 201
     first_seen: null
     last_push: "2025-04-02"
   - name: "PrivacyMind"

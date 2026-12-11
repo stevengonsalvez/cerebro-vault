@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [23, 24, 8, 6, 6, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [26, 21, 9, 5, 6, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "hermes"
+    title: "hermes"
+    description: "Hermes Familiar — ESP32-S3 desk companion, a native Hermes gateway plugin: live agent state, tap-to-approve, desk pings, cron/vitals pages"
+    language: "C"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-07-06"
   - name: "NexusHub"
     title: "NexusHub"
     description: "NexusHub is a powerful Model Context Protocol (MCP) server that functions as a central connection point for AI workflows and tool integration."
@@ -136,14 +144,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-09-24"
-  - name: "onelane"
-    title: "onelane"
-    description: "Two apps, one Tiiny, no collisions. A cross-process device lock so your second inference waits its turn instead of failing with error 150004. One file, stdlib only."
-    language: "Python"
-    topics: []
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-09-14"
 ---
 
 # webdevtodayjason

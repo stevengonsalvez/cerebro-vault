@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "90688bf127241ceb"
-pushes_per_week: [0, 0, 3, 2, 2, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 2, 1, 2, 2, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -90,9 +90,9 @@ repos:
       - "personal-blog"
       - "portfolio"
       - "webgl"
-    stars_fact: 50
+    stars_fact: 51
     first_seen: null
-    last_push: "2026-11-18"
+    last_push: "2026-12-05"
   - name: "llm-rp-role-prompt-authoring"
     title: "llm-rp-role-prompt-authoring"
     description: "Bilingual authoring methods for natural one-to-one LLM roleplay prompts.用于自然一对一LLM角色扮演提示的双语编写方法。"

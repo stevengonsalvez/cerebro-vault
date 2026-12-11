@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [1, 7, 10, 5, 5, 1, 2, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [0, 10, 8, 4, 5, 1, 2, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 32
+    pushes: 31
     distinct_repos: 11
-    active_days: 25
+    active_days: 24
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 1.2800
-  repo_per_active_day: 0.4400
+  push_per_day: 1.2917
+  repo_per_active_day: 0.4583
   not_owned_ratio: 0.2727
   basename_concentration: 0.0909
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 32
+    pushes: 31
     distinct_repos: 11
-    pushes_per_repo: 2.9091
-    active_days: 25
+    pushes_per_repo: 2.8182
+    active_days: 24
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "kust-oyny"
@@ -116,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-05"
   - name: "TheSeydiCharyyev"
     title: "TheSeydiCharyyev"
     description: "Config files for my GitHub profile."
@@ -126,7 +126,7 @@ repos:
       - "github-config"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-10"
   - name: "quotaburn"
     title: "quotaburn"
     description: "Find out WHERE your Claude Code quota burns - per-tool attribution, cache expiry bills, repeated reads, savings ledger. Local logs only, zero deps."
@@ -154,6 +154,6 @@ repos:
 
 # TheSeydiCharyyev
 
-32 pushes across 11 repositories on 25 active days in the last 90 days of public GitHub push activity.
+31 pushes across 11 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/TheSeydiCharyyev

@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [62, 86, 201, 170, 140, 118, 81, 16, 11, 19, 34, 11, 14]
+pushes_per_week: [60, 82, 228, 151, 131, 119, 80, 18, 9, 21, 33, 12, 13]
 windows:
   "7d":
-    pushes: 14
+    pushes: 15
     distinct_repos: 4
-    active_days: 4
+    active_days: 5
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 82
+    pushes: 83
     distinct_repos: 6
-    active_days: 17
+    active_days: 18
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 963
+    pushes: 957
     distinct_repos: 36
     active_days: 65
     repos_not_owned: 22
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 16
 automation:
   state: "clear"
-  push_per_day: 14.8154
+  push_per_day: 14.7231
   repo_per_active_day: 0.5538
   not_owned_ratio: 0.6111
   basename_concentration: 0.2500
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 14
+    pushes: 15
     distinct_repos: 4
-    pushes_per_repo: 3.5000
-    active_days: 4
+    pushes_per_repo: 3.7500
+    active_days: 5
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 82
+    pushes: 83
     distinct_repos: 6
-    pushes_per_repo: 13.6667
-    active_days: 17
+    pushes_per_repo: 13.8333
+    active_days: 18
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 963
+    pushes: 957
     distinct_repos: 36
-    pushes_per_repo: 26.7500
+    pushes_per_repo: 26.5833
     active_days: 65
     repos_not_owned: 22
     not_owned_basenames: 8
@@ -195,6 +195,6 @@ repos:
 
 # code-yeongyu
 
-963 pushes across 36 repositories on 65 active days in the last 90 days of public GitHub push activity.
+957 pushes across 36 repositories on 65 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/code-yeongyu

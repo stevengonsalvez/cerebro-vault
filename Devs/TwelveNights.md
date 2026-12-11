@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [0, 0, 1, 1, 1, 2, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 2, 0, 1, 2, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,7 +82,7 @@ repos:
     description: "SageAttention on AMD ROCm (Triton + native RDNA3 kernel), fork of thu-ml/SageAttention"
     language: "Python"
     topics: []
-    stars_fact: 2
+    stars_fact: 3
     first_seen: null
     last_push: "2026-11-21"
   - name: "ComfyUI-3D-rocm"
@@ -104,7 +104,7 @@ repos:
       - "rocm"
       - "triposg"
       - "windows"
-    stars_fact: 4
+    stars_fact: 5
     first_seen: null
     last_push: "2026-12-01"
   - name: "nunchaku-rocm"
@@ -132,7 +132,7 @@ repos:
       - "text-to-image"
       - "triton"
       - "z-image"
-    stars_fact: 1
+    stars_fact: 2
     first_seen: null
     last_push: "2026-11-21"
   - name: "capviz"

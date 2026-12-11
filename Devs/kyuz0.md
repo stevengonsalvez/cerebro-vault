@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [4, 5, 4, 1, 4, 1, 0, 0, 0, 0, 0, 0, 2]
+pushes_per_week: [4, 8, 1, 2, 3, 1, 0, 0, 0, 0, 0, 1, 1]
 windows:
   "7d":
     pushes: 2
@@ -77,54 +77,54 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "ai-toolbox-cockpit"
-    title: "ai-toolbox-cockpit"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 254
-    first_seen: null
-    last_push: "2026-12-02"
   - name: "amd-strix-halo-toolboxes"
     title: "amd-strix-halo-toolboxes"
     description: null
     language: "Python"
     topics: []
-    stars_fact: 2047
+    stars_fact: 2053
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "local-llm-benchmark-runner"
-    title: "local-llm-benchmark-runner"
+    last_push: "2026-12-08"
+  - name: "ai-toolbox-cockpit"
+    title: "ai-toolbox-cockpit"
     description: null
     language: "Python"
     topics: []
-    stars_fact: 0
+    stars_fact: 262
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "amd-strix-halo-vllm-toolboxes"
-    title: "amd-strix-halo-vllm-toolboxes"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 551
-    first_seen: null
-    last_push: "2026-11-02"
+    last_push: "2026-12-08"
   - name: "ai-sandbox-factory"
     title: "ai-sandbox-factory"
     description: "Run Pi, Codex, Claude Code and Antigravity in isolated coding workspaces with protected credentials and configurable access."
     language: "Python"
     topics: []
-    stars_fact: 5
+    stars_fact: 10
     first_seen: null
-    last_push: "2026-12-04"
-  - name: "local-agent-builder"
-    title: "local-agent-builder"
+    last_push: "2026-12-11"
+  - name: "strix-halo-ds4-toolbox"
+    title: "strix-halo-ds4-toolbox"
     description: null
     language: "Python"
     topics: []
-    stars_fact: 28
+    stars_fact: 98
     first_seen: null
-    last_push: "2026-06-10"
+    last_push: "2026-10-23"
+  - name: "amd-strix-halo-vllm-toolboxes"
+    title: "amd-strix-halo-vllm-toolboxes"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 553
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "amd-strix-halo-comfyui-toolboxes"
+    title: "amd-strix-halo-comfyui-toolboxes"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 193
+    first_seen: null
+    last_push: "2026-09-02"
 ---
 
 # kyuz0

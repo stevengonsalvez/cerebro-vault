@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "78a5846a75cc0fbb"
 pushes_per_week: [1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0]
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-06"
   - name: "astrbot_plugin_endfield_kb"
     title: "astrbot_plugin_endfield_kb"
     description: null
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-09"
   - name: "daily-analysis-report-theme"
     title: "daily-analysis-report-theme"
     description: null

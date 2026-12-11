@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "82f6447f851685ec"
-pushes_per_week: [14, 15, 33, 16, 26, 11, 1, 0, 0, 1, 2, 5, 0]
+pushes_per_week: [16, 14, 31, 14, 26, 11, 1, 0, 0, 1, 2, 5, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 124
+    pushes: 121
     distinct_repos: 9
-    active_days: 33
+    active_days: 32
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.7576
-  repo_per_active_day: 0.2727
+  push_per_day: 3.7812
+  repo_per_active_day: 0.2812
   not_owned_ratio: 0.3333
   basename_concentration: 0.4444
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 124
+    pushes: 121
     distinct_repos: 9
-    pushes_per_repo: 13.7778
-    active_days: 33
+    pushes_per_repo: 13.4444
+    active_days: 32
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 33 active days in 90d — pass"
+  - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Soup"
@@ -102,9 +102,45 @@ repos:
       - "qlora"
       - "sft"
       - "transformers"
-    stars_fact: 11037
+    stars_fact: 11174
     first_seen: "2026-08-16T06:00:08.851157+00:00"
-    last_push: "2026-12-02"
+    last_push: "2026-12-05"
+  - name: "Permit-Forge"
+    title: "Permit-Forge"
+    description: "AI assistant for Dubai building-code compliance — hybrid RAG over 5 Dubai Municipality regulations. Next.js 15, Gemini 2.5 Flash, Supabase pgvector, 1202 passing tests."
+    language: "TypeScript"
+    topics:
+      - "compliance"
+      - "gemini"
+      - "nextjs"
+      - "pgvector"
+      - "rag"
+      - "supabase"
+    stars_fact: 9
+    first_seen: null
+    last_push: "2026-06-24"
+  - name: "Higgsfield-DS"
+    title: "Higgsfield-DS"
+    description: "HackNU 2026 Higgsfield DS Challenge — churn prediction that separates voluntary from involuntary churn. 120+ engineered features, stacking, calibration; 0.573 macro F1."
+    language: "Jupyter Notebook"
+    topics:
+      - "churn-prediction"
+      - "data-science"
+      - "feature-engineering"
+      - "gradient-boosting"
+      - "hackathon"
+      - "machine-learning"
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-04-05"
+  - name: "MakazhanAlpamys"
+    title: "MakazhanAlpamys"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 14
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "G1-Ping-Pong-Lab"
     title: "G1-Ping-Pong-Lab"
     description: "A reproducible Unitree G1 table-tennis simulation demo with native physics validation."
@@ -126,46 +162,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-02"
-  - name: "NASA-Exoplanet-Detection-AI"
-    title: "NASA-Exoplanet-Detection-AI"
-    description: "Detects exoplanet candidates in NASA Kepler, K2 and TESS data — ensemble ML (LightGBM, XGBoost, stacking) with SHAP explainability and external validation. NASA Space Apps Global Nominee."
-    language: "Python"
-    topics:
-      - "astronomy"
-      - "exoplanets"
-      - "machine-learning"
-      - "nasa"
-      - "shap"
-      - "streamlit"
-    stars_fact: 9
-    first_seen: null
-    last_push: "2025-12-16"
-  - name: "Kaspi-Analytics-Platform"
-    title: "Kaspi-Analytics-Platform"
-    description: "Analytics platform over 210,000+ Kaspi.kz marketplace products — price and demand insights with ML forecasting. Next.js 16 + FastAPI + scikit-learn."
-    language: "TypeScript"
-    topics:
-      - "analytics"
-      - "ecommerce"
-      - "fastapi"
-      - "kazakhstan"
-      - "machine-learning"
-      - "nextjs"
-    stars_fact: 11
-    first_seen: null
-    last_push: "2026-02-14"
-  - name: "soup-kernel-challenge"
-    title: "soup-kernel-challenge"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 10
-    first_seen: null
-    last_push: "2026-10-28"
 ---
 
 # MakazhanAlpamys
 
-124 pushes across 9 repositories on 33 active days in the last 90 days of public GitHub push activity.
+121 pushes across 9 repositories on 32 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/MakazhanAlpamys

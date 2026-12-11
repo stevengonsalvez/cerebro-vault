@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [5, 8, 7, 3, 5, 4, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [8, 7, 5, 3, 4, 4, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 32
+    pushes: 31
     distinct_repos: 14
     active_days: 22
     repos_not_owned: 6
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.4545
+  push_per_day: 1.4091
   repo_per_active_day: 0.6364
   not_owned_ratio: 0.4286
   basename_concentration: 0.1429
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 32
+    pushes: 31
     distinct_repos: 14
-    pushes_per_repo: 2.2857
+    pushes_per_repo: 2.2143
     active_days: 22
     repos_not_owned: 6
     not_owned_basenames: 6
@@ -77,14 +77,30 @@ reasons:
   - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "fresh-inline-blame"
+    title: "fresh-inline-blame"
+    description: "Inline blame text for the Fresh editor"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-10-30"
   - name: "zed-comment"
     title: "zed-comment"
     description: "A comment extension for the Zed editor"
     language: "Tree-sitter Query"
     topics: []
-    stars_fact: 190
+    stars_fact: 191
     first_seen: null
     last_push: "2026-09-12"
+  - name: "software-factory"
+    title: "software-factory"
+    description: null
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "ember-one"
     title: "ember-one"
     description: "A theme collection based on my personal color scheme derived from the Atom One palette"
@@ -100,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-04"
+    last_push: "2026-12-11"
   - name: "website"
     title: "website"
     description: null
@@ -108,27 +124,11 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-13"
-  - name: "fresh-copilot"
-    title: "fresh-copilot"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-02"
-  - name: "fresh-permalink"
-    title: "fresh-permalink"
-    description: "Get remote permalinks in the fresh editor"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-30"
+    last_push: "2026-12-10"
 ---
 
 # thedadams
 
-32 pushes across 14 repositories on 22 active days in the last 90 days of public GitHub push activity.
+31 pushes across 14 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/thedadams

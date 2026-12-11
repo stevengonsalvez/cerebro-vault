@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "c876a536f70a15e7"
-pushes_per_week: [1, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -102,9 +102,9 @@ repos:
       - "multi-agent-system"
       - "self-evolving-agents"
       - "task-automation"
-    stars_fact: 7690
+    stars_fact: 7724
     first_seen: "2026-11-01T07:00:37.933063+00:00"
-    last_push: "2026-12-02"
+    last_push: "2026-12-11"
   - name: "Orkas-VideoStudio"
     title: "Orkas-VideoStudio"
     description: "AI video editor for coding agents: Claude Code, Codex or Cursor edits your footage, makes motion graphics, adds narration and captions, and renders a checked MP4. Open-source alternative to Claude Motion, CapCut and Higgsfield. Also built into the Orkas desktop app."
@@ -130,9 +130,9 @@ repos:
       - "video-editing"
       - "video-editor"
       - "video-generation"
-    stars_fact: 489
+    stars_fact: 574
     first_seen: null
-    last_push: "2026-11-28"
+    last_push: "2026-12-11"
   - name: "Orkas-Awesome-AgentSkills"
     title: "Orkas-Awesome-AgentSkills"
     description: "Curated Orkas agents and skills for education, product development, content creation, data analysis, office automation, and e-commerce workflows."

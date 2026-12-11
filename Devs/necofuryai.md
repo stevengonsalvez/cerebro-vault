@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [1, 0, 1, 5, 1, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 0, 3, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-07"
   - name: "necofuryai"
     title: "necofuryai"
     description: "necofuryai GitHub profile"
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-10"
   - name: "necofuryai.dev"
     title: "necofuryai.dev"
     description: null
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-09"
   - name: "genko-zed"
     title: "genko-zed"
     description: "Lightweight writing tools for Japanese fiction and technical articles (Zed extension)"

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [2, 6, 32, 3, 18, 15, 0, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [2, 6, 31, 3, 18, 15, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 77
-    distinct_repos: 14
-    active_days: 22
+    pushes: 76
+    distinct_repos: 13
+    active_days: 21
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.5000
-  repo_per_active_day: 0.6364
-  not_owned_ratio: 0.2143
-  basename_concentration: 0.0714
+  push_per_day: 3.6190
+  repo_per_active_day: 0.6190
+  not_owned_ratio: 0.2308
+  basename_concentration: 0.0769
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 77
-    distinct_repos: 14
-    pushes_per_repo: 5.5000
-    active_days: 22
+    pushes: 76
+    distinct_repos: 13
+    pushes_per_repo: 5.8462
+    active_days: 21
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "openshell-driver-substrate"
@@ -133,6 +133,6 @@ repos:
 
 # dims
 
-77 pushes across 14 repositories on 22 active days in the last 90 days of public GitHub push activity.
+76 pushes across 13 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/dims

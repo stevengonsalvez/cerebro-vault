@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "c489e6fb5febf2ab"
 pushes_per_week: [3, 6, 10, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,37 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "open-model-zoo"
+    title: "open-model-zoo"
+    description: "A curated, version-pinned collection of small open Hugging Face models with reproducible release archives"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
+  - name: "Linxiushen"
+    title: "Linxiushen"
+    description: "AI Technology Consultant focused on AI integrations, agent reliability, and training data systems"
+    language: null
+    topics:
+      - "ai-workflows"
+      - "engineering-portfolio"
+      - "fde-engineering"
+      - "mcp"
+      - "open-source-contributions"
+      - "python"
+      - "typescript"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
+  - name: "sdk-upgrade-acceptance"
+    title: "sdk-upgrade-acceptance"
+    description: "Reproducible acceptance checks for model SDK upgrades, starting with Anthropic cache token accounting."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
   - name: "world-model-recovery"
     title: "world-model-recovery"
     description: "Reproducible DINO-WM adaptation and closed-loop PushT experiments: paired evaluations, lightweight adapters and recorded replays."
@@ -113,46 +144,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-23"
-  - name: "collab-desk"
-    title: "collab-desk"
-    description: "A local multi-agent group workspace with offline Qwen inference and Codex handoff."
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "industry-ai-harnesses"
-    title: "industry-ai-harnesses"
-    description: "Explore 27 clinical, manufacturing and energy decisions with an interactive Python Agent on GitHub Pages. Inspect evidence, replay scenarios and download results."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-20"
-  - name: "harnesslab"
-    title: "harnesslab"
-    description: "Record, diff, and gate agent harness behavior as an executable Trace Contract. CI regression tests for lifecycle, tools, approvals, MCP, and adapters."
-    language: "Python"
-    topics:
-      - "agent-harness"
-      - "agent-observability"
-      - "agent-runtime"
-      - "agent-testing"
-      - "ai-agents"
-      - "conformance-testing"
-      - "deepseek"
-      - "developer-tools"
-      - "fastapi"
-      - "llm-agents"
-      - "mcp"
-      - "observability"
-      - "python"
-      - "regression-testing"
-      - "replay"
-      - "trace"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-11"
 ---
 
 # Linxiushen

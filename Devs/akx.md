@@ -9,18 +9,18 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [3, 3, 8, 4, 6, 0, 2, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [3, 6, 5, 5, 5, 0, 2, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 1
     distinct_repos: 1
@@ -49,13 +49,13 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 1
     distinct_repos: 1
@@ -77,6 +77,18 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "walletool"
+    title: "walletool"
+    description: "a tool for reading wallet.dat files"
+    language: "Python"
+    topics:
+      - "bitcoin"
+      - "dogecoin"
+      - "litecoin"
+      - "wallet"
+    stars_fact: 252
+    first_seen: null
+    last_push: "2023-04-16"
   - name: "ggify"
     title: "ggify"
     description: "Tool to download models from Huggingface Hub and convert them to GGML/GGUF for llama.cpp"
@@ -113,18 +125,6 @@ repos:
     stars_fact: 8
     first_seen: null
     last_push: "2018-05-14"
-  - name: "walletool"
-    title: "walletool"
-    description: "a tool for reading wallet.dat files"
-    language: "Python"
-    topics:
-      - "bitcoin"
-      - "dogecoin"
-      - "litecoin"
-      - "wallet"
-    stars_fact: 249
-    first_seen: null
-    last_push: "2023-04-16"
   - name: "cardinal-mcp"
     title: "cardinal-mcp"
     description: "Control the Cardinal modular synthesizer via MCP"

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [1, 1, 0, 1, 6, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 1, 0, 4, 3, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "astrbot_plugin_web_searcher_pro"
+    title: "astrbot_plugin_web_searcher_pro"
+    description: "基于SearXNG的高性能的Web搜索插件"
+    language: "Python"
+    topics: []
+    stars_fact: 20
+    first_seen: null
+    last_push: "2026-06-15"
   - name: "astrbot_plugin_ebooks"
     title: "astrbot_plugin_ebooks"
     description: "一个功能强大的电子书插件，支持多平台电子书搜索和下载。"
@@ -92,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-10"
   - name: "astrbot_plugin_agentmemory"
     title: "astrbot_plugin_agentmemory"
     description: null
@@ -116,15 +124,7 @@ repos:
     topics: []
     stars_fact: 29
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "replayfence"
-    title: "replayfence"
-    description: "Reproducible experiments for safe recovery of interrupted agent tool calls"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-10"
+    last_push: "2026-12-09"
 ---
 
 # zouyonghe

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [0, 3, 3, 4, 9, 4, 3, 0, 1, 0, 2, 0, 1]
+pushes_per_week: [0, 4, 2, 4, 9, 4, 3, 0, 1, 0, 2, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -88,7 +88,7 @@ repos:
       - "github-config"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-11"
   - name: "atuacao-publica"
     title: "atuacao-publica"
     description: "Portal de transparência sobre a atividade de políticos brasileiros a partir de fontes oficiais"
@@ -96,7 +96,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-11"
   - name: "lan-remote-ios"
     title: "lan-remote-ios"
     description: "Local network remote control application for iOS"

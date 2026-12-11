@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [3, 13, 16, 4, 20, 21, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [5, 12, 17, 2, 20, 21, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "puccinialin"
+    title: "puccinialin"
+    description: "Install rust into a cache dir for rust-based builds"
+    language: "Python"
+    topics: []
+    stars_fact: 11
+    first_seen: null
+    last_push: "2026-11-22"
   - name: "pep508_rs"
     title: "pep508_rs"
     description: "A library for python dependency specifiers (PEP 508) with validations and warnings"
@@ -93,7 +101,7 @@ repos:
       - "ratsinformationssystem"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-08"
   - name: "pep440-rs"
     title: "pep440-rs"
     description: "A library for python version numbers and specifiers, implementing PEP 440"
@@ -118,18 +126,6 @@ repos:
     stars_fact: 5
     first_seen: null
     last_push: "2026-12-03"
-  - name: "github-wikidata-bot"
-    title: "github-wikidata-bot"
-    description: "Updates Wikidata entries using metadata from github"
-    language: "Python"
-    topics:
-      - "bot"
-      - "github-api"
-      - "wikidata"
-      - "wikidata-bot"
-    stars_fact: 46
-    first_seen: null
-    last_push: "2026-11-29"
 ---
 
 # konstin

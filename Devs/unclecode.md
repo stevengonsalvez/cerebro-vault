@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "d46d1480c37c463a"
-pushes_per_week: [3, 2, 2, 6, 3, 3, 2, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 3, 1, 6, 3, 3, 2, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -98,45 +98,23 @@ repos:
       - "web-crawler"
       - "web-crawling"
       - "web-scraping"
-    stars_fact: 88440
+    stars_fact: 88844
     first_seen: "2026-08-31T06:00:05.898998+00:00"
     last_push: "2026-11-30"
-  - name: "twikit"
-    title: "twikit"
-    description: "Maintained fork of d60/twikit with 2026 patches for X (formerly Twitter) internal API changes. Drop-in replacement: pip install git+https://github.com/unclecode/twikit.git"
-    language: "Python"
-    topics: []
-    stars_fact: 22
-    first_seen: null
-    last_push: "2026-05-17"
   - name: "groqcall"
     title: "groqcall"
     description: "A Function Calls Proxy for Groq, the fastest AI alive!"
     language: "Python"
     topics: []
-    stars_fact: 210
+    stars_fact: 211
     first_seen: null
     last_push: "2024-03-20"
-  - name: "reminder-hook"
-    title: "reminder-hook"
-    description: "Your coding agent forgets your rules past ~100k tokens. This puts them back, once every 64k."
-    language: "Shell"
-    topics:
-      - "ai-agents"
-      - "claude-code"
-      - "developer-tools"
-      - "hooks"
-      - "llm"
-      - "prompt-engineering"
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-08-16"
   - name: "groqchat"
     title: "groqchat"
     description: "GroqChat: Local ChatGPT-like environment in your browser using best open model LLama 3.1 Series on the Grow fastest inference engine."
     language: "HTML"
     topics: []
-    stars_fact: 93
+    stars_fact: 94
     first_seen: null
     last_push: "2024-08-09"
   - name: "modelprint"
@@ -148,9 +126,25 @@ repos:
       - "fingerprinting"
       - "llm"
       - "openrouter"
-    stars_fact: 140
+    stars_fact: 139
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-10"
+  - name: "gitin"
+    title: "gitin"
+    description: "A CLI converts a GitHub repo into one text file for LLMs."
+    language: "Python"
+    topics: []
+    stars_fact: 15
+    first_seen: null
+    last_push: "2025-01-02"
+  - name: "twikit"
+    title: "twikit"
+    description: "Maintained fork of d60/twikit with 2026 patches for X (formerly Twitter) internal API changes. Drop-in replacement: pip install git+https://github.com/unclecode/twikit.git"
+    language: "Python"
+    topics: []
+    stars_fact: 22
+    first_seen: null
+    last_push: "2026-05-17"
 ---
 
 # unclecode

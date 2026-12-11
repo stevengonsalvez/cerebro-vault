@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [1, 57, 18, 9, 6, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 55, 21, 5, 6, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "gemma-4-abliteration"
+    title: "gemma-4-abliteration"
+    description: "Gemma 4 abliteration research: biprojection + EGA for E2B, E4B, 12B, 26B MoE, 31B"
+    language: "Python"
+    topics: []
+    stars_fact: 149
+    first_seen: null
+    last_push: "2026-06-13"
   - name: "voxtral-mini-realtime-rs"
     title: "voxtral-mini-realtime-rs"
     description: "Voxtral ASR & TTS running natively and in the browser. A Rust implementation of Mistral's Voxtral mini realtime ASR / TTS using the Burn ML framework"
@@ -117,14 +125,6 @@ repos:
     stars_fact: 152
     first_seen: null
     last_push: "2026-02-06"
-  - name: "gemma-4-abliteration"
-    title: "gemma-4-abliteration"
-    description: "Gemma 4 abliteration research: biprojection + EGA for E2B, E4B, 12B, 26B MoE, 31B"
-    language: "Python"
-    topics: []
-    stars_fact: 149
-    first_seen: null
-    last_push: "2026-06-13"
   - name: "hubot-open-weather-map"
     title: "hubot-open-weather-map"
     description: "Get weather information using OpenWeatherMap for Hubot."

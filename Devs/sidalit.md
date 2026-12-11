@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [0, 2, 0, 0, 0, 4, 5, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 1, 0, 0, 0, 4, 5, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "linecast-snap"
+    title: "linecast-snap"
+    description: "Snap packaging for linecast, a tool for viewing weather, tides, the sun, the moon, maps and the sky in your terminal."
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "flectar-mail-snap"
+    title: "flectar-mail-snap"
+    description: "Snap packaging for Flectar Mail, a native, offline-first email client."
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-07"
   - name: "strix-snap"
     title: "strix-snap"
     description: "Snap packaging for Strix, an open-source AI penetration testing tool."
@@ -92,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-11"
   - name: "beszel-snap"
     title: "beszel-snap"
     description: "Snap packaging for Beszel, a lightweight server monitoring hub and agent."
@@ -108,23 +124,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
-  - name: "zapfast-snap"
-    title: "zapfast-snap"
-    description: "Snap packaging for ZapFast, a native WhatsApp client."
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-02"
-  - name: "ziggity-snap"
-    title: "ziggity-snap"
-    description: "Snap packaging for Ziggity, a keyboard-driven terminal interface for Git."
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-09"
 ---
 
 # sidalit

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "24e1aea537d2f659"
 pushes_per_week: [0, 0, 0, 7, 4, 5, 3, 0, 0, 0, 1, 0, 0]
@@ -108,7 +108,7 @@ repos:
       - "typescript"
     stars_fact: 11
     first_seen: null
-    last_push: "2026-11-17"
+    last_push: "2026-12-10"
   - name: "shadowbox"
     title: "shadowbox"
     description: "Zero-trust copy-on-write sandbox and interactive time-machine for AI coding agents."
@@ -141,7 +141,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-10"
   - name: "semvibe"
     title: "semvibe"
     description: null

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [14, 17, 10, 6, 0, 4, 1, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [17, 14, 10, 6, 0, 4, 1, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -98,9 +98,9 @@ repos:
       - "promptops"
       - "promptscript"
       - "typescript"
-    stars_fact: 325
+    stars_fact: 327
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-07"
   - name: "hassio-addons"
     title: "hassio-addons"
     description: "Home Assistant add-on wrappers around upstream projects with automated releases and security gates."
@@ -118,7 +118,7 @@ repos:
       - "tududi"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-11"
   - name: "logstrip"
     title: "logstrip"
     description: "Library that compresses massive CI/system logs into dense, AI-ready error context, reducing LLM input tokens and filtering noise with streaming-safe parsing."
@@ -139,7 +139,7 @@ repos:
       - "zero-dependency"
     stars_fact: 8
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-09"
   - name: "factory-droid-openai"
     title: "factory-droid-openai"
     description: "Unofficial OpenAI-compatible bridge for Factory Droid"
@@ -160,7 +160,7 @@ repos:
       - "tool-calling"
     stars_fact: 12
     first_seen: null
-    last_push: "2026-11-02"
+    last_push: "2026-12-07"
   - name: "xiaomi-smart-fan-card"
     title: "xiaomi-smart-fan-card"
     description: "Capability-aware Lovelace card for Xiaomi and generic Home Assistant fans"
@@ -174,7 +174,7 @@ repos:
       - "xiaomi"
     stars_fact: 12
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-11"
   - name: "PoolMind"
     title: "PoolMind"
     description: "PoolMind — Open-source computer vision system for pool games."

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [3, 2, 3, 0, 5, 1, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 3, 2, 0, 5, 1, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "flowforge"
+    title: "flowforge"
+    description: "AI builder that turns natural-language requirements into safe, persistent web apps"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-08-06"
   - name: "dsh-plugin-bridge"
     title: "dsh-plugin-bridge"
     description: "DeepSeek Harness plugin for previewable cross-preset session migration. Fixed-schema handoffs preserve state, source-model intent, and unresolved images; the original session stays untouched."
@@ -146,21 +154,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-10-17"
-  - name: "Cobsidian"
-    title: "Cobsidian"
-    description: "Agent-agnostic workflow skill for maintaining Obsidian knowledge bases"
-    language: "Python"
-    topics:
-      - "agent-skill"
-      - "ai-agent"
-      - "codex"
-      - "dsh-plugin"
-      - "knowledge-base"
-      - "markdown"
-      - "obsidian"
-    stars_fact: 13
-    first_seen: null
-    last_push: "2026-08-17"
 ---
 
 # Totoro-qaq

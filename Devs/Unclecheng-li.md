@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "135bded64aec62fb"
 pushes_per_week: [2, 0, 1, 7, 0, 1, 0, 0, 0, 0, 1, 0, 0]
@@ -95,17 +95,9 @@ repos:
       - "prompt-engineering"
       - "skill"
       - "skills"
-    stars_fact: 1898
+    stars_fact: 1931
     first_seen: null
     last_push: "2026-10-26"
-  - name: "note-skill"
-    title: "note-skill"
-    description: "生成手写笔记本风格的单文件 HTML 学习笔记。当用户需要将技术内容、漏洞分析、知识总结等转化为视觉精美的网页笔记时使用。"
-    language: "HTML"
-    topics: []
-    stars_fact: 212
-    first_seen: null
-    last_push: "2026-06-12"
   - name: "AI-Animation-Skill"
     title: "AI-Animation-Skill"
     description: "使用 AI 生成 HTML 演示动画的工具集，让视频创作者能够快速将科普文本转换为炫酷的演示动画。"
@@ -119,17 +111,22 @@ repos:
       - "html5-css3-javascript"
       - "javascript"
       - "ppt"
-    stars_fact: 638
+    stars_fact: 641
     first_seen: null
     last_push: "2026-04-16"
-  - name: "vulnclaw.com"
-    title: "vulnclaw.com"
-    description: "VulnClaw 官网 — AI 驱动的渗透测试 CLI 工具"
-    language: "CSS"
-    topics: []
-    stars_fact: 28
+  - name: "cybersecurity-daily"
+    title: "cybersecurity-daily"
+    description: "网络安全日报—每日推送；Daily updated report on cybersecurity hotspots"
+    language: "HTML"
+    topics:
+      - "cybersecurity"
+      - "hacker-news"
+      - "html"
+      - "security"
+      - "vulnerability"
+    stars_fact: 140
     first_seen: null
-    last_push: "2026-10-05"
+    last_push: "2026-12-11"
   - name: "DeepSec"
     title: "DeepSec"
     description: "DeepSec — AI Security Offense & Defense Platform. Shield audits AI-generated code for hallucinated packages, missing safeguards & AI pattern errors in real time. Spear automates authorized penetration testing with 40+ skill packs, from recon to PoC."
@@ -155,24 +152,36 @@ repos:
       - "vscode"
       - "vulnerabilities"
       - "vulnerability"
-    stars_fact: 525
+    stars_fact: 526
     first_seen: null
     last_push: "2026-08-24"
-  - name: "poc-lab"
-    title: "poc-lab"
-    description: "Recent CVE PoC & reproduction scripts. Focused on high-severity vulnerabilities across Linux kernel, Windows, macOS and more."
-    language: "C"
-    topics:
-      - "c"
-      - "cybersecurity"
-      - "linux"
-      - "poc"
-      - "python"
-      - "python3"
-      - "vulnerability"
-    stars_fact: 831
+  - name: "starlit.com"
+    title: "starlit.com"
+    description: "星伴公开项目主页：本地二次元角色聊天，Windows 与 Android 双端"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 29
     first_seen: null
-    last_push: "2026-10-26"
+    last_push: "2026-11-09"
+  - name: "ai-safe-arena"
+    title: "ai-safe-arena"
+    description: "基于开源题库（六大关卡 95 题）+ 纯规则判分引擎（不使用 LLM-as-Judge）+ GitHub Actions CI 复跑 + BYOK 自带密钥试测页，接入任意 OpenAI 兼容 API → 自动完成「安全常识 → 越狱拒答与钓鱼识别 → 恶意代码判断 → 代码漏洞识别 → 密码学与编码 → 日志研判与应急响应」六关测评，产出安全评分与公开排行榜。"
+    language: "JavaScript"
+    topics:
+      - "ai"
+      - "ai-agent"
+      - "ai-agents"
+      - "aibenchmark"
+      - "aisecurity"
+      - "benchmark"
+      - "llm"
+      - "llm-security"
+      - "llms"
+      - "llmsecurity"
+      - "security"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-09-19"
 ---
 
 # Unclecheng-li

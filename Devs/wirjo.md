@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "a50b0e08dbaee74a"
 pushes_per_week: [0, 0, 1, 0, 4, 1, 2, 0, 0, 1, 1, 0, 0]
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-10"
   - name: "sample-herdr-on-agentcore"
     title: "sample-herdr-on-agentcore"
     description: "Run herdr on AWS Bedrock AgentCore Runtime — code sample + remote-attach client"

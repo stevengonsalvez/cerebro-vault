@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [0, 2, 24, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 5, 21, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,33 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "qflarebot-plugin-galquery"
+    title: "qflarebot-plugin-galquery"
+    description: "QFlareBot Galgame 资源搜索插件：TouchGal 与书音的图书馆双站搜索、按钮分层点选、自动撤回与 Agent 工具"
+    language: "TypeScript"
+    topics:
+      - "qflarebot-plugin"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "qflarebot-plugin-draw"
+    title: "qflarebot-plugin-draw"
+    description: "QFlareBot AI 绘图与改图插件：基于 llm 服务的 /画图、/改图 指令与 Agent 工具（无需 R2）"
+    language: "TypeScript"
+    topics:
+      - "qflarebot-plugin"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "qflarebot-plugin-workers-ai"
+    title: "qflarebot-plugin-workers-ai"
+    description: "Cloudflare Workers AI 统一集成底座：管理对话、生图、改图、语音与向量模型，对外提供 workers-ai 服务"
+    language: "TypeScript"
+    topics:
+      - "qflarebot-plugin"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
   - name: "cardputer_adv_ssh"
     title: "cardputer_adv_ssh"
     description: "Native ESP-IDF SSH terminal firmware for M5Stack Cardputer-Adv"
@@ -102,31 +129,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-27"
-  - name: "snowmux"
-    title: "snowmux"
-    description: "雪酥社区固件和在线刷机工具，基于 CrossMux。"
-    language: "C"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-18"
-  - name: "qflarebot-plugin-schedule"
-    title: "qflarebot-plugin-schedule"
-    description: "QFlareBot 课表插件，支持 ICS 导入、QQ 私聊查询与课程提醒"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-09"
-  - name: "qflarebot-plugin-agent"
-    title: "qflarebot-plugin-agent"
-    description: "QFlareBot 的 Agent 插件：带工具调用的多轮对话、会话记忆、联网查资料、动态定时任务"
-    language: "TypeScript"
-    topics:
-      - "qflarebot-plugin"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-29"
 ---
 
 # clown145

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "90688bf127241ceb"
-pushes_per_week: [6, 8, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [8, 6, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,44 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "craft-web-images"
+    title: "craft-web-images"
+    description: "Reproducible web images for ArtCraft applications"
+    language: "Dockerfile"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-10"
+  - name: "patch-codex-fast"
+    title: "patch-codex-fast"
+    description: "Patch Codex desktop Fast mode and Plugins for API key mode"
+    language: "Python"
+    topics: []
+    stars_fact: 34
+    first_seen: null
+    last_push: "2026-05-16"
   - name: "ip_derper"
     title: "ip_derper"
     description: "无需域名的 derper"
     language: "Dockerfile"
     topics: []
-    stars_fact: 463
+    stars_fact: 465
     first_seen: null
     last_push: "2025-02-16"
+  - name: "envoy-handbook"
+    title: "envoy-handbook"
+    description: "Envoy 中文指南 - https://icloudnative.io/envoy-handbook/"
+    language: "SCSS"
+    topics:
+      - "envoy"
+      - "envoy-proxy"
+      - "envoyproxy"
+      - "handbook"
+      - "hugo"
+      - "service-mesh"
+    stars_fact: 236
+    first_seen: null
+    last_push: "2022-07-10"
   - name: "eaglerXserver"
     title: "eaglerXserver"
     description: "1.12 & 1.8 EaglerCraftX Server in Docker"
@@ -100,36 +130,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-28"
-  - name: "love-gfw"
-    title: "love-gfw"
-    description: "🔥以社会主义核心价值观为指导思想，实现 Linux 和 MacOS 设备的全局智能分流"
-    language: "Shell"
-    topics:
-      - "iptables"
-      - "linux"
-      - "macos"
-      - "nftables"
-      - "shadowsocks"
-    stars_fact: 390
-    first_seen: null
-    last_push: "2020-08-11"
-  - name: "auto-green"
-    title: "auto-green"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-03"
-  - name: "browser-harness-rust"
-    title: "browser-harness-rust"
-    description: "Self-healing browser harness that enables LLMs to complete any task. This is the Rust version."
-    language: "Rust"
-    topics: []
-    stars_fact: 9
-    first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-05"
 ---
 
 # yangchuansheng

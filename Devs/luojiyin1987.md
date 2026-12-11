@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "234088bc43763aa2"
   - "4d1450729e6ff44d"
-pushes_per_week: [5, 8, 9, 6, 6, 3, 5, 0, 0, 0, 2, 0, 1]
+pushes_per_week: [4, 8, 10, 6, 5, 3, 5, 0, 0, 0, 2, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -31,18 +31,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 45
-    distinct_repos: 17
-    active_days: 26
+    pushes: 44
+    distinct_repos: 16
+    active_days: 25
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.7308
-  repo_per_active_day: 0.6538
-  not_owned_ratio: 0.2353
-  basename_concentration: 0.1176
+  push_per_day: 1.7600
+  repo_per_active_day: 0.6400
+  not_owned_ratio: 0.2500
+  basename_concentration: 0.1250
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 45
-    distinct_repos: 17
-    pushes_per_repo: 2.6471
-    active_days: 26
+    pushes: 44
+    distinct_repos: 16
+    pushes_per_repo: 2.7500
+    active_days: 25
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "socketIOChat"
@@ -132,6 +132,6 @@ repos:
 
 # luojiyin1987
 
-45 pushes across 17 repositories on 26 active days in the last 90 days of public GitHub push activity.
+44 pushes across 16 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/luojiyin1987

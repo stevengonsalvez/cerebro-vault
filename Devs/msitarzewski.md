@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "0b6244279772ea4c"
-pushes_per_week: [3, 0, 5, 3, 1, 0, 0, 0, 0, 0, 2, 0, 0]
+pushes_per_week: [3, 2, 4, 2, 1, 0, 0, 0, 0, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,62 +82,49 @@ repos:
     description: "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables."
     language: "Shell"
     topics: []
-    stars_fact: 173018
+    stars_fact: 174130
     first_seen: "2026-08-14T06:00:04.069258+00:00"
     last_push: "2026-12-03"
-  - name: "brew-browser"
-    title: "brew-browser"
-    description: "Homebrew is the standard package manager on macOS. brew-browser gives it a real native GUI."
-    language: "Rust"
-    topics: []
-    stars_fact: 1095
-    first_seen: null
-    last_push: "2026-12-02"
-  - name: "agent-room"
-    title: "agent-room"
-    description: "Human control plane for supervising AI workers"
-    language: "Go"
-    topics: []
-    stars_fact: 12
-    first_seen: null
-    last_push: "2026-12-01"
   - name: "agency-agents-app"
     title: "agency-agents-app"
     description: "Agency Agents is a small, native app for browsing, installing, and tracking the agent personas from msitarzewski/agency-agents across the AI coding tools you actually use."
     language: "TypeScript"
     topics: []
-    stars_fact: 1124
+    stars_fact: 1158
     first_seen: null
     last_push: "2026-11-28"
-  - name: "oneye"
-    title: "oneye"
-    description: "oneye exists because live video should not require permission. No sign-up forms. No terms of service. No content moderation team in a corporate office deciding what counts as news. You open a browser, you go live."
-    language: "HTML"
-    topics:
-      - "broadcasting"
-      - "decentralized"
-      - "live-streaming"
-      - "p2p"
-      - "sfu"
-      - "webrtc"
-    stars_fact: 31
+  - name: "bedrock"
+    title: "bedrock"
+    description: "A library about how a person becomes who they are, and what to do about it. One page per thing: the mechanism named, who benefits asked both ways, the decision handed back. Sources and dates on every claim. Free to read, always."
+    language: "Shell"
+    topics: []
+    stars_fact: 12
     first_seen: null
-    last_push: "2026-03-14"
-  - name: "fintick"
-    title: "fintick"
-    description: "Accountable financial event intelligence: measure the gap between a fast public stream and independent news confirmation."
-    language: "Python"
-    topics:
-      - "ai"
-      - "bluesky"
-      - "event-intelligence"
-      - "finance"
-      - "hermes"
-      - "python"
-      - "sqlite"
-    stars_fact: 5
+    last_push: "2026-08-30"
+  - name: "multi-vision"
+    title: "multi-vision"
+    description: "Cross-device gaze fusion: MacBook webcam + iPhone TrueDepth. Research PoC."
+    language: "Swift"
+    topics: []
+    stars_fact: 4
     first_seen: null
-    last_push: "2026-08-28"
+    last_push: "2026-07-25"
+  - name: "prediction-space"
+    title: "prediction-space"
+    description: "WebXR visualization of live Polymarket prediction markets. Gaze + pinch interaction for Apple Vision Pro and Quest. Three.js, zero build tools."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 12
+    first_seen: null
+    last_push: "2026-03-15"
+  - name: "openstudio"
+    title: "openstudio"
+    description: "OpenStudio is a self-hosted, open-source virtual broadcast studio that puts power back in the hands of creators. Run live call-in shows, multi-host podcasts, and community radio—all from infrastructure you control."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 149
+    first_seen: null
+    last_push: "2026-09-12"
 ---
 
 # msitarzewski

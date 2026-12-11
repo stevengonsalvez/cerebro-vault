@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [3, 12, 12, 10, 3, 3, 0, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [9, 9, 14, 6, 2, 3, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,16 @@ reasons:
   - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "level-up-your-python"
+    title: "level-up-your-python"
+    description: "Course over intermediate Python"
+    language: "Jupyter Notebook"
+    topics:
+      - "pyhep"
+      - "pyhep-2021"
+    stars_fact: 130
+    first_seen: null
+    last_push: "2026-10-26"
   - name: "validate-pyproject-schema-store"
     title: "validate-pyproject-schema-store"
     description: "Daily automatic mirror of SchemaStore for validate-pyproject"
@@ -84,7 +94,7 @@ repos:
     topics: []
     stars_fact: 7
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-09"
   - name: "check-sdist"
     title: "check-sdist"
     description: "Check to see if an SDist matches Git"
@@ -94,7 +104,7 @@ repos:
       - "python"
     stars_fact: 11
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-07"
   - name: "flake8-errmsg"
     title: "flake8-errmsg"
     description: "Flake8 checker for raw literals inside raises."
@@ -102,17 +112,7 @@ repos:
     topics: []
     stars_fact: 18
     first_seen: null
-    last_push: "2026-11-02"
-  - name: "level-up-your-python"
-    title: "level-up-your-python"
-    description: "Course over intermediate Python"
-    language: "Jupyter Notebook"
-    topics:
-      - "pyhep"
-      - "pyhep-2021"
-    stars_fact: 129
-    first_seen: null
-    last_push: "2026-10-26"
+    last_push: "2026-12-07"
   - name: "python-performance-minicourse"
     title: "python-performance-minicourse"
     description: "Mini-course at Princeton on High Performance Python"
@@ -128,7 +128,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-10"
 ---
 
 # henryiii

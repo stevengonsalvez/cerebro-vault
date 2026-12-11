@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [0, 2, 3, 24, 14, 17, 3, 2, 1, 6, 1, 0, 0]
+pushes_per_week: [0, 3, 2, 26, 12, 17, 3, 2, 1, 6, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "splendor-zero"
+    title: "splendor-zero"
+    description: "splendor-zero"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
   - name: "mimo-web2api"
     title: "mimo-web2api"
     description: "把小米 MiMo AI Studio 网页端反代为 OpenAI / Anthropic 兼容 API 的本地网关。单 exe 双击即用。Turn MiMo web chat into an OpenAI/Anthropic compatible API."
@@ -108,7 +116,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-11"
   - name: "AiForMillikan"
     title: "AiForMillikan"
     description: "AI-assisted Millikan oil-drop experiment project for a university physics honors lab."
@@ -125,14 +133,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-08"
-  - name: "baidu-drive-mover"
-    title: "baidu-drive-mover"
-    description: "Windows CLI tool for moving arbitrary Baidu Netdisk share links to Google Drive with resumable staged transfer."
-    language: "Go"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-10-27"
 ---
 
 # teddyli18000

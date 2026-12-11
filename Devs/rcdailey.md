@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "e6357f1e7e944cc8"
-pushes_per_week: [3, 7, 11, 8, 5, 3, 4, 1, 0, 0, 4, 0, 0]
+pushes_per_week: [4, 7, 11, 6, 5, 3, 4, 1, 0, 0, 4, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 46
+    pushes: 45
     distinct_repos: 6
-    active_days: 27
+    active_days: 26
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.7037
-  repo_per_active_day: 0.2222
+  push_per_day: 1.7308
+  repo_per_active_day: 0.2308
   not_owned_ratio: 0.3333
   basename_concentration: 0.1667
   shapes: []
@@ -65,18 +65,32 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 46
+    pushes: 45
     distinct_repos: 6
-    pushes_per_repo: 7.6667
-    active_days: 27
+    pushes_per_repo: 7.5000
+    active_days: 26
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 27 active days in 90d — pass"
+  - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "home-ops"
+    title: "home-ops"
+    description: "Kubernetes homelab managed with Flux GitOps"
+    language: "Python"
+    topics:
+      - "flux"
+      - "gitops"
+      - "home-ops"
+      - "homelab"
+      - "k8s-at-home"
+      - "kubernetes"
+    stars_fact: 12
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "rcdailey"
     title: "rcdailey"
     description: null
@@ -84,7 +98,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-11"
   - name: "dotfiles"
     title: "dotfiles"
     description: "Personal dotfiles, managed by chezmoi"
@@ -101,21 +115,7 @@ repos:
       - "zsh"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "home-ops"
-    title: "home-ops"
-    description: "Kubernetes homelab managed with Flux GitOps"
-    language: "YAML"
-    topics:
-      - "flux"
-      - "gitops"
-      - "home-ops"
-      - "homelab"
-      - "k8s-at-home"
-      - "kubernetes"
-    stars_fact: 12
-    first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-10"
   - name: "recyclarr-workspace"
     title: "recyclarr-workspace"
     description: "Multi-repo workspace for Recyclarr ecosystem development"
@@ -123,7 +123,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-09"
   - name: "recyclarr-dev-configs"
     title: "recyclarr-dev-configs"
     description: "Personal Recyclarr development configs and test fixtures"
@@ -148,6 +148,6 @@ repos:
 
 # rcdailey
 
-46 pushes across 6 repositories on 27 active days in the last 90 days of public GitHub push activity.
+45 pushes across 6 repositories on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rcdailey

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [4, 2, 0, 4, 5, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 0, 0, 4, 5, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 16
-    distinct_repos: 5
-    active_days: 8
+    pushes: 14
+    distinct_repos: 4
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
   push_per_day: 2.0000
-  repo_per_active_day: 0.6250
+  repo_per_active_day: 0.5714
   not_owned_ratio: 0.0000
-  basename_concentration: 0.2000
+  basename_concentration: 0.2500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 16
-    distinct_repos: 5
-    pushes_per_repo: 3.2000
-    active_days: 8
+    pushes: 14
+    distinct_repos: 4
+    pushes_per_repo: 3.5000
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "agent-bridge"
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-07"
   - name: "ocr-ai-translator"
     title: "ocr-ai-translator"
     description: null
@@ -92,38 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-29"
-  - name: "platform-labs"
-    title: "platform-labs"
-    description: "Platform engineering lab: GitOps-delivered proof-of-concept services on k3s — an agent platform with hybrid retrieval and an eval harness, progressive delivery, and observability."
-    language: "HCL"
-    topics:
-      - "argocd"
-      - "gitops"
-      - "k3s"
-      - "langgraph"
-      - "platform-engineering"
-      - "poc"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-01"
-  - name: "zephyr"
-    title: "zephyr"
-    description: "Always-on personal agent runtime in Rust: agent loop, tool sandbox, permissions, subagents."
-    language: "Rust"
-    topics:
-      - "agent-runtime"
-      - "ai-agent"
-      - "ai-agents"
-      - "autonomous-agents"
-      - "cli"
-      - "llm"
-      - "mcp"
-      - "rust"
-      - "sandbox"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-09"
   - name: "yansigit"
     title: "yansigit"
     description: null
@@ -131,23 +100,41 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "gsd-codex-plugin"
-    title: "gsd-codex-plugin"
-    description: "Community-maintained GSD Core plugin for Codex"
-    language: "JavaScript"
-    topics:
-      - "codex"
-      - "gsd"
-      - "plugin"
-      - "spec-driven-development"
+    last_push: "2026-12-10"
+  - name: "rpi-provider-plugins"
+    title: "rpi-provider-plugins"
+    description: "Rust provider plugins for rpi: ports of Pi's Antigravity, multiprovider and Cursor extensions"
+    language: "TypeScript"
+    topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-11-26"
+  - name: "gjc-cursor-sdk"
+    title: "gjc-cursor-sdk"
+    description: "GJC provider adapter using @cursor/sdk, with GJC-owned tool execution."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-21"
+  - name: "cmd-gpt"
+    title: "cmd-gpt"
+    description: "A Tiny AI Terminal Assistant"
+    language: "Go"
+    topics:
+      - "bash"
+      - "chatgpt"
+      - "gpt"
+      - "llm"
+      - "powershell"
+      - "terminal"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-16"
 ---
 
 # yansigit
 
-16 pushes across 5 repositories on 8 active days in the last 90 days of public GitHub push activity.
+14 pushes across 4 repositories on 7 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/yansigit

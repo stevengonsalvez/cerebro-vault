@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [0, 34, 42, 37, 15, 5, 8, 2, 0, 0, 5, 0, 2]
+pushes_per_week: [0, 35, 47, 32, 14, 5, 8, 2, 0, 0, 5, 0, 2]
 windows:
   "7d":
     pushes: 2
@@ -77,72 +77,57 @@ reasons:
   - "activity: 33 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "tako"
-    title: "tako"
-    description: "Fast, lightweight GPU-accelerated terminal for macOS & iOS (Rust + Metal) 🐙"
-    language: "Swift"
-    topics:
-      - "gpu-acceleration"
-      - "ios"
-      - "macos"
-      - "metal"
-      - "rust"
-      - "swift"
-      - "terminal"
-      - "terminal-emulator"
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-12-01"
-  - name: "rapidfire"
-    title: "rapidfire"
-    description: "Async MPMC and MPSC channels for Rust: lock-free queue, receive batching, zero-dependency default build, built for latency-critical pipelines"
+  - name: "kyb"
+    title: "kyb"
+    description: "Persistent memory for AI agents. Search a Git-backed knowledge base, track tasks and incidents, and see who changed what. CLI, HTTP API, and MCP."
     language: "Rust"
     topics:
-      - "async"
-      - "channel"
-      - "concurrency"
-      - "lock-free"
-      - "lock-free-queue"
-      - "low-latency"
-      - "message-passing"
-      - "mpmc"
-      - "mpsc"
+      - "agent-memory"
+      - "ai-agents"
+      - "claude-code"
+      - "git-backed"
+      - "incident-management"
+      - "knowledge-base"
+      - "mcp"
+      - "mcp-server"
+      - "model-context-protocol"
+      - "persistent-memory"
       - "rust"
-      - "rust-library"
-      - "tokio"
-    stars_fact: 4
+      - "search-engine"
+    stars_fact: 59
     first_seen: null
-    last_push: "2026-11-30"
-  - name: "ringfire"
-    title: "ringfire"
-    description: "Lock-free shared-memory IPC ring buffer for Linux in Rust, with TCP and UDP multicast/unicast mirroring"
+    last_push: "2026-12-11"
+  - name: "xref"
+    title: "xref"
+    description: "Ultra Blazing Fast reverse engineering tool for ELF, Mach-O and PE binaries (x86-64, arm64, i386), .NET assemblies and Unity IL2CPP games. Cross-references, call graphs, structured pseudo-C and pseudo-C#, JSON/MCP for agents. CPU, off-CPU and allocation profiling and live process inspection on Linux x86-64; CPU profiling on Apple Silicon macOS."
     language: "Rust"
     topics:
-      - "inter-process-communication"
-      - "ipc"
+      - "ai-agents"
+      - "arm64"
+      - "binary-analysis"
+      - "binary-diffing"
+      - "control-flow-graph"
+      - "decompiler"
+      - "disassembler"
+      - "dotnet"
+      - "elf"
       - "linux"
-      - "lock-free"
-      - "low-latency"
-      - "multicast"
-      - "replication"
-      - "ring-buffer"
+      - "mach-o"
+      - "macos"
+      - "mcp"
+      - "profiling"
+      - "program-slicing"
+      - "reverse-engineering"
       - "rust"
-      - "shared-memory"
-      - "zero-copy"
+      - "static-analysis"
+      - "tracing"
+      - "x86-64"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-11-29"
-  - name: "hitmeup"
-    title: "hitmeup"
-    description: "Messenger and delivery system for agents: people and coding agents plan, build, review and land work together."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-11"
   - name: "mitts"
     title: "mitts"
-    description: "Rust-first build system with a shared, content-addressed build cache across projects and worktrees, plus explicit input tracking."
+    description: "Fast Rust build system with a shared build cache. Reuse compiled dependencies across projects on the same machine."
     language: "Rust"
     topics:
       - "action-cache"
@@ -163,37 +148,64 @@ repos:
       - "monorepo"
       - "rust"
       - "rustc"
-    stars_fact: 7
+    stars_fact: 8
     first_seen: null
-    last_push: "2026-11-30"
-  - name: "xref"
-    title: "xref"
-    description: "XRef (xref): Ultra Blazing Fast x86-64 ELF/thin Mach-O analysis, pseudo-C and JSON/MCP. Linux x86-64: CPU, off-CPU and allocation profiling. Apple Silicon macOS: CPU profiles via sample; no ARM64 code analysis."
+    last_push: "2026-12-11"
+  - name: "prod-code"
+    title: "prod-code"
+    description: "Remote code intelligence and build server for AI coding agents via MCP: semantic navigation, safe refactoring, builds and tests on remote nodes."
     language: "Rust"
     topics:
       - "ai-agents"
-      - "binary-analysis"
-      - "binary-diffing"
-      - "control-flow-graph"
-      - "decompiler"
-      - "dependency-analysis"
-      - "disassembler"
-      - "elf"
-      - "linux"
-      - "mach-o"
-      - "macos"
+      - "clangd"
+      - "claude-code"
+      - "code-intelligence"
+      - "coding-agents"
+      - "developer-tools"
+      - "go"
+      - "gopls"
+      - "language-server"
+      - "lsp"
       - "mcp"
-      - "profiling"
-      - "program-slicing"
-      - "reverse-engineering"
+      - "mcp-server"
+      - "model-context-protocol"
+      - "pyright"
+      - "refactoring"
+      - "remote-development"
       - "rust"
-      - "software-supply-chain"
-      - "static-analysis"
-      - "tracing"
-      - "x86-64"
-    stars_fact: 2
+      - "rust-analyzer"
+      - "semantic-search"
+      - "typescript"
+    stars_fact: 9
     first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-11"
+  - name: "rust-intelligence"
+    title: "rust-intelligence"
+    description: "A Rust language server at a tenth of rust-analyzer's memory: answers from what rustc already worked out, read from an on-disk index."
+    language: "Rust"
+    topics:
+      - "code-intelligence"
+      - "developer-tools"
+      - "language-server"
+      - "lsp"
+      - "rust"
+      - "rust-analyzer"
+      - "zed"
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-12-11"
+  - name: "hitmeup"
+    title: "hitmeup"
+    description: "Self-hosted chat and collaboration for coding agents. People and agents share conversations and a project board."
+    language: "TypeScript"
+    topics:
+      - "ai-agents"
+      - "coding-agents"
+      - "developer-tools"
+      - "mcp"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
 ---
 
 # alex09x

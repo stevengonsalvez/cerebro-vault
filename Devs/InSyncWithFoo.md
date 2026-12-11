@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "30e283a9b3f70e35"
 pushes_per_week: [1, 4, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,24 +77,6 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "jetbrains-ides-build-numbers"
-    title: "jetbrains-ides-build-numbers"
-    description: "JetBrains IDEs' build numbers"
-    language: "Python"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-12-04"
-  - name: "a-n-plus-b"
-    title: "a-n-plus-b"
-    description: "A toy parser for the An+B CSS microsyntax"
-    language: "Python"
-    topics:
-      - "css"
-      - "css-syntax"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-03"
   - name: "ryecharm"
     title: "ryecharm"
     description: "The all-in-one PyCharm plugin for Astral-backed Python tools"
@@ -106,9 +88,27 @@ repos:
       - "ruff"
       - "rye"
       - "uv"
-    stars_fact: 195
+    stars_fact: 196
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-07"
+  - name: "jetbrains-ides-build-numbers"
+    title: "jetbrains-ides-build-numbers"
+    description: "JetBrains IDEs' build numbers"
+    language: "Python"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "a-n-plus-b"
+    title: "a-n-plus-b"
+    description: "A toy parser for the An+B CSS microsyntax"
+    language: "Python"
+    topics:
+      - "css"
+      - "css-syntax"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-03"
   - name: "pyright-for-pycharm"
     title: "pyright-for-pycharm"
     description: "Pyright integration for PyCharm"

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [2, 15, 18, 6, 4, 9, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 17, 16, 6, 4, 9, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -86,7 +86,7 @@ repos:
       - "homebrew-tap"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-07"
   - name: "topicstreams"
     title: "topicstreams"
     description: "Real-time news aggregation system that scrapes Google Search for custom topics and streams live updates via WebSocket."
@@ -140,7 +140,7 @@ repos:
       - "vibe-coding"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-11"
   - name: "rotapool"
     title: "rotapool"
     description: "Generic async resource pool with rotation, cooldown, and retry"

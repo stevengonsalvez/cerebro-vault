@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "ffccace0ba14fd15"
 pushes_per_week: [0, 2, 1, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-07-27"
+    last_push: "2026-12-04"
   - name: "gloop-mode"
     title: "gloop-mode"
     description: "A breathing, flubbery 90s-organic mode for OpenCode."

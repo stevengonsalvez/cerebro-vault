@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "ae05babd8ff3098f"
 pushes_per_week: [0, 2, 0, 2, 13, 3, 0, 0, 0, 0, 0, 0, 0]
@@ -100,7 +100,7 @@ repos:
       - "time-machine"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-05"
   - name: "hidemyemail-oneclick"
     title: "hidemyemail-oneclick"
     description: "macOS menu bar app: create an iCloud Hide My Email address in one click, labelled with the site you're on"
@@ -116,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-08"
   - name: "chattrace"
     title: "chattrace"
     description: "ChatTrace Forensic: read-only viewer and evidence exporter for the Microsoft Teams desktop cache. Use Microsoft Purview when you can; this is for when you can't."

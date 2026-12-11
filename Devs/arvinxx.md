@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "51d6155061d60774"
-pushes_per_week: [15, 46, 103, 62, 70, 22, 12, 0, 1, 4, 7, 0, 1]
+pushes_per_week: [14, 56, 94, 65, 64, 22, 12, 0, 1, 4, 7, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 343
+    pushes: 340
     distinct_repos: 5
-    active_days: 46
+    active_days: 45
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 7.4565
-  repo_per_active_day: 0.1087
+  push_per_day: 7.5556
+  repo_per_active_day: 0.1111
   not_owned_ratio: 1.0000
   basename_concentration: 0.4000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 343
+    pushes: 340
     distinct_repos: 5
-    pushes_per_repo: 68.6000
-    active_days: 46
+    pushes_per_repo: 68.0000
+    active_days: 45
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 46 active days in 90d — pass"
+  - "activity: 45 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dumi-theme-antd-style"
@@ -141,6 +141,6 @@ repos:
 
 # arvinxx
 
-343 pushes across 5 repositories on 46 active days in the last 90 days of public GitHub push activity.
+340 pushes across 5 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/arvinxx

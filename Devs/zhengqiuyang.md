@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
 pushes_per_week: [1, 8, 0, 0, 5, 3, 0, 0, 0, 0, 1, 0, 1]
@@ -93,7 +93,7 @@ repos:
       - "static-analysis"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-06"
   - name: "pixel-idle-dungeon"
     title: "pixel-idle-dungeon"
     description: "余烬深渊 · Ember Abyss — 零构建像素风地下城挂机 RPG"

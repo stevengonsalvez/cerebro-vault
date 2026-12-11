@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "e6357f1e7e944cc8"
-pushes_per_week: [0, 4, 7, 4, 1, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 4, 9, 2, 1, 2, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,9 +82,33 @@ repos:
     description: "Pi extension: intercepts image reads for non-vision GLM models, sends to GLM-4.6v with structured prompts for categorized analysis"
     language: "TypeScript"
     topics: []
-    stars_fact: 2
+    stars_fact: 3
     first_seen: null
     last_push: "2026-02-04"
+  - name: "pi-skill-toggle"
+    title: "pi-skill-toggle"
+    description: "Enable/disable skills from loading into pi context at startup"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 25
+    first_seen: null
+    last_push: "2026-04-28"
+  - name: "pi-freehand"
+    title: "pi-freehand"
+    description: "FreeHand-style context editing and turn meter for pi"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-07"
+  - name: "chirp-stt"
+    title: "chirp-stt"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 194
+    first_seen: null
+    last_push: "2026-02-27"
   - name: "pi-extensions"
     title: "pi-extensions"
     description: "Will Hampson's Pi coding agent extensions: pstack, quiet, and personal packages"
@@ -98,14 +122,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-10-24"
-  - name: "chirp-stt"
-    title: "chirp-stt"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 195
-    first_seen: null
-    last_push: "2026-02-27"
   - name: "pi-token-burden"
     title: "pi-token-burden"
     description: null
@@ -114,25 +130,6 @@ repos:
     stars_fact: 56
     first_seen: null
     last_push: "2026-10-08"
-  - name: "skills"
-    title: "skills"
-    description: "Public agent skills authored and maintained by Will Hampson."
-    language: "Python"
-    topics:
-      - "agent-skills"
-      - "ai-agents"
-      - "property-based-testing"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-03"
-  - name: "pi-rlm"
-    title: "pi-rlm"
-    description: "RLM (Recursive Language Model) extension for pi - process large context files that exceed LLM context windows"
-    language: "Python"
-    topics: []
-    stars_fact: 21
-    first_seen: null
-    last_push: "2026-02-08"
 ---
 
 # Whamp

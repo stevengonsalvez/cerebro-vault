@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -82,6 +82,14 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "llm-from-scratch"
+    title: "llm-from-scratch"
+    description: "从 0 到 1 手搓大模型:逐行中文讲解,从字符级 bigram 一路复现 GPT-2 124M(含交互式可视化)。A from-scratch LLM course in Chinese — build a Transformer by hand, then reproduce GPT-2 124M."
+    language: "Python"
+    topics: []
+    stars_fact: 12
+    first_seen: null
+    last_push: "2026-11-19"
   - name: "awesome-proactive-agents"
     title: "awesome-proactive-agents"
     description: "When should an always-on agent intervene? A field map of proactive AI assistance: signals, decision, action, memory, evaluation & self-improvement."
@@ -92,7 +100,7 @@ repos:
       - "llm"
       - "mixed-reality"
       - "proactive-ai"
-    stars_fact: 10
+    stars_fact: 11
     first_seen: null
     last_push: "2026-10-16"
   - name: "learn-llm"
@@ -103,14 +111,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-28"
-  - name: "llm-from-scratch"
-    title: "llm-from-scratch"
-    description: "从 0 到 1 手搓大模型:逐行中文讲解,从字符级 bigram 一路复现 GPT-2 124M(含交互式可视化)。A from-scratch LLM course in Chinese — build a Transformer by hand, then reproduce GPT-2 124M."
-    language: "Python"
-    topics: []
-    stars_fact: 11
-    first_seen: null
-    last_push: "2026-11-19"
   - name: "tao-hpu.github.io"
     title: "tao-hpu.github.io"
     description: "A minimal static personal homepage."

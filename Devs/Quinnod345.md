@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [0, 12, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 10, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,6 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "oneiro-oca"
-    title: "oneiro-oca"
-    description: "Oneiro Cognitive Architecture — embodied machine cognition on consumer hardware. A cognitive fork of OpenClaw."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-06"
   - name: "ponder"
     title: "ponder"
     description: "Convergent deliberation loop for coding agents: multi-pass, coverage-gated, append-only ledger review and planning. Claude Code, Codex, OpenClaw."
@@ -102,7 +94,15 @@ repos:
       - "gemini-cli-extension"
       - "llm-agents"
       - "openclaw"
-    stars_fact: 7
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-12-11"
+  - name: "oneiro-oca"
+    title: "oneiro-oca"
+    description: "Oneiro Cognitive Architecture — embodied machine cognition on consumer hardware. A cognitive fork of OpenClaw."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 2
     first_seen: null
     last_push: "2026-11-06"
   - name: "aisso"

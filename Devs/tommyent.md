@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "e6357f1e7e944cc8"
-pushes_per_week: [1, 0, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 5
-    distinct_repos: 3
-    active_days: 5
+    pushes: 6
+    distinct_repos: 4
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
   push_per_day: 1.0000
-  repo_per_active_day: 0.6000
+  repo_per_active_day: 0.6667
   not_owned_ratio: 0.0000
-  basename_concentration: 0.3333
+  basename_concentration: 0.2500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,34 +49,71 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 5
-    distinct_repos: 3
-    pushes_per_repo: 1.6667
-    active_days: 5
+    pushes: 6
+    distinct_repos: 4
+    pushes_per_repo: 1.5000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 5 active days in 90d — pass"
+  - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "receipts"
+    title: "receipts"
+    description: "Receipts for local coding-agent activity on macOS"
+    language: "C"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
+  - name: "namebot"
+    title: "namebot"
+    description: "Movie and TV renamer for Mac"
+    language: "Swift"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "hashbrown"
+    title: "hashbrown"
+    description: "A native Markdown app for Mac. Keep your agents’ files in one workspace, see changes as they save, and edit right on the page."
+    language: "Swift"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "switchboard"
+    title: "switchboard"
+    description: "A compact Chrome extension manager with profiles, favorites, search, and pause/restore."
+    language: "JavaScript"
+    topics:
+      - "chrome-extension"
+      - "extension-manager"
+      - "javascript"
+      - "manifest-v3"
+      - "productivity"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
   - name: "pulse"
     title: "pulse"
     description: "A free macOS menu bar app: floating usage rings for Claude, Codex, Grok and Antigravity at the edge of your screen, a Codex pet you can talk to, battery alerts and breaks."
@@ -91,7 +128,7 @@ repos:
       - "usage-tracker"
     stars_fact: 5
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
   - name: "board"
     title: "board"
     description: "Board is a Mac app that plays the sound of a mechanical keyboard, or a typewriter, as you type."
@@ -100,55 +137,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-12"
-  - name: "notahotdog"
-    title: "notahotdog"
-    description: "Hides the menu bar icons you don't need to see. Click the hot dog to get them back. For macOS 27."
-    language: "Swift"
-    topics:
-      - "appkit"
-      - "bartender-alternative"
-      - "macos"
-      - "menu-bar"
-      - "menubar"
-      - "sparkle"
-      - "swift"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-01"
-  - name: "sukusho-worker"
-    title: "sukusho-worker"
-    description: "The Cloudflare Worker behind Sukusho's share pages, comments, likes, galleries and file requests"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-03"
-  - name: "eink"
-    title: "eink"
-    description: "Grayscale, low-glare e-ink look for every site in Chrome, following the Mac's light or dark appearance."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-03"
-  - name: "floating-video"
-    title: "floating-video"
-    description: "Chrome extension for Picture-in-Picture on sites without a PiP button, with Alt+P and optional automatic mode."
-    language: "JavaScript"
-    topics:
-      - "chrome-extension"
-      - "javascript"
-      - "manifest-v3"
-      - "picture-in-picture"
-      - "productivity"
-      - "video"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-02"
 ---
 
 # tommyent
 
-5 pushes across 3 repositories on 5 active days in the last 90 days of public GitHub push activity.
+6 pushes across 4 repositories on 6 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tommyent

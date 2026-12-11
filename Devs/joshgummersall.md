@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "4a45ac7a449df20e"
 pushes_per_week: [1, 1, 1, 0, 0, 0, 2, 0, 0, 1, 0, 0, 0]
@@ -102,7 +102,7 @@ repos:
       - "xteink"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-09"
   - name: "summond"
     title: "summond"
     description: "Schedule macOS background jobs without writing plists — a friendly CLI for launchd LaunchAgents and LaunchDaemons"
@@ -112,7 +112,7 @@ repos:
       - "macos"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-09"
   - name: "homebrew-summond"
     title: "homebrew-summond"
     description: "Summond Homebrew Formula"
@@ -148,7 +148,7 @@ repos:
       - "youtube"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-09"
   - name: "homebrew-ankix"
     title: "homebrew-ankix"
     description: "Homebrew tap for ankix"

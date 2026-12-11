@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "c489e6fb5febf2ab"
 pushes_per_week: [0, 0, 0, 0, 0, 19, 7, 1, 0, 1, 0, 0, 0]
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-10"
   - name: "vn-skills"
     title: "vn-skills"
     description: "Agent Skills, CLI, MCP server and TS library for Vietnam-specific logic: VietQR, 34-province addresses, tax IDs, money in words, lunar calendar, e-invoices"
@@ -98,7 +98,7 @@ repos:
       - "vietqr"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-11"
   - name: "thumbly-space-releases"
     title: "thumbly-space-releases"
     description: "Thumbly Space for Mac — downloads (release assets only; no source code)"
@@ -106,7 +106,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-11"
   - name: "canva-clone"
     title: "canva-clone"
     description: "Make a thumbnail by sketching in whiteboard and prompting using latest LLM model"

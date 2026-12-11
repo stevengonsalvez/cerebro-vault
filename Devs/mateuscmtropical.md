@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [0, 0, 0, 0, 0, 18, 4, 1, 0, 0, 2, 0, 0]
+pushes_per_week: [0, 0, 0, 0, 0, 18, 4, 1, 0, 1, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,22 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "ascendancy"
-    title: "ascendancy"
-    description: "Ascendancy: third-person fantasy action RPG in Godot 4 (stylized, CC0 art pipeline)"
-    language: "Python"
+  - name: "mapeamento-estilo-escrita-llm"
+    title: "mapeamento-estilo-escrita-llm"
+    description: "Pacote de replicação do mapeamento sistemático sobre a reprodução do estilo de escrita humano com modelos de linguagem (UTFPR, PPGCC-CM)"
+    language: "PostScript"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-09"
+  - name: "ascendancy"
+    title: "ascendancy"
+    description: "Ascendancy: third-person fantasy action RPG in Godot 4 (stylized, CC0 art pipeline)"
+    language: "GDScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-10"
   - name: "vanguarda"
     title: "vanguarda"
     description: "Team FPS against bots in C++20 + raylib: TDM, co-op operations and assault mode, procedural weapons, maps and art"
@@ -127,14 +135,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-12-01"
-  - name: "claude-voice"
-    title: "claude-voice"
-    description: "Controle por voz do Claude Code: ditado com faster-whisper na GPU e resposta falada (Fish Audio ou edge-tts), com overlay de espectro e suporte a WSL e Codex CLI"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-08-02"
 ---
 
 # mateuscmtropical

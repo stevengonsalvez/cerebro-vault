@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [0, 3, 6, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 7, 2, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,19 +77,6 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "t-sec"
-    title: "t-sec"
-    description: "Age-encrypted developer secrets CLI with a terminal UI and per-device trust"
-    language: "TypeScript"
-    topics:
-      - "age"
-      - "cli"
-      - "secrets-management"
-      - "terminal-ui"
-      - "typescript"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-04"
   - name: "Glass-Rea"
     title: "Glass-Rea"
     description: "Free, private data usage monitor and network monitor for Windows: data use per app, live traffic, connections, an app firewall, devices on your network and alerts. Also on the Microsoft Store."
@@ -108,9 +95,39 @@ repos:
       - "network-traffic"
       - "windows"
       - "winui3"
-    stars_fact: 0
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-10"
+  - name: "lime"
+    title: "lime"
+    description: "A calm one-page developer portfolio where the page moves like water: a WebGL ripple bends the text between sections. Next.js, React, TypeScript, Supabase."
+    language: "TypeScript"
+    topics:
+      - "nextjs"
+      - "playwright"
+      - "portfolio"
+      - "react"
+      - "supabase"
+      - "typescript"
+      - "water-simulation"
+      - "webgl"
+      - "webgl2"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-10"
+  - name: "t-sec"
+    title: "t-sec"
+    description: "Age-encrypted developer secrets CLI with a terminal UI and per-device trust"
+    language: "TypeScript"
+    topics:
+      - "age"
+      - "cli"
+      - "secrets-management"
+      - "terminal-ui"
+      - "typescript"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-04"
   - name: "IDM-Rea"
     title: "IDM-Rea"
     description: null
@@ -136,15 +153,7 @@ repos:
       - "github-config"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-03"
-  - name: "Whistle"
-    title: "Whistle"
-    description: "Social Media - UI, using Glassy Blurly Vision to Define it."
-    language: "CSS"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-18"
+    last_push: "2026-12-11"
 ---
 
 # TemRevil

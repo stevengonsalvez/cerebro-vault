@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "3024da90105b00f2"
 pushes_per_week: [0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -89,7 +89,7 @@ repos:
       - "effort"
       - "opus"
       - "prompt-caching"
-    stars_fact: 19
+    stars_fact: 21
     first_seen: "2026-10-05T06:00:42.527572+00:00"
     last_push: "2026-10-10"
   - name: "WXK-AI"
@@ -136,7 +136,7 @@ repos:
       - "swift"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-10-12"
+    last_push: "2026-12-09"
   - name: "langfuse-menubar"
     title: "langfuse-menubar"
     description: "Native macOS menu-bar dashboard for Langfuse cost, tokens, latency, errors, and model usage"

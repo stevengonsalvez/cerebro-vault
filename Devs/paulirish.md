@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "301f2d14985e5303"
   - "a4978faa7e166cdb"
-pushes_per_week: [1, 0, 2, 5, 7, 8, 0, 2, 0, 1, 0, 0, 0]
+pushes_per_week: [1, 1, 4, 2, 7, 8, 0, 2, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,63 +79,58 @@ reasons:
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "headless-cat-n-mouse"
-    title: "headless-cat-n-mouse"
-    description: "Is headless chrome currently detectable? Let's pit the detections and detection evasions against eachother."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 654
-    first_seen: null
-    last_push: "2021-06-05"
   - name: "chrome-capture"
     title: "chrome-capture"
     description: "60-120fps / 2160p tab video/audio capture from Chrome"
     language: "TypeScript"
     topics: []
-    stars_fact: 577
+    stars_fact: 588
     first_seen: null
     last_push: "2026-11-17"
-  - name: "jQuery-miniplugins"
-    title: "jQuery-miniplugins"
-    description: "assorted snippets and plugins"
-    language: "JavaScript"
+  - name: "git-recent"
+    title: "git-recent"
+    description: "See your latest local git branches, formatted real fancy"
+    language: "Shell"
     topics: []
-    stars_fact: 49
+    stars_fact: 1045
     first_seen: null
-    last_push: "2011-02-20"
+    last_push: "2026-06-04"
+  - name: "skills"
+    title: "skills"
+    description: "Personal agent skills and CLIs"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-04"
   - name: "lite-youtube-embed"
     title: "lite-youtube-embed"
     description: "A faster youtube embed."
     language: "HTML"
     topics: []
-    stars_fact: 6357
+    stars_fact: 6358
     first_seen: null
     last_push: "2026-11-16"
-  - name: "trace.cafe"
-    title: "trace.cafe"
-    description: "easy webperf trace sharing"
-    language: "JavaScript"
-    topics:
-      - "chrome-devtools"
-      - "profiling"
-      - "tracing"
-      - "webperf"
-    stars_fact: 144
-    first_seen: null
-    last_push: "2026-10-31"
-  - name: "git-open"
-    title: "git-open"
-    description: "Type `git open` to open the GitHub page or website for a repository in your browser."
+  - name: "dotfiles"
+    title: "dotfiles"
+    description: "paul's fish, bash, git, etc config files. good stuff."
     language: "Shell"
     topics:
-      - "bitbucket"
-      - "git"
-      - "github"
-      - "gitlab"
-      - "shell"
-    stars_fact: 3468
+      - "dotfiles"
+      - "fish"
+      - "homebrew"
+      - "yay"
+    stars_fact: 4364
     first_seen: null
-    last_push: "2026-05-25"
+    last_push: "2026-11-15"
+  - name: "headless-cat-n-mouse"
+    title: "headless-cat-n-mouse"
+    description: "Is headless chrome currently detectable? Let's pit the detections and detection evasions against eachother."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 655
+    first_seen: null
+    last_push: "2021-06-05"
 ---
 
 # paulirish

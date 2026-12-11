@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [3, 4, 7, 3, 1, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [5, 3, 6, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -91,9 +91,20 @@ repos:
       - "mcp-server"
       - "modelcontextprotocol"
       - "reverse-engineering"
-    stars_fact: 13681
+    stars_fact: 13737
     first_seen: null
     last_push: "2026-12-02"
+  - name: "logging-proxy"
+    title: "logging-proxy"
+    description: "High performance reverse proxy for logging LLM traces (OpenRouter/LiteLLM)"
+    language: "Go"
+    topics:
+      - "golang"
+      - "llm"
+      - "reverse-proxy"
+    stars_fact: 24
+    first_seen: null
+    last_push: "2026-12-07"
   - name: "TitanHide"
     title: "TitanHide"
     description: "Hiding kernel-driver for x86/x64."
@@ -104,33 +115,9 @@ repos:
       - "hacktoberfest"
       - "rootkit"
       - "windows"
-    stars_fact: 2983
+    stars_fact: 2989
     first_seen: null
-    last_push: "2026-07-18"
-  - name: "toilet-pi"
-    title: "toilet-pi"
-    description: "Control pi sessions across machines with your browser (or mobile PWA)."
-    language: "JavaScript"
-    topics:
-      - "pi"
-      - "pi-extension"
-    stars_fact: 43
-    first_seen: null
-    last_push: "2026-12-03"
-  - name: "EfiCMake"
-    title: "EfiCMake"
-    description: "CMake template for a basic EFI application/bootkit. This library is header-only, there is no EDK2 runtime!)."
-    language: "C++"
-    topics:
-      - "bootkit"
-      - "cmake"
-      - "cmkr"
-      - "efi"
-      - "efi-application"
-      - "template"
-    stars_fact: 81
-    first_seen: null
-    last_push: "2022-09-18"
+    last_push: "2026-12-09"
   - name: "dumpulator"
     title: "dumpulator"
     description: "An easy-to-use library for emulating memory dumps. Useful for malware analysis (config extraction, unpacking) and dynamic analysis in general (sandboxing)."
@@ -155,17 +142,27 @@ repos:
       - "windows"
       - "windows-internals"
       - "x64"
-    stars_fact: 897
+    stars_fact: 900
     first_seen: null
     last_push: "2024-02-02"
-  - name: "microvm"
-    title: "microvm"
-    description: "MicroVM is a self-guided path for learning how computers work by building a tiny virtual machine."
-    language: null
+  - name: "rustdesk-minimal-api"
+    title: "rustdesk-minimal-api"
+    description: "[Slop] Minimal API server for RustDesk."
+    language: "Go"
     topics: []
-    stars_fact: 27
+    stars_fact: 4
     first_seen: null
-    last_push: "2026-08-27"
+    last_push: "2026-04-19"
+  - name: "toilet-pi"
+    title: "toilet-pi"
+    description: "Control pi sessions across machines with your browser (or mobile PWA)."
+    language: "JavaScript"
+    topics:
+      - "pi"
+      - "pi-extension"
+    stars_fact: 44
+    first_seen: null
+    last_push: "2026-12-06"
 ---
 
 # mrexodia

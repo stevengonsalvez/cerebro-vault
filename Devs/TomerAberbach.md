@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [1, 6, 14, 1, 5, 0, 3, 0, 0, 2, 4, 0, 0]
+pushes_per_week: [2, 5, 14, 1, 5, 0, 3, 0, 0, 2, 4, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,20 @@ reasons:
   - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "profiler-md"
+    title: "profiler-md"
+    description: "🔥 Converts performance profiles to human and LLM friendly Markdown."
+    language: "TypeScript"
+    topics:
+      - "cli"
+      - "markdown"
+      - "performance"
+      - "performance-analysis"
+      - "performance-optimization"
+      - "profiler-data"
+    stars_fact: 26
+    first_seen: null
+    last_push: "2026-12-10"
   - name: "mano-simulator"
     title: "mano-simulator"
     description: "🖥️ An assembler and hardware simulator for the Mano Basic Computer, a 16 bit computer."
@@ -187,20 +201,6 @@ repos:
     stars_fact: 109
     first_seen: null
     last_push: "2026-11-03"
-  - name: "profiler-md"
-    title: "profiler-md"
-    description: "🔥 Converts performance profiles to human and LLM friendly Markdown."
-    language: "TypeScript"
-    topics:
-      - "cli"
-      - "markdown"
-      - "performance"
-      - "performance-analysis"
-      - "performance-optimization"
-      - "profiler-data"
-    stars_fact: 25
-    first_seen: null
-    last_push: "2026-12-02"
 ---
 
 # TomerAberbach

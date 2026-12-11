@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-06T07:03:48.192748+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "4733c40b13667822"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
@@ -100,9 +100,24 @@ repos:
       - "prompt-engineering"
       - "tree-of-thought"
       - "typescript"
-    stars_fact: 4624
+    stars_fact: 4686
     first_seen: "2026-07-29T08:03:14.562931+00:00"
-    last_push: "2026-11-29"
+    last_push: "2026-12-05"
+  - name: "StrokeSim"
+    title: "StrokeSim"
+    description: "StrokeSim: a single neuron links stroke to serotonin loss in a whole-brain fruit fly model (FlyWire connectome, LIF)"
+    language: "Python"
+    topics:
+      - "brian2"
+      - "computational-neuroscience"
+      - "connectome"
+      - "drosophila"
+      - "flywire"
+      - "serotonin"
+      - "stroke"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-10-27"
   - name: "neuroarxiv"
     title: "neuroarxiv"
     description: "A skill to kill from-scratch coding — Claude checks real arXiv prior art before it designs a new architecture."
@@ -116,9 +131,26 @@ repos:
       - "reasoning-language-models"
       - "reasoning-models"
       - "workflow"
-    stars_fact: 439
+    stars_fact: 441
     first_seen: null
     last_push: "2026-09-17"
+  - name: "quicksilver"
+    title: "quicksilver"
+    description: "Claude Code skill: hand bulk judgment calls to Jev. 86% fewer Claude tokens on a 12-task benchmark, up to 20x faster. One-line npx install."
+    language: "JavaScript"
+    topics:
+      - "ai-agents"
+      - "claude"
+      - "claude-code"
+      - "developer-tools"
+      - "jev"
+      - "llm"
+      - "skill"
+      - "tokens"
+      - "typesafe"
+    stars_fact: 144
+    first_seen: null
+    last_push: "2026-09-25"
   - name: "cdaf"
     title: "cdaf"
     description: "CDAF (Cached Descriptive Asset Files) - open sidecar format for video so AI agents stop re-analyzing the same footage. Spec, CLI, agent skill, reproducible benchmark."
@@ -137,38 +169,6 @@ repos:
     stars_fact: 224
     first_seen: null
     last_push: "2026-08-28"
-  - name: "quicksilver"
-    title: "quicksilver"
-    description: "Claude Code skill: hand bulk judgment calls to Jev. 86% fewer Claude tokens on a 12-task benchmark, up to 20x faster. One-line npx install."
-    language: "JavaScript"
-    topics:
-      - "ai-agents"
-      - "claude"
-      - "claude-code"
-      - "developer-tools"
-      - "jev"
-      - "llm"
-      - "skill"
-      - "tokens"
-      - "typesafe"
-    stars_fact: 143
-    first_seen: null
-    last_push: "2026-09-25"
-  - name: "StrokeSim"
-    title: "StrokeSim"
-    description: "StrokeSim: a single neuron links stroke to serotonin loss in a whole-brain fruit fly model (FlyWire connectome, LIF)"
-    language: "Python"
-    topics:
-      - "brian2"
-      - "computational-neuroscience"
-      - "connectome"
-      - "drosophila"
-      - "flywire"
-      - "serotonin"
-      - "stroke"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-10-27"
   - name: "brane-code"
     title: "brane-code"
     description: "Claude Code but Better"

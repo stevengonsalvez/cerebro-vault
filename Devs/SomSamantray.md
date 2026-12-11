@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [4, 4, 1, 2, 9, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 3, 1, 2, 9, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 21
+    pushes: 20
     distinct_repos: 12
-    active_days: 14
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.5000
-  repo_per_active_day: 0.8571
+  push_per_day: 1.5385
+  repo_per_active_day: 0.9231
   not_owned_ratio: 0.0000
   basename_concentration: 0.0833
   shapes: []
@@ -65,18 +65,57 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 21
+    pushes: 20
     distinct_repos: 12
-    pushes_per_repo: 1.7500
-    active_days: 14
+    pushes_per_repo: 1.6667
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 14 active days in 90d — pass"
+  - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "platos-key-130m"
+    title: "platos-key-130m"
+    description: "Zero-backprop <=130M LLM built with Plato's Key Orthogonal Procrustes alignment, pre-indexed 256D donor key-bank, live ON/OFF toggle demo, and reproducible ablations"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
+  - name: "kokoro-webgpu-tts"
+    title: "kokoro-webgpu-tts"
+    description: "100% on-device Kokoro-82M neural TTS running in the browser on WebGPU (with WASM SIMD fallback) for English, Hindi, and Mandarin"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "nnue-chess-engine"
+    title: "nnue-chess-engine"
+    description: "From-scratch C++20 NNUE + Alpha-Beta UCI chess engine, 8-9h Colab T4/L4 PyTorch trainer, 2600+ CCRL gauntlet, and hardened Lichess bot"
+    language: "C++"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-10"
+  - name: "webgpu-cinema"
+    title: "webgpu-cinema"
+    description: "AI Agent Skill & reusable Three.js WebGPU/TSL engine toolkit for first-shot photorealistic single-file 3D worlds and deterministic 4K/8K 60 FPS videos purely from code"
+    language: "JavaScript"
+    topics:
+      - "agent-skills"
+      - "photorealism"
+      - "procedural-generation"
+      - "threejs"
+      - "tsl"
+      - "webgpu"
+      - "wgsl"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
   - name: "dwnld-any"
     title: "dwnld-any"
     description: null
@@ -93,36 +132,10 @@ repos:
     stars_fact: 5
     first_seen: null
     last_push: "2026-02-25"
-  - name: "mac-storage-doctor"
-    title: "mac-storage-doctor"
-    description: "Claude Code skill: deep macOS disk-space analysis with safe, confirm-before-delete cleanup recommendations"
-    language: null
-    topics: []
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-08-22"
-  - name: "SomSamantray"
-    title: "SomSamantray"
-    description: "Config files for my GitHub profile."
-    language: null
-    topics:
-      - "config"
-      - "github-config"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-03"
-  - name: "ai-canvas-branching"
-    title: "ai-canvas-branching"
-    description: "Infinite canvas for branching AI conversations with dynamic node positioning and multi-canvas support"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2025-10-26"
 ---
 
 # SomSamantray
 
-21 pushes across 12 repositories on 14 active days in the last 90 days of public GitHub push activity.
+20 pushes across 12 repositories on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/SomSamantray

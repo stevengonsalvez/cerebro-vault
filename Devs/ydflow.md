@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [0, 13, 7, 3, 5, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 13, 7, 4, 4, 2, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -93,17 +93,31 @@ repos:
       - "react"
       - "stock-market"
       - "typescript"
-    stars_fact: 163
+    stars_fact: 183
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-10"
   - name: "ydflow"
     title: "ydflow"
     description: "AI Agent & 智能工作流 · Building observable, trustworthy AI agents"
     language: "JavaScript"
     topics: []
-    stars_fact: 5
+    stars_fact: 6
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-10"
+  - name: "cyber-girlfriend-16gb"
+    title: "cyber-girlfriend-16gb"
+    description: "面向 16GB 显存设备的 AI 陪伴项目：自定义角色、语音聊天、情绪表情与口型视频。React + Node.js + Python，结合 DeepSeek、火山引擎、LivePortrait 与 MuseTalk，探索从一句话到数字人回应的完整流程。"
+    language: "TypeScript"
+    topics:
+      - "agent"
+      - "ai-companion"
+      - "deepseek"
+      - "digital-human"
+      - "liveportrait"
+      - "musetalk"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-22"
   - name: "research-trail"
     title: "research-trail"
     description: "研迹 ResearchTrail｜本地 AI Native投资研究工作台。串联证券、组合、证据报告、论点复审与 Today 简报，让研究有据、判断留痕。Python 业务内核 · Electron 桌面 · 可复现 Agent 评测。"
@@ -135,7 +149,7 @@ repos:
       - "nextjs"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-11"
   - name: "jianying-editor-skill-reliable"
     title: "jianying-editor-skill-reliable"
     description: "剪映自动化 Agent Skill 可靠增强版：安全草稿备份、只读诊断、版本预检、媒体保真与真实 MP4 转码。"
@@ -149,20 +163,6 @@ repos:
     stars_fact: 6
     first_seen: null
     last_push: "2026-09-19"
-  - name: "cyber-girlfriend-16gb"
-    title: "cyber-girlfriend-16gb"
-    description: "面向 16GB 显存设备的 AI 陪伴项目：自定义角色、语音聊天、情绪表情与口型视频。React + Node.js + Python，结合 DeepSeek、火山引擎、LivePortrait 与 MuseTalk，探索从一句话到数字人回应的完整流程。"
-    language: "TypeScript"
-    topics:
-      - "agent"
-      - "ai-companion"
-      - "deepseek"
-      - "digital-human"
-      - "liveportrait"
-      - "musetalk"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-22"
 ---
 
 # ydflow

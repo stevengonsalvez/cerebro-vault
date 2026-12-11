@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [3, 17, 15, 6, 6, 2, 3, 0, 0, 1, 1, 0, 0]
+pushes_per_week: [6, 15, 17, 5, 4, 2, 3, 0, 0, 1, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-10"
   - name: "popot-agents"
     title: "popot-agents"
     description: "Docker-based multi-agent orchestration demo"
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-09"
   - name: "YauheniPo"
     title: "YauheniPo"
     description: null

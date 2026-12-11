@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [2, 2, 4, 1, 8, 0, 2, 1, 0, 0, 4, 0, 0]
+pushes_per_week: [2, 5, 1, 1, 8, 0, 2, 1, 0, 0, 4, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -92,7 +92,7 @@ repos:
       - "vue"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-06"
   - name: "AstrBot-Go"
     title: "AstrBot-Go"
     description: "Desktop launcher for AstrBot built with Tauri and Vuetify."
@@ -104,7 +104,7 @@ repos:
       - "vueitfy"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-10"
   - name: "AstrBot-Go-Android"
     title: "AstrBot-Go-Android"
     description: "Unofficial third-party Android launcher for AstrBot (PRoot local runtime, Flutter UI)"
@@ -130,7 +130,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-28"
+    last_push: "2026-12-05"
   - name: "mantoujun12"
     title: "mantoujun12"
     description: "Helloヾ(•ω•`)o"

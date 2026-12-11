@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "a48647989fcde575"
-pushes_per_week: [3, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [4, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -100,9 +100,9 @@ repos:
       - "swift"
       - "tool"
       - "visionos"
-    stars_fact: 12577
+    stars_fact: 12677
     first_seen: "2026-08-31T06:00:05.900163+00:00"
-    last_push: "2026-11-17"
+    last_push: "2026-12-10"
   - name: "libTransLock"
     title: "libTransLock"
     description: "Bruteforce the 4-digit passcode on iOS 8"

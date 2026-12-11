@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [3, 5, 15, 21, 10, 6, 10, 0, 0, 0, 1, 1, 0]
+pushes_per_week: [3, 6, 22, 13, 10, 6, 10, 0, 0, 0, 1, 1, 2]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
     pushes: 2
     distinct_repos: 1
     active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
+  "30d":
+    pushes: 4
+    distinct_repos: 1
+    active_days: 4
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 72
+    pushes: 74
     distinct_repos: 15
-    active_days: 30
+    active_days: 32
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.4000
-  repo_per_active_day: 0.5000
+  push_per_day: 2.3125
+  repo_per_active_day: 0.4688
   not_owned_ratio: 0.1333
   basename_concentration: 0.2000
   shapes: []
@@ -49,14 +49,6 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
     pushes: 2
     distinct_repos: 1
     pushes_per_repo: 2.0000
@@ -64,17 +56,25 @@ facets:
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
+  "30d":
+    pushes: 4
+    distinct_repos: 1
+    pushes_per_repo: 4.0000
+    active_days: 4
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 72
+    pushes: 74
     distinct_repos: 15
-    pushes_per_repo: 4.8000
-    active_days: 30
+    pushes_per_repo: 4.9333
+    active_days: 32
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 30 active days in 90d — pass"
+  - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Codync"
@@ -102,9 +102,9 @@ repos:
       - "open-source"
       - "rust"
       - "self-hosted"
-    stars_fact: 2596
+    stars_fact: 2678
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-11"
   - name: "jev-guard"
     title: "jev-guard"
     description: "Auto mode for every coding agent, built on Jev: risk-scores every tool call with session context (deny / ask / allow), flags prompt injection in results, checks skills and plugins. Claude Code, Codex, Copilot, Gemini, Cursor, pi, OpenCode, ACP."
@@ -120,7 +120,7 @@ repos:
       - "opencode"
       - "prompt-injection"
       - "security"
-    stars_fact: 156
+    stars_fact: 159
     first_seen: null
     last_push: "2026-10-02"
   - name: "claude-startup-email"
@@ -138,7 +138,7 @@ repos:
     topics: []
     stars_fact: 36
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-06"
   - name: "codync-mem"
     title: "codync-mem"
     description: "Memory for coding-agent bots: one store, the rules for who may write it, and what each session sees. Read-only mirror of Codync's host/crates/memory."
@@ -146,7 +146,7 @@ repos:
     topics: []
     stars_fact: 13
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-07"
   - name: "conjecture-hunt"
     title: "conjecture-hunt"
     description: "Computer search for counterexamples to open graph conjectures + kernel-checked Lean 4 proofs"
@@ -159,6 +159,6 @@ repos:
 
 # leepokai
 
-72 pushes across 15 repositories on 30 active days in the last 90 days of public GitHub push activity.
+74 pushes across 15 repositories on 32 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/leepokai

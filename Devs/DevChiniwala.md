@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [2, 1, 3, 1, 2, 0, 2, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [2, 1, 3, 2, 1, 0, 2, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "atlas"
+    title: "atlas"
+    description: "Parallel agents. One verified result. Evidence-driven AI integration infrastructure."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "elip-intelligence-lab"
     title: "elip-intelligence-lab"
     description: "Independent career intelligence lab: temporal memory, real match impact previews, application events and consent-based feedback."
@@ -105,7 +113,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-11"
   - name: "ControlSurface"
     title: "ControlSurface"
     description: "Production engineering for AI agents — observability, reliability, incident intelligence, regression testing, and release gates."
@@ -125,7 +133,7 @@ repos:
       - "sre"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-11"
   - name: "CortexOS"
     title: "CortexOS"
     description: "CortexOS is an AI-native intelligence operating system that uses autonomous agents to research companies, analyze market signals, verify insights, and generate actionable business intelligence in real time through scalable multi-agent workflows and verification-first pipelines."
@@ -134,26 +142,6 @@ repos:
     stars_fact: 3
     first_seen: null
     last_push: "2026-07-02"
-  - name: "MNEMOS"
-    title: "MNEMOS"
-    description: "Self-editing, bi-temporal memory runtime for AI agents — 6-signal hybrid retrieval, Neo4j knowledge graph, FSRS cognitive decay, sleep consolidation. Not another vector DB wrapper."
-    language: "Python"
-    topics:
-      - "ai-agents"
-      - "knowledge-graph"
-      - "langgraph"
-      - "llm"
-      - "mcp"
-      - "memory"
-      - "neo4j"
-      - "open-source"
-      - "python"
-      - "rag"
-      - "spaced-repetition"
-      - "vector-database"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-09-12"
 ---
 
 # DevChiniwala

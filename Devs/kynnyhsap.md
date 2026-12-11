@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [1, 0, 10, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 1, 10, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-10-12"
+    last_push: "2026-12-06"
   - name: "askvid"
     title: "askvid"
     description: null

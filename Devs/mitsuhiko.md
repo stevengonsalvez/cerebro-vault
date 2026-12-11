@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [0, 5, 39, 19, 5, 5, 4, 0, 0, 0, 2, 0, 0]
+pushes_per_week: [0, 5, 41, 18, 4, 5, 4, 0, 0, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,38 @@ reasons:
   - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "agent-stuff"
+    title: "agent-stuff"
+    description: "These are commands I use with agents, mostly Claude"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 3243
+    first_seen: null
+    last_push: "2026-09-27"
+  - name: "tvpipe"
+    title: "tvpipe"
+    description: "Airplay/Chrome Cast anything"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 253
+    first_seen: null
+    last_push: "2026-11-26"
+  - name: "ronacher.eu"
+    title: "ronacher.eu"
+    description: "Just a website"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-11-20"
+  - name: "gh-issue-sync"
+    title: "gh-issue-sync"
+    description: "A github issue sync tool for working with issues locally"
+    language: "Go"
+    topics: []
+    stars_fact: 172
+    first_seen: null
+    last_push: "2026-03-31"
   - name: "minijinja"
     title: "minijinja"
     description: "MiniJinja is a powerful but minimal dependency template engine for Rust compatible with Jinja/Jinja2"
@@ -86,19 +118,9 @@ repos:
       - "jinja2"
       - "rust"
       - "templates"
-    stars_fact: 2848
+    stars_fact: 2852
     first_seen: null
     last_push: "2026-12-02"
-  - name: "deser"
-    title: "deser"
-    description: "Experimental rust serialization library"
-    language: "Rust"
-    topics:
-      - "rust"
-      - "serialization"
-    stars_fact: 477
-    first_seen: null
-    last_push: "2026-11-28"
   - name: "insta"
     title: "insta"
     description: "A snapshot testing library for rust"
@@ -107,33 +129,9 @@ repos:
       - "rust"
       - "snapshot-tests"
       - "vscode-extension"
-    stars_fact: 2997
+    stars_fact: 3000
     first_seen: null
-    last_push: "2026-11-28"
-  - name: "vite-console-forward-plugin"
-    title: "vite-console-forward-plugin"
-    description: "Forwards console logs to the vite log"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 161
-    first_seen: null
-    last_push: "2025-07-12"
-  - name: "gh-issue-sync"
-    title: "gh-issue-sync"
-    description: "A github issue sync tool for working with issues locally"
-    language: "Go"
-    topics: []
-    stars_fact: 170
-    first_seen: null
-    last_push: "2026-03-31"
-  - name: "agent-stuff"
-    title: "agent-stuff"
-    description: "These are commands I use with agents, mostly Claude"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 3237
-    first_seen: null
-    last_push: "2026-09-27"
+    last_push: "2026-12-07"
 ---
 
 # mitsuhiko

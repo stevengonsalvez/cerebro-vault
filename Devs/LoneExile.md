@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "e6357f1e7e944cc8"
-pushes_per_week: [1, 1, 3, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 1, 4, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,18 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "tern-remote-open"
+    title: "tern-remote-open"
+    description: "Tern plugin: open remote files, localhost links and OAuth loopback sign-ins from remote panes over ssh"
+    language: "Luau"
+    topics:
+      - "luau"
+      - "ssh"
+      - "tern"
+      - "tern-plugin"
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-11-09"
   - name: "skills"
     title: "skills"
     description: "Sets of Agent skills"
@@ -108,7 +120,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-04"
   - name: "LoneExile"
     title: "LoneExile"
     description: null
@@ -116,15 +128,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "zmk_config"
-    title: "zmk_config"
-    description: "Personal ZMK configuration"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-13"
+    last_push: "2026-12-10"
 ---
 
 # LoneExile

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [4, 4, 6, 6, 2, 1, 2, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 5, 5, 6, 2, 1, 2, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,49 +82,49 @@ repos:
     description: "A Swiss International Style design system skill for AI agents"
     language: "TypeScript"
     topics: []
-    stars_fact: 166
+    stars_fact: 169
     first_seen: null
     last_push: "2026-09-24"
-  - name: "bake-a-cake"
-    title: "bake-a-cake"
-    description: "An example agent-guided course for experimenting with learning interactions"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-30"
   - name: "semantic-deployment-in-2027"
     title: "semantic-deployment-in-2027"
     description: "An opinionated workflow for automating releases with Conventional Commits, release-please, and npm trusted publishing. 2027 edition."
     language: "JavaScript"
     topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-02"
-  - name: "codex-computer-use-skill"
-    title: "codex-computer-use-skill"
-    description: "Practical Codex Computer Use guidance for macOS and iPhone Mirroring"
-    language: null
-    topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-30"
-  - name: "package-json-to-readme"
-    title: "package-json-to-readme"
-    description: "Generate README.md from package.json contents"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 403
-    first_seen: null
-    last_push: "2022-05-25"
+    last_push: "2026-12-02"
   - name: "faster-chrome-devtools-skill"
     title: "faster-chrome-devtools-skill"
     description: "Agent skill that makes Chrome DevTools faster"
     language: "JavaScript"
     topics: []
-    stars_fact: 178
+    stars_fact: 179
     first_seen: null
     last_push: "2026-11-03"
+  - name: "claude-consitution"
+    title: "claude-consitution"
+    description: "Claude's constitution from anthropic.com/constitution"
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-06-30"
+  - name: "package-json-to-readme"
+    title: "package-json-to-readme"
+    description: "Generate README.md from package.json contents"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 404
+    first_seen: null
+    last_push: "2022-05-25"
+  - name: "semantic-pull-requests"
+    title: "semantic-pull-requests"
+    description: ":robot: Let the robots take care of the semantic versioning"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1232
+    first_seen: null
+    last_push: "2022-05-30"
 ---
 
 # zeke

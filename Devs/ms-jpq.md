@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [2, 2, 8, 16, 8, 7, 2, 0, 2, 0, 2, 0, 0]
+pushes_per_week: [2, 2, 14, 10, 8, 7, 2, 0, 2, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,52 @@ reasons:
   - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "sad"
+    title: "sad"
+    description: "CLI search and replace | Space Age seD"
+    language: "Rust"
+    topics:
+      - "cli"
+      - "command-line"
+      - "diff"
+      - "editing"
+      - "fzf"
+      - "rust"
+      - "sed"
+      - "terminal"
+      - "tui"
+    stars_fact: 2062
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "lua-async-await"
+    title: "lua-async-await"
+    description: "Async Await in 90 lines of code."
+    language: "Lua"
+    topics:
+      - "lua"
+      - "neovim"
+    stars_fact: 378
+    first_seen: null
+    last_push: "2024-11-19"
+  - name: "coq.thirdparty"
+    title: "coq.thirdparty"
+    description: "Module lua sources for `coq.nvim`, first & third party"
+    language: "Lua"
+    topics: []
+    stars_fact: 64
+    first_seen: null
+    last_push: "2026-10-19"
+  - name: "coq_nvim"
+    title: "coq_nvim"
+    description: "Fast as FUCK nvim completion. SQLite, concurrent scheduler, hundreds of hours of optimization."
+    language: "Lua"
+    topics:
+      - "completion"
+      - "neovim"
+      - "neovim-plugin"
+    stars_fact: 3813
+    first_seen: null
+    last_push: "2026-12-09"
   - name: "chadtree"
     title: "chadtree"
     description: "File manager for Neovim. Better than NERDTree."
@@ -96,35 +142,7 @@ repos:
       - "tree"
     stars_fact: 1688
     first_seen: null
-    last_push: "2026-12-03"
-  - name: "sad"
-    title: "sad"
-    description: "CLI search and replace | Space Age seD"
-    language: "Rust"
-    topics:
-      - "cli"
-      - "command-line"
-      - "diff"
-      - "editing"
-      - "fzf"
-      - "rust"
-      - "sed"
-      - "terminal"
-      - "tui"
-    stars_fact: 2060
-    first_seen: null
-    last_push: "2026-11-15"
-  - name: "coq_nvim"
-    title: "coq_nvim"
-    description: "Fast as FUCK nvim completion. SQLite, concurrent scheduler, hundreds of hours of optimization."
-    language: "Lua"
-    topics:
-      - "completion"
-      - "neovim"
-      - "neovim-plugin"
-    stars_fact: 3814
-    first_seen: null
-    last_push: "2026-11-19"
+    last_push: "2026-12-10"
   - name: "deepslop"
     title: "deepslop"
     description: null
@@ -132,38 +150,7 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-11-30"
-  - name: "gay"
-    title: "gay"
-    description: "Colour your text / terminal to be more gay. 🏳️‍🌈"
-    language: "Python"
-    topics:
-      - "asexual"
-      - "bisexual"
-      - "cli"
-      - "gay"
-      - "gay-pride"
-      - "lgbt"
-      - "lgbtq"
-      - "non-binary"
-      - "python"
-      - "queer"
-      - "terminal"
-      - "trans"
-      - "transgender"
-    stars_fact: 352
-    first_seen: null
-    last_push: "2026-11-22"
-  - name: "lua-async-await"
-    title: "lua-async-await"
-    description: "Async Await in 90 lines of code."
-    language: "Lua"
-    topics:
-      - "lua"
-      - "neovim"
-    stars_fact: 379
-    first_seen: null
-    last_push: "2024-11-19"
+    last_push: "2026-12-06"
 ---
 
 # ms-jpq

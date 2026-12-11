@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "4d1450729e6ff44d"
 pushes_per_week: [2, 2, 2, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,26 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ownbook"
+    title: "ownbook"
+    description: "Self-hosted ebook reader (PDF/EPUB/MOBI) with Ask Grok companion and stateless Streamable HTTP MCP server for xAI Grok Remote MCP. Live demo: https://ownbook.app"
+    language: "Go"
+    topics:
+      - "ai-assistant"
+      - "ebook-reader"
+      - "epub"
+      - "grok"
+      - "llm"
+      - "mcp"
+      - "model-context-protocol"
+      - "pdf"
+      - "pocketbase"
+      - "selfhosted"
+      - "vue"
+      - "xai"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-05"
   - name: "pi-vikunja"
     title: "pi-vikunja"
     description: null
@@ -85,23 +105,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-12"
-  - name: "ownbook"
-    title: "ownbook"
-    description: "A self-hosted ebook reader your LLM can read — EPUB/PDF/MOBI, multi-device sync, embedded MCP server."
-    language: "Go"
-    topics:
-      - "ebook-reader"
-      - "epub"
-      - "llm"
-      - "mcp"
-      - "model-context-protocol"
-      - "pdf"
-      - "pocketbase"
-      - "selfhosted"
-      - "vue"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-04"
   - name: "pi-usage-web"
     title: "pi-usage-web"
     description: null

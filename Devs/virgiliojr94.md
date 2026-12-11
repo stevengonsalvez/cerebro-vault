@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "16a73b8e53c5832a"
 pushes_per_week: [2, 0, 0, 1, 5, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -79,7 +79,7 @@ reasons:
 repos:
   - name: "book-to-skill"
     title: "book-to-skill"
-    description: "Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work."
+    description: "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents."
     language: "Python"
     topics:
       - "agent-skills"
@@ -95,25 +95,25 @@ repos:
       - "rag"
       - "self-study"
       - "study-tools"
-    stars_fact: 39622
+    stars_fact: 40175
     first_seen: "2026-08-15T06:00:05.480011+00:00"
-    last_push: "2026-12-03"
+    last_push: "2026-12-09"
   - name: "x-to-skill"
     title: "x-to-skill"
     description: null
     language: "Python"
     topics: []
-    stars_fact: 24
+    stars_fact: 27
     first_seen: null
     last_push: "2026-08-27"
-  - name: "jarvis-aiops"
-    title: "jarvis-aiops"
+  - name: "modulo-devops-11"
+    title: "modulo-devops-11"
     description: null
     language: "Python"
     topics: []
-    stars_fact: 3
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-11"
   - name: "book-to-skill-use-cases"
     title: "book-to-skill-use-cases"
     description: "Community use cases for book-to-skill — one line here, the full account in the author's own Gist. No generated skills, no book content."
@@ -123,25 +123,25 @@ repos:
       - "book-to-skill"
       - "showcase"
       - "use-cases"
-    stars_fact: 25
+    stars_fact: 26
     first_seen: null
     last_push: "2026-09-15"
-  - name: "localpdf.io"
-    title: "localpdf.io"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 279
-    first_seen: null
-    last_push: "2026-05-11"
   - name: "duolingo-ux-reference"
     title: "duolingo-ux-reference"
     description: "Unofficial UI/UX reference distilled from Duolingo's public design guidelines — an agent skill for frontend devs. Not affiliated with Duolingo."
     language: null
     topics: []
-    stars_fact: 9
+    stars_fact: 10
     first_seen: null
     last_push: "2026-07-17"
+  - name: "localpdf.io"
+    title: "localpdf.io"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 280
+    first_seen: null
+    last_push: "2026-05-11"
 ---
 
 # virgiliojr94

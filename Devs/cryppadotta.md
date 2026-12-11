@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "a5e43b1572bfaf36"
-pushes_per_week: [30, 37, 74, 77, 129, 60, 16, 9, 3, 6, 1, 0, 0]
+pushes_per_week: [28, 34, 92, 68, 118, 60, 16, 10, 2, 6, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 442
+    pushes: 435
     distinct_repos: 4
-    active_days: 48
+    active_days: 47
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 9.2083
-  repo_per_active_day: 0.0833
+  push_per_day: 9.2553
+  repo_per_active_day: 0.0851
   not_owned_ratio: 0.7500
   basename_concentration: 0.2500
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 442
+    pushes: 435
     distinct_repos: 4
-    pushes_per_repo: 110.5000
-    active_days: 48
+    pushes_per_repo: 108.7500
+    active_days: 47
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 48 active days in 90d — pass"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dotta-license"
@@ -129,6 +129,6 @@ repos:
 
 # cryppadotta
 
-442 pushes across 4 repositories on 48 active days in the last 90 days of public GitHub push activity.
+435 pushes across 4 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cryppadotta

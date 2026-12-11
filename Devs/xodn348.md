@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "1be978947e68d1f2"
 pushes_per_week: [1, 2, 1, 2, 0, 1, 0, 0, 1, 0, 0, 0, 0]
@@ -77,6 +77,20 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "han"
+    title: "han"
+    description: "A compiled programming language with Korean keywords, written in Rust"
+    language: "Rust"
+    topics:
+      - "compiler"
+      - "hangul"
+      - "korean"
+      - "llvm"
+      - "programming-language"
+      - "rust"
+    stars_fact: 184
+    first_seen: null
+    last_push: "2026-07-31"
   - name: "destiny"
     title: "destiny"
     description: "Daily fortune-telling plugin for Claude Code."
@@ -94,7 +108,7 @@ repos:
       - "website"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-11"
   - name: "xodn348"
     title: "xodn348"
     description: "readme"
@@ -102,21 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "han"
-    title: "han"
-    description: "A compiled programming language with Korean keywords, written in Rust"
-    language: "Rust"
-    topics:
-      - "compiler"
-      - "hangul"
-      - "korean"
-      - "llvm"
-      - "programming-language"
-      - "rust"
-    stars_fact: 183
-    first_seen: null
-    last_push: "2026-07-31"
+    last_push: "2026-12-11"
   - name: "computermoney"
     title: "computermoney"
     description: "Autonomous payments between AI agents"

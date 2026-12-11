@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "5b508e513b9bcb98"
-pushes_per_week: [2, 4, 6, 2, 1, 1, 2, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 5, 6, 1, 1, 1, 2, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,16 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "UOTerm"
+    title: "UOTerm"
+    description: "UOTerm is a headless Ultima Online client."
+    language: "Rust"
+    topics:
+      - "ultima"
+      - "ultima-online"
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-10-22"
   - name: "opentartarus"
     title: "opentartarus"
     description: "Linux GUI for the Razer Tartarus V2 and Tartarus Pro. Key remapping, per-game profiles, macros, and OpenRazer RGB lighting. A Razer Synapse replacement for the keypad, written in Rust."
@@ -104,23 +114,13 @@ repos:
       - "uinput"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-04"
   - name: "unraid-docker-templates"
     title: "unraid-docker-templates"
     description: "A collection of Docker Templates designed for Unraid"
     language: null
     topics: []
     stars_fact: 3
-    first_seen: null
-    last_push: "2026-10-22"
-  - name: "UOTerm"
-    title: "UOTerm"
-    description: "UOTerm is a headless Ultima Online client."
-    language: "Rust"
-    topics:
-      - "ultima"
-      - "ultima-online"
-    stars_fact: 5
     first_seen: null
     last_push: "2026-10-22"
   - name: "OfflineDAoC"
@@ -138,7 +138,7 @@ repos:
     topics: []
     stars_fact: 4
     first_seen: null
-    last_push: "2026-11-15"
+    last_push: "2026-12-07"
   - name: "von-docker"
     title: "von-docker"
     description: null

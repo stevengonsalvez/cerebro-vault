@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [3, 6, 6, 2, 6, 0, 2, 1, 1, 2, 3, 0, 0]
+pushes_per_week: [3, 6, 7, 2, 5, 0, 2, 1, 1, 2, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-12-08"
   - name: "nix-config"
     title: "nix-config"
     description: "Personal Nix repo. Claude was introduced May 2026."
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-11"
   - name: "telometto"
     title: "telometto"
     description: null

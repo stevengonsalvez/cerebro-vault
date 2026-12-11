@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [2, 2, 1, 1, 0, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 2, 2, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "opencode-dynamic-workflows"
+    title: "opencode-dynamic-workflows"
+    description: "Deterministic multi-agent Workflows for OpenCode: TypeScript scripts that fan work out to subagents and combine their typed results."
+    language: "TypeScript"
+    topics:
+      - "ai-agents"
+      - "multi-agent"
+      - "opencode"
+      - "opencode-plugin"
+      - "orchestration"
+      - "subagents"
+      - "typescript"
+      - "workflows"
+    stars_fact: 11
+    first_seen: null
+    last_push: "2026-10-29"
   - name: "opencode-sessions"
     title: "opencode-sessions"
     description: "Session management plugin for OpenCode with multi-agent collaboration support"
@@ -152,22 +168,6 @@ repos:
     stars_fact: 10
     first_seen: null
     last_push: "2026-11-27"
-  - name: "opencode-dynamic-workflows"
-    title: "opencode-dynamic-workflows"
-    description: "Deterministic multi-agent Workflows for OpenCode: TypeScript scripts that fan work out to subagents and combine their typed results."
-    language: "TypeScript"
-    topics:
-      - "ai-agents"
-      - "multi-agent"
-      - "opencode"
-      - "opencode-plugin"
-      - "orchestration"
-      - "subagents"
-      - "typescript"
-      - "workflows"
-    stars_fact: 10
-    first_seen: null
-    last_push: "2026-10-29"
 ---
 
 # malhashemi

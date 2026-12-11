@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [1, 4, 3, 15, 13, 3, 1, 0, 0, 1, 1, 0, 0]
+pushes_per_week: [1, 6, 2, 14, 13, 3, 1, 0, 0, 1, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Neurosign"
+    title: "Neurosign"
+    description: null
+    language: "C"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "QShield-PQC"
+    title: "QShield-PQC"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-05"
   - name: "sensor2spike"
     title: "sensor2spike"
     description: "Find the spike encoding that gives you the accuracy you need for the fewest spikes. Five encoders, three SNN backends (one trained by surrogate-gradient backprop in NumPy), multi-objective search, and fully reproducible experiments."
@@ -123,22 +139,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-26"
-  - name: "SparseMAC"
-    title: "SparseMAC"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "MutantCore"
-    title: "MutantCore"
-    description: null
-    language: "Verilog"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-23"
 ---
 
 # katepallewarprathmesh-sketch

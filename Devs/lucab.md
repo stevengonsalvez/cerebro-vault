@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [0, 1, 1, 2, 0, 1, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 0, 3, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,12 +77,20 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "memfd-rs"
+    title: "memfd-rs"
+    description: "A pure-Rust library to work with Linux memfd"
+    language: "Rust"
+    topics: []
+    stars_fact: 45
+    first_seen: null
+    last_push: "2026-09-01"
   - name: "zbus_systemd"
     title: "zbus_systemd"
     description: "A pure-Rust library to interact with systemd DBus services"
     language: "Rust"
     topics: []
-    stars_fact: 60
+    stars_fact: 61
     first_seen: null
     last_push: "2026-10-21"
   - name: "libsystemd-rs"
@@ -106,14 +114,6 @@ repos:
     stars_fact: 97
     first_seen: null
     last_push: "2026-10-02"
-  - name: "memfd-rs"
-    title: "memfd-rs"
-    description: "A pure-Rust library to work with Linux memfd"
-    language: "Rust"
-    topics: []
-    stars_fact: 44
-    first_seen: null
-    last_push: "2026-09-01"
   - name: "capnpoc-yoke"
     title: "capnpoc-yoke"
     description: "Zero-copy deserialization using Cap'n Proto and Yoke"

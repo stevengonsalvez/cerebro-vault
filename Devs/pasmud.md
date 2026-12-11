@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
@@ -78,6 +78,14 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Agent_Business_Hub"
+    title: "Agent_Business_Hub"
+    description: "A game-inspired office for managing coding agent sessions."
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-06"
   - name: "csv-schema-check"
     title: "csv-schema-check"
     description: "Validate CSV exports against declarative schemas"
@@ -113,14 +121,6 @@ repos:
   - name: "postgres-backup-verify"
     title: "postgres-backup-verify"
     description: "Verify trusted PostgreSQL backups with disposable local restores"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "incident-clock"
-    title: "incident-clock"
-    description: "Build UTC incident timelines from local evidence exports"
     language: "Python"
     topics: []
     stars_fact: 0

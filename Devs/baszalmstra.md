@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [2, 2, 6, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 2, 8, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -89,7 +89,7 @@ repos:
       - "pixi"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-10"
   - name: "resolvo-cargo"
     title: "resolvo-cargo"
     description: "Generate and update Cargo.lock without cargo, with a resolvo-based resolver"
@@ -106,14 +106,6 @@ repos:
     stars_fact: 92
     first_seen: null
     last_push: "2025-01-09"
-  - name: "reactive-wire"
-    title: "reactive-wire"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-09-07"
 ---
 
 # baszalmstra

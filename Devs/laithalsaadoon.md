@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "a50b0e08dbaee74a"
-pushes_per_week: [3, 12, 10, 10, 17, 3, 4, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 14, 9, 9, 17, 3, 4, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -92,7 +92,7 @@ repos:
       - "python"
     stars_fact: 7
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-11"
   - name: "microvms-agentd"
     title: "microvms-agentd"
     description: "A verified Rust client stack and in-VM daemon for AWS Lambda MicroVMs: typed trap closures, cost reporting, and a live conformance suite"
@@ -105,7 +105,7 @@ repos:
       - "stateright"
     stars_fact: 6
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-07"
   - name: "erpaval"
     title: "erpaval"
     description: "ERPAVal — autonomous software development. Six-phase Explore/Research/Plan/Act/Validate/Compound workflow with classifier-driven routing and a compounding lessons store."

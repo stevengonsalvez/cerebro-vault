@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "dae9f02535f7c22f"
 pushes_per_week: [1, 1, 5, 0, 3, 0, 2, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,32 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "siwanita"
+    title: "siwanita"
+    description: "SIWANITA — buku tamu digital & survei Indeks Kepuasan Masyarakat (IKM) BKPSDM Kab. Hulu Sungai Selatan. PHP 8.1+ native, MySQL/MariaDB, tanpa dependensi."
+    language: "PHP"
+    topics:
+      - "bootstrap5"
+      - "buku-tamu"
+      - "chartjs"
+      - "guestbook"
+      - "indeks-kepuasan-masyarakat"
+      - "mysql"
+      - "pelayanan-publik"
+      - "pemerintah-daerah"
+      - "php"
+      - "survei-ikm"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "unifisika"
+    title: "unifisika"
+    description: null
+    language: "PHP"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "Teori-Idris-I"
     title: "Teori-Idris-I"
     description: null
@@ -109,22 +135,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-01"
-  - name: "SIMSMA"
-    title: "SIMSMA"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-27"
-  - name: "SIMASUK"
-    title: "SIMASUK"
-    description: "Aplikasi Administrasi Surat Masuk (Pelatihan Vibe Coding)"
-    language: "PHP"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-26"
 ---
 
 # Syamsuddin

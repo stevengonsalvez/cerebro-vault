@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "1f49d0119cedbc84"
-pushes_per_week: [2, 8, 3, 2, 6, 4, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 7, 3, 2, 6, 4, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -86,7 +86,7 @@ repos:
       - "idiomatic"
       - "idiomatic-rust"
       - "rust"
-    stars_fact: 7923
+    stars_fact: 7922
     first_seen: null
     last_push: "2026-02-12"
   - name: "mos6502"
@@ -98,9 +98,17 @@ repos:
       - "cpu"
       - "emulator"
       - "mos6502"
-    stars_fact: 113
+    stars_fact: 112
     first_seen: null
     last_push: "2026-10-22"
+  - name: "endler.dev"
+    title: "endler.dev"
+    description: "My personal website"
+    language: "HTML"
+    topics: []
+    stars_fact: 110
+    first_seen: null
+    last_push: "2026-11-06"
   - name: "vscode-snippet"
     title: "vscode-snippet"
     description: "🐤 A Visual Studio Code extension for cheat.sh. Quickly and easily find code snippets for any language right inside your IDE."
@@ -138,17 +146,6 @@ repos:
     stars_fact: 1745
     first_seen: null
     last_push: "2023-10-30"
-  - name: "thundervim"
-    title: "thundervim"
-    description: "Native VIM keybindings for Thunderbird; compose text with your favorite editor shortcuts."
-    language: "TypeScript"
-    topics:
-      - "editing"
-      - "thunderbird"
-      - "vim"
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-11-30"
 ---
 
 # mre

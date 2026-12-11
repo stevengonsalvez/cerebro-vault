@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "335e94a0914635a1"
-pushes_per_week: [6, 14, 8, 8, 13, 8, 0, 0, 0, 0, 4, 0, 0]
+pushes_per_week: [9, 11, 8, 8, 13, 8, 0, 0, 0, 0, 4, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,17 @@ reasons:
   - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "herdr-plugin-jj-workspace"
+    title: "herdr-plugin-jj-workspace"
+    description: "Create and remove Jujutsu (jj) workspaces as Herdr workspaces"
+    language: "Rust"
+    topics:
+      - "herdr"
+      - "herdr-plugin"
+      - "jujutsu"
+    stars_fact: 49
+    first_seen: null
+    last_push: "2026-09-03"
   - name: "SceneKitVR"
     title: "SceneKitVR"
     description: "A small, lightweight library for VR in Apple's SceneKit on iOS. It comes with a small demo of a couple musical instruments you can trigger to play."
@@ -98,17 +109,6 @@ repos:
     stars_fact: 1208
     first_seen: null
     last_push: "2026-03-11"
-  - name: "herdr-plugin-jj-workspace"
-    title: "herdr-plugin-jj-workspace"
-    description: "Create and remove Jujutsu (jj) workspaces as Herdr workspaces"
-    language: "Rust"
-    topics:
-      - "herdr"
-      - "herdr-plugin"
-      - "jujutsu"
-    stars_fact: 48
-    first_seen: null
-    last_push: "2026-09-03"
   - name: "tokio-tungstenite-rivet"
     title: "tokio-tungstenite-rivet"
     description: "Rivet fork of tokio-tungstenite with write-pressure stats"

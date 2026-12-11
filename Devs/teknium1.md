@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
   - "ec2b8bd43eefd65f"
-pushes_per_week: [106, 333, 98, 128, 70, 31, 71, 4, 5, 3, 20, 5, 2]
+pushes_per_week: [157, 282, 118, 111, 65, 34, 68, 7, 2, 5, 18, 6, 1]
 windows:
   "7d":
     pushes: 2
@@ -32,23 +32,23 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 8
   "90d":
-    pushes: 876
+    pushes: 874
     distinct_repos: 97
-    active_days: 54
+    active_days: 53
     repos_not_owned: 95
     not_owned_basenames: 11
     not_owned_owners: 88
 automation:
   state: "clear"
-  push_per_day: 16.2222
-  repo_per_active_day: 1.7963
+  push_per_day: 16.4906
+  repo_per_active_day: 1.8302
   not_owned_ratio: 0.9794
   basename_concentration: 0.8041
   shapes:
     - "high_push_rate"
     - "fork_farm_third_party"
   shape_evidence:
-    - "16.22 pushes per active day over 90d (876 pushes / 54 active days), above the 15 review line"
+    - "16.49 pushes per active day over 90d (874 pushes / 53 active days), above the 15 review line"
     - "basename concentration 0.8041 (78 of 97 repos share one basename), 95 not owned across 11 basenames — 5 of 5 sampled repos resolved; 5 fork somebody else's repo; upstreams: NousResearch/hermes-agent"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
@@ -62,7 +62,7 @@ automation:
     sampled:
       - "0x7s0lt1/hermes-agent"
       - "1nc0gn30/hermes-agent"
-      - "Adolanium/hermes-agent"
+      - "aean0x/hermes-agent"
       - "amekala/hermes-agent"
       - "anpicasso/hermes-agent"
     upstreams:
@@ -86,16 +86,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 8
   "90d":
-    pushes: 876
+    pushes: 874
     distinct_repos: 97
-    pushes_per_repo: 9.0309
-    active_days: 54
+    pushes_per_repo: 9.0103
+    active_days: 53
     repos_not_owned: 95
     not_owned_basenames: 11
     not_owned_owners: 88
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 54 active days in 90d — pass"
+  - "activity: 53 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Prompt-Engineering-Toolkit"
@@ -155,6 +155,6 @@ repos:
 
 # teknium1
 
-876 pushes across 97 repositories on 54 active days in the last 90 days of public GitHub push activity.
+874 pushes across 97 repositories on 53 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/teknium1

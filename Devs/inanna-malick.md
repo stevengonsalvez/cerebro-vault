@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [0, 4, 4, 3, 5, 18, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 5, 4, 2, 5, 18, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,12 +77,20 @@ reasons:
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "safeword-mcp"
+    title: "safeword-mcp"
+    description: "We don't know if LLMs are conscious, but If you're going to get weird with one then you should give it a safeword. This minimal MCP server does exactly that."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-02-04"
   - name: "agent-skills"
     title: "agent-skills"
     description: "Personal skills for capable agents and agent swarms"
     language: null
     topics: []
-    stars_fact: 42
+    stars_fact: 43
     first_seen: null
     last_push: "2026-11-30"
   - name: "metacog"
@@ -100,7 +108,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-10"
   - name: "detect"
     title: "detect"
     description: null
@@ -117,14 +125,6 @@ repos:
     stars_fact: 112
     first_seen: null
     last_push: "2025-06-09"
-  - name: "ritual-magic"
-    title: "ritual-magic"
-    description: "what if metacog was much weirder? not a serious project, I mostly just want to see what happens"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-04-02"
 ---
 
 # inanna-malick

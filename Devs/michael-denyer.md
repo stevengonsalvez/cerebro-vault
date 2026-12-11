@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "57ecd5833b895331"
-pushes_per_week: [4, 25, 25, 49, 13, 3, 0, 1, 0, 1, 3, 3, 0]
+pushes_per_week: [5, 26, 40, 33, 12, 3, 0, 1, 0, 1, 4, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -102,9 +102,17 @@ repos:
       - "muse-plugin"
       - "opencode"
       - "pstack"
-    stars_fact: 5183
+    stars_fact: 5476
     first_seen: "2026-10-05T06:00:40.760152+00:00"
-    last_push: "2026-12-03"
+    last_push: "2026-12-10"
+  - name: "pySusie"
+    title: "pySusie"
+    description: "Python wrapped rust Port of SuSiE 2.0: improved methods and implementations for genetic fine-mapping and phenotype prediction"
+    language: "Rust"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-10"
   - name: "agent-formal-verify"
     title: "agent-formal-verify"
     description: "TLA+ model checking and Lean proofs for coding agents, with explicit tool setup."
@@ -113,6 +121,7 @@ repos:
       - "agent"
       - "agent-plugin"
       - "agent-skills"
+      - "agy-plugin"
       - "antigravity-plugin"
       - "boris-cherny"
       - "claude"
@@ -129,9 +138,36 @@ repos:
       - "tla"
       - "verification"
       - "verify"
-    stars_fact: 62
+    stars_fact: 71
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-11"
+  - name: "black-box-unlock"
+    title: "black-box-unlock"
+    description: "Agentic code forensics and analysis tool - investigate your codebase like a crime scene"
+    language: "Python"
+    topics:
+      - "agent-plugin"
+      - "claude-code"
+      - "claude-plugin"
+      - "clean-code"
+      - "code-forensics"
+      - "code-insights"
+      - "code-review"
+      - "codex-plugin"
+      - "git-analysis"
+      - "hotspots"
+      - "technical-debt"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-10"
+  - name: "homebrew-tap"
+    title: "homebrew-tap"
+    description: "Homebrew formulae for michael-denyer projects"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-10"
   - name: "claude-output-styles"
     title: "claude-output-styles"
     description: "Output styles for Claude Code. Signal answers first and gives every number its unit and source. Wabi-Sabi writes plain prose that leaves open questions open."
@@ -140,55 +176,7 @@ repos:
       - "claude-code"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "fast-beagle-5.5"
-    title: "fast-beagle-5.5"
-    description: "Fast standalone C port of Beagle 5.5 genotype phasing and imputation, byte-identical output to the Java release (27Feb25.75f).."
-    language: "Java"
-    topics:
-      - "beagle"
-      - "bgen"
-      - "bioinformatics"
-      - "genomics"
-      - "imputation"
-      - "phasing"
-      - "vcf"
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-11-30"
-  - name: ".github"
-    title: ".github"
-    description: "Default community health files for michael-denyer's repositories"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "pyLocusZoom"
-    title: "pyLocusZoom"
-    description: "pyLocusZoom -- publication-ready GWAS visualization in Python: LocusZoom-style regional association plots with LD coloring, gene tracks and recombination overlays, plus Manhattan, QQ, Miami, eQTL, fine-mapping, PheWAS and forest plots. Dog and cat genomes built in."
-    language: "Python"
-    topics:
-      - "bioinformatics"
-      - "colocalization"
-      - "eqtl"
-      - "fine-mapping"
-      - "forest-plot"
-      - "genomics"
-      - "gwas"
-      - "ld-heatmap"
-      - "linkage-disequilibrium"
-      - "locuszoom"
-      - "manhattan-plot"
-      - "miami-plot"
-      - "phewas"
-      - "qq-plot"
-      - "regional-plot"
-      - "statistical-genetics"
-      - "visualization"
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-10"
 ---
 
 # michael-denyer

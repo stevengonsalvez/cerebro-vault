@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "47dca59f5e85d3b9"
-pushes_per_week: [8, 14, 13, 13, 3, 7, 2, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [11, 11, 12, 13, 3, 7, 2, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 61
+    pushes: 60
     distinct_repos: 11
-    active_days: 27
+    active_days: 26
     repos_not_owned: 7
     not_owned_basenames: 4
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 2.2593
-  repo_per_active_day: 0.4074
+  push_per_day: 2.3077
+  repo_per_active_day: 0.4231
   not_owned_ratio: 0.6364
   basename_concentration: 0.2727
   shapes: []
@@ -65,18 +65,32 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 61
+    pushes: 60
     distinct_repos: 11
-    pushes_per_repo: 5.5455
-    active_days: 27
+    pushes_per_repo: 5.4545
+    active_days: 26
     repos_not_owned: 7
     not_owned_basenames: 4
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 27 active days in 90d — pass"
+  - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "hermes-kids-profile-blueprint"
+    title: "hermes-kids-profile-blueprint"
+    description: "Parent-operated starter kit for designing a private, child-facing Hermes Agent profile"
+    language: "Python"
+    topics:
+      - "ai-agents"
+      - "ai-safety"
+      - "child-safety"
+      - "education"
+      - "hermes-agent"
+      - "parenting"
+    stars_fact: 33
+    first_seen: null
+    last_push: "2026-09-11"
   - name: "illo-skill"
     title: "illo-skill"
     description: "illo skill — an AI agent skill that turns ideas and articles into original print-style editorial illustrations, starring a recurring mascot. 30+ characters packs, with ability to create your own."
@@ -87,9 +101,17 @@ repos:
       - "illustration"
       - "image-generation"
       - "skill"
-    stars_fact: 453
+    stars_fact: 455
     first_seen: null
     last_push: "2026-10-28"
+  - name: "illo-characters"
+    title: "illo-characters"
+    description: "Community character packs for the illo editorial-illustration agent skill"
+    language: null
+    topics: []
+    stars_fact: 38
+    first_seen: null
+    last_push: "2026-09-21"
   - name: "image-sprout"
     title: "image-sprout"
     description: "A local web app and CLI for generating consistent images from reusable project context, not one-off prompts."
@@ -118,32 +140,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-30"
-  - name: "hermes-kids-profile-blueprint"
-    title: "hermes-kids-profile-blueprint"
-    description: "Parent-operated starter kit for designing a private, child-facing Hermes Agent profile"
-    language: "Python"
-    topics:
-      - "ai-agents"
-      - "ai-safety"
-      - "child-safety"
-      - "education"
-      - "hermes-agent"
-      - "parenting"
-    stars_fact: 31
-    first_seen: null
-    last_push: "2026-09-11"
-  - name: "energon"
-    title: "energon"
-    description: "Self-hosted handoff layer for agent work that doesn't belong in a repo."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 31
-    first_seen: null
-    last_push: "2026-12-02"
 ---
 
 # tmchow
 
-61 pushes across 11 repositories on 27 active days in the last 90 days of public GitHub push activity.
+60 pushes across 11 repositories on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tmchow

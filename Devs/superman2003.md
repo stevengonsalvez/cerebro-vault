@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "90688bf127241ceb"
-pushes_per_week: [0, 0, 0, 0, 13, 18, 37, 0, 0, 3, 0, 2, 0]
+pushes_per_week: [0, 0, 0, 0, 13, 18, 37, 0, 0, 3, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "tipsplit"
+    title: "tipsplit"
+    description: "TipSplit - Smart Tip Calculator built with Grok for MLH Global Hack Week: Open Source Week"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-06"
   - name: "accounttool-macos"
     title: "accounttool-macos"
     description: null
@@ -100,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-11"
   - name: "okbot"
     title: "okbot"
     description: "基于 AnyModelBot 的自定义中转增强版：自填 URL/Key、获取与测试模型、Windows EXE 安装包。"
@@ -117,14 +125,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-07"
-  - name: "mirasim-register"
-    title: "mirasim-register"
-    description: "Unofficial Mirasim/Mirofish email signup panel with QQ IMAP OTP and invite chaining"
-    language: "Python"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-08-09"
 ---
 
 # superman2003

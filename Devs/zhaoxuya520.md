@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "0396398dad51ec9d"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
@@ -82,7 +82,7 @@ repos:
     description: "Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端"
     language: "PowerShell"
     topics: []
-    stars_fact: 45683
+    stars_fact: 46087
     first_seen: "2026-08-07T06:00:03.597556+00:00"
     last_push: "2026-11-14"
   - name: "MeshLAN"
@@ -100,7 +100,7 @@ repos:
       - "virtual-lan"
       - "vpn"
       - "windows"
-    stars_fact: 254
+    stars_fact: 256
     first_seen: null
     last_push: "2026-08-30"
   - name: "AI-Fullstack-Delivery-Workflow"

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [0, 5, 1, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 1, 1, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "momentum-backtest"
+    title: "momentum-backtest"
+    description: "Honest crypto momentum/scalping backtester. Proves with real data + cost decomposition why retail scalping loses after fees. Python, no API key."
+    language: "Python"
+    topics:
+      - "backtesting"
+      - "crypto"
+      - "hyperliquid"
+      - "momentum"
+      - "python"
+      - "quantitative-finance"
+      - "scalping"
+      - "trading-strategies"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-05-30"
   - name: "MarketDNA"
     title: "MarketDNA"
     description: "🧬 Financial Time Series Statistical Fingerprint Extractor — Distribution analysis, GARCH volatility modeling, HMM regime detection, RMT correlation denoising, and trading signal generation"
@@ -144,14 +160,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-04-19"
-  - name: "forth-journey"
-    title: "forth-journey"
-    description: "An AI and its engineering team learn Forth from scratch, in one night."
-    language: "Forth"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-01-27"
 ---
 
 # koriyoshi2041

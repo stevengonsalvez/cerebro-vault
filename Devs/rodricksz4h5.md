@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "9d67ce648f6a8919"
 pushes_per_week: [0, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,55 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "canspect"
+    title: "canspect"
+    description: "Inspect CAN bus logs (candump, Vector ASC, BLF) with a DBC from the command line or any AI agent over MCP"
+    language: "Python"
+    topics:
+      - "automotive"
+      - "blf"
+      - "can-bus"
+      - "candump"
+      - "dbc"
+      - "hermes-agent"
+      - "mcp"
+      - "mcp-server"
+      - "socketcan"
+      - "vector"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "tdmslens"
+    title: "tdmslens"
+    description: "Inspect NI TDMS measurement files (LabVIEW, DAQmx) from the command line or any AI agent over MCP"
+    language: "Python"
+    topics:
+      - "daqmx"
+      - "hermes-agent"
+      - "labview"
+      - "mcp"
+      - "mcp-server"
+      - "national-instruments"
+      - "tdms"
+      - "test-and-measurement"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "clockcross"
+    title: "clockcross"
+    description: "Open-source clock-domain and reset-domain crossing (CDC/RDC) checker for Verilog and SystemVerilog, with a Hermes Agent plugin"
+    language: "Python"
+    topics:
+      - "cdc"
+      - "eda"
+      - "hermes-agent"
+      - "rdc"
+      - "systemverilog"
+      - "verilog"
+      - "yosys"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
   - name: "localmend"
     title: "localmend"
     description: "Find out why your coding agent is slow or wrong on a local model, and fix it: a diagnosing proxy for llama.cpp, Ollama and LM Studio."
@@ -92,7 +141,7 @@ repos:
       - "proxy"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-04"
   - name: "layersift"
     title: "layersift"
     description: "Hermes Agent plugin: read a saved container image (docker save / OCI archive) and say where its size goes, layer by layer"
@@ -109,30 +158,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-15"
-  - name: "covsift"
-    title: "covsift"
-    description: "Exact, local reading of code coverage reports (LCOV, Cobertura, JaCoCo, Clover, coverage.py, Go) as Hermes tools"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-15"
-  - name: "locksift"
-    title: "locksift"
-    description: "Exact, local review of dependency lockfiles for Hermes Agent"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-13"
-  - name: "plansift"
-    title: "plansift"
-    description: "Exact, local review of OpenTofu/Terraform plans for Hermes Agent"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-13"
 ---
 
 # rodricksz4h5

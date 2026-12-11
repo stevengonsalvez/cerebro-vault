@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "25764ed5c03fca05"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -102,9 +102,9 @@ repos:
       - "security-automation"
       - "threat-hunting"
       - "threat-intelligence"
-    stars_fact: 37131
+    stars_fact: 37400
     first_seen: "2026-08-19T06:00:14.375290+00:00"
-    last_push: "2026-08-31"
+    last_push: "2026-12-10"
   - name: "Privacy-Data-Protection-Skills"
     title: "Privacy-Data-Protection-Skills"
     description: "282+ structured privacy & data protection skills for AI agents. GDPR, CCPA, EU AI Act, HIPAA, LGPD, PIPL, DPDP Act."
@@ -130,7 +130,7 @@ repos:
       - "privacy-by-design"
       - "privacy-engineering"
       - "regulatory-compliance"
-    stars_fact: 360
+    stars_fact: 369
     first_seen: null
     last_push: "2026-03-16"
   - name: "cve-mcp-server"
@@ -156,61 +156,9 @@ repos:
       - "threat-intelligence"
       - "virustotal"
       - "vulnerability-management"
-    stars_fact: 1804
+    stars_fact: 1815
     first_seen: null
     last_push: "2026-10-01"
-  - name: "Threatswarm"
-    title: "Threatswarm"
-    description: "27 scope-enforced AI agents that run the full pentest kill-chain (recon → exploit → post-ex → DFIR → report) as a one-command Claude Code plugin. Backed by 754 MITRE-mapped skills."
-    language: "Python"
-    topics:
-      - "ai-agents"
-      - "ai-security"
-      - "anthropic"
-      - "autonomous-agents"
-      - "blue-team"
-      - "bug-bounty"
-      - "claude-code"
-      - "claude-code-plugin"
-      - "cybersecurity"
-      - "dfir"
-      - "infosec"
-      - "kill-chain"
-      - "llm-agents"
-      - "mitre-attack"
-      - "offensive-security"
-      - "penetration-testing"
-      - "pentesting"
-      - "red-team"
-      - "scope-enforcement"
-      - "security-tools"
-    stars_fact: 102
-    first_seen: null
-    last_push: "2026-04-29"
-  - name: "Malware-Sandbox-mcp"
-    title: "Malware-Sandbox-mcp"
-    description: "Detonate files & URLs in cloud malware sandboxes (Hybrid Analysis, tria.ge, ANY.RUN) and enrich IOCs across MalwareBazaar, ThreatFox, URLhaus, Feodo, URLScan & VirusTotal — straight from Claude. BYOK, async, MITRE ATT&CK."
-    language: "Python"
-    topics:
-      - "anyrun"
-      - "claude"
-      - "cybersecurity"
-      - "dfir"
-      - "fastmcp"
-      - "hybrid-analysis"
-      - "ioc"
-      - "malware-analysis"
-      - "malwarebazaar"
-      - "mcp"
-      - "mitre-attack"
-      - "model-context-protocol"
-      - "python"
-      - "sandbox"
-      - "security-tools"
-      - "threat-intelligence"
-    stars_fact: 38
-    first_seen: null
-    last_push: "2026-08-05"
   - name: "mcp-web-scrape"
     title: "mcp-web-scrape"
     description: "🚀 mcp-web-scrape — Clean, cache-aware web content fetcher for AI agents. Fetch any URL → extract readable content → return Markdown/JSON with citations. ⚡ Fast caching, 🤝 robots.txt compliant, 📝 Markdown-ready output, �� works with ChatGPT/Claude Desktop."
@@ -235,9 +183,61 @@ repos:
       - "typescript"
       - "web-crawler"
       - "web-scraping"
-    stars_fact: 51
+    stars_fact: 53
     first_seen: null
     last_push: "2026-02-16"
+  - name: "mcp-windows-automation"
+    title: "mcp-windows-automation"
+    description: "🚀 AI-Powered Windows Automation Server using Model Context Protocol (MCP) | Control Windows apps, automate tasks, and manage systems through natural language commands with Claude, ChatGPT & other AI assistants | 80+ automation tools"
+    language: "Python"
+    topics:
+      - "ai-assistant"
+      - "ai-automation"
+      - "ai-tools"
+      - "anthropic-claude"
+      - "artificial-intelligence"
+      - "automation-framework"
+      - "chatgpt-integration"
+      - "claude-desktop"
+      - "computer-vision"
+      - "mcp"
+      - "model-context-protocol"
+      - "python-automation"
+      - "screen-automation"
+      - "selenium-webdriver"
+      - "spotify-automation"
+      - "system-automation"
+      - "web-automation"
+      - "windows-automation"
+      - "windows-control"
+      - "windows-scripting"
+    stars_fact: 63
+    first_seen: null
+    last_push: "2026-06-03"
+  - name: "Malware-Sandbox-mcp"
+    title: "Malware-Sandbox-mcp"
+    description: "Detonate files & URLs in cloud malware sandboxes (Hybrid Analysis, tria.ge, ANY.RUN) and enrich IOCs across MalwareBazaar, ThreatFox, URLhaus, Feodo, URLScan & VirusTotal — straight from Claude. BYOK, async, MITRE ATT&CK."
+    language: "Python"
+    topics:
+      - "anyrun"
+      - "claude"
+      - "cybersecurity"
+      - "dfir"
+      - "fastmcp"
+      - "hybrid-analysis"
+      - "ioc"
+      - "malware-analysis"
+      - "malwarebazaar"
+      - "mcp"
+      - "mitre-attack"
+      - "model-context-protocol"
+      - "python"
+      - "sandbox"
+      - "security-tools"
+      - "threat-intelligence"
+    stars_fact: 39
+    first_seen: null
+    last_push: "2026-08-05"
 ---
 
 # mukul975

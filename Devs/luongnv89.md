@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "98a99d0df7599b35"
-pushes_per_week: [39, 63, 29, 16, 24, 13, 2, 2, 0, 5, 5, 1, 0]
+pushes_per_week: [57, 50, 24, 22, 18, 13, 2, 2, 0, 5, 5, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -85,9 +85,9 @@ repos:
       - "claude-code"
       - "guide"
       - "tutorial"
-    stars_fact: 47813
+    stars_fact: 47980
     first_seen: "2026-06-28T06:00:06.755641+00:00"
-    last_push: "2026-11-21"
+    last_push: "2026-12-07"
   - name: "rex-extensions"
     title: "rex-extensions"
     description: "Extensions for the Rex terminal multiplexer: PR/issue panel, Claude usage panel, tab locations, same-machine ssh tabs"
@@ -98,48 +98,48 @@ repos:
       - "rex"
       - "terminal"
       - "terminal-multiplexer"
-    stars_fact: 29
+    stars_fact: 32
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "music-cli"
-    title: "music-cli"
-    description: "A command-line music player for coders. Background daemon with radio streaming, local MP3s, and AI-generated music."
+    last_push: "2026-12-10"
+  - name: "skills"
+    title: "skills"
+    description: "Supercharge your AI agents/bots with reusable skills"
     language: "Python"
     topics:
-      - "coder"
-      - "music-player"
-      - "programming"
-      - "terminal"
-    stars_fact: 96
+      - "agent"
+      - "skills"
+    stars_fact: 151
     first_seen: null
-    last_push: "2026-10-19"
+    last_push: "2026-12-09"
+  - name: "asm"
+    title: "asm"
+    description: "The universal skill manager for AI coding agents."
+    language: "TypeScript"
+    topics:
+      - "agents"
+      - "ai"
+      - "aiagents"
+      - "coding"
+      - "skills"
+    stars_fact: 978
+    first_seen: null
+    last_push: "2026-12-08"
   - name: "pi-extensions"
     title: "pi-extensions"
     description: "Collection of extensions and themes for Pi Coding Agent"
     language: "TypeScript"
     topics: []
-    stars_fact: 167
+    stars_fact: 171
     first_seen: null
-    last_push: "2026-10-27"
-  - name: "awesome-cheatsheets"
-    title: "awesome-cheatsheets"
-    description: "AI tools and concepts cheatsheets."
-    language: "TypeScript"
+    last_push: "2026-12-08"
+  - name: "posts"
+    title: "posts"
+    description: "Public copies of published blog posts (GitHub Pages)"
+    language: "HTML"
     topics: []
-    stars_fact: 12
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-11-30"
-  - name: "idd"
-    title: "idd"
-    description: "Turn GitHub Issues Into Structured, Agent-Ready Work Orders"
-    language: "Python"
-    topics:
-      - "ai"
-      - "development"
-      - "workflow"
-    stars_fact: 15
-    first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-08"
 ---
 
 # luongnv89

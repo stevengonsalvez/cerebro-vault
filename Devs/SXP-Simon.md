@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [0, 2, 16, 6, 1, 3, 5, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [0, 2, 17, 5, 1, 3, 5, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,19 @@ reasons:
   - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Panache"
+    title: "Panache"
+    description: "「予你勇气，写你所想」Design and export handwritten pages with your choice of paper, ink, and layout, through a local MCP server with AI assistants. Panache turn notes, LaTeX math, tables, diagrams and thoughts into pages."
+    language: "Rust"
+    topics:
+      - "flutter"
+      - "handwriting-converter"
+      - "handwriting-generator"
+      - "handwriting-simulator"
+      - "rust"
+    stars_fact: 1046
+    first_seen: null
+    last_push: "2026-12-10"
   - name: "astrbot_plugin_qq_group_daily_analysis"
     title: "astrbot_plugin_qq_group_daily_analysis"
     description: "✨ AstrBot 群日常分析总结插件 —— 自动总结群聊提取有趣信息并生成精美海报或网页链接，还能制作群趣味连环漫画；自带管理后台，可查看运行链路、历史报告、异常日志和数据审计；支持 QQ 官方机器人、Telegram 与 Discord、OneBot v11 (NapCat / LLOneBot / SnowLuma) 等消息平台。"
@@ -89,22 +102,25 @@ repos:
       - "qq"
       - "summary"
       - "telegram"
-    stars_fact: 562
+    stars_fact: 568
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "Panache"
-    title: "Panache"
-    description: "「予你勇气，写你所想」Design and export handwritten pages with your choice of paper, ink, and layout, through a local MCP server with AI assistants. Panache turn notes, LaTeX math, tables, diagrams and thoughts into pages."
-    language: "Dart"
-    topics:
-      - "flutter"
-      - "handwriting-converter"
-      - "handwriting-generator"
-      - "handwriting-simulator"
-      - "rust"
-    stars_fact: 915
+    last_push: "2026-12-10"
+  - name: "astrbot_plugin_love_formula"
+    title: "astrbot_plugin_love_formula"
+    description: "本插件基于“恋爱动力学”逻辑，通过分析群成员每日的社交行为数据，利用大语言模型生成一份极具“二次元/亚文化”色彩的恋爱成分诊断报告。"
+    language: "Python"
+    topics: []
+    stars_fact: 33
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-02-01"
+  - name: "awesome-cs-major-transition"
+    title: "awesome-cs-major-transition"
+    description: "奶茶u 大一下转专业转入计算机学科的相关攻略（含 24 25 26 真题 与 面试准备 ），转计科、大数据、软工、网安意向者可以参考。PDF格式文档见 ./docs/pdf/"
+    language: null
+    topics: []
+    stars_fact: 29
+    first_seen: null
+    last_push: "2026-04-14"
   - name: "umbra-landing-pr1-temp"
     title: "umbra-landing-pr1-temp"
     description: "Umbrae 落地页 PR #1 的 diff 快照（e64bfa1）"
@@ -123,22 +139,6 @@ repos:
     stars_fact: 16
     first_seen: null
     last_push: "2026-11-20"
-  - name: "astrbot_plugin_love_formula"
-    title: "astrbot_plugin_love_formula"
-    description: "本插件基于“恋爱动力学”逻辑，通过分析群成员每日的社交行为数据，利用大语言模型生成一份极具“二次元/亚文化”色彩的恋爱成分诊断报告。"
-    language: "Python"
-    topics: []
-    stars_fact: 32
-    first_seen: null
-    last_push: "2026-02-01"
-  - name: "SXP-Simon.github.io"
-    title: "SXP-Simon.github.io"
-    description: "人啊，幸福地活下去！"
-    language: "Astro"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-12-01"
 ---
 
 # SXP-Simon

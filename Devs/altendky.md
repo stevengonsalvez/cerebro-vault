@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [9, 7, 2, 4, 19, 5, 1, 0, 0, 0, 1, 0, 1]
+pushes_per_week: [8, 8, 1, 5, 18, 6, 0, 0, 0, 0, 1, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 49
+    pushes: 48
     distinct_repos: 9
-    active_days: 23
+    active_days: 22
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.1304
-  repo_per_active_day: 0.3913
+  push_per_day: 2.1818
+  repo_per_active_day: 0.4091
   not_owned_ratio: 0.1111
   basename_concentration: 0.1111
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 49
+    pushes: 48
     distinct_repos: 9
-    pushes_per_repo: 5.4444
-    active_days: 23
+    pushes_per_repo: 5.3333
+    active_days: 22
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "onshape-mcp"
@@ -153,6 +153,6 @@ repos:
 
 # altendky
 
-49 pushes across 9 repositories on 23 active days in the last 90 days of public GitHub push activity.
+48 pushes across 9 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/altendky

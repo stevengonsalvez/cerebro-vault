@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "9ee133e6f5024f08"
-pushes_per_week: [0, 9, 1, 2, 0, 3, 2, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [7, 2, 1, 2, 0, 3, 2, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,54 +77,61 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "china-gpu-tracker"
+    title: "china-gpu-tracker"
+    description: "Counting Nvidia B300 GPUs visible in public Chinese GitHub repositories: reproduction of a LessWrong analysis plus a UUID-level lower bound"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "livenerf"
     title: "livenerf"
     description: "Benchmark for tracking model capability after release."
     language: "Python"
     topics: []
-    stars_fact: 2053
+    stars_fact: 2132
     first_seen: "2026-09-30T06:02:10.916514+00:00"
-    last_push: "2026-12-03"
-  - name: "foreman"
-    title: "foreman"
-    description: "A multi-agent coding orchestrator that never takes a worker's word for done: every patch is re-tested in a clean sandbox, every acceptance leaves a replayable receipt."
-    language: "Python"
+    last_push: "2026-12-11"
+  - name: "XViral"
+    title: "XViral"
+    description: "Let AI grade your post before the algorithm does."
+    language: "Rust"
     topics: []
-    stars_fact: 0
+    stars_fact: 9
     first_seen: null
-    last_push: "2026-12-03"
-  - name: "hollow-agentOS"
-    title: "hollow-agentOS"
-    description: "Hollow is an open-sourced self-modifying agentic system for consumer hardware"
-    language: "Python"
-    topics: []
-    stars_fact: 313
+    last_push: "2026-07-15"
+  - name: "Subtext"
+    title: "Subtext"
+    description: "To know what models don't say out loud."
+    language: "HTML"
+    topics:
+      - "interpretability"
+      - "llm"
+      - "mechanistic-interpretability"
+      - "pytorch"
+      - "qwen"
+      - "transformers"
+      - "visualization"
+    stars_fact: 251
     first_seen: null
     last_push: "2026-12-01"
-  - name: "prooffolio"
-    title: "prooffolio"
-    description: "Portfolio claims, checked against what the repository actually shows. Read-only agent, human approval, undo, hash-chained log."
-    language: "Python"
+  - name: "livenerf-site"
+    title: "livenerf-site"
+    description: "LiveNerf: is Claude nerfed today? Daily pre-registered measurements."
+    language: "HTML"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-30"
-  - name: "receipts"
-    title: "receipts"
-    description: "A CI-fixing agent whose 'all tests pass' only counts if the receipts say so. Agentware 2026."
-    language: "Python"
+    last_push: "2026-12-11"
+  - name: "backrooms-support"
+    title: "backrooms-support"
+    description: "Support and privacy policy for Backrooms: Office Simulator (iOS)"
+    language: "HTML"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-29"
-  - name: "redcoder"
-    title: "redcoder"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-08-02"
+    last_push: "2026-12-06"
 ---
 
 # ninjahawk

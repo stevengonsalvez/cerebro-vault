@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "f9d54d6e051498a6"
-pushes_per_week: [7, 23, 14, 7, 5, 6, 3, 0, 0, 0, 4, 0, 0]
+pushes_per_week: [8, 26, 12, 5, 5, 6, 3, 0, 0, 0, 4, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,9 +82,9 @@ repos:
     description: "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only."
     language: "TypeScript"
     topics: []
-    stars_fact: 61752
+    stars_fact: 64367
     first_seen: "2026-06-25T06:00:03.189917+00:00"
-    last_push: "2026-12-03"
+    last_push: "2026-12-10"
   - name: "tashfeenahmed"
     title: "tashfeenahmed"
     description: "Profile Introduction"
@@ -98,60 +98,42 @@ repos:
     description: "Personal operations dashboard for a one-person company"
     language: "TypeScript"
     topics: []
-    stars_fact: 79
+    stars_fact: 90
     first_seen: null
     last_push: "2026-10-21"
+  - name: "AgentDomains-skill"
+    title: "AgentDomains-skill"
+    description: "Free subdomains under makes.fyi / agentdomains.co, as a Claude Code skill: agents claim a name and set DNS records, auto-HTTPS proxy or forwarding."
+    language: "Shell"
+    topics:
+      - "agent-skills"
+      - "agentdomains"
+      - "ai-agents"
+      - "claude-code"
+      - "claude-skills"
+      - "dns"
+      - "free-subdomain"
+      - "skill"
+      - "subdomain"
+    stars_fact: 12
+    first_seen: null
+    last_push: "2026-10-17"
   - name: "cashmaxx"
     title: "cashmaxx"
     description: "Cashmaxx: an autonomous money-making agent with a guarded crypto wallet, built on a fork of HKUDS/nanobot"
     language: "Python"
     topics: []
-    stars_fact: 9
+    stars_fact: 12
     first_seen: null
     last_push: "2026-12-02"
-  - name: "circlechat"
-    title: "circlechat"
-    description: "A group chat where your team and AI agents work together. Real CLI agents (Hermes, OpenClaw, Claude Code and more) in their own sandboxes. Self-hosted, AGPL-3.0."
+  - name: "kinetic"
+    title: "kinetic"
+    description: "GTM tables (enrichment, AI research, signals) + cold email outreach in one self-hosted app"
     language: "TypeScript"
-    topics:
-      - "agent-client-protocol"
-      - "agpl"
-      - "ai-agents"
-      - "claude-code"
-      - "mcp"
-      - "self-hosted"
-      - "team-chat"
-    stars_fact: 113
+    topics: []
+    stars_fact: 38
     first_seen: null
-    last_push: "2026-12-03"
-  - name: "scallopbot"
-    title: "scallopbot"
-    description: "Self-hosted personal AI assistant with sleep-style memory consolidation and MCP-native memory. In maintenance mode."
-    language: "TypeScript"
-    topics:
-      - "affect-computing"
-      - "agent-memory"
-      - "ai"
-      - "ai-agent"
-      - "anthropic"
-      - "bio-inspired"
-      - "cognitive-architecture"
-      - "dream-consolidation"
-      - "llm"
-      - "mcp"
-      - "memory"
-      - "memory-systems"
-      - "multi-provider"
-      - "openai"
-      - "openclaw"
-      - "personal-ai"
-      - "proactive-agents"
-      - "self-hosted"
-      - "spreading-activation"
-      - "typescript"
-    stars_fact: 62
-    first_seen: null
-    last_push: "2026-11-17"
+    last_push: "2026-12-01"
 ---
 
 # tashfeenahmed

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [5, 3, 1, 2, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [6, 2, 1, 2, 3, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,31 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "GTPro-TempRoot"
+    title: "GTPro-TempRoot"
+    description: "荣耀 GT Pro (PPG-AN00) 临时 root：CVE-2026-99491 (Wacom UAF) + KernelSU LKM，仅限内核 6.6.139-android15-8-g160d27909d27-abogki586174352-4k，重启失效，不解锁 BL 不刷分区 / Temporary root for HONOR GT Pro via CVE-2026-99491 on exactly one kernel build; reboot restores."
+    language: "C"
+    topics:
+      - "android-root"
+      - "cve-2026-99491"
+      - "gt-pro"
+      - "honor"
+      - "kernel-exploit"
+      - "kernelsu"
+      - "security-research"
+      - "shizuku"
+      - "temporary-root"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "scanforge"
+    title: "scanforge"
+    description: "Open-source Android object-level 3D scanning: quick-scan (TripoSR→STL) + pro-scan (VGGT poses→Brush 3DGS→OBJ/GLB). No ARCore, works on Chinese Android phones."
+    language: "Kotlin"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-09-04"
   - name: "dsh-backup"
     title: "dsh-backup"
     description: "一条命令备份/恢复/迁移 DSH 全部数据（~/.dsh）：升级前快照、换机迁移（会话/插件/MCP/技能）、会话日志修复、进程外救援、凭据脱敏。One-command backup / restore / migration for DeepSeek Harness."
@@ -101,9 +126,17 @@ repos:
       - "session-repair"
       - "skills"
       - "snapshot"
-    stars_fact: 52
+    stars_fact: 54
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-07"
+  - name: "OnePluspadpro-macOS"
+    title: "OnePluspadpro-macOS"
+    description: "UniXNU macOS port for OnePlus Pad Pro (OPD2404), source handoff"
+    language: "C++"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
   - name: "wallpaper-engine-cleaner"
     title: "wallpaper-engine-cleaner"
     description: "Wallpaper Engine 壁纸管理器：查看占用/批量退订/清理 Steam 创意工坊残留/一键恢复订阅 | Wallpaper Engine wallpaper manager: sizes, batch unsubscribe, leftover cleanup, subscription restore"
@@ -126,14 +159,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-27"
-  - name: "scanforge"
-    title: "scanforge"
-    description: "Open-source Android object-level 3D scanning: quick-scan (TripoSR→STL) + pro-scan (VGGT poses→Brush 3DGS→OBJ/GLB). No ARCore, works on Chinese Android phones."
-    language: "Kotlin"
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-09-04"
   - name: "antigravity-cn-onekey"
     title: "antigravity-cn-onekey"
     description: "Antigravity 2.x 一键中文汉化（Windows）· 引擎来自 qqxpee/antigravity2-cn，本仓库只做傻瓜式引导：双击注入+自动重启+一键还原"
@@ -142,22 +167,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-12"
-  - name: "dsh-rewind"
-    title: "dsh-rewind"
-    description: "DeepSeek Harness 插件:回到任意提问之前重新来——对话回退 + 可选按轮还原工作区文件(CAS 检查点),另带常用提示词、输入历史、一键继续、收藏跳转、复制本轮与心情陪伴。Conversation rewind for DeepSeek Harness with optional per-turn workspace restore."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-30"
-  - name: "astrbot_plugin_qq_group_daily_analysis"
-    title: "astrbot_plugin_qq_group_daily_analysis"
-    description: "xms 定制版群聊分析插件：管理员私聊推送 + 信息差主题。基于 SXP-Simon/astrbot_plugin_qq_group_daily_analysis fork（私有定制）"
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-15"
 ---
 
 # xiaoyuyu6420

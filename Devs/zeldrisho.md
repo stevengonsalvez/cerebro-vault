@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [5, 6, 10, 6, 3, 3, 1, 0, 0, 1, 1, 0, 0]
+pushes_per_week: [6, 5, 12, 4, 3, 3, 1, 0, 0, 1, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,14 @@ reasons:
   - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "zeldrisho.github.io"
-    title: "zeldrisho.github.io"
-    description: null
-    language: "Shell"
+  - name: "morphe-patches"
+    title: "morphe-patches"
+    description: "Yet another Morphe Patches"
+    language: "Kotlin"
     topics: []
-    stars_fact: 0
+    stars_fact: 28
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-11"
   - name: "homebrew-tap"
     title: "homebrew-tap"
     description: "Yet another Homebrew tap"
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-10"
   - name: "UnityFontSync"
     title: "UnityFontSync"
     description: "Configurable glyph fallback and TextMeshPro font synchronization for Unity Mono games."
@@ -101,14 +101,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-28"
-  - name: "morphe-patches"
-    title: "morphe-patches"
-    description: "Yet another Morphe Patches"
-    language: "Kotlin"
-    topics: []
-    stars_fact: 26
-    first_seen: null
-    last_push: "2026-11-21"
   - name: "scoop-bucket"
     title: "scoop-bucket"
     description: "Yet another Scoop bucket"
@@ -116,7 +108,7 @@ repos:
     topics: []
     stars_fact: 6
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-11"
   - name: "pi-packages"
     title: "pi-packages"
     description: "Yet another Pi packages"
@@ -124,7 +116,7 @@ repos:
     topics: []
     stars_fact: 8
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-11"
 ---
 
 # zeldrisho

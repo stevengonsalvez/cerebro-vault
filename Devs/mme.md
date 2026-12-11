@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [2, 1, 4, 11, 6, 3, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 0, 5, 11, 5, 3, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -107,14 +107,6 @@ repos:
     stars_fact: 4
     first_seen: null
     last_push: "2024-05-20"
-  - name: "codesnob"
-    title: "codesnob"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-22"
   - name: "langforge"
     title: "langforge"
     description: "A Toolkit for Creating and Deploying LangChain Apps"
@@ -139,6 +131,26 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-07-14"
+  - name: "beakjs"
+    title: "beakjs"
+    description: "🐦 Custom conversational assistants for your React app."
+    language: "TypeScript"
+    topics:
+      - "assistant"
+      - "chatbot"
+      - "chatgpt"
+      - "copilot"
+      - "frontend"
+      - "gpt-4"
+      - "javascript"
+      - "openai"
+      - "react"
+      - "reactjs"
+      - "typescript"
+      - "web"
+    stars_fact: 208
+    first_seen: null
+    last_push: "2023-12-12"
 ---
 
 # mme

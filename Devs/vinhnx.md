@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [1, 2, 5, 3, 2, 3, 0, 0, 0, 0, 2, 0, 0]
+pushes_per_week: [2, 2, 5, 2, 2, 3, 0, 0, 0, 0, 2, 0, 2]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
     pushes: 2
     distinct_repos: 1
     active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
+  "30d":
+    pushes: 4
+    distinct_repos: 1
+    active_days: 2
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 18
+    pushes: 20
     distinct_repos: 3
-    active_days: 15
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.2000
-  repo_per_active_day: 0.2000
+  push_per_day: 1.2500
+  repo_per_active_day: 0.1875
   not_owned_ratio: 0.0000
   basename_concentration: 0.3333
   shapes: []
@@ -49,14 +49,6 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
     pushes: 2
     distinct_repos: 1
     pushes_per_repo: 2.0000
@@ -64,22 +56,30 @@ facets:
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
+  "30d":
+    pushes: 4
+    distinct_repos: 1
+    pushes_per_repo: 4.0000
+    active_days: 2
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 18
+    pushes: 20
     distinct_repos: 3
-    pushes_per_repo: 6.0000
-    active_days: 15
+    pushes_per_repo: 6.6667
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "VTCode"
     title: "VTCode"
-    description: "VT Code is an open-source coding agent for everyone"
+    description: "VT Code is an open-source agent harness."
     language: "Rust"
     topics:
       - "acp"
@@ -92,9 +92,9 @@ repos:
       - "rust"
       - "tui"
       - "webmcp"
-    stars_fact: 923
+    stars_fact: 931
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-11"
   - name: "homebrew-tap"
     title: "homebrew-tap"
     description: "My homebrew tap formula"
@@ -102,7 +102,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-10"
   - name: "Clendar"
     title: "Clendar"
     description: "Clendar - Minimal Calendar app. Written in SwiftUI."
@@ -169,6 +169,6 @@ repos:
 
 # vinhnx
 
-18 pushes across 3 repositories on 15 active days in the last 90 days of public GitHub push activity.
+20 pushes across 3 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/vinhnx

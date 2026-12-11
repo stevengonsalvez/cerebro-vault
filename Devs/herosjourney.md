@@ -10,36 +10,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "a50b0e08dbaee74a"
-pushes_per_week: [4, 8, 10, 7, 21, 1, 0, 0, 0, 1, 1, 0, 2]
+pushes_per_week: [4, 8, 12, 5, 21, 1, 0, 0, 0, 2, 0, 0, 4]
 windows:
   "7d":
-    pushes: 2
-    distinct_repos: 1
-    active_days: 2
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
     pushes: 4
-    distinct_repos: 1
-    active_days: 4
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    distinct_repos: 2
+    active_days: 3
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "30d":
+    pushes: 6
+    distinct_repos: 2
+    active_days: 5
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 55
+    pushes: 57
     distinct_repos: 3
-    active_days: 22
+    active_days: 23
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.5000
-  repo_per_active_day: 0.1364
+  push_per_day: 2.4783
+  repo_per_active_day: 0.1304
   not_owned_ratio: 0.3333
   basename_concentration: 0.6667
   shapes: []
@@ -50,32 +50,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
-    distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 2
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
     pushes: 4
-    distinct_repos: 1
-    pushes_per_repo: 4.0000
-    active_days: 4
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    distinct_repos: 2
+    pushes_per_repo: 2.0000
+    active_days: 3
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "30d":
+    pushes: 6
+    distinct_repos: 2
+    pushes_per_repo: 3.0000
+    active_days: 5
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 55
+    pushes: 57
     distinct_repos: 3
-    pushes_per_repo: 18.3333
-    active_days: 22
+    pushes_per_repo: 19.0000
+    active_days: 23
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "sf-beach-terraform"
@@ -130,6 +130,6 @@ repos:
 
 # herosjourney
 
-55 pushes across 3 repositories on 22 active days in the last 90 days of public GitHub push activity.
+57 pushes across 3 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/herosjourney

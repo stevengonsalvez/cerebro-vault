@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [35, 97, 27, 53, 21, 16, 31, 0, 4, 3, 7, 6, 0]
+pushes_per_week: [47, 86, 32, 48, 18, 16, 31, 1, 3, 3, 12, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 300
+    pushes: 298
     distinct_repos: 2
     active_days: 47
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.3830
+  push_per_day: 6.3404
   repo_per_active_day: 0.0426
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 300
+    pushes: 298
     distinct_repos: 2
-    pushes_per_repo: 150.0000
+    pushes_per_repo: 149.0000
     active_days: 47
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -129,6 +129,6 @@ repos:
 
 # derekbreden
 
-300 pushes across 2 repositories on 47 active days in the last 90 days of public GitHub push activity.
+298 pushes across 2 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/derekbreden

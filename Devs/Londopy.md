@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [2, 60, 10, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 65, 5, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,72 +77,34 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "ham-radio-tools"
-    title: "ham-radio-tools"
-    description: "Home for my amateur radio projects: modems, Winlink tools, packet experiments and site monitoring"
-    language: "PowerShell"
+  - name: "gesture-synth"
+    title: "gesture-synth"
+    description: "A chord instrument you play with your hands in front of a camera"
+    language: "TypeScript"
     topics:
-      - "amateur-radio"
-      - "aredn"
-      - "ham-radio"
-      - "modem"
-      - "packet-radio"
-      - "winlink"
-    stars_fact: 1
+      - "gesture-control"
+      - "gesture-detection"
+      - "gesture-recognition"
+      - "gleam"
+      - "mediapipe"
+      - "music"
+      - "rust"
+      - "svelte"
+      - "tauri"
+      - "zig"
+    stars_fact: 3
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "python-libraries"
-    title: "python-libraries"
-    description: "Home for my Python libraries, each one a pip install away"
-    language: null
-    topics:
-      - "pypi"
-      - "python"
-      - "python-library"
-    stars_fact: 1
+    last_push: "2026-09-14"
+  - name: "capture-bypass"
+    title: "capture-bypass"
+    description: "DLL injection tool to bypass screen-capture protection on Windows 10/11"
+    language: "Rust"
+    topics: []
+    stars_fact: 66
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "medical-tools"
-    title: "medical-tools"
-    description: "Home for my medical projects: drug dosing, clinical scores, a point-of-care app and a research model"
-    language: null
-    topics:
-      - "clinical-decision-support"
-      - "emergency-medicine"
-      - "ems"
-      - "python"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-01"
-  - name: "security-tools"
-    title: "security-tools"
-    description: "Home for my security projects: control-system defense, randomness analysis and Windows internals"
-    language: null
-    topics:
-      - "blue-team"
-      - "ics-security"
-      - "ot-security"
-      - "security-tools"
-      - "windows"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-01"
-  - name: "mountain-tools"
-    title: "mountain-tools"
-    description: "Home for my snow, avalanche-terrain and climbing projects: what each one is and where to find it"
-    language: null
-    topics:
-      - "avalanche"
-      - "backcountry-skiing"
-      - "climbing"
-      - "ski-touring"
-      - "snowpack"
-      - "southern-california"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-01"
-  - name: "socal-snow"
-    title: "socal-snow"
+    last_push: "2026-07-12"
+  - name: "snowrose"
+    title: "snowrose"
     description: "Hourly snowpack model runs on real weather for Southern California touring peaks. Experimental and unvalidated, not an avalanche forecast."
     language: "Python"
     topics:
@@ -158,7 +120,56 @@ repos:
       - "weather"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-11"
+  - name: "snow-pit-tests"
+    title: "snow-pit-tests"
+    description: "Interactive 3D walkthrough of snow pit stability tests"
+    language: "HTML"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "ridgewarden-health"
+    title: "ridgewarden-health"
+    description: "Service health checker for AREDN meshes: probes every advertised service from every site and says what's really up"
+    language: "Rust"
+    topics:
+      - "alerting"
+      - "amateur-radio"
+      - "aredn"
+      - "ham-radio"
+      - "mesh-network"
+      - "meshchat"
+      - "monitoring"
+      - "raspberry-pi"
+      - "ridgewarden"
+      - "rust"
+      - "service-health"
+      - "uptime-monitor"
+      - "winlink"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-24"
+  - name: "ridgewarden-library"
+    title: "ridgewarden-library"
+    description: "Offline library for AREDN meshes: Wikipedia, regional maps and NWS alerts fetched once and mirrored to every site"
+    language: "JavaScript"
+    topics:
+      - "amateur-radio"
+      - "aredn"
+      - "ham-radio"
+      - "kiwix"
+      - "mesh-network"
+      - "offline-first"
+      - "pmtiles"
+      - "raspberry-pi"
+      - "ridgewarden"
+      - "rust"
+      - "weather-alerts"
+      - "wikipedia"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-23"
 ---
 
 # Londopy

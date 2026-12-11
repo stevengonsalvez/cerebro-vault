@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "c47cbc7eb3e22410"
-pushes_per_week: [73, 201, 153, 76, 54, 51, 105, 0, 2, 13, 19, 3, 15]
+pushes_per_week: [99, 196, 139, 77, 40, 51, 105, 0, 2, 15, 17, 6, 21]
 windows:
   "7d":
-    pushes: 15
+    pushes: 24
     distinct_repos: 2
-    active_days: 5
+    active_days: 6
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 51
+    pushes: 60
     distinct_repos: 5
-    active_days: 16
+    active_days: 17
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 765
+    pushes: 768
     distinct_repos: 42
     active_days: 56
     repos_not_owned: 32
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 24
 automation:
   state: "clear"
-  push_per_day: 13.6607
+  push_per_day: 13.7143
   repo_per_active_day: 0.7500
   not_owned_ratio: 0.7619
   basename_concentration: 0.5476
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 15
+    pushes: 24
     distinct_repos: 2
-    pushes_per_repo: 7.5000
-    active_days: 5
+    pushes_per_repo: 12.0000
+    active_days: 6
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 51
+    pushes: 60
     distinct_repos: 5
-    pushes_per_repo: 10.2000
-    active_days: 16
+    pushes_per_repo: 12.0000
+    active_days: 17
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 765
+    pushes: 768
     distinct_repos: 42
-    pushes_per_repo: 18.2143
+    pushes_per_repo: 18.2857
     active_days: 56
     repos_not_owned: 32
     not_owned_basenames: 11
@@ -102,9 +102,50 @@ repos:
       - "openrouter"
       - "proxy"
       - "typescript"
-    stars_fact: 18876
+    stars_fact: 18988
     first_seen: "2026-08-09T06:00:06.171867+00:00"
-    last_push: "2026-12-04"
+    last_push: "2026-12-10"
+  - name: "codexclaw"
+    title: "codexclaw"
+    description: "Development discipline + multi-model subagents for OpenAI Codex — 13 dev skills, PABCD workflow, repo map, recall, skill search. Single plugin, no external harness."
+    language: "TypeScript"
+    topics:
+      - "ai-agents"
+      - "codex"
+      - "codex-plugin"
+      - "codex-skills"
+      - "dev-skills"
+      - "developer-tools"
+      - "multi-agent"
+      - "openai-codex"
+      - "pabcd"
+      - "repo-map"
+      - "subagents"
+      - "workflow-automation"
+    stars_fact: 57
+    first_seen: null
+    last_push: "2026-11-22"
+  - name: "aside-skill"
+    title: "aside-skill"
+    description: "Codex skill for driving the Aside browser CLI without triggering unrecoverable hangs"
+    language: "PowerShell"
+    topics: []
+    stars_fact: 15
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "fuck-powershell"
+    title: "fuck-powershell"
+    description: "PowerShell landmine archive: reproducible cases where POSIX assumptions explode. With an installable agent skill + docs site."
+    language: "JavaScript"
+    topics:
+      - "agent-skills"
+      - "cross-platform"
+      - "gotchas"
+      - "powershell"
+      - "windows"
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-12-09"
   - name: "design-isms"
     title: "design-isms"
     description: "35 design -isms visual reference board with AI mockups, live examples, prompts, and component-level dev notes."
@@ -129,47 +170,10 @@ repos:
     stars_fact: 236
     first_seen: null
     last_push: "2026-10-16"
-  - name: "chat2local"
-    title: "chat2local"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-09-19"
-  - name: "noslopdesign"
-    title: "noslopdesign"
-    description: "Anti-slop design skills for coding agents: noslop-frontend builds pages that don't look AI-made, noslop-uiux sets the direction first. Korean-first, synced from CodexClaw."
-    language: "JavaScript"
-    topics:
-      - "agent-skills"
-      - "anti-slop"
-      - "claude-code"
-      - "codex"
-      - "design"
-      - "frontend"
-      - "korean"
-      - "ui-ux"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-30"
-  - name: "fuck-powershell"
-    title: "fuck-powershell"
-    description: "PowerShell landmine archive: reproducible cases where POSIX assumptions explode. With an installable agent skill + docs site."
-    language: "JavaScript"
-    topics:
-      - "agent-skills"
-      - "cross-platform"
-      - "gotchas"
-      - "powershell"
-      - "windows"
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-09-24"
 ---
 
 # lidge-jun
 
-765 pushes across 42 repositories on 56 active days in the last 90 days of public GitHub push activity.
+768 pushes across 42 repositories on 56 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/lidge-jun

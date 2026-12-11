@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [0, 3, 16, 0, 0, 0, 3, 0, 0, 0, 3, 0, 1]
+pushes_per_week: [0, 3, 16, 0, 0, 0, 3, 0, 0, 1, 2, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -82,33 +82,9 @@ repos:
     description: "Dynamic context pruning plugin for OpenCode - intelligently manages conversation context to optimize token usage"
     language: "TypeScript"
     topics: []
-    stars_fact: 4553
+    stars_fact: 4582
     first_seen: null
     last_push: "2026-12-03"
-  - name: "opencode-claude-usage"
-    title: "opencode-claude-usage"
-    description: "OpenCode Desktop plugin that shows your Claude subscription usage"
-    language: "Luau"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-02"
-  - name: "opencode-claude-agent"
-    title: "opencode-claude-agent"
-    description: "Experimental opencode plugin that runs Claude Code models through the Claude Agent SDK"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-27"
-  - name: "opencode-vim"
-    title: "opencode-vim"
-    description: "Vim-style editing and conversation navigation for OpenCode. Edit prompts, select and copy text, and browse your chats—all from the keyboard."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 94
-    first_seen: null
-    last_push: "2026-11-19"
   - name: "oc-tps"
     title: "oc-tps"
     description: "OpenCode plugin for viewing LLM Tokens Per Second (TPS) rates"
@@ -117,14 +93,38 @@ repos:
     stars_fact: 174
     first_seen: null
     last_push: "2026-09-27"
+  - name: "opencode-claude-usage"
+    title: "opencode-claude-usage"
+    description: "OpenCode Desktop plugin that shows your Claude subscription usage"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-07"
+  - name: "opencode-vim"
+    title: "opencode-vim"
+    description: "Vim-style editing and conversation navigation for OpenCode. Edit prompts, select and copy text, and browse your chats—all from the keyboard."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 95
+    first_seen: null
+    last_push: "2026-11-19"
   - name: "opencode-smart-title"
     title: "opencode-smart-title"
     description: "Auto-generate meaningful session titles for OpenCode conversations using AI"
     language: "TypeScript"
     topics: []
-    stars_fact: 56
+    stars_fact: 57
     first_seen: null
     last_push: "2025-12-25"
+  - name: "opencode-claude-agent"
+    title: "opencode-claude-agent"
+    description: "Experimental opencode plugin that runs Claude Code models through the Claude Agent SDK"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-27"
 ---
 
 # Tarquinen

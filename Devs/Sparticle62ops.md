@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "cf64edd36b9e7709"
-pushes_per_week: [0, 4, 10, 0, 0, 3, 0, 0, 0, 0, 9, 0, 0]
+pushes_per_week: [2, 2, 10, 0, 0, 3, 0, 0, 0, 0, 9, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,6 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "israce-probe"
-    title: "israce-probe"
-    description: "iOS 27.0.1 IOSurfaceRoot kernel UAF on-device repro probe (CVE-2026-112477)"
-    language: "Objective-C"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-20"
   - name: "pssa"
     title: "pssa"
     description: "PSSA: a non-transformer language model written from scratch in Rust. Recurrent state-space layer, episodic memory, self-modifying weights, CUDA training, and a full terminal dashboard."
@@ -96,9 +88,17 @@ repos:
       - "rust"
       - "state-space-model"
       - "tui"
-    stars_fact: 121
+    stars_fact: 122
     first_seen: "2026-09-30T06:02:10.916657+00:00"
-    last_push: "2026-11-19"
+    last_push: "2026-12-03"
+  - name: "israce-probe"
+    title: "israce-probe"
+    description: "iOS 27.0.1 IOSurfaceRoot kernel UAF on-device repro probe (CVE-2026-112477)"
+    language: "Objective-C"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-20"
   - name: "horizon-music-player"
     title: "horizon-music-player"
     description: null

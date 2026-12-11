@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "c60b77ce50fb8910"
-pushes_per_week: [33, 9, 69, 44, 73, 18, 17, 2, 2, 1, 0, 0, 1]
+pushes_per_week: [32, 8, 77, 43, 66, 18, 17, 2, 2, 1, 0, 0, 2]
 windows:
   "7d":
-    pushes: 1
+    pushes: 2
     distinct_repos: 1
-    active_days: 1
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 4
+    pushes: 5
     distinct_repos: 4
-    active_days: 4
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 269
+    pushes: 268
     distinct_repos: 28
     active_days: 42
     repos_not_owned: 7
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 6.4048
+  push_per_day: 6.3810
   repo_per_active_day: 0.6667
   not_owned_ratio: 0.2500
   basename_concentration: 0.2143
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
+    pushes: 2
     distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes_per_repo: 2.0000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 4
+    pushes: 5
     distinct_repos: 4
-    pushes_per_repo: 1.0000
-    active_days: 4
+    pushes_per_repo: 1.2500
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 269
+    pushes: 268
     distinct_repos: 28
-    pushes_per_repo: 9.6071
+    pushes_per_repo: 9.5714
     active_days: 42
     repos_not_owned: 7
     not_owned_basenames: 3
@@ -192,6 +192,6 @@ repos:
 
 # ruvnet
 
-269 pushes across 28 repositories on 42 active days in the last 90 days of public GitHub push activity.
+268 pushes across 28 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ruvnet

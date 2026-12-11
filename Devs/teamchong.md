@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "1320ae46b426dee5"
-pushes_per_week: [0, 0, 1, 0, 0, 6, 4, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 0, 0, 0, 6, 4, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,9 +82,9 @@ repos:
     description: "cut Claude Code token usage by rendering text context as images"
     language: "TypeScript"
     topics: []
-    stars_fact: 8044
+    stars_fact: 8070
     first_seen: "2026-07-06T06:00:04.675243+00:00"
-    last_push: "2026-12-02"
+    last_push: "2026-12-09"
   - name: "turboquant-wasm"
     title: "turboquant-wasm"
     description: "TurboQuant WASM SIMD vector compression — 3 bits/dim with fast dot product. Requires relaxed SIMD (Chrome 114+, Firefox 128+, Safari 18+, Node 20+)"

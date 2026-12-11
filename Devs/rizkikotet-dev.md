@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [0, 1, 4, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,17 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Mikhmon-Docker"
+    title: "Mikhmon-Docker"
+    description: "Docker untuk Mikhmon (MikroTik Hotspot Monitor)"
+    language: "PHP"
+    topics:
+      - "docker"
+      - "docker-compose"
+      - "mikhmon"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2025-05-15"
   - name: "valencystudio-filemanager"
     title: "valencystudio-filemanager"
     description: null
@@ -117,14 +128,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-09-05"
-  - name: "luci-theme-rtawrt"
-    title: "luci-theme-rtawrt"
-    description: "Theme OpenWrt Based NeoBird"
-    language: "CSS"
-    topics: []
-    stars_fact: 10
-    first_seen: null
-    last_push: "2025-05-15"
 ---
 
 # rizkikotet-dev

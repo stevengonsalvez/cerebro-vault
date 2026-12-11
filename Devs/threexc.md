@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [1, 1, 5, 0, 1, 4, 2, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 2, 4, 0, 1, 4, 2, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "oss-tools"
+    title: "oss-tools"
+    description: "A mix of tooling and test harnesses used in various projects"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-10"
   - name: "boardgarden"
     title: "boardgarden"
     description: "tgamblin's boardfarm repo, built for testing RISC-V development boards with Labgrid and Forgejo Actions"
@@ -84,7 +92,7 @@ repos:
     topics: []
     stars_fact: 4
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-07"
   - name: "meta-testv"
     title: "meta-testv"
     description: "Yocto-based testing distro for (meta-)riscv, because Poky is a reference"
@@ -108,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-11"
   - name: "yocto-test-durations"
     title: "yocto-test-durations"
     description: "Test result and duration tracker for https://git.yoctoproject.org/yocto-testresults/"
@@ -116,15 +124,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "labgrid-boardkit"
-    title: "labgrid-boardkit"
-    description: "A collection of board fixtures, strategies, and test suites for use with Labgrid"
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-10"
+    last_push: "2026-12-10"
 ---
 
 # threexc

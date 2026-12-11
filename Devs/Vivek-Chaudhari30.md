@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "4f795faf4eede06c"
-pushes_per_week: [0, 3, 0, 1, 0, 1, 3, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 1, 0, 1, 0, 1, 3, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -100,17 +100,9 @@ repos:
       - "swiftui"
       - "text-to-speech"
       - "voice-assistant"
-    stars_fact: 5
+    stars_fact: 10
     first_seen: null
-    last_push: "2026-12-03"
-  - name: "Swarm-Brain"
-    title: "Swarm-Brain"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-07"
   - name: "Paged_Serve"
     title: "Paged_Serve"
     description: "From-scratch LLM inference server: paged KV cache, continuous batching, prefix caching and a custom CUDA paged-attention kernel behind an OpenAI-compatible API. Golden-tested token-for-token against HuggingFace."
@@ -134,6 +126,14 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-02"
+  - name: "Swarm-Brain"
+    title: "Swarm-Brain"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "failure-driven-robot-learning"
     title: "failure-driven-robot-learning"
     description: "Data-efficient robotic learning through failure analysis, data attribution, targeted data acquisition, and iterative policy improvement."

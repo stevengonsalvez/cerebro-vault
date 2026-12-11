@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "31661aae5fd34dec"
-pushes_per_week: [1, 0, 19, 2, 0, 0, 0, 0, 0, 0, 3, 0, 0]
+pushes_per_week: [1, 3, 16, 2, 0, 0, 0, 0, 0, 0, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -102,35 +102,9 @@ repos:
       - "opencode"
       - "pi-coding-agent"
       - "subagents"
-    stars_fact: 43178
+    stars_fact: 43444
     first_seen: "2026-10-21T06:01:17.877066+00:00"
-    last_push: "2026-12-02"
-  - name: "financial-chat"
-    title: "financial-chat"
-    description: "A financial chat application powered by LangChain, OpenBB, and Claude 3 Opus."
-    language: "Python"
-    topics:
-      - "ai"
-      - "chatbot"
-      - "claude-3"
-      - "equities"
-      - "etfs"
-      - "finance"
-      - "financial-analysis"
-      - "fundamental-analysis"
-      - "indexes"
-      - "langchain"
-      - "langgraph"
-      - "openbb"
-      - "performance-analysis"
-      - "python"
-      - "sector-analysis"
-      - "stock-market"
-      - "streamlit"
-      - "technical-analysis"
-    stars_fact: 237
-    first_seen: null
-    last_push: "2025-08-10"
+    last_push: "2026-12-08"
   - name: "maverick-mcp"
     title: "maverick-mcp"
     description: "Stock market MCP server for Yahoo Finance data, technical analysis, portfolio tracking, and Python backtesting. Runs locally with no API key for core tools."
@@ -156,9 +130,35 @@ repos:
       - "stocks"
       - "technical-analysis"
       - "yfinance"
-    stars_fact: 737
+    stars_fact: 744
     first_seen: null
     last_push: "2026-11-13"
+  - name: "financial-chat"
+    title: "financial-chat"
+    description: "A financial chat application powered by LangChain, OpenBB, and Claude 3 Opus."
+    language: "Python"
+    topics:
+      - "ai"
+      - "chatbot"
+      - "claude-3"
+      - "equities"
+      - "etfs"
+      - "finance"
+      - "financial-analysis"
+      - "fundamental-analysis"
+      - "indexes"
+      - "langchain"
+      - "langgraph"
+      - "openbb"
+      - "performance-analysis"
+      - "python"
+      - "sector-analysis"
+      - "stock-market"
+      - "streamlit"
+      - "technical-analysis"
+    stars_fact: 236
+    first_seen: null
+    last_push: "2025-08-10"
   - name: "wshobson"
     title: "wshobson"
     description: "About Me"

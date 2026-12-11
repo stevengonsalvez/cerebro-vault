@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [0, 3, 6, 3, 3, 4, 6, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 3, 7, 2, 3, 4, 6, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -89,7 +89,7 @@ repos:
       - "sqlite"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-07"
   - name: "moonlake"
     title: "moonlake"
     description: "A pure-MoonBit, zero-FFI columnar SQL engine over CSV/Parquet — all 22 TPC-H queries pass against DuckDB, native and WebAssembly from one codebase."
@@ -120,7 +120,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-10"
   - name: "jumbit"
     title: "jumbit"
     description: "A MoonBit rewrite of zoxide — jump to directories in a few keystrokes. Frecency-ranked, 9-shell integration, agent-friendly JSON/TSV output."

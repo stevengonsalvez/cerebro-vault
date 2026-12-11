@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [22, 54, 53, 33, 21, 12, 5, 1, 0, 0, 1, 0, 0]
+pushes_per_week: [31, 50, 53, 27, 21, 12, 5, 1, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 202
+    pushes: 201
     distinct_repos: 20
-    active_days: 37
+    active_days: 36
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 5.4595
-  repo_per_active_day: 0.5405
+  push_per_day: 5.5833
+  repo_per_active_day: 0.5556
   not_owned_ratio: 0.2500
   basename_concentration: 0.1000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 202
+    pushes: 201
     distinct_repos: 20
-    pushes_per_repo: 10.1000
-    active_days: 37
+    pushes_per_repo: 10.0500
+    active_days: 36
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 37 active days in 90d — pass"
+  - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "proven-tokens"
@@ -176,6 +176,6 @@ repos:
 
 # aaronjmars
 
-202 pushes across 20 repositories on 37 active days in the last 90 days of public GitHub push activity.
+201 pushes across 20 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/aaronjmars

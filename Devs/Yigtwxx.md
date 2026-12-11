@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "541318303a272608"
 pushes_per_week: [1, 0, 3, 11, 2, 0, 0, 0, 0, 1, 2, 0, 0]
@@ -77,36 +77,6 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "AuraPet"
-    title: "AuraPet"
-    description: null
-    language: "TypeScript"
-    topics:
-      - "ai"
-      - "model"
-      - "nextjs"
-      - "python"
-      - "sentiment-analysis"
-      - "typescript"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-03"
-  - name: "awesome-claude-multi-agent"
-    title: "awesome-claude-multi-agent"
-    description: "A curated list of frameworks, patterns, and research for orchestrating multi-agent systems built on Claude, including subagent collections and primary sources from Anthropic."
-    language: "Shell"
-    topics:
-      - "agent-orchestration"
-      - "ai-agents"
-      - "anthropic"
-      - "awesome"
-      - "awesome-list"
-      - "claude"
-      - "llm"
-      - "multi-agent"
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-11-23"
   - name: "awesome-rag-production"
     title: "awesome-rag-production"
     description: "A curated list of battle-tested tools, frameworks, and best practices for building scalable, production-grade Retrieval-Augmented Generation (RAG) systems."
@@ -132,7 +102,65 @@ repos:
       - "rag"
       - "retrieval-augmented-generation"
       - "vector-database"
-    stars_fact: 302
+    stars_fact: 304
+    first_seen: null
+    last_push: "2026-12-11"
+  - name: "awesome-claude-multi-agent"
+    title: "awesome-claude-multi-agent"
+    description: "A curated list of frameworks, patterns, and research for orchestrating multi-agent systems built on Claude, including subagent collections and primary sources from Anthropic."
+    language: "Shell"
+    topics:
+      - "agent-orchestration"
+      - "ai-agents"
+      - "anthropic"
+      - "awesome"
+      - "awesome-list"
+      - "claude"
+      - "llm"
+      - "multi-agent"
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-11-23"
+  - name: "OracleX"
+    title: "OracleX"
+    description: "Open-source financial intelligence terminal for equities, Borsa İstanbul and digital assets. Real-time market data, LLM news analysis and a ChromaDB vector memory on a provider-agnostic reasoning layer — local via Ollama or a dozen cloud providers. Next.js 15 and FastAPI."
+    language: "Python"
+    topics:
+      - "ai"
+      - "ai-finance"
+      - "chromadb"
+      - "cryptocurrency"
+      - "fastapi"
+      - "financial-analysis"
+      - "llm"
+      - "market-data"
+      - "nextjs"
+      - "ollama"
+      - "python"
+      - "rag"
+      - "sentiment-analysis"
+      - "stocks"
+      - "supabase"
+      - "trading"
+      - "tradingview"
+      - "typescript"
+      - "vector-database"
+      - "websocket"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-10"
+  - name: "AuraPet"
+    title: "AuraPet"
+    description: null
+    language: "TypeScript"
+    topics:
+      - "ai"
+      - "model"
+      - "nextjs"
+      - "python"
+      - "sentiment-analysis"
+      - "typescript"
+    stars_fact: 1
     first_seen: null
     last_push: "2026-12-03"
   - name: "Yigtwxx"
@@ -151,7 +179,7 @@ repos:
       - "rag"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-11"
   - name: "J.A.R.V.I.S"
     title: "J.A.R.V.I.S"
     description: "J.A.R.V.I.S: An AI-powered Open Source Intelligence (OSINT) system. It orchestrates deep web scraping and local LLMs to autonomously generate comprehensive intelligence dossiers."
@@ -178,34 +206,6 @@ repos:
     stars_fact: 14
     first_seen: null
     last_push: "2026-11-27"
-  - name: "proofpath"
-    title: "proofpath"
-    description: "Verify that the sources behind a claim actually say what the claim says — citation existence, retraction and entailment checks in one offline-first CLI."
-    language: "Python"
-    topics:
-      - "academic-writing"
-      - "citation-analysis"
-      - "cli"
-      - "crossref"
-      - "entailment"
-      - "fact-checking"
-      - "misinformation"
-      - "natural-language-processing"
-      - "nli"
-      - "open-science"
-      - "openalex"
-      - "peer-review"
-      - "python"
-      - "rag"
-      - "research-integrity"
-      - "retraction-watch"
-      - "retrieval-augmented-generation"
-      - "textual"
-      - "tui"
-      - "typer"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-29"
 ---
 
 # Yigtwxx

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [0, 0, 0, 0, 1, 0, 22, 0, 4, 7, 15, 1, 6]
+pushes_per_week: [0, 0, 0, 0, 1, 0, 22, 2, 2, 8, 15, 1, 5]
 windows:
   "7d":
     pushes: 6
@@ -77,6 +77,14 @@ reasons:
   - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "agent-harness-lab"
+    title: "agent-harness-lab"
+    description: "Evidence-driven agent harness diagnosis, process mining, and paired evaluation"
+    language: "Python"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-04"
   - name: "lazysh"
     title: "lazysh"
     description: "Cross-platform SSH terminal and AI coding-agent workspace for Android, iOS, macOS, Linux and Windows. Built with Rust, Tauri 2, React and xterm.js."
@@ -100,15 +108,7 @@ repos:
       - "tmux"
     stars_fact: 7
     first_seen: null
-    last_push: "2026-12-03"
-  - name: "agent-harness-lab"
-    title: "agent-harness-lab"
-    description: "Evidence-driven agent harness diagnosis, process mining, and paired evaluation"
-    language: "Python"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-28"
+    last_push: "2026-12-11"
   - name: "oh-my-grok"
     title: "oh-my-grok"
     description: "oh-my-grok: Essential productivity plugin for Grok Build CLI — skill gate, Ralph & Ultrawork loops, todo/boulder continuation, handoff, unified Stop chain (oh-my-openagent inspired)"

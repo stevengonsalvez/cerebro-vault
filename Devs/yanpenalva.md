@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "4138778ebbc75ba6"
 pushes_per_week: [1, 1, 2, 0, 29, 3, 0, 1, 0, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "context-spec-develop"
+    title: "context-spec-develop"
+    description: "An agent-neutral, conversation-first development kit—from context to verified production change."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-10-21"
   - name: "strict-code"
     title: "strict-code"
     description: "Code writing and review standards skill (style, limits, security, tests, process)."
@@ -103,7 +111,7 @@ repos:
       - "shell-script"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-09"
   - name: "hybrid-infra-observability"
     title: "hybrid-infra-observability"
     description: "Hybrid nodes (Compose+Ansible) with a Kubernetes observability loop: every hardening control has an observable signal."
@@ -124,14 +132,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-26"
-  - name: "starter-kit-frontend"
-    title: "starter-kit-frontend"
-    description: "Vue 3 starter kit with Vue, Quasar, TypeScript, and automated testing."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-03"
 ---
 
 # yanpenalva

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "c5d31b731e2b133d"
-pushes_per_week: [3, 7, 2, 3, 1, 0, 2, 0, 0, 1, 2, 0, 0]
+pushes_per_week: [4, 6, 2, 3, 1, 0, 2, 0, 0, 1, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,16 +77,6 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "webskills"
-    title: "webskills"
-    description: "WebSkills turns any webpage into an agent skill - npx webskills"
-    language: "Rust"
-    topics:
-      - "agent-skills"
-      - "skills"
-    stars_fact: 9
-    first_seen: null
-    last_push: "2026-03-08"
   - name: "tambourine-voice"
     title: "tambourine-voice"
     description: "Your personal voice interface for any app. Speak naturally and your words appear wherever your cursor is, with fully customizable AI voice dictation. Open source alternative to Wispr Flow."
@@ -107,7 +97,7 @@ repos:
       - "windows"
     stars_fact: 396
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-07"
   - name: "simple-chromium-ai"
     title: "simple-chromium-ai"
     description: "TypeScript library for Local LLM in Chromium browsers"
@@ -120,9 +110,19 @@ repos:
       - "gemini-nano-in-chrome"
       - "local-llm"
       - "typescript"
-    stars_fact: 270
+    stars_fact: 269
     first_seen: null
     last_push: "2026-08-11"
+  - name: "webskills"
+    title: "webskills"
+    description: "WebSkills turns any webpage into an agent skill - npx webskills"
+    language: "Rust"
+    topics:
+      - "agent-skills"
+      - "skills"
+    stars_fact: 9
+    first_seen: null
+    last_push: "2026-03-08"
   - name: "gemini-4-motionbricks"
     title: "gemini-4-motionbricks"
     description: "Gemini 4 Argon with MotionBricks"

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [4, 12, 11, 13, 16, 4, 0, 0, 0, 0, 1, 2, 1]
+pushes_per_week: [7, 14, 8, 11, 16, 4, 0, 0, 0, 1, 0, 2, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,12 +77,20 @@ reasons:
   - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "fastq"
+    title: "fastq"
+    description: "Fast, in memory work queue"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1142
+    first_seen: null
+    last_push: "2026-12-10"
   - name: "autocannon"
     title: "autocannon"
     description: "fast HTTP/1.1 benchmarking tool written in Node.js"
     language: "JavaScript"
     topics: []
-    stars_fact: 8549
+    stars_fact: 8555
     first_seen: null
     last_push: "2026-11-16"
   - name: "skills"
@@ -90,43 +98,33 @@ repos:
     description: "My own collection of skills for modern Node.js development"
     language: "TypeScript"
     topics: []
-    stars_fact: 1984
+    stars_fact: 1986
     first_seen: null
-    last_push: "2026-11-16"
-  - name: "reusify"
-    title: "reusify"
-    description: "Reuse objects and functions with style"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 187
-    first_seen: null
-    last_push: "2026-02-09"
-  - name: "fastify-api"
-    title: "fastify-api"
-    description: "A radically simple API routing and method injection plugin for Fastify."
-    language: "JavaScript"
-    topics:
-      - "fastify"
-      - "fastify-plugin"
-    stars_fact: 24
-    first_seen: null
-    last_push: "2026-01-22"
-  - name: "msgpack5"
-    title: "msgpack5"
-    description: "A msgpack v5 implementation for node.js, with extension points / msgpack.org[Node]"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 503
-    first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-09"
   - name: "githuman"
     title: "githuman"
     description: "Keep the Human in the Loop of coding"
     language: "TypeScript"
     topics: []
-    stars_fact: 259
+    stars_fact: 262
     first_seen: null
     last_push: "2026-04-12"
+  - name: "nodejs-download-stats"
+    title: "nodejs-download-stats"
+    description: "Node.js Download Statistics"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 21
+    first_seen: null
+    last_push: "2026-02-13"
+  - name: "fastify-astro"
+    title: "fastify-astro"
+    description: "Let's wrap Astro in a Fastify plugin"
+    language: null
+    topics: []
+    stars_fact: 24
+    first_seen: null
+    last_push: "2023-01-27"
 ---
 
 # mcollina

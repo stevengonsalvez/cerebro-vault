@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "16389f32495280ea"
 pushes_per_week: [2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -89,9 +89,17 @@ repos:
       - "cli"
       - "coding"
       - "skills"
-    stars_fact: 693
+    stars_fact: 692
     first_seen: null
     last_push: "2026-05-21"
+  - name: "dayring-mono"
+    title: "dayring-mono"
+    description: "PaperMono application platform"
+    language: "C++"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-09-22"
   - name: "cli-gpt"
     title: "cli-gpt"
     description: "Translate human language to command line using ChatGPT."
@@ -139,26 +147,6 @@ repos:
     stars_fact: 672
     first_seen: null
     last_push: "2023-03-07"
-  - name: "air-charger"
-    title: "air-charger"
-    description: "AirCharger is an ESP32 based QI wireless charger. With Bluetooth connectivity, you can always check the battery level and other useful information from the built-in display."
-    language: "C++"
-    topics:
-      - "arduino"
-      - "battery"
-      - "ble"
-      - "bluetooth"
-      - "charger"
-      - "esp32"
-      - "iot"
-      - "oled"
-      - "platformio"
-      - "power"
-      - "qi"
-      - "wireless"
-    stars_fact: 18
-    first_seen: null
-    last_push: "2019-09-17"
 ---
 
 # MagicCube

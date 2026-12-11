@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "0eec722f11509f67"
   - "3cb7ff1cdcf97c6b"
@@ -19,33 +19,33 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [31, 44, 39, 4, 0, 4, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [47, 29, 39, 1, 0, 4, 0, 0, 0, 0, 0, 0, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 122
+    pushes: 121
     distinct_repos: 44
-    active_days: 20
+    active_days: 21
     repos_not_owned: 32
     not_owned_basenames: 32
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.1000
-  repo_per_active_day: 2.2000
+  push_per_day: 5.7619
+  repo_per_active_day: 2.0952
   not_owned_ratio: 0.7273
   basename_concentration: 0.0455
   shapes: []
@@ -56,32 +56,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 122
+    pushes: 121
     distinct_repos: 44
-    pushes_per_repo: 2.7727
-    active_days: 20
+    pushes_per_repo: 2.7500
+    active_days: 21
     repos_not_owned: 32
     not_owned_basenames: 32
     not_owned_owners: 1
 reasons:
   - "provenance: 7 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "claude-router"
@@ -221,6 +221,6 @@ repos:
 
 # roli-lpci
 
-122 pushes across 44 repositories on 20 active days in the last 90 days of public GitHub push activity.
+121 pushes across 44 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/roli-lpci

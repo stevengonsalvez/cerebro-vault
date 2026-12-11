@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [9, 5, 6, 11, 6, 12, 1, 0, 0, 0, 1, 1, 0]
+pushes_per_week: [10, 8, 3, 10, 6, 12, 1, 0, 0, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,12 +77,20 @@ reasons:
   - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "aoc2026"
+    title: "aoc2026"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
   - name: "ultrafaster"
     title: "ultrafaster"
     description: "The world's fastest Python type checker, implemented in raw ARM64 assembly."
     language: "C++"
     topics: []
-    stars_fact: 6
+    stars_fact: 8
     first_seen: null
     last_push: "2026-08-05"
   - name: "typeshed-stats"
@@ -96,7 +104,7 @@ repos:
       - "typing"
     stars_fact: 15
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-11"
   - name: "ty-redundant-conditions-talk"
     title: "ty-redundant-conditions-talk"
     description: "Source code and interactive demos for a talk on ty redundant-condition rules."
@@ -121,14 +129,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-06-23"
-  - name: "aoc-2024"
-    title: "aoc-2024"
-    description: "Solutions for Advent of Code 2024"
-    language: "Rust"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-04-30"
 ---
 
 # AlexWaygood

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [0, 2, 8, 12, 5, 3, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 3, 9, 9, 5, 3, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -85,9 +85,9 @@ repos:
       - "docker"
       - "openai"
       - "opencode"
-    stars_fact: 15
+    stars_fact: 16
     first_seen: null
-    last_push: "2026-11-13"
+    last_push: "2026-12-10"
   - name: "arrmate"
     title: "arrmate"
     description: "A companion app for Radarr and Sonarr instances."
@@ -118,7 +118,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-10"
   - name: "opencode-mem"
     title: "opencode-mem"
     description: "Memory persistence between sessions in project scope for opencode"
@@ -137,7 +137,7 @@ repos:
       - "openai"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-10-23"
+    last_push: "2026-12-10"
 ---
 
 # lucasliet

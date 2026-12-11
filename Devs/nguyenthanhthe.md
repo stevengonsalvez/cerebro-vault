@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [2, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 1]
+pushes_per_week: [2, 0, 0, 0, 0, 1, 7, 0, 0, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -81,18 +81,38 @@ repos:
     title: "vibecode-anything"
     description: "Vibecode any app from any reference — piece by piece, differentially verified against an automated oracle at every step."
     language: "TypeScript"
-    topics: []
+    topics:
+      - "ai-agents"
+      - "claude-code"
+      - "cursor"
+      - "differential-testing"
+      - "github-actions"
+      - "graphql"
+      - "mcp"
+      - "openapi"
+      - "sarif"
+      - "typescript"
+      - "vibecoding"
+      - "zero-dependencies"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-03"
-  - name: "Micromouse"
-    title: "Micromouse"
-    description: "Autonomous STM32F411 Micromouse Robot (VNU-UET ELT3240) — Top 2 Achievement: 4.28s (after Top 1: 3.88s) | Firmware Frozen v1.0"
+    last_push: "2026-12-08"
+  - name: "chude9_4g_benchmark"
+    title: "chude9_4g_benchmark"
+    description: null
     language: "Python"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-04"
+  - name: "Micromouse"
+    title: "Micromouse"
+    description: "Autonomous STM32F411 Micromouse Robot (VNU-UET ELT3240) — Top 2 Achievement: 4.28s (after Top 1: 3.88s) | Firmware Frozen v1.0"
+    language: "C"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
   - name: "antigravity-motion-studio"
     title: "antigravity-motion-studio"
     description: "Interactive showcase & workbench for the 20-tool Antigravity + Gemini 4 Neon Video & Motion Graphics stack"
@@ -100,7 +120,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-04"
   - name: "aurora-world"
     title: "aurora-world"
     description: "GPU-accelerated browser-native 3D open world built with Three.js WebGPU & TSL"
@@ -112,7 +132,7 @@ repos:
       - "webgpu-shaders"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-04"
   - name: "survival-venture-01"
     title: "survival-venture-01"
     description: "ZeroEgress DevSec Suite — 100% client-side PII/HAR/AI-prompt sanitizer (RedacTrail) & GitHub Actions/Docker/K8s security + 2026 CI cost auditor (PipeGuard)"
@@ -141,31 +161,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-28"
-  - name: "sovana"
-    title: "sovana"
-    description: "Zero-dependency NASA JPL DE440s ephemeris, bi-temporal Vietnam GIS (63<->34), lunisolar calendar, Zi Wei Dou Shu/Bazi/I-Ching kernel & MCP server (TS + Python lockstep)"
-    language: "Python"
-    topics:
-      - "agent-skills"
-      - "astronomy"
-      - "bazi"
-      - "claude-code"
-      - "codex"
-      - "cursor-plugin"
-      - "iching"
-      - "jpl-de440"
-      - "lunar-calendar"
-      - "mcp-server"
-      - "model-context-protocol"
-      - "opencode"
-      - "python"
-      - "typescript"
-      - "vietnam"
-      - "vietnam-gis"
-      - "ziwei-doushu"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-26"
 ---
 
 # nguyenthanhthe

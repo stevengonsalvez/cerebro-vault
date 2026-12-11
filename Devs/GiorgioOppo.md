@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "3eacb4655aba2497"
 pushes_per_week: [3, 3, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0]
@@ -127,7 +127,7 @@ repos:
       - "vanilla-javascript"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-04"
   - name: "PDF-Edit-View"
     title: "PDF-Edit-View"
     description: "PDF-Edit&View — CartaPDF: free offline Swift PDF editor for macOS, Apple frameworks only. PDF/A validation remains partial."

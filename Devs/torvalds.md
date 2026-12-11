@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "8a1948cc7f7c09c4"
-pushes_per_week: [0, 3, 4, 4, 3, 2, 1, 0, 0, 0, 0, 0, 1]
+pushes_per_week: [1, 3, 4, 3, 3, 2, 1, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 1
@@ -82,17 +82,41 @@ repos:
     description: "Linux kernel source tree"
     language: "C"
     topics: []
-    stars_fact: 257335
+    stars_fact: 257740
     first_seen: "2026-08-23T06:00:01.522669+00:00"
-    last_push: "2026-12-03"
+    last_push: "2026-12-11"
   - name: "GuitarPedal"
     title: "GuitarPedal"
     description: "Linus learns analog circuits"
     language: "C"
     topics: []
-    stars_fact: 2538
+    stars_fact: 2549
     first_seen: null
     last_push: "2026-11-06"
+  - name: "uemacs"
+    title: "uemacs"
+    description: "Random version of microemacs with my private modificatons"
+    language: "C"
+    topics: []
+    stars_fact: 2217
+    first_seen: null
+    last_push: "2026-08-06"
+  - name: "AudioNoise"
+    title: "AudioNoise"
+    description: "Random digital audio effects"
+    language: "C"
+    topics: []
+    stars_fact: 4546
+    first_seen: null
+    last_push: "2026-05-08"
+  - name: "ScrollWheel"
+    title: "ScrollWheel"
+    description: "Minimalist RP2350 magnetic sensor scroll wheel toy project"
+    language: "C"
+    topics: []
+    stars_fact: 391
+    first_seen: null
+    last_push: "2026-06-02"
   - name: "HunspellColorize"
     title: "HunspellColorize"
     description: "Wrapper around 'less' to colorize spelling mistakes using Hunspell"
@@ -101,30 +125,6 @@ repos:
     stars_fact: 406
     first_seen: null
     last_push: "2026-01-19"
-  - name: "AudioNoise"
-    title: "AudioNoise"
-    description: "Random digital audio effects"
-    language: "C"
-    topics: []
-    stars_fact: 4540
-    first_seen: null
-    last_push: "2026-05-08"
-  - name: "uemacs"
-    title: "uemacs"
-    description: "Random version of microemacs with my private modificatons"
-    language: "C"
-    topics: []
-    stars_fact: 2211
-    first_seen: null
-    last_push: "2026-08-06"
-  - name: "test-tlb"
-    title: "test-tlb"
-    description: "Stupid memory latency and TLB tester"
-    language: "C"
-    topics: []
-    stars_fact: 1096
-    first_seen: null
-    last_push: "2024-08-19"
 ---
 
 # torvalds

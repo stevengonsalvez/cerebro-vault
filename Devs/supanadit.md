@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "59baa2731025f811"
 pushes_per_week: [0, 0, 0, 6, 5, 1, 1, 0, 0, 1, 0, 0, 0]
@@ -77,6 +77,40 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "geo-smart-system"
+    title: "geo-smart-system"
+    description: "Open Source Realtime Tracking System"
+    language: "Go"
+    topics:
+      - "api-rest"
+      - "geo-smart"
+      - "gin"
+      - "gin-gonic"
+      - "go"
+      - "golang"
+      - "realtime"
+      - "realtime-tracking"
+      - "rest-api"
+      - "server-sent-events"
+      - "sse"
+      - "tile38"
+      - "tracking-system"
+      - "tracking-system-for-vehicles"
+    stars_fact: 47
+    first_seen: null
+    last_push: "2022-09-10"
+  - name: "phpv"
+    title: "phpv"
+    description: "PHP Version Manager"
+    language: "Go"
+    topics:
+      - "bash"
+      - "php"
+      - "posix-compliant"
+      - "shell"
+    stars_fact: 10
+    first_seen: null
+    last_push: "2026-11-25"
   - name: "morse"
     title: "morse"
     description: "A comfortable GUI for the Pi + OpenCode"
@@ -87,21 +121,9 @@ repos:
       - "opencode"
       - "opencode-v2"
       - "pi"
-    stars_fact: 16
+    stars_fact: 17
     first_seen: "2026-10-21T06:01:21.528026+00:00"
-    last_push: "2026-11-30"
-  - name: "phpv"
-    title: "phpv"
-    description: "PHP Version Manager"
-    language: "Go"
-    topics:
-      - "bash"
-      - "php"
-      - "posix-compliant"
-      - "shell"
-    stars_fact: 9
-    first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-12-06"
   - name: "supanadit"
     title: "supanadit"
     description: "Github Secret"
@@ -128,20 +150,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-01"
-  - name: "ezx"
-    title: "ezx"
-    description: "Eazy Executor ?"
-    language: "Go"
-    topics:
-      - "docker"
-      - "docker-container"
-      - "init"
-      - "init-system"
-      - "linux"
-      - "pid1"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-13"
 ---
 
 # supanadit

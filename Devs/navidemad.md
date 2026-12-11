@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [14, 19, 42, 42, 7, 10, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [14, 30, 32, 41, 7, 10, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -91,7 +91,7 @@ repos:
       - "system-tests"
     stars_fact: 12
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-07"
   - name: "vicecity-gaps"
     title: "vicecity-gaps"
     description: "Digest quotidien des questions GTA VI sans bonne réponse vidéo"
@@ -123,7 +123,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-07"
   - name: "navidemad"
     title: "navidemad"
     description: null

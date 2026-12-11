@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [20, 17, 18, 14, 21, 15, 0, 0, 0, 1, 4, 0, 1]
+pushes_per_week: [23, 15, 18, 17, 16, 15, 0, 0, 0, 2, 3, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 111
+    pushes: 110
     distinct_repos: 9
-    active_days: 37
+    active_days: 36
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.0000
-  repo_per_active_day: 0.2432
+  push_per_day: 3.0556
+  repo_per_active_day: 0.2500
   not_owned_ratio: 0.3333
   basename_concentration: 0.2222
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 111
+    pushes: 110
     distinct_repos: 9
-    pushes_per_repo: 12.3333
-    active_days: 37
+    pushes_per_repo: 12.2222
+    active_days: 36
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 37 active days in 90d — pass"
+  - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pi-action"
@@ -139,6 +139,6 @@ repos:
 
 # cv
 
-111 pushes across 9 repositories on 37 active days in the last 90 days of public GitHub push activity.
+110 pushes across 9 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cv

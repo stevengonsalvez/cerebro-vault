@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "90688bf127241ceb"
-pushes_per_week: [0, 7, 4, 3, 4, 6, 8, 0, 0, 0, 1, 2, 0]
+pushes_per_week: [1, 8, 2, 3, 4, 6, 8, 0, 0, 0, 1, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -96,7 +96,7 @@ repos:
       - "windows"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-11"
   - name: "UniHub"
     title: "UniHub"
     description: "UniHub: headless identity, accounts and billing services for independent products"
@@ -104,7 +104,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-11"
   - name: "antigravity-skill"
     title: "antigravity-skill"
     description: "Codex skill for local collaboration with Antigravity Desktop"
@@ -128,7 +128,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-12-09"
   - name: "SuperVideo"
     title: "SuperVideo"
     description: "轻量视频制作技能：PPT、绘本、网页教程与教学动画，百炼配音、字幕和 BGM。"

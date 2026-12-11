@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "61c0da3a99e7cb28"
 pushes_per_week: [2, 2, 1, 3, 1, 0, 1, 0, 0, 0, 0, 0, 0]
@@ -87,17 +87,17 @@ repos:
       - "code-review"
       - "diff"
       - "pr-review"
-    stars_fact: 208
+    stars_fact: 214
     first_seen: "2026-10-11T06:01:22.164753+00:00"
-    last_push: "2026-12-02"
+    last_push: "2026-12-10"
   - name: "pi-inlineskill"
     title: "pi-inlineskill"
     description: "A pi-extension that enables inline /skill usage"
     language: "TypeScript"
     topics: []
-    stars_fact: 0
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-06"
   - name: "pydantic-ai-trace"
     title: "pydantic-ai-trace"
     description: null

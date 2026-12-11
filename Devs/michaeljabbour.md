@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [2, 6, 15, 12, 0, 3, 1, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [4, 11, 10, 10, 0, 3, 1, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,9 +77,17 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "amplifier-capability-cognitive-simulation"
+    title: "amplifier-capability-cognitive-simulation"
+    description: "Compare a behavioral hypothesis with a model prediction—without calling it a real participant."
+    language: "Python"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-02"
   - name: "amplifier-capability-security"
     title: "amplifier-capability-security"
-    description: "A portable agent skill for evidence-based security diagnosis, safe remediation and plain-language reporting, with an Amplifier bundle, recipes, scenario fixtures and a grader."
+    description: "An agent skill that moves people toward security that holds up against quantum computers and AI-assisted attackers: evidence-based diagnosis, safe remediation and plain-language reporting, starting with what is exploitable today."
     language: "Python"
     topics:
       - "agent-skills"
@@ -88,7 +96,7 @@ repos:
       - "security"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-06"
   - name: "amplifier-capability-smart-status"
     title: "amplifier-capability-smart-status"
     description: "A plain STATUS.md project board for any agent harness: progress grid, parallel work, blockers, what waits on you, shown when a report is due."
@@ -125,14 +133,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-11"
-  - name: "amplifier-capability-arxivchecker"
-    title: "amplifier-capability-arxivchecker"
-    description: "A reusable Amplifier capability for turning completed studies into traceable LaTeX papers and reviewable arXiv source packages."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-03"
 ---
 
 # michaeljabbour

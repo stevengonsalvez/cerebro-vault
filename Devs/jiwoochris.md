@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "9f632cab038b694b"
 pushes_per_week: [0, 0, 5, 22, 5, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -96,7 +96,7 @@ repos:
       - "security-tools"
       - "sigma-rules"
       - "threat-detection"
-    stars_fact: 5725
+    stars_fact: 6259
     first_seen: "2026-12-03T15:10:44.383323+00:00"
     last_push: "2026-11-19"
   - name: "digital-culture-center"

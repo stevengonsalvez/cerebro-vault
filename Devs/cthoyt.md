@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [11, 15, 33, 14, 21, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [12, 19, 28, 17, 17, 2, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 96
+    pushes: 95
     distinct_repos: 27
-    active_days: 29
+    active_days: 28
     repos_not_owned: 14
     not_owned_basenames: 12
     not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 3.3103
-  repo_per_active_day: 0.9310
+  push_per_day: 3.3929
+  repo_per_active_day: 0.9643
   not_owned_ratio: 0.5185
   basename_concentration: 0.0741
   shapes: []
@@ -65,100 +65,70 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 96
+    pushes: 95
     distinct_repos: 27
-    pushes_per_repo: 3.5556
-    active_days: 29
+    pushes_per_repo: 3.5185
+    active_days: 28
     repos_not_owned: 14
     not_owned_basenames: 12
     not_owned_owners: 8
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 29 active days in 90d — pass"
+  - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "ssslm"
-    title: "ssslm"
-    description: "A simple standard for sharing literal mappings (SSSLM)"
+  - name: "sparql-endpoint-assessment"
+    title: "sparql-endpoint-assessment"
+    description: null
     language: "Python"
-    topics:
-      - "controlled-vocabularies"
-      - "literal-mappings"
-      - "ner"
-      - "nlp"
-      - "ontologies"
-      - "semantic-web"
-      - "thesauri"
-      - "thesaurus"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "sssea"
+    title: "sssea"
+    description: "simple standard for sharing entity annotations"
+    language: "Python"
+    topics: []
     stars_fact: 1
     first_seen: null
     last_push: "2026-12-03"
-  - name: "chembl-downloader"
-    title: "chembl-downloader"
-    description: "⚗️ Write reproducible code for getting and processing ChEMBL"
-    language: "Jupyter Notebook"
-    topics:
-      - "bioinformatics"
-      - "chembl"
-      - "cheminformatics"
-      - "chemogenomics"
-      - "chemometrics"
-      - "machine-learning"
-      - "pharmacology"
-      - "proteochemometrics"
-      - "python"
-      - "reproducible-research"
-      - "toxicology"
-    stars_fact: 95
-    first_seen: null
-    last_push: "2025-09-14"
-  - name: "rorio"
-    title: "rorio"
-    description: "Convert the Research Organization Registry (ROR) into an OWL instance ontology"
-    language: "Python"
-    topics:
-      - "bibliometrics"
-      - "ror"
-      - "scientometrics"
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-05-07"
-  - name: "sssom-curator"
-    title: "sssom-curator"
-    description: "🗳️ Prediction and curation of semantic mappings in SSSOM"
-    language: "Python"
-    topics:
-      - "biocuration"
-      - "curation"
-      - "ontology-alignment"
-      - "semantic-mapping"
-      - "semantig-mappings"
-      - "semi-automated-curation"
-      - "sssom"
-    stars_fact: 13
-    first_seen: null
-    last_push: "2026-08-26"
-  - name: "zenodo-client"
-    title: "zenodo-client"
-    description: "A tool for automated uploading and version management of scientific data to Zenodo"
+  - name: "hypothesis-ebnf"
+    title: "hypothesis-ebnf"
+    description: "A Hypothesis strategy for generating sentences from an EBNF grammar"
     language: "Python"
     topics: []
-    stars_fact: 47
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-04-13"
-  - name: "obo-community-health"
-    title: "obo-community-health"
-    description: "🫀 Check the OBO Foundry repositories to see what's going on"
+    last_push: "2018-08-29"
+  - name: "chendi"
+    title: "chendi"
+    description: "Chemical Entities of Neurodegenerative Disease Interest"
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2018-11-17"
+  - name: "icdo-doid-mappings"
+    title: "icdo-doid-mappings"
+    description: null
     language: "Python"
-    topics:
-      - "obofoundry"
-    stars_fact: 4
+    topics: []
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2021-11-11"
+  - name: "umlsst"
+    title: "umlsst"
+    description: "An ad-hoc site to show information about UMLS Semantic Types"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2022-09-09"
 ---
 
 # cthoyt
 
-96 pushes across 27 repositories on 29 active days in the last 90 days of public GitHub push activity.
+95 pushes across 27 repositories on 28 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cthoyt

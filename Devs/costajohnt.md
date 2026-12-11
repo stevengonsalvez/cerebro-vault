@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "2a7f0fddd2dac162"
   - "4138778ebbc75ba6"
-pushes_per_week: [10, 26, 2, 5, 9, 1, 10, 0, 0, 1, 2, 0, 0]
+pushes_per_week: [11, 25, 2, 4, 9, 1, 10, 0, 0, 3, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -31,16 +31,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 66
+    pushes: 65
     distinct_repos: 24
-    active_days: 18
+    active_days: 17
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.6667
-  repo_per_active_day: 1.3333
+  push_per_day: 3.8235
+  repo_per_active_day: 1.4118
   not_owned_ratio: 0.0417
   basename_concentration: 0.0417
   shapes: []
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 66
+    pushes: 65
     distinct_repos: 24
-    pushes_per_repo: 2.7500
-    active_days: 18
+    pushes_per_repo: 2.7083
+    active_days: 17
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 18 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "oss-autopilot"
@@ -180,6 +180,6 @@ repos:
 
 # costajohnt
 
-66 pushes across 24 repositories on 18 active days in the last 90 days of public GitHub push activity.
+65 pushes across 24 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/costajohnt

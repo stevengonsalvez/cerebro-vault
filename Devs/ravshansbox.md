@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "01cd6a498d377caf"
   - "0307ec1244417a61"
@@ -69,6 +69,7 @@ provenance:
   - "8f9e2f8ba8bd1533"
   - "92349bd4a8c11233"
   - "93601d11e4db33a8"
+  - "9383ff8e5d104f1e"
   - "93af44a64968d818"
   - "97174fffe966ea45"
   - "97276f5c115fb4da"
@@ -109,7 +110,7 @@ provenance:
   - "fdc4cffb6fa79465"
   - "fe9e50bf2d5b21fe"
   - "ff1ca072bf39e471"
-pushes_per_week: [0, 0, 2, 6, 185, 1, 20, 1, 0, 3, 1, 0, 0]
+pushes_per_week: [0, 0, 2, 21, 170, 1, 20, 1, 0, 3, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -170,10 +171,21 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
-  - "provenance: 98 vault signal(s) — pass"
+  - "provenance: 99 vault signal(s) — pass"
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "pi-qwen"
+    title: "pi-qwen"
+    description: "Qwen OAuth provider extension for pi"
+    language: "TypeScript"
+    topics:
+      - "pi-extension"
+      - "pi-package"
+      - "provider"
+    stars_fact: 10
+    first_seen: null
+    last_push: "2026-12-10"
   - name: "pi-vscode"
     title: "pi-vscode"
     description: null
@@ -181,7 +193,7 @@ repos:
     topics: []
     stars_fact: 17
     first_seen: null
-    last_push: "2026-11-01"
+    last_push: "2026-12-10"
   - name: "pi-subagent"
     title: "pi-subagent"
     description: "Subagent extension for pi"
@@ -192,7 +204,7 @@ repos:
       - "subagent"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-20"
+    last_push: "2026-12-10"
   - name: "pi-prompt-history"
     title: "pi-prompt-history"
     description: "Shell-style prompt history extension for pi"
@@ -203,7 +215,7 @@ repos:
       - "prompt-history"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-10"
   - name: "pi-web"
     title: "pi-web"
     description: "Web UI for the pi coding agent"
@@ -214,7 +226,7 @@ repos:
       - "ui"
     stars_fact: 8
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-10"
   - name: "pi-anthropic"
     title: "pi-anthropic"
     description: "Anthropic system prompt sanitiser extension for pi"
@@ -225,15 +237,7 @@ repos:
       - "system-prompt"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "pi-rust"
-    title: "pi-rust"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-08"
+    last_push: "2026-12-10"
 ---
 
 # ravshansbox

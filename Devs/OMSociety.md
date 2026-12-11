@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [4, 4, 12, 17, 2, 2, 4, 0, 0, 0, 2, 0, 0]
+pushes_per_week: [4, 9, 7, 17, 2, 2, 4, 0, 0, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,24 +77,23 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "Flandora"
-    title: "Flandora"
-    description: "Flandora：把微信个人号接成 OneBot v11 服务端。"
+  - name: "astrbot_plugin_flandora"
+    title: "astrbot_plugin_flandora"
+    description: "AstrBot 微信个人号适配器插件，配合 Flandora 桥接器（面向微信 PC 客户端的 Windows 桥接程序）"
     language: "Python"
     topics:
-      - "bridge"
+      - "astrbot"
+      - "astrbot-plugin"
+      - "flandora"
       - "onebot"
-      - "onebot-v11"
       - "wechat"
-      - "wechat-bot"
-      - "windows"
-    stars_fact: 9
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-10"
   - name: "dsh-ppt-maker"
     title: "dsh-ppt-maker"
     description: "DSH PPT 创客：DeepSeek Harness 的 PPT / PowerPoint 幻灯片插件。十二个 ppt_* 工具创建、改稿、质检并导出可编辑 .pptx / PDF，可导入已有 PPT，内置 30 套设计系统与右侧栏可视化工作台"
-    language: "TypeScript"
+    language: "JavaScript"
     topics:
       - "ai-ppt"
       - "deepseek-harness"
@@ -109,66 +108,64 @@ repos:
       - "skill"
       - "slide-deck"
       - "slides"
-    stars_fact: 34
+    stars_fact: 36
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "astrbot_plugin_qq_face"
-    title: "astrbot_plugin_qq_face"
-    description: "AstrBot 插件：自然理解并发送 OneBot QQ 原生表情，支持动态目录、实例隔离与动态贴纸拆条。"
-    language: "Python"
-    topics:
-      - "astrbot"
-      - "astrbot-plugin"
-      - "emoji"
-      - "llm"
-      - "onebot"
-      - "qqbot"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-02"
-  - name: "astrbot_plugin_extra_config"
-    title: "astrbot_plugin_extra_config"
-    description: "AstrBot 插件：按机器人配置附加提示词与字数上限，清理 Markdown，并把超长回复打回重写为多条。"
-    language: "Python"
-    topics:
-      - "astrbot"
-      - "astrbot-plugin"
-      - "llm"
-      - "markdown"
-      - "prompt"
-      - "qqbot"
-      - "wechat"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-02"
-  - name: "dsh-git-forge"
-    title: "dsh-git-forge"
-    description: "DSH 插件：Git 凭据与推送权限管理，按项目授权账号、限定可推送的 host，token 只留在宿主侧。"
+    last_push: "2026-12-08"
+  - name: "dsh-fishpai"
+    title: "dsh-fishpai"
+    description: "鱼排：DSH 公众号排版与改稿工具，支持专业画布、交互组件、协同改稿和一键复制到微信。"
     language: "JavaScript"
     topics:
-      - "credentials"
       - "deepseek-harness"
       - "dsh"
       - "dsh-plugin"
-      - "git"
-      - "security"
+      - "markdown"
+      - "markdown-editor"
+      - "typesetting"
+      - "wechat"
+      - "wechat-official-account"
     stars_fact: 7
     first_seen: null
     last_push: "2026-12-01"
-  - name: "dsh-ssh-tunnel"
-    title: "dsh-ssh-tunnel"
-    description: "DSH 插件：多机 SSH 工作台，侧栏终端与双栏 SFTP，模型经 SSHManager 执行命令、传文件。"
+  - name: "dsh-xiaoai-bridge"
+    title: "dsh-xiaoai-bridge"
+    description: "DSH 插件：把小爱音箱接进 DeepSeek Harness，唤醒词触发、语音采集与音箱播报。"
     language: "JavaScript"
     topics:
       - "deepseek-harness"
       - "dsh"
       - "dsh-plugin"
-      - "sftp"
-      - "ssh"
-      - "terminal"
-    stars_fact: 9
+      - "tts"
+      - "xiaoai"
+      - "xiaomi"
+    stars_fact: 7
     first_seen: null
     last_push: "2026-12-01"
+  - name: "astrbot_plugin_fakesession_assistant"
+    title: "astrbot_plugin_fakesession_assistant"
+    description: "AstrBot 插件：基于 NapCat 的合并转发伪造工具，自定义发送者、昵称、时间戳、图片与 @ 提及。"
+    language: "Python"
+    topics:
+      - "astrbot"
+      - "astrbot-plugin"
+      - "onebot"
+      - "qqbot"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "astrbot_plugin_bilicaption"
+    title: "astrbot_plugin_bilicaption"
+    description: "AstrBot 插件：获取 B 站视频字幕并交给 LLM 解读，自动识别链接、BV 号与 b23 短链。"
+    language: "Python"
+    topics:
+      - "astrbot"
+      - "astrbot-plugin"
+      - "bilibili"
+      - "llm"
+      - "subtitle"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-02"
 ---
 
 # OMSociety

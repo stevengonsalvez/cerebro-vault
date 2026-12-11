@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [1, 6, 13, 9, 16, 1, 1, 0, 1, 1, 2, 0, 1]
+pushes_per_week: [2, 6, 15, 8, 14, 1, 1, 0, 1, 1, 2, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -82,9 +82,9 @@ repos:
     description: "RPEFT brings LoRA fine-tuning of large language models to Ruby."
     language: "Ruby"
     topics: []
-    stars_fact: 3
+    stars_fact: 5
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-10"
   - name: "minifyrb"
     title: "minifyrb"
     description: "A minifier of Ruby files."

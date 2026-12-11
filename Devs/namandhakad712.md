@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "1a4e40e8e8763b4b"
-pushes_per_week: [0, 5, 0, 4, 2, 3, 4, 0, 0, 0, 0, 0, 1]
+pushes_per_week: [1, 4, 1, 3, 2, 3, 4, 0, 0, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,6 +77,29 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Tuya-OS"
+    title: "Tuya-OS"
+    description: "Tuya OS (Web UI) for Tuya T5AI Development Board"
+    language: "C"
+    topics:
+      - "ai-enabled"
+      - "cloud-native"
+      - "dashboard"
+      - "development-board"
+      - "docker-compose"
+      - "firmware"
+      - "hardware"
+      - "microcontroller"
+      - "rendering-engine"
+      - "stream-processing"
+      - "tuya-api"
+      - "tuya-iot"
+      - "tuya-t5"
+      - "web-based-visualization"
+      - "web-ui-based"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-10"
   - name: "Chaukas"
     title: "Chaukas"
     description: "Offline-first scam shield for India — INT4 on-device neural model (Qwen3-0.6B, 393MB) + rule engine + optional OpenAI-compatible online second opinion. 9 Indian languages. Digital-arrest, UPI-trap, KYC-fraud detection for budget Android phones."
@@ -103,7 +126,7 @@ repos:
       - "upi-fraud"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-05"
   - name: "Subterra-SAR"
     title: "Subterra-SAR"
     description: null
@@ -111,7 +134,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-05"
   - name: "Mirage"
     title: "Mirage"
     description: "Open-source tripwires and decoys against AI attack agents: see who scouts your site, waste their time, never break your traffic. Fail-open by design."
@@ -129,7 +152,7 @@ repos:
       - "waf"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-07"
   - name: "whisperflow"
     title: "whisperflow"
     description: "WhisperFlow — open-source, local-first AI voice dictation. Your voice, your models, your machine. (whisper.cpp + llama.cpp + HuggingFace)"
@@ -151,14 +174,6 @@ repos:
     title: "Shrink-toybox"
     description: "Games into a single line of data url"
     language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-03"
-  - name: "Kirby-Desktop-pet"
-    title: "Kirby-Desktop-pet"
-    description: "(incomplete) assets only"
-    language: "GDScript"
     topics: []
     stars_fact: 0
     first_seen: null

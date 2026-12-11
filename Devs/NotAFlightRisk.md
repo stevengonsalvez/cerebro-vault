@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [1, 6, 3, 11, 1, 14, 9, 0, 0, 1, 7, 0, 2]
+pushes_per_week: [2, 5, 5, 9, 1, 14, 9, 0, 0, 1, 7, 2, 0]
 windows:
   "7d":
     pushes: 2
@@ -77,20 +77,6 @@ reasons:
   - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "track-the-gap"
-    title: "track-the-gap"
-    description: "🚄 Live London Underground headways, service gaps and train bunching"
-    language: "TypeScript"
-    topics:
-      - "london-underground"
-      - "public-transport"
-      - "realtime"
-      - "sveltekit"
-      - "tfl"
-      - "tube"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-03"
   - name: "fineprint"
     title: "fineprint"
     description: "🔍 The unsponsored VPN comparison. Logging, jurisdiction, audits and payment, side by side, with a source for every claim"
@@ -104,58 +90,60 @@ repos:
       - "vpn-comparison"
       - "vpn-providers"
       - "wireguard"
-    stars_fact: 33
+    stars_fact: 39
     first_seen: null
-    last_push: "2026-12-03"
-  - name: "patchcall"
-    title: "patchcall"
-    description: "Security advisories for the apps you self-host, matched against the versions you actually run. Only alerts when there's a fix to move to."
-    language: "Go"
+    last_push: "2026-12-08"
+  - name: "git-star-ranking"
+    title: "git-star-ranking"
+    description: ":octocat: GitHub star ranking for users, organizations and repositories"
+    language: "TypeScript"
     topics:
-      - "apprise"
-      - "cisa-kev"
-      - "container-security"
-      - "cve"
-      - "docker"
-      - "docker-monitoring"
-      - "ghsa"
-      - "github-security-advisories"
-      - "golang"
-      - "gotify"
-      - "homelab"
-      - "notifications"
-      - "ntfy"
-      - "patch-management"
-      - "podman"
-      - "security"
-      - "security-advisories"
-      - "self-hosted"
-      - "selfhosted"
-      - "vulnerability-management"
-    stars_fact: 3
+      - "github-ranking"
+      - "github-stars"
+      - "github-statistics"
+      - "leaderboard"
+      - "readme-badges"
+      - "readme-stats"
+    stars_fact: 6
     first_seen: null
-    last_push: "2026-12-03"
-  - name: "blog"
-    title: "blog"
-    description: "📝 The peng.ly blog: posts as Markdown, built static with Astro, zero JS by default"
-    language: "MDX"
+    last_push: "2026-12-10"
+  - name: "napkin-games"
+    title: "napkin-games"
+    description: "Battleships for your phone. Play the computer, pass one phone round, or play across two, with the rules you grew up with"
+    language: "TypeScript"
     topics:
-      - "astro"
-      - "blogs"
-      - "open-source"
-      - "privacy"
-      - "security"
-    stars_fact: 5
+      - "battleship"
+      - "battleship-game"
+      - "browser-game"
+      - "multiplayer"
+      - "pwa"
+      - "sveltekit"
+    stars_fact: 2
     first_seen: null
-    last_push: "2026-12-03"
-  - name: ".github"
-    title: ".github"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
+    last_push: "2026-12-09"
+  - name: "tubespotting"
+    title: "tubespotting"
+    description: "🚇 Real-time London Underground train map"
+    language: "TypeScript"
+    topics:
+      - "canvas"
+      - "cloudflare-workers"
+      - "live-map"
+      - "london"
+      - "london-underground"
+      - "open-data"
+      - "public-transport"
+      - "realtime"
+      - "svelte"
+      - "sveltekit"
+      - "tfl"
+      - "tfl-api"
+      - "trains"
+      - "transit"
+      - "tube-map"
+    stars_fact: 10
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-10"
   - name: "token-usage-dashboard"
     title: "token-usage-dashboard"
     description: "📊 Beautiful dashboard for historical token usage for Claude, Codex and OpenCode"
@@ -176,9 +164,23 @@ repos:
       - "sveltekit"
       - "token-usage"
       - "usage-dashboard"
-    stars_fact: 14
+    stars_fact: 16
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-10"
+  - name: "enshittification"
+    title: "enshittification"
+    description: "💩 Every price rise, new ad format, paywall and API lockdown at the big services, dated, sourced and archived"
+    language: "TypeScript"
+    topics:
+      - "big-tech"
+      - "consumer-rights"
+      - "enshittification"
+      - "open-data"
+      - "price-history"
+      - "subscription-prices"
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-12-11"
 ---
 
 # NotAFlightRisk

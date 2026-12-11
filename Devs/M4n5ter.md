@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [3, 20, 9, 2, 5, 18, 10, 0, 2, 2, 2, 0, 1]
+pushes_per_week: [3, 20, 11, 0, 5, 18, 10, 1, 1, 2, 2, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -78,6 +78,25 @@ reasons:
   - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "maka-artideck"
+    title: "maka-artideck"
+    description: "Clean-room Apache-2.0 Maka community bridge plugin for Artideck decision artifacts"
+    language: "JavaScript"
+    topics:
+      - "maka-plugin"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "maka-open-artifacts"
+    title: "maka-open-artifacts"
+    description: "Open Artifacts community plugin for Maka: native Agent tools, live wake/sampling bridge, and cross-platform Stage viewer"
+    language: "JavaScript"
+    topics:
+      - "maka-plugin"
+      - "open-artifacts"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
   - name: "rigs"
     title: "rigs"
     description: "Rigs is an Agent orchestration framework based on Rig"
@@ -89,7 +108,7 @@ repos:
       - "orchestration"
       - "orchestrator"
       - "rig"
-    stars_fact: 21
+    stars_fact: 22
     first_seen: null
     last_push: "2025-04-04"
   - name: "skills"
@@ -122,27 +141,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-28"
-  - name: "sprig-benchmarks"
-    title: "sprig-benchmarks"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-28"
-  - name: "opencode-gateway"
-    title: "opencode-gateway"
-    description: "Turn OpenCode into a local automation gateway with Telegram delivery, scheduled jobs, durable memory, and conversational ops."
-    language: "TypeScript"
-    topics:
-      - "gateway"
-      - "openclaw"
-      - "opencode"
-      - "opencode-plugin"
-      - "telegram"
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-04-25"
 ---
 
 # M4n5ter

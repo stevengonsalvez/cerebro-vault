@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "ef17663e884139a8"
-pushes_per_week: [5, 6, 11, 5, 4, 5, 1, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [6, 6, 12, 3, 4, 5, 1, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -96,29 +96,44 @@ repos:
       - "surfboard"
       - "surge"
       - "surge-rules"
-    stars_fact: 4767
+    stars_fact: 4793
     first_seen: null
-    last_push: "2026-12-03"
-  - name: "zsh-proxy"
-    title: "zsh-proxy"
-    description: ":nut_and_bolt: An oh-my-zsh plugin to configure proxy"
-    language: "Shell"
-    topics:
-      - "oh-my-zsh"
-      - "oh-my-zsh-plugin"
-      - "proxy"
-      - "zsh"
-    stars_fact: 402
+    last_push: "2026-12-08"
+  - name: "speed.skk.moe"
+    title: "speed.skk.moe"
+    description: "The source code of the https://speed.skk.moe"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 118
     first_seen: null
-    last_push: "2025-11-19"
+    last_push: "2026-11-25"
   - name: "hikyaku"
     title: "hikyaku"
     description: "A high-performance multiplexing proxy that stays lightning fast and highly reliable everywhere, from fiber broadband to lossy in-flight Wi-Fi."
     language: "Go"
     topics: []
-    stars_fact: 171
+    stars_fact: 180
     first_seen: null
     last_push: "2026-12-01"
+  - name: "Make-Bilibili-Great-Than-Ever-Before"
+    title: "Make-Bilibili-Great-Than-Ever-Before"
+    description: "A fork of the userscript \"Make Bilibili Great Again\", but with some experimental features"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1019
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "cloudflare-workers-async-google-analytics"
+    title: "cloudflare-workers-async-google-analytics"
+    description: ":cloud: The Cloudflare Workers implementation of an async Google Analytics"
+    language: "JavaScript"
+    topics:
+      - "cloudflare"
+      - "cloudflare-workers"
+      - "google-analytics"
+    stars_fact: 219
+    first_seen: null
+    last_push: "2022-01-26"
   - name: "location-guard-ng"
     title: "location-guard-ng"
     description: "A UserScript that hide/spoof your geographic location from websites."
@@ -133,25 +148,9 @@ repos:
       - "userscript"
       - "violentmonkey"
       - "violentmonkey-script"
-    stars_fact: 355
+    stars_fact: 357
     first_seen: null
     last_push: "2026-08-26"
-  - name: "eslint-plugin-vibe-proof"
-    title: "eslint-plugin-vibe-proof"
-    description: "An ESLint plugin that tries its best to prevent your coding agents from pooping your bed."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 15
-    first_seen: null
-    last_push: "2026-11-18"
-  - name: "mcp-manus"
-    title: "mcp-manus"
-    description: "Integrate Manus into your favorite agent harness via a local stdio MCP server"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-05"
 ---
 
 # SukkaW

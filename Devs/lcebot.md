@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "716cf9e2237ac9db"
-pushes_per_week: [1, 5, 1, 0, 0, 0, 3, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [2, 4, 1, 0, 0, 0, 3, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,30 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "arcardia"
+    title: "arcardia"
+    description: "Arcade card emulation on Android through HCE-F and LSPosed"
+    language: "Kotlin"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-10"
   - name: "ferryqr"
     title: "ferryqr"
     description: "Privacy-first Android QR scanner that ferries each code to the right app"
     language: "Kotlin"
     topics: []
-    stars_fact: 5
+    stars_fact: 6
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-10"
+  - name: "mi-scanner-enhanced"
+    title: "mi-scanner-enhanced"
+    description: "Removes content censorship and several annoyances from Xiaomi Scanner"
+    language: "Kotlin"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-25"
   - name: "mi-volume-enhanced"
     title: "mi-volume-enhanced"
     description: "LSPosed module for HyperOS that adds noise control and per-app volume to the volume panel"
@@ -109,22 +125,6 @@ repos:
     stars_fact: 14
     first_seen: null
     last_push: "2026-10-15"
-  - name: "mi-scanner-enhanced"
-    title: "mi-scanner-enhanced"
-    description: "Removes content censorship and several annoyances from Xiaomi Scanner"
-    language: "Kotlin"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-10-25"
-  - name: "bc7e"
-    title: "bc7e"
-    description: "Encode RGBA images to BC7"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-26"
 ---
 
 # lcebot

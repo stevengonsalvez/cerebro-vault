@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [0, 0, 0, 0, 1, 23, 6, 1, 0, 1, 16, 3, 0]
+pushes_per_week: [0, 0, 0, 0, 1, 23, 6, 1, 0, 2, 15, 3, 0]
 windows:
   "7d":
     pushes: 0
@@ -104,7 +104,7 @@ repos:
       - "vscode-extension"
     stars_fact: 13
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-11"
   - name: "tree-hardy"
     title: "tree-hardy"
     description: "Lean 4 formalization: TREE(n) lies between two consecutive values of the Hardy function at ϑ(Ω^ω ω)"
@@ -112,7 +112,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-07"
   - name: "googology"
     title: "googology"
     description: "Large numbers, compared by proof: a Lean 4 library of large numbers and the comparisons between them"
@@ -137,7 +137,7 @@ repos:
       - "text-extraction"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-09"
   - name: "yhay81"
     title: "yhay81"
     description: "GitHub public profile"
@@ -145,7 +145,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-10"
   - name: "markdown-translation-preview"
     title: "markdown-translation-preview"
     description: "VS Code extension: Markdown preview with side-by-side LLM translation. GitHub Copilot, local models, or your own key for Anthropic, OpenAI, OpenRouter, Gemini, DeepSeek, Mistral or xAI"

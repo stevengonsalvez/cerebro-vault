@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [0, 2, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [1, 1, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,9 +82,9 @@ repos:
     description: "Safe FFmpeg wrapper."
     language: "Rust"
     topics: []
-    stars_fact: 2033
+    stars_fact: 2038
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-10"
   - name: "rule30"
     title: "rule30"
     description: "Python implementation of Stephen Wolfram's elementary cellular automata (in particular, Rule 30)"

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-04T07:03:30.567836+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "759119abe3ffdb8f"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -95,15 +95,15 @@ repos:
       - "open-source"
       - "open-source-models"
       - "qlora"
-    stars_fact: 43906
+    stars_fact: 44173
     first_seen: "2026-06-23T06:00:02.600201+00:00"
-    last_push: "2026-12-04"
+    last_push: "2026-12-11"
   - name: "Anima"
     title: "Anima"
     description: "Moved to here: https://github.com/lyogavin/airllm"
     language: null
     topics: []
-    stars_fact: 39
+    stars_fact: 40
     first_seen: null
     last_push: "2024-08-01"
   - name: "godmodeanimation"

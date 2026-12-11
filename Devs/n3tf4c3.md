@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [3, 1, 2, 1, 10, 6, 1, 0, 0, 0, 0, 0, 1]
+pushes_per_week: [4, 0, 2, 1, 10, 6, 1, 0, 0, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,6 +77,14 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "awikabot"
+    title: "awikabot"
+    description: "Agentes autônomos de IA"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "tokenbar"
     title: "tokenbar"
     description: "Cota das assinaturas Claude, Codex e Antigravity na bandeja do Windows"
@@ -93,14 +101,6 @@ repos:
     title: "datfrag"
     description: "Advanced Storage Utility"
     language: "PowerShell"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-03"
-  - name: "awikabot"
-    title: "awikabot"
-    description: "Agentes autônomos de IA"
-    language: "TypeScript"
     topics: []
     stars_fact: 0
     first_seen: null

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "e6357f1e7e944cc8"
-pushes_per_week: [3, 10, 8, 9, 5, 4, 1, 0, 0, 4, 0, 0, 0]
+pushes_per_week: [4, 9, 11, 7, 4, 4, 1, 0, 1, 3, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,73 +77,84 @@ reasons:
   - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "calinguero"
-    title: "calinguero"
-    description: null
-    language: "TypeScript"
-    topics: []
+  - name: "patch-mentor"
+    title: "patch-mentor"
+    description: "Manual en español de síntesis modular Eurorack: sigue las rutas de audio y control, explora afinaciones microtonales y conecta el modular con un DAW."
+    language: "HTML"
+    topics:
+      - "eurorack"
+      - "microtonality"
+      - "modular-synthesis"
+      - "music-education"
+      - "sound-design"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "ronda-pa-todos"
-    title: "ronda-pa-todos"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "subpipe-"
-    title: "subpipe-"
-    description: null
-    language: "Go"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-15"
-  - name: "harmos"
-    title: "harmos"
-    description: "Meta-transpiler and ecosystem generator for Cycling '74 Max MSP & Max for Live. Transmutes external algorithms into atomic C++ Min-Devkit externals and verified patchers."
-    language: "Python"
+    last_push: "2026-12-10"
+  - name: "CursoMaxMSP-"
+    title: "CursoMaxMSP-"
+    description: "Curso en español de Max/MSP con lecciones y patches descargables: del flujo de mensajes al procesamiento de audio, Gen~ y el SDK de Max."
+    language: "C"
     topics:
       - "audio-programming"
-      - "cycling74"
-      - "dsp"
-      - "max-msp"
-      - "max-sdk"
-      - "mcp"
-      - "min-devkit"
-      - "transpiler"
-    stars_fact: 1
+      - "computer-music"
+      - "digital-signal-processing"
+      - "maxmsp"
+      - "visual-programming"
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-11-27"
-  - name: "openfolioLM"
-    title: "openfolioLM"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-09"
-  - name: "hudr2"
-    title: "hudr2"
-    description: "Sidebar reactivo de telemetría para agentes de IA en terminal."
-    language: "Rust"
+    last_push: "2026-12-10"
+  - name: "generadorTETAnalisisCirculos"
+    title: "generadorTETAnalisisCirculos"
+    description: "Explora simetrías de inversión en temperamentos de 3 a 72 divisiones por octava. Compara parejas de grados y puntos fijos, y exporta los círculos en SVG."
+    language: "TypeScript"
     topics:
-      - "ai-agents"
-      - "crossterm"
-      - "developer-tools"
-      - "gentle-shell-package"
-      - "git-tools"
-      - "herdr"
-      - "opencode"
-      - "rust"
-      - "telemetry"
-      - "terminal-ui"
-      - "tui"
-    stars_fact: 4
+      - "equal-temperament"
+      - "microtonality"
+      - "music-theory"
+      - "music-visualization"
+      - "svg"
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-10"
+  - name: "circulosConjuntosDeClasesTx"
+    title: "circulosConjuntosDeClasesTx"
+    description: "Explora conjuntos de clases de alturas en siete temperamentos iguales. Compara una selección, su transposición y su inversión en tres círculos interactivos."
+    language: "JavaScript"
+    topics:
+      - "equal-temperament"
+      - "microtonality"
+      - "music-theory"
+      - "music-visualization"
+      - "pitch-class-sets"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-10"
+  - name: "lattice-viewer"
+    title: "lattice-viewer"
+    description: "Visualizador de escalas microtonales: explora relaciones entre notas con las proyecciones Wilson y ortogonal, compara intervalos y exporta afinaciones en formato Scala."
+    language: "JavaScript"
+    topics:
+      - "data-visualization"
+      - "just-intonation"
+      - "microtonality"
+      - "music-theory"
+      - "tuning-systems"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-10"
+  - name: "midiOSCControl"
+    title: "midiOSCControl"
+    description: "Puente para interpretación en vivo: distribuye notas y controles hacia destinos MIDI y OSC y muestra ambos flujos en tiempo real."
+    language: "JavaScript"
+    topics:
+      - "audio-programming"
+      - "live-performance"
+      - "midi"
+      - "osc"
+      - "websocket"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-10"
 ---
 
 # Totopo27

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [0, 2, 6, 15, 4, 4, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 4, 7, 11, 4, 4, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,33 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "stopdisablingselinux.com"
+    title: "stopdisablingselinux.com"
+    description: "Files for hosting stopdisablingselinux.com"
+    language: "HTML"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2023-12-01"
+  - name: "index-etfs"
+    title: "index-etfs"
+    description: "Tracking changes to various stock market ETFs"
+    language: "Python"
+    topics:
+      - "etf"
+      - "stocks"
+      - "trading"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-11"
+  - name: "fedora-rpm-specs"
+    title: "fedora-rpm-specs"
+    description: "Tracking changes to Fedora RPM spec files"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-10"
   - name: "MySQLTuner-perl"
     title: "MySQLTuner-perl"
     description: "MySQLTuner is a script written in Perl that will assist you with your MySQL configuration and make recommendations for increased performance and stability."
@@ -84,7 +111,7 @@ repos:
     topics: []
     stars_fact: 9479
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-08"
   - name: "major.io"
     title: "major.io"
     description: "Source code for major.io"
@@ -92,7 +119,7 @@ repos:
     topics: []
     stars_fact: 13
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-05"
   - name: "ansible-role-cis"
     title: "ansible-role-cis"
     description: "DEPRECATED: Use https://github.com/major/cis-rhel-ansible"
@@ -101,30 +128,6 @@ repos:
     stars_fact: 41
     first_seen: null
     last_push: "2023-12-15"
-  - name: "earningsbot"
-    title: "earningsbot"
-    description: "Polls SEC EDGAR for 8-K earnings filings and posts alerts to Discord"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-29"
-  - name: "hvcwatch"
-    title: "hvcwatch"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-30"
-  - name: "tldw"
-    title: "tldw"
-    description: "Too Long; Didn't Watch. A tiny PubSubHubbub subscriber for YouTube channels that prints a one-line summary to your terminal when a followed creator uploads a new video."
-    language: "Python"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-30"
 ---
 
 # major

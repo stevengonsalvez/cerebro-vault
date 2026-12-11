@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [1, 1, 5, 1, 5, 3, 0, 0, 0, 0, 1, 0, 1]
+pushes_per_week: [1, 3, 3, 1, 5, 3, 0, 0, 0, 0, 1, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -82,9 +82,17 @@ repos:
     description: "My personal OpenCode plugins."
     language: "TypeScript"
     topics: []
-    stars_fact: 43
+    stars_fact: 46
     first_seen: null
     last_push: "2026-11-24"
+  - name: "everyrss"
+    title: "everyrss"
+    description: "Feeds for YouTube channels and Spotify shows"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
   - name: "action-zip"
     title: "action-zip"
     description: "🗄️ Action for zipping files easily"
@@ -119,17 +127,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-02-18"
-  - name: "gh-vet"
-    title: "gh-vet"
-    description: "GitHub CLI extension for GitHub contribution stats"
-    language: "TypeScript"
-    topics:
-      - "github-cli"
-      - "open-source"
-      - "pull-requests"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-02-06"
 ---
 
 # vimtor

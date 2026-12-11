@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [14, 40, 44, 26, 17, 57, 18, 1, 1, 3, 7, 1, 0]
+pushes_per_week: [20, 43, 40, 25, 13, 57, 18, 1, 1, 3, 8, 0, 2]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 2
+    distinct_repos: 2
+    active_days: 1
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
   "30d":
-    pushes: 11
-    distinct_repos: 10
-    active_days: 6
-    repos_not_owned: 5
-    not_owned_basenames: 5
+    pushes: 13
+    distinct_repos: 12
+    active_days: 7
+    repos_not_owned: 7
+    not_owned_basenames: 7
     not_owned_owners: 1
   "90d":
-    pushes: 229
+    pushes: 231
     distinct_repos: 58
-    active_days: 44
+    active_days: 45
     repos_not_owned: 19
     not_owned_basenames: 19
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.2045
-  repo_per_active_day: 1.3182
+  push_per_day: 5.1333
+  repo_per_active_day: 1.2889
   not_owned_ratio: 0.3276
   basename_concentration: 0.0172
   shapes: []
@@ -49,42 +49,50 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 2
+    distinct_repos: 2
+    pushes_per_repo: 1.0000
+    active_days: 1
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
   "30d":
-    pushes: 11
-    distinct_repos: 10
-    pushes_per_repo: 1.1000
-    active_days: 6
-    repos_not_owned: 5
-    not_owned_basenames: 5
+    pushes: 13
+    distinct_repos: 12
+    pushes_per_repo: 1.0833
+    active_days: 7
+    repos_not_owned: 7
+    not_owned_basenames: 7
     not_owned_owners: 1
   "90d":
-    pushes: 229
+    pushes: 231
     distinct_repos: 58
-    pushes_per_repo: 3.9483
-    active_days: 44
+    pushes_per_repo: 3.9828
+    active_days: 45
     repos_not_owned: 19
     not_owned_basenames: 19
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 44 active days in 90d — pass"
+  - "activity: 45 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "lairon"
     title: "lairon"
     description: "Gleam API starter with Wisp, Mist, pure Cure, and PostgreSQL"
-    language: "Erlang"
+    language: "Shell"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-11"
+  - name: "kanjipen-meanings"
+    title: "kanjipen-meanings"
+    description: "かんじペンの出題語の意味解説データ（CC BY-SA 4.0）"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
   - name: "tabedit"
     title: "tabedit"
     description: null
@@ -92,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-11"
   - name: "kunianki"
     title: "kunianki"
     description: null
@@ -100,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-10"
   - name: "usi-json-api"
     title: "usi-json-api"
     description: "USI engine JSON API over WSS for the USI shogi GUI"
@@ -108,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-10"
   - name: "usi-shogi"
     title: "usi-shogi"
     description: "USI shogi GUI for Mac, iPhone and iPad"
@@ -116,19 +124,11 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-03"
-  - name: "ishigama-search"
-    title: "ishigama-search"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-07"
 ---
 
 # takumi3488
 
-229 pushes across 58 repositories on 44 active days in the last 90 days of public GitHub push activity.
+231 pushes across 58 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/takumi3488

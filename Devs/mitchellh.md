@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "03dc7a9cfb878de8"
-pushes_per_week: [0, 0, 5, 1, 4, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 3, 2, 1, 4, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,19 +82,17 @@ repos:
     description: "A community trust management system based on explicit vouches to participate."
     language: "Nushell"
     topics: []
-    stars_fact: 5210
+    stars_fact: 5228
     first_seen: null
     last_push: "2026-10-11"
-  - name: "go-libghostty"
-    title: "go-libghostty"
-    description: "[Mirror] Go bindings for libghostty-vt. Source of truth: https://tangled.org/mitchellh.com/go-libghostty"
-    language: "Go"
-    topics:
-      - "ghostty"
-      - "libghostty"
-    stars_fact: 166
+  - name: "tree-sitter-proto"
+    title: "tree-sitter-proto"
+    description: "A tree-sitter grammar for protocol buffer files (proto3)."
+    language: "C"
+    topics: []
+    stars_fact: 76
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2024-06-21"
   - name: "libxev"
     title: "libxev"
     description: "libxev is a cross-platform, high-performance event loop that provides abstractions for non-blocking IO, timers, events, and more and works on Linux (io_uring or epoll), macOS (kqueue), and Wasm + WASI. Available as both a Zig and C API."
@@ -108,31 +106,31 @@ repos:
       - "wasi"
       - "webassembly"
       - "zig"
-    stars_fact: 3619
+    stars_fact: 3626
     first_seen: null
     last_push: "2026-10-20"
-  - name: "zig-quickjs-ng"
-    title: "zig-quickjs-ng"
-    description: "Zig build and bindings for quickjs-ng"
-    language: "Zig"
-    topics: []
-    stars_fact: 123
-    first_seen: null
-    last_push: "2026-01-06"
   - name: "nixos-config"
     title: "nixos-config"
     description: "My NixOS configurations."
     language: "Nix"
     topics: []
-    stars_fact: 3137
+    stars_fact: 3143
     first_seen: null
     last_push: "2026-11-30"
+  - name: "zig-overlay"
+    title: "zig-overlay"
+    description: "Nix flake for the Zig compiler."
+    language: "Nix"
+    topics: []
+    stars_fact: 565
+    first_seen: null
+    last_push: "2026-12-09"
   - name: "zig-objc"
     title: "zig-objc"
     description: "Objective-C runtime bindings for Zig (Zig calling ObjC)."
     language: "Zig"
     topics: []
-    stars_fact: 363
+    stars_fact: 365
     first_seen: null
     last_push: "2026-10-20"
 ---

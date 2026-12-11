@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [0, 2, 1, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [0, 2, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Beginners-Roadmap-to-Bug-Bounty-Hunting"
+    title: "Beginners-Roadmap-to-Bug-Bounty-Hunting"
+    description: "Beginner's Roadmap to Bug Bounty Hunting"
+    language: null
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-06-03"
   - name: "github-all-achievements"
     title: "github-all-achievements"
     description: null
@@ -117,15 +125,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-04"
-  - name: "ssh-on-windows"
-    title: "ssh-on-windows"
-    description: null
-    language: "PowerShell"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-06"
+    last_push: "2026-12-10"
 ---
 
 # Lalatenduswain

@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [0, 0, 11, 17, 24, 4, 3, 0, 0, 1, 3, 1, 3]
+pushes_per_week: [0, 1, 14, 14, 23, 4, 3, 0, 0, 1, 3, 1, 4]
 windows:
   "7d":
-    pushes: 3
+    pushes: 4
     distinct_repos: 1
-    active_days: 3
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 8
+    pushes: 9
     distinct_repos: 3
-    active_days: 8
+    active_days: 9
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 67
+    pushes: 68
     distinct_repos: 25
-    active_days: 28
+    active_days: 29
     repos_not_owned: 11
     not_owned_basenames: 7
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 2.3929
-  repo_per_active_day: 0.8929
+  push_per_day: 2.3448
+  repo_per_active_day: 0.8621
   not_owned_ratio: 0.4400
   basename_concentration: 0.1600
   shapes: []
@@ -49,34 +49,59 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
+    pushes: 4
     distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 3
+    pushes_per_repo: 4.0000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 8
+    pushes: 9
     distinct_repos: 3
-    pushes_per_repo: 2.6667
-    active_days: 8
+    pushes_per_repo: 3.0000
+    active_days: 9
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 67
+    pushes: 68
     distinct_repos: 25
-    pushes_per_repo: 2.6800
-    active_days: 28
+    pushes_per_repo: 2.7200
+    active_days: 29
     repos_not_owned: 11
     not_owned_basenames: 7
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 28 active days in 90d — pass"
+  - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "CUDA"
+    title: "CUDA"
+    description: "Learn how a GPU works, then write CUDA code. Plain-English lessons with interactive diagrams."
+    language: "Cuda"
+    topics:
+      - "cpp"
+      - "cuda"
+      - "gpu"
+      - "gpu-computing"
+      - "gpu-optimization"
+      - "gpu-programming"
+      - "learning"
+      - "nvidia"
+      - "parallel-computing"
+    stars_fact: 120
+    first_seen: null
+    last_push: "2026-10-02"
+  - name: "lab-notes"
+    title: "lab-notes"
+    description: null
+    language: "Makefile"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-06"
   - name: "siltide"
     title: "siltide"
     description: "Terminal fleet monitor for GPUs, NPUs, and 13 other accelerator kinds, from utilization down to which pod is using them."
@@ -100,23 +125,6 @@ repos:
     stars_fact: 39
     first_seen: null
     last_push: "2026-11-30"
-  - name: "CUDA"
-    title: "CUDA"
-    description: "Learn how a GPU works, then write CUDA code. Plain-English lessons with interactive diagrams."
-    language: "Cuda"
-    topics:
-      - "cpp"
-      - "cuda"
-      - "gpu"
-      - "gpu-computing"
-      - "gpu-optimization"
-      - "gpu-programming"
-      - "learning"
-      - "nvidia"
-      - "parallel-computing"
-    stars_fact: 119
-    first_seen: null
-    last_push: "2026-10-02"
   - name: "pr-sync"
     title: "pr-sync"
     description: "Keeps my open pull requests level with their base branch"
@@ -124,15 +132,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-04"
-  - name: "hack"
-    title: "hack"
-    description: "hackathon"
-    language: "Go"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-10"
+    last_push: "2026-12-11"
   - name: "moezdil"
     title: "moezdil"
     description: null
@@ -140,7 +140,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-11"
   - name: "openbao-credential-broker-demo"
     title: "openbao-credential-broker-demo"
     description: null
@@ -153,6 +153,6 @@ repos:
 
 # moezdil
 
-67 pushes across 25 repositories on 28 active days in the last 90 days of public GitHub push activity.
+68 pushes across 25 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/moezdil

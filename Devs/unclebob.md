@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "91ad171deae90329"
 pushes_per_week: [1, 2, 1, 2, 2, 1, 2, 0, 0, 0, 0, 0, 0]
@@ -77,52 +77,52 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "agnesse"
+    title: "agnesse"
+    description: "FitNesse, forked for use by AI agents"
+    language: "Java"
+    topics: []
+    stars_fact: 25
+    first_seen: null
+    last_push: "2026-11-24"
   - name: "ub-mode"
     title: "ub-mode"
     description: null
     language: null
     topics: []
-    stars_fact: 9204
+    stars_fact: 9398
     first_seen: null
     last_push: "2026-11-02"
-  - name: "swarm-forge"
-    title: "swarm-forge"
-    description: "A simple tool for coordinating several AI agents."
+  - name: "FunctionalDesign"
+    title: "FunctionalDesign"
+    description: "The source code for the examples in Functional Design"
     language: "Clojure"
     topics: []
-    stars_fact: 4133
-    first_seen: "2026-08-09T06:00:06.430133+00:00"
-    last_push: "2026-09-07"
-  - name: "dryer"
-    title: "dryer"
+    stars_fact: 106
+    first_seen: null
+    last_push: "2023-06-15"
+  - name: "Pharaoh-js"
+    title: "Pharaoh-js"
+    description: "Old Pharaoh game from the 80s generated from gherkin by Claude in Javascript."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-02-22"
+  - name: "sf-orbit-simulator"
+    title: "sf-orbit-simulator"
     description: null
-    language: "Python"
+    language: "Java"
     topics: []
-    stars_fact: 107
+    stars_fact: 7
     first_seen: null
-    last_push: "2026-11-25"
-  - name: "crapper"
-    title: "crapper"
-    description: "CRAP scores for Clojure, Java, Go, TypeScript, Rust, and Python, in the snapshot uml-viewer reads."
-    language: "Python"
-    topics: []
-    stars_fact: 263
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "mutator"
-    title: "mutator"
-    description: "Mutation testing for Clojure, Java, Go, TypeScript, Rust, and Python, in the snapshot uml-viewer reads."
-    language: "Python"
-    topics: []
-    stars_fact: 140
-    first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-05-16"
   - name: "uml-viewer"
     title: "uml-viewer"
     description: "Live Quil UML class-diagram viewer driven by EDN"
     language: "Clojure"
     topics: []
-    stars_fact: 510
+    stars_fact: 512
     first_seen: null
     last_push: "2026-11-10"
 ---

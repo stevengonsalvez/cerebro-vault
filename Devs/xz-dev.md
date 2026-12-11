@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "e6357f1e7e944cc8"
-pushes_per_week: [13, 30, 54, 17, 16, 20, 2, 0, 0, 0, 3, 1, 0]
+pushes_per_week: [13, 40, 51, 12, 14, 20, 2, 0, 0, 0, 3, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 35 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "pi-audit-ask"
+    title: "pi-audit-ask"
+    description: "Pi extension that privately reviews structured questions before asking you, with clickable one-line preview scrolling."
+    language: "TypeScript"
+    topics:
+      - "ask-user"
+      - "mit"
+      - "pi"
+      - "pi-extension"
+      - "pi-package"
+      - "questionnaire"
+      - "terminal"
+      - "typescript"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-05"
   - name: "acceptance-test-driven-development-skill"
     title: "acceptance-test-driven-development-skill"
     description: "An Agent Skill for building software collaboratively with humans using ATDD"
@@ -100,23 +116,7 @@ repos:
       - "todo"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "pi-audit-ask"
-    title: "pi-audit-ask"
-    description: "Pi extension that privately reviews structured questions before asking you, with clickable one-line preview scrolling."
-    language: "TypeScript"
-    topics:
-      - "ask-user"
-      - "mit"
-      - "pi"
-      - "pi-extension"
-      - "pi-package"
-      - "questionnaire"
-      - "terminal"
-      - "typescript"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-06"
   - name: "bdd-skill"
     title: "bdd-skill"
     description: "AI agent skill for Behavior-Driven Development with Cucumber/Gherkin guidance"

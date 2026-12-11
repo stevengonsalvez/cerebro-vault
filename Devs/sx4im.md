@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "e6357f1e7e944cc8"
-pushes_per_week: [3, 5, 5, 1, 5, 4, 1, 0, 0, 0, 2, 0, 0]
+pushes_per_week: [2, 6, 4, 1, 5, 4, 1, 0, 0, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 26
+    pushes: 25
     distinct_repos: 10
     active_days: 20
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.3000
+  push_per_day: 1.2500
   repo_per_active_day: 0.5000
   not_owned_ratio: 0.0000
   basename_concentration: 0.1000
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 26
+    pushes: 25
     distinct_repos: 10
-    pushes_per_repo: 2.6000
+    pushes_per_repo: 2.5000
     active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -102,9 +102,37 @@ repos:
       - "resource"
       - "rust"
       - "swift"
-    stars_fact: 74
+    stars_fact: 92
     first_seen: null
     last_push: "2026-12-02"
+  - name: "replaylens"
+    title: "replaylens"
+    description: "Local DevTools for Claude Code & coding agents — inspect 100MB JSONL timelines, scrub file diffs, detect token waste, and export offline HTML replays."
+    language: "TypeScript"
+    topics:
+      - "agentic-ai"
+      - "ai-agents"
+      - "ai-coding"
+      - "anthropic"
+      - "claude"
+      - "claude-code"
+      - "cli"
+      - "coding-agent"
+      - "cost-tracking"
+      - "debugging"
+      - "developer-tools"
+      - "devtools"
+      - "diff-viewer"
+      - "jsonl"
+      - "llm"
+      - "llm-observability"
+      - "local-first"
+      - "terminal"
+      - "token-usage"
+      - "typescript"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-10"
   - name: "resultseal"
     title: "resultseal"
     description: "Deterministic Python validation for AI-agent & MCP tool results. Block empty [], HTTP 200 errors, stale cache & partial outputs."
@@ -130,9 +158,9 @@ repos:
       - "smolagents"
       - "tool-calling"
       - "tool-validation"
-    stars_fact: 5
+    stars_fact: 6
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-10"
   - name: "skillcheck"
     title: "skillcheck"
     description: "Blind A/B testing for AI agent skills, .cursorrules, CLAUDE.md, and system prompts. Detects placebo and harmful instructions."
@@ -158,29 +186,9 @@ repos:
       - "system-prompts"
       - "typescript"
       - "windsurf"
-    stars_fact: 31
+    stars_fact: 32
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "tenant-audit"
-    title: "tenant-audit"
-    description: "Multi-tenant authorization and RLS isolation auditor for AI coding agents (Codex, Claude Code, Cursor)."
-    language: "Python"
-    topics:
-      - "agent-skills"
-      - "authorization"
-      - "claude-code"
-      - "codex-plugin"
-      - "cursor-skills"
-      - "idor"
-      - "multi-tenant"
-      - "postgres-rls"
-      - "saas-security"
-      - "security-audit"
-      - "static-analysis"
-      - "supabase"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-08"
   - name: "chronos"
     title: "chronos"
     description: "Deterministic Simulation Testing (DST) framework for TypeScript & Node.js. Reproduce distributed systems race conditions, network partitions, and heisenbugs bit-for-bit from a single integer seed. Inspired by FoundationDB & TigerBeetle."
@@ -231,6 +239,6 @@ repos:
 
 # sx4im
 
-26 pushes across 10 repositories on 20 active days in the last 90 days of public GitHub push activity.
+25 pushes across 10 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/sx4im

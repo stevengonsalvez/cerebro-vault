@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [1, 3, 5, 0, 1, 0, 2, 0, 0, 0, 1, 0, 3]
+pushes_per_week: [1, 4, 4, 0, 1, 0, 2, 0, 0, 0, 1, 0, 4]
 windows:
   "7d":
-    pushes: 3
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
     pushes: 4
-    distinct_repos: 2
+    distinct_repos: 1
     active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
+  "30d":
+    pushes: 5
+    distinct_repos: 2
+    active_days: 3
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 16
+    pushes: 17
     distinct_repos: 7
-    active_days: 11
+    active_days: 12
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.4545
-  repo_per_active_day: 0.6364
+  push_per_day: 1.4167
+  repo_per_active_day: 0.5833
   not_owned_ratio: 0.1429
   basename_concentration: 0.1429
   shapes: []
@@ -49,34 +49,44 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
-    distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
     pushes: 4
-    distinct_repos: 2
-    pushes_per_repo: 2.0000
+    distinct_repos: 1
+    pushes_per_repo: 4.0000
     active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
+  "30d":
+    pushes: 5
+    distinct_repos: 2
+    pushes_per_repo: 2.5000
+    active_days: 3
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 16
+    pushes: 17
     distinct_repos: 7
-    pushes_per_repo: 2.2857
-    active_days: 11
+    pushes_per_repo: 2.4286
+    active_days: 12
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "redis-rs"
+    title: "redis-rs"
+    description: "Redis clone"
+    language: "Rust"
+    topics:
+      - "redis"
+      - "redis-server"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "opthash-rs"
     title: "opthash-rs"
     description: "Optimal open-addressing hash maps (Elastic Hashing & Funnel Hashing) in Rust, with Python bindings."
@@ -92,7 +102,7 @@ repos:
       - "rust"
     stars_fact: 19
     first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-11"
   - name: "aaron-ang.github.io"
     title: "aaron-ang.github.io"
     description: "Personal blog and project portfolio, built with Hugo."
@@ -129,7 +139,7 @@ repos:
       - "telegram-bot"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-11"
   - name: "letter-boxed"
     title: "letter-boxed"
     description: "Puzzle solver and visualizer"
@@ -141,18 +151,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-01"
-  - name: "tissue-ai"
-    title: "tissue-ai"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-17"
 ---
 
 # aaron-ang
 
-16 pushes across 7 repositories on 11 active days in the last 90 days of public GitHub push activity.
+17 pushes across 7 repositories on 12 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/aaron-ang

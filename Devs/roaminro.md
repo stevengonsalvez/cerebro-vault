@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "10a12acb9645adcc"
 pushes_per_week: [0, 5, 1, 1, 2, 0, 0, 0, 0, 0, 1, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "knowledge-demo"
+    title: "knowledge-demo"
+    description: "Company knowledge base reference built on Mastra Knowledge"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
   - name: "test-repo-1"
     title: "test-repo-1"
     description: null
@@ -117,14 +125,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-08-06"
-  - name: "mastra-agent-version-lifecycle"
-    title: "mastra-agent-version-lifecycle"
-    description: "Mastra agent version lifecycle demo — emulate a QA → prod release flow for a fully stored agent using Mastra's version lifecycle"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-06-18"
 ---
 
 # roaminro

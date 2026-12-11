@@ -6,13 +6,15 @@ discovered_via_all:
   - "fanout"
 provenance_repos:
   - "AgriciDaniel/claude-seo"
+  - "akitaonrails/ai-memory"
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
+  - "4138778ebbc75ba6"
   - "4f795faf4eede06c"
-pushes_per_week: [11, 30, 23, 3, 9, 9, 2, 0, 0, 0, 1, 1, 0]
+pushes_per_week: [12, 32, 20, 4, 8, 9, 2, 0, 0, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -73,7 +75,7 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
-  - "provenance: 1 vault signal(s) — pass"
+  - "provenance: 2 vault signal(s) — pass"
   - "activity: 33 active days in 90d — pass"
   - "automation: clear — pass"
 repos:

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-11T07:07:34.907277+00:00"
 provenance:
   - "09523f683853cee9"
 pushes_per_week: [0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -111,7 +111,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-03"
   - name: "release-tuist-sparkle"
     title: "release-tuist-sparkle"
     description: null
