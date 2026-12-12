@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-12T07:07:32.433986+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [58, 24, 22, 38, 34, 15, 14, 0, 4, 8, 7, 0, 0]
+pushes_per_week: [26, 27, 26, 31, 30, 15, 14, 0, 4, 10, 5, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 19
+    pushes: 15
     distinct_repos: 3
-    active_days: 6
+    active_days: 5
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 224
+    pushes: 188
     distinct_repos: 29
-    active_days: 41
+    active_days: 40
     repos_not_owned: 22
     not_owned_basenames: 21
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 5.4634
-  repo_per_active_day: 0.7073
+  push_per_day: 4.7000
+  repo_per_active_day: 0.7250
   not_owned_ratio: 0.7586
   basename_concentration: 0.0690
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 19
+    pushes: 15
     distinct_repos: 3
-    pushes_per_repo: 6.3333
-    active_days: 6
+    pushes_per_repo: 5.0000
+    active_days: 5
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 224
+    pushes: 188
     distinct_repos: 29
-    pushes_per_repo: 7.7241
-    active_days: 41
+    pushes_per_repo: 6.4828
+    active_days: 40
     repos_not_owned: 22
     not_owned_basenames: 21
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: ".github"
@@ -109,6 +109,6 @@ repos:
 
 # yordis
 
-224 pushes across 29 repositories on 41 active days in the last 90 days of public GitHub push activity.
+188 pushes across 29 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/yordis

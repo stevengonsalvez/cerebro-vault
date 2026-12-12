@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-12T07:07:32.433986+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [86, 123, 199, 32, 7, 53, 31, 3, 0, 2, 15, 1, 1]
+pushes_per_week: [93, 127, 181, 33, 6, 57, 27, 3, 0, 4, 13, 2, 1]
 windows:
   "7d":
     pushes: 2
@@ -22,22 +22,22 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 19
-    distinct_repos: 11
-    active_days: 8
-    repos_not_owned: 10
-    not_owned_basenames: 9
+    pushes: 20
+    distinct_repos: 12
+    active_days: 9
+    repos_not_owned: 11
+    not_owned_basenames: 10
     not_owned_owners: 2
   "90d":
-    pushes: 553
+    pushes: 547
     distinct_repos: 101
     active_days: 46
     repos_not_owned: 95
-    not_owned_basenames: 90
+    not_owned_basenames: 89
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 12.0217
+  push_per_day: 11.8913
   repo_per_active_day: 2.1957
   not_owned_ratio: 0.9406
   basename_concentration: 0.0297
@@ -57,20 +57,20 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 19
-    distinct_repos: 11
-    pushes_per_repo: 1.7273
-    active_days: 8
-    repos_not_owned: 10
-    not_owned_basenames: 9
+    pushes: 20
+    distinct_repos: 12
+    pushes_per_repo: 1.6667
+    active_days: 9
+    repos_not_owned: 11
+    not_owned_basenames: 10
     not_owned_owners: 2
   "90d":
-    pushes: 553
+    pushes: 547
     distinct_repos: 101
-    pushes_per_repo: 5.4752
+    pushes_per_repo: 5.4158
     active_days: 46
     repos_not_owned: 95
-    not_owned_basenames: 90
+    not_owned_basenames: 89
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
@@ -161,6 +161,6 @@ repos:
 
 # CybotTM
 
-553 pushes across 101 repositories on 46 active days in the last 90 days of public GitHub push activity.
+547 pushes across 101 repositories on 46 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/CybotTM

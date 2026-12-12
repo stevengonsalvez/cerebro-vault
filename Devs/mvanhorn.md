@@ -19,7 +19,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-12T07:07:32.433986+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "234088bc43763aa2"
@@ -32,12 +32,12 @@ provenance:
   - "dae9f02535f7c22f"
   - "e6357f1e7e944cc8"
   - "edb3a626875732de"
-pushes_per_week: [13, 34, 73, 181, 117, 7, 11, 0, 1, 5, 12, 2, 2]
+pushes_per_week: [20, 29, 83, 171, 114, 8, 10, 0, 1, 8, 9, 4, 0]
 windows:
   "7d":
-    pushes: 3
-    distinct_repos: 2
-    active_days: 2
+    pushes: 2
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,32 +49,32 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 458
-    distinct_repos: 109
+    pushes: 457
+    distinct_repos: 108
     active_days: 47
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 9.7447
-  repo_per_active_day: 2.3191
-  not_owned_ratio: 0.0092
-  basename_concentration: 0.0183
+  push_per_day: 9.7234
+  repo_per_active_day: 2.2979
+  not_owned_ratio: 0.0093
+  basename_concentration: 0.0185
   shapes:
     - "mass_self_repo"
   shape_evidence:
-    - "109 distinct repos, 1 not owned (ratio 0.0092), 9.74 pushes per active day"
+    - "108 distinct repos, 1 not owned (ratio 0.0093), 9.72 pushes per active day"
   cleared_by: "e01-fixer"
   cleared_on: "2026-08-26"
   fork_provenance: null
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
-    distinct_repos: 2
-    pushes_per_repo: 1.5000
-    active_days: 2
+    pushes: 2
+    distinct_repos: 1
+    pushes_per_repo: 2.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -87,9 +87,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 458
-    distinct_repos: 109
-    pushes_per_repo: 4.2018
+    pushes: 457
+    distinct_repos: 108
+    pushes_per_repo: 4.2315
     active_days: 47
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -206,6 +206,6 @@ repos:
 
 # mvanhorn
 
-458 pushes across 109 repositories on 47 active days in the last 90 days of public GitHub push activity.
+457 pushes across 108 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mvanhorn

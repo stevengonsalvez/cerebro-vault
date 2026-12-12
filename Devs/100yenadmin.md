@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-12T07:07:32.433986+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [7, 21, 53, 48, 55, 48, 8, 2, 2, 6, 5, 1, 0]
+pushes_per_week: [4, 26, 52, 49, 50, 50, 6, 2, 3, 5, 5, 1, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 14
-    distinct_repos: 5
-    active_days: 7
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    pushes: 12
+    distinct_repos: 4
+    active_days: 6
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 256
-    distinct_repos: 23
+    pushes: 253
+    distinct_repos: 22
     active_days: 43
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.9535
-  repo_per_active_day: 0.5349
-  not_owned_ratio: 0.4348
-  basename_concentration: 0.0435
+  push_per_day: 5.8837
+  repo_per_active_day: 0.5116
+  not_owned_ratio: 0.4545
+  basename_concentration: 0.0455
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 14
-    distinct_repos: 5
-    pushes_per_repo: 2.8000
-    active_days: 7
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    pushes: 12
+    distinct_repos: 4
+    pushes_per_repo: 3.0000
+    active_days: 6
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 256
-    distinct_repos: 23
-    pushes_per_repo: 11.1304
+    pushes: 253
+    distinct_repos: 22
+    pushes_per_repo: 11.5000
     active_days: 43
     repos_not_owned: 10
     not_owned_basenames: 10
@@ -175,6 +175,6 @@ repos:
 
 # 100yenadmin
 
-256 pushes across 23 repositories on 43 active days in the last 90 days of public GitHub push activity.
+253 pushes across 22 repositories on 43 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/100yenadmin

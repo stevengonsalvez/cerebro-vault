@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-12T07:07:32.433986+00:00"
 provenance:
   - "83475f57615f5d10"
-pushes_per_week: [7, 1, 4, 25, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 1, 11, 18, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 37
+    pushes: 34
     distinct_repos: 1
-    active_days: 10
+    active_days: 9
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.7000
-  repo_per_active_day: 0.1000
+  push_per_day: 3.7778
+  repo_per_active_day: 0.1111
   not_owned_ratio: 1.0000
   basename_concentration: 1.0000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 37
+    pushes: 34
     distinct_repos: 1
-    pushes_per_repo: 37.0000
-    active_days: 10
+    pushes_per_repo: 34.0000
+    active_days: 9
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 10 active days in 90d — pass"
+  - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "lostagenticsouls"
@@ -129,6 +129,6 @@ repos:
 
 # davincios
 
-37 pushes across 1 repository on 10 active days in the last 90 days of public GitHub push activity.
+34 pushes across 1 repository on 9 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/davincios

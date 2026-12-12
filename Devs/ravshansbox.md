@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-12T07:07:32.433986+00:00"
 provenance:
   - "01cd6a498d377caf"
   - "0307ec1244417a61"
@@ -35,6 +35,7 @@ provenance:
   - "228dddec5b6b8ab4"
   - "23966244d47d35ba"
   - "246a4c93052ef3c1"
+  - "2e704767775667bc"
   - "2f4818ccad349c12"
   - "31d0f6b1d6dddfa7"
   - "354f1b8cfb3f00d1"
@@ -110,7 +111,7 @@ provenance:
   - "fdc4cffb6fa79465"
   - "fe9e50bf2d5b21fe"
   - "ff1ca072bf39e471"
-pushes_per_week: [0, 0, 2, 21, 170, 1, 20, 1, 0, 3, 1, 0, 0]
+pushes_per_week: [0, 0, 8, 24, 161, 6, 15, 1, 2, 1, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -171,7 +172,7 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
-  - "provenance: 99 vault signal(s) — pass"
+  - "provenance: 100 vault signal(s) — pass"
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:

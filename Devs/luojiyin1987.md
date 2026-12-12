@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-12T07:07:32.433986+00:00"
 provenance:
   - "234088bc43763aa2"
   - "4d1450729e6ff44d"
-pushes_per_week: [4, 8, 10, 6, 5, 3, 5, 0, 0, 0, 2, 0, 1]
+pushes_per_week: [7, 4, 10, 6, 4, 3, 5, 0, 0, 0, 2, 1, 0]
 windows:
   "7d":
     pushes: 1
@@ -31,7 +31,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 44
+    pushes: 42
     distinct_repos: 16
     active_days: 25
     repos_not_owned: 4
@@ -39,7 +39,7 @@ windows:
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.7600
+  push_per_day: 1.6800
   repo_per_active_day: 0.6400
   not_owned_ratio: 0.2500
   basename_concentration: 0.1250
@@ -67,9 +67,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 44
+    pushes: 42
     distinct_repos: 16
-    pushes_per_repo: 2.7500
+    pushes_per_repo: 2.6250
     active_days: 25
     repos_not_owned: 4
     not_owned_basenames: 4
@@ -132,6 +132,6 @@ repos:
 
 # luojiyin1987
 
-44 pushes across 16 repositories on 25 active days in the last 90 days of public GitHub push activity.
+42 pushes across 16 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/luojiyin1987

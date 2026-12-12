@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-12T07:07:32.433986+00:00"
 provenance:
   - "3c90af76cbde0363"
   - "c489e6fb5febf2ab"
-pushes_per_week: [13, 7, 25, 2, 3, 0, 0, 0, 0, 0, 1, 0, 1]
+pushes_per_week: [10, 7, 25, 2, 3, 0, 0, 0, 0, 0, 1, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -31,18 +31,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 52
-    distinct_repos: 25
+    pushes: 49
+    distinct_repos: 23
     active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.7143
-  repo_per_active_day: 1.7857
+  push_per_day: 3.5000
+  repo_per_active_day: 1.6429
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0400
+  basename_concentration: 0.0435
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -67,9 +67,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 52
-    distinct_repos: 25
-    pushes_per_repo: 2.0800
+    pushes: 49
+    distinct_repos: 23
+    pushes_per_repo: 2.1304
     active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -131,6 +131,6 @@ repos:
 
 # chethanuk
 
-52 pushes across 25 repositories on 14 active days in the last 90 days of public GitHub push activity.
+49 pushes across 23 repositories on 14 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/chethanuk

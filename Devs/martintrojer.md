@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-12T07:07:32.433986+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [36, 28, 38, 16, 5, 8, 1, 2, 0, 0, 1, 1, 0]
+pushes_per_week: [34, 35, 31, 18, 2, 8, 1, 2, 0, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 136
+    pushes: 133
     distinct_repos: 19
-    active_days: 37
+    active_days: 36
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.6757
-  repo_per_active_day: 0.5135
+  push_per_day: 3.6944
+  repo_per_active_day: 0.5278
   not_owned_ratio: 0.5263
   basename_concentration: 0.1053
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 136
+    pushes: 133
     distinct_repos: 19
-    pushes_per_repo: 7.1579
-    active_days: 37
+    pushes_per_repo: 7.0000
+    active_days: 36
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 37 active days in 90d — pass"
+  - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "vtmux"
@@ -129,6 +129,6 @@ repos:
 
 # martintrojer
 
-136 pushes across 19 repositories on 37 active days in the last 90 days of public GitHub push activity.
+133 pushes across 19 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/martintrojer

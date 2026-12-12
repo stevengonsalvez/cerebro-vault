@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-12T07:07:32.433986+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [24, 8, 3, 8, 0, 1, 2, 0, 0, 0, 0, 0, 1]
+pushes_per_week: [19, 8, 4, 7, 0, 2, 1, 0, 0, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -30,18 +30,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 47
-    distinct_repos: 25
-    active_days: 19
+    pushes: 42
+    distinct_repos: 24
+    active_days: 18
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.4737
-  repo_per_active_day: 1.3158
-  not_owned_ratio: 0.1200
-  basename_concentration: 0.0800
+  push_per_day: 2.3333
+  repo_per_active_day: 1.3333
+  not_owned_ratio: 0.1250
+  basename_concentration: 0.0833
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 47
-    distinct_repos: 25
-    pushes_per_repo: 1.8800
-    active_days: 19
+    pushes: 42
+    distinct_repos: 24
+    pushes_per_repo: 1.7500
+    active_days: 18
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "carbonglobe-solution"
@@ -110,6 +110,6 @@ repos:
 
 # L4XB
 
-47 pushes across 25 repositories on 19 active days in the last 90 days of public GitHub push activity.
+42 pushes across 24 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/L4XB

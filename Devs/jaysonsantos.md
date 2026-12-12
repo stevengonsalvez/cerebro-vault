@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-12T07:07:32.433986+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [8, 25, 6, 3, 8, 10, 0, 0, 0, 0, 1, 3, 0]
+pushes_per_week: [8, 24, 6, 3, 8, 10, 0, 0, 0, 0, 1, 3, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 64
-    distinct_repos: 10
-    active_days: 26
+    pushes: 63
+    distinct_repos: 9
+    active_days: 25
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.4615
-  repo_per_active_day: 0.3846
-  not_owned_ratio: 0.1000
-  basename_concentration: 0.2000
+  push_per_day: 2.5200
+  repo_per_active_day: 0.3600
+  not_owned_ratio: 0.1111
+  basename_concentration: 0.2222
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 64
-    distinct_repos: 10
-    pushes_per_repo: 6.4000
-    active_days: 26
+    pushes: 63
+    distinct_repos: 9
+    pushes_per_repo: 7.0000
+    active_days: 25
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "thinwire"
@@ -129,6 +129,6 @@ repos:
 
 # jaysonsantos
 
-64 pushes across 10 repositories on 26 active days in the last 90 days of public GitHub push activity.
+63 pushes across 9 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jaysonsantos

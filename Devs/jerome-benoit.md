@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-12T07:07:32.433986+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [32, 42, 72, 23, 21, 11, 5, 1, 1, 3, 4, 1, 2]
+pushes_per_week: [28, 58, 56, 18, 18, 12, 4, 1, 1, 3, 4, 1, 2]
 windows:
   "7d":
-    pushes: 3
+    pushes: 2
     distinct_repos: 1
-    active_days: 3
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 218
-    distinct_repos: 19
-    active_days: 46
-    repos_not_owned: 7
-    not_owned_basenames: 6
-    not_owned_owners: 5
+    pushes: 206
+    distinct_repos: 18
+    active_days: 45
+    repos_not_owned: 6
+    not_owned_basenames: 5
+    not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 4.7391
-  repo_per_active_day: 0.4130
-  not_owned_ratio: 0.3684
-  basename_concentration: 0.1579
+  push_per_day: 4.5778
+  repo_per_active_day: 0.4000
+  not_owned_ratio: 0.3333
+  basename_concentration: 0.1667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
+    pushes: 2
     distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 3
+    pushes_per_repo: 2.0000
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 218
-    distinct_repos: 19
-    pushes_per_repo: 11.4737
-    active_days: 46
-    repos_not_owned: 7
-    not_owned_basenames: 6
-    not_owned_owners: 5
+    pushes: 206
+    distinct_repos: 18
+    pushes_per_repo: 11.4444
+    active_days: 45
+    repos_not_owned: 6
+    not_owned_basenames: 5
+    not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 46 active days in 90d — pass"
+  - "activity: 45 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "freqai-strategies"
@@ -133,6 +133,6 @@ repos:
 
 # jerome-benoit
 
-218 pushes across 19 repositories on 46 active days in the last 90 days of public GitHub push activity.
+206 pushes across 18 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jerome-benoit

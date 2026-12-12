@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-12T07:07:32.433986+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [16, 16, 28, 12, 5, 2, 1, 1, 0, 0, 0, 1, 0]
+pushes_per_week: [16, 20, 23, 11, 5, 2, 1, 1, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 82
+    pushes: 80
     distinct_repos: 11
-    active_days: 33
+    active_days: 32
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.4848
-  repo_per_active_day: 0.3333
+  push_per_day: 2.5000
+  repo_per_active_day: 0.3438
   not_owned_ratio: 0.6364
   basename_concentration: 0.0909
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 82
+    pushes: 80
     distinct_repos: 11
-    pushes_per_repo: 7.4545
-    active_days: 33
+    pushes_per_repo: 7.2727
+    active_days: 32
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 33 active days in 90d — pass"
+  - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "readwise-full-content"
@@ -132,6 +132,6 @@ repos:
 
 # BYK
 
-82 pushes across 11 repositories on 33 active days in the last 90 days of public GitHub push activity.
+80 pushes across 11 repositories on 32 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/BYK

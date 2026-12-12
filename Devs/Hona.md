@@ -9,20 +9,20 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-12T07:07:32.433986+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [12, 20, 6, 17, 13, 11, 8, 6, 1, 3, 15, 3, 18]
+pushes_per_week: [16, 15, 6, 18, 12, 11, 8, 6, 3, 1, 15, 3, 19]
 windows:
   "7d":
     pushes: 19
     distinct_repos: 2
-    active_days: 5
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 39
+    pushes: 40
     distinct_repos: 5
     active_days: 12
     repos_not_owned: 4
@@ -31,14 +31,14 @@ windows:
   "90d":
     pushes: 133
     distinct_repos: 15
-    active_days: 42
+    active_days: 41
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.1667
-  repo_per_active_day: 0.3571
+  push_per_day: 3.2439
+  repo_per_active_day: 0.3659
   not_owned_ratio: 0.3333
   basename_concentration: 0.1333
   shapes: []
@@ -52,14 +52,14 @@ facets:
     pushes: 19
     distinct_repos: 2
     pushes_per_repo: 9.5000
-    active_days: 5
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 39
+    pushes: 40
     distinct_repos: 5
-    pushes_per_repo: 7.8000
+    pushes_per_repo: 8.0000
     active_days: 12
     repos_not_owned: 4
     not_owned_basenames: 4
@@ -68,13 +68,13 @@ facets:
     pushes: 133
     distinct_repos: 15
     pushes_per_repo: 8.8667
-    active_days: 42
+    active_days: 41
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 42 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "mesh"
@@ -129,6 +129,6 @@ repos:
 
 # Hona
 
-133 pushes across 15 repositories on 42 active days in the last 90 days of public GitHub push activity.
+133 pushes across 15 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Hona

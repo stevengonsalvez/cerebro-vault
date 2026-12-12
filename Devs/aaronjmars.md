@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-12T07:07:32.433986+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [31, 50, 53, 27, 21, 12, 5, 1, 0, 0, 1, 0, 0]
+pushes_per_week: [38, 48, 53, 20, 21, 13, 4, 1, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 201
+    pushes: 199
     distinct_repos: 20
     active_days: 36
     repos_not_owned: 5
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 5.5833
+  push_per_day: 5.5278
   repo_per_active_day: 0.5556
   not_owned_ratio: 0.2500
   basename_concentration: 0.1000
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 201
+    pushes: 199
     distinct_repos: 20
-    pushes_per_repo: 10.0500
+    pushes_per_repo: 9.9500
     active_days: 36
     repos_not_owned: 5
     not_owned_basenames: 5
@@ -176,6 +176,6 @@ repos:
 
 # aaronjmars
 
-201 pushes across 20 repositories on 36 active days in the last 90 days of public GitHub push activity.
+199 pushes across 20 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/aaronjmars

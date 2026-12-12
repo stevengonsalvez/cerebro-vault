@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-12T07:07:32.433986+00:00"
 provenance:
   - "a8880d67c967e370"
-pushes_per_week: [11, 12, 43, 53, 31, 45, 23, 2, 4, 1, 7, 2, 3]
+pushes_per_week: [13, 10, 50, 47, 30, 49, 19, 2, 4, 3, 5, 5, 1]
 windows:
   "7d":
-    pushes: 3
+    pushes: 4
     distinct_repos: 2
-    active_days: 1
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 16
+    pushes: 14
     distinct_repos: 4
     active_days: 8
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 237
+    pushes: 238
     distinct_repos: 14
-    active_days: 43
+    active_days: 44
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 5.5116
-  repo_per_active_day: 0.3256
+  push_per_day: 5.4091
+  repo_per_active_day: 0.3182
   not_owned_ratio: 0.2143
   basename_concentration: 0.2857
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
+    pushes: 4
     distinct_repos: 2
-    pushes_per_repo: 1.5000
-    active_days: 1
+    pushes_per_repo: 2.0000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 16
+    pushes: 14
     distinct_repos: 4
-    pushes_per_repo: 4.0000
+    pushes_per_repo: 3.5000
     active_days: 8
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 237
+    pushes: 238
     distinct_repos: 14
-    pushes_per_repo: 16.9286
-    active_days: 43
+    pushes_per_repo: 17.0000
+    active_days: 44
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 44 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "marmot"
@@ -166,6 +166,6 @@ repos:
 
 # Gaurav-Gosain
 
-237 pushes across 14 repositories on 43 active days in the last 90 days of public GitHub push activity.
+238 pushes across 14 repositories on 44 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Gaurav-Gosain

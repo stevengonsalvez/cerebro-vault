@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-12T07:07:32.433986+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [5, 5, 14, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 10, 9, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 27
+    pushes: 26
     distinct_repos: 3
-    active_days: 15
+    active_days: 14
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.8000
-  repo_per_active_day: 0.2000
+  push_per_day: 1.8571
+  repo_per_active_day: 0.2143
   not_owned_ratio: 1.0000
   basename_concentration: 0.3333
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 27
+    pushes: 26
     distinct_repos: 3
-    pushes_per_repo: 9.0000
-    active_days: 15
+    pushes_per_repo: 8.6667
+    active_days: 14
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "vaulter"
@@ -129,6 +129,6 @@ repos:
 
 # mikaylathompson
 
-27 pushes across 3 repositories on 15 active days in the last 90 days of public GitHub push activity.
+26 pushes across 3 repositories on 14 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mikaylathompson

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-12T07:07:32.433986+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [2, 7, 22, 26, 27, 2, 3, 0, 0, 3, 2, 0, 0]
+pushes_per_week: [4, 5, 28, 23, 23, 2, 3, 0, 3, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 4
     not_owned_owners: 4
   "90d":
-    pushes: 94
+    pushes: 93
     distinct_repos: 38
-    active_days: 27
+    active_days: 26
     repos_not_owned: 38
     not_owned_basenames: 38
     not_owned_owners: 16
 automation:
   state: "clear"
-  push_per_day: 3.4815
-  repo_per_active_day: 1.4074
+  push_per_day: 3.5769
+  repo_per_active_day: 1.4615
   not_owned_ratio: 1.0000
   basename_concentration: 0.0263
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 4
     not_owned_owners: 4
   "90d":
-    pushes: 94
+    pushes: 93
     distinct_repos: 38
-    pushes_per_repo: 2.4737
-    active_days: 27
+    pushes_per_repo: 2.4474
+    active_days: 26
     repos_not_owned: 38
     not_owned_basenames: 38
     not_owned_owners: 16
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 27 active days in 90d — pass"
+  - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "iamralch"
@@ -96,6 +96,6 @@ repos:
 
 # iamralch
 
-94 pushes across 38 repositories on 27 active days in the last 90 days of public GitHub push activity.
+93 pushes across 38 repositories on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/iamralch

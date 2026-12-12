@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-12T07:07:32.433986+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [4, 9, 7, 17, 2, 2, 4, 0, 0, 0, 2, 0, 0]
+pushes_per_week: [3, 9, 17, 7, 2, 2, 4, 0, 0, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 47
+    pushes: 46
     distinct_repos: 20
     active_days: 14
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.3571
+  push_per_day: 3.2857
   repo_per_active_day: 1.4286
   not_owned_ratio: 0.0000
   basename_concentration: 0.0500
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 47
+    pushes: 46
     distinct_repos: 20
-    pushes_per_repo: 2.3500
+    pushes_per_repo: 2.3000
     active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -170,6 +170,6 @@ repos:
 
 # OMSociety
 
-47 pushes across 20 repositories on 14 active days in the last 90 days of public GitHub push activity.
+46 pushes across 20 repositories on 14 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/OMSociety

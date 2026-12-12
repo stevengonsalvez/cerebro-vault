@@ -5,14 +5,16 @@ discovered_via: "vault"
 discovered_via_all:
   - "vault"
 provenance_repos:
+  - "weave-os/router"
   - "workweave/router"
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-12T07:07:32.433986+00:00"
 provenance:
   - "0af70dc4df451a55"
-pushes_per_week: [4, 6, 10, 7, 0, 3, 0, 0, 0, 1, 1, 0, 1]
+  - "2619ce1c2c981c08"
+pushes_per_week: [5, 5, 11, 6, 0, 3, 0, 0, 0, 1, 1, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -73,7 +75,7 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
-  - "provenance: 1 vault signal(s) — pass"
+  - "provenance: 2 vault signal(s) — pass"
   - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:

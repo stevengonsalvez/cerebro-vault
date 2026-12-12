@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-12T07:07:32.433986+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [9, 0, 1, 11, 10, 10, 3, 0, 0, 0, 0, 1, 2]
+pushes_per_week: [7, 0, 1, 14, 7, 11, 2, 0, 0, 0, 0, 1, 2]
 windows:
   "7d":
     pushes: 2
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 47
+    pushes: 45
     distinct_repos: 9
     active_days: 21
     repos_not_owned: 7
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 2.2381
+  push_per_day: 2.1429
   repo_per_active_day: 0.4286
   not_owned_ratio: 0.7778
   basename_concentration: 0.2222
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 47
+    pushes: 45
     distinct_repos: 9
-    pushes_per_repo: 5.2222
+    pushes_per_repo: 5.0000
     active_days: 21
     repos_not_owned: 7
     not_owned_basenames: 6
@@ -131,6 +131,6 @@ repos:
 
 # jpr5
 
-47 pushes across 9 repositories on 21 active days in the last 90 days of public GitHub push activity.
+45 pushes across 9 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jpr5
