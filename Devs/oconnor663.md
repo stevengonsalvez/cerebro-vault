@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [13, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [12, 4, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 18
+    pushes: 17
     distinct_repos: 1
-    active_days: 8
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.2500
-  repo_per_active_day: 0.1250
+  push_per_day: 2.4286
+  repo_per_active_day: 0.1429
   not_owned_ratio: 0.0000
   basename_concentration: 1.0000
   shapes: []
@@ -65,18 +65,50 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 18
+    pushes: 17
     distinct_repos: 1
-    pushes_per_repo: 18.0000
-    active_days: 8
+    pushes_per_repo: 17.0000
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "sha256_project"
+    title: "sha256_project"
+    description: "The SHA-256 Project, developed for NYU Tandon's Applied Cryptography course"
+    language: "Python"
+    topics: []
+    stars_fact: 562
+    first_seen: null
+    last_push: "2025-07-09"
+  - name: "advent_2026"
+    title: "advent_2026"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
+  - name: "bao"
+    title: "bao"
+    description: "an implementation of BLAKE3 verified streaming"
+    language: "Rust"
+    topics: []
+    stars_fact: 596
+    first_seen: null
+    last_push: "2025-05-07"
+  - name: "duct.rs"
+    title: "duct.rs"
+    description: "a Rust library for running child processes"
+    language: "Rust"
+    topics: []
+    stars_fact: 1047
+    first_seen: null
+    last_push: "2026-09-20"
   - name: "blake3-py"
     title: "blake3-py"
     description: "Python bindings for the BLAKE3 cryptographic hash function"
@@ -84,23 +116,7 @@ repos:
     topics: []
     stars_fact: 209
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "duct.rs"
-    title: "duct.rs"
-    description: "a Rust library for running child processes"
-    language: "Rust"
-    topics: []
-    stars_fact: 1048
-    first_seen: null
-    last_push: "2026-09-20"
-  - name: "bao"
-    title: "bao"
-    description: "an implementation of BLAKE3 verified streaming"
-    language: "Rust"
-    topics: []
-    stars_fact: 594
-    first_seen: null
-    last_push: "2025-05-07"
+    last_push: "2026-12-06"
   - name: "clinacl"
     title: "clinacl"
     description: "a command line tool for playing with NaCl"
@@ -109,26 +125,10 @@ repos:
     stars_fact: 270
     first_seen: null
     last_push: "2020-02-24"
-  - name: "sha256_project"
-    title: "sha256_project"
-    description: "The SHA-256 Project, developed for NYU Tandon's Applied Cryptography course"
-    language: "Python"
-    topics: []
-    stars_fact: 561
-    first_seen: null
-    last_push: "2025-07-09"
-  - name: "shared_child.rs"
-    title: "shared_child.rs"
-    description: "a wrapper around std::process::Child that lets multiple threads wait or kill at once"
-    language: "Rust"
-    topics: []
-    stars_fact: 53
-    first_seen: null
-    last_push: "2026-09-03"
 ---
 
 # oconnor663
 
-18 pushes across 1 repository on 8 active days in the last 90 days of public GitHub push activity.
+17 pushes across 1 repository on 7 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/oconnor663

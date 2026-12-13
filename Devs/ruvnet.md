@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "c60b77ce50fb8910"
-pushes_per_week: [30, 42, 52, 37, 62, 26, 9, 2, 2, 1, 0, 0, 2]
+pushes_per_week: [20, 50, 52, 47, 43, 35, 0, 2, 2, 1, 0, 0, 2]
 windows:
   "7d":
     pushes: 2
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 265
-    distinct_repos: 28
-    active_days: 41
+    pushes: 254
+    distinct_repos: 27
+    active_days: 40
     repos_not_owned: 7
     not_owned_basenames: 3
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 6.4634
-  repo_per_active_day: 0.6829
-  not_owned_ratio: 0.2500
-  basename_concentration: 0.2143
+  push_per_day: 6.3500
+  repo_per_active_day: 0.6750
+  not_owned_ratio: 0.2593
+  basename_concentration: 0.2222
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 265
-    distinct_repos: 28
-    pushes_per_repo: 9.4643
-    active_days: 41
+    pushes: 254
+    distinct_repos: 27
+    pushes_per_repo: 9.4074
+    active_days: 40
     repos_not_owned: 7
     not_owned_basenames: 3
     not_owned_owners: 7
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ruflo"
@@ -102,9 +102,9 @@ repos:
       - "swarm-intelligence"
       - "typescript"
       - "vector-search"
-    stars_fact: 82878
+    stars_fact: 84200
     first_seen: "2026-08-22T06:00:04.021788+00:00"
-    last_push: "2026-12-05"
+    last_push: "2026-12-12"
   - name: "RuView"
     title: "RuView"
     description: "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video."
@@ -129,69 +129,104 @@ repos:
       - "webassembly"
       - "wifi"
       - "wifi-security"
-    stars_fact: 106149
+    stars_fact: 107193
     first_seen: null
-    last_push: "2026-12-05"
-  - name: "open-claude-code"
-    title: "open-claude-code"
-    description: "Nightly Claude Code CLI Decompile — Reverse Engineered & Rebuilt"
-    language: "JavaScript"
+    last_push: "2026-12-13"
+  - name: "metaharness"
+    title: "metaharness"
+    description: "🛠️ The meta-harness for AI agents — scaffold your own focused, branded agent harness with its own npx CLI, MCP server, memory, learning loop, and witness-signed releases. Works with Claude Code, Codex, pi.dev, Hermes, OpenClaw, and RVM (hardware-isolated sandbox)."
+    language: "TypeScript"
     topics:
+      - "agent-evaluation"
+      - "agent-harness"
+      - "agent-harness-generator"
+      - "agent-scaffolding"
       - "agentic-ai"
-      - "ai"
-      - "claude"
+      - "agentic-framework"
+      - "autonomous-agents"
       - "claude-code"
-      - "clean-room"
-      - "cli"
-      - "decompiler"
-    stars_fact: 586
+      - "codex"
+      - "create-agent-harness"
+      - "github-actions"
+      - "hermes-agent"
+      - "mcp"
+      - "mcp-server"
+      - "multi-agent"
+      - "openai-codex"
+      - "openclaw"
+      - "pi-dev"
+      - "rvm"
+      - "sandboxing"
+    stars_fact: 780
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "FACT"
-    title: "FACT"
-    description: "FACT – Fast Augmented Context Tools: FACT is a lean retrieval pattern that skips vector search. We cache every static token inside Claude Sonnet‑4 and fetch live facts only through authenticated tools hosted on Arcade.dev. The result is deterministic answers, fresh data, and sub‑100 ms latency."
+    last_push: "2026-12-12"
+  - name: "ruvnet"
+    title: "ruvnet"
+    description: "ruvnet."
     language: "Python"
     topics: []
-    stars_fact: 184
+    stars_fact: 322
+    first_seen: null
+    last_push: "2026-12-11"
+  - name: "agentdb"
+    title: "agentdb"
+    description: "Vector memory that gets smarter every time your agent uses it."
+    language: "TypeScript"
+    topics:
+      - "agent-memory"
+      - "agentic-ai"
+      - "ai-agents"
+      - "claude-code"
+      - "embeddings"
+      - "hnsw"
+      - "knowledge-graph"
+      - "llm"
+      - "mcp"
+      - "mcp-server"
+      - "multi-agent"
+      - "rag"
+      - "reinforcement-learning"
+      - "self-learning"
+      - "semantic-search"
+      - "typescript"
+      - "vector-database"
+      - "vector-search"
+      - "wasm"
+    stars_fact: 112
     first_seen: null
     last_push: "2026-11-11"
-  - name: "worldgraph"
-    title: "worldgraph"
-    description: "Privacy-aware environmental digital twin for ambient/RF sensing in Rust — a typed, provenance-tracked graph of rooms, sensors, people & beliefs, geospatially grounded with predictive occupancy (OccWorld). ADR-139."
+  - name: "RuVector"
+    title: "RuVector"
+    description: "RuVector provides High Performance, Real-Time decisions and agent memory , Self-Learning Ai, Vector GNN DB built in Rust."
     language: "Rust"
     topics:
-      - "ambient-intelligence"
-      - "digital-twin"
-      - "edge-computing"
-      - "environmental-monitoring"
-      - "geospatial"
+      - "ai"
+      - "ai-ocr"
+      - "attention-mechanism"
+      - "gnn"
+      - "gnn-model"
+      - "gnns"
       - "graph"
+      - "graph-embeddings"
+      - "graph-neural-networks"
       - "knowledge-graph"
-      - "occupancy-grid"
-      - "petgraph"
-      - "provenance"
-      - "robotics"
+      - "link-prediction"
+      - "llm-inference"
+      - "low-latency"
+      - "mincut"
+      - "neo4j"
+      - "ocr"
+      - "onnx"
       - "rust"
-      - "sensor-fusion"
-      - "smart-home"
-      - "spatial-computing"
-      - "wifi-sensing"
-      - "world-model"
-    stars_fact: 31
+      - "vector"
+      - "wasm"
+    stars_fact: 4745
     first_seen: null
-    last_push: "2026-11-23"
-  - name: "APx"
-    title: "APx"
-    description: "APx, or Agentic Power, is a framework for measuring the useful work produced by agent systems—not just how long agents run or how many tasks they complete. It evaluates output by task, quality, cost, safety, and the amount of human effort required."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 11
-    first_seen: null
-    last_push: "2026-10-10"
+    last_push: "2026-12-12"
 ---
 
 # ruvnet
 
-265 pushes across 28 repositories on 41 active days in the last 90 days of public GitHub push activity.
+254 pushes across 27 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ruvnet

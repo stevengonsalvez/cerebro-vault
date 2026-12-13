@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [16, 15, 6, 18, 12, 11, 8, 6, 3, 1, 15, 3, 19]
+pushes_per_week: [19, 11, 11, 14, 12, 17, 1, 6, 3, 4, 12, 4, 18]
 windows:
   "7d":
     pushes: 19
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 133
+    pushes: 132
     distinct_repos: 15
-    active_days: 41
+    active_days: 40
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.2439
-  repo_per_active_day: 0.3659
+  push_per_day: 3.3000
+  repo_per_active_day: 0.3750
   not_owned_ratio: 0.3333
   basename_concentration: 0.1333
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 133
+    pushes: 132
     distinct_repos: 15
-    pushes_per_repo: 8.8667
-    active_days: 41
+    pushes_per_repo: 8.8000
+    active_days: 40
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "mesh"
@@ -129,6 +129,6 @@ repos:
 
 # Hona
 
-133 pushes across 15 repositories on 41 active days in the last 90 days of public GitHub push activity.
+132 pushes across 15 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Hona

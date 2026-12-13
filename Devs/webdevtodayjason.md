@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [28, 20, 7, 3, 6, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [30, 11, 9, 1, 6, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 64
-    distinct_repos: 17
-    active_days: 20
+    pushes: 57
+    distinct_repos: 16
+    active_days: 19
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.2000
-  repo_per_active_day: 0.8500
-  not_owned_ratio: 0.4706
-  basename_concentration: 0.0588
+  push_per_day: 3.0000
+  repo_per_active_day: 0.8421
+  not_owned_ratio: 0.5000
+  basename_concentration: 0.0625
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 64
-    distinct_repos: 17
-    pushes_per_repo: 3.7647
-    active_days: 20
+    pushes: 57
+    distinct_repos: 16
+    pushes_per_repo: 3.5625
+    active_days: 19
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "hermes"
@@ -148,6 +148,6 @@ repos:
 
 # webdevtodayjason
 
-64 pushes across 17 repositories on 20 active days in the last 90 days of public GitHub push activity.
+57 pushes across 16 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/webdevtodayjason

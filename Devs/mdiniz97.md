@@ -1,18 +1,18 @@
 ---
-login: "Shaurya2k06"
+login: "mdiniz97"
 name: null
 discovered_via: "fanout"
 discovered_via_all:
   - "fanout"
 provenance_repos:
-  - "alibaba/open-code-review"
+  - "akitaonrails/ai-memory"
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
-  - "c489e6fb5febf2ab"
-pushes_per_week: [4, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - "4138778ebbc75ba6"
+pushes_per_week: [1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -30,7 +30,7 @@ windows:
     not_owned_owners: 0
   "90d":
     pushes: 6
-    distinct_repos: 4
+    distinct_repos: 2
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -38,9 +38,9 @@ windows:
 automation:
   state: "clear"
   push_per_day: 1.2000
-  repo_per_active_day: 0.8000
+  repo_per_active_day: 0.4000
   not_owned_ratio: 0.0000
-  basename_concentration: 0.2500
+  basename_concentration: 0.5000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -66,8 +66,8 @@ facets:
     not_owned_owners: 0
   "90d":
     pushes: 6
-    distinct_repos: 4
-    pushes_per_repo: 1.5000
+    distinct_repos: 2
+    pushes_per_repo: 3.0000
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -77,58 +77,70 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "Web3Notes"
-    title: "Web3Notes"
-    description: "https://shauryasrivastava.tech/web3notes"
-    language: null
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-05-08"
-  - name: "verbatim"
-    title: "verbatim"
+  - name: "govbr-sign"
+    title: "govbr-sign"
     description: null
-    language: "Solidity"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-07"
-  - name: "mern-miniproject"
-    title: "mern-miniproject"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-12"
-  - name: "AIRLOCK"
-    title: "AIRLOCK"
-    description: "AIRLOCK is a release-authority layer for autonomous agents. It binds authority to one exact release, proves the release evidence cross-chain, issues bounded capabilities, and enforces every action through a typed router and vault."
     language: "TypeScript"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-09-13"
-  - name: "strait-outta-hormuz"
-    title: "strait-outta-hormuz"
+    last_push: "2026-12-05"
+  - name: "opencode-ocx"
+    title: "opencode-ocx"
     description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-05"
+  - name: "govbr-auth"
+    title: "govbr-auth"
+    description: "Biblioteca de autenticação GOV.BR para aplicações Node.js | GOV.BR authentication library for Node.js applications"
+    language: "TypeScript"
+    topics:
+      - "auth"
+      - "authentication"
+      - "govbr"
+      - "govbr-auth"
+      - "node"
+      - "nodejs"
+      - "npm-package"
+      - "typescript"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-05"
+  - name: "rag-factory"
+    title: "rag-factory"
+    description: "RAG system featuring microservices architecture (FastAPI + NestJS), hybrid search, and async ingestion."
     language: "Python"
+    topics:
+      - "fastapi"
+      - "llm"
+      - "nestjs"
+      - "rag"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-11-29"
+  - name: "mdiniz97"
+    title: "mdiniz97"
+    description: "Hi, welcome to my github!"
+    language: null
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-09-18"
-  - name: "DeploySeal"
-    title: "DeploySeal"
+    last_push: "2024-08-11"
+  - name: "NewsArticles_LDA-ptbr"
+    title: "NewsArticles_LDA-ptbr"
     description: null
-    language: "JavaScript"
+    language: "Jupyter Notebook"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-09-16"
+    last_push: "2019-02-05"
 ---
 
-# Shaurya2k06
+# mdiniz97
 
-6 pushes across 4 repositories on 5 active days in the last 90 days of public GitHub push activity.
+6 pushes across 2 repositories on 5 active days in the last 90 days of public GitHub push activity.
 
-https://github.com/Shaurya2k06
+https://github.com/mdiniz97

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "876fe6c1edb8596c"
-pushes_per_week: [5, 13, 4, 0, 6, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [8, 10, 4, 0, 6, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "openviking-browser-extension"
+    title: "openviking-browser-extension"
+    description: "Browser extension for saving the current page URL to OpenViking resources"
+    language: "HTML"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-07-03"
   - name: "qin-ctx"
     title: "qin-ctx"
     description: "Profile README"
@@ -84,15 +92,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-05"
-  - name: "openviking-browser-extension"
-    title: "openviking-browser-extension"
-    description: "Browser extension for saving the current page URL to OpenViking resources"
-    language: "HTML"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-07-03"
+    last_push: "2026-12-12"
   - name: "openviking-blog"
     title: "openviking-blog"
     description: "Standalone OpenViking blog site"

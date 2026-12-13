@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [2, 5, 3, 1, 0, 0, 0, 0, 1, 0, 1, 0, 0]
+pushes_per_week: [2, 6, 2, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-09"
   - name: "polish"
     title: "polish"
     description: "Polish: a lightweight AI-first shell (Antidote+Starship, agent CLIs, token insights)"
@@ -116,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-12"
   - name: "sober-ai"
     title: "sober-ai"
     description: "Lighthouse reimagined for the AI-first world"

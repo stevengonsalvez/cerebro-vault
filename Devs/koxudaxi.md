@@ -9,18 +9,18 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [15, 44, 114, 76, 27, 21, 2, 0, 0, 12, 25, 3, 1]
+pushes_per_week: [14, 53, 126, 60, 22, 22, 1, 0, 0, 33, 4, 4, 0]
 windows:
   "7d":
-    pushes: 3
-    distinct_repos: 3
-    active_days: 2
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
     pushes: 41
     distinct_repos: 3
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 340
+    pushes: 339
     distinct_repos: 6
-    active_days: 41
+    active_days: 40
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 8.2927
-  repo_per_active_day: 0.1463
+  push_per_day: 8.4750
+  repo_per_active_day: 0.1500
   not_owned_ratio: 0.5000
   basename_concentration: 0.3333
   shapes: []
@@ -49,13 +49,13 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
-    distinct_repos: 3
+    pushes: 1
+    distinct_repos: 1
     pushes_per_repo: 1.0000
-    active_days: 2
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
     pushes: 41
     distinct_repos: 3
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 340
+    pushes: 339
     distinct_repos: 6
-    pushes_per_repo: 56.6667
-    active_days: 41
+    pushes_per_repo: 56.5000
+    active_days: 40
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ruff-pycharm-plugin"
@@ -153,6 +153,6 @@ repos:
 
 # koxudaxi
 
-340 pushes across 6 repositories on 41 active days in the last 90 days of public GitHub push activity.
+339 pushes across 6 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/koxudaxi

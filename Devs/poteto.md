@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "a50d216def4cada3"
 pushes_per_week: [0, 2, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -89,51 +89,47 @@ repos:
       - "jobs"
       - "tech"
       - "whiteboard"
-    stars_fact: 53889
+    stars_fact: 54091
     first_seen: null
     last_push: "2026-11-30"
-  - name: "-_-"
-    title: "-_-"
-    description: ":shit:"
-    language: null
-    topics: []
-    stars_fact: 22
-    first_seen: null
-    last_push: "2026-09-05"
-  - name: "terraform"
-    title: "terraform"
-    description: "A simple plug for incrementally transforming an API into Phoenix. Check out the blog post:"
-    language: "Elixir"
-    topics:
-      - "elixir"
-      - "phoenix"
-      - "plug"
-      - "reverse-proxy"
-    stars_fact: 427
-    first_seen: null
-    last_push: "2021-02-25"
-  - name: "noodle"
-    title: "noodle"
-    description: "Orchestrate agents using skills"
-    language: "Go"
-    topics: []
-    stars_fact: 832
-    first_seen: null
-    last_push: "2026-03-19"
   - name: "poteto"
     title: "poteto"
     description: null
     language: null
     topics: []
-    stars_fact: 79
+    stars_fact: 108
     first_seen: null
     last_push: "2020-08-06"
+  - name: "noodle"
+    title: "noodle"
+    description: "Orchestrate agents using skills"
+    language: "Go"
+    topics: []
+    stars_fact: 940
+    first_seen: null
+    last_push: "2026-03-19"
+  - name: "verification-skill-example"
+    title: "verification-skill-example"
+    description: "Example: project-local verification skill + large-app feature map (fictional Atlas / Harbor Labs)"
+    language: null
+    topics: []
+    stars_fact: 295
+    first_seen: null
+    last_push: "2026-07-30"
+  - name: "brainmaxxing"
+    title: "brainmaxxing"
+    description: "stupid simple persistent memory and skill improvement"
+    language: "Python"
+    topics: []
+    stars_fact: 490
+    first_seen: null
+    last_push: "2026-02-27"
   - name: "how"
     title: "how"
     description: "skill for explaining architecture"
     language: null
     topics: []
-    stars_fact: 1055
+    stars_fact: 1114
     first_seen: null
     last_push: "2026-04-14"
 ---

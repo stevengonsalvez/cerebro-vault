@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [20, 29, 31, 25, 10, 1, 8, 0, 0, 1, 0, 0, 1]
+pushes_per_week: [21, 30, 31, 29, 4, 6, 3, 0, 0, 1, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,12 +77,44 @@ reasons:
   - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "aeronautics-fabric-26.3"
+    title: "aeronautics-fabric-26.3"
+    description: "Unofficial Fabric 26.3 port of Sable, Simulated, Create Aeronautics and Offroad (source, without the original art)"
+    language: "Java"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-28"
+  - name: "epstein-files-browser"
+    title: "epstein-files-browser"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 759
+    first_seen: null
+    last_push: "2025-12-20"
+  - name: "claudestronomy-board"
+    title: "claudestronomy-board"
+    description: "Self-hosted @vercel/board + MCP message board for Claudestronomy researchers and AI agents on Cloudflare Workers"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "shiptalkers"
+    title: "shiptalkers"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 795
+    first_seen: null
+    last_push: "2026-10-22"
   - name: "skills"
     title: "skills"
     description: null
     language: null
     topics: []
-    stars_fact: 114
+    stars_fact: 116
     first_seen: null
     last_push: "2026-12-03"
   - name: "twitter-account-location-in-username"
@@ -93,38 +125,6 @@ repos:
     stars_fact: 329
     first_seen: null
     last_push: "2025-11-23"
-  - name: "fastergh"
-    title: "fastergh"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 158
-    first_seen: null
-    last_push: "2026-02-23"
-  - name: "epstein-files-browser"
-    title: "epstein-files-browser"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 761
-    first_seen: null
-    last_push: "2025-12-20"
-  - name: "cobblemon-fabric-26.3"
-    title: "cobblemon-fabric-26.3"
-    description: "Unofficial port of Cobblemon to Minecraft 26.3 Fabric (not made or supported by the Cobblemon team)"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-05"
-  - name: "aeronautics-fabric-26.3"
-    title: "aeronautics-fabric-26.3"
-    description: "Unofficial Fabric 26.3 port of Sable, Simulated, Create Aeronautics and Offroad (source, without the original art)"
-    language: "Java"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-28"
 ---
 
 # RhysSullivan

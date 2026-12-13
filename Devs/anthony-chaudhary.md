@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [38, 31, 24, 15, 31, 8, 5, 0, 2, 1, 1, 2, 1]
+pushes_per_week: [40, 31, 20, 17, 24, 13, 0, 0, 2, 2, 0, 3, 0]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 159
+    pushes: 152
     distinct_repos: 1
-    active_days: 37
+    active_days: 36
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.2973
-  repo_per_active_day: 0.0270
+  push_per_day: 4.2222
+  repo_per_active_day: 0.0278
   not_owned_ratio: 0.0000
   basename_concentration: 1.0000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 159
+    pushes: 152
     distinct_repos: 1
-    pushes_per_repo: 159.0000
-    active_days: 37
+    pushes_per_repo: 152.0000
+    active_days: 36
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 37 active days in 90d — pass"
+  - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dos-kernel"
@@ -163,6 +163,6 @@ repos:
 
 # anthony-chaudhary
 
-159 pushes across 1 repository on 37 active days in the last 90 days of public GitHub push activity.
+152 pushes across 1 repository on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/anthony-chaudhary

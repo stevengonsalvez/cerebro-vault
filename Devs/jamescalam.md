@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "1f49d0119cedbc84"
-pushes_per_week: [1, 0, 1, 1, 0, 15, 3, 0, 0, 0, 3, 0, 0]
+pushes_per_week: [0, 0, 1, 1, 0, 18, 0, 0, 0, 2, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 24
-    distinct_repos: 16
-    active_days: 11
-    repos_not_owned: 15
-    not_owned_basenames: 12
+    pushes: 23
+    distinct_repos: 15
+    active_days: 10
+    repos_not_owned: 14
+    not_owned_basenames: 11
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 2.1818
-  repo_per_active_day: 1.4545
-  not_owned_ratio: 0.9375
-  basename_concentration: 0.2500
+  push_per_day: 2.3000
+  repo_per_active_day: 1.5000
+  not_owned_ratio: 0.9333
+  basename_concentration: 0.2667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 24
-    distinct_repos: 16
-    pushes_per_repo: 1.5000
-    active_days: 11
-    repos_not_owned: 15
-    not_owned_basenames: 12
+    pushes: 23
+    distinct_repos: 15
+    pushes_per_repo: 1.5333
+    active_days: 10
+    repos_not_owned: 14
+    not_owned_basenames: 11
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "hackerman-review"
@@ -129,6 +129,6 @@ repos:
 
 # jamescalam
 
-24 pushes across 16 repositories on 11 active days in the last 90 days of public GitHub push activity.
+23 pushes across 15 repositories on 10 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jamescalam

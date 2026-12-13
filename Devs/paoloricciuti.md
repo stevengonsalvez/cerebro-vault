@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [0, 1, 3, 3, 0, 2, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 2, 2, 3, 0, 2, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,7 +82,7 @@ repos:
     description: "A svelte custom renderer for build TUI with opentui using svelte to define the views"
     language: "JavaScript"
     topics: []
-    stars_fact: 10
+    stars_fact: 12
     first_seen: null
     last_push: "2026-11-28"
   - name: "computer-build-me-an-app-v2026"
@@ -120,7 +120,7 @@ repos:
       - "sveltekit"
     stars_fact: 673
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-09"
   - name: "tmcp"
     title: "tmcp"
     description: "Typescript SDK to build MCP servers in an agnostic way"
@@ -128,7 +128,7 @@ repos:
     topics: []
     stars_fact: 207
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-11"
   - name: "ricciuti.me"
     title: "ricciuti.me"
     description: "my personal website"

@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [4, 46, 41, 15, 2, 6, 3, 0, 0, 0, 1, 1, 0]
+pushes_per_week: [11, 50, 32, 13, 2, 9, 0, 0, 0, 1, 0, 1, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -77,73 +77,57 @@ reasons:
   - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "department-of-death"
+    title: "department-of-death"
+    description: "Death is a team effort. A darkly comic incremental browser game about automating the afterlife."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "claude-office"
     title: "claude-office"
     description: "Real-time pixel art office simulation that visualizes Claude Code operations"
     language: "TypeScript"
     topics: []
-    stars_fact: 635
+    stars_fact: 636
     first_seen: null
-    last_push: "2026-11-11"
+    last_push: "2026-12-08"
   - name: "termflix"
     title: "termflix"
     description: "Terminal animation player with 43 procedurally generated animations, multiple render modes, and true color support"
     language: "Rust"
     topics: []
-    stars_fact: 89
+    stars_fact: 95
     first_seen: null
     last_push: "2026-09-30"
-  - name: "par-term"
-    title: "par-term"
-    description: "Cross-platform GPU-accelerated terminal emulator with inline graphics support (Sixel, iTerm2, Kitty)"
-    language: "Rust"
-    topics: []
-    stars_fact: 21
-    first_seen: null
-    last_push: "2026-12-02"
-  - name: "parllama"
-    title: "parllama"
-    description: "TUI for Ollama and other LLM providers"
-    language: "Python"
-    topics:
-      - "ai"
-      - "anthropic"
-      - "gemini"
-      - "ollama"
-      - "ollama-tui"
-      - "openai"
-      - "python"
-      - "terminal"
-      - "tui"
-    stars_fact: 500
-    first_seen: null
-    last_push: "2026-10-16"
-  - name: "small-world"
-    title: "small-world"
-    description: "A Three.js terrarium that grows a tiny floating-island world — biome, terrain, flora, creatures, birds, and weather — from a 16-bit seed."
-    language: "JavaScript"
-    topics:
-      - "biome"
-      - "floating-island"
-      - "generative-art"
-      - "procedural-generation"
-      - "seed"
-      - "terrain"
-      - "terrarium"
-      - "threejs"
-      - "voxel"
-      - "webgl"
-    stars_fact: 16
-    first_seen: null
-    last_push: "2026-10-26"
   - name: "roku-fishtank"
     title: "roku-fishtank"
     description: null
     language: "Brightscript"
     topics: []
-    stars_fact: 13
+    stars_fact: 15
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-12"
+  - name: "pdf_ingest"
+    title: "pdf_ingest"
+    description: "AWS solution to perform AI vision OCR on PDFs uploaded to S3"
+    language: "Python"
+    topics: []
+    stars_fact: 10
+    first_seen: null
+    last_push: "2026-01-27"
+  - name: "auto_tool_agent"
+    title: "auto_tool_agent"
+    description: "AI agent that can create its own tools"
+    language: "Python"
+    topics:
+      - "agent"
+      - "ai"
+      - "python"
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-01-30"
 ---
 
 # paulrobello

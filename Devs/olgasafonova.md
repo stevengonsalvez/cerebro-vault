@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [0, 2, 1, 2, 5, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 2, 1, 4, 3, 2, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,25 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "mediawiki-mcp-server"
+    title: "mediawiki-mcp-server"
+    description: "MCP server for MediaWiki wikis - search, read, and edit wiki content from AI assistants"
+    language: "Go"
+    topics:
+      - "anthropic"
+      - "claude"
+      - "go"
+      - "golang"
+      - "mcp"
+      - "mcp-server"
+      - "mediawiki"
+      - "model-context-protocol"
+      - "starred"
+      - "wiki"
+      - "wikipedia"
+    stars_fact: 26
+    first_seen: null
+    last_push: "2026-12-10"
   - name: "SkillCheck-Free"
     title: "SkillCheck-Free"
     description: "Validate Claude Code skills against the agentskills specification (Free tier)"
@@ -90,21 +109,9 @@ repos:
       - "mcp"
       - "skill-validation"
       - "skillsmp"
-    stars_fact: 47
+    stars_fact: 48
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "linkedin-rs"
-    title: "linkedin-rs"
-    description: "LinkedIn in the terminal. Inbox, messages, feed, search, jobs, profile audit, network overlap; no browser needed. Fork of eisbaw/linkedin-rs."
-    language: "Rust"
-    topics:
-      - "cli"
-      - "linkedin"
-      - "rust"
-      - "terminal"
-    stars_fact: 9
-    first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-06"
   - name: "tilbudstrolden-mcp"
     title: "tilbudstrolden-mcp"
     description: "MCP server for Nordic grocery deal hunting via the Tjek API (Denmark, Norway, Sweden, Finland)"
@@ -130,9 +137,21 @@ repos:
       - "sweden"
       - "tilbud"
       - "typescript"
-    stars_fact: 52
+    stars_fact: 54
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-12"
+  - name: "linkedin-rs"
+    title: "linkedin-rs"
+    description: "LinkedIn in the terminal. Inbox, messages, feed, search, jobs, profile audit, network overlap; no browser needed. Fork of eisbaw/linkedin-rs."
+    language: "Rust"
+    topics:
+      - "cli"
+      - "linkedin"
+      - "rust"
+      - "terminal"
+    stars_fact: 9
+    first_seen: null
+    last_push: "2026-12-08"
   - name: "miro-cli"
     title: "miro-cli"
     description: "Single-binary CLI that wraps the Miro REST API as shell commands, with a local SQLite mirror for offline search."
@@ -150,7 +169,7 @@ repos:
       - "whiteboard"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-08"
   - name: "ridge"
     title: "ridge"
     description: "MCP server that reverse-engineers architecture from code (Go, TypeScript, Python) and markdown into a structured graph. Detects drift between any two branches, tags, or commits"
@@ -177,26 +196,7 @@ repos:
       - "tree-sitter"
     stars_fact: 8
     first_seen: null
-    last_push: "2026-11-30"
-  - name: "mediawiki-mcp-server"
-    title: "mediawiki-mcp-server"
-    description: "MCP server for MediaWiki wikis - search, read, and edit wiki content from AI assistants"
-    language: "Go"
-    topics:
-      - "anthropic"
-      - "claude"
-      - "go"
-      - "golang"
-      - "mcp"
-      - "mcp-server"
-      - "mediawiki"
-      - "model-context-protocol"
-      - "starred"
-      - "wiki"
-      - "wikipedia"
-    stars_fact: 25
-    first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-13"
 ---
 
 # olgasafonova

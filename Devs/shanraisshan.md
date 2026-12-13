@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "beef767476532531"
-pushes_per_week: [1, 4, 5, 6, 4, 2, 1, 1, 1, 0, 0, 0, 0]
+pushes_per_week: [3, 3, 6, 5, 3, 3, 0, 1, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -102,9 +102,23 @@ repos:
       - "pakistan"
       - "pakistani-developer"
       - "vibe-coding"
-    stars_fact: 69664
+    stars_fact: 69846
     first_seen: "2026-06-26T06:00:06.940898+00:00"
-    last_push: "2026-12-05"
+    last_push: "2026-12-13"
+  - name: "claude-code-status-line"
+    title: "claude-code-status-line"
+    description: "A custom status line script for Claude Code that displays context window usage, git status, and model information."
+    language: "Shell"
+    topics:
+      - "agentic-development"
+      - "agents"
+      - "ai"
+      - "claude"
+      - "claude-code"
+      - "pakistan"
+    stars_fact: 65
+    first_seen: null
+    last_push: "2026-05-22"
   - name: "codex-cli-best-practice"
     title: "codex-cli-best-practice"
     description: "from vibe coding to agentic engineering - practice makes codex perfect"
@@ -130,7 +144,7 @@ repos:
       - "pakistan"
       - "pakistani-developer"
       - "vibe-coding"
-    stars_fact: 1042
+    stars_fact: 1053
     first_seen: null
     last_push: "2026-11-23"
   - name: "claude-code-hooks"
@@ -158,37 +172,17 @@ repos:
       - "pakistan"
       - "pakistani-developer"
       - "vibe-coding"
-    stars_fact: 576
+    stars_fact: 577
     first_seen: null
     last_push: "2026-06-04"
-  - name: "codex-cli-hooks"
-    title: "codex-cli-hooks"
-    description: "codex cli hooks - adding voice on each hook"
+  - name: "claude-code-multi-agent-orchestrartion"
+    title: "claude-code-multi-agent-orchestrartion"
+    description: "multi agent orchestrartion using claude code cli"
     language: "Python"
-    topics:
-      - "agentic-ai"
-      - "agentic-coding"
-      - "agentic-engineering"
-      - "agentic-workflow"
-      - "ai"
-      - "ai-agents"
-      - "codex"
-      - "codex-ai"
-      - "codex-cli"
-      - "codex-cli-agents"
-      - "codex-cli-best-practices"
-      - "codex-cli-commands"
-      - "codex-cli-skills"
-      - "codex-hooks"
-      - "context-engineering"
-      - "hooks"
-      - "openai"
-      - "pakistan"
-      - "pakistani-developer"
-      - "vibe-coding"
-    stars_fact: 76
+    topics: []
+    stars_fact: 11
     first_seen: null
-    last_push: "2026-06-04"
+    last_push: "2026-04-18"
   - name: "draw-json-architecture-skill"
     title: "draw-json-architecture-skill"
     description: "A skill that explains any code architecture as an interactive viewer — Graph + JSON + HTML, 100% driven by JSON — and saves the self-contained `.html` to your repo's root `architecture/` folder."
@@ -202,23 +196,9 @@ repos:
       - "codex-cli"
       - "pakistan"
       - "skilla"
-    stars_fact: 13
+    stars_fact: 14
     first_seen: null
     last_push: "2026-06-01"
-  - name: "gemini-cli-best-practice"
-    title: "gemini-cli-best-practice"
-    description: "from vibe coding to agentic engineering - practice makes gemini perfect"
-    language: "Python"
-    topics:
-      - "agentic-ai"
-      - "agentic-engineering"
-      - "agentic-workflows"
-      - "ai"
-      - "pakistan"
-      - "vibe-coding"
-    stars_fact: 88
-    first_seen: null
-    last_push: "2026-05-26"
 ---
 
 # shanraisshan

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "fef1723d0079f86e"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,54 +77,59 @@ reasons:
   - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
-  - name: "big-paper-audit"
-    title: "big-paper-audit"
-    description: "Evidence, methods and reproducible findings from an audit of 1,000 research papers."
-    language: "HTML"
+  - name: "cpp-3d-styles"
+    title: "cpp-3d-styles"
+    description: "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene."
+    language: "C++"
     topics: []
-    stars_fact: 3
+    stars_fact: 716
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-12"
   - name: "3d-prompt-collection"
     title: "3d-prompt-collection"
     description: "A presentation-order collection of 3D prompts for copying and reuse."
     language: null
     topics: []
-    stars_fact: 440
+    stars_fact: 512
     first_seen: null
     last_push: "2026-07-02"
+  - name: "models-learning-chess"
+    title: "models-learning-chess"
+    description: "Language models learning chess: six runs, games, conversation and tool logs, workspace snapshots, and experiment structure."
+    language: "HTML"
+    topics:
+      - "ai-agents"
+      - "benchmark"
+      - "chess"
+      - "dataset"
+      - "language-models"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-10-15"
+  - name: "big-paper-audit"
+    title: "big-paper-audit"
+    description: "Evidence, methods and reproducible findings from an audit of 1,000 research papers."
+    language: "HTML"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "ancient-siege"
+    title: "ancient-siege"
+    description: "A 5v5 browser shooter with three lanes, hero abilities and destructible towers. Play solo against bots or host multiplayer matches with Node.js."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-12"
   - name: "bullshit-benchmark"
     title: "bullshit-benchmark"
     description: "BullshitBench measures whether AI models challenge nonsensical prompts instead of confidently answering them, created by Peter Gostev."
     language: "Python"
     topics: []
-    stars_fact: 1927
+    stars_fact: 1932
     first_seen: null
-    last_push: "2026-12-05"
-  - name: "Live-YT-Translator"
-    title: "Live-YT-Translator"
-    description: "A Chrome extension for live YouTube translation with OpenAI Realtime."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 63
-    first_seen: null
-    last_push: "2026-05-07"
-  - name: "transformer-architecture"
-    title: "transformer-architecture"
-    description: "Explore the original Transformer and DeepSeek V4.1 Flash in interactive 3D."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 87
-    first_seen: null
-    last_push: "2026-09-11"
-  - name: "model-survey-evaluation"
-    title: "model-survey-evaluation"
-    description: "Reproducible 3,400-call evaluation of forced-choice LLM response distributions against YouGov GB surveys"
-    language: "Python"
-    topics: []
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-07-20"
+    last_push: "2026-12-12"
 ---
 
 # petergpt

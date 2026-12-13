@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [2, 89, 115, 97, 71, 3, 0, 0, 8, 9, 1, 1, 4]
+pushes_per_week: [11, 106, 109, 97, 51, 3, 0, 0, 14, 4, 0, 1, 4]
 windows:
   "7d":
     pushes: 4
@@ -22,9 +22,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 19
+    pushes: 18
     distinct_repos: 7
-    active_days: 10
+    active_days: 9
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
@@ -57,10 +57,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 19
+    pushes: 18
     distinct_repos: 7
-    pushes_per_repo: 2.7143
-    active_days: 10
+    pushes_per_repo: 2.5714
+    active_days: 9
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
@@ -93,7 +93,7 @@ repos:
       - "touchdesigner"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-13"
   - name: "agy-sota-convergence"
     title: "agy-sota-convergence"
     description: "Definitive Google Antigravity (AGY 2.0) SOTA Practice, Disjoint L0-L10 Ecosystem, Bounded MADR 4.0.0 ADRs & Cryptographically Sealed Compounding Manifest (v3.1.0)"
@@ -101,7 +101,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-13"
   - name: "noesis"
     title: "noesis"
     description: "Noesis — Tier-0 SOTA Upstream-Only Quantitative Research, Single-Engine NautilusTrader v2, and 4-Lane Compounding Harness"
@@ -109,7 +109,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-13"
 ---
 
 # seathatflowsinourveins

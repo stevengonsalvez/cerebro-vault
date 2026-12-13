@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "406a85b388590eb0"
-pushes_per_week: [8, 8, 20, 17, 1, 5, 1, 0, 1, 0, 3, 0, 0]
+pushes_per_week: [5, 9, 29, 7, 0, 5, 1, 0, 1, 3, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 64
+    pushes: 60
     distinct_repos: 11
-    active_days: 26
+    active_days: 25
     repos_not_owned: 11
     not_owned_basenames: 11
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.4615
-  repo_per_active_day: 0.4231
+  push_per_day: 2.4000
+  repo_per_active_day: 0.4400
   not_owned_ratio: 1.0000
   basename_concentration: 0.0909
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 64
+    pushes: 60
     distinct_repos: 11
-    pushes_per_repo: 5.8182
-    active_days: 26
+    pushes_per_repo: 5.4545
+    active_days: 25
     repos_not_owned: 11
     not_owned_basenames: 11
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "devoxx-demo"
@@ -129,6 +129,6 @@ repos:
 
 # johnsonr
 
-64 pushes across 11 repositories on 26 active days in the last 90 days of public GitHub push activity.
+60 pushes across 11 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/johnsonr

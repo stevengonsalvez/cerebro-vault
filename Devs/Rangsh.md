@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [2, 0, 8, 3, 7, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 3, 7, 3, 5, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-09-09"
+    last_push: "2026-12-07"
   - name: "GitUnite"
     title: "GitUnite"
     description: "本地运行的 GitHub + Gitee 贡献统计与编码档案工具。聚合双平台仓库/提交，生成开发者数据看板、提交热力图、语言分布、协作网络、年度编程报告（类似 GitHub Wrapped）、成就徽章；纯前端隐私优先，数据存浏览器，支持私有仓库统计与 JSON/CSV 导出"

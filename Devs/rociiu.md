@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "5c1db9239c15fa63"
-pushes_per_week: [0, 0, 0, 1, 4, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 3, 2, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -91,9 +91,9 @@ repos:
       - "self-hosted"
       - "typescript"
       - "workers-ai"
-    stars_fact: 1501
+    stars_fact: 1502
     first_seen: "2026-10-11T06:01:22.164700+00:00"
-    last_push: "2026-12-01"
+    last_push: "2026-12-09"
   - name: "homebrew-tap"
     title: "homebrew-tap"
     description: null

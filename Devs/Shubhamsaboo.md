@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "fae31da6c227cfde"
-pushes_per_week: [2, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -30,18 +30,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 5
-    distinct_repos: 2
-    active_days: 4
+    pushes: 4
+    distinct_repos: 1
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.2500
-  repo_per_active_day: 0.5000
+  push_per_day: 1.3333
+  repo_per_active_day: 0.3333
   not_owned_ratio: 0.0000
-  basename_concentration: 0.5000
+  basename_concentration: 1.0000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 5
-    distinct_repos: 2
-    pushes_per_repo: 2.5000
-    active_days: 4
+    pushes: 4
+    distinct_repos: 1
+    pushes_per_repo: 4.0000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 4 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
+  - "activity: 3 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
   - name: "awesome-llm-apps"
@@ -87,9 +87,9 @@ repos:
       - "llms"
       - "python"
       - "rag"
-    stars_fact: 146923
+    stars_fact: 147875
     first_seen: "2026-07-13T06:00:03.578926+00:00"
-    last_push: "2026-12-05"
+    last_push: "2026-12-11"
   - name: "google-memorybank-plugin"
     title: "google-memorybank-plugin"
     description: "Vertex AI Memory Bank Plugin for OpenClaw"
@@ -134,6 +134,6 @@ repos:
 
 # Shubhamsaboo
 
-5 pushes across 2 repositories on 4 active days in the last 90 days of public GitHub push activity.
+4 pushes across 1 repository on 3 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Shubhamsaboo

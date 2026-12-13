@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "30e283a9b3f70e35"
 pushes_per_week: [1, 5, 2, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0]
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-10"
   - name: "skills"
     title: "skills"
     description: "Personal skills for agentic workflows"
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-10-28"
+    last_push: "2026-12-10"
   - name: "copier-rust"
     title: "copier-rust"
     description: "An opinionated Copier template for Rust projects"
@@ -110,7 +110,7 @@ repos:
       - "rust"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-10-28"
+    last_push: "2026-12-10"
   - name: "namexif"
     title: "namexif"
     description: "Rename photos according to their EXIF date tag"
@@ -118,7 +118,7 @@ repos:
     topics: []
     stars_fact: 4
     first_seen: null
-    last_push: "2026-09-20"
+    last_push: "2026-12-10"
   - name: "rust-nominal"
     title: "rust-nominal"
     description: "A Rust library for batch file renaming"
@@ -126,7 +126,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-09-20"
+    last_push: "2026-12-10"
 ---
 
 # vivienm

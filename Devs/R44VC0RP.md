@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [0, 0, 3, 1, 15, 4, 3, 2, 0, 5, 12, 1, 0]
+pushes_per_week: [0, 0, 3, 1, 15, 7, 0, 2, 0, 14, 3, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,54 +77,60 @@ reasons:
   - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "rune.recipes"
-    title: "rune.recipes"
-    description: "Apps made with Rune: source, site and signed releases."
-    language: "Rust"
+  - name: "splice"
+    title: "splice"
+    description: "A video editor for people and coding agents. Edit with a CLI, review on a shared timeline, and render with fframes."
+    language: "TypeScript"
     topics: []
-    stars_fact: 9
+    stars_fact: 5
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-12"
   - name: "dashsplat"
     title: "dashsplat"
     description: "Turn a car's dashcam footage into a 3D world you can drive through again: Gaussian splats, a 1 cm road atlas, tracked vehicles and a diffusion-repaired chase view."
     language: "Python"
     topics: []
-    stars_fact: 417
+    stars_fact: 441
     first_seen: null
     last_push: "2026-11-22"
-  - name: "wrapped"
-    title: "wrapped"
-    description: "Your year with coding agents as three cards, made on your own machine."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-03"
-  - name: "amcli"
-    title: "amcli"
-    description: "Direct Bluetooth mesh control of amaran studio lights — no desktop app required (macOS CLI + agent skill)"
-    language: "Python"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-08-01"
   - name: "pgrok"
     title: "pgrok"
     description: "Personal ngrok alternative. Expose local ports to the internet with automatic HTTPS via SSH tunnels + Caddy."
     language: "TypeScript"
     topics: []
-    stars_fact: 1170
+    stars_fact: 1172
     first_seen: null
     last_push: "2026-02-11"
-  - name: "ferry"
-    title: "ferry"
-    description: "Send files and run commands between your own machines over your tailnet. One binary for macOS, Linux and Windows."
-    language: "Rust"
+  - name: "fast-blender"
+    title: "fast-blender"
+    description: "Faster Blender Cycles animation on Apple Silicon. A pinned engine patch, Metal temporal denoiser, CLI and persistent render daemon."
+    language: "Python"
     topics: []
-    stars_fact: 5
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-11-17"
+    last_push: "2026-12-12"
+  - name: "amcli"
+    title: "amcli"
+    description: "Direct Bluetooth mesh control of amaran studio lights — no desktop app required (macOS CLI + agent skill)"
+    language: "Python"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-08-01"
+  - name: "glassx"
+    title: "glassx"
+    description: "A fully native X client for macOS 27, built with SwiftUI and Liquid Glass."
+    language: "Swift"
+    topics:
+      - "liquid-glass"
+      - "macos"
+      - "macos-app"
+      - "swiftui"
+      - "twitter"
+      - "x"
+    stars_fact: 39
+    first_seen: null
+    last_push: "2026-10-14"
 ---
 
 # R44VC0RP

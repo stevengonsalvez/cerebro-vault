@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "4f795faf4eede06c"
-pushes_per_week: [0, 0, 0, 8, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 8, 0, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "directcut"
+    title: "directcut"
+    description: "Self-hosted AI video & image generation: Seedance, Kling, Veo, Wan, Nano Banana, GPT Image, Flux and more. Bring your own OpenRouter key."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-24"
   - name: "by-the-sea"
     title: "by-the-sea"
     description: "By the Sea — modern website for a non-invasive med spa in Annapolis (rebrand of Ora Sempre)"
@@ -100,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-12"
   - name: "fl-energy-savings-assistance-program"
     title: "fl-energy-savings-assistance-program"
     description: null
@@ -117,14 +125,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-30"
-  - name: "renewedbodyworks-website"
-    title: "renewedbodyworks-website"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-13"
 ---
 
 # switchcasestudio

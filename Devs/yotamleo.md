@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "dc9094c987231bcf"
-pushes_per_week: [72, 93, 138, 99, 117, 109, 55, 2, 2, 4, 7, 4, 2]
+pushes_per_week: [71, 116, 133, 116, 74, 157, 5, 2, 4, 6, 3, 5, 1]
 windows:
   "7d":
-    pushes: 3
+    pushes: 2
     distinct_repos: 1
-    active_days: 3
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 704
+    pushes: 693
     distinct_repos: 5
-    active_days: 51
+    active_days: 50
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 13.8039
-  repo_per_active_day: 0.0980
+  push_per_day: 13.8600
+  repo_per_active_day: 0.1000
   not_owned_ratio: 0.4000
   basename_concentration: 0.4000
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
+    pushes: 2
     distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 3
+    pushes_per_repo: 2.0000
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 704
+    pushes: 693
     distinct_repos: 5
-    pushes_per_repo: 140.8000
-    active_days: 51
+    pushes_per_repo: 138.6000
+    active_days: 50
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 51 active days in 90d — pass"
+  - "activity: 50 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "nvidia-steam-shader-cache"
@@ -89,6 +89,6 @@ repos:
 
 # yotamleo
 
-704 pushes across 5 repositories on 51 active days in the last 90 days of public GitHub push activity.
+693 pushes across 5 repositories on 50 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/yotamleo

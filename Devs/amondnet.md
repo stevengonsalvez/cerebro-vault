@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "0b22ca37fd3884c9"
   - "c489e6fb5febf2ab"
-pushes_per_week: [35, 12, 16, 14, 6, 23, 2, 0, 0, 0, 6, 0, 0]
+pushes_per_week: [28, 11, 21, 9, 6, 25, 0, 0, 0, 2, 4, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -31,7 +31,7 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 114
+    pushes: 106
     distinct_repos: 17
     active_days: 29
     repos_not_owned: 16
@@ -39,7 +39,7 @@ windows:
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 3.9310
+  push_per_day: 3.6552
   repo_per_active_day: 0.5862
   not_owned_ratio: 0.9412
   basename_concentration: 0.1176
@@ -67,9 +67,9 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 114
+    pushes: 106
     distinct_repos: 17
-    pushes_per_repo: 6.7059
+    pushes_per_repo: 6.2353
     active_days: 29
     repos_not_owned: 16
     not_owned_basenames: 15
@@ -140,6 +140,6 @@ repos:
 
 # amondnet
 
-114 pushes across 17 repositories on 29 active days in the last 90 days of public GitHub push activity.
+106 pushes across 17 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/amondnet

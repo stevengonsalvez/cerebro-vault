@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "6d723d617fd4ba14"
 pushes_per_week: [2, 3, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 1]
@@ -77,34 +77,24 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "a2a-gateway"
-    title: "a2a-gateway"
-    description: "Lean, production-grade Rust A2A Edge Gateway with strict JSON/CSRF defense, SSE streaming proxy, Mizan zero-PII telemetry, and MCP 2.0 discovery."
-    language: "Rust"
-    topics: []
-    stars_fact: 3
-    first_seen: "2026-12-06T07:00:55.088858+00:00"
-    last_push: "2026-12-06"
-  - name: "langextract-core"
-    title: "langextract-core"
-    description: "150x faster zero-unsafe Rust grounding, chunking & multilingual (Arabic/CJK) alignment engine for google/langextract (PyO3 wheel + 360KB CLI)"
-    language: "Rust"
+  - name: "subagent-gate"
+    title: "subagent-gate"
+    description: "Zero-dependency PreToolUse policy gate for Claude Code subagent spawns"
+    language: "JavaScript"
     topics:
-      - "arabic-nlp"
-      - "cjk"
-      - "fuzzy-matching"
-      - "gemini"
-      - "grounding"
-      - "langextract"
-      - "llm"
-      - "nlp"
-      - "pyo3"
-      - "python"
-      - "rust"
-      - "structured-extraction"
+      - "ai-agents"
+      - "claude-code"
+      - "developer-tools"
+      - "hooks"
+      - "llm-cost-control"
+      - "nodejs"
+      - "policy-gate"
+      - "pretooluse"
+      - "subagent"
+      - "zero-dependency"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-11"
   - name: "mizan"
     title: "mizan"
     description: "Local-first multi-agent control plane & 4-tool stdio SQLite FTS5 MCP hub for Claude Code, Codex, Cursor, OpenCode & Antigravity. Zero deps, hardened localhost security, 0-token Kaizen audits."
@@ -130,37 +120,87 @@ repos:
       - "nodejs"
       - "opencode"
       - "sqlite-fts5"
-    stars_fact: 2
+    stars_fact: 3
     first_seen: null
-    last_push: "2026-12-04"
-  - name: "ai-os-notes"
-    title: "ai-os-notes"
-    description: "Data and scripts behind the 'Building ai-os, in numbers' series. Every number can be rerun."
-    language: "Python"
+    last_push: "2026-12-13"
+  - name: "a2a-gateway"
+    title: "a2a-gateway"
+    description: "Lean, production-grade Rust A2A Edge Gateway with strict JSON/CSRF defense, SSE streaming proxy, Mizan zero-PII telemetry, and MCP 2.0 discovery."
+    language: "Rust"
+    topics:
+      - "a2a"
+      - "agent-to-agent"
+      - "ai-agents"
+      - "axum"
+      - "claude-code"
+      - "crates"
+      - "developer-tools"
+      - "edge-gateway"
+      - "llm-infrastructure"
+      - "mcp"
+      - "mcp-server"
+      - "model-context-protocol"
+      - "multi-agent"
+      - "oauth2"
+      - "reverse-proxy"
+      - "rust"
+      - "rust-lang"
+      - "security"
+    stars_fact: 17
+    first_seen: "2026-12-06T07:00:55.088858+00:00"
+    last_push: "2026-12-10"
+  - name: "mizan-android-bridge"
+    title: "mizan-android-bridge"
+    description: "Optional 100% FOSS Android companion APK for Mizan (LAN/Tailscale SSE approvals, Keystore, offline TOTP)"
+    language: "Kotlin"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
+  - name: "rust-dev-mcp"
+    title: "rust-dev-mcp"
+    description: "Zero-unsafe, zero-dependency Pure-Rust MCP server (331.5 KB) for AI-agent borrow-checker diagnostics and anti-clone/unwrap/unsafe hygiene gates."
+    language: "Rust"
     topics:
       - "ai-agents"
-      - "claude-code"
-      - "local-llm"
-      - "monte-carlo"
+      - "borrow-checker"
+      - "cli"
+      - "developer-tools"
+      - "maqam-dev-mcp"
+      - "mcp"
+      - "model-context-protocol"
+      - "rust"
+      - "static-analysis"
+      - "zero-dependencies"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-30"
-  - name: "moodform"
-    title: "moodform"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "printplatform"
-    title: "printplatform"
-    description: "Egypt 3D Printing Fulfillment Platform — ASP.NET Core 10 modular monolith + React 18"
+    last_push: "2026-12-09"
+  - name: "DotNetDevMCP"
+    title: "DotNetDevMCP"
+    description: "The Roslyn Compiler MCP for .NET AI Agents — 32 compiler-backed tools: exact symbol graph, safe refactoring, dotnet_test_affected & DAG build/test (1,564 NuGet DLs)."
     language: "C#"
-    topics: []
-    stars_fact: 0
+    topics:
+      - "ai-agents"
+      - "ai-coding-agents"
+      - "ai-tools"
+      - "claude-code"
+      - "codex"
+      - "csharp"
+      - "cursor"
+      - "developer-tools"
+      - "dotnet"
+      - "dotnet-tool"
+      - "dotnet10"
+      - "mcp"
+      - "mcp-server"
+      - "model-context-protocol"
+      - "nuget"
+      - "refactoring"
+      - "roslyn"
+      - "static-analysis"
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-11-04"
+    last_push: "2026-12-08"
 ---
 
 # csa7mdm

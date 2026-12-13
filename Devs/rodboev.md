@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "68551dc8cb2a5ed6"
-pushes_per_week: [12, 18, 49, 40, 75, 72, 6, 2, 3, 4, 2, 2, 0]
+pushes_per_week: [13, 18, 52, 51, 64, 69, 4, 2, 3, 5, 1, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 285
+    pushes: 284
     distinct_repos: 29
     active_days: 48
     repos_not_owned: 21
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 11
 automation:
   state: "clear"
-  push_per_day: 5.9375
+  push_per_day: 5.9167
   repo_per_active_day: 0.6042
   not_owned_ratio: 0.7241
   basename_concentration: 0.3103
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 285
+    pushes: 284
     distinct_repos: 29
-    pushes_per_repo: 9.8276
+    pushes_per_repo: 9.7931
     active_days: 48
     repos_not_owned: 21
     not_owned_basenames: 8
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-13"
   - name: "codex-compact"
     title: "codex-compact"
     description: null
@@ -129,6 +129,6 @@ repos:
 
 # rodboev
 
-285 pushes across 29 repositories on 48 active days in the last 90 days of public GitHub push activity.
+284 pushes across 29 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rodboev

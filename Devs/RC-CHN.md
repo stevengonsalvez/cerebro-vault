@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [3, 12, 6, 0, 1, 0, 2, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 14, 3, 0, 1, 0, 2, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,22 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ARTEX"
+    title: "ARTEX"
+    description: null
+    language: "Go"
+    topics: []
+    stars_fact: 13
+    first_seen: null
+    last_push: "2026-10-27"
   - name: "astrbot_plugin_google_oauth"
     title: "astrbot_plugin_google_oauth"
     description: "AstrBot plugin for Google OAuth (PKCE + DPoP) Interactions chat provider"
     language: "Python"
     topics: []
-    stars_fact: 3
+    stars_fact: 4
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-10"
   - name: "Project-Herd"
     title: "Project-Herd"
     description: null
@@ -100,7 +108,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-19"
+    last_push: "2026-12-11"
   - name: "ReuleauxCoder"
     title: "ReuleauxCoder"
     description: "Reinventing the wheel, but only for those who prefer it non-circular."
@@ -117,14 +125,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-11-20"
-  - name: "astrbot_dg_lab_plugin"
-    title: "astrbot_dg_lab_plugin"
-    description: "嗯，ai也需要一点情趣，你说是吧"
-    language: "Python"
-    topics: []
-    stars_fact: 35
-    first_seen: null
-    last_push: "2025-05-30"
 ---
 
 # RC-CHN

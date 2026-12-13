@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "ef17663e884139a8"
-pushes_per_week: [19, 9, 17, 9, 14, 1, 1, 0, 0, 1, 2, 1, 1]
+pushes_per_week: [16, 10, 17, 13, 7, 2, 0, 0, 0, 3, 0, 2, 0]
 windows:
   "7d":
-    pushes: 2
-    distinct_repos: 2
-    active_days: 2
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 75
+    pushes: 70
     distinct_repos: 11
-    active_days: 30
+    active_days: 28
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
   push_per_day: 2.5000
-  repo_per_active_day: 0.3667
+  repo_per_active_day: 0.3929
   not_owned_ratio: 0.2727
   basename_concentration: 0.0909
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
-    distinct_repos: 2
+    pushes: 1
+    distinct_repos: 1
     pushes_per_repo: 1.0000
-    active_days: 2
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -65,18 +65,51 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 75
+    pushes: 70
     distinct_repos: 11
-    pushes_per_repo: 6.8182
-    active_days: 30
+    pushes_per_repo: 6.3636
+    active_days: 28
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 30 active days in 90d — pass"
+  - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "zerocoach"
+    title: "zerocoach"
+    description: "An open-source, privacy-first AI health coach. Features offline mobile LLM inference, visual nutrition tracking, wearable sync, and adaptive lifestyle."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-11-06"
+  - name: "zero-market-radar"
+    title: "zero-market-radar"
+    description: "Real-time stock news sentiment and alerter powered by a System One decision model (Jev) for ultra-fast."
+    language: "TypeScript"
+    topics:
+      - "financial-data"
+      - "finnhub"
+      - "jev"
+      - "jev-model"
+      - "market-analysis"
+      - "market-news"
+      - "sentiment-analysis"
+      - "stocks"
+      - "system-one"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-04"
+  - name: "instragram-auto-unfollow"
+    title: "instragram-auto-unfollow"
+    description: "Automatically unfollow Instagram accounts that don't follow you back"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2025-08-26"
   - name: "github-profile-repositories"
     title: "github-profile-repositories"
     description: "Automatically create repositories list for your Github Profile."
@@ -115,42 +148,10 @@ repos:
     stars_fact: 4
     first_seen: null
     last_push: "2022-12-25"
-  - name: "zerocoach"
-    title: "zerocoach"
-    description: "An open-source, privacy-first AI health coach. Features offline mobile LLM inference, visual nutrition tracking, wearable sync, and adaptive lifestyle."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-11-06"
-  - name: "cross-clipboard"
-    title: "cross-clipboard"
-    description: "An open source cross-platform clipboard sharing."
-    language: "Go"
-    topics:
-      - "clipboard"
-      - "golang"
-      - "hacktoberfest"
-      - "libp2p"
-      - "p2p"
-      - "tview"
-    stars_fact: 56
-    first_seen: null
-    last_push: "2025-05-17"
-  - name: "ntsd"
-    title: "ntsd"
-    description: "My Github Profile"
-    language: null
-    topics:
-      - "github-profile"
-      - "github-profile-readme"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-29"
 ---
 
 # ntsd
 
-75 pushes across 11 repositories on 30 active days in the last 90 days of public GitHub push activity.
+70 pushes across 11 repositories on 28 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ntsd

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [0, 12, 18, 9, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 15, 17, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -92,7 +92,7 @@ repos:
       - "mock-exam"
       - "pdf"
       - "taiwan"
-    stars_fact: 24
+    stars_fact: 25
     first_seen: null
     last_push: "2026-09-29"
   - name: "niansia"
@@ -107,7 +107,7 @@ repos:
       - "vision-language-models"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-13"
   - name: "niansia.github.io"
     title: "niansia.github.io"
     description: "Personal research portfolio for graduate applications, built with Quarto."
@@ -154,7 +154,7 @@ repos:
       - "tensorrt"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-07"
+    last_push: "2026-12-07"
 ---
 
 # niansia

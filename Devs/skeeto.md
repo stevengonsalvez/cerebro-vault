@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "c6ad98147159ef5c"
-pushes_per_week: [1, 3, 4, 3, 1, 2, 0, 0, 0, 1, 0, 1, 0]
+pushes_per_week: [2, 3, 3, 3, 1, 2, 0, 0, 0, 1, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,54 +77,54 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "prospero"
-    title: "prospero"
-    description: "Prospero coding harness"
-    language: "C++"
-    topics: []
-    stars_fact: 336
-    first_seen: "2026-11-28T07:01:17.604731+00:00"
-    last_push: "2026-12-05"
   - name: "w64devkit"
     title: "w64devkit"
     description: "Portable C and C++ Development Kit for x64 (and x86) Windows"
     language: "C"
     topics: []
-    stars_fact: 5051
+    stars_fact: 5071
     first_seen: null
-    last_push: "2026-12-04"
-  - name: "unabashed"
-    title: "unabashed"
-    description: "Bash rewrite from scratch in skeeto-style C++"
-    language: "C++"
-    topics: []
-    stars_fact: 16
-    first_seen: null
-    last_push: "2026-11-28"
-  - name: "magog"
-    title: "magog"
-    description: "GOG offline installer manager"
-    language: "C++"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-12-04"
-  - name: "u-config"
-    title: "u-config"
-    description: "a smaller, simpler, portable pkg-config clone"
+    last_push: "2026-12-12"
+  - name: "endlessh"
+    title: "endlessh"
+    description: "SSH tarpit that slowly sends an endless banner"
     language: "C"
+    topics: []
+    stars_fact: 8607
+    first_seen: null
+    last_push: "2024-06-03"
+  - name: "dcmake"
+    title: "dcmake"
+    description: "CMake debugger"
+    language: "C++"
+    topics: []
+    stars_fact: 102
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "quilt.cpp"
+    title: "quilt.cpp"
+    description: "Quilt implemented in C++"
+    language: "CMake"
+    topics: []
+    stars_fact: 18
+    first_seen: null
+    last_push: "2026-10-19"
+  - name: "Minicraft"
+    title: "Minicraft"
+    description: "Notch's Ludum Dare 22 entry."
+    language: "Java"
     topics: []
     stars_fact: 137
     first_seen: null
-    last_push: "2026-10-19"
-  - name: "elfeed2"
-    title: "elfeed2"
-    description: "The Elfeed feed reader experience without Emacs"
+    last_push: "2017-11-28"
+  - name: "prospero"
+    title: "prospero"
+    description: "Prospero coding harness"
     language: "C++"
     topics: []
-    stars_fact: 83
-    first_seen: null
-    last_push: "2026-10-30"
+    stars_fact: 346
+    first_seen: "2026-11-28T07:01:17.604731+00:00"
+    last_push: "2026-12-12"
 ---
 
 # skeeto

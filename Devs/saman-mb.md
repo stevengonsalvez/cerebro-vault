@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [14, 15, 4, 0, 4, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [18, 3, 3, 3, 1, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 38
+    pushes: 29
     distinct_repos: 5
-    active_days: 10
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.8000
-  repo_per_active_day: 0.5000
+  push_per_day: 3.2222
+  repo_per_active_day: 0.5556
   not_owned_ratio: 0.0000
   basename_concentration: 0.2000
   shapes: []
@@ -65,18 +65,74 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 38
+    pushes: 29
     distinct_repos: 5
-    pushes_per_repo: 7.6000
-    active_days: 10
+    pushes_per_repo: 5.8000
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 10 active days in 90d — pass"
+  - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ballast"
+    title: "ballast"
+    description: "24/7 autonomous trading setup: deterministic Rust execution & risk engine with LLM signal layer"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "cutter-lm"
+    title: "cutter-lm"
+    description: "Fine-tune small specialist models on Apple Silicon for phones and other low-memory devices."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "crusade-rts"
+    title: "crusade-rts"
+    description: "Crusade — a polished 2D isometric RTS engine & in-game map editor in Godot 4.4 (SC2-style look). Pure-GDScript, headless-tested cores. Fork it to build your own RTS."
+    language: "GDScript"
+    topics:
+      - "game-development"
+      - "game-engine"
+      - "gamedev"
+      - "gdscript"
+      - "godot"
+      - "godot4"
+      - "isometric"
+      - "real-time-strategy"
+      - "rts"
+      - "tilemap"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-07-26"
+  - name: "cuttle"
+    title: "cuttle"
+    description: "Serve local LLMs at home — across every machine you own. Native daemon (no Docker required), any engine — Ollama, vLLM, LM Studio, llama.cpp, oMLX — supervised lifecycle, model:\"auto\" routing, TUI + CLI."
+    language: "Rust"
+    topics:
+      - "apple-silicon"
+      - "homelab"
+      - "inference"
+      - "litellm"
+      - "llama-cpp"
+      - "llama-swap"
+      - "llm-router"
+      - "lmstudio"
+      - "local-llm"
+      - "mlx"
+      - "ollama"
+      - "omlx"
+      - "tui"
+      - "vllm"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "samans-useful-skills-library"
     title: "samans-useful-skills-library"
     description: "A library of useful agent skills — frontend, local LLM runtimes, and more."
@@ -92,68 +148,11 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "homebrew-tap"
-    title: "homebrew-tap"
-    description: "Homebrew tap for Shipmates CLI"
-    language: "Ruby"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-09"
-  - name: "shipmates"
-    title: "shipmates"
-    description: "A crew of specialist AI agents and command workflows that drive a GitHub issue to a reviewed, CI-green pull request autonomously. Multi-harness."
-    language: "Rust"
-    topics:
-      - "agent-orchestration"
-      - "agentic"
-      - "agents"
-      - "ai-agents"
-      - "anthropic"
-      - "automation"
-      - "claude"
-      - "claude-ai"
-      - "claude-code"
-      - "cli"
-      - "coding-assistant"
-      - "developer-tools"
-      - "llm"
-      - "multi-agent"
-      - "productivity"
-      - "slash-commands"
-      - "subagents"
-      - "workflow-automation"
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-11-30"
-  - name: "better-mtplx-ui"
-    title: "better-mtplx-ui"
-    description: "A lightweight, parallel-first desktop GUI for MTPLX — browse packs, launch multiple models on their own ports, watch them side by side."
-    language: "Rust"
-    topics:
-      - "apple-silicon"
-      - "llm"
-      - "local-inference"
-      - "mtplx"
-      - "react"
-      - "rust"
-      - "tauri"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-02"
-  - name: "langfuse-k8s-gitops"
-    title: "langfuse-k8s-gitops"
-    description: "General-purpose ArgoCD + Helm umbrella chart deployment for self-hosting Langfuse in a single Kubernetes namespace across local, test, pre-prod, and prod environments"
-    language: "Makefile"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-28"
+    last_push: "2026-12-12"
 ---
 
 # saman-mb
 
-38 pushes across 5 repositories on 10 active days in the last 90 days of public GitHub push activity.
+29 pushes across 5 repositories on 9 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/saman-mb

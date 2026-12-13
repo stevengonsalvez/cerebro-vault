@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-05T08:01:57.649608+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "8a80ff7a1f732ff5"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,42 @@ reasons:
   - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "patchborn-example"
+    title: "patchborn-example"
+    description: "INTENTIONALLY VULNERABLE Express app: target for Patchborn's AI fix pull requests. Never deploy it."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-10"
+  - name: "Patchborn"
+    title: "Patchborn"
+    description: "Self-defending Node.js apps: an in-process SDK blocks SQL injection, shell injection, path traversal and SSRF at the dangerous call, then a Claude fix agent proposes a verified pull request with a test that replays the real attack. Experimental, MIT. One-command demo: docker compose up."
+    language: "TypeScript"
+    topics:
+      - "ai-agents"
+      - "anthropic"
+      - "application-security"
+      - "appsec"
+      - "claude"
+      - "command-injection"
+      - "express"
+      - "fastify"
+      - "llm-security"
+      - "nextjs"
+      - "nodejs"
+      - "path-traversal"
+      - "rasp"
+      - "runtime-protection"
+      - "security-tools"
+      - "self-healing"
+      - "sql-injection"
+      - "ssrf"
+      - "typescript"
+      - "virtual-patching"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "failtrace"
     title: "failtrace"
     description: "Stop guessing why CI failed. Reproduce it locally."
@@ -88,7 +124,7 @@ repos:
       - "developer-tools"
       - "github-actions"
       - "golang"
-    stars_fact: 35
+    stars_fact: 37
     first_seen: "2026-11-19T07:00:47.104391+00:00"
     last_push: "2026-11-19"
   - name: "disablebar"
@@ -101,7 +137,7 @@ repos:
       - "menubar-app"
       - "swiftui"
       - "touchbar"
-    stars_fact: 1
+    stars_fact: 2
     first_seen: null
     last_push: "2026-11-23"
   - name: "ramgod"
@@ -118,7 +154,7 @@ repos:
       - "macos"
       - "mixture-of-experts"
       - "qwen3"
-    stars_fact: 7
+    stars_fact: 8
     first_seen: null
     last_push: "2026-11-27"
   - name: "gauntlet"
@@ -129,30 +165,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-28"
-  - name: "ostinato"
-    title: "ostinato"
-    description: "A free, private practice journal for musicians: time per piece, Apple Watch, Live Activity. SwiftUI + SwiftData."
-    language: "Swift"
-    topics:
-      - "app-intents"
-      - "ios"
-      - "music"
-      - "practice"
-      - "swiftdata"
-      - "swiftui"
-      - "watchos"
-      - "widgetkit"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-28"
-  - name: "homebrew-tap"
-    title: "homebrew-tap"
-    description: "Homebrew tap for Ri4dH's apps (DisableBar)"
-    language: "Ruby"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-23"
 ---
 
 # Ri4dH

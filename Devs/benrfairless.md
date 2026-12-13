@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [4, 0, 0, 2, 4, 4, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [3, 0, 0, 2, 4, 4, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 15
-    distinct_repos: 7
-    active_days: 7
-    repos_not_owned: 7
-    not_owned_basenames: 7
+    pushes: 14
+    distinct_repos: 6
+    active_days: 6
+    repos_not_owned: 6
+    not_owned_basenames: 6
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.1429
+  push_per_day: 2.3333
   repo_per_active_day: 1.0000
   not_owned_ratio: 1.0000
-  basename_concentration: 0.1429
+  basename_concentration: 0.1667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 15
-    distinct_repos: 7
-    pushes_per_repo: 2.1429
-    active_days: 7
-    repos_not_owned: 7
-    not_owned_basenames: 7
+    pushes: 14
+    distinct_repos: 6
+    pushes_per_repo: 2.3333
+    active_days: 6
+    repos_not_owned: 6
+    not_owned_basenames: 6
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 7 active days in 90d — pass"
+  - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "user-profile-migration"
@@ -129,6 +129,6 @@ repos:
 
 # benrfairless
 
-15 pushes across 7 repositories on 7 active days in the last 90 days of public GitHub push activity.
+14 pushes across 6 repositories on 6 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/benrfairless

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [0, 8, 0, 0, 0, 4, 1, 1, 0, 2, 0, 0, 1]
+pushes_per_week: [6, 2, 0, 0, 0, 5, 0, 1, 0, 2, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,60 +77,54 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ax-images"
+    title: "ax-images"
+    description: "A repository of prebuilt AX images"
+    language: "Go"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-02"
+  - name: "substrate-queue"
+    title: "substrate-queue"
+    description: null
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
+  - name: "primes"
+    title: "primes"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-12"
   - name: "hey"
     title: "hey"
     description: "HTTP load generator, ApacheBench (ab) replacement"
     language: "Go"
     topics: []
-    stars_fact: 20819
+    stars_fact: 20838
     first_seen: null
     last_push: "2026-01-10"
-  - name: "portmidi"
-    title: "portmidi"
-    description: "Go bindings for libportmidi"
-    language: "Go"
-    topics: []
-    stars_fact: 290
-    first_seen: null
-    last_push: "2022-03-20"
-  - name: "axo"
-    title: "axo"
+  - name: "agy-substrate"
+    title: "agy-substrate"
     description: null
     language: "Go"
     topics: []
-    stars_fact: 2
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-11-26"
-  - name: "ax-studio"
-    title: "ax-studio"
-    description: "A desktop studio application for AX"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 19
-    first_seen: null
-    last_push: "2026-12-02"
-  - name: "agent-swarm"
-    title: "agent-swarm"
+    last_push: "2026-12-11"
+  - name: "uniharness"
+    title: "uniharness"
     description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-02"
-  - name: "statik"
-    title: "statik"
-    description: "Embed files into a Go executable"
     language: "Go"
-    topics:
-      - "files"
-      - "go"
-      - "golang"
-      - "http"
-      - "http-server"
-      - "static"
-    stars_fact: 3829
+    topics: []
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-01-10"
+    last_push: "2026-12-13"
 ---
 
 # rakyll

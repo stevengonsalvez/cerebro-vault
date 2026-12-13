@@ -11,20 +11,20 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
   - "46f3c1d6124190bd"
   - "c489e6fb5febf2ab"
-pushes_per_week: [8, 8, 6, 3, 0, 0, 1, 0, 0, 1, 1, 3, 0]
+pushes_per_week: [3, 8, 6, 3, 0, 1, 0, 0, 0, 2, 0, 3, 0]
 windows:
   "7d":
-    pushes: 3
-    distinct_repos: 2
-    active_days: 1
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 5
     distinct_repos: 3
@@ -33,18 +33,18 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 31
-    distinct_repos: 21
-    active_days: 16
+    pushes: 26
+    distinct_repos: 18
+    active_days: 15
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.9375
-  repo_per_active_day: 1.3125
-  not_owned_ratio: 0.0952
-  basename_concentration: 0.0476
+  push_per_day: 1.7333
+  repo_per_active_day: 1.2000
+  not_owned_ratio: 0.1111
+  basename_concentration: 0.0556
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -53,13 +53,13 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
-    distinct_repos: 2
-    pushes_per_repo: 1.5000
-    active_days: 1
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 5
     distinct_repos: 3
@@ -69,16 +69,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 31
-    distinct_repos: 21
-    pushes_per_repo: 1.4762
-    active_days: 16
+    pushes: 26
+    distinct_repos: 18
+    pushes_per_repo: 1.4444
+    active_days: 15
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 3 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "php-laravel-filament-skills"
@@ -133,6 +133,6 @@ repos:
 
 # wakqasahmed
 
-31 pushes across 21 repositories on 16 active days in the last 90 days of public GitHub push activity.
+26 pushes across 18 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/wakqasahmed

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [9, 26, 33, 2, 6, 3, 45, 0, 0, 0, 2, 0, 0]
+pushes_per_week: [7, 43, 14, 5, 3, 22, 26, 0, 0, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 126
-    distinct_repos: 23
-    active_days: 29
+    pushes: 122
+    distinct_repos: 22
+    active_days: 27
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 4.3448
-  repo_per_active_day: 0.7931
-  not_owned_ratio: 0.2609
-  basename_concentration: 0.0435
+  push_per_day: 4.5185
+  repo_per_active_day: 0.8148
+  not_owned_ratio: 0.2727
+  basename_concentration: 0.0455
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 126
-    distinct_repos: 23
-    pushes_per_repo: 5.4783
-    active_days: 29
+    pushes: 122
+    distinct_repos: 22
+    pushes_per_repo: 5.5455
+    active_days: 27
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 29 active days in 90d — pass"
+  - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "iqro"
@@ -137,6 +137,6 @@ repos:
 
 # flessan
 
-126 pushes across 23 repositories on 29 active days in the last 90 days of public GitHub push activity.
+122 pushes across 22 repositories on 27 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/flessan

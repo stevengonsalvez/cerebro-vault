@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "b5590ec052a4f771"
-pushes_per_week: [14, 79, 130, 56, 123, 41, 11, 2, 0, 3, 5, 3, 0]
+pushes_per_week: [18, 115, 108, 76, 86, 46, 4, 2, 2, 5, 1, 3, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 467
+    pushes: 466
     distinct_repos: 8
-    active_days: 46
+    active_days: 45
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 10.1522
-  repo_per_active_day: 0.1739
+  push_per_day: 10.3556
+  repo_per_active_day: 0.1778
   not_owned_ratio: 0.5000
   basename_concentration: 0.6250
   shapes:
@@ -65,10 +65,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -81,16 +81,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 467
+    pushes: 466
     distinct_repos: 8
-    pushes_per_repo: 58.3750
-    active_days: 46
+    pushes_per_repo: 58.2500
+    active_days: 45
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 46 active days in 90d — pass"
+  - "activity: 45 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "estella"
@@ -163,6 +163,6 @@ repos:
 
 # esengine
 
-467 pushes across 8 repositories on 46 active days in the last 90 days of public GitHub push activity.
+466 pushes across 8 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/esengine

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [22, 11, 12, 12, 15, 2, 1, 0, 2, 2, 1, 0, 0]
+pushes_per_week: [21, 15, 8, 14, 13, 2, 1, 0, 2, 3, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 80
-    distinct_repos: 28
-    active_days: 26
+    pushes: 79
+    distinct_repos: 27
+    active_days: 25
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.0769
-  repo_per_active_day: 1.0769
-  not_owned_ratio: 0.1786
-  basename_concentration: 0.0357
+  push_per_day: 3.1600
+  repo_per_active_day: 1.0800
+  not_owned_ratio: 0.1852
+  basename_concentration: 0.0370
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 80
-    distinct_repos: 28
-    pushes_per_repo: 2.8571
-    active_days: 26
+    pushes: 79
+    distinct_repos: 27
+    pushes_per_repo: 2.9259
+    active_days: 25
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "scripts-emporium"
@@ -129,6 +129,6 @@ repos:
 
 # Avicennasis
 
-80 pushes across 28 repositories on 26 active days in the last 90 days of public GitHub push activity.
+79 pushes across 27 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Avicennasis

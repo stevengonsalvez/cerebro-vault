@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "4f795faf4eede06c"
   - "e6357f1e7e944cc8"
-pushes_per_week: [0, 1, 1, 3, 2, 6, 1, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [0, 1, 1, 3, 2, 6, 1, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,6 +79,14 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "skills"
+    title: "skills"
+    description: "Cross-agent skills (Claude Code, Codex, Antigravity, Pi) following the Agent Skills open standard"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-12"
   - name: "codexy-herdr"
     title: "codexy-herdr"
     description: "A Codex-style workspace for Herdr Desktop: project and session history, automatic recovery, and same-thread schedules."
@@ -127,14 +135,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-23"
-  - name: "zcode-cli-dispatch"
-    title: "zcode-cli-dispatch"
-    description: "Codex skill and wrapper for delegating code edits to ZCode Agent"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-23"
 ---
 
 # Ethereal49

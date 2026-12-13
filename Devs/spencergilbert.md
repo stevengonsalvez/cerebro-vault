@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [0, 2, 5, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 3, 4, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -87,7 +87,7 @@ repos:
       - "pi-package"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-08"
   - name: "dotfiles"
     title: "dotfiles"
     description: "User-specific application configuration is traditionally stored in so called dotfiles, these are my own."

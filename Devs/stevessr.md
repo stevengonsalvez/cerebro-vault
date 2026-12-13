@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [78, 22, 68, 129, 189, 28, 57, 3, 0, 8, 4, 0, 1]
+pushes_per_week: [77, 14, 109, 158, 120, 74, 10, 3, 7, 1, 4, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 587
+    pushes: 578
     distinct_repos: 22
-    active_days: 41
+    active_days: 40
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 14.3171
-  repo_per_active_day: 0.5366
+  push_per_day: 14.4500
+  repo_per_active_day: 0.5500
   not_owned_ratio: 0.0000
   basename_concentration: 0.0455
   shapes: []
@@ -65,18 +65,26 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 587
+    pushes: 578
     distinct_repos: 22
-    pushes_per_repo: 26.6818
-    active_days: 41
+    pushes_per_repo: 26.2727
+    active_days: 40
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "web-mcp"
+    title: "web-mcp"
+    description: null
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-12"
   - name: "astrbot_plugin_matrix_adapter"
     title: "astrbot_plugin_matrix_adapter"
     description: "stevessr🐟 自用的matrix插件，为 astrbot 设计，有问题请提issue"
@@ -95,14 +103,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-19"
-  - name: "agent-ebpf-filter"
-    title: "agent-ebpf-filter"
-    description: null
-    language: "Go"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-04"
   - name: "custom_lib_build"
     title: "custom_lib_build"
     description: null
@@ -110,7 +110,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-11"
   - name: "hspice"
     title: "hspice"
     description: null
@@ -131,6 +131,6 @@ repos:
 
 # stevessr
 
-587 pushes across 22 repositories on 41 active days in the last 90 days of public GitHub push activity.
+578 pushes across 22 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/stevessr

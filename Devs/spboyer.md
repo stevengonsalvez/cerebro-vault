@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [0, 1, 7, 4, 12, 3, 0, 1, 3, 1, 10, 0, 0]
+pushes_per_week: [0, 1, 7, 4, 12, 3, 0, 1, 3, 9, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,7 +22,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 14
+    pushes: 13
     distinct_repos: 3
     active_days: 5
     repos_not_owned: 1
@@ -57,9 +57,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 14
+    pushes: 13
     distinct_repos: 3
-    pushes_per_repo: 4.6667
+    pushes_per_repo: 4.3333
     active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -82,9 +82,9 @@ repos:
     description: "Build OCI images from Python projects without a Dockerfile or Docker daemon."
     language: "Python"
     topics: []
-    stars_fact: 11
+    stars_fact: 13
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-10"
   - name: "sensei"
     title: "sensei"
     description: "Skill for iteratively improving SKILL.md frontmatter compliance using the Ralph loop pattern"
@@ -98,7 +98,7 @@ repos:
       - "testing-tools"
     stars_fact: 61
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-10"
   - name: "PyContainer.Aspire.Hosting"
     title: "PyContainer.Aspire.Hosting"
     description: "Build and push Aspire Python app images with pycontainer-build, no Docker or Podman required"
@@ -106,7 +106,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-10"
   - name: "vapor-squad"
     title: "vapor-squad"
     description: "Copilot skill to set up bradygaster/squad in any Git repo without committing Squad files"

@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [5, 5, 15, 6, 5, 4, 0, 0, 1, 1, 0, 0, 0]
+pushes_per_week: [5, 15, 5, 6, 5, 4, 0, 0, 2, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,6 +78,14 @@ reasons:
   - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "astrbot_plugin_github_cards"
+    title: "astrbot_plugin_github_cards"
+    description: "根据群聊中 GitHub 相关链接自动发送 GitHub OpenGraph 图片"
+    language: "Python"
+    topics: []
+    stars_fact: 39
+    first_seen: null
+    last_push: "2026-09-07"
   - name: "StarIsle"
     title: "StarIsle"
     description: null
@@ -101,7 +109,7 @@ repos:
     topics: []
     stars_fact: 193
     first_seen: null
-    last_push: "2026-04-12"
+    last_push: "2026-12-06"
   - name: "astrbot_plugin_rss"
     title: "astrbot_plugin_rss"
     description: "AstrBot 插件 | 群聊/私聊 RSS 订阅推送"
@@ -117,15 +125,7 @@ repos:
     topics: []
     stars_fact: 102
     first_seen: null
-    last_push: "2026-10-09"
-  - name: "Soulter"
-    title: "Soulter"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 11
-    first_seen: null
-    last_push: "2026-11-20"
+    last_push: "2026-12-09"
 ---
 
 # Soulter

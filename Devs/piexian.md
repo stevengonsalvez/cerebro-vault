@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [4, 10, 9, 5, 5, 3, 2, 1, 0, 0, 0, 0, 4]
+pushes_per_week: [4, 12, 6, 5, 6, 4, 0, 1, 0, 0, 0, 0, 4]
 windows:
   "7d":
     pushes: 4
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 43
-    distinct_repos: 15
-    active_days: 25
+    pushes: 42
+    distinct_repos: 14
+    active_days: 24
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.7200
-  repo_per_active_day: 0.6000
-  not_owned_ratio: 0.1333
-  basename_concentration: 0.0667
+  push_per_day: 1.7500
+  repo_per_active_day: 0.5833
+  not_owned_ratio: 0.1429
+  basename_concentration: 0.0714
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,37 +65,26 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 43
-    distinct_repos: 15
-    pushes_per_repo: 2.8667
-    active_days: 25
+    pushes: 42
+    distinct_repos: 14
+    pushes_per_repo: 3.0000
+    active_days: 24
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "pi-auto-web-search"
-    title: "pi-auto-web-search"
-    description: "Multi-provider web search and page fetch extension for pi coding agent — failover, key pools, proxy support, and TUI settings"
-    language: "TypeScript"
+  - name: "astrbot_plugin_qq_official_v2extensions"
+    title: "astrbot_plugin_qq_official_v2extensions"
+    description: "QQ Official V2 adapter optional extensions for AstrBot"
+    language: "Python"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-04"
-  - name: "astrbot_plugin_simple_long_memory"
-    title: "astrbot_plugin_simple_long_memory"
-    description: "为 AstrBot 提供简易的长期记忆能力，基于内置知识库实现用户偏好、历史交互和重要事实的记忆存储与召回。"
-    language: "Python"
-    topics:
-      - "astrbot-plugin"
-      - "long-term-memory"
-      - "memory"
-    stars_fact: 24
-    first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-13"
   - name: "astrbot_plugin_gemini_image_generation"
     title: "astrbot_plugin_gemini_image_generation"
     description: "图像生成插件，支持生图和改图，可以自动获取头像作为参考等。"
@@ -111,41 +100,49 @@ repos:
       - "xai-api"
     stars_fact: 55
     first_seen: null
-    last_push: "2026-12-03"
-  - name: "astrbot_plugin_rg2"
-    title: "astrbot_plugin_rg2"
-    description: "群聊抽奖游戏插件，提供刺激的对决体验。"
+    last_push: "2026-12-12"
+  - name: "astrbot_plugin_tencent_channel_community"
+    title: "astrbot_plugin_tencent_channel_community"
+    description: "通过腾讯频道官方接口管理 QQ 频道。"
     language: "Python"
     topics:
       - "astrbot-plugin"
-    stars_fact: 14
+      - "tencent-ai"
+    stars_fact: 5
     first_seen: null
-    last_push: "2026-11-20"
-  - name: "astrbot_plugin_qq_agentlymail"
-    title: "astrbot_plugin_qq_agentlymail"
-    description: "腾讯 Agent 邮箱 AstrBot 插件"
-    language: "Python"
-    topics:
-      - "agent"
-      - "astrbot-plugin"
-      - "mail"
-    stars_fact: 2
+    last_push: "2026-12-06"
+  - name: "newapi-app"
+    title: "newapi-app"
+    description: "newapi手机端"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "astrbot_plugin_cloudflare_browser_run"
-    title: "astrbot_plugin_cloudflare_browser_run"
-    description: "基于 Cloudflare Browser Run / Browser Rendering 的网页抓取 LLM Tool 插件。"
+    last_push: "2026-12-10"
+  - name: "astrbot_plugin_qqoffice_expand"
+    title: "astrbot_plugin_qqoffice_expand"
+    description: "扩展缺失QQ官方bot能力"
     language: "Python"
     topics:
       - "astrbot-plugin"
-      - "cloudflare-browser-run"
-    stars_fact: 4
+      - "qqbot"
+    stars_fact: 6
     first_seen: null
-    last_push: "2026-11-20"
+    last_push: "2026-12-10"
+  - name: "pi-auto-web-search"
+    title: "pi-auto-web-search"
+    description: "Multi-provider web search and page fetch extension for pi coding agent — failover, key pools, proxy support, and TUI settings"
+    language: "TypeScript"
+    topics:
+      - "pi-coding-agent"
+      - "pi-package"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-06"
 ---
 
 # piexian
 
-43 pushes across 15 repositories on 25 active days in the last 90 days of public GitHub push activity.
+42 pushes across 14 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/piexian

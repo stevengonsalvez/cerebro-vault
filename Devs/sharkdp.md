@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [1, 9, 10, 15, 5, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 9, 10, 17, 3, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,52 +77,6 @@ reasons:
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "bat"
-    title: "bat"
-    description: "A cat(1) clone with wings."
-    language: "Rust"
-    topics:
-      - "cli"
-      - "command-line"
-      - "git"
-      - "hacktoberfest"
-      - "rust"
-      - "syntax-highlighting"
-      - "terminal"
-      - "tool"
-    stars_fact: 61784
-    first_seen: null
-    last_push: "2026-12-04"
-  - name: "hyperfine"
-    title: "hyperfine"
-    description: "A command-line benchmarking tool"
-    language: "Rust"
-    topics:
-      - "benchmark"
-      - "cli"
-      - "command-line"
-      - "rust"
-      - "terminal"
-      - "tool"
-    stars_fact: 29478
-    first_seen: null
-    last_push: "2026-11-01"
-  - name: "pastel"
-    title: "pastel"
-    description: "A command-line tool to generate, analyze, convert and manipulate colors"
-    language: "Rust"
-    topics:
-      - "cli"
-      - "color-converter"
-      - "color-space"
-      - "colors"
-      - "command-line"
-      - "rust"
-      - "terminal"
-      - "tool"
-    stars_fact: 6665
-    first_seen: null
-    last_push: "2026-05-01"
   - name: "fd"
     title: "fd"
     description: "A simple, fast and user-friendly alternative to 'find'"
@@ -137,9 +91,70 @@ repos:
       - "search"
       - "terminal"
       - "tool"
-    stars_fact: 45409
+    stars_fact: 45440
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-13"
+  - name: "bat"
+    title: "bat"
+    description: "A cat(1) clone with wings."
+    language: "Rust"
+    topics:
+      - "cli"
+      - "command-line"
+      - "git"
+      - "hacktoberfest"
+      - "rust"
+      - "syntax-highlighting"
+      - "terminal"
+      - "tool"
+    stars_fact: 61832
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "pastel"
+    title: "pastel"
+    description: "A command-line tool to generate, analyze, convert and manipulate colors"
+    language: "Rust"
+    topics:
+      - "cli"
+      - "color-converter"
+      - "color-space"
+      - "colors"
+      - "command-line"
+      - "rust"
+      - "terminal"
+      - "tool"
+    stars_fact: 6718
+    first_seen: null
+    last_push: "2026-05-01"
+  - name: "hyperfine"
+    title: "hyperfine"
+    description: "A command-line benchmarking tool"
+    language: "Rust"
+    topics:
+      - "benchmark"
+      - "cli"
+      - "command-line"
+      - "rust"
+      - "terminal"
+      - "tool"
+    stars_fact: 29561
+    first_seen: null
+    last_push: "2026-11-01"
+  - name: "numbat"
+    title: "numbat"
+    description: "A statically typed programming language for scientific computations with first class support for physical dimensions and units"
+    language: "Rust"
+    topics:
+      - "calculator"
+      - "physics"
+      - "programming-language"
+      - "statically-typed"
+      - "terminal-based"
+      - "units"
+      - "web-app"
+    stars_fact: 2875
+    first_seen: null
+    last_push: "2026-10-11"
   - name: "hexyl"
     title: "hexyl"
     description: "A command-line hex viewer"
@@ -150,23 +165,9 @@ repos:
       - "hexadecimal"
       - "rust"
       - "tool"
-    stars_fact: 10410
+    stars_fact: 10465
     first_seen: null
     last_push: "2026-04-30"
-  - name: "vivid"
-    title: "vivid"
-    description: "A themeable LS_COLORS generator with a rich filetype datebase"
-    language: "Rust"
-    topics:
-      - "ansi-codes"
-      - "color"
-      - "color-theme"
-      - "filesystem"
-      - "shell"
-      - "terminal"
-    stars_fact: 2294
-    first_seen: null
-    last_push: "2026-12-01"
 ---
 
 # sharkdp

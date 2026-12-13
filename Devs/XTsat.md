@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [0, 3, 0, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 3, 0, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,9 +82,9 @@ repos:
     description: null
     language: "Python"
     topics: []
-    stars_fact: 0
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-07"
   - name: "astrbot_plugin_comic_parser"
     title: "astrbot_plugin_comic_parser"
     description: null
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-12"
   - name: "agent-templates"
     title: "agent-templates"
     description: null
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-12"
   - name: "mslx-plugin-cron"
     title: "mslx-plugin-cron"
     description: null

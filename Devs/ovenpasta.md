@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "422d724d1779eadb"
 pushes_per_week: [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,31 @@ reasons:
   - "activity: 1 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "thunderchez"
+    title: "thunderchez"
+    description: "libraries for chez scheme productivity"
+    language: "Common Lisp"
+    topics:
+      - "scheme"
+    stars_fact: 173
+    first_seen: null
+    last_push: "2024-09-27"
+  - name: "alire-index-gnat-optional"
+    title: "alire-index-gnat-optional"
+    description: "Alire index with the gnat_optional toolchain (GNAT 16.1 with optional objects, null or T)"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "gnat-optional-objects"
+    title: "gnat-optional-objects"
+    description: "Experimental GNAT implementation of the Ada proposal for optional objects (null or T) and 'Move: pointer-free recursive data structures"
+    language: "Ada"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
   - name: "fresh-ada"
     title: "fresh-ada"
     description: "Ada, SPARK and Alire support for the Fresh editor: highlighting, Ada Language Server, Alire/GPR build and gnatprove commands"
@@ -89,15 +114,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-04"
-  - name: "thunderchez"
-    title: "thunderchez"
-    description: "libraries for chez scheme productivity"
-    language: "Common Lisp"
-    topics:
-      - "scheme"
-    stars_fact: 172
-    first_seen: null
-    last_push: "2024-09-27"
   - name: "adi2"
     title: "adi2"
     description: "A modern GUI library for Ada: CSS styling, XML UI, SDL3"
@@ -123,22 +139,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-04"
-  - name: "alire-index-gnat-llvm"
-    title: "alire-index-gnat-llvm"
-    description: "Alire index for the gnat_llvm toolchain (GNAT-LLVM, WebAssembly)"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-13"
-  - name: "message_pack"
-    title: "message_pack"
-    description: "MessagePack for Ada, over Ada.Streams"
-    language: "Ada"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-08-22"
 ---
 
 # ovenpasta

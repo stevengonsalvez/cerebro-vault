@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "3eacb4655aba2497"
 pushes_per_week: [1, 3, 1, 6, 0, 1, 0, 0, 0, 0, 0, 0, 0]
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-11"
   - name: "afs"
     title: "afs"
     description: "Lightweight agent-filesystem"

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [0, 0, 0, 0, 2, 16, 9, 0, 0, 1, 0, 0, 1]
+pushes_per_week: [0, 0, 0, 0, 5, 22, 0, 0, 0, 1, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,6 +77,22 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "sharkswap"
+    title: "sharkswap"
+    description: "Claude Code account switcher: switch / swap between Claude Code accounts without logging in again"
+    language: "Rust"
+    topics:
+      - "account-switcher"
+      - "claude"
+      - "claude-code"
+      - "claude-swap"
+      - "claude-switch"
+      - "cli"
+      - "multi-account"
+      - "rust"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-10-19"
   - name: "spicysharkco.github.io"
     title: "spicysharkco.github.io"
     description: "Engineering notes on upstream fixes: what broke, how I measured it, what reviewers changed."
@@ -84,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-12"
   - name: "spicysharkco"
     title: "spicysharkco"
     description: "Profile README"
@@ -92,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-12"
   - name: "chess-sim2real-benchmark"
     title: "chess-sim2real-benchmark"
     description: "Render generator and 20,000-image benchmark: what synthetic training data buys a chess-recognition model on real camera images"
@@ -107,22 +123,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-10-23"
-  - name: "sharkswap"
-    title: "sharkswap"
-    description: "Claude Code account switcher: switch / swap between Claude Code accounts without logging in again"
-    language: "Rust"
-    topics:
-      - "account-switcher"
-      - "claude"
-      - "claude-code"
-      - "claude-swap"
-      - "claude-switch"
-      - "cli"
-      - "multi-account"
-      - "rust"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-19"
   - name: "sharkline"
     title: "sharkline"
     description: "Fast Claude Code statusline (status line) in Rust: git, model, rate limits, context, session time"

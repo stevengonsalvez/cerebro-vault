@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "30e283a9b3f70e35"
 pushes_per_week: [12, 10, 3, 11, 10, 6, 0, 0, 0, 5, 1, 0, 1]
@@ -77,6 +77,48 @@ reasons:
   - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "usernames"
+    title: "usernames"
+    description: "A collection of rare and inactive GitHub usernames"
+    language: "Python"
+    topics:
+      - "python"
+      - "username"
+    stars_fact: 135
+    first_seen: null
+    last_push: "2021-08-22"
+  - name: "just-lsp"
+    title: "just-lsp"
+    description: "A language server for just"
+    language: "Rust"
+    topics: []
+    stars_fact: 366
+    first_seen: null
+    last_push: "2026-12-11"
+  - name: "langue"
+    title: "langue"
+    description: "A language workbench that turns grammars into language servers"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "proust"
+    title: "proust"
+    description: "A learning tool"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2024-07-19"
+  - name: "skeleton"
+    title: "skeleton"
+    description: "💀 A project scaffolding utility"
+    language: "Rust"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-02-22"
   - name: "mikage"
     title: "mikage"
     description: "A native mobile client for remote terminal sessions"
@@ -85,46 +127,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-05"
-  - name: "arcade"
-    title: "arcade"
-    description: "A collection of games"
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-04"
-  - name: "threader"
-    title: "threader"
-    description: "🧵 Craft Twitter threads with Markdown"
-    language: "Rust"
-    topics: []
-    stars_fact: 9
-    first_seen: null
-    last_push: "2021-11-01"
-  - name: "pyproject"
-    title: "pyproject"
-    description: "A linter and language server for `pyproject.toml` files"
-    language: "Rust"
-    topics: []
-    stars_fact: 23
-    first_seen: null
-    last_push: "2026-09-09"
-  - name: "val"
-    title: "val"
-    description: "An arbitrary precision calculator language"
-    language: "Rust"
-    topics: []
-    stars_fact: 104
-    first_seen: null
-    last_push: "2026-12-04"
-  - name: "chatgpt.nvim"
-    title: "chatgpt.nvim"
-    description: "Query ChatGPT in Neovim"
-    language: "Python"
-    topics: []
-    stars_fact: 278
-    first_seen: null
-    last_push: "2023-04-09"
 ---
 
 # terror

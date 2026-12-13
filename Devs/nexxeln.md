@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [1, 4, 13, 6, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [1, 7, 12, 4, 0, 0, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,46 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "aoc-2026"
-    title: "aoc-2026"
-    description: null
+  - name: "mini-git"
+    title: "mini-git"
+    description: "simplified version of git from scratch"
+    language: "Go"
+    topics: []
+    stars_fact: 180
+    first_seen: null
+    last_push: "2025-11-10"
+  - name: "talktui"
+    title: "talktui"
+    description: "presentations on the terminal"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 157
+    first_seen: null
+    last_push: "2026-06-29"
+  - name: "nexxel.dev"
+    title: "nexxel.dev"
+    description: "my personal website and blog"
+    language: "MDX"
+    topics:
+      - "blog"
+      - "mdx"
+      - "nextjs"
+      - "personal-website"
+      - "redis"
+      - "tailwindcss"
+      - "typescript"
+      - "vercel"
+    stars_fact: 282
+    first_seen: null
+    last_push: "2026-11-01"
+  - name: "opencode-config"
+    title: "opencode-config"
+    description: "my opencode config"
     language: "Shell"
     topics: []
-    stars_fact: 2
+    stars_fact: 213
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-05-22"
   - name: "torrential"
     title: "torrential"
     description: "Find films and shows, and watch them on your computer, phone, or TV while they download."
@@ -97,55 +129,17 @@ repos:
       - "rust"
       - "torrent"
       - "tui"
-    stars_fact: 158
+    stars_fact: 159
     first_seen: null
     last_push: "2026-11-29"
-  - name: "hackernews"
-    title: "hackernews"
-    description: "Hacker News clone made with SolidStart and tRPC"
-    language: "TypeScript"
-    topics:
-      - "planetscale"
-      - "prisma"
-      - "solid-start"
-      - "solidjs"
-      - "t3-stack"
-      - "trpc"
-      - "unocss"
-      - "vercel"
-    stars_fact: 49
-    first_seen: null
-    last_push: "2022-11-28"
-  - name: "microblog"
-    title: "microblog"
-    description: "Wannabe Twitter but narcissistic"
-    language: "TypeScript"
-    topics:
-      - "kysely"
-      - "planetscale"
-      - "prisma"
-      - "react"
-      - "remix"
-      - "unocss"
-    stars_fact: 6
-    first_seen: null
-    last_push: "2022-11-15"
-  - name: "opencode-config"
-    title: "opencode-config"
-    description: "my opencode config"
+  - name: "aoc-2026"
+    title: "aoc-2026"
+    description: null
     language: "Shell"
     topics: []
-    stars_fact: 212
+    stars_fact: 2
     first_seen: null
-    last_push: "2026-05-22"
-  - name: "oc-kawaii-mode"
-    title: "oc-kawaii-mode"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-06-04"
+    last_push: "2026-12-04"
 ---
 
 # nexxeln

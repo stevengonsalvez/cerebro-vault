@@ -9,17 +9,17 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [93, 127, 181, 33, 6, 57, 27, 3, 0, 4, 13, 2, 1]
+pushes_per_week: [101, 155, 142, 38, 9, 73, 3, 3, 0, 15, 2, 2, 1]
 windows:
   "7d":
-    pushes: 2
-    distinct_repos: 2
-    active_days: 2
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
     pushes: 20
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 10
     not_owned_owners: 2
   "90d":
-    pushes: 547
+    pushes: 544
     distinct_repos: 101
-    active_days: 46
+    active_days: 45
     repos_not_owned: 95
     not_owned_basenames: 89
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 11.8913
-  repo_per_active_day: 2.1957
+  push_per_day: 12.0889
+  repo_per_active_day: 2.2444
   not_owned_ratio: 0.9406
   basename_concentration: 0.0297
   shapes: []
@@ -49,12 +49,12 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
-    distinct_repos: 2
+    pushes: 1
+    distinct_repos: 1
     pushes_per_repo: 1.0000
-    active_days: 2
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
     pushes: 20
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 10
     not_owned_owners: 2
   "90d":
-    pushes: 547
+    pushes: 544
     distinct_repos: 101
-    pushes_per_repo: 5.4158
-    active_days: 46
+    pushes_per_repo: 5.3861
+    active_days: 45
     repos_not_owned: 95
     not_owned_basenames: 89
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 46 active days in 90d — pass"
+  - "activity: 45 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "engineering-notes"
@@ -161,6 +161,6 @@ repos:
 
 # CybotTM
 
-547 pushes across 101 repositories on 46 active days in the last 90 days of public GitHub push activity.
+544 pushes across 101 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/CybotTM

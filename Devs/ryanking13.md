@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [2, 3, 2, 0, 0, 1, 0, 0, 0, 0, 3, 0, 1]
+pushes_per_week: [3, 2, 2, 0, 0, 1, 0, 0, 0, 3, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,6 +77,14 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "python-workers-subdirectory"
+    title: "python-workers-subdirectory"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
   - name: "awesome-korean-newsletters"
     title: "awesome-korean-newsletters"
     description: "한국어 뉴스레터 모음 / A curated list of awesome korean newsletters"
@@ -125,14 +133,6 @@ repos:
     stars_fact: 33
     first_seen: null
     last_push: "2018-11-29"
-  - name: "workerd-profile-python-workers"
-    title: "workerd-profile-python-workers"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-07"
 ---
 
 # ryanking13

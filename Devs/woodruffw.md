@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [3, 10, 22, 17, 5, 10, 2, 1, 0, 3, 1, 0, 1]
+pushes_per_week: [3, 10, 22, 19, 3, 12, 0, 1, 0, 3, 1, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,6 +77,33 @@ reasons:
   - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "steg86"
+    title: "steg86"
+    description: "Hiding messages in x86 programs using semantic duals"
+    language: "Rust"
+    topics:
+      - "amd64"
+      - "binary-translation"
+      - "hacktoberfest"
+      - "steganography"
+      - "x86"
+    stars_fact: 327
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "pyrage"
+    title: "pyrage"
+    description: "Python bindings for rage (age in Rust)"
+    language: "Rust"
+    topics:
+      - "age"
+      - "encryption-decryption"
+      - "python"
+      - "rust"
+      - "ssh"
+      - "x25519"
+    stars_fact: 97
+    first_seen: null
+    last_push: "2026-11-02"
   - name: "ff2mpv"
     title: "ff2mpv"
     description: "A Firefox/Chrome add-on for playing URLs in mpv."
@@ -92,19 +119,6 @@ repos:
     stars_fact: 654
     first_seen: null
     last_push: "2026-10-08"
-  - name: "steg86"
-    title: "steg86"
-    description: "Hiding messages in x86 programs using semantic duals"
-    language: "Rust"
-    topics:
-      - "amd64"
-      - "binary-translation"
-      - "hacktoberfest"
-      - "steganography"
-      - "x86"
-    stars_fact: 325
-    first_seen: null
-    last_push: "2026-12-03"
   - name: "toml2json"
     title: "toml2json"
     description: "A very small CLI for converting TOML to JSON"
@@ -116,21 +130,7 @@ repos:
       - "toml"
     stars_fact: 103
     first_seen: null
-    last_push: "2026-12-04"
-  - name: "pyrage"
-    title: "pyrage"
-    description: "Python bindings for rage (age in Rust)"
-    language: "Rust"
-    topics:
-      - "age"
-      - "encryption-decryption"
-      - "python"
-      - "rust"
-      - "ssh"
-      - "x25519"
-    stars_fact: 96
-    first_seen: null
-    last_push: "2026-11-02"
+    last_push: "2026-12-11"
   - name: "vulnbrocards.com"
     title: "vulnbrocards.com"
     description: "The content behind vulnbrocards.com"
@@ -139,7 +139,7 @@ repos:
       - "security"
     stars_fact: 11
     first_seen: null
-    last_push: "2026-11-11"
+    last_push: "2026-12-09"
   - name: "ordered_enum"
     title: "ordered_enum"
     description: "Totally ordered enums for Python."

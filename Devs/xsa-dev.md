@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [0, 0, 0, 1, 0, 3, 4, 0, 0, 1, 1, 0, 0]
+pushes_per_week: [0, 0, 0, 1, 1, 5, 1, 0, 0, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,27 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "omarchy-dollar"
+    title: "omarchy-dollar"
+    description: "Dollar theme for Omarchy: matching light and dark styles, tiny banknote wallpapers, and a native sun/moon toggle."
+    language: "Python"
+    topics:
+      - "dark-theme"
+      - "light-theme"
+      - "omarchy"
+      - "quickshell"
+      - "theme"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-07"
+  - name: "ai-academy-pro-self-evo"
+    title: "ai-academy-pro-self-evo"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-06"
   - name: "excel-mcp-agent"
     title: "excel-mcp-agent"
     description: null
@@ -113,26 +134,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-09"
-  - name: "xsa-dev.github.io"
-    title: "xsa-dev.github.io"
-    description: null
-    language: "SCSS"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-22"
-  - name: "hyperliquid-backtest"
-    title: "hyperliquid-backtest"
-    description: null
-    language: "Rust"
-    topics:
-      - "backtesting"
-      - "genetic-algorithm"
-      - "rust"
-      - "trading"
-    stars_fact: 22
-    first_seen: null
-    last_push: "2025-11-04"
 ---
 
 # xsa-dev

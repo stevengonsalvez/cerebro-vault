@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "e6357f1e7e944cc8"
-pushes_per_week: [4, 1, 3, 0, 0, 0, 2, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [4, 4, 0, 0, 0, 2, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -87,7 +87,7 @@ repos:
       - "obsidian-tasks"
     stars_fact: 13
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-10"
   - name: "dotfiles"
     title: "dotfiles"
     description: null

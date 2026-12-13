@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [3, 16, 19, 3, 3, 6, 1, 0, 0, 1, 8, 1, 3]
+pushes_per_week: [4, 19, 15, 3, 3, 6, 1, 0, 0, 8, 1, 2, 2]
 windows:
   "7d":
-    pushes: 4
+    pushes: 3
     distinct_repos: 2
-    active_days: 4
+    active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 4
+    pushes: 3
     distinct_repos: 2
-    pushes_per_repo: 2.0000
-    active_days: 4
+    pushes_per_repo: 1.5000
+    active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
@@ -98,9 +98,28 @@ repos:
       - "revchatgpt"
       - "reverse-engineering"
       - "tongyiqianwen"
-    stars_fact: 960
+    stars_fact: 967
     first_seen: null
     last_push: "2026-11-21"
+  - name: "WebwlkrPlugin"
+    title: "WebwlkrPlugin"
+    description: "LangBot 项目的WebPilot插件，为其提供联网支持 | 让 ChatGPT 联网"
+    language: "Python"
+    topics:
+      - "chatgpt"
+      - "plugin"
+      - "webpilot"
+    stars_fact: 44
+    first_seen: null
+    last_push: "2023-08-11"
+  - name: "RockChinQ"
+    title: "RockChinQ"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 18
+    first_seen: null
+    last_push: "2026-10-22"
   - name: "revLibs"
     title: "revLibs"
     description: "【已弃用】ChatGPT、Claude QQ 机器人，以插件形式为 QChatGPT 项目接入ChatGPT、Claude、Bard、gpt4free等接口的逆向工程库"
@@ -115,14 +134,6 @@ repos:
     stars_fact: 198
     first_seen: null
     last_push: "2024-01-23"
-  - name: "RockChinQ"
-    title: "RockChinQ"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 17
-    first_seen: null
-    last_push: "2026-10-22"
   - name: "kenshi-map"
     title: "kenshi-map"
     description: "Kenshi 中文互动地图 · Kenshi interactive map (Chinese) — kenshi.rcpd.cc"
@@ -143,14 +154,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-11"
-  - name: "TheMostHandsome"
-    title: "TheMostHandsome"
-    description: "LangBot 插件，世界上最帅的人是谁？"
-    language: "Python"
-    topics: []
-    stars_fact: 11
-    first_seen: null
-    last_push: "2023-05-16"
 ---
 
 # RockChinQ

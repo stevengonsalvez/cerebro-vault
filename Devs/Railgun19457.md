@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [2, 0, 6, 0, 0, 1, 2, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 4, 2, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 11
-    distinct_repos: 4
-    active_days: 6
+    pushes: 9
+    distinct_repos: 3
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.8333
-  repo_per_active_day: 0.6667
+  push_per_day: 1.8000
+  repo_per_active_day: 0.6000
   not_owned_ratio: 0.0000
-  basename_concentration: 0.2500
+  basename_concentration: 0.3333
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 11
-    distinct_repos: 4
-    pushes_per_repo: 2.7500
-    active_days: 6
+    pushes: 9
+    distinct_repos: 3
+    pushes_per_repo: 3.0000
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 6 active days in 90d — pass"
+  - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "astrbot_plugin_qq_official_plus"
@@ -82,17 +82,17 @@ repos:
     description: "AstrBot QQ Official Bot v2 API wrapper, OpenID-QQ mapping center, and dashboard"
     language: "Python"
     topics: []
-    stars_fact: 2
+    stars_fact: 3
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-11"
   - name: "astrbot_plugin_image_generation"
     title: "astrbot_plugin_image_generation"
-    description: "通用图像生成插件"
+    description: "现代化的图像生成插件，支持多供应商、文生图、图生图、LLM 工具调用、预设/人设、任务队列、限流、历史记录和安全审核。"
     language: "Python"
     topics: []
-    stars_fact: 30
+    stars_fact: 31
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-11"
   - name: "Dummy"
     title: "Dummy"
     description: "Dummy 是一个面向高版本 Paper 服务端的假人插件，通过服务端真实假玩家实体提供背包、装备、经验、动作、皮肤、持久化和区块加载能力"
@@ -124,11 +124,11 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-12"
 ---
 
 # Railgun19457
 
-11 pushes across 4 repositories on 6 active days in the last 90 days of public GitHub push activity.
+9 pushes across 3 repositories on 5 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Railgun19457

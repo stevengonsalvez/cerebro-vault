@@ -1,18 +1,19 @@
 ---
 login: "jqdsouza"
 name: null
-discovered_via: "fanout"
+discovered_via: "vault"
 discovered_via_all:
   - "fanout"
+  - "vault"
 provenance_repos:
   - "Asymptote-Labs/agent-beacon"
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
-pushes_per_week: [7, 28, 3, 14, 17, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [13, 22, 9, 25, 0, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0

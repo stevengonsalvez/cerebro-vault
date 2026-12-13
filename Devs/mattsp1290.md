@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [23, 6, 29, 1, 0, 6, 5, 1, 3, 4, 1, 1, 0]
+pushes_per_week: [1, 17, 19, 0, 1, 9, 1, 1, 6, 2, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 80
-    distinct_repos: 25
-    active_days: 25
+    pushes: 58
+    distinct_repos: 22
+    active_days: 23
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.2000
-  repo_per_active_day: 1.0000
-  not_owned_ratio: 0.0800
-  basename_concentration: 0.0800
+  push_per_day: 2.5217
+  repo_per_active_day: 0.9565
+  not_owned_ratio: 0.0909
+  basename_concentration: 0.0909
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 80
-    distinct_repos: 25
-    pushes_per_repo: 3.2000
-    active_days: 25
+    pushes: 58
+    distinct_repos: 22
+    pushes_per_repo: 2.6364
+    active_days: 23
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "mpcboy"
@@ -129,6 +129,6 @@ repos:
 
 # mattsp1290
 
-80 pushes across 25 repositories on 25 active days in the last 90 days of public GitHub push activity.
+58 pushes across 22 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mattsp1290

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "1efa03e8f85a6a4f"
 pushes_per_week: [1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -82,9 +82,9 @@ repos:
     description: "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents"
     language: "HTML"
     topics: []
-    stars_fact: 9155
+    stars_fact: 10322
     first_seen: "2026-11-28T07:01:28.078926+00:00"
-    last_push: "2026-12-05"
+    last_push: "2026-12-12"
   - name: "threeui"
     title: "threeui"
     description: "Open-source ThreeUI Community catalog with live interactive components and complete Community source."
@@ -95,53 +95,59 @@ repos:
       - "threejs"
       - "ui-components"
       - "webgl"
-    stars_fact: 7617
+    stars_fact: 7730
     first_seen: null
     last_push: "2026-11-17"
-  - name: "kage"
-    title: "kage"
-    description: "An interactive five-chapter night walk through a Kyoto mountain temple, rendered live in Three.js."
+  - name: "seijaku"
+    title: "seijaku"
+    description: "A continuous interactive walk through a Kyoto residence, with procedural Three.js architecture, gardens, seasons and responsive photography."
     language: "HTML"
     topics:
+      - "architecture"
       - "creative-coding"
-      - "generative-art"
-      - "interactive-storytelling"
-      - "japanese-design"
+      - "interactive"
+      - "landing-page"
       - "threejs"
       - "webgl"
-    stars_fact: 1811
+    stars_fact: 56
     first_seen: null
-    last_push: "2026-08-09"
-  - name: "complete-shelf"
-    title: "complete-shelf"
-    description: "An original single-file Three.js library of seven interactive clothbound hardcovers."
+    last_push: "2026-09-16"
+  - name: "towers"
+    title: "towers"
+    description: "A tower builds itself from the ground up in four and a half seconds: a Japanese tenshu, a Chinese pagoda or a Thai prang, in one self-contained HTML file."
     language: "HTML"
     topics:
-      - "book-design"
-      - "creative-coding"
-      - "github-pages"
-      - "interactive-design"
+      - "architecture"
+      - "generative"
+      - "procedural-generation"
+      - "single-file"
       - "threejs"
       - "webgl"
-    stars_fact: 729
+    stars_fact: 148
     first_seen: null
-    last_push: "2026-08-15"
+    last_push: "2026-08-11"
   - name: "Spring"
     title: "Spring"
     description: "A library to simplify iOS animations in Swift."
     language: "Swift"
     topics: []
-    stars_fact: 14057
+    stars_fact: 14061
     first_seen: null
     last_push: "2023-07-03"
-  - name: "DesignerNewsApp"
-    title: "DesignerNewsApp"
-    description: "Build a Swift App as a designer"
-    language: "Objective-C"
-    topics: []
-    stars_fact: 2411
+  - name: "sylva"
+    title: "sylva"
+    description: "An interactive Three.js landscape study with a procedural, pointer-responsive moss world."
+    language: "HTML"
+    topics:
+      - "creative-coding"
+      - "github-pages"
+      - "interactive-design"
+      - "procedural-generation"
+      - "threejs"
+      - "webgl"
+    stars_fact: 368
     first_seen: null
-    last_push: "2019-02-11"
+    last_push: "2026-08-18"
 ---
 
 # MengTo

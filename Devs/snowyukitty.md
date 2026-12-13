@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "9e2ff10d772b1e71"
-pushes_per_week: [0, 0, 3, 8, 3, 3, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 4, 7, 4, 2, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,49 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "mvp-snowy-style-atlas"
+    title: "mvp-snowy-style-atlas"
+    description: "Explore 13 website design patterns with CSS previews, reference sites, implementation notes and starter prompts."
+    language: "TypeScript"
+    topics:
+      - "cloudflare-pages"
+      - "css"
+      - "design-patterns"
+      - "nextjs"
+      - "tailwindcss"
+      - "typescript"
+      - "web-design"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "LumenDeck"
+    title: "LumenDeck"
+    description: "Control brightness, contrast and per-monitor colour temperature on every Windows display over DDC/CI. Luminance-matched presets, blue light filter per screen, laptop panels via WMI, tray app and CLI."
+    language: "C#"
+    topics:
+      - "blue-light-filter"
+      - "brightness"
+      - "brightness-control"
+      - "color-temperature"
+      - "csharp"
+      - "ddc"
+      - "ddc-ci"
+      - "display-management"
+      - "dotnet"
+      - "external-monitor"
+      - "mccs"
+      - "monitor-brightness"
+      - "monitor-control"
+      - "multi-monitor"
+      - "night-light"
+      - "screen-brightness"
+      - "tray-app"
+      - "vcp"
+      - "windows"
+      - "winforms"
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-10-17"
   - name: "ramarket"
     title: "ramarket"
     description: "RAM market observatory for Japan — dated DDR5 price observations, illustrated (zh-Hant / ja / en)"
@@ -157,22 +200,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-08"
-  - name: "snowyukitty"
-    title: "snowyukitty"
-    description: "Snowy — code, films, and the days in between."
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-21"
-  - name: "mvp-snowy-style-atlas"
-    title: "mvp-snowy-style-atlas"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
 ---
 
 # snowyukitty

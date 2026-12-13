@@ -10,18 +10,18 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [30, 19, 88, 52, 30, 18, 2, 8, 7, 15, 13, 7, 0]
+pushes_per_week: [28, 30, 76, 52, 29, 20, 0, 9, 11, 17, 6, 7, 0]
 windows:
   "7d":
-    pushes: 5
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 39
     distinct_repos: 8
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 7
     not_owned_owners: 2
   "90d":
-    pushes: 289
+    pushes: 285
     distinct_repos: 32
-    active_days: 51
+    active_days: 50
     repos_not_owned: 31
     not_owned_basenames: 28
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 5.6667
-  repo_per_active_day: 0.6275
+  push_per_day: 5.7000
+  repo_per_active_day: 0.6400
   not_owned_ratio: 0.9688
   basename_concentration: 0.0938
   shapes: []
@@ -50,13 +50,13 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
-    distinct_repos: 1
-    pushes_per_repo: 5.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 39
     distinct_repos: 8
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 7
     not_owned_owners: 2
   "90d":
-    pushes: 289
+    pushes: 285
     distinct_repos: 32
-    pushes_per_repo: 9.0312
-    active_days: 51
+    pushes_per_repo: 8.9062
+    active_days: 50
     repos_not_owned: 31
     not_owned_basenames: 28
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 51 active days in 90d — pass"
+  - "activity: 50 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "script"
@@ -130,6 +130,6 @@ repos:
 
 # charliermarsh
 
-289 pushes across 32 repositories on 51 active days in the last 90 days of public GitHub push activity.
+285 pushes across 32 repositories on 50 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/charliermarsh

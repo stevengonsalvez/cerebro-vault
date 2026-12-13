@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [10, 16, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [9, 16, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 29
+    pushes: 28
     distinct_repos: 20
-    active_days: 9
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.2222
-  repo_per_active_day: 2.2222
+  push_per_day: 3.5000
+  repo_per_active_day: 2.5000
   not_owned_ratio: 0.0000
   basename_concentration: 0.0500
   shapes: []
@@ -65,22 +65,22 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 29
+    pushes: 28
     distinct_repos: 20
-    pushes_per_repo: 1.4500
-    active_days: 9
+    pushes_per_repo: 1.4000
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 9 active days in 90d — pass"
+  - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos: []
 ---
 
 # aiapienthusiast
 
-29 pushes across 20 repositories on 9 active days in the last 90 days of public GitHub push activity.
+28 pushes across 20 repositories on 8 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/aiapienthusiast

@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "0eec722f11509f67"
   - "3cb7ff1cdcf97c6b"
@@ -19,7 +19,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [38, 33, 35, 0, 0, 4, 0, 0, 0, 0, 0, 0, 1]
+pushes_per_week: [41, 31, 27, 0, 0, 4, 0, 0, 0, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -36,18 +36,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 111
-    distinct_repos: 42
-    active_days: 20
-    repos_not_owned: 31
-    not_owned_basenames: 31
+    pushes: 104
+    distinct_repos: 40
+    active_days: 18
+    repos_not_owned: 29
+    not_owned_basenames: 29
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.5500
-  repo_per_active_day: 2.1000
-  not_owned_ratio: 0.7381
-  basename_concentration: 0.0476
+  push_per_day: 5.7778
+  repo_per_active_day: 2.2222
+  not_owned_ratio: 0.7250
+  basename_concentration: 0.0500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -72,16 +72,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 111
-    distinct_repos: 42
-    pushes_per_repo: 2.6429
-    active_days: 20
-    repos_not_owned: 31
-    not_owned_basenames: 31
+    pushes: 104
+    distinct_repos: 40
+    pushes_per_repo: 2.6000
+    active_days: 18
+    repos_not_owned: 29
+    not_owned_basenames: 29
     not_owned_owners: 1
 reasons:
   - "provenance: 7 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "claude-router"
@@ -221,6 +221,6 @@ repos:
 
 # roli-lpci
 
-111 pushes across 42 repositories on 20 active days in the last 90 days of public GitHub push activity.
+104 pushes across 40 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/roli-lpci

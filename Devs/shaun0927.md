@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [0, 8, 3, 0, 1, 3, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 10, 1, 0, 1, 3, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 238
     first_seen: null
-    last_push: "2026-09-29"
+    last_push: "2026-12-08"
   - name: "opensafari"
     title: "opensafari"
     description: "Smart. Fast. Parallel. iOS Safari automation MCP server via Xcode Simulator."
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-13"
   - name: "alphaview-uptime"
     title: "alphaview-uptime"
     description: "External availability probe for www.alphaview.kr (GitHub Actions, every 5 min, no secrets)"
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-13"
   - name: "suwon"
     title: "suwon"
     description: null

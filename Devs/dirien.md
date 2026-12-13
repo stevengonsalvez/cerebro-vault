@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [3, 1, 0, 0, 4, 1, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 1, 0, 0, 4, 2, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 10
+    pushes: 9
     distinct_repos: 7
-    active_days: 8
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.2500
-  repo_per_active_day: 0.8750
+  push_per_day: 1.2857
+  repo_per_active_day: 1.0000
   not_owned_ratio: 0.2857
   basename_concentration: 0.1429
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 10
+    pushes: 9
     distinct_repos: 7
-    pushes_per_repo: 1.4286
-    active_days: 8
+    pushes_per_repo: 1.2857
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "rex-sandbox-kit"
@@ -140,6 +140,6 @@ repos:
 
 # dirien
 
-10 pushes across 7 repositories on 8 active days in the last 90 days of public GitHub push activity.
+9 pushes across 7 repositories on 7 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/dirien

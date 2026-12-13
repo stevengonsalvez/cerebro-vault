@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [12, 9, 9, 10, 13, 5, 0, 1, 0, 0, 3, 0, 0]
+pushes_per_week: [11, 9, 13, 8, 11, 5, 0, 1, 0, 1, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 62
+    pushes: 61
     distinct_repos: 25
-    active_days: 29
+    active_days: 28
     repos_not_owned: 22
     not_owned_basenames: 18
     not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 2.1379
-  repo_per_active_day: 0.8621
+  push_per_day: 2.1786
+  repo_per_active_day: 0.8929
   not_owned_ratio: 0.8800
   basename_concentration: 0.1200
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 62
+    pushes: 61
     distinct_repos: 25
-    pushes_per_repo: 2.4800
-    active_days: 29
+    pushes_per_repo: 2.4400
+    active_days: 28
     repos_not_owned: 22
     not_owned_basenames: 18
     not_owned_owners: 8
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 29 active days in 90d — pass"
+  - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ai-chat"
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-12"
   - name: "pushpak1300.me"
     title: "pushpak1300.me"
     description: "Personal Website built from scratch using Nuxt and Tailwind"
@@ -105,7 +105,7 @@ repos:
       - "vue"
     stars_fact: 14
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-11"
   - name: "cypress-mailpit"
     title: "cypress-mailpit"
     description: "Cypress Commands for Mailpit ✉️"
@@ -118,6 +118,6 @@ repos:
 
 # pushpak1300
 
-62 pushes across 25 repositories on 29 active days in the last 90 days of public GitHub push activity.
+61 pushes across 25 repositories on 28 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/pushpak1300

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "30e283a9b3f70e35"
 pushes_per_week: [2, 2, 6, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -109,7 +109,7 @@ repos:
       - "emacs"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-10"
   - name: "nasrpi"
     title: "nasrpi"
     description: null
@@ -125,7 +125,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-10"
 ---
 
 # timfel

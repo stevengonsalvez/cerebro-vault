@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [3, 4, 4, 5, 1, 4, 1, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [6, 2, 5, 4, 0, 5, 0, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,26 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "OpenJob"
+    title: "OpenJob"
+    description: "本地优先的 AI 求职工作台：Boss直聘岗位自动采集、AI 五维评分、人工确认投递；确认制铁律、数据本地自持。"
+    language: "Python"
+    topics:
+      - "ai"
+      - "automation"
+      - "boss-zhipin"
+      - "campus-recruitment"
+      - "chinese"
+      - "deepseek"
+      - "job-hunting"
+      - "job-search"
+      - "local-first"
+      - "resume"
+      - "sqlite"
+      - "windows"
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-11-24"
   - name: "ActionPulse"
     title: "ActionPulse"
     description: "Local-first task cockpit that helps you start: explainable urgency scoring, one-thing focus mode, LAN sync, zero-dependency backend."
@@ -97,26 +117,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-12"
-  - name: "OpenJob"
-    title: "OpenJob"
-    description: "本地优先的 AI 求职工作台：Boss直聘岗位自动采集、AI 五维评分、人工确认投递；确认制铁律、数据本地自持。"
-    language: "Python"
-    topics:
-      - "ai"
-      - "automation"
-      - "boss-zhipin"
-      - "campus-recruitment"
-      - "chinese"
-      - "deepseek"
-      - "job-hunting"
-      - "job-search"
-      - "local-first"
-      - "resume"
-      - "sqlite"
-      - "windows"
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-11-24"
   - name: "blog"
     title: "blog"
     description: "蓝纸 · 一个人的造物与札记 — AI 应用 / 数据分析 / 写作"
@@ -124,7 +124,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-10-27"
+    last_push: "2026-12-08"
   - name: "ecommerce-growth-analysis"
     title: "ecommerce-growth-analysis"
     description: null

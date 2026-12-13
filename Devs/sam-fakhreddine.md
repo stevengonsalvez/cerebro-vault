@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [0, 0, 12, 4, 7, 0, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [0, 0, 13, 3, 7, 0, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "owui-fact-chat"
+    title: "owui-fact-chat"
+    description: "Open WebUI template for a fact-checking chat model: offline Wikipedia, web search, any OpenAI-compatible endpoint"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-12"
   - name: "cmdclass"
     title: "cmdclass"
     description: null
@@ -92,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-12"
   - name: "rotaflow"
     title: "rotaflow"
     description: null
@@ -100,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-11"
   - name: "family-matrix-server"
     title: "family-matrix-server"
     description: "Private family Matrix homeserver: E2EE chat, Element Call group video, WhatsApp bridge — closed-federation, one-command setup, docker compose"
@@ -108,7 +116,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-10"
   - name: "aws-containers"
     title: "aws-containers"
     description: null
@@ -116,15 +124,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-04"
-  - name: "astro-6.4.4-popover-persist-bug"
-    title: "astro-6.4.4-popover-persist-bug"
-    description: null
-    language: "Astro"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-14"
+    last_push: "2026-12-12"
 ---
 
 # sam-fakhreddine

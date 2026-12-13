@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "7def51b1549aee4a"
-pushes_per_week: [0, 2, 0, 1, 0, 0, 0, 0, 0, 2, 1, 0, 0]
+pushes_per_week: [0, 2, 0, 1, 0, 0, 0, 0, 2, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -86,25 +86,33 @@ repos:
       - "claude-code-plugin"
       - "harness"
       - "harness-engineering"
-    stars_fact: 9430
+    stars_fact: 9459
     first_seen: "2026-06-25T06:00:02.443471+00:00"
     last_push: "2026-09-28"
-  - name: "harness-100"
-    title: "harness-100"
+  - name: "webtoon-harness"
+    title: "webtoon-harness"
+    description: "트렌드 조사부터 세로 스크롤 뷰어 완성까지, 웹툰 한 회차를 27개 AI 에이전트 팀이 만들어내는 Claude Code 하네스"
+    language: "HTML"
+    topics: []
+    stars_fact: 341
+    first_seen: null
+    last_push: "2026-06-28"
+  - name: "wedding-letter"
+    title: "wedding-letter"
     description: null
-    language: null
+    language: "CSS"
     topics: []
-    stars_fact: 1332
+    stars_fact: 13
     first_seen: null
-    last_push: "2026-03-22"
-  - name: "codex-harness"
-    title: "codex-harness"
-    description: "Codex-native harness with reusable agents, persistent multi-agent orchestration, and communication logs."
-    language: "Python"
+    last_push: "2026-04-30"
+  - name: "harness-engineering-with-cc"
+    title: "harness-engineering-with-cc"
+    description: null
+    language: "HTML"
     topics: []
-    stars_fact: 72
+    stars_fact: 130
     first_seen: null
-    last_push: "2026-09-24"
+    last_push: "2026-05-26"
   - name: "mdview"
     title: "mdview"
     description: "한글 친화 블록 기반 마크다운 에디터 — HWP/HWPX 임포트·내보내기 지원"
@@ -122,25 +130,27 @@ repos:
       - "react"
       - "tiptap"
       - "wysiwyg"
-    stars_fact: 17
+    stars_fact: 18
     first_seen: null
-    last_push: "2026-12-05"
-  - name: "pixel-editor"
-    title: "pixel-editor"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
+    last_push: "2026-12-13"
+  - name: "showreel"
+    title: "showreel"
+    description: "Claude Code skill that produces Korean motion-graphics videos end to end: brief, research, script, ElevenLabs narration, music, images, deterministic HTML render, mix and automated QA."
+    language: "Python"
+    topics:
+      - "agent-skills"
+      - "claude-code"
+      - "claude-skills"
+      - "elevenlabs"
+      - "ffmpeg"
+      - "korean"
+      - "motion-graphics"
+      - "playwright"
+      - "showreel"
+      - "video-generation"
+    stars_fact: 80
     first_seen: null
-    last_push: "2026-10-29"
-  - name: "webtoon-harness"
-    title: "webtoon-harness"
-    description: "트렌드 조사부터 세로 스크롤 뷰어 완성까지, 웹툰 한 회차를 27개 AI 에이전트 팀이 만들어내는 Claude Code 하네스"
-    language: "HTML"
-    topics: []
-    stars_fact: 342
-    first_seen: null
-    last_push: "2026-06-28"
+    last_push: "2026-10-30"
 ---
 
 # revfactory

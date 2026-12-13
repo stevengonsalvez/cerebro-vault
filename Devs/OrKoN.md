@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "379642deb53f3714"
 pushes_per_week: [0, 4, 4, 0, 1, 7, 0, 0, 0, 0, 0, 0, 0]
@@ -77,16 +77,6 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "base-x-rs"
-    title: "base-x-rs"
-    description: "Encode/decode any base"
-    language: "Rust"
-    topics:
-      - "base-x"
-      - "rust"
-    stars_fact: 23
-    first_seen: null
-    last_push: "2026-08-21"
   - name: "git-review"
     title: "git-review"
     description: "Git reviews for local network"
@@ -95,6 +85,16 @@ repos:
       - "code-review"
       - "git"
     stars_fact: 0
+    first_seen: null
+    last_push: "2026-08-21"
+  - name: "base-x-rs"
+    title: "base-x-rs"
+    description: "Encode/decode any base"
+    language: "Rust"
+    topics:
+      - "base-x"
+      - "rust"
+    stars_fact: 23
     first_seen: null
     last_push: "2026-08-21"
   - name: "chromedriver-bug-repro"

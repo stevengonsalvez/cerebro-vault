@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [3, 1, 9, 4, 5, 1, 2, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 0, 11, 2, 5, 2, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 25
+    pushes: 24
     distinct_repos: 3
-    active_days: 15
+    active_days: 14
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.6667
-  repo_per_active_day: 0.2000
+  push_per_day: 1.7143
+  repo_per_active_day: 0.2143
   not_owned_ratio: 0.3333
   basename_concentration: 0.3333
   shapes: []
@@ -65,41 +65,18 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 25
+    pushes: 24
     distinct_repos: 3
-    pushes_per_repo: 8.3333
-    active_days: 15
+    pushes_per_repo: 8.0000
+    active_days: 14
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "webperf-snippets-action"
-    title: "webperf-snippets-action"
-    description: "Performance report on every pull request: Core Web Vitals and audits of the preview deploy compared with production, with regressions, budgets and a single comment. Powered by WebPerf Snippets."
-    language: null
-    topics:
-      - "ci"
-      - "cls"
-      - "core-web-vitals"
-      - "github-actions"
-      - "inp"
-      - "lcp"
-      - "lighthouse-alternative"
-      - "performance-budget"
-      - "performance-testing"
-      - "playwright"
-      - "preview-deployments"
-      - "pull-request"
-      - "regression-testing"
-      - "web-performance"
-      - "webperf"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-03"
   - name: "webperf-snippets"
     title: "webperf-snippets"
     description: "Tested JavaScript snippets that measure and debug web performance. Your AI agent runs them for you, or you run them yourself in DevTools: the same code every time."
@@ -122,9 +99,40 @@ repos:
       - "webperf"
       - "webperformance"
       - "webvitals"
-    stars_fact: 1461
+    stars_fact: 1463
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-12"
+  - name: "harness-engineering-biznagafest"
+    title: "harness-engineering-biznagafest"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 23
+    first_seen: null
+    last_push: "2026-11-07"
+  - name: "webperf-snippets-action"
+    title: "webperf-snippets-action"
+    description: "Performance report on every pull request: Core Web Vitals and audits of the preview deploy compared with production, with regressions, budgets and a single comment. Powered by WebPerf Snippets."
+    language: null
+    topics:
+      - "ci"
+      - "cls"
+      - "core-web-vitals"
+      - "github-actions"
+      - "inp"
+      - "lcp"
+      - "lighthouse-alternative"
+      - "performance-budget"
+      - "performance-testing"
+      - "playwright"
+      - "preview-deployments"
+      - "pull-request"
+      - "regression-testing"
+      - "web-performance"
+      - "webperf"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "extreme-web-performance"
     title: "extreme-web-performance"
     description: "Extreme web performance: deep trace analysis with Chrome DevTools and Perfetto, Core Web Vitals, and modern frontend standards with Modern Web Guidance. DevFest Menorca 2026 (CA/ES/EN)."
@@ -183,28 +191,10 @@ repos:
     stars_fact: 714
     first_seen: null
     last_push: "2021-01-02"
-  - name: "creative-coding"
-    title: "creative-coding"
-    description: "Creative Coding talk deck for La Girotrònica: a web app with live demos (p5.js, WebGL shaders, WebGPU compute, Three.js) that the audience plays with their phones via Firebase."
-    language: "JavaScript"
-    topics:
-      - "creative-coding"
-      - "firebase"
-      - "p5js"
-      - "processing"
-      - "shaders"
-      - "slides"
-      - "talk"
-      - "threejs"
-      - "webgl"
-      - "webgpu"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-19"
 ---
 
 # nucliweb
 
-25 pushes across 3 repositories on 15 active days in the last 90 days of public GitHub push activity.
+24 pushes across 3 repositories on 14 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nucliweb

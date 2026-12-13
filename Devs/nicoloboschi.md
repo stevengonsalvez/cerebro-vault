@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "29dc868a13d9ac7a"
   - "ef1d62b18b98cdd0"
-pushes_per_week: [14, 37, 21, 30, 16, 13, 2, 0, 0, 1, 2, 0, 2]
+pushes_per_week: [15, 36, 21, 30, 16, 14, 1, 0, 0, 1, 2, 1, 1]
 windows:
   "7d":
     pushes: 2
@@ -79,6 +79,38 @@ reasons:
   - "activity: 35 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "pulsar-io-examples"
+    title: "pulsar-io-examples"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2023-04-17"
+  - name: "giotto"
+    title: "giotto"
+    description: "Diagrams your coding agent draws for you, live. Claude Code, Codex or any MCP agent draws; you watch in your browser."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 30
+    first_seen: null
+    last_push: "2026-11-20"
+  - name: "my-skills"
+    title: "my-skills"
+    description: "Agent skills for software engineering work"
+    language: null
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "localmaxxing"
+    title: "localmaxxing"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-07-01"
   - name: "ciak"
     title: "ciak"
     description: "🎬 The screen recorder your agent edits. Record, then let an agent cut, zoom, caption, narrate and export. Plain files and commands, no timeline."
@@ -86,23 +118,7 @@ repos:
     topics: []
     stars_fact: 9
     first_seen: null
-    last_push: "2026-11-27"
-  - name: "giotto"
-    title: "giotto"
-    description: "Diagrams your coding agent draws for you, live. Claude Code, Codex or any MCP agent draws; you watch in your browser."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 28
-    first_seen: null
-    last_push: "2026-11-20"
-  - name: "pulsar-io-examples"
-    title: "pulsar-io-examples"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2023-04-17"
+    last_push: "2026-12-09"
   - name: "aiagentmemory-site"
     title: "aiagentmemory-site"
     description: "Built static site for aiagentmemory.org (deployed from the private aiagentmemory repo)"
@@ -110,23 +126,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-05"
-  - name: "gh-stars"
-    title: "gh-stars"
-    description: "alternative to https://github.com/star-history/star-history"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 9
-    first_seen: null
-    last_push: "2026-08-04"
-  - name: "sheepit"
-    title: "sheepit"
-    description: "Your machine, anywhere. A full-featured terminal in your browser."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 27
-    first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-13"
 ---
 
 # nicoloboschi

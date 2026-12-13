@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [0, 0, 16, 1, 2, 4, 9, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 15, 1, 1, 2, 12, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -113,7 +113,7 @@ repos:
       - "terraform"
     stars_fact: 24
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-11"
   - name: "scriptorium"
     title: "scriptorium"
     description: "Open-source AI teammate for Slack, Jira, Confluence and GitHub that asks before it acts: cited answers, approval-gated writes, a hash-chained audit log."
@@ -128,7 +128,7 @@ repos:
       - "typescript"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-06"
   - name: "sloweyyy"
     title: "sloweyyy"
     description: null
@@ -136,7 +136,7 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-13"
   - name: "Trustify-Frontend"
     title: "Trustify-Frontend"
     description: "This repository contains the frontend code for Trustify, a platform for online notarization services that leverages blockchain and NFT for document storage. This frontend interacts with the provided backend to facilitate the user experience."

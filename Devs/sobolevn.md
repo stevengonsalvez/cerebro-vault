@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [11, 16, 12, 5, 17, 3, 5, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [8, 23, 4, 7, 15, 6, 2, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 69
+    pushes: 65
     distinct_repos: 22
-    active_days: 22
+    active_days: 20
     repos_not_owned: 21
     not_owned_basenames: 17
     not_owned_owners: 11
 automation:
   state: "clear"
-  push_per_day: 3.1364
-  repo_per_active_day: 1.0000
+  push_per_day: 3.2500
+  repo_per_active_day: 1.1000
   not_owned_ratio: 0.9545
   basename_concentration: 0.2273
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 69
+    pushes: 65
     distinct_repos: 22
-    pushes_per_repo: 3.1364
-    active_days: 22
+    pushes_per_repo: 2.9545
+    active_days: 20
     repos_not_owned: 21
     not_owned_basenames: 17
     not_owned_owners: 11
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "awesome-cryptography"
@@ -88,23 +88,9 @@ repos:
       - "cryptography"
       - "encryption"
       - "list"
-    stars_fact: 7229
+    stars_fact: 7239
     first_seen: null
     last_push: "2026-07-15"
-  - name: "git-secret"
-    title: "git-secret"
-    description: ":busts_in_silhouette: A bash-tool to store your private data inside a git repository."
-    language: "Shell"
-    topics:
-      - "encryption"
-      - "git"
-      - "git-addons"
-      - "git-secret"
-      - "gpg"
-      - "secret-management"
-    stars_fact: 4062
-    first_seen: null
-    last_push: "2026-09-28"
   - name: "dotfiles"
     title: "dotfiles"
     description: "dotfiles for the developer happiness: macos, zsh, brew, vscode, python, minimalism"
@@ -120,7 +106,7 @@ repos:
       - "python"
       - "vscode"
       - "zsh"
-    stars_fact: 992
+    stars_fact: 994
     first_seen: null
     last_push: "2026-10-31"
   - name: "ship-it-boardgame"
@@ -133,7 +119,7 @@ repos:
       - "print-and-play"
       - "tabletop"
       - "tabletop-simulator"
-    stars_fact: 233
+    stars_fact: 234
     first_seen: null
     last_push: "2026-11-25"
   - name: "the-best-python-course"
@@ -147,9 +133,23 @@ repos:
       - "python"
       - "python-course"
       - "python-course-materials"
-    stars_fact: 323
+    stars_fact: 324
     first_seen: null
     last_push: "2026-07-21"
+  - name: "git-secret"
+    title: "git-secret"
+    description: ":busts_in_silhouette: A bash-tool to store your private data inside a git repository."
+    language: "Shell"
+    topics:
+      - "encryption"
+      - "git"
+      - "git-addons"
+      - "git-secret"
+      - "gpg"
+      - "secret-management"
+    stars_fact: 4064
+    first_seen: null
+    last_push: "2026-09-28"
   - name: "sobole-zsh-theme"
     title: "sobole-zsh-theme"
     description: "Minimalistic zsh theme inspired by the old-fashioned hobbies."
@@ -167,6 +167,6 @@ repos:
 
 # sobolevn
 
-69 pushes across 22 repositories on 22 active days in the last 90 days of public GitHub push activity.
+65 pushes across 22 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/sobolevn

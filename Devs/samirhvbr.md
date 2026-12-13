@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [16, 21, 17, 13, 16, 0, 2, 0, 0, 0, 5, 1, 0]
+pushes_per_week: [16, 21, 18, 13, 15, 2, 0, 0, 0, 5, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "shvia-desktop"
+    title: "shvia-desktop"
+    description: "ShvIA Desktop"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "debian-mirror"
     title: "debian-mirror"
     description: "Build and operation of mirror.blue3.com.br, Blue3's Debian mirror (full archive + debian-cd)"
@@ -92,15 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "shvia-desktop"
-    title: "shvia-desktop"
-    description: "ShvIA Desktop"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-07"
   - name: "blue3-dns"
     title: "blue3-dns"
     description: "Reference guides for encrypted DNS, NextDNS, and DNS filtering evaluation at Blue3."
@@ -116,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-11"
   - name: "shvia-code"
     title: "shvia-code"
     description: "SHVIA-CODE — CLI agêntico de código 'anna' (Rust) sobre o gateway do ShvIA"
@@ -124,7 +124,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-10"
 ---
 
 # samirhvbr

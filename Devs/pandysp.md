@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [3, 9, 20, 26, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 9, 34, 15, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -90,7 +90,7 @@ repos:
       - "prompt-caching"
     stars_fact: 14
     first_seen: null
-    last_push: "2026-11-28"
+    last_push: "2026-12-11"
   - name: "salon"
     title: "salon"
     description: "A self-hosted alternative to Claude Artifacts: pages your agent publishes, used live by several people, with comments that reach the agent"
@@ -114,7 +114,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-20"
+    last_push: "2026-12-11"
   - name: "openclaw-staging-workspace"
     title: "openclaw-staging-workspace"
     description: "Staging workspace for openclaw-infra phoenix test pipeline (main agent)"
@@ -130,7 +130,7 @@ repos:
     topics: []
     stars_fact: 22
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-05"
 ---
 
 # pandysp

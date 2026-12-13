@@ -9,18 +9,18 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "51d6155061d60774"
-pushes_per_week: [20, 59, 90, 65, 58, 25, 9, 0, 3, 5, 4, 1, 0]
+pushes_per_week: [32, 82, 66, 79, 30, 29, 3, 0, 4, 8, 0, 1, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 12
     distinct_repos: 2
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 339
+    pushes: 334
     distinct_repos: 5
-    active_days: 44
+    active_days: 43
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 7.7045
-  repo_per_active_day: 0.1136
+  push_per_day: 7.7674
+  repo_per_active_day: 0.1163
   not_owned_ratio: 1.0000
   basename_concentration: 0.4000
   shapes: []
@@ -49,13 +49,13 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 12
     distinct_repos: 2
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 339
+    pushes: 334
     distinct_repos: 5
-    pushes_per_repo: 67.8000
-    active_days: 44
+    pushes_per_repo: 66.8000
+    active_days: 43
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 44 active days in 90d — pass"
+  - "activity: 43 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dumi-theme-antd-style"
@@ -141,6 +141,6 @@ repos:
 
 # arvinxx
 
-339 pushes across 5 repositories on 44 active days in the last 90 days of public GitHub push activity.
+334 pushes across 5 repositories on 43 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/arvinxx

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "1f49d0119cedbc84"
 pushes_per_week: [0, 0, 1, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0]
@@ -77,14 +77,6 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "llmcamp_ai_hub"
-    title: "llmcamp_ai_hub"
-    description: "Hands-on agent memory notebooks and an interactive appbook for context engineering."
-    language: "Jupyter Notebook"
-    topics: []
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-11-28"
   - name: "memorizz"
     title: "memorizz"
     description: "MemoRizz: A Python library serving as a memory layer for AI applications. Leverages popular databases and storage solutions to optimize memory usage. Provides utility classes and methods for efficient data management."
@@ -98,9 +90,25 @@ repos:
       - "oracle-database"
       - "python"
       - "semantic-search"
-    stars_fact: 801
+    stars_fact: 804
     first_seen: null
     last_push: "2026-12-05"
+  - name: "agent_memory_course"
+    title: "agent_memory_course"
+    description: null
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 77
+    first_seen: null
+    last_push: "2026-10-22"
+  - name: "llmcamp_ai_hub"
+    title: "llmcamp_ai_hub"
+    description: "Hands-on agent memory notebooks and an interactive appbook for context engineering."
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-11-28"
   - name: "agent_harness_course"
     title: "agent_harness_course"
     description: "Technical companion to the O'Reilly Harness Engineering for AI Agents workshop"
@@ -114,14 +122,6 @@ repos:
     stars_fact: 52
     first_seen: null
     last_push: "2026-11-23"
-  - name: "agent_memory_course"
-    title: "agent_memory_course"
-    description: null
-    language: "Jupyter Notebook"
-    topics: []
-    stars_fact: 76
-    first_seen: null
-    last_push: "2026-10-22"
   - name: "continual_learning"
     title: "continual_learning"
     description: "Companion notebooks and data for the O'Reilly courses Build Self-Improving Agents with Memory, Traces, and Skills, and Continual Learning Beyond the Context Window"

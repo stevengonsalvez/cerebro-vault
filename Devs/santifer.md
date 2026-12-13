@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "b68d90c0788819fd"
-pushes_per_week: [21, 16, 19, 8, 16, 1, 1, 0, 0, 0, 2, 0, 0]
+pushes_per_week: [20, 18, 17, 13, 11, 1, 1, 0, 0, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 2
   "90d":
-    pushes: 84
+    pushes: 83
     distinct_repos: 26
-    active_days: 26
+    active_days: 25
     repos_not_owned: 24
     not_owned_basenames: 4
     not_owned_owners: 21
 automation:
   state: "clear"
-  push_per_day: 3.2308
-  repo_per_active_day: 1.0000
+  push_per_day: 3.3200
+  repo_per_active_day: 1.0400
   not_owned_ratio: 0.9231
   basename_concentration: 0.6923
   shapes:
@@ -81,16 +81,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 2
   "90d":
-    pushes: 84
+    pushes: 83
     distinct_repos: 26
-    pushes_per_repo: 3.2308
-    active_days: 26
+    pushes_per_repo: 3.1923
+    active_days: 25
     repos_not_owned: 24
     not_owned_basenames: 4
     not_owned_owners: 21
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "cv-santiago"
@@ -111,9 +111,49 @@ repos:
       - "typescript"
       - "vercel"
       - "vite"
-    stars_fact: 878
+    stars_fact: 883
     first_seen: null
     last_push: "2026-11-12"
+  - name: "career-ops-plugin-template"
+    title: "career-ops-plugin-template"
+    description: "Template for a career-ops community plugin (career-ops-plugin-<name>)"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 12
+    first_seen: null
+    last_push: "2026-06-29"
+  - name: "santifer-irepair"
+    title: "santifer-irepair"
+    description: "Astro-based programmatic SEO website that generated 15,500+ unique pages from an Airtable ERP, reaching 2,000 monthly clicks in Google Spain. Full source code + Node.js image pipeline."
+    language: "Astro"
+    topics:
+      - "airtable"
+      - "astro"
+      - "nodejs"
+      - "programmatic-seo"
+      - "seo"
+      - "tailwindcss"
+      - "typescript"
+      - "vercel"
+    stars_fact: 46
+    first_seen: null
+    last_push: "2026-08-27"
+  - name: "jacobo-workflows"
+    title: "jacobo-workflows"
+    description: "7 production n8n workflows from Jacobo, a multi-agent AI system (WhatsApp + Voice). Open source by default."
+    language: null
+    topics:
+      - "ai-agents"
+      - "elevenlabs"
+      - "hitl"
+      - "multi-agent"
+      - "n8n"
+      - "tool-calling"
+      - "voice-ai"
+      - "whatsapp"
+    stars_fact: 172
+    first_seen: null
+    last_push: "2026-08-27"
   - name: "warpchart"
     title: "warpchart"
     description: "Growth telemetry for any GitHub repository. A live star chart of your repo's journey through the worldwide ranking, with sound."
@@ -129,31 +169,7 @@ repos:
       - "telemetry"
     stars_fact: 22
     first_seen: null
-    last_push: "2026-12-05"
-  - name: "career-ops-plugin-template"
-    title: "career-ops-plugin-template"
-    description: "Template for a career-ops community plugin (career-ops-plugin-<name>)"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 10
-    first_seen: null
-    last_push: "2026-06-29"
-  - name: "jacobo-workflows"
-    title: "jacobo-workflows"
-    description: "7 production n8n workflows from Jacobo, a multi-agent AI system (WhatsApp + Voice). Open source by default."
-    language: null
-    topics:
-      - "ai-agents"
-      - "elevenlabs"
-      - "hitl"
-      - "multi-agent"
-      - "n8n"
-      - "tool-calling"
-      - "voice-ai"
-      - "whatsapp"
-    stars_fact: 171
-    first_seen: null
-    last_push: "2026-08-27"
+    last_push: "2026-12-13"
   - name: "claude-pulse"
     title: "claude-pulse"
     description: "SwiftBar plugin for macOS. Real-time Claude API usage monitoring with rate limit predictions and smart alerts."
@@ -168,26 +184,10 @@ repos:
     stars_fact: 10
     first_seen: null
     last_push: "2026-01-26"
-  - name: "santifer-irepair"
-    title: "santifer-irepair"
-    description: "Astro-based programmatic SEO website that generated 15,500+ unique pages from an Airtable ERP, reaching 2,000 monthly clicks in Google Spain. Full source code + Node.js image pipeline."
-    language: "Astro"
-    topics:
-      - "airtable"
-      - "astro"
-      - "nodejs"
-      - "programmatic-seo"
-      - "seo"
-      - "tailwindcss"
-      - "typescript"
-      - "vercel"
-    stars_fact: 45
-    first_seen: null
-    last_push: "2026-08-27"
 ---
 
 # santifer
 
-84 pushes across 26 repositories on 26 active days in the last 90 days of public GitHub push activity.
+83 pushes across 26 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/santifer

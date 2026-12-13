@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-13T07:06:31.952651+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [44, 246, 135, 71, 93, 54, 15, 5, 2, 4, 5, 3, 1]
+pushes_per_week: [90, 262, 82, 85, 69, 63, 2, 6, 3, 6, 1, 4, 0]
 windows:
   "7d":
-    pushes: 2
-    distinct_repos: 2
-    active_days: 2
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 678
+    pushes: 673
     distinct_repos: 60
-    active_days: 52
+    active_days: 51
     repos_not_owned: 31
     not_owned_basenames: 31
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 13.0385
-  repo_per_active_day: 1.1538
+  push_per_day: 13.1961
+  repo_per_active_day: 1.1765
   not_owned_ratio: 0.5167
   basename_concentration: 0.0167
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
-    distinct_repos: 2
+    pushes: 1
+    distinct_repos: 1
     pushes_per_repo: 1.0000
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 678
+    pushes: 673
     distinct_repos: 60
-    pushes_per_repo: 11.3000
-    active_days: 52
+    pushes_per_repo: 11.2167
+    active_days: 51
     repos_not_owned: 31
     not_owned_basenames: 31
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 52 active days in 90d — pass"
+  - "activity: 51 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "memra"
@@ -171,6 +171,6 @@ repos:
 
 # avifenesh
 
-678 pushes across 60 repositories on 52 active days in the last 90 days of public GitHub push activity.
+673 pushes across 60 repositories on 51 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/avifenesh
