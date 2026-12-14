@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "ec673bd7694d3a65"
-pushes_per_week: [3, 1, 13, 22, 3, 3, 0, 0, 0, 2, 0, 0, 1]
+pushes_per_week: [3, 2, 30, 4, 2, 3, 0, 0, 0, 2, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 48
+    pushes: 47
     distinct_repos: 2
-    active_days: 18
+    active_days: 17
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.6667
-  repo_per_active_day: 0.1111
+  push_per_day: 2.7647
+  repo_per_active_day: 0.1176
   not_owned_ratio: 0.5000
   basename_concentration: 1.0000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 48
+    pushes: 47
     distinct_repos: 2
-    pushes_per_repo: 24.0000
-    active_days: 18
+    pushes_per_repo: 23.5000
+    active_days: 17
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 18 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "impeccable"
@@ -134,6 +134,6 @@ repos:
 
 # pbakaus
 
-48 pushes across 2 repositories on 18 active days in the last 90 days of public GitHub push activity.
+47 pushes across 2 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/pbakaus

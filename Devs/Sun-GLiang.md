@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [6, 7, 4, 1, 0, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [5, 7, 4, 1, 0, 2, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 20
+    pushes: 19
     distinct_repos: 1
     active_days: 14
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.4286
+  push_per_day: 1.3571
   repo_per_active_day: 0.0714
   not_owned_ratio: 0.0000
   basename_concentration: 1.0000
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 20
+    pushes: 19
     distinct_repos: 1
-    pushes_per_repo: 20.0000
+    pushes_per_repo: 19.0000
     active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -81,6 +81,6 @@ repos: []
 
 # Sun-GLiang
 
-20 pushes across 1 repository on 14 active days in the last 90 days of public GitHub push activity.
+19 pushes across 1 repository on 14 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Sun-GLiang

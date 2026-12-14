@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "ca6e9330cc1b2a53"
-pushes_per_week: [6, 20, 0, 0, 0, 2, 0, 0, 3, 3, 2, 0, 0]
+pushes_per_week: [5, 20, 0, 0, 0, 2, 0, 0, 3, 5, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 36
+    pushes: 35
     distinct_repos: 2
     active_days: 13
     repos_not_owned: 2
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.7692
+  push_per_day: 2.6923
   repo_per_active_day: 0.1538
   not_owned_ratio: 1.0000
   basename_concentration: 1.0000
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 36
+    pushes: 35
     distinct_repos: 2
-    pushes_per_repo: 18.0000
+    pushes_per_repo: 17.5000
     active_days: 13
     repos_not_owned: 2
     not_owned_basenames: 1
@@ -129,6 +129,6 @@ repos:
 
 # forrestchang
 
-36 pushes across 2 repositories on 13 active days in the last 90 days of public GitHub push activity.
+35 pushes across 2 repositories on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/forrestchang

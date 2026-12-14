@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [28, 12, 24, 15, 10, 17, 0, 0, 1, 2, 0, 0, 0]
+pushes_per_week: [33, 8, 24, 20, 6, 15, 0, 0, 1, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,61 +77,59 @@ reasons:
   - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "tailscale-shell"
-    title: "tailscale-shell"
-    description: "A proxied shell + exit-node picker for Tailscale userspace networking — egress through Mullvad or your own relay by country, city, or code."
-    language: "Shell"
-    topics:
-      - "exit-node"
-      - "mullvad"
-      - "proxy"
-      - "socks5"
-      - "tailscale"
-      - "vpn"
-      - "zsh"
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-09-29"
-  - name: "pi-autoresearch-harness"
-    title: "pi-autoresearch-harness"
-    description: "Autonomous experiment loop extension for pi with worktrees as a harness version"
+  - name: "reflex"
+    title: "reflex"
+    description: "One reflex to every coding agent you run in herdr — a Mac edge rail, an ⌥⌥ ask bar and a phone remote, routed by a System 1 model (Jev). Core in Bend, its laws proved."
     language: "TypeScript"
     topics: []
-    stars_fact: 15
+    stars_fact: 17
     first_seen: null
-    last_push: "2026-11-02"
-  - name: "railway-template-sharkey"
-    title: "railway-template-sharkey"
-    description: "Sharkey federated social server with generated root, PostgreSQL, and Redis"
+    last_push: "2026-12-14"
+  - name: "pi-startup-tracer"
+    title: "pi-startup-tracer"
+    description: "Trace pi extension lifecycle timing to identify startup and resume bottlenecks"
+    language: "JavaScript"
+    topics:
+      - "developer-tools"
+      - "pi"
+      - "pi-extension"
+      - "profiling"
+      - "tracing"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "railway-template-open-notebook"
+    title: "railway-template-open-notebook"
+    description: "Pinned Caddy proxy for the Open Notebook Railway template"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "pi-toggle-skills"
+    title: "pi-toggle-skills"
+    description: "Toggle skill visibility in pi's system prompt — flip disable-model-invocation on skills via an interactive TUI"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "pi-vision-handoff"
+    title: "pi-vision-handoff"
+    description: "Give text-only pi models vision — describe images with a vision model you pick via an interactive picker, then hand off the text description to non-vision models"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 26
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "railway-template-meshcentral"
+    title: "railway-template-meshcentral"
+    description: "Persistent MeshCentral remote management template for Railway"
     language: "Shell"
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-16"
-  - name: "gdp-wired"
-    title: "gdp-wired"
-    description: "Laws about stateful rules, proven in TypeScript: a small trusted kernel, an untrusted prover, a Lean twin, and GPU searches for counterexamples and invariants."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 35
-    first_seen: null
-    last_push: "2026-12-02"
-  - name: "pi-invisible-continue"
-    title: "pi-invisible-continue"
-    description: "Invisible session continuation for pi; resume without sending any prompt"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 17
-    first_seen: null
-    last_push: "2026-11-02"
-  - name: "reflex"
-    title: "reflex"
-    description: "One reflex to every coding agent you run in herdr — a Mac edge rail, an ⌥⌥ ask bar and a phone remote, routed by a System 1 model (Jev). Core in Bend, its laws proved."
-    language: "Swift"
-    topics: []
-    stars_fact: 14
-    first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-12"
 ---
 
 # monotykamary

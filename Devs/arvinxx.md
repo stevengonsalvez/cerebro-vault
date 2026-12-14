@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "51d6155061d60774"
-pushes_per_week: [32, 82, 66, 79, 30, 29, 3, 0, 4, 8, 0, 1, 0]
+pushes_per_week: [35, 106, 56, 80, 20, 22, 0, 0, 5, 7, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 334
+    pushes: 332
     distinct_repos: 5
     active_days: 43
     repos_not_owned: 5
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 7.7674
+  push_per_day: 7.7209
   repo_per_active_day: 0.1163
   not_owned_ratio: 1.0000
   basename_concentration: 0.4000
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 334
+    pushes: 332
     distinct_repos: 5
-    pushes_per_repo: 66.8000
+    pushes_per_repo: 66.4000
     active_days: 43
     repos_not_owned: 5
     not_owned_basenames: 4
@@ -141,6 +141,6 @@ repos:
 
 # arvinxx
 
-334 pushes across 5 repositories on 43 active days in the last 90 days of public GitHub push activity.
+332 pushes across 5 repositories on 43 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/arvinxx

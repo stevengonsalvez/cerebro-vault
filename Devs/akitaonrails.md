@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "4138778ebbc75ba6"
   - "f135712f91f710c6"
-pushes_per_week: [31, 27, 21, 17, 33, 37, 0, 0, 0, 2, 0, 0, 0]
+pushes_per_week: [31, 35, 12, 28, 29, 30, 0, 0, 0, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -32,16 +32,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 168
+    pushes: 167
     distinct_repos: 35
-    active_days: 36
+    active_days: 35
     repos_not_owned: 10
     not_owned_basenames: 2
     not_owned_owners: 10
 automation:
   state: "clear"
-  push_per_day: 4.6667
-  repo_per_active_day: 0.9722
+  push_per_day: 4.7714
+  repo_per_active_day: 1.0000
   not_owned_ratio: 0.2857
   basename_concentration: 0.2857
   shapes: []
@@ -68,16 +68,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 168
+    pushes: 167
     distinct_repos: 35
-    pushes_per_repo: 4.8000
-    active_days: 36
+    pushes_per_repo: 4.7714
+    active_days: 35
     repos_not_owned: 10
     not_owned_basenames: 2
     not_owned_owners: 10
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 36 active days in 90d — pass"
+  - "activity: 35 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ai-memory"
@@ -132,6 +132,6 @@ repos:
 
 # akitaonrails
 
-168 pushes across 35 repositories on 36 active days in the last 90 days of public GitHub push activity.
+167 pushes across 35 repositories on 35 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/akitaonrails

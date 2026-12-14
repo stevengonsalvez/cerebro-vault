@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [27, 18, 9, 25, 9, 14, 0, 0, 1, 4, 0, 1, 0]
+pushes_per_week: [26, 20, 10, 23, 15, 7, 0, 0, 1, 4, 0, 1, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 108
+    pushes: 107
     distinct_repos: 9
-    active_days: 35
+    active_days: 34
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.0857
-  repo_per_active_day: 0.2571
+  push_per_day: 3.1471
+  repo_per_active_day: 0.2647
   not_owned_ratio: 0.3333
   basename_concentration: 0.2222
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 108
+    pushes: 107
     distinct_repos: 9
-    pushes_per_repo: 12.0000
-    active_days: 35
+    pushes_per_repo: 11.8889
+    active_days: 34
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 35 active days in 90d — pass"
+  - "activity: 34 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pi-action"
@@ -139,6 +139,6 @@ repos:
 
 # cv
 
-108 pushes across 9 repositories on 35 active days in the last 90 days of public GitHub push activity.
+107 pushes across 9 repositories on 34 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cv

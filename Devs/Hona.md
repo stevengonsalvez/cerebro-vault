@@ -1,23 +1,24 @@
 ---
 login: "Hona"
 name: null
-discovered_via: "fanout"
+discovered_via: "vault"
 discovered_via_all:
   - "fanout"
+  - "vault"
 provenance_repos:
   - "anomalyco/opencode"
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [19, 11, 11, 14, 12, 17, 1, 6, 3, 4, 12, 4, 18]
+pushes_per_week: [22, 8, 22, 3, 19, 11, 0, 7, 3, 14, 2, 3, 18]
 windows:
   "7d":
-    pushes: 19
+    pushes: 18
     distinct_repos: 2
-    active_days: 4
+    active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
@@ -49,10 +50,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 19
+    pushes: 18
     distinct_repos: 2
-    pushes_per_repo: 9.5000
-    active_days: 4
+    pushes_per_repo: 9.0000
+    active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1

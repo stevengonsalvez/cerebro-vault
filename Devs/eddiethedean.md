@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "e1f0381c8cfc61e3"
-pushes_per_week: [14, 26, 33, 10, 15, 15, 1, 1, 0, 2, 0, 0, 0]
+pushes_per_week: [12, 34, 30, 16, 4, 16, 0, 1, 0, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 117
-    distinct_repos: 17
-    active_days: 34
+    pushes: 115
+    distinct_repos: 16
+    active_days: 32
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.4412
+  push_per_day: 3.5938
   repo_per_active_day: 0.5000
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0588
+  basename_concentration: 0.0625
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 117
-    distinct_repos: 17
-    pushes_per_repo: 6.8824
-    active_days: 34
+    pushes: 115
+    distinct_repos: 16
+    pushes_per_repo: 7.1875
+    active_days: 32
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 34 active days in 90d — pass"
+  - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "react-data-management-app"
@@ -129,6 +129,6 @@ repos:
 
 # eddiethedean
 
-117 pushes across 17 repositories on 34 active days in the last 90 days of public GitHub push activity.
+115 pushes across 16 repositories on 32 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/eddiethedean

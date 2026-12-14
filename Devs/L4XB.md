@@ -9,19 +9,19 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [9, 9, 3, 7, 0, 3, 0, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [6, 9, 10, 0, 0, 3, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 1
     distinct_repos: 1
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 32
+    pushes: 29
     distinct_repos: 20
-    active_days: 17
+    active_days: 16
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 1.8824
-  repo_per_active_day: 1.1765
+  push_per_day: 1.8125
+  repo_per_active_day: 1.2500
   not_owned_ratio: 0.1500
   basename_concentration: 0.1000
   shapes: []
@@ -50,13 +50,13 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 1
     distinct_repos: 1
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 32
+    pushes: 29
     distinct_repos: 20
-    pushes_per_repo: 1.6000
-    active_days: 17
+    pushes_per_repo: 1.4500
+    active_days: 16
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 17 active days in 90d — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "carbonglobe-solution"
@@ -110,6 +110,6 @@ repos:
 
 # L4XB
 
-32 pushes across 20 repositories on 17 active days in the last 90 days of public GitHub push activity.
+29 pushes across 20 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/L4XB

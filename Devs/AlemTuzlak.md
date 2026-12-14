@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [8, 44, 13, 18, 21, 17, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [7, 52, 7, 19, 21, 14, 0, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 122
+    pushes: 121
     distinct_repos: 20
-    active_days: 26
+    active_days: 25
     repos_not_owned: 17
     not_owned_basenames: 8
     not_owned_owners: 14
 automation:
   state: "clear"
-  push_per_day: 4.6923
-  repo_per_active_day: 0.7692
+  push_per_day: 4.8400
+  repo_per_active_day: 0.8000
   not_owned_ratio: 0.8500
   basename_concentration: 0.4500
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 122
+    pushes: 121
     distinct_repos: 20
-    pushes_per_repo: 6.1000
-    active_days: 26
+    pushes_per_repo: 6.0500
+    active_days: 25
     repos_not_owned: 17
     not_owned_basenames: 8
     not_owned_owners: 14
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "kiira"
@@ -155,6 +155,6 @@ repos:
 
 # AlemTuzlak
 
-122 pushes across 20 repositories on 26 active days in the last 90 days of public GitHub push activity.
+121 pushes across 20 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AlemTuzlak

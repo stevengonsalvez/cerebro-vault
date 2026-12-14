@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [3, 6, 15, 14, 1, 5, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [5, 6, 17, 9, 6, 0, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 45
-    distinct_repos: 12
-    active_days: 18
+    pushes: 44
+    distinct_repos: 11
+    active_days: 17
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.5000
-  repo_per_active_day: 0.6667
-  not_owned_ratio: 0.6667
-  basename_concentration: 0.1667
+  push_per_day: 2.5882
+  repo_per_active_day: 0.6471
+  not_owned_ratio: 0.7273
+  basename_concentration: 0.1818
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 45
-    distinct_repos: 12
-    pushes_per_repo: 3.7500
-    active_days: 18
+    pushes: 44
+    distinct_repos: 11
+    pushes_per_repo: 4.0000
+    active_days: 17
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 18 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "skills"
@@ -156,6 +156,6 @@ repos:
 
 # PsiACE
 
-45 pushes across 12 repositories on 18 active days in the last 90 days of public GitHub push activity.
+44 pushes across 11 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/PsiACE

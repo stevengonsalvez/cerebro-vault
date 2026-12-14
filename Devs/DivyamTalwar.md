@@ -6,13 +6,15 @@ discovered_via_all:
   - "fanout"
 provenance_repos:
   - "Asymptote-Labs/agent-beacon"
+  - "backnotprop/plannotator"
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
-pushes_per_week: [4, 4, 4, 0, 7, 6, 0, 0, 0, 1, 0, 0, 0]
+  - "e6357f1e7e944cc8"
+pushes_per_week: [5, 7, 0, 5, 2, 6, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -73,7 +75,7 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
-  - "provenance: 1 vault signal(s) — pass"
+  - "provenance: 2 vault signal(s) — pass"
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:

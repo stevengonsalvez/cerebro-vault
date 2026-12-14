@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "c954be1eb1223fa4"
   - "eb166180687b6629"
-pushes_per_week: [24, 33, 19, 17, 10, 5, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [25, 33, 21, 12, 11, 4, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -31,18 +31,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 108
-    distinct_repos: 32
-    active_days: 30
+    pushes: 106
+    distinct_repos: 31
+    active_days: 29
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.6000
-  repo_per_active_day: 1.0667
-  not_owned_ratio: 0.0625
-  basename_concentration: 0.0312
+  push_per_day: 3.6552
+  repo_per_active_day: 1.0690
+  not_owned_ratio: 0.0645
+  basename_concentration: 0.0323
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 108
-    distinct_repos: 32
-    pushes_per_repo: 3.3750
-    active_days: 30
+    pushes: 106
+    distinct_repos: 31
+    pushes_per_repo: 3.4194
+    active_days: 29
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 30 active days in 90d — pass"
+  - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "omarchy-theme-cosmos"
@@ -131,6 +131,6 @@ repos:
 
 # tcballard
 
-108 pushes across 32 repositories on 30 active days in the last 90 days of public GitHub push activity.
+106 pushes across 31 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tcballard

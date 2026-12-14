@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [49, 71, 96, 41, 31, 86, 28, 3, 9, 7, 3, 3, 0]
+pushes_per_week: [50, 94, 86, 38, 25, 107, 1, 2, 10, 8, 1, 3, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 22
+    pushes: 21
     distinct_repos: 3
     active_days: 10
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 427
+    pushes: 425
     distinct_repos: 8
     active_days: 48
     repos_not_owned: 7
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 8.8958
+  push_per_day: 8.8542
   repo_per_active_day: 0.1667
   not_owned_ratio: 0.8750
   basename_concentration: 0.1250
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 22
+    pushes: 21
     distinct_repos: 3
-    pushes_per_repo: 7.3333
+    pushes_per_repo: 7.0000
     active_days: 10
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 427
+    pushes: 425
     distinct_repos: 8
-    pushes_per_repo: 53.3750
+    pushes_per_repo: 53.1250
     active_days: 48
     repos_not_owned: 7
     not_owned_basenames: 7
@@ -121,6 +121,6 @@ repos:
 
 # joelteply
 
-427 pushes across 8 repositories on 48 active days in the last 90 days of public GitHub push activity.
+425 pushes across 8 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/joelteply

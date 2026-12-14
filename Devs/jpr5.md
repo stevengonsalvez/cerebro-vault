@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [4, 0, 2, 18, 2, 13, 0, 0, 0, 0, 0, 1, 2]
+pushes_per_week: [2, 1, 1, 19, 2, 12, 0, 0, 0, 0, 0, 1, 2]
 windows:
   "7d":
     pushes: 2
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 42
+    pushes: 40
     distinct_repos: 9
-    active_days: 20
+    active_days: 19
     repos_not_owned: 7
     not_owned_basenames: 6
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 2.1000
-  repo_per_active_day: 0.4500
+  push_per_day: 2.1053
+  repo_per_active_day: 0.4737
   not_owned_ratio: 0.7778
   basename_concentration: 0.2222
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 42
+    pushes: 40
     distinct_repos: 9
-    pushes_per_repo: 4.6667
-    active_days: 20
+    pushes_per_repo: 4.4444
+    active_days: 19
     repos_not_owned: 7
     not_owned_basenames: 6
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "webcaltides"
@@ -131,6 +131,6 @@ repos:
 
 # jpr5
 
-42 pushes across 9 repositories on 20 active days in the last 90 days of public GitHub push activity.
+40 pushes across 9 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jpr5

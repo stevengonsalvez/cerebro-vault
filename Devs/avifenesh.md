@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [90, 262, 82, 85, 69, 63, 2, 6, 3, 6, 1, 4, 0]
+pushes_per_week: [107, 247, 94, 90, 55, 57, 0, 6, 3, 7, 1, 3, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 673
+    pushes: 670
     distinct_repos: 60
-    active_days: 51
+    active_days: 50
     repos_not_owned: 31
     not_owned_basenames: 31
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 13.1961
-  repo_per_active_day: 1.1765
+  push_per_day: 13.4000
+  repo_per_active_day: 1.2000
   not_owned_ratio: 0.5167
   basename_concentration: 0.0167
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 673
+    pushes: 670
     distinct_repos: 60
-    pushes_per_repo: 11.2167
-    active_days: 51
+    pushes_per_repo: 11.1667
+    active_days: 50
     repos_not_owned: 31
     not_owned_basenames: 31
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 51 active days in 90d — pass"
+  - "activity: 50 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "memra"
@@ -171,6 +171,6 @@ repos:
 
 # avifenesh
 
-673 pushes across 60 repositories on 51 active days in the last 90 days of public GitHub push activity.
+670 pushes across 60 repositories on 50 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/avifenesh

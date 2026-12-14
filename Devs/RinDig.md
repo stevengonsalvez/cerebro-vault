@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-08T07:03:40.710630+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "16afb8cfe07ef24b"
 pushes_per_week: [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
@@ -82,41 +82,9 @@ repos:
     description: "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
     language: "Python"
     topics: []
-    stars_fact: 7661
+    stars_fact: 12095
     first_seen: "2026-12-07T07:00:57.984401+00:00"
     last_push: "2026-10-24"
-  - name: "Interpretable-Context-Methodology"
-    title: "Interpretable-Context-Methodology"
-    description: "Folder structure as agent architecture. ICM replaces framework-level orchestration with filesystem structure."
-    language: "Python"
-    topics: []
-    stars_fact: 1639
-    first_seen: null
-    last_push: "2026-10-06"
-  - name: "Content-Agent-Routing-Promptbase"
-    title: "Content-Agent-Routing-Promptbase"
-    description: "Routing Architecture for AI Agents through Separation of concerns, applied to AI context windows instead of code modules."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 195
-    first_seen: null
-    last_push: "2026-02-11"
-  - name: "AuditEngine"
-    title: "AuditEngine"
-    description: "web application for psychometric assessment of Large Language Models. Ethics Engine applies validated psychological instruments (authoritarianism scales, moral foundations questionnaires, personality inventories) to LLMs, measuring how models respond across different ideological framings."
-    language: "Python"
-    topics: []
-    stars_fact: 45
-    first_seen: null
-    last_push: "2026-01-24"
-  - name: "Animation-Workflow"
-    title: "Animation-Workflow"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 42
-    first_seen: null
-    last_push: "2026-02-08"
   - name: "cost-of-remembering"
     title: "cost-of-remembering"
     description: "The Cost of Remembering: filesystem memory matches long-context accuracy on LongMemEval while reading 97% fewer tokens and costing 95% less. Harness, run data, 129 agent-built memories, and paper source."
@@ -127,9 +95,41 @@ repos:
       - "long-term-memory"
       - "longmemeval"
       - "retrieval"
-    stars_fact: 46
+    stars_fact: 55
     first_seen: null
     last_push: "2026-08-05"
+  - name: "Reddit-Evidence-Usage-and-Stance-Analysis-Elon-Musk-Discussion"
+    title: "Reddit-Evidence-Usage-and-Stance-Analysis-Elon-Musk-Discussion"
+    description: "his repository contains the code and analysis for a project investigating how evidence indicators are used and interpreted within online discussions on Reddit, using the polarizing figure Elon Musk as a case study."
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 10
+    first_seen: null
+    last_push: "2025-04-18"
+  - name: "Ai-Resume-Parser"
+    title: "Ai-Resume-Parser"
+    description: "have 1000 resumes or info docs that you need to turn into an excel sheet with the names, locations or emails and but they are all different ? Just run this script"
+    language: "Python"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2025-05-16"
+  - name: "GPTmetrics"
+    title: "GPTmetrics"
+    description: "Modular pipeline for conducting Psychometric Tests on LLMs"
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 32
+    first_seen: null
+    last_push: "2025-10-10"
+  - name: "AuditEngine"
+    title: "AuditEngine"
+    description: "web application for psychometric assessment of Large Language Models. Ethics Engine applies validated psychological instruments (authoritarianism scales, moral foundations questionnaires, personality inventories) to LLMs, measuring how models respond across different ideological framings."
+    language: "Python"
+    topics: []
+    stars_fact: 53
+    first_seen: null
+    last_push: "2026-01-24"
 ---
 
 # RinDig

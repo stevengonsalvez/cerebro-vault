@@ -11,12 +11,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "4138778ebbc75ba6"
   - "c489e6fb5febf2ab"
   - "dae9f02535f7c22f"
-pushes_per_week: [2, 8, 3, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 6, 3, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -33,16 +33,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
+    pushes: 13
     distinct_repos: 8
-    active_days: 8
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.7500
-  repo_per_active_day: 1.0000
+  push_per_day: 1.8571
+  repo_per_active_day: 1.1429
   not_owned_ratio: 0.0000
   basename_concentration: 0.1250
   shapes: []
@@ -69,16 +69,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
+    pushes: 13
     distinct_repos: 8
-    pushes_per_repo: 1.7500
-    active_days: 8
+    pushes_per_repo: 1.6250
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 3 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "justonce"
@@ -160,6 +160,6 @@ repos:
 
 # abhisheksharma2411
 
-14 pushes across 8 repositories on 8 active days in the last 90 days of public GitHub push activity.
+13 pushes across 8 repositories on 7 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/abhisheksharma2411

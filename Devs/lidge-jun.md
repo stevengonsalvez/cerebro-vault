@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "c47cbc7eb3e22410"
-pushes_per_week: [165, 176, 92, 63, 22, 149, 7, 1, 9, 17, 7, 15, 12]
+pushes_per_week: [178, 178, 88, 58, 26, 143, 0, 1, 13, 20, 1, 14, 12]
 windows:
   "7d":
-    pushes: 14
+    pushes: 12
     distinct_repos: 2
-    active_days: 4
+    active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 735
+    pushes: 732
     distinct_repos: 41
     active_days: 53
     repos_not_owned: 32
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 24
 automation:
   state: "clear"
-  push_per_day: 13.8679
+  push_per_day: 13.8113
   repo_per_active_day: 0.7736
   not_owned_ratio: 0.7805
   basename_concentration: 0.5610
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 14
+    pushes: 12
     distinct_repos: 2
-    pushes_per_repo: 7.0000
-    active_days: 4
+    pushes_per_repo: 6.0000
+    active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 735
+    pushes: 732
     distinct_repos: 41
-    pushes_per_repo: 17.9268
+    pushes_per_repo: 17.8537
     active_days: 53
     repos_not_owned: 32
     not_owned_basenames: 11
@@ -174,6 +174,6 @@ repos:
 
 # lidge-jun
 
-735 pushes across 41 repositories on 53 active days in the last 90 days of public GitHub push activity.
+732 pushes across 41 repositories on 53 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/lidge-jun

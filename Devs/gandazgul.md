@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "e6357f1e7e944cc8"
-pushes_per_week: [11, 15, 22, 9, 18, 8, 4, 0, 0, 1, 1, 1, 0]
+pushes_per_week: [11, 19, 18, 11, 17, 11, 0, 0, 0, 2, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "daybook"
+    title: "daybook"
+    description: "Twelve daily logic puzzles, offline play, guided tutorials, and unlimited practice. Built with Phaser, TypeScript, Vite, and Deno."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-26"
   - name: "opencode-mnemoteca"
     title: "opencode-mnemoteca"
     description: "OpenCode plugin for Mnemoteca — local memory for every agent"
@@ -91,14 +99,6 @@ repos:
     stars_fact: 18
     first_seen: null
     last_push: "2026-08-31"
-  - name: "daybook"
-    title: "daybook"
-    description: "Twelve daily logic puzzles, offline play, guided tutorials, and unlimited practice. Built with Phaser, TypeScript, Vite, and Deno."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-10-26"
   - name: "k8s-infrastructure"
     title: "k8s-infrastructure"
     description: "Scripts and config files for installing k8s on fedora and installing several apps on k8s."
@@ -115,7 +115,7 @@ repos:
       - "resilio-sync"
     stars_fact: 52
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-13"
   - name: "drawing-game"
     title: "drawing-game"
     description: "A hand-drawn adventure with drawing, puzzles, and a cloud picnic. MIT code; CC BY-NC 4.0 artwork and audio."

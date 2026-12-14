@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [2, 3, 0, 2, 2, 5, 1, 0, 0, 5, 0, 9, 0]
+pushes_per_week: [0, 3, 1, 1, 3, 5, 0, 0, 0, 5, 1, 8, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 29
-    distinct_repos: 17
-    active_days: 15
+    pushes: 27
+    distinct_repos: 15
+    active_days: 14
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.9333
-  repo_per_active_day: 1.1333
-  not_owned_ratio: 0.1176
-  basename_concentration: 0.0588
+  push_per_day: 1.9286
+  repo_per_active_day: 1.0714
+  not_owned_ratio: 0.1333
+  basename_concentration: 0.0667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,86 +65,82 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 29
-    distinct_repos: 17
-    pushes_per_repo: 1.7059
-    active_days: 15
+    pushes: 27
+    distinct_repos: 15
+    pushes_per_repo: 1.8000
+    active_days: 14
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "volume-locker"
-    title: "volume-locker"
-    description: "A tray icon app that keeps the volume of your audio devices locked and manages your default audio devices based on a priority list"
-    language: "Rust"
-    topics:
-      - "hacktoberfest"
-      - "mic"
-      - "rust"
-      - "volume"
-      - "volume-lock"
-      - "windows"
-    stars_fact: 110
-    first_seen: null
-    last_push: "2026-12-07"
-  - name: "vscode-opencode-models-provider"
-    title: "vscode-opencode-models-provider"
-    description: "opencode models in Copilot Chat. Reads your existing opencode config; nothing to configure twice. Unofficial."
-    language: "TypeScript"
-    topics:
-      - "github-copilot"
-      - "language-model-provider"
-      - "opencode"
-      - "vscode-extension"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-03"
-  - name: "netdata-hass-addon"
-    title: "netdata-hass-addon"
-    description: "The Netdata add-on for Home Assistant."
-    language: "Shell"
-    topics: []
-    stars_fact: 48
-    first_seen: null
-    last_push: "2026-11-19"
-  - name: "mise-msix-ntfc-repro"
-    title: "mise-msix-ntfc-repro"
-    description: "Reproduces the mise NtFC kernel memory leak under MSIX virtualization in a throwaway Windows 11 VM"
-    language: "PowerShell"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-03"
-  - name: "ha-nepviewer"
-    title: "ha-nepviewer"
-    description: "NEPViewer solar microinverter integration for Home Assistant"
+  - name: "rtsp-backchannel-harness"
+    title: "rtsp-backchannel-harness"
+    description: "Tests ONVIF RTSP two-way audio on a doorbell or camera by listening on its own microphone"
     language: "Python"
-    topics:
-      - "hacs"
-      - "hacs-integration"
-      - "home-assistant"
-      - "home-assistant-integration"
-      - "nepviewer"
-      - "solar"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-07"
-  - name: "ssoxy"
-    title: "ssoxy"
-    description: "Run any local tool (MCP servers first) with your browser's logged-in session, via a loopback reverse proxy"
-    language: "Rust"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-13"
+  - name: "dotfiles"
+    title: "dotfiles"
+    description: "Bootstrap your Ubuntu in a single command!"
+    language: "Shell"
+    topics:
+      - "bash"
+      - "chezmoi"
+      - "convenience-script"
+      - "dotfiles"
+      - "linux"
+      - "shell"
+      - "ubuntu"
+      - "wsl"
+      - "zsh"
+    stars_fact: 398
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "dahua-vto-on-home-assistant"
+    title: "dahua-vto-on-home-assistant"
+    description: "My personal Dahua VTO doorbell setup in Home Assistant, with no VTH or cloud dependency."
+    language: "Shell"
+    topics:
+      - "dahua"
+      - "doorbell"
+      - "home-assistant"
+    stars_fact: 123
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "agent-plugins"
+    title: "agent-plugins"
+    description: "Plugins for coding agents, installed from Git. First: ssoxy."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
+  - name: "agent-linkify"
+    title: "agent-linkify"
+    description: "Turns bare Jira keys and repo#N references in Claude Code replies into links"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "tap"
+    title: "tap"
+    description: "Homebrew tap for ssoxy and mmate"
+    language: "Ruby"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
 ---
 
 # felipecrs
 
-29 pushes across 17 repositories on 15 active days in the last 90 days of public GitHub push activity.
+27 pushes across 15 repositories on 14 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/felipecrs

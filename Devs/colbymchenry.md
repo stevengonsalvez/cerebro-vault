@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "5ae8aede20b52732"
-pushes_per_week: [2, 18, 20, 9, 5, 19, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 19, 21, 9, 5, 17, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 73
-    distinct_repos: 3
-    active_days: 20
+    pushes: 72
+    distinct_repos: 2
+    active_days: 19
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.6500
-  repo_per_active_day: 0.1500
-  not_owned_ratio: 0.3333
-  basename_concentration: 0.6667
+  push_per_day: 3.7895
+  repo_per_active_day: 0.1053
+  not_owned_ratio: 0.5000
+  basename_concentration: 1.0000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 73
-    distinct_repos: 3
-    pushes_per_repo: 24.3333
-    active_days: 20
+    pushes: 72
+    distinct_repos: 2
+    pushes_per_repo: 36.0000
+    active_days: 19
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "codegraph"
@@ -129,6 +129,6 @@ repos:
 
 # colbymchenry
 
-73 pushes across 3 repositories on 20 active days in the last 90 days of public GitHub push activity.
+72 pushes across 2 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/colbymchenry

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [41, 38, 26, 2, 18, 33, 1, 3, 3, 5, 1, 0, 0]
+pushes_per_week: [55, 24, 21, 2, 21, 31, 0, 4, 3, 5, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 171
+    pushes: 166
     distinct_repos: 4
-    active_days: 39
+    active_days: 38
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.3846
-  repo_per_active_day: 0.1026
+  push_per_day: 4.3684
+  repo_per_active_day: 0.1053
   not_owned_ratio: 1.0000
   basename_concentration: 0.2500
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 171
+    pushes: 166
     distinct_repos: 4
-    pushes_per_repo: 42.7500
-    active_days: 39
+    pushes_per_repo: 41.5000
+    active_days: 38
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 39 active days in 90d — pass"
+  - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "3dca"
@@ -137,6 +137,6 @@ repos:
 
 # dylan-conway
 
-171 pushes across 4 repositories on 39 active days in the last 90 days of public GitHub push activity.
+166 pushes across 4 repositories on 38 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/dylan-conway

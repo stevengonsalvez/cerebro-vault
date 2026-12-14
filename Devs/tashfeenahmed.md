@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-14T07:07:02.783559+00:00"
 provenance:
   - "f9d54d6e051498a6"
-pushes_per_week: [14, 25, 10, 2, 5, 9, 0, 0, 0, 3, 1, 0, 0]
+pushes_per_week: [15, 24, 10, 2, 4, 9, 0, 0, 0, 3, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 69
+    pushes: 68
     distinct_repos: 14
-    active_days: 29
+    active_days: 28
     repos_not_owned: 5
     not_owned_basenames: 3
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 2.3793
-  repo_per_active_day: 0.4828
+  push_per_day: 2.4286
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.3571
   basename_concentration: 0.2857
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 69
+    pushes: 68
     distinct_repos: 14
-    pushes_per_repo: 4.9286
-    active_days: 29
+    pushes_per_repo: 4.8571
+    active_days: 28
     repos_not_owned: 5
     not_owned_basenames: 3
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 29 active days in 90d — pass"
+  - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "freellmapi"
@@ -138,6 +138,6 @@ repos:
 
 # tashfeenahmed
 
-69 pushes across 14 repositories on 29 active days in the last 90 days of public GitHub push activity.
+68 pushes across 14 repositories on 28 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tashfeenahmed
