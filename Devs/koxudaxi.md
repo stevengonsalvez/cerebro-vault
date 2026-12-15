@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-15T07:07:29.789676+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [14, 60, 129, 51, 25, 19, 0, 0, 0, 37, 0, 4, 0]
+pushes_per_week: [14, 64, 136, 53, 16, 14, 0, 0, 0, 37, 1, 3, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 339
+    pushes: 338
     distinct_repos: 6
-    active_days: 40
+    active_days: 39
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 8.4750
-  repo_per_active_day: 0.1500
+  push_per_day: 8.6667
+  repo_per_active_day: 0.1538
   not_owned_ratio: 0.5000
   basename_concentration: 0.3333
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 339
+    pushes: 338
     distinct_repos: 6
-    pushes_per_repo: 56.5000
-    active_days: 40
+    pushes_per_repo: 56.3333
+    active_days: 39
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 40 active days in 90d — pass"
+  - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ruff-pycharm-plugin"
@@ -153,6 +153,6 @@ repos:
 
 # koxudaxi
 
-339 pushes across 6 repositories on 40 active days in the last 90 days of public GitHub push activity.
+338 pushes across 6 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/koxudaxi

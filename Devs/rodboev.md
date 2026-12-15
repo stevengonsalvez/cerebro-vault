@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-15T07:07:29.789676+00:00"
 provenance:
   - "68551dc8cb2a5ed6"
-pushes_per_week: [11, 19, 61, 55, 67, 55, 1, 1, 4, 4, 1, 2, 0]
+pushes_per_week: [12, 19, 66, 78, 56, 35, 1, 1, 5, 3, 1, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 9
+    pushes: 8
     distinct_repos: 6
-    active_days: 9
+    active_days: 8
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 281
+    pushes: 279
     distinct_repos: 29
-    active_days: 46
+    active_days: 45
     repos_not_owned: 21
     not_owned_basenames: 8
     not_owned_owners: 11
 automation:
   state: "clear"
-  push_per_day: 6.1087
-  repo_per_active_day: 0.6304
+  push_per_day: 6.2000
+  repo_per_active_day: 0.6444
   not_owned_ratio: 0.7241
   basename_concentration: 0.3103
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 9
+    pushes: 8
     distinct_repos: 6
-    pushes_per_repo: 1.5000
-    active_days: 9
+    pushes_per_repo: 1.3333
+    active_days: 8
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 281
+    pushes: 279
     distinct_repos: 29
-    pushes_per_repo: 9.6897
-    active_days: 46
+    pushes_per_repo: 9.6207
+    active_days: 45
     repos_not_owned: 21
     not_owned_basenames: 8
     not_owned_owners: 11
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 46 active days in 90d — pass"
+  - "activity: 45 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "basedin.nyc"
@@ -129,6 +129,6 @@ repos:
 
 # rodboev
 
-281 pushes across 29 repositories on 46 active days in the last 90 days of public GitHub push activity.
+279 pushes across 29 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rodboev

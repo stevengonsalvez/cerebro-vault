@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-15T07:07:29.789676+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [1, 4, 2, 0, 1, 7, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 1, 2, 0, 3, 5, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 15
-    distinct_repos: 9
-    active_days: 8
+    pushes: 14
+    distinct_repos: 8
+    active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.8750
-  repo_per_active_day: 1.1250
-  not_owned_ratio: 0.1111
-  basename_concentration: 0.1111
+  push_per_day: 2.0000
+  repo_per_active_day: 1.1429
+  not_owned_ratio: 0.1250
+  basename_concentration: 0.1250
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 15
-    distinct_repos: 9
-    pushes_per_repo: 1.6667
-    active_days: 8
+    pushes: 14
+    distinct_repos: 8
+    pushes_per_repo: 1.7500
+    active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "NetVar1337"
@@ -170,6 +170,6 @@ repos:
 
 # NetVar1337
 
-15 pushes across 9 repositories on 8 active days in the last 90 days of public GitHub push activity.
+14 pushes across 8 repositories on 7 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/NetVar1337

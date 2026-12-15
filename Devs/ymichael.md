@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-15T07:07:29.789676+00:00"
 provenance:
   - "419a4253687fd7a1"
   - "5296c7a0f81cc1ae"
-pushes_per_week: [11, 26, 60, 6, 4, 14, 1, 1, 2, 1, 0, 0, 1]
+pushes_per_week: [11, 28, 60, 2, 12, 6, 1, 1, 2, 1, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -24,23 +24,23 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 4
+    pushes: 2
     distinct_repos: 1
-    active_days: 3
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 127
+    pushes: 125
     distinct_repos: 3
-    active_days: 29
+    active_days: 28
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 4.3793
-  repo_per_active_day: 0.1034
+  push_per_day: 4.4643
+  repo_per_active_day: 0.1071
   not_owned_ratio: 1.0000
   basename_concentration: 1.0000
   shapes: []
@@ -59,24 +59,24 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 4
+    pushes: 2
     distinct_repos: 1
-    pushes_per_repo: 4.0000
-    active_days: 3
+    pushes_per_repo: 2.0000
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 127
+    pushes: 125
     distinct_repos: 3
-    pushes_per_repo: 42.3333
-    active_days: 29
+    pushes_per_repo: 41.6667
+    active_days: 28
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 29 active days in 90d — pass"
+  - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "bb-plugins"
@@ -134,6 +134,6 @@ repos:
 
 # ymichael
 
-127 pushes across 3 repositories on 29 active days in the last 90 days of public GitHub push activity.
+125 pushes across 3 repositories on 28 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ymichael

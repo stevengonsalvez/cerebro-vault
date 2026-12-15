@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-15T07:07:29.789676+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [12, 10, 10, 5, 3, 2, 0, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [10, 10, 14, 2, 2, 2, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 43
-    distinct_repos: 23
-    active_days: 20
-    repos_not_owned: 16
-    not_owned_basenames: 15
+    pushes: 41
+    distinct_repos: 22
+    active_days: 18
+    repos_not_owned: 15
+    not_owned_basenames: 14
     not_owned_owners: 11
 automation:
   state: "clear"
-  push_per_day: 2.1500
-  repo_per_active_day: 1.1500
-  not_owned_ratio: 0.6957
-  basename_concentration: 0.0870
+  push_per_day: 2.2778
+  repo_per_active_day: 1.2222
+  not_owned_ratio: 0.6818
+  basename_concentration: 0.0909
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 43
-    distinct_repos: 23
-    pushes_per_repo: 1.8696
-    active_days: 20
-    repos_not_owned: 16
-    not_owned_basenames: 15
+    pushes: 41
+    distinct_repos: 22
+    pushes_per_repo: 1.8636
+    active_days: 18
+    repos_not_owned: 15
+    not_owned_basenames: 14
     not_owned_owners: 11
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "level-up-your-python"
@@ -133,6 +133,6 @@ repos:
 
 # henryiii
 
-43 pushes across 23 repositories on 20 active days in the last 90 days of public GitHub push activity.
+41 pushes across 22 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/henryiii

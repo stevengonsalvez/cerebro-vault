@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-15T07:07:29.789676+00:00"
 provenance:
   - "745308b2b7085095"
-pushes_per_week: [929, 635, 147, 115, 48, 76, 0, 1, 4, 4, 2, 0, 0]
+pushes_per_week: [933, 607, 102, 128, 49, 47, 0, 1, 4, 4, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,22 +29,22 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 1961
+    pushes: 1877
     distinct_repos: 5
-    active_days: 45
+    active_days: 44
     repos_not_owned: 5
     not_owned_basenames: 1
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 43.5778
-  repo_per_active_day: 0.1111
+  push_per_day: 42.6591
+  repo_per_active_day: 0.1136
   not_owned_ratio: 1.0000
   basename_concentration: 1.0000
   shapes:
     - "high_push_rate"
   shape_evidence:
-    - "43.58 pushes per active day over 90d (1961 pushes / 45 active days), above the 15 review line"
+    - "42.66 pushes per active day over 90d (1877 pushes / 44 active days), above the 15 review line"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance: null
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 1961
+    pushes: 1877
     distinct_repos: 5
-    pushes_per_repo: 392.2000
-    active_days: 45
+    pushes_per_repo: 375.4000
+    active_days: 44
     repos_not_owned: 5
     not_owned_basenames: 1
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 45 active days in 90d — pass"
+  - "activity: 44 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "jev-browser-benchmark"
@@ -131,6 +131,6 @@ repos:
 
 # steve8708
 
-1961 pushes across 5 repositories on 45 active days in the last 90 days of public GitHub push activity.
+1877 pushes across 5 repositories on 44 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/steve8708

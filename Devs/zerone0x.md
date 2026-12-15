@@ -13,14 +13,14 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-15T07:07:29.789676+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
   - "4a45ac7a449df20e"
   - "dae9f02535f7c22f"
   - "e6357f1e7e944cc8"
   - "ffccace0ba14fd15"
-pushes_per_week: [1, 0, 1, 1, 1, 1, 0, 1, 2, 2, 0, 0, 0]
+pushes_per_week: [0, 0, 1, 1, 1, 1, 0, 1, 2, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -37,16 +37,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 10
+    pushes: 9
     distinct_repos: 6
-    active_days: 9
+    active_days: 8
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.1111
-  repo_per_active_day: 0.6667
+  push_per_day: 1.1250
+  repo_per_active_day: 0.7500
   not_owned_ratio: 0.1667
   basename_concentration: 0.1667
   shapes: []
@@ -73,16 +73,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 10
+    pushes: 9
     distinct_repos: 6
-    pushes_per_repo: 1.6667
-    active_days: 9
+    pushes_per_repo: 1.5000
+    active_days: 8
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 5 vault signal(s) — pass"
-  - "activity: 9 active days in 90d — pass"
+  - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "fittube"
@@ -161,6 +161,6 @@ repos:
 
 # zerone0x
 
-10 pushes across 6 repositories on 9 active days in the last 90 days of public GitHub push activity.
+9 pushes across 6 repositories on 8 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/zerone0x

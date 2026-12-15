@@ -11,29 +11,29 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-15T07:07:29.789676+00:00"
 provenance:
   - "0dadaefdea9260e5"
   - "23746973c38c4e68"
   - "401c6af5b51d16a5"
-pushes_per_week: [8, 46, 29, 46, 30, 103, 0, 2, 6, 9, 6, 6, 6]
+pushes_per_week: [7, 49, 27, 51, 51, 76, 0, 2, 6, 9, 6, 6, 6]
 windows:
   "7d":
-    pushes: 7
+    pushes: 6
     distinct_repos: 4
-    active_days: 4
+    active_days: 3
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "30d":
-    pushes: 33
+    pushes: 32
     distinct_repos: 4
-    active_days: 14
+    active_days: 13
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 297
+    pushes: 296
     distinct_repos: 9
     active_days: 50
     repos_not_owned: 9
@@ -41,7 +41,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.9400
+  push_per_day: 5.9200
   repo_per_active_day: 0.1800
   not_owned_ratio: 1.0000
   basename_concentration: 0.1111
@@ -53,25 +53,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 7
+    pushes: 6
     distinct_repos: 4
-    pushes_per_repo: 1.7500
-    active_days: 4
+    pushes_per_repo: 1.5000
+    active_days: 3
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "30d":
-    pushes: 33
+    pushes: 32
     distinct_repos: 4
-    pushes_per_repo: 8.2500
-    active_days: 14
+    pushes_per_repo: 8.0000
+    active_days: 13
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 297
+    pushes: 296
     distinct_repos: 9
-    pushes_per_repo: 33.0000
+    pushes_per_repo: 32.8889
     active_days: 50
     repos_not_owned: 9
     not_owned_basenames: 9
@@ -142,6 +142,6 @@ repos:
 
 # ctate
 
-297 pushes across 9 repositories on 50 active days in the last 90 days of public GitHub push activity.
+296 pushes across 9 repositories on 50 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ctate

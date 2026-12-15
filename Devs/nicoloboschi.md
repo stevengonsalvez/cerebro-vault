@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-15T07:07:29.789676+00:00"
 provenance:
   - "29dc868a13d9ac7a"
   - "ef1d62b18b98cdd0"
-pushes_per_week: [18, 32, 32, 32, 8, 9, 0, 0, 1, 2, 0, 1, 1]
+pushes_per_week: [21, 33, 40, 20, 9, 7, 0, 0, 1, 2, 0, 1, 1]
 windows:
   "7d":
     pushes: 1
@@ -31,16 +31,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 136
+    pushes: 135
     distinct_repos: 17
-    active_days: 34
+    active_days: 33
     repos_not_owned: 11
     not_owned_basenames: 4
     not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 4.0000
-  repo_per_active_day: 0.5000
+  push_per_day: 4.0909
+  repo_per_active_day: 0.5152
   not_owned_ratio: 0.6471
   basename_concentration: 0.4706
   shapes: []
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 136
+    pushes: 135
     distinct_repos: 17
-    pushes_per_repo: 8.0000
-    active_days: 34
+    pushes_per_repo: 7.9412
+    active_days: 33
     repos_not_owned: 11
     not_owned_basenames: 4
     not_owned_owners: 8
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 34 active days in 90d — pass"
+  - "activity: 33 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pulsar-io-examples"
@@ -131,6 +131,6 @@ repos:
 
 # nicoloboschi
 
-136 pushes across 17 repositories on 34 active days in the last 90 days of public GitHub push activity.
+135 pushes across 17 repositories on 33 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nicoloboschi

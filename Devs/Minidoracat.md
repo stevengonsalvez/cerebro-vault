@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-15T07:07:29.789676+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [2, 20, 27, 24, 19, 20, 0, 0, 2, 2, 0, 0, 0]
+pushes_per_week: [1, 20, 32, 23, 17, 18, 0, 0, 2, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,14 +22,14 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 4
-    distinct_repos: 4
-    active_days: 3
+    pushes: 2
+    distinct_repos: 2
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 116
+    pushes: 115
     distinct_repos: 29
     active_days: 28
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.1429
+  push_per_day: 4.1071
   repo_per_active_day: 1.0357
   not_owned_ratio: 0.0000
   basename_concentration: 0.0345
@@ -57,17 +57,17 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 4
-    distinct_repos: 4
+    pushes: 2
+    distinct_repos: 2
     pushes_per_repo: 1.0000
-    active_days: 3
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 116
+    pushes: 115
     distinct_repos: 29
-    pushes_per_repo: 4.0000
+    pushes_per_repo: 3.9655
     active_days: 28
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -134,6 +134,6 @@ repos:
 
 # Minidoracat
 
-116 pushes across 29 repositories on 28 active days in the last 90 days of public GitHub push activity.
+115 pushes across 29 repositories on 28 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Minidoracat

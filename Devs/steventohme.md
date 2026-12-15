@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-15T07:07:29.789676+00:00"
 provenance:
   - "0af70dc4df451a55"
   - "2619ce1c2c981c08"
-pushes_per_week: [7, 5, 10, 4, 0, 3, 0, 0, 1, 0, 1, 0, 1]
+pushes_per_week: [7, 6, 10, 2, 1, 2, 0, 0, 1, 0, 1, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -24,23 +24,23 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 3
+    pushes: 2
     distinct_repos: 1
-    active_days: 3
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 32
+    pushes: 31
     distinct_repos: 1
-    active_days: 21
+    active_days: 20
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.5238
-  repo_per_active_day: 0.0476
+  push_per_day: 1.5500
+  repo_per_active_day: 0.0500
   not_owned_ratio: 1.0000
   basename_concentration: 1.0000
   shapes: []
@@ -59,24 +59,24 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 3
+    pushes: 2
     distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 3
+    pushes_per_repo: 2.0000
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 32
+    pushes: 31
     distinct_repos: 1
-    pushes_per_repo: 32.0000
-    active_days: 21
+    pushes_per_repo: 31.0000
+    active_days: 20
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "darya"
@@ -131,6 +131,6 @@ repos:
 
 # steventohme
 
-32 pushes across 1 repository on 21 active days in the last 90 days of public GitHub push activity.
+31 pushes across 1 repository on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/steventohme

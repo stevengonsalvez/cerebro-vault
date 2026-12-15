@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-15T07:07:29.789676+00:00"
 provenance:
   - "51d6155061d60774"
-pushes_per_week: [35, 106, 56, 80, 20, 22, 0, 0, 5, 7, 0, 1, 0]
+pushes_per_week: [40, 102, 66, 69, 21, 18, 0, 0, 5, 7, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 12
+    pushes: 9
     distinct_repos: 2
-    active_days: 6
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 332
+    pushes: 329
     distinct_repos: 5
-    active_days: 43
+    active_days: 41
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 7.7209
-  repo_per_active_day: 0.1163
+  push_per_day: 8.0244
+  repo_per_active_day: 0.1220
   not_owned_ratio: 1.0000
   basename_concentration: 0.4000
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 12
+    pushes: 9
     distinct_repos: 2
-    pushes_per_repo: 6.0000
-    active_days: 6
+    pushes_per_repo: 4.5000
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 332
+    pushes: 329
     distinct_repos: 5
-    pushes_per_repo: 66.4000
-    active_days: 43
+    pushes_per_repo: 65.8000
+    active_days: 41
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dumi-theme-antd-style"
@@ -141,6 +141,6 @@ repos:
 
 # arvinxx
 
-332 pushes across 5 repositories on 43 active days in the last 90 days of public GitHub push activity.
+329 pushes across 5 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/arvinxx

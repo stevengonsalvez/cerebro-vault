@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-15T07:07:29.789676+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [27, 44, 80, 44, 22, 15, 2, 7, 12, 22, 0, 7, 0]
+pushes_per_week: [25, 55, 93, 32, 13, 11, 3, 6, 12, 22, 1, 6, 0]
 windows:
   "7d":
     pushes: 0
@@ -23,14 +23,14 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 39
+    pushes: 34
     distinct_repos: 8
-    active_days: 9
+    active_days: 8
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 2
   "90d":
-    pushes: 282
+    pushes: 279
     distinct_repos: 32
     active_days: 48
     repos_not_owned: 31
@@ -38,7 +38,7 @@ windows:
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 5.8750
+  push_per_day: 5.8125
   repo_per_active_day: 0.6667
   not_owned_ratio: 0.9688
   basename_concentration: 0.0938
@@ -58,17 +58,17 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 39
+    pushes: 34
     distinct_repos: 8
-    pushes_per_repo: 4.8750
-    active_days: 9
+    pushes_per_repo: 4.2500
+    active_days: 8
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 2
   "90d":
-    pushes: 282
+    pushes: 279
     distinct_repos: 32
-    pushes_per_repo: 8.8125
+    pushes_per_repo: 8.7188
     active_days: 48
     repos_not_owned: 31
     not_owned_basenames: 28
@@ -130,6 +130,6 @@ repos:
 
 # charliermarsh
 
-282 pushes across 32 repositories on 48 active days in the last 90 days of public GitHub push activity.
+279 pushes across 32 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/charliermarsh

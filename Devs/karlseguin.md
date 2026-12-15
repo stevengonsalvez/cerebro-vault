@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-15T07:07:29.789676+00:00"
 provenance:
   - "3fbb0d0462685f17"
-pushes_per_week: [6, 14, 18, 13, 10, 9, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [6, 14, 20, 13, 8, 8, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 71
+    pushes: 70
     distinct_repos: 15
     active_days: 29
     repos_not_owned: 9
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 2.4483
+  push_per_day: 2.4138
   repo_per_active_day: 0.5172
   not_owned_ratio: 0.6000
   basename_concentration: 0.3333
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 71
+    pushes: 70
     distinct_repos: 15
-    pushes_per_repo: 4.7333
+    pushes_per_repo: 4.6667
     active_days: 29
     repos_not_owned: 9
     not_owned_basenames: 4
@@ -154,6 +154,6 @@ repos:
 
 # karlseguin
 
-71 pushes across 15 repositories on 29 active days in the last 90 days of public GitHub push activity.
+70 pushes across 15 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/karlseguin

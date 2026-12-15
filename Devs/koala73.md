@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-15T07:07:29.789676+00:00"
 provenance:
   - "5fce3c914fe93bcc"
-pushes_per_week: [37, 47, 38, 33, 17, 28, 2, 1, 5, 3, 0, 0, 3]
+pushes_per_week: [47, 43, 42, 25, 18, 22, 2, 1, 6, 2, 0, 0, 3]
 windows:
   "7d":
     pushes: 3
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 9
+    pushes: 8
     distinct_repos: 1
-    active_days: 7
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 214
+    pushes: 211
     distinct_repos: 3
-    active_days: 47
+    active_days: 46
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.5532
-  repo_per_active_day: 0.0638
+  push_per_day: 4.5870
+  repo_per_active_day: 0.0652
   not_owned_ratio: 0.6667
   basename_concentration: 1.0000
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 9
+    pushes: 8
     distinct_repos: 1
-    pushes_per_repo: 9.0000
-    active_days: 7
+    pushes_per_repo: 8.0000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 214
+    pushes: 211
     distinct_repos: 3
-    pushes_per_repo: 71.3333
-    active_days: 47
+    pushes_per_repo: 70.3333
+    active_days: 46
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 47 active days in 90d — pass"
+  - "activity: 46 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "worldmonitor"
@@ -142,6 +142,6 @@ repos:
 
 # koala73
 
-214 pushes across 3 repositories on 47 active days in the last 90 days of public GitHub push activity.
+211 pushes across 3 repositories on 46 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/koala73

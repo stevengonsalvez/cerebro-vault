@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-15T07:07:29.789676+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [11, 10, 10, 9, 6, 5, 0, 0, 0, 5, 1, 0, 1]
+pushes_per_week: [10, 10, 12, 11, 7, 0, 0, 0, 0, 6, 0, 1, 0]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 58
+    pushes: 57
     distinct_repos: 12
-    active_days: 18
+    active_days: 17
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.2222
-  repo_per_active_day: 0.6667
+  push_per_day: 3.3529
+  repo_per_active_day: 0.7059
   not_owned_ratio: 0.0833
   basename_concentration: 0.0833
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 58
+    pushes: 57
     distinct_repos: 12
-    pushes_per_repo: 4.8333
-    active_days: 18
+    pushes_per_repo: 4.7500
+    active_days: 17
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 18 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "usernames"
@@ -131,6 +131,6 @@ repos:
 
 # terror
 
-58 pushes across 12 repositories on 18 active days in the last 90 days of public GitHub push activity.
+57 pushes across 12 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/terror

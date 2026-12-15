@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-15T07:07:29.789676+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [51, 182, 223, 136, 77, 153, 0, 23, 23, 31, 12, 15, 2]
+pushes_per_week: [57, 190, 213, 134, 81, 133, 1, 22, 23, 31, 14, 14, 1]
 windows:
   "7d":
     pushes: 2
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 79
+    pushes: 74
     distinct_repos: 6
-    active_days: 16
+    active_days: 15
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 928
+    pushes: 914
     distinct_repos: 36
-    active_days: 62
+    active_days: 61
     repos_not_owned: 22
     not_owned_basenames: 8
     not_owned_owners: 16
 automation:
   state: "clear"
-  push_per_day: 14.9677
-  repo_per_active_day: 0.5806
+  push_per_day: 14.9836
+  repo_per_active_day: 0.5902
   not_owned_ratio: 0.6111
   basename_concentration: 0.2500
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 79
+    pushes: 74
     distinct_repos: 6
-    pushes_per_repo: 13.1667
-    active_days: 16
+    pushes_per_repo: 12.3333
+    active_days: 15
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 928
+    pushes: 914
     distinct_repos: 36
-    pushes_per_repo: 25.7778
-    active_days: 62
+    pushes_per_repo: 25.3889
+    active_days: 61
     repos_not_owned: 22
     not_owned_basenames: 8
     not_owned_owners: 16
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 62 active days in 90d — pass"
+  - "activity: 61 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "oh-my-openagent"
@@ -195,6 +195,6 @@ repos:
 
 # code-yeongyu
 
-928 pushes across 36 repositories on 62 active days in the last 90 days of public GitHub push activity.
+914 pushes across 36 repositories on 61 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/code-yeongyu

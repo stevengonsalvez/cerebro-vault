@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-15T07:07:29.789676+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [19, 20, 27, 7, 0, 4, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [20, 18, 29, 5, 0, 4, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 77
+    pushes: 76
     distinct_repos: 14
-    active_days: 24
+    active_days: 23
     repos_not_owned: 11
     not_owned_basenames: 5
     not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 3.2083
-  repo_per_active_day: 0.5833
+  push_per_day: 3.3043
+  repo_per_active_day: 0.6087
   not_owned_ratio: 0.7857
   basename_concentration: 0.5000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 77
+    pushes: 76
     distinct_repos: 14
-    pushes_per_repo: 5.5000
-    active_days: 24
+    pushes_per_repo: 5.4286
+    active_days: 23
     repos_not_owned: 11
     not_owned_basenames: 5
     not_owned_owners: 8
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 24 active days in 90d — pass"
+  - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "nyakku.moe"
@@ -136,6 +136,6 @@ repos:
 
 # SigureMo
 
-77 pushes across 14 repositories on 24 active days in the last 90 days of public GitHub push activity.
+76 pushes across 14 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/SigureMo

@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-15T07:07:29.789676+00:00"
 provenance:
   - "26de699d3e5c651e"
   - "4d1450729e6ff44d"
-pushes_per_week: [13, 17, 24, 10, 13, 14, 0, 0, 1, 3, 0, 2, 0]
+pushes_per_week: [17, 12, 25, 11, 11, 14, 0, 0, 1, 3, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -25,23 +25,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
-    distinct_repos: 2
-    active_days: 3
+    pushes: 5
+    distinct_repos: 1
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 97
+    pushes: 96
     distinct_repos: 16
-    active_days: 28
+    active_days: 27
     repos_not_owned: 13
     not_owned_basenames: 2
     not_owned_owners: 12
 automation:
   state: "clear"
-  push_per_day: 3.4643
-  repo_per_active_day: 0.5714
+  push_per_day: 3.5556
+  repo_per_active_day: 0.5926
   not_owned_ratio: 0.8125
   basename_concentration: 0.5000
   shapes: []
@@ -60,24 +60,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
-    distinct_repos: 2
-    pushes_per_repo: 3.0000
-    active_days: 3
+    pushes: 5
+    distinct_repos: 1
+    pushes_per_repo: 5.0000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 97
+    pushes: 96
     distinct_repos: 16
-    pushes_per_repo: 6.0625
-    active_days: 28
+    pushes_per_repo: 6.0000
+    active_days: 27
     repos_not_owned: 13
     not_owned_basenames: 2
     not_owned_owners: 12
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 28 active days in 90d — pass"
+  - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "archify"
@@ -190,6 +190,6 @@ repos:
 
 # tt-a1i
 
-97 pushes across 16 repositories on 28 active days in the last 90 days of public GitHub push activity.
+96 pushes across 16 repositories on 27 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tt-a1i

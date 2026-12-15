@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-15T07:07:29.789676+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [107, 247, 94, 90, 55, 57, 0, 6, 3, 7, 1, 3, 0]
+pushes_per_week: [128, 238, 92, 114, 29, 48, 0, 6, 3, 7, 2, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 14
+    pushes: 12
     distinct_repos: 7
-    active_days: 10
+    active_days: 9
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 670
+    pushes: 669
     distinct_repos: 60
-    active_days: 50
+    active_days: 49
     repos_not_owned: 31
     not_owned_basenames: 31
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 13.4000
-  repo_per_active_day: 1.2000
+  push_per_day: 13.6531
+  repo_per_active_day: 1.2245
   not_owned_ratio: 0.5167
   basename_concentration: 0.0167
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 14
+    pushes: 12
     distinct_repos: 7
-    pushes_per_repo: 2.0000
-    active_days: 10
+    pushes_per_repo: 1.7143
+    active_days: 9
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 670
+    pushes: 669
     distinct_repos: 60
-    pushes_per_repo: 11.1667
-    active_days: 50
+    pushes_per_repo: 11.1500
+    active_days: 49
     repos_not_owned: 31
     not_owned_basenames: 31
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 50 active days in 90d — pass"
+  - "activity: 49 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "memra"
@@ -171,6 +171,6 @@ repos:
 
 # avifenesh
 
-670 pushes across 60 repositories on 50 active days in the last 90 days of public GitHub push activity.
+669 pushes across 60 repositories on 49 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/avifenesh

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-15T07:07:29.789676+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [22, 32, 27, 30, 1, 9, 0, 0, 0, 1, 0, 0, 1]
+pushes_per_week: [21, 37, 29, 19, 0, 9, 0, 0, 0, 1, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 123
+    pushes: 117
     distinct_repos: 7
-    active_days: 32
+    active_days: 31
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.8438
-  repo_per_active_day: 0.2188
+  push_per_day: 3.7742
+  repo_per_active_day: 0.2258
   not_owned_ratio: 0.7143
   basename_concentration: 0.1429
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 123
+    pushes: 117
     distinct_repos: 7
-    pushes_per_repo: 17.5714
-    active_days: 32
+    pushes_per_repo: 16.7143
+    active_days: 31
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 32 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "aeronautics-fabric-26.3"
@@ -129,6 +129,6 @@ repos:
 
 # RhysSullivan
 
-123 pushes across 7 repositories on 32 active days in the last 90 days of public GitHub push activity.
+117 pushes across 7 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/RhysSullivan

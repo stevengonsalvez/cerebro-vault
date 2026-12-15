@@ -7,6 +7,7 @@ discovered_via_all:
   - "vault"
 provenance_repos:
   - "anthropics/anthropic-sdk-python"
+  - "anthropics/claude-agent-sdk-demos"
   - "anthropics/claude-code"
   - "anthropics/claude-code-action"
   - "anthropics/claude-cookbooks"
@@ -18,7 +19,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-15T07:07:29.789676+00:00"
 provenance:
   - "01cd6a498d377caf"
   - "02eab667df448997"
@@ -48,6 +49,7 @@ provenance:
   - "228dddec5b6b8ab4"
   - "23966244d47d35ba"
   - "246a4c93052ef3c1"
+  - "2cba76a7008307cd"
   - "2d6ba8fc0269fd52"
   - "2e704767775667bc"
   - "2f4818ccad349c12"
@@ -80,6 +82,7 @@ provenance:
   - "8427d4fee9a7d1b9"
   - "85ddda4d481a7d84"
   - "860864df5583b9ff"
+  - "8d0fc907d526eb35"
   - "8eafdf1e65e79a0b"
   - "8f7a055a1b360233"
   - "8f9e2f8ba8bd1533"
@@ -189,7 +192,7 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
-  - "provenance: 108 vault signal(s) — pass"
+  - "provenance: 110 vault signal(s) — pass"
   - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos: []

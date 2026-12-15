@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-15T07:07:29.789676+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [25, 53, 77, 45, 36, 27, 3, 3, 11, 27, 1, 3, 5]
+pushes_per_week: [28, 53, 76, 56, 27, 17, 3, 3, 11, 27, 3, 1, 5]
 windows:
   "7d":
     pushes: 5
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 45
-    distinct_repos: 8
-    active_days: 12
-    repos_not_owned: 4
-    not_owned_basenames: 4
-    not_owned_owners: 3
+    pushes: 38
+    distinct_repos: 6
+    active_days: 11
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
   "90d":
-    pushes: 316
-    distinct_repos: 25
-    active_days: 51
+    pushes: 310
+    distinct_repos: 24
+    active_days: 50
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 6.1961
-  repo_per_active_day: 0.4902
-  not_owned_ratio: 0.4000
-  basename_concentration: 0.0800
+  push_per_day: 6.2000
+  repo_per_active_day: 0.4800
+  not_owned_ratio: 0.4167
+  basename_concentration: 0.0833
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 45
-    distinct_repos: 8
-    pushes_per_repo: 5.6250
-    active_days: 12
-    repos_not_owned: 4
-    not_owned_basenames: 4
-    not_owned_owners: 3
+    pushes: 38
+    distinct_repos: 6
+    pushes_per_repo: 6.3333
+    active_days: 11
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
   "90d":
-    pushes: 316
-    distinct_repos: 25
-    pushes_per_repo: 12.6400
-    active_days: 51
+    pushes: 310
+    distinct_repos: 24
+    pushes_per_repo: 12.9167
+    active_days: 50
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 51 active days in 90d — pass"
+  - "activity: 50 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "1g1r-romset-generator"
@@ -140,6 +140,6 @@ repos:
 
 # andrebrait
 
-316 pushes across 25 repositories on 51 active days in the last 90 days of public GitHub push activity.
+310 pushes across 24 repositories on 50 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/andrebrait
