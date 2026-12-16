@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [17, 7, 1, 7, 10, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [18, 6, 0, 16, 1, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 43
+    pushes: 42
     distinct_repos: 3
-    active_days: 16
+    active_days: 15
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.6875
-  repo_per_active_day: 0.1875
+  push_per_day: 2.8000
+  repo_per_active_day: 0.2000
   not_owned_ratio: 0.3333
   basename_concentration: 0.6667
   shapes: []
@@ -65,22 +65,22 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 43
+    pushes: 42
     distinct_repos: 3
-    pushes_per_repo: 14.3333
-    active_days: 16
+    pushes_per_repo: 14.0000
+    active_days: 15
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos: []
 ---
 
 # testikun
 
-43 pushes across 3 repositories on 16 active days in the last 90 days of public GitHub push activity.
+42 pushes across 3 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/testikun

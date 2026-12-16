@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [13, 3, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [9, 3, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 19
+    pushes: 15
     distinct_repos: 8
-    active_days: 12
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.5833
-  repo_per_active_day: 0.6667
+  push_per_day: 1.5000
+  repo_per_active_day: 0.8000
   not_owned_ratio: 0.0000
   basename_concentration: 0.1250
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 19
+    pushes: 15
     distinct_repos: 8
-    pushes_per_repo: 2.3750
-    active_days: 12
+    pushes_per_repo: 1.8750
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dotfiles"
@@ -140,6 +140,6 @@ repos:
 
 # DS-argus
 
-19 pushes across 8 repositories on 12 active days in the last 90 days of public GitHub push activity.
+15 pushes across 8 repositories on 10 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/DS-argus

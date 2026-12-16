@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [7, 7, 0, 6, 5, 3, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 7, 0, 8, 5, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 28
+    pushes: 25
     distinct_repos: 4
-    active_days: 15
+    active_days: 14
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 1.8667
-  repo_per_active_day: 0.2667
+  push_per_day: 1.7857
+  repo_per_active_day: 0.2857
   not_owned_ratio: 0.7500
   basename_concentration: 0.7500
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 28
+    pushes: 25
     distinct_repos: 4
-    pushes_per_repo: 7.0000
-    active_days: 15
+    pushes_per_repo: 6.2500
+    active_days: 14
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "homepage"
@@ -129,6 +129,6 @@ repos:
 
 # rayrayraykk
 
-28 pushes across 4 repositories on 15 active days in the last 90 days of public GitHub push activity.
+25 pushes across 4 repositories on 14 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rayrayraykk

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "8ca8ef399e3a6d5d"
-pushes_per_week: [6, 2, 7, 1, 0, 2, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [5, 2, 7, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 19
+    pushes: 18
     distinct_repos: 4
-    active_days: 16
+    active_days: 15
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.1875
-  repo_per_active_day: 0.2500
+  push_per_day: 1.2000
+  repo_per_active_day: 0.2667
   not_owned_ratio: 1.0000
   basename_concentration: 0.2500
   shapes: []
@@ -65,22 +65,22 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 19
+    pushes: 18
     distinct_repos: 4
-    pushes_per_repo: 4.7500
-    active_days: 16
+    pushes_per_repo: 4.5000
+    active_days: 15
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos: []
 ---
 
 # svc-idee-bot
 
-19 pushes across 4 repositories on 16 active days in the last 90 days of public GitHub push activity.
+18 pushes across 4 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/svc-idee-bot

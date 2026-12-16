@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [4, 14, 15, 5, 1, 1, 0, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [3, 16, 12, 5, 1, 1, 0, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 41
+    pushes: 39
     distinct_repos: 8
-    active_days: 22
+    active_days: 20
     repos_not_owned: 4
     not_owned_basenames: 2
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 1.8636
-  repo_per_active_day: 0.3636
+  push_per_day: 1.9500
+  repo_per_active_day: 0.4000
   not_owned_ratio: 0.5000
   basename_concentration: 0.3750
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 41
+    pushes: 39
     distinct_repos: 8
-    pushes_per_repo: 5.1250
-    active_days: 22
+    pushes_per_repo: 4.8750
+    active_days: 20
     repos_not_owned: 4
     not_owned_basenames: 2
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dshfind"
@@ -145,6 +145,6 @@ repos:
 
 # hikariming
 
-41 pushes across 8 repositories on 22 active days in the last 90 days of public GitHub push activity.
+39 pushes across 8 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/hikariming

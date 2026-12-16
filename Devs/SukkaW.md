@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "ef17663e884139a8"
-pushes_per_week: [6, 10, 8, 4, 3, 3, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [7, 9, 7, 4, 5, 1, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 35
+    pushes: 34
     distinct_repos: 5
-    active_days: 24
+    active_days: 23
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.4583
-  repo_per_active_day: 0.2083
+  push_per_day: 1.4783
+  repo_per_active_day: 0.2174
   not_owned_ratio: 0.6000
   basename_concentration: 0.2000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 35
+    pushes: 34
     distinct_repos: 5
-    pushes_per_repo: 7.0000
-    active_days: 24
+    pushes_per_repo: 6.8000
+    active_days: 23
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 24 active days in 90d — pass"
+  - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Surge"
@@ -155,6 +155,6 @@ repos:
 
 # SukkaW
 
-35 pushes across 5 repositories on 24 active days in the last 90 days of public GitHub push activity.
+34 pushes across 5 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/SukkaW

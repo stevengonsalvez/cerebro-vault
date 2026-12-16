@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [2, 6, 5, 3, 1, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 6, 4, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 18
+    pushes: 17
     distinct_repos: 5
-    active_days: 13
+    active_days: 12
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.3846
-  repo_per_active_day: 0.3846
+  push_per_day: 1.4167
+  repo_per_active_day: 0.4167
   not_owned_ratio: 0.6000
   basename_concentration: 0.4000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 18
+    pushes: 17
     distinct_repos: 5
-    pushes_per_repo: 3.6000
-    active_days: 13
+    pushes_per_repo: 3.4000
+    active_days: 12
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 13 active days in 90d — pass"
+  - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "imf-parser"
@@ -132,6 +132,6 @@ repos:
 
 # Viicos
 
-18 pushes across 5 repositories on 13 active days in the last 90 days of public GitHub push activity.
+17 pushes across 5 repositories on 12 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Viicos

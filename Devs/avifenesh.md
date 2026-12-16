@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [128, 238, 92, 114, 29, 48, 0, 6, 3, 7, 2, 2, 0]
+pushes_per_week: [168, 204, 85, 122, 34, 35, 0, 6, 3, 7, 2, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 12
-    distinct_repos: 7
-    active_days: 9
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    pushes: 11
+    distinct_repos: 6
+    active_days: 8
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 669
+    pushes: 668
     distinct_repos: 60
-    active_days: 49
+    active_days: 48
     repos_not_owned: 31
     not_owned_basenames: 31
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 13.6531
-  repo_per_active_day: 1.2245
+  push_per_day: 13.9167
+  repo_per_active_day: 1.2500
   not_owned_ratio: 0.5167
   basename_concentration: 0.0167
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 12
-    distinct_repos: 7
-    pushes_per_repo: 1.7143
-    active_days: 9
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    pushes: 11
+    distinct_repos: 6
+    pushes_per_repo: 1.8333
+    active_days: 8
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 669
+    pushes: 668
     distinct_repos: 60
-    pushes_per_repo: 11.1500
-    active_days: 49
+    pushes_per_repo: 11.1333
+    active_days: 48
     repos_not_owned: 31
     not_owned_basenames: 31
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 49 active days in 90d — pass"
+  - "activity: 48 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "memra"
@@ -171,6 +171,6 @@ repos:
 
 # avifenesh
 
-669 pushes across 60 repositories on 49 active days in the last 90 days of public GitHub push activity.
+668 pushes across 60 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/avifenesh

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [7, 42, 74, 41, 41, 30, 1, 1, 7, 6, 0, 1, 0]
+pushes_per_week: [9, 41, 71, 56, 43, 13, 1, 3, 6, 5, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 8
+    pushes: 7
     distinct_repos: 2
-    active_days: 5
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 251
+    pushes: 249
     distinct_repos: 22
-    active_days: 41
+    active_days: 39
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.1220
-  repo_per_active_day: 0.5366
+  push_per_day: 6.3846
+  repo_per_active_day: 0.5641
   not_owned_ratio: 0.4545
   basename_concentration: 0.0455
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 8
+    pushes: 7
     distinct_repos: 2
-    pushes_per_repo: 4.0000
-    active_days: 5
+    pushes_per_repo: 3.5000
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 251
+    pushes: 249
     distinct_repos: 22
-    pushes_per_repo: 11.4091
-    active_days: 41
+    pushes_per_repo: 11.3182
+    active_days: 39
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "hermes-plan-mode"
@@ -175,6 +175,6 @@ repos:
 
 # 100yenadmin
 
-251 pushes across 22 repositories on 41 active days in the last 90 days of public GitHub push activity.
+249 pushes across 22 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/100yenadmin

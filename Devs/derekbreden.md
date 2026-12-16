@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [80, 43, 63, 22, 7, 41, 0, 3, 4, 7, 6, 0, 0]
+pushes_per_week: [95, 21, 61, 23, 10, 37, 0, 3, 4, 7, 6, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 16
+    pushes: 13
     distinct_repos: 1
-    active_days: 5
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 276
+    pushes: 267
     distinct_repos: 1
-    active_days: 43
+    active_days: 42
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.4186
-  repo_per_active_day: 0.0233
+  push_per_day: 6.3571
+  repo_per_active_day: 0.0238
   not_owned_ratio: 0.0000
   basename_concentration: 1.0000
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 16
+    pushes: 13
     distinct_repos: 1
-    pushes_per_repo: 16.0000
-    active_days: 5
+    pushes_per_repo: 13.0000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 276
+    pushes: 267
     distinct_repos: 1
-    pushes_per_repo: 276.0000
-    active_days: 43
+    pushes_per_repo: 267.0000
+    active_days: 42
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "shuffler"
@@ -129,6 +129,6 @@ repos:
 
 # derekbreden
 
-276 pushes across 1 repository on 43 active days in the last 90 days of public GitHub push activity.
+267 pushes across 1 repository on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/derekbreden

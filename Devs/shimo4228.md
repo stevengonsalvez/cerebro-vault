@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [5, 16, 12, 19, 0, 10, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [6, 14, 12, 19, 2, 8, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 63
+    pushes: 62
     distinct_repos: 26
-    active_days: 19
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.3158
-  repo_per_active_day: 1.3684
+  push_per_day: 3.4444
+  repo_per_active_day: 1.4444
   not_owned_ratio: 0.0000
   basename_concentration: 0.0385
   shapes: []
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 63
+    pushes: 62
     distinct_repos: 26
-    pushes_per_repo: 2.4231
-    active_days: 19
+    pushes_per_repo: 2.3846
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "contemplative-agent"
@@ -188,6 +188,6 @@ repos:
 
 # shimo4228
 
-63 pushes across 26 repositories on 19 active days in the last 90 days of public GitHub push activity.
+62 pushes across 26 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/shimo4228

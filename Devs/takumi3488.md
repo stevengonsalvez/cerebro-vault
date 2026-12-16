@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [45, 30, 42, 19, 33, 43, 0, 2, 3, 6, 2, 0, 2]
+pushes_per_week: [44, 32, 39, 20, 47, 28, 0, 2, 3, 6, 2, 0, 2]
 windows:
   "7d":
     pushes: 2
@@ -22,14 +22,14 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 12
-    distinct_repos: 11
-    active_days: 6
-    repos_not_owned: 6
-    not_owned_basenames: 6
+    pushes: 10
+    distinct_repos: 9
+    active_days: 5
+    repos_not_owned: 5
+    not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 227
+    pushes: 225
     distinct_repos: 58
     active_days: 43
     repos_not_owned: 19
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.2791
+  push_per_day: 5.2326
   repo_per_active_day: 1.3488
   not_owned_ratio: 0.3276
   basename_concentration: 0.0172
@@ -57,17 +57,17 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 12
-    distinct_repos: 11
-    pushes_per_repo: 1.0909
-    active_days: 6
-    repos_not_owned: 6
-    not_owned_basenames: 6
+    pushes: 10
+    distinct_repos: 9
+    pushes_per_repo: 1.1111
+    active_days: 5
+    repos_not_owned: 5
+    not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 227
+    pushes: 225
     distinct_repos: 58
-    pushes_per_repo: 3.9138
+    pushes_per_repo: 3.8793
     active_days: 43
     repos_not_owned: 19
     not_owned_basenames: 19
@@ -129,6 +129,6 @@ repos:
 
 # takumi3488
 
-227 pushes across 58 repositories on 43 active days in the last 90 days of public GitHub push activity.
+225 pushes across 58 repositories on 43 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/takumi3488

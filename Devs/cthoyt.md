@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [14, 38, 12, 21, 6, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [19, 32, 11, 25, 2, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 91
+    pushes: 89
     distinct_repos: 26
     active_days: 26
     repos_not_owned: 14
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 3.5000
+  push_per_day: 3.4231
   repo_per_active_day: 1.0000
   not_owned_ratio: 0.5385
   basename_concentration: 0.0769
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 91
+    pushes: 89
     distinct_repos: 26
-    pushes_per_repo: 3.5000
+    pushes_per_repo: 3.4231
     active_days: 26
     repos_not_owned: 14
     not_owned_basenames: 12
@@ -129,6 +129,6 @@ repos:
 
 # cthoyt
 
-91 pushes across 26 repositories on 26 active days in the last 90 days of public GitHub push activity.
+89 pushes across 26 repositories on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cthoyt

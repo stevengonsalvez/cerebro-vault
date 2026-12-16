@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [37, 30, 5, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [48, 18, 5, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 75
+    pushes: 74
     distinct_repos: 10
     active_days: 19
     repos_not_owned: 1
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.9474
+  push_per_day: 3.8947
   repo_per_active_day: 0.5263
   not_owned_ratio: 0.1000
   basename_concentration: 0.1000
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 75
+    pushes: 74
     distinct_repos: 10
-    pushes_per_repo: 7.5000
+    pushes_per_repo: 7.4000
     active_days: 19
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -179,6 +179,6 @@ repos:
 
 # uny
 
-75 pushes across 10 repositories on 19 active days in the last 90 days of public GitHub push activity.
+74 pushes across 10 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/uny

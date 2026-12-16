@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "e6357f1e7e944cc8"
-pushes_per_week: [13, 19, 18, 14, 13, 9, 0, 0, 0, 2, 0, 1, 0]
+pushes_per_week: [14, 19, 16, 24, 7, 5, 0, 0, 0, 2, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 89
+    pushes: 88
     distinct_repos: 8
-    active_days: 31
+    active_days: 30
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.8710
-  repo_per_active_day: 0.2581
+  push_per_day: 2.9333
+  repo_per_active_day: 0.2667
   not_owned_ratio: 0.1250
   basename_concentration: 0.2500
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 89
+    pushes: 88
     distinct_repos: 8
-    pushes_per_repo: 11.1250
-    active_days: 31
+    pushes_per_repo: 11.0000
+    active_days: 30
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 31 active days in 90d — pass"
+  - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "daybook"
@@ -149,6 +149,6 @@ repos:
 
 # gandazgul
 
-89 pushes across 8 repositories on 31 active days in the last 90 days of public GitHub push activity.
+88 pushes across 8 repositories on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/gandazgul

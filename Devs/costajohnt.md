@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "2a7f0fddd2dac162"
   - "4138778ebbc75ba6"
-pushes_per_week: [28, 2, 4, 10, 1, 10, 0, 0, 1, 2, 0, 0, 0]
+pushes_per_week: [27, 2, 4, 10, 1, 10, 0, 0, 1, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -31,18 +31,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 58
-    distinct_repos: 21
+    pushes: 57
+    distinct_repos: 20
     active_days: 16
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.6250
-  repo_per_active_day: 1.3125
-  not_owned_ratio: 0.0476
-  basename_concentration: 0.0476
+  push_per_day: 3.5625
+  repo_per_active_day: 1.2500
+  not_owned_ratio: 0.0500
+  basename_concentration: 0.0500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -67,9 +67,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 58
-    distinct_repos: 21
-    pushes_per_repo: 2.7619
+    pushes: 57
+    distinct_repos: 20
+    pushes_per_repo: 2.8500
     active_days: 16
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -180,6 +180,6 @@ repos:
 
 # costajohnt
 
-58 pushes across 21 repositories on 16 active days in the last 90 days of public GitHub push activity.
+57 pushes across 20 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/costajohnt

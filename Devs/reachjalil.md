@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "fae7e9e22c64821d"
-pushes_per_week: [13, 39, 16, 13, 9, 7, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [9, 42, 12, 13, 15, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 97
-    distinct_repos: 5
-    active_days: 20
+    pushes: 92
+    distinct_repos: 4
+    active_days: 19
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.8500
-  repo_per_active_day: 0.2500
-  not_owned_ratio: 0.2000
-  basename_concentration: 0.2000
+  push_per_day: 4.8421
+  repo_per_active_day: 0.2105
+  not_owned_ratio: 0.2500
+  basename_concentration: 0.2500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 97
-    distinct_repos: 5
-    pushes_per_repo: 19.4000
-    active_days: 20
+    pushes: 92
+    distinct_repos: 4
+    pushes_per_repo: 23.0000
+    active_days: 19
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "jevlogs"
@@ -139,6 +139,6 @@ repos:
 
 # reachjalil
 
-97 pushes across 5 repositories on 20 active days in the last 90 days of public GitHub push activity.
+92 pushes across 4 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/reachjalil

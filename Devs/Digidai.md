@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [3, 5, 6, 0, 0, 3, 0, 1, 0, 4, 0, 0, 0]
+pushes_per_week: [3, 4, 6, 0, 0, 3, 0, 1, 0, 4, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 22
+    pushes: 21
     distinct_repos: 12
-    active_days: 16
+    active_days: 15
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.3750
-  repo_per_active_day: 0.7500
+  push_per_day: 1.4000
+  repo_per_active_day: 0.8000
   not_owned_ratio: 0.1667
   basename_concentration: 0.1667
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 22
+    pushes: 21
     distinct_repos: 12
-    pushes_per_repo: 1.8333
-    active_days: 16
+    pushes_per_repo: 1.7500
+    active_days: 15
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "mails-gtm-agent"
@@ -169,6 +169,6 @@ repos:
 
 # Digidai
 
-22 pushes across 12 repositories on 16 active days in the last 90 days of public GitHub push activity.
+21 pushes across 12 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Digidai

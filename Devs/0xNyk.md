@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "635453fe3b6ecc12"
-pushes_per_week: [76, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [75, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 78
+    pushes: 77
     distinct_repos: 34
-    active_days: 8
+    active_days: 7
     repos_not_owned: 9
     not_owned_basenames: 9
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 9.7500
-  repo_per_active_day: 4.2500
+  push_per_day: 11.0000
+  repo_per_active_day: 4.8571
   not_owned_ratio: 0.2647
   basename_concentration: 0.0294
   shapes: []
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 78
+    pushes: 77
     distinct_repos: 34
-    pushes_per_repo: 2.2941
-    active_days: 8
+    pushes_per_repo: 2.2647
+    active_days: 7
     repos_not_owned: 9
     not_owned_basenames: 9
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "awesome-hermes-agent"
@@ -177,6 +177,6 @@ repos:
 
 # 0xNyk
 
-78 pushes across 34 repositories on 8 active days in the last 90 days of public GitHub push activity.
+77 pushes across 34 repositories on 7 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/0xNyk

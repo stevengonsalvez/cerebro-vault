@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [13, 6, 14, 29, 0, 5, 0, 0, 1, 0, 0, 0, 2]
+pushes_per_week: [10, 6, 14, 29, 3, 2, 0, 0, 1, 0, 0, 0, 2]
 windows:
   "7d":
     pushes: 2
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 70
+    pushes: 67
     distinct_repos: 22
-    active_days: 19
+    active_days: 18
     repos_not_owned: 14
     not_owned_basenames: 11
     not_owned_owners: 10
 automation:
   state: "clear"
-  push_per_day: 3.6842
-  repo_per_active_day: 1.1579
+  push_per_day: 3.7222
+  repo_per_active_day: 1.2222
   not_owned_ratio: 0.6364
   basename_concentration: 0.0909
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 70
+    pushes: 67
     distinct_repos: 22
-    pushes_per_repo: 3.1818
-    active_days: 19
+    pushes_per_repo: 3.0455
+    active_days: 18
     repos_not_owned: 14
     not_owned_basenames: 11
     not_owned_owners: 10
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "loopbacker"
@@ -154,6 +154,6 @@ repos:
 
 # JacobCoffee
 
-70 pushes across 22 repositories on 19 active days in the last 90 days of public GitHub push activity.
+67 pushes across 22 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/JacobCoffee

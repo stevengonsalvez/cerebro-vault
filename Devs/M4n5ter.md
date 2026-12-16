@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [15, 13, 5, 4, 6, 23, 0, 1, 3, 2, 0, 1, 0]
+pushes_per_week: [17, 9, 5, 5, 12, 16, 0, 1, 3, 2, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -23,23 +23,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 4
+    pushes: 3
     distinct_repos: 1
-    active_days: 3
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 73
+    pushes: 71
     distinct_repos: 7
-    active_days: 24
+    active_days: 23
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.0417
-  repo_per_active_day: 0.2917
+  push_per_day: 3.0870
+  repo_per_active_day: 0.3043
   not_owned_ratio: 0.2857
   basename_concentration: 0.2857
   shapes: []
@@ -58,24 +58,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 4
+    pushes: 3
     distinct_repos: 1
-    pushes_per_repo: 4.0000
-    active_days: 3
+    pushes_per_repo: 3.0000
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 73
+    pushes: 71
     distinct_repos: 7
-    pushes_per_repo: 10.4286
-    active_days: 24
+    pushes_per_repo: 10.1429
+    active_days: 23
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 24 active days in 90d — pass"
+  - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "maka-artideck"
@@ -145,6 +145,6 @@ repos:
 
 # M4n5ter
 
-73 pushes across 7 repositories on 24 active days in the last 90 days of public GitHub push activity.
+71 pushes across 7 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/M4n5ter

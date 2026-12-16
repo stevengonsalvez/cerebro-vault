@@ -19,7 +19,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "234088bc43763aa2"
@@ -32,7 +32,7 @@ provenance:
   - "dae9f02535f7c22f"
   - "e6357f1e7e944cc8"
   - "edb3a626875732de"
-pushes_per_week: [27, 50, 73, 255, 10, 16, 0, 1, 5, 10, 2, 4, 0]
+pushes_per_week: [26, 55, 66, 263, 6, 12, 0, 1, 5, 10, 3, 3, 0]
 windows:
   "7d":
     pushes: 0
@@ -42,29 +42,29 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 18
+    pushes: 17
     distinct_repos: 12
-    active_days: 10
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 453
+    pushes: 450
     distinct_repos: 107
-    active_days: 45
+    active_days: 44
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 10.0667
-  repo_per_active_day: 2.3778
+  push_per_day: 10.2273
+  repo_per_active_day: 2.4318
   not_owned_ratio: 0.0093
   basename_concentration: 0.0187
   shapes:
     - "mass_self_repo"
   shape_evidence:
-    - "107 distinct repos, 1 not owned (ratio 0.0093), 10.07 pushes per active day"
+    - "107 distinct repos, 1 not owned (ratio 0.0093), 10.23 pushes per active day"
   cleared_by: "e01-fixer"
   cleared_on: "2026-08-26"
   fork_provenance: null
@@ -79,24 +79,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 18
+    pushes: 17
     distinct_repos: 12
-    pushes_per_repo: 1.5000
-    active_days: 10
+    pushes_per_repo: 1.4167
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 453
+    pushes: 450
     distinct_repos: 107
-    pushes_per_repo: 4.2336
-    active_days: 45
+    pushes_per_repo: 4.2056
+    active_days: 44
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 11 vault signal(s) — pass"
-  - "activity: 45 active days in 90d — pass"
+  - "activity: 44 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "last30days-skill"
@@ -206,6 +206,6 @@ repos:
 
 # mvanhorn
 
-453 pushes across 107 repositories on 45 active days in the last 90 days of public GitHub push activity.
+450 pushes across 107 repositories on 44 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mvanhorn

@@ -10,13 +10,14 @@ provenance_repos:
   - "openai/codex-plugin-cc"
   - "openai/codex-security"
   - "openai/openai-python"
+  - "openai/plugins"
   - "openai/skills"
   - "openai/tiktoken"
   - "openinterpreter/openinterpreter"
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "0388a4f55f4206c8"
   - "04567b42b2d69636"
@@ -33,6 +34,7 @@ provenance:
   - "31e617cdaee2087a"
   - "328a7b2dd544e188"
   - "3509861ced217170"
+  - "35451f8baa7bf512"
   - "396d5f6b9bc0a0f2"
   - "3d3fe24ae54746b9"
   - "490fc3710df8175b"
@@ -75,6 +77,7 @@ provenance:
   - "ebcfec7c9567507a"
   - "ef941f27734bd4e9"
   - "f298ad4f7ea3ce82"
+  - "f36df30631aaa417"
   - "f37003b32e1952f4"
   - "f4325bf458dce49e"
   - "f810fa430d585988"
@@ -140,7 +143,7 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
-  - "provenance: 61 vault signal(s) — pass"
+  - "provenance: 63 vault signal(s) — pass"
   - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos: []

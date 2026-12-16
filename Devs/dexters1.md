@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "d399d99ef4e490b6"
-pushes_per_week: [10, 8, 14, 1, 4, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [8, 7, 13, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 38
+    pushes: 34
     distinct_repos: 2
-    active_days: 17
+    active_days: 16
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.2353
-  repo_per_active_day: 0.1176
+  push_per_day: 2.1250
+  repo_per_active_day: 0.1250
   not_owned_ratio: 1.0000
   basename_concentration: 0.5000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 38
+    pushes: 34
     distinct_repos: 2
-    pushes_per_repo: 19.0000
-    active_days: 17
+    pushes_per_repo: 17.0000
+    active_days: 16
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 17 active days in 90d — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Task-Scheduling-Based-on-Genetic-Algorithms"
@@ -129,6 +129,6 @@ repos:
 
 # dexters1
 
-38 pushes across 2 repositories on 17 active days in the last 90 days of public GitHub push activity.
+34 pushes across 2 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/dexters1

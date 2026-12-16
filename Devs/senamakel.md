@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "8ed2cce02536b2fa"
-pushes_per_week: [139, 155, 143, 299, 118, 128, 0, 0, 2, 7, 0, 0, 1]
+pushes_per_week: [160, 145, 125, 326, 153, 66, 0, 0, 2, 7, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,22 +29,22 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 992
+    pushes: 985
     distinct_repos: 92
-    active_days: 42
+    active_days: 41
     repos_not_owned: 58
     not_owned_basenames: 46
     not_owned_owners: 13
 automation:
   state: "clear"
-  push_per_day: 23.6190
-  repo_per_active_day: 2.1905
+  push_per_day: 24.0244
+  repo_per_active_day: 2.2439
   not_owned_ratio: 0.6304
   basename_concentration: 0.0870
   shapes:
     - "high_push_rate"
   shape_evidence:
-    - "23.62 pushes per active day over 90d (992 pushes / 42 active days), above the 15 review line"
+    - "24.02 pushes per active day over 90d (985 pushes / 41 active days), above the 15 review line"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance: null
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 992
+    pushes: 985
     distinct_repos: 92
-    pushes_per_repo: 10.7826
-    active_days: 42
+    pushes_per_repo: 10.7065
+    active_days: 41
     repos_not_owned: 58
     not_owned_basenames: 46
     not_owned_owners: 13
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 42 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "lls-grh"
@@ -131,6 +131,6 @@ repos:
 
 # senamakel
 
-992 pushes across 92 repositories on 42 active days in the last 90 days of public GitHub push activity.
+985 pushes across 92 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/senamakel

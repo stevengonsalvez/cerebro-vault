@@ -10,12 +10,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "234088bc43763aa2"
   - "edb3a626875732de"
-pushes_per_week: [1, 12, 28, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 10, 28, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -32,16 +32,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 42
+    pushes: 41
     distinct_repos: 27
-    active_days: 13
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.2308
-  repo_per_active_day: 2.0769
+  push_per_day: 3.4167
+  repo_per_active_day: 2.2500
   not_owned_ratio: 0.0000
   basename_concentration: 0.0370
   shapes: []
@@ -68,16 +68,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 42
+    pushes: 41
     distinct_repos: 27
-    pushes_per_repo: 1.5556
-    active_days: 13
+    pushes_per_repo: 1.5185
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 3 vault signal(s) — pass"
-  - "activity: 13 active days in 90d — pass"
+  - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "solos"
@@ -126,6 +126,6 @@ repos:
 
 # SulimanAbdulrazzaq
 
-42 pushes across 27 repositories on 13 active days in the last 90 days of public GitHub push activity.
+41 pushes across 27 repositories on 12 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/SulimanAbdulrazzaq

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-16T07:06:46.652023+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [7, 7, 5, 4, 5, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [7, 7, 4, 5, 4, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 28
+    pushes: 27
     distinct_repos: 13
-    active_days: 20
+    active_days: 19
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.4000
-  repo_per_active_day: 0.6500
+  push_per_day: 1.4211
+  repo_per_active_day: 0.6842
   not_owned_ratio: 0.4615
   basename_concentration: 0.1538
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 28
+    pushes: 27
     distinct_repos: 13
-    pushes_per_repo: 2.1538
-    active_days: 20
+    pushes_per_repo: 2.0769
+    active_days: 19
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "fresh-inline-blame"
@@ -129,6 +129,6 @@ repos:
 
 # thedadams
 
-28 pushes across 13 repositories on 20 active days in the last 90 days of public GitHub push activity.
+27 pushes across 13 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/thedadams
