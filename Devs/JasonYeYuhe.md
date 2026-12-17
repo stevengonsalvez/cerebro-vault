@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [7, 25, 12, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 27, 10, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 50
-    distinct_repos: 11
-    active_days: 14
+    pushes: 44
+    distinct_repos: 10
+    active_days: 13
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.5714
-  repo_per_active_day: 0.7857
-  not_owned_ratio: 0.3636
-  basename_concentration: 0.0909
+  push_per_day: 3.3846
+  repo_per_active_day: 0.7692
+  not_owned_ratio: 0.4000
+  basename_concentration: 0.1000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 50
-    distinct_repos: 11
-    pushes_per_repo: 4.5455
-    active_days: 14
+    pushes: 44
+    distinct_repos: 10
+    pushes_per_repo: 4.4000
+    active_days: 13
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 14 active days in 90d — pass"
+  - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "vibing-video"
@@ -91,17 +91,17 @@ repos:
       - "threejs"
       - "video"
       - "webgl"
-    stars_fact: 1
+    stars_fact: 2
     first_seen: null
     last_push: "2026-12-09"
-  - name: "antigravity-hub"
-    title: "antigravity-hub"
+  - name: "antigravity-hud"
+    title: "antigravity-hud"
     description: "Clean, lightweight context & token dashboard for Google Antigravity (macOS-first, cross-platform)"
     language: "JavaScript"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-17"
   - name: "second-lantern"
     title: "second-lantern"
     description: "A second lantern goes and looks when an agent says it's live. A Kiro Crew app."
@@ -131,7 +131,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
   - name: "nihongo-ride"
     title: "nihongo-ride"
     description: "Nihongo Ride — macOS Japanese typing-practice app. Site, privacy policy & support."
@@ -144,6 +144,6 @@ repos:
 
 # JasonYeYuhe
 
-50 pushes across 11 repositories on 14 active days in the last 90 days of public GitHub push activity.
+44 pushes across 10 repositories on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/JasonYeYuhe

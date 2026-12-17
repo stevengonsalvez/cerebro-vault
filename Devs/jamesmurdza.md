@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [5, 24, 1, 4, 8, 10, 0, 0, 0, 2, 0, 0, 0]
+pushes_per_week: [0, 24, 1, 4, 9, 9, 0, 0, 0, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 54
-    distinct_repos: 6
-    active_days: 17
+    pushes: 49
+    distinct_repos: 5
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.1765
-  repo_per_active_day: 0.3529
+  push_per_day: 3.2667
+  repo_per_active_day: 0.3333
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1667
+  basename_concentration: 0.2000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,26 +65,42 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 54
-    distinct_repos: 6
-    pushes_per_repo: 9.0000
-    active_days: 17
+    pushes: 49
+    distinct_repos: 5
+    pushes_per_repo: 9.8000
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 17 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "awesome-ai-sandboxes"
+    title: "awesome-ai-sandboxes"
+    description: "Curated list of sandboxes for running AI agents."
+    language: null
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "sagemath-notebook-setup"
+    title: "sagemath-notebook-setup"
+    description: null
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
   - name: "awesome-ai-devtools"
     title: "awesome-ai-devtools"
     description: "Curated list of AI-powered developer tools."
     language: null
     topics: []
-    stars_fact: 4005
+    stars_fact: 4007
     first_seen: null
-    last_push: "2026-08-27"
+    last_push: "2026-12-16"
   - name: "background-agents"
     title: "background-agents"
     description: "Run AI coding agents in isolated sandboxes connected to your GitHub repositories"
@@ -96,15 +112,7 @@ repos:
       - "opencode"
     stars_fact: 94
     first_seen: null
-    last_push: "2026-12-08"
-  - name: "sagemath-notebook-setup"
-    title: "sagemath-notebook-setup"
-    description: null
-    language: "Shell"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-12-17"
   - name: "jamesmurdza"
     title: "jamesmurdza"
     description: null
@@ -121,18 +129,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-09"
-  - name: "github-semantic-search-pipeline"
-    title: "github-semantic-search-pipeline"
-    description: "A durable pipeline that indexes every issue and comment in a GitHub repo."
-    language: "Python"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-10-31"
 ---
 
 # jamesmurdza
 
-54 pushes across 6 repositories on 17 active days in the last 90 days of public GitHub push activity.
+49 pushes across 5 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jamesmurdza

@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "24e1aea537d2f659"
-pushes_per_week: [5, 3, 0, 10, 4, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [7, 1, 2, 8, 4, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -98,9 +98,9 @@ repos:
       - "prompt-injection"
       - "secret-scanning"
       - "typescript"
-    stars_fact: 261
+    stars_fact: 264
     first_seen: "2026-11-06T07:00:54.836294+00:00"
-    last_push: "2026-12-03"
+    last_push: "2026-12-16"
   - name: "stroq-action"
     title: "stroq-action"
     description: "Fails a pull request that adds hooks, MCP servers, editor tasks or settings that an AI coding agent or editor runs by itself."
@@ -124,7 +124,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
   - name: "halyk-covenant"
     title: "halyk-covenant"
     description: "Covenant compliance pipeline for the Halyk AI Challenge — reads messy financial documents and decides breach / actual / evidence per covenant. 35/36 on the public set."

@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [0, 0, 0, 5, 1, 6, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 5, 0, 1, 6, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,6 +78,14 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "threecoasts"
+    title: "threecoasts"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "alitone"
     title: "alitone"
     description: null
@@ -93,7 +101,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-17"
+    last_push: "2026-12-14"
   - name: "abyssal-garden-gpt62-sol-high-tst"
     title: "abyssal-garden-gpt62-sol-high-tst"
     description: null
@@ -118,14 +126,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-04"
-  - name: "woodz_witch_fashion"
-    title: "woodz_witch_fashion"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-02"
 ---
 
 # ToniDonDoni

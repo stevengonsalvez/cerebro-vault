@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4138778ebbc75ba6"
 pushes_per_week: [13, 9, 10, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "coderats"
+    title: "coderats"
+    description: "Treino diário de programação competitiva com desafios, equipes, sequências e estatísticas."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-17"
   - name: "lstm-energia-pjme"
     title: "lstm-energia-pjme"
     description: "LSTM para prever o consumo horário de energia (PJM East) — comparação de janelas de 24h e 168h. Trabalho de ML/CC6NA."
@@ -108,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-17"
   - name: "de-la-do-para"
     title: "de-la-do-para"
     description: "De Lá do Pará — loja de produtos paraenses (Spring Boot + Angular, checkout confiável com Kafka). Portfólio local, demonstração."
@@ -117,14 +125,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-16"
-  - name: "triagem-guiada"
-    title: "triagem-guiada"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-10"
 ---
 
 # Gaalbu

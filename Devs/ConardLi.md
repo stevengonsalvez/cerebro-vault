@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "593d8a1dc9504a09"
 pushes_per_week: [0, 3, 6, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0]
@@ -88,9 +88,25 @@ repos:
       - "rag"
       - "skills"
       - "web-design"
-    stars_fact: 16456
+    stars_fact: 16860
     first_seen: "2026-08-27T06:00:05.568199+00:00"
-    last_push: "2026-11-19"
+    last_push: "2026-12-13"
+  - name: "electron-react"
+    title: "electron-react"
+    description: "Scaffolding project built by electron + react + React-Router + mobx + webpack (with example DEMO)"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 633
+    first_seen: null
+    last_push: "2020-07-07"
+  - name: "awesome-coding-js"
+    title: "awesome-coding-js"
+    description: "Algorithms and data structures implemented in JavaScript, with detailed explanations and tutorials"
+    language: null
+    topics: []
+    stars_fact: 3279
+    first_seen: null
+    last_push: "2024-01-10"
   - name: "easy-dataset"
     title: "easy-dataset"
     description: "A powerful tool for creating datasets for LLM fine-tuning 、RAG and Eval"
@@ -101,41 +117,25 @@ repos:
       - "javascript"
       - "llm"
       - "rag"
-    stars_fact: 15170
+    stars_fact: 15181
     first_seen: null
     last_push: "2026-05-01"
-  - name: "easy-llm-cli"
-    title: "easy-llm-cli"
-    description: "An open-source AI agent that is compatible with multiple LLM models"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1315
-    first_seen: null
-    last_push: "2026-02-05"
   - name: "easy-learn-ai"
     title: "easy-learn-ai"
     description: "Easy-to-understand AI learning resources for beginners."
     language: "HTML"
     topics: []
-    stars_fact: 1463
+    stars_fact: 1470
     first_seen: null
-    last_push: "2026-07-12"
-  - name: "rag-skill"
-    title: "rag-skill"
-    description: "A Skill dedicated to local knowledge base retrieval"
-    language: "Python"
+    last_push: "2026-12-14"
+  - name: "reacticle"
+    title: "reacticle"
+    description: "An HTML article protocol for the AI era — instead of letting AI hand-write raw HTML, give it a constrained, semantic React component contract that produces stable, beautiful, interactive, self-contained HTML articles and reports."
+    language: "TypeScript"
     topics: []
-    stars_fact: 727
+    stars_fact: 103
     first_seen: null
-    last_push: "2026-04-25"
-  - name: "electron-react"
-    title: "electron-react"
-    description: "Scaffolding project built by electron + react + React-Router + mobx + webpack (with example DEMO)"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 635
-    first_seen: null
-    last_push: "2020-07-07"
+    last_push: "2026-06-10"
 ---
 
 # ConardLi

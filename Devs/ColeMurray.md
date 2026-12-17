@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "8311cfc3055f8fea"
-pushes_per_week: [24, 19, 18, 8, 4, 5, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [24, 20, 16, 8, 4, 5, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 78
+    pushes: 77
     distinct_repos: 2
     active_days: 23
     repos_not_owned: 1
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.3913
+  push_per_day: 3.3478
   repo_per_active_day: 0.0870
   not_owned_ratio: 0.5000
   basename_concentration: 1.0000
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 78
+    pushes: 77
     distinct_repos: 2
-    pushes_per_repo: 39.0000
+    pushes_per_repo: 38.5000
     active_days: 23
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -77,22 +77,6 @@ reasons:
   - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "claude-code-otel"
-    title: "claude-code-otel"
-    description: "A comprehensive observability solution for monitoring Claude Code usage, performance, and costs."
-    language: "Makefile"
-    topics: []
-    stars_fact: 528
-    first_seen: null
-    last_push: "2025-06-17"
-  - name: "aws-rag-application"
-    title: "aws-rag-application"
-    description: "An example AWS RAG application using Bedrock embeddings and LLMs"
-    language: "Python"
-    topics: []
-    stars_fact: 44
-    first_seen: null
-    last_push: "2026-01-16"
   - name: "medium-facenet-tutorial"
     title: "medium-facenet-tutorial"
     description: "Facial Recognition Pipeline using Dlib and Tensorflow"
@@ -104,9 +88,25 @@ repos:
       - "python3"
       - "tensorflow"
       - "tensorflow-tutorials"
-    stars_fact: 221
+    stars_fact: 220
     first_seen: null
     last_push: "2023-03-24"
+  - name: "claude-code-otel"
+    title: "claude-code-otel"
+    description: "A comprehensive observability solution for monitoring Claude Code usage, performance, and costs."
+    language: "Makefile"
+    topics: []
+    stars_fact: 530
+    first_seen: null
+    last_push: "2025-06-17"
+  - name: "aws-rag-application"
+    title: "aws-rag-application"
+    description: "An example AWS RAG application using Bedrock embeddings and LLMs"
+    language: "Python"
+    topics: []
+    stars_fact: 43
+    first_seen: null
+    last_push: "2026-01-16"
   - name: "moondream-mcp"
     title: "moondream-mcp"
     description: "Moondream MCP Server in Python"
@@ -139,6 +139,6 @@ repos:
 
 # ColeMurray
 
-78 pushes across 2 repositories on 23 active days in the last 90 days of public GitHub push activity.
+77 pushes across 2 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ColeMurray

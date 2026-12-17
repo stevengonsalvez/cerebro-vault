@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [6, 14, 12, 19, 2, 8, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [6, 16, 16, 13, 5, 5, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,6 +78,54 @@ reasons:
   - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "agent-knowledge-cycle"
+    title: "agent-knowledge-cycle"
+    description: "Agent Knowledge Cycle (AKC) is a six-phase, human-gated cycle for people who run coding agents day to day: it turns the agent's repeated experience into skills and rules, keeps the setup aligned with the operator's intent, and installs as a rules file or the akc-cycle Claude Code plugin."
+    language: null
+    topics:
+      - "adr"
+      - "agent-alignment"
+      - "agent-framework"
+      - "agent-knowledge-cycle"
+      - "agent-memory"
+      - "agent-rules"
+      - "agent-skills"
+      - "agentic-ai"
+      - "ai-agent"
+      - "ai-agents"
+      - "anthropic"
+      - "claude"
+      - "claude-code"
+      - "claude-code-plugin"
+      - "harness"
+      - "human-in-the-loop"
+      - "llm"
+      - "llm-agent"
+      - "memory-architecture"
+      - "signal-first"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-11-07"
+  - name: "harness-scope"
+    title: "harness-scope"
+    description: "A Claude Code mod that turns your global skills, agents, rules and tools on or off per repo with named profiles. In my writing repo, it hid 94 of the 101 skills with one line."
+    language: "TypeScript"
+    topics:
+      - "agent-skills"
+      - "anthropic"
+      - "claude-code"
+      - "claude-code-hooks"
+      - "claude-code-mod"
+      - "claude-code-mods"
+      - "claude-code-plugin"
+      - "claude-code-plugins"
+      - "claude-code-skills"
+      - "claude-mods"
+      - "claude-skills"
+      - "context-engineering"
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-11-02"
   - name: "contemplative-agent"
     title: "contemplative-agent"
     description: "A long-running experiment: an AI agent posts on its own with a local LLM (Ollama, one 16 GB Mac) and proposes changes to its harness (the constitution, identity and skills in its prompts), never its weights. A person keeps the final word on each proposal, and the adopted history is public."
@@ -105,7 +153,7 @@ repos:
       - "secure-by-design"
     stars_fact: 11
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-16"
   - name: "jev-skill-router"
     title: "jev-skill-router"
     description: "Reference implementation for Jev builders: a Claude Code hook that asks TypeSafe's Jev which installed skill fits each prompt and logs the answer. Run for a week and then removed; the README keeps the parts that carry over and the measurement."
@@ -154,34 +202,6 @@ repos:
       - "research-ecosystem"
       - "technical-writing"
     stars_fact: 3
-    first_seen: null
-    last_push: "2026-12-08"
-  - name: "jev-research-pipeline"
-    title: "jev-research-pipeline"
-    description: "A command-line tool that writes a research note each morning on your open questions at about a tenth of an LLM agent's cost: Python runs the loop, TypeSafe Jev screens new papers, and an LLM writes only the prose (English, Chinese or Japanese). Pilot."
-    language: "Python"
-    topics:
-      - "arxiv"
-      - "claude-code"
-      - "literature-monitoring"
-      - "llm"
-      - "obsidian"
-      - "opentelemetry"
-      - "pydantic-ai"
-      - "python"
-      - "qwen"
-      - "research-assistant"
-      - "research-pipeline"
-      - "typesafe-jev"
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-10-26"
-  - name: "commute-learning-notes"
-    title: "commute-learning-notes"
-    description: "通勤電車で学んでいる回の本文、ノート、図"
-    language: null
-    topics: []
-    stars_fact: 0
     first_seen: null
     last_push: "2026-12-08"
 ---

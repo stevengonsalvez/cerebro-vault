@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [1, 4, 4, 6, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 4, 5, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -104,7 +104,7 @@ repos:
       - "undergraduate"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-12"
   - name: "dotfiles"
     title: "dotfiles"
     description: "my macOS development environment — Stow-managed, one-line installer."

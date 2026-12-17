@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [3, 18, 16, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 19, 16, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 40
+    pushes: 39
     distinct_repos: 1
-    active_days: 14
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.8571
-  repo_per_active_day: 0.0714
+  push_per_day: 3.0000
+  repo_per_active_day: 0.0769
   not_owned_ratio: 0.0000
   basename_concentration: 1.0000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 40
+    pushes: 39
     distinct_repos: 1
-    pushes_per_repo: 40.0000
-    active_days: 14
+    pushes_per_repo: 39.0000
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 14 active days in 90d — pass"
+  - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "aster"
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-16"
   - name: "wecom-alert-suite"
     title: "wecom-alert-suite"
     description: "WeCom (企业微信) local chat history read-only decrypt & query toolkit for Windows — agent skill included. For personal backup & security research only."
@@ -115,7 +115,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-11"
   - name: "talk2role"
     title: "talk2role"
     description: "Talk2Role: Doubao-powered real-time voice role agent"
@@ -136,6 +136,6 @@ repos:
 
 # 99Gaoxiaoqi
 
-40 pushes across 1 repository on 14 active days in the last 90 days of public GitHub push activity.
+39 pushes across 1 repository on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/99Gaoxiaoqi

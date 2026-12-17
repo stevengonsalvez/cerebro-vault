@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "3c90af76cbde0363"
   - "c489e6fb5febf2ab"
-pushes_per_week: [13, 19, 9, 3, 0, 0, 0, 0, 0, 1, 0, 0, 1]
+pushes_per_week: [12, 23, 4, 3, 0, 0, 0, 0, 0, 1, 0, 1, 0]
 windows:
   "7d":
     pushes: 1
@@ -31,16 +31,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 46
+    pushes: 44
     distinct_repos: 21
-    active_days: 12
+    active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.8333
-  repo_per_active_day: 1.7500
+  push_per_day: 4.0000
+  repo_per_active_day: 1.9091
   not_owned_ratio: 0.0000
   basename_concentration: 0.0476
   shapes: []
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 46
+    pushes: 44
     distinct_repos: 21
-    pushes_per_repo: 2.1905
-    active_days: 12
+    pushes_per_repo: 2.0952
+    active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "yretain"
@@ -131,6 +131,6 @@ repos:
 
 # chethanuk
 
-46 pushes across 21 repositories on 12 active days in the last 90 days of public GitHub push activity.
+44 pushes across 21 repositories on 11 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/chethanuk

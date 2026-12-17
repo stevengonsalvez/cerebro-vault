@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
@@ -78,6 +78,14 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "reviewer-agent-public"
+    title: "reviewer-agent-public"
+    description: "Deep-reviewer agent core and benchmark: sanitized public snapshot"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "sweep"
     title: "sweep"
     description: "Native macOS cleanup utility in SwiftUI: junk scan, uninstaller, malware check with Apple's XProtect rules, and a menu bar health panel"
@@ -93,7 +101,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-16"
   - name: "sealflare"
     title: "sealflare"
     description: null
@@ -119,7 +127,7 @@ repos:
       - "tauri"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-16"
   - name: "homebrew-tap"
     title: "homebrew-tap"
     description: "Homebrew tap for Zorvo, a Mac app for Claude Code, Codex, Qwen Code and other ACP agents"
@@ -128,26 +136,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-22"
-  - name: "nervo"
-    title: "nervo"
-    description: "One Reactive loop for cross-chain arbitrage on Base Sepolia and stop-losses on Unichain Sepolia, decided on Lasna with no bot. Median 1.6 s over 73 callbacks. Reactive Omni Buildathon, Every Second Counts."
-    language: "TypeScript"
-    topics:
-      - "arbitrage"
-      - "base"
-      - "cross-chain"
-      - "defi"
-      - "foundry"
-      - "hackathon"
-      - "nextjs"
-      - "reactive-contracts"
-      - "reactive-network"
-      - "solidity"
-      - "stop-loss"
-      - "unichain"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-08"
 ---
 
 # zakyirsyaad

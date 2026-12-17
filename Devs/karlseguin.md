@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "3fbb0d0462685f17"
-pushes_per_week: [8, 11, 19, 18, 6, 5, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [10, 10, 20, 15, 7, 4, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 68
+    pushes: 67
     distinct_repos: 15
     active_days: 27
     repos_not_owned: 9
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 2.5185
+  push_per_day: 2.4815
   repo_per_active_day: 0.5556
   not_owned_ratio: 0.6000
   basename_concentration: 0.3333
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 68
+    pushes: 67
     distinct_repos: 15
-    pushes_per_repo: 4.5333
+    pushes_per_repo: 4.4667
     active_days: 27
     repos_not_owned: 9
     not_owned_basenames: 4
@@ -77,56 +77,6 @@ reasons:
   - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "zqlite.zig"
-    title: "zqlite.zig"
-    description: "A thin SQLite wrapper for Zig"
-    language: "C"
-    topics:
-      - "sqlite3"
-      - "zig"
-      - "zig-library"
-      - "zig-package"
-    stars_fact: 219
-    first_seen: null
-    last_push: "2026-11-19"
-  - name: "cache.zig"
-    title: "cache.zig"
-    description: "A thread-safe, expiration-aware, LRU cache for Zig"
-    language: "Zig"
-    topics:
-      - "cache"
-      - "caching-library"
-      - "lru-cache"
-      - "zig"
-      - "zig-library"
-      - "zig-package"
-    stars_fact: 96
-    first_seen: null
-    last_push: "2026-10-05"
-  - name: "zuckdb.zig"
-    title: "zuckdb.zig"
-    description: "A DuckDB driver for Zig"
-    language: "C"
-    topics:
-      - "duckdb"
-      - "duckdb-driver"
-      - "zig"
-      - "zig-library"
-      - "zig-package"
-    stars_fact: 192
-    first_seen: null
-    last_push: "2026-10-04"
-  - name: "validate.zig"
-    title: "validate.zig"
-    description: "A validation framework for Zig"
-    language: "Zig"
-    topics:
-      - "validation-library"
-      - "zig"
-      - "zig-library"
-    stars_fact: 39
-    first_seen: null
-    last_push: "2026-04-18"
   - name: "http.zig"
     title: "http.zig"
     description: "An HTTP/1.1 server for zig"
@@ -136,9 +86,41 @@ repos:
       - "zig"
       - "zig-library"
       - "zig-package"
-    stars_fact: 1645
+    stars_fact: 1652
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-14"
+  - name: "pg.zig"
+    title: "pg.zig"
+    description: "Native PostgreSQL driver / client for Zig"
+    language: "Zig"
+    topics:
+      - "postgresql-client"
+      - "zig"
+      - "zig-library"
+      - "zig-package"
+    stars_fact: 611
+    first_seen: null
+    last_push: "2026-11-22"
+  - name: "the-little-redis-book"
+    title: "the-little-redis-book"
+    description: null
+    language: "TeX"
+    topics: []
+    stars_fact: 1463
+    first_seen: null
+    last_push: "2025-07-10"
+  - name: "smtp_client.zig"
+    title: "smtp_client.zig"
+    description: "SMTP client for Zig"
+    language: "Zig"
+    topics:
+      - "smtp-client"
+      - "zig"
+      - "zig-library"
+      - "zig-package"
+    stars_fact: 44
+    first_seen: null
+    last_push: "2026-05-23"
   - name: "facetdb"
     title: "facetdb"
     description: "An embedded database for faceted search"
@@ -147,13 +129,25 @@ repos:
       - "embedded-database"
       - "search-engine"
       - "zig"
-    stars_fact: 5
+    stars_fact: 4
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-13"
+  - name: "websocket.zig"
+    title: "websocket.zig"
+    description: "A websocket implementation for zig"
+    language: "Zig"
+    topics:
+      - "websocket"
+      - "zig"
+      - "zig-library"
+      - "zig-package"
+    stars_fact: 533
+    first_seen: null
+    last_push: "2026-12-12"
 ---
 
 # karlseguin
 
-68 pushes across 15 repositories on 27 active days in the last 90 days of public GitHub push activity.
+67 pushes across 15 repositories on 27 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/karlseguin

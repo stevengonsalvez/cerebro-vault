@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [11, 20, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 20, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 34
+    pushes: 26
     distinct_repos: 3
-    active_days: 8
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.2500
-  repo_per_active_day: 0.3750
+  push_per_day: 3.7143
+  repo_per_active_day: 0.4286
   not_owned_ratio: 0.0000
   basename_concentration: 0.3333
   shapes: []
@@ -65,18 +65,42 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 34
+    pushes: 26
     distinct_repos: 3
-    pushes_per_repo: 11.3333
-    active_days: 8
+    pushes_per_repo: 8.6667
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ExamReflex"
+    title: "ExamReflex"
+    description: "Un-Training the Exam Reflex: 17.39M single-pass L30-37 LoRA, two-sided Goldilocks datasets, and pre-registered GPQA Transferable vs. Arcane scorer for DeepSeek-V4.1-Flash"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "spark-ds41f-loop-data"
+    title: "spark-ds41f-loop-data"
+    description: "Stage 1 on-policy datasets & receipts for DeepSeek-V4.1-Flash — continued in JordiPosthumus/ExamReflex"
+    language: "Python"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-13"
+  - name: "dsv41-loop-train"
+    title: "dsv41-loop-train"
+    description: "Stage 1 recurrent-loop SFT & DPO exploration on DeepSeek-V4.1-Flash — continued in JordiPosthumus/ExamReflex"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "drama3-mac"
     title: "drama3-mac"
     description: "Fish Audio Drama 3 (35B MoE TTS) ported to Apple Silicon — MLX backbone + audio tower, PyTorch DAC codec, fully local. First open Mac/MLX port."
@@ -91,22 +115,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-10-16"
-  - name: "dsv41-loop-train"
-    title: "dsv41-loop-train"
-    description: "Clean-room Wilks-20 data curation, recurrent Loop SFT, monotonic conciseness DPO, and deterministic evals for DeepSeek-V4.1-Flash"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-08"
-  - name: "spark-ds41f-loop-data"
-    title: "spark-ds41f-loop-data"
-    description: "License-clean (MIT/Apache-2.0/CC-BY-4.0) verified on-policy dataset & reproduction scripts for 5-target fused-friendly DeepSeek-V4.1 recurrent-depth loop adapters on spark-ds41f"
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-08"
   - name: "star-gate"
     title: "star-gate"
     description: "Continuity door, recipe-aware router, and Rings console built for Christopher Owen's spark-ds41f (DeepSeek-V4.1-Flash on DGX Spark TP3/TP4 rings)."
@@ -138,18 +146,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-02"
-  - name: "pi-quiet-tools"
-    title: "pi-quiet-tools"
-    description: "4-level tool display for the pi coding agent TUI: name / none / collapsed / full. Cycle with ctrl+shift+o."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-15"
 ---
 
 # JordiPosthumus
 
-34 pushes across 3 repositories on 8 active days in the last 90 days of public GitHub push activity.
+26 pushes across 3 repositories on 7 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/JordiPosthumus

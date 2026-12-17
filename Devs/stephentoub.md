@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "30c775fdbb4f52bd"
   - "f4e0adf84666b0c9"
@@ -79,20 +79,12 @@ reasons:
   - "activity: 4 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
-  - name: "agent-framework"
-    title: "agent-framework"
-    description: "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET."
-    language: "Python"
-    topics: []
-    stars_fact: 9
-    first_seen: null
-    last_push: "2026-02-11"
   - name: "MidiSharp"
     title: "MidiSharp"
     description: "C# library for reading, writing, and manipulating MIDI (*.mid) files."
     language: "C#"
     topics: []
-    stars_fact: 98
+    stars_fact: 99
     first_seen: null
     last_push: "2018-01-20"
   - name: "playground"

@@ -10,36 +10,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [22, 8, 21, 13, 11, 8, 0, 7, 3, 15, 2, 5, 15]
+pushes_per_week: [23, 5, 18, 13, 11, 8, 6, 1, 3, 15, 2, 17, 14]
 windows:
   "7d":
-    pushes: 15
-    distinct_repos: 2
-    active_days: 2
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 26
+    distinct_repos: 3
+    active_days: 5
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
-    pushes: 38
+    pushes: 48
     distinct_repos: 3
-    active_days: 11
+    active_days: 13
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 130
+    pushes: 136
     distinct_repos: 15
-    active_days: 39
+    active_days: 41
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.3333
-  repo_per_active_day: 0.3846
+  push_per_day: 3.3171
+  repo_per_active_day: 0.3659
   not_owned_ratio: 0.3333
   basename_concentration: 0.1333
   shapes: []
@@ -50,50 +50,50 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 15
-    distinct_repos: 2
-    pushes_per_repo: 7.5000
-    active_days: 2
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 26
+    distinct_repos: 3
+    pushes_per_repo: 8.6667
+    active_days: 5
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
-    pushes: 38
+    pushes: 48
     distinct_repos: 3
-    pushes_per_repo: 12.6667
-    active_days: 11
+    pushes_per_repo: 16.0000
+    active_days: 13
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 130
+    pushes: 136
     distinct_repos: 15
-    pushes_per_repo: 8.6667
-    active_days: 39
+    pushes_per_repo: 9.0667
+    active_days: 41
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 39 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "mesh"
-    title: "mesh"
-    description: "Tiny native binary that joins your devices into an opencode mesh"
-    language: "Rust"
+  - name: "opencode-ralph"
+    title: "opencode-ralph"
+    description: "Ralph Driven Development using OpenCode SDK and OpenTUI"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 131
+    first_seen: null
+    last_push: "2026-01-06"
+  - name: "playsrc"
+    title: "playsrc"
+    description: "Play Team Fortress 2 in the browser"
+    language: "TypeScript"
     topics: []
     stars_fact: 34
     first_seen: null
-    last_push: "2026-11-05"
-  - name: "openeval"
-    title: "openeval"
-    description: "Typed prompt-and-judge SDK, CLI, and evidence viewer for agent evaluations"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 79
-    first_seen: null
-    last_push: "2026-10-05"
+    last_push: "2026-09-01"
   - name: "BlazorClickerGame"
     title: "BlazorClickerGame"
     description: "Game demo for NDC Sydney 2024"
@@ -102,34 +102,34 @@ repos:
     stars_fact: 4
     first_seen: null
     last_push: "2024-11-24"
-  - name: "IMDb"
-    title: "IMDb"
-    description: "My own IMDb dataset importer - loads into a Marten DB document store."
-    language: "C#"
-    topics: []
-    stars_fact: 33
-    first_seen: null
-    last_push: "2021-10-19"
-  - name: "playsrc"
-    title: "playsrc"
-    description: "Play Team Fortress 2 in the browser"
+  - name: "opencode-desktop-extensions"
+    title: "opencode-desktop-extensions"
+    description: "Mod loader for OpenCode Desktop"
     language: "TypeScript"
     topics: []
-    stars_fact: 33
+    stars_fact: 21
     first_seen: null
-    last_push: "2026-09-01"
+    last_push: "2026-09-08"
   - name: "dotnet-opencode"
     title: "dotnet-opencode"
     description: "A 1:1 OpenCode V2 port in C# and .NET 11, currently in development."
     language: "C#"
     topics: []
-    stars_fact: 81
+    stars_fact: 82
     first_seen: null
     last_push: "2026-09-05"
+  - name: "mesh"
+    title: "mesh"
+    description: "Tiny native binary that joins your devices into an opencode mesh"
+    language: "Rust"
+    topics: []
+    stars_fact: 34
+    first_seen: null
+    last_push: "2026-12-11"
 ---
 
 # Hona
 
-130 pushes across 15 repositories on 39 active days in the last 90 days of public GitHub push activity.
+136 pushes across 15 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Hona

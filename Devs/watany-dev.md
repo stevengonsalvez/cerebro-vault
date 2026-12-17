@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [37, 33, 26, 21, 6, 10, 0, 0, 6, 0, 0, 0, 0]
+pushes_per_week: [41, 29, 27, 20, 6, 10, 0, 0, 6, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,6 +82,38 @@ reasons:
   - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "cdk-likec4"
+    title: "cdk-likec4"
+    description: "Credential-free AWS CDK + LikeC4 TypeScript baseline with PBT, mutation testing and tla-ts formal checks"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "ptuf"
+    title: "ptuf"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 14
+    first_seen: null
+    last_push: "2026-12-13"
+  - name: "chokkin"
+    title: "chokkin"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "jujutsu-soccer"
+    title: "jujutsu-soccer"
+    description: "呪術サッカー — ゲーム開発用リポジトリ"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "lazycodecommit"
     title: "lazycodecommit"
     description: null
@@ -89,7 +121,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-13"
   - name: "wisp-and-lantern"
     title: "wisp-and-lantern"
     description: null
@@ -97,39 +129,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-06"
-  - name: "chokkin"
-    title: "chokkin"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-04"
-  - name: "cdk-likec4"
-    title: "cdk-likec4"
-    description: "Credential-free AWS CDK + LikeC4 TypeScript baseline with PBT, mutation testing and tla-ts formal checks"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-06"
-  - name: "seminar-agentic-coding-handson-public"
-    title: "seminar-agentic-coding-handson-public"
-    description: "Agentic Coding講座（SBクリエイティブ）ハンズオン用リポジトリ"
-    language: "HTML"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-19"
-  - name: "cf2router"
-    title: "cf2router"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-19"
+    last_push: "2026-12-13"
 ---
 
 # watany-dev

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [11, 24, 11, 22, 1, 0, 0, 0, 0, 1, 0, 0, 2]
+pushes_per_week: [9, 26, 10, 21, 1, 0, 0, 0, 0, 1, 0, 2, 0]
 windows:
   "7d":
     pushes: 2
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 72
-    distinct_repos: 44
-    active_days: 20
+    pushes: 70
+    distinct_repos: 43
+    active_days: 19
     repos_not_owned: 14
     not_owned_basenames: 13
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 3.6000
-  repo_per_active_day: 2.2000
-  not_owned_ratio: 0.3182
-  basename_concentration: 0.0455
+  push_per_day: 3.6842
+  repo_per_active_day: 2.2632
+  not_owned_ratio: 0.3256
+  basename_concentration: 0.0465
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,18 +65,34 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 72
-    distinct_repos: 44
-    pushes_per_repo: 1.6364
-    active_days: 20
+    pushes: 70
+    distinct_repos: 43
+    pushes_per_repo: 1.6279
+    active_days: 19
     repos_not_owned: 14
     not_owned_basenames: 13
     not_owned_owners: 7
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "rust-uov"
+    title: "rust-uov"
+    description: "UOV (Unbalanced Oil and Vinegar) post-quantum signatures for Rust."
+    language: "Rust"
+    topics:
+      - "multivariate"
+      - "post-quantum"
+      - "pqc"
+      - "pqc-migration"
+      - "pqc-readiness"
+      - "pqcrypto"
+      - "signature"
+      - "uov"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-17"
   - name: "minisign"
     title: "minisign"
     description: "A dead simple tool to sign files and verify digital signatures."
@@ -89,36 +105,9 @@ repos:
       - "pgp"
       - "signatures"
       - "zig-package"
-    stars_fact: 2977
+    stars_fact: 2991
     first_seen: null
     last_push: "2026-12-08"
-  - name: "dsvpn"
-    title: "dsvpn"
-    description: "A Dead Simple VPN."
-    language: "C"
-    topics:
-      - "privacy"
-      - "reallysimple"
-      - "simple"
-      - "vpn"
-    stars_fact: 5931
-    first_seen: null
-    last_push: "2026-12-02"
-  - name: "zig-minisign"
-    title: "zig-minisign"
-    description: "Minisign 2 (Zig implementation)"
-    language: "Zig"
-    topics:
-      - "crypto"
-      - "minisign"
-      - "minisign2"
-      - "post-quantum-cryptography"
-      - "signatures"
-      - "zig"
-      - "zig-package"
-    stars_fact: 191
-    first_seen: null
-    last_push: "2026-12-07"
   - name: "libsodium"
     title: "libsodium"
     description: "A modern, portable, easy to use crypto library."
@@ -128,39 +117,50 @@ repos:
       - "crypto"
       - "cryptography"
       - "zig-package"
-    stars_fact: 14111
+    stars_fact: 14123
     first_seen: null
-    last_push: "2026-12-08"
-  - name: "boringssl-wasm"
-    title: "boringssl-wasm"
-    description: "BoringSSL for WebAssembly/WASI"
-    language: "Zig"
-    topics:
-      - "boringssl"
-      - "wasi"
-      - "wasm"
-      - "webassembly"
-    stars_fact: 76
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "iptoasn-webservice"
-    title: "iptoasn-webservice"
-    description: "Web service to map IP addresses to AS information, using iptoasn.com"
+    last_push: "2026-12-16"
+  - name: "rust-sieve-cache"
+    title: "rust-sieve-cache"
+    description: "SIEVE cache replacement policy for Rust."
     language: "Rust"
     topics:
-      - "as"
-      - "asn"
-      - "bgp"
-      - "ip"
-      - "ip2asn"
-      - "iptoasn"
-    stars_fact: 340
+      - "cache"
+      - "caching"
+      - "lru"
+      - "policy"
+      - "replacement"
+      - "rust"
+      - "sieve"
+      - "sieve-cache"
+    stars_fact: 33
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-10"
+  - name: "libsodium.js"
+    title: "libsodium.js"
+    description: "libsodium compiled to Webassembly and pure JavaScript, with convenient wrappers."
+    language: "HTML"
+    topics:
+      - "crypto"
+      - "cryptography"
+      - "javascript"
+      - "libsodium"
+      - "webassembly"
+    stars_fact: 1170
+    first_seen: null
+    last_push: "2026-12-13"
+  - name: "zig-faest"
+    title: "zig-faest"
+    description: "FAEST implementation in Zig."
+    language: "Zig"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
 ---
 
 # jedisct1
 
-72 pushes across 44 repositories on 20 active days in the last 90 days of public GitHub push activity.
+70 pushes across 43 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jedisct1

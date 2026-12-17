@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "83e0e833f0504fcd"
-pushes_per_week: [3, 6, 1, 3, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 7, 0, 3, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
-    distinct_repos: 7
-    active_days: 9
-    repos_not_owned: 5
-    not_owned_basenames: 5
-    not_owned_owners: 2
+    pushes: 13
+    distinct_repos: 6
+    active_days: 8
+    repos_not_owned: 4
+    not_owned_basenames: 4
+    not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.5556
-  repo_per_active_day: 0.7778
-  not_owned_ratio: 0.7143
-  basename_concentration: 0.2857
+  push_per_day: 1.6250
+  repo_per_active_day: 0.7500
+  not_owned_ratio: 0.6667
+  basename_concentration: 0.1667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,38 +65,18 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
-    distinct_repos: 7
-    pushes_per_repo: 2.0000
-    active_days: 9
-    repos_not_owned: 5
-    not_owned_basenames: 5
-    not_owned_owners: 2
+    pushes: 13
+    distinct_repos: 6
+    pushes_per_repo: 2.1667
+    active_days: 8
+    repos_not_owned: 4
+    not_owned_basenames: 4
+    not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 9 active days in 90d — pass"
+  - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "40-questions"
-    title: "40-questions"
-    description: "Questions that I ask myself at the end of each year and each decade."
-    language: null
-    topics: []
-    stars_fact: 1987
-    first_seen: null
-    last_push: "2026-03-09"
-  - name: "kepano-obsidian"
-    title: "kepano-obsidian"
-    description: "My personal Obsidian vault template. A bottom-up approach to note-taking and organizing things I am interested in."
-    language: null
-    topics:
-      - "markdown"
-      - "obsidian"
-      - "obsidian-md"
-      - "obsidian-vault"
-    stars_fact: 6894
-    first_seen: null
-    last_push: "2026-01-09"
   - name: "defuddle"
     title: "defuddle"
     description: "Get the main content of any page as Markdown."
@@ -109,22 +89,31 @@ repos:
       - "md"
       - "obsidian"
       - "readability"
-    stars_fact: 10305
+    stars_fact: 10397
     first_seen: null
     last_push: "2026-11-21"
-  - name: "interoperable"
-    title: "interoperable"
-    description: "Interoperability requires no permission."
-    language: "JavaScript"
+  - name: "kepano-obsidian"
+    title: "kepano-obsidian"
+    description: "My personal Obsidian vault template. A bottom-up approach to note-taking and organizing things I am interested in."
+    language: null
     topics:
-      - "atproto"
-      - "git"
-      - "json"
       - "markdown"
-      - "yaml"
-    stars_fact: 102
+      - "obsidian"
+      - "obsidian-md"
+      - "obsidian-vault"
+    stars_fact: 7186
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-01-09"
+  - name: "clipper-templates"
+    title: "clipper-templates"
+    description: "Obsidian Web Clipper templates for various sites."
+    language: null
+    topics:
+      - "markdown"
+      - "obsidian"
+    stars_fact: 1623
+    first_seen: null
+    last_push: "2026-03-13"
   - name: "obsidian-minimal"
     title: "obsidian-minimal"
     description: "A distraction-free and highly customizable theme for Obsidian."
@@ -137,24 +126,34 @@ repos:
       - "obsidian-md"
       - "obsidian-theme"
       - "theme"
-    stars_fact: 5904
+    stars_fact: 5956
     first_seen: null
     last_push: "2026-11-12"
-  - name: "obsidian-minimal-settings"
-    title: "obsidian-minimal-settings"
-    description: "Settings plugin to control colors and fonts in Minimal Theme"
-    language: "TypeScript"
-    topics:
-      - "obsidian-md"
-      - "obsidian-plugin"
-      - "obsidian-theme"
-    stars_fact: 835
+  - name: "40-questions"
+    title: "40-questions"
+    description: "Questions that I ask myself at the end of each year and each decade."
+    language: null
+    topics: []
+    stars_fact: 2022
     first_seen: null
-    last_push: "2026-09-20"
+    last_push: "2026-12-13"
+  - name: "interoperable"
+    title: "interoperable"
+    description: "Interoperable Context: Interoperability requires no permission."
+    language: "JavaScript"
+    topics:
+      - "atproto"
+      - "git"
+      - "json"
+      - "markdown"
+      - "yaml"
+    stars_fact: 173
+    first_seen: null
+    last_push: "2026-12-16"
 ---
 
 # kepano
 
-14 pushes across 7 repositories on 9 active days in the last 90 days of public GitHub push activity.
+13 pushes across 6 repositories on 8 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kepano

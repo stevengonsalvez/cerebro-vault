@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "ffccace0ba14fd15"
 pushes_per_week: [0, 9, 2, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0]
@@ -77,14 +77,22 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "skills"
+    title: "skills"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
   - name: "opencode-board"
     title: "opencode-board"
     description: "A global Kanban task board for OpenCode Desktop"
     language: "JavaScript"
     topics: []
-    stars_fact: 4
+    stars_fact: 5
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-16"
   - name: "opencode-before-after"
     title: "opencode-before-after"
     description: "Before-and-after screenshot comparisons for OpenCode Desktop and Rune"
@@ -92,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-16"
   - name: "opencode-server-stats"
     title: "opencode-server-stats"
     description: "Live server health and project activity for OpenCode Desktop"
@@ -100,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-16"
   - name: "opencode-ci"
     title: "opencode-ci"
     description: "OpenCode V2 runner for CI with subagent logs"
@@ -108,15 +116,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-10"
-  - name: "skills"
-    title: "skills"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-12"
   - name: "cardapiocidade-app"
     title: "cardapiocidade-app"
     description: null

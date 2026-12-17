@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [10, 9, 3, 1, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [8, 10, 3, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 26
+    pushes: 24
     distinct_repos: 5
-    active_days: 16
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.6250
-  repo_per_active_day: 0.3125
+  push_per_day: 1.6000
+  repo_per_active_day: 0.3333
   not_owned_ratio: 0.0000
   basename_concentration: 0.2000
   shapes: []
@@ -65,18 +65,42 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 26
+    pushes: 24
     distinct_repos: 5
-    pushes_per_repo: 5.2000
-    active_days: 16
+    pushes_per_repo: 4.8000
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ai-era-programmer-resume"
+    title: "ai-era-programmer-resume"
+    description: "AI-Era Programmer Resume Guide & Pixel-Perfect A4 Single-Page Workbench"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "opencontrib"
+    title: "opencontrib"
+    description: "The Agent-Native Open Source Contribution Engine — 6-Dimension Weapon Arsenal, 24-Command CLI, Top-K Smart Pointer Triage, 20 MCP Tools & Worktree Sandbox"
+    language: "TypeScript"
+    topics:
+      - "agentic-ai"
+      - "bun"
+      - "developer-tools"
+      - "git-worktree"
+      - "mcp"
+      - "mcp-server"
+      - "monorepo"
+      - "typescript"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-19"
   - name: "inkpi-desktop"
     title: "inkpi-desktop"
     description: "Cross-Platform AI-Powered Creative Writing Workstation built with Tauri 2 and React"
@@ -115,22 +139,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-10"
-  - name: "opencontrib"
-    title: "opencontrib"
-    description: "The Agent-Native Open Source Contribution Engine — 6-Dimension Weapon Arsenal, 24-Command CLI, Top-K Smart Pointer Triage, 20 MCP Tools & Worktree Sandbox"
-    language: "TypeScript"
-    topics:
-      - "agentic-ai"
-      - "bun"
-      - "developer-tools"
-      - "git-worktree"
-      - "mcp"
-      - "mcp-server"
-      - "monorepo"
-      - "typescript"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-19"
   - name: "youju"
     title: "youju"
     description: "YouJu - AI-powered contract loophole & chat-risk analysis workbench (React + Express + Gemini + Heuristic Engine)"
@@ -154,25 +162,10 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-14"
-  - name: "tiktok-backend-go"
-    title: "tiktok-backend-go"
-    description: "极简版抖音 Backend 服务端（字节跳动第六届青训营后端项目全量接口实现，基于 Golang / Gin / GORM / MySQL / Redis）"
-    language: "Go"
-    topics:
-      - "bytedance-youth-camp"
-      - "gin"
-      - "golang"
-      - "gorm"
-      - "microservice"
-      - "mysql"
-      - "redis"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-08-25"
 ---
 
 # MeiSiristhebest
 
-26 pushes across 5 repositories on 16 active days in the last 90 days of public GitHub push activity.
+24 pushes across 5 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/MeiSiristhebest

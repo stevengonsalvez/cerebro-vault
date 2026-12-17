@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [0, 0, 0, 5, 0, 5, 0, 1, 0, 4, 11, 3, 8]
+pushes_per_week: [0, 0, 0, 5, 0, 5, 1, 0, 0, 4, 11, 11, 0]
 windows:
   "7d":
     pushes: 8
@@ -77,79 +77,73 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "shield-pipeline"
-    title: "shield-pipeline"
-    description: "合同风险扫描器: 法律合规护盾产线规则版参考实现 (8类正则规则引擎+风险分级+签署结论)"
+  - name: "yuanji-operator-suite"
+    title: "yuanji-operator-suite"
+    description: "元极恒一算子谱：核心原则的算子规范（YAML）+ 参考实现（Python）+ 测试。IEE operator suite: append-only persistence, same-source verification, convergence, steady-state check, bidirectional sync. | 火斗云智AIOS"
     language: "Python"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-09"
-  - name: "tonglyu"
-    title: "tonglyu"
-    description: "同律 tonglyu —— 场·谐振·拓扑建模算子组（R0-R5），纯标准库单文件，附 MCP stdio 服务"
+    last_push: "2026-12-17"
+  - name: "miaosuan"
+    title: "miaosuan"
+    description: "miaosuan 庙算: single-file stdlib project estimation lens (PERT / COCOMO II / Sprint / CPM / Monte Carlo)"
     language: "Python"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-09"
-  - name: "field-resonance-unified"
-    title: "field-resonance-unified"
-    description: "电磁场频·驻波谐振基准·大一统：系统建模范式白皮书（公开方法论版本）"
-    language: null
+    last_push: "2026-12-16"
+  - name: "gangmu"
+    title: "gangmu"
+    description: "gangmu 纲目: single-file stdlib code structure lens (CLI + MCP)"
+    language: "Python"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-09"
-  - name: "xiyuan-answerable"
-    title: "xiyuan-answerable"
-    description: "洗冤 · 法证可答性：六问勘验（溯源/权限/裁决/完整/重放/反馈），证据内容寻址，缺证报 gap 不推断，纯标准库零依赖"
+    last_push: "2026-12-15"
+  - name: "wenhui-memgate"
+    title: "wenhui-memgate"
+    description: "问讳·记忆控制指令闸门：不入存/遗忘/搁置三类用户指令在写入存储侧强制执行，未识指令fail-closed、只讳不毁、逐令留痕，纯标准库"
     language: "Python"
     topics:
-      - "agent-tools"
-      - "audit"
-      - "content-addressed"
-      - "evidence"
-      - "fail-closed"
-      - "forensics"
-      - "hmac"
-      - "integrity"
-      - "pure-stdlib"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-08"
-  - name: "cantonese-annotation-mcp"
-    title: "cantonese-annotation-mcp"
-    description: "Cantonese speech annotation MCP: ASR drafts, correction suggestions, corpus ingest self-check."
-    language: "Python"
-    topics:
-      - "annotation"
-      - "asr"
-      - "cantonese"
-      - "corpus"
-      - "dialect"
-      - "mcp"
-      - "speech-to-text"
-      - "yue"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-08"
-  - name: "chihou-scout"
-    title: "chihou-scout"
-    description: "独立作业智能体的非预期通信监测标准库：禁言令/内容耦合/回声/时序四类信道察奸"
-    language: "Python"
-    topics:
+      - "agent"
       - "agent-safety"
-      - "ai-safety"
-      - "communication"
-      - "llm-agents"
-      - "monitoring"
-      - "multi-agent"
-      - "security"
-      - "standard-library"
+      - "fail-closed"
+      - "forget"
+      - "incognito"
+      - "mcp"
+      - "mcp-server"
+      - "memory"
+      - "memory-control"
+      - "withhold"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-15"
+  - name: "jieyu"
+    title: "jieyu"
+    description: "火斗云智AIOS · 解语 Jieyu — community revival of jieba, the most popular Chinese text segmentation library for Python"
+    language: "Python"
+    topics:
+      - "chinese-nlp"
+      - "community"
+      - "huodouai"
+      - "jieba"
+      - "mit-license"
+      - "nlp"
+      - "python"
+      - "revival"
+      - "word-segmentation"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "guiju"
+    title: "guiju"
+    description: "规矩 guiju：单文件纯标准库图表结构透镜——Mermaid 生成、draw.io 转换与确定性结构校验（MCP/CLI/库）"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
 ---
 
 # tanbopiao

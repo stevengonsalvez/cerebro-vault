@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "e5d5ae888a47e4c2"
-pushes_per_week: [1, 1, 5, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 1, 10, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -96,9 +96,70 @@ repos:
       - "watchos"
       - "widget"
       - "widgetkit"
-    stars_fact: 1415
+    stars_fact: 1416
     first_seen: null
     last_push: "2026-11-08"
+  - name: "Lego-Expo"
+    title: "Lego-Expo"
+    description: "Play with Lego bricks anywhere using Expo"
+    language: "JavaScript"
+    topics:
+      - "demo"
+      - "expo"
+      - "lego"
+      - "react"
+      - "react-native"
+      - "react-native-web"
+      - "react-navigation"
+      - "threejs"
+      - "unicorn"
+    stars_fact: 86
+    first_seen: null
+    last_push: "2021-08-14"
+  - name: "react-bluetooth"
+    title: "react-bluetooth"
+    description: "Web Bluetooth API in React"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 34
+    first_seen: null
+    last_push: "2019-01-17"
+  - name: "Expo-Crossy-Road"
+    title: "Expo-Crossy-Road"
+    description: "🐥🚙 Crossy Road game clone made in Expo (iOS, Android, web), THREE.js, Tween, React Native. 🐔"
+    language: "TypeScript"
+    topics:
+      - "android"
+      - "clone"
+      - "cross-platform"
+      - "crossy-road"
+      - "expo"
+      - "game"
+      - "ios"
+      - "javascript"
+      - "opengl"
+      - "react-native"
+      - "react-navigation"
+      - "reactjs"
+      - "threejs"
+      - "tween"
+      - "webgl"
+    stars_fact: 1168
+    first_seen: null
+    last_push: "2026-03-26"
+  - name: "App-Store-Connect-OpenAPI-Spec"
+    title: "App-Store-Connect-OpenAPI-Spec"
+    description: "Automatically tracks every copy of the App Store Connect OpenAPI JSON Spec"
+    language: "TypeScript"
+    topics:
+      - "apple"
+      - "appstore"
+      - "appstore-api"
+      - "appstoreconnect"
+      - "appstoreconnectapi"
+    stars_fact: 90
+    first_seen: null
+    last_push: "2026-11-19"
   - name: "serve-sim"
     title: "serve-sim"
     description: "The `npx serve` of Apple Simulators."
@@ -107,88 +168,9 @@ repos:
       - "agent"
       - "headless"
       - "ios"
-    stars_fact: 2997
+    stars_fact: 3015
     first_seen: null
-    last_push: "2026-12-08"
-  - name: "firebase-instagram"
-    title: "firebase-instagram"
-    description: "📸 Instagram clone with Firebase Cloud Firestore, Expo, and React Native 😁😍"
-    language: "JavaScript"
-    topics:
-      - "android"
-      - "auth"
-      - "camera"
-      - "clone"
-      - "database"
-      - "example"
-      - "expo"
-      - "firebase"
-      - "firestore"
-      - "instagram"
-      - "ios"
-      - "javascript"
-      - "mobile"
-      - "native"
-      - "nodejs"
-      - "react-native"
-      - "reactjs"
-      - "social-network"
-      - "storage"
-      - "tutorial"
-    stars_fact: 444
-    first_seen: null
-    last_push: "2019-10-05"
-  - name: "expo-router-spotify"
-    title: "expo-router-spotify"
-    description: "Spotify API demo built with Universal React Server Components in Expo Router"
-    language: "TypeScript"
-    topics:
-      - "demo"
-      - "expo"
-      - "mobile"
-      - "oauth"
-      - "react-native"
-      - "react-server-components"
-      - "template"
-    stars_fact: 173
-    first_seen: null
-    last_push: "2025-12-09"
-  - name: "expo-quick-actions"
-    title: "expo-quick-actions"
-    description: "Add home screen quick actions / shortcuts and custom icons to your Expo app"
-    language: "TypeScript"
-    topics:
-      - "expo"
-      - "kotlin"
-      - "react-native"
-      - "swift"
-    stars_fact: 666
-    first_seen: null
-    last_push: "2026-09-25"
-  - name: "pillar-valley"
-    title: "pillar-valley"
-    description: "👾A cross-platform video game built with Expo and three.js"
-    language: "TypeScript"
-    topics:
-      - "android"
-      - "app"
-      - "cross-platform"
-      - "expo"
-      - "game"
-      - "gsap"
-      - "ios"
-      - "react-native"
-      - "react-native-web"
-      - "react-navigation"
-      - "reactjs"
-      - "rematch"
-      - "threejs"
-      - "tutorial"
-      - "tween"
-      - "website"
-    stars_fact: 775
-    first_seen: null
-    last_push: "2026-05-26"
+    last_push: "2026-12-16"
 ---
 
 # EvanBacon

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
 pushes_per_week: [3, 2, 2, 4, 3, 0, 0, 0, 2, 1, 0, 0, 0]
@@ -77,22 +77,18 @@ reasons:
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "x"
-    title: "x"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-04"
   - name: "pigeon"
     title: "pigeon"
-    description: null
-    language: null
-    topics: []
+    description: "A system for delivering push notifications."
+    language: "Go"
+    topics:
+      - "event-driven"
+      - "golang"
+      - "message-queue"
+      - "notifications"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-17"
   - name: "ktsoator"
     title: "ktsoator"
     description: null

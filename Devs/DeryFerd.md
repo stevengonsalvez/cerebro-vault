@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [5, 12, 16, 14, 4, 3, 0, 0, 7, 4, 1, 1, 0]
+pushes_per_week: [7, 10, 15, 14, 5, 2, 0, 0, 7, 4, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 67
-    distinct_repos: 17
-    active_days: 33
+    pushes: 66
+    distinct_repos: 16
+    active_days: 32
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.0303
-  repo_per_active_day: 0.5152
+  push_per_day: 2.0625
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0588
+  basename_concentration: 0.0625
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 67
-    distinct_repos: 17
-    pushes_per_repo: 3.9412
-    active_days: 33
+    pushes: 66
+    distinct_repos: 16
+    pushes_per_repo: 4.1250
+    active_days: 32
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 33 active days in 90d — pass"
+  - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "DeryFerd"
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
   - name: "cost-aware-agentic-rag"
     title: "cost-aware-agentic-rag"
     description: "Production-grade Agentic RAG for Financial Document Analysis with Cost-Aware Model Routing"
@@ -135,6 +135,6 @@ repos:
 
 # DeryFerd
 
-67 pushes across 17 repositories on 33 active days in the last 90 days of public GitHub push activity.
+66 pushes across 16 repositories on 32 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/DeryFerd

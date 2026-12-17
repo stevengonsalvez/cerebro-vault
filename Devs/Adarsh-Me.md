@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [1, 4, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 3, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,29 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "INK_SOCCER"
+    title: "INK_SOCCER"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "Agent-Audit"
+    title: "Agent-Audit"
+    description: "Can AI shopping agents actually see, choose, and buy from your catalog? 640 controlled LLM trials, CI-backed metrics, human-gated remediation, and a bounded Razorpay test-mode agent checkout."
+    language: "TypeScript"
+    topics:
+      - "agentic-commerce"
+      - "ai-agents"
+      - "buildathon"
+      - "fastapi"
+      - "llm-evaluation"
+      - "nextjs"
+      - "razorpay"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "Adarsh-Mishra-Portfolio"
     title: "Adarsh-Mishra-Portfolio"
     description: null
@@ -109,29 +132,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-09-10"
-  - name: "Agent-Audit"
-    title: "Agent-Audit"
-    description: "Can AI shopping agents actually see, choose, and buy from your catalog? 640 controlled LLM trials, CI-backed metrics, human-gated remediation, and a bounded Razorpay test-mode agent checkout."
-    language: "TypeScript"
-    topics:
-      - "agentic-commerce"
-      - "ai-agents"
-      - "buildathon"
-      - "fastapi"
-      - "llm-evaluation"
-      - "nextjs"
-      - "razorpay"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-08-30"
-  - name: "skills-introduction-to-github"
-    title: "skills-introduction-to-github"
-    description: "My clone repository"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-07-25"
 ---
 
 # Adarsh-Me

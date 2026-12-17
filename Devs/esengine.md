@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "b5590ec052a4f771"
-pushes_per_week: [30, 141, 85, 140, 28, 24, 0, 2, 2, 5, 2, 2, 0]
+pushes_per_week: [38, 140, 78, 135, 35, 17, 1, 1, 2, 5, 3, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 461
+    pushes: 456
     distinct_repos: 8
-    active_days: 44
+    active_days: 43
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 10.4773
-  repo_per_active_day: 0.1818
+  push_per_day: 10.6047
+  repo_per_active_day: 0.1860
   not_owned_ratio: 0.5000
   basename_concentration: 0.6250
   shapes:
@@ -81,16 +81,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 461
+    pushes: 456
     distinct_repos: 8
-    pushes_per_repo: 57.6250
-    active_days: 44
+    pushes_per_repo: 57.0000
+    active_days: 43
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 44 active days in 90d — pass"
+  - "activity: 43 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "estella"
@@ -113,9 +113,17 @@ repos:
       - "webgl"
       - "webgpu"
       - "wechat-minigame"
-    stars_fact: 1344
+    stars_fact: 1358
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-17"
+  - name: "estella-compiler"
+    title: "estella-compiler"
+    description: "Estella's AOT compiler: a typed TypeScript subset to C, through EIR and a reference interpreter. Engine-agnostic: an engine installs its facts."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
   - name: "estella-mcp-server"
     title: "estella-mcp-server"
     description: "MCP server for AI-assisted editing in the Estella game engine editor"
@@ -151,18 +159,10 @@ repos:
     stars_fact: 3
     first_seen: null
     last_push: "2026-11-12"
-  - name: "xiaoban"
-    title: "xiaoban"
-    description: "A local-first everyday assistant for phone and desktop"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-11-02"
 ---
 
 # esengine
 
-461 pushes across 8 repositories on 44 active days in the last 90 days of public GitHub push activity.
+456 pushes across 8 repositories on 43 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/esengine

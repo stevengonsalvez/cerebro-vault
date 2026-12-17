@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "2a7f0fddd2dac162"
 pushes_per_week: [21, 0, 3, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
@@ -77,29 +77,6 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "gwae"
-    title: "gwae"
-    description: "Infinite scroll terminal multiplexer and agent orchestrator for macOS"
-    language: "Rust"
-    topics:
-      - "ai-agents"
-      - "claude-code"
-      - "cli-agents"
-      - "conpty"
-      - "developer-tools"
-      - "gwae"
-      - "macos"
-      - "multiplexer"
-      - "niri"
-      - "rust"
-      - "terminal"
-      - "terminal-multiplexer"
-      - "tiling-window-manager"
-      - "tui"
-      - "windows"
-    stars_fact: 18
-    first_seen: null
-    last_push: "2026-12-03"
   - name: "mangap"
     title: "mangap"
     description: "Read manga in your terminal. Real images via kitty graphics, live search, Anilist sync. Maintained fork of mangal."
@@ -124,9 +101,32 @@ repos:
       - "terminal"
       - "tui"
       - "wezterm"
-    stars_fact: 9
+    stars_fact: 10
     first_seen: null
     last_push: "2026-11-23"
+  - name: "gwae"
+    title: "gwae"
+    description: "Infinite scroll terminal multiplexer and agent orchestrator for macOS"
+    language: "Rust"
+    topics:
+      - "ai-agents"
+      - "claude-code"
+      - "cli-agents"
+      - "conpty"
+      - "developer-tools"
+      - "gwae"
+      - "macos"
+      - "multiplexer"
+      - "niri"
+      - "rust"
+      - "terminal"
+      - "terminal-multiplexer"
+      - "tiling-window-manager"
+      - "tui"
+      - "windows"
+    stars_fact: 18
+    first_seen: null
+    last_push: "2026-12-03"
   - name: "hwatu"
     title: "hwatu"
     description: "Headless verification browser for AI coding agents: 35 ms one-call checks, pixel diffs, live human hand-off"

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
@@ -78,12 +78,20 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Kairos-IDE"
+    title: "Kairos-IDE"
+    description: "A context engine for coding agents. Kairos saves the decisions, rules and preferences you give one agent, then briefs the next with what matters for its task. Local-first workbench for Claude Code, Codex, Copilot, Gemini, Antigravity and Kimi. Alpha."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 28
+    first_seen: null
+    last_push: "2026-12-17"
   - name: "FocusQueue"
     title: "FocusQueue"
     description: "Focus Queue for managed agent workflows"
     language: "Swift"
     topics: []
-    stars_fact: 40
+    stars_fact: 48
     first_seen: null
     last_push: "2026-12-03"
   - name: "Mandarin-to-English-Transformer"
@@ -118,14 +126,6 @@ repos:
     stars_fact: 4
     first_seen: null
     last_push: "2025-12-18"
-  - name: "5-Stage-RISC-V-CPU-Core"
-    title: "5-Stage-RISC-V-CPU-Core"
-    description: "5-stage RV32I SystemVerilog pipeline (IF/ID/EX/MEM/WB) with stall/flush logic, hazard detection, full forwarding, and memory-mapped I/O. Achieved 110 MHz Fmax and ~0.7 IPC. Implemented ALU, decoder, branch/jump, and regfile. Verified via RISCOF and riscv-tests (>1K tests, 90% coverage)."
-    language: "SystemVerilog"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2025-12-26"
 ---
 
 # haelyra

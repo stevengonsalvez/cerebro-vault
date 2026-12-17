@@ -13,39 +13,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "00b3deb7a8bc08be"
   - "25a420d2612019d0"
   - "637c99109af31ed2"
   - "b22ecd25e4a0f368"
-pushes_per_week: [1, 13, 12, 53, 2, 0, 0, 1, 1, 3, 2, 1, 0]
+pushes_per_week: [2, 13, 16, 48, 2, 0, 1, 0, 1, 3, 2, 1, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
     pushes: 7
-    distinct_repos: 3
+    distinct_repos: 2
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 89
+    pushes: 90
     distinct_repos: 6
-    active_days: 23
+    active_days: 24
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.8696
-  repo_per_active_day: 0.2609
+  push_per_day: 3.7500
+  repo_per_active_day: 0.2500
   not_owned_ratio: 0.1667
   basename_concentration: 0.1667
   shapes: []
@@ -56,32 +56,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
     pushes: 7
-    distinct_repos: 3
-    pushes_per_repo: 2.3333
+    distinct_repos: 2
+    pushes_per_repo: 3.5000
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 89
+    pushes: 90
     distinct_repos: 6
-    pushes_per_repo: 14.8333
-    active_days: 23
+    pushes_per_repo: 15.0000
+    active_days: 24
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 4 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "skills"
@@ -89,53 +89,53 @@ repos:
     description: "Skills for Real Engineers. Straight from my .agents directory."
     language: "Shell"
     topics: []
-    stars_fact: 343118
+    stars_fact: 349991
     first_seen: "2026-07-31T06:00:08.910931+00:00"
-    last_push: "2026-12-08"
-  - name: "dictionary-of-ai-coding"
-    title: "dictionary-of-ai-coding"
-    description: "AI coding jargon, explained in plain English."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 5860
-    first_seen: null
-    last_push: "2026-11-12"
+    last_push: "2026-12-16"
   - name: "mattpocock"
     title: "mattpocock"
     description: null
     language: null
     topics: []
-    stars_fact: 794
+    stars_fact: 849
     first_seen: null
     last_push: "2026-06-22"
+  - name: "dictionary-of-ai-coding"
+    title: "dictionary-of-ai-coding"
+    description: "AI coding jargon, explained in plain English."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 5950
+    first_seen: null
+    last_push: "2026-11-12"
   - name: "cookout"
     title: "cookout"
     description: null
     language: "TypeScript"
     topics: []
-    stars_fact: 441
+    stars_fact: 488
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-15"
   - name: "sandcastle"
     title: "sandcastle"
     description: "Orchestrate sandboxed coding agents in TypeScript with sandcastle.run()"
     language: "TypeScript"
     topics: []
-    stars_fact: 9474
+    stars_fact: 9562
     first_seen: "2026-10-03T06:01:20.490195+00:00"
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
   - name: "course-video-manager"
     title: "course-video-manager"
     description: null
     language: "TypeScript"
     topics: []
-    stars_fact: 977
+    stars_fact: 992
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-16"
 ---
 
 # mattpocock
 
-89 pushes across 6 repositories on 23 active days in the last 90 days of public GitHub push activity.
+90 pushes across 6 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mattpocock

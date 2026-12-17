@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [48, 18, 5, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [48, 17, 5, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 74
+    pushes: 73
     distinct_repos: 10
-    active_days: 19
+    active_days: 18
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.8947
-  repo_per_active_day: 0.5263
+  push_per_day: 4.0556
+  repo_per_active_day: 0.5556
   not_owned_ratio: 0.1000
   basename_concentration: 0.1000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 74
+    pushes: 73
     distinct_repos: 10
-    pushes_per_repo: 7.4000
-    active_days: 19
+    pushes_per_repo: 7.3000
+    active_days: 18
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ondevice-llm"
@@ -179,6 +179,6 @@ repos:
 
 # uny
 
-74 pushes across 10 repositories on 19 active days in the last 90 days of public GitHub push activity.
+73 pushes across 10 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/uny

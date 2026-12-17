@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -82,24 +82,6 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "explorable"
-    title: "explorable"
-    description: "Ask your coding agent how anything works. Get back a page you can play with: live, draggable simulations in one HTML file. Agent skill for Claude Code, Codex, Cursor & more. EN/中文"
-    language: "HTML"
-    topics:
-      - "agent-skills"
-      - "claude-code"
-      - "claude-skills"
-      - "codex"
-      - "education"
-      - "explorable-explanations"
-      - "interactive"
-      - "simulation"
-      - "visualization"
-      - "webgl"
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-09-26"
   - name: "murder-board"
     title: "murder-board"
     description: "Get grilled by AI before you get grilled by humans. A hostile-but-fair AI panel for exec reviews, pitches, interviews and defenses. Agent Skills for Claude Code, Codex, Cursor, Gemini CLI and any chat AI. 灵魂拷问"
@@ -125,9 +107,27 @@ repos:
       - "prompt-engineering"
       - "public-speaking"
       - "skills"
-    stars_fact: 20
+    stars_fact: 21
     first_seen: null
     last_push: "2026-10-01"
+  - name: "explorable"
+    title: "explorable"
+    description: "Ask your coding agent how anything works. Get back a page you can play with: live, draggable simulations in one HTML file. Agent skill for Claude Code, Codex, Cursor & more. EN/中文"
+    language: "HTML"
+    topics:
+      - "agent-skills"
+      - "claude-code"
+      - "claude-skills"
+      - "codex"
+      - "education"
+      - "explorable-explanations"
+      - "interactive"
+      - "simulation"
+      - "visualization"
+      - "webgl"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-09-26"
   - name: "Soup"
     title: "Soup"
     description: null

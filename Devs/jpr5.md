@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [1, 1, 2, 19, 9, 4, 0, 0, 0, 0, 1, 0, 2]
+pushes_per_week: [1, 1, 7, 14, 10, 3, 0, 0, 0, 0, 1, 2, 0]
 windows:
   "7d":
     pushes: 2
@@ -77,22 +77,6 @@ reasons:
   - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "webcaltides"
-    title: "webcaltides"
-    description: "webcal server for NOAA + DFO-CHS tides, currents, solar and lunar events."
-    language: "Ruby"
-    topics: []
-    stars_fact: 16
-    first_seen: null
-    last_push: "2026-12-05"
-  - name: "slack-multi"
-    title: "slack-multi"
-    description: "Local read-only MCP server that searches and reads all your Slack workspaces at once"
-    language: "Ruby"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-08"
   - name: "ngrep"
     title: "ngrep"
     description: "ngrep is like GNU grep applied to the network layer. It's a PCAP-based tool that allows you to specify an extended regular or hexadecimal expression to match against data payloads of packets. It understands many kinds of protocols, including IPv4/6, TCP, UDP, ICMPv4/6, IGMP and Raw, across a wide variety of interface types, and understands BPF filter logic in the same fashion as more common packet sniffing tools, such as tcpdump and snoop."
@@ -100,9 +84,25 @@ repos:
     topics:
       - "grepping"
       - "sniffer"
-    stars_fact: 1028
+    stars_fact: 1030
     first_seen: null
     last_push: "2026-02-08"
+  - name: "webcaltides"
+    title: "webcaltides"
+    description: "webcal server for NOAA + DFO-CHS tides, currents, solar and lunar events."
+    language: "Ruby"
+    topics: []
+    stars_fact: 16
+    first_seen: null
+    last_push: "2026-12-13"
+  - name: "slack-multi"
+    title: "slack-multi"
+    description: "Local read-only MCP server that searches and reads all your Slack workspaces at once"
+    language: "Ruby"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
   - name: "sentinel"
     title: "sentinel"
     description: "Security scanner for GitHub Actions workflows — 28 rules, auto-fix engine, AI-powered remediation via Claude. Ruby CLI, GitHub Action, pre-commit hook."

@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "635453fe3b6ecc12"
-pushes_per_week: [75, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [73, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -30,18 +30,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 77
-    distinct_repos: 34
-    active_days: 7
-    repos_not_owned: 9
-    not_owned_basenames: 9
-    not_owned_owners: 6
+    pushes: 75
+    distinct_repos: 32
+    active_days: 6
+    repos_not_owned: 7
+    not_owned_basenames: 7
+    not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 11.0000
-  repo_per_active_day: 4.8571
-  not_owned_ratio: 0.2647
-  basename_concentration: 0.0294
+  push_per_day: 12.5000
+  repo_per_active_day: 5.3333
+  not_owned_ratio: 0.2188
+  basename_concentration: 0.0312
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 77
-    distinct_repos: 34
-    pushes_per_repo: 2.2647
-    active_days: 7
-    repos_not_owned: 9
-    not_owned_basenames: 9
-    not_owned_owners: 6
+    pushes: 75
+    distinct_repos: 32
+    pushes_per_repo: 2.3438
+    active_days: 6
+    repos_not_owned: 7
+    not_owned_basenames: 7
+    not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 7 active days in 90d — pass"
+  - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "awesome-hermes-agent"
@@ -93,7 +93,7 @@ repos:
       - "memory"
       - "nous-research"
       - "skills"
-    stars_fact: 6148
+    stars_fact: 6165
     first_seen: null
     last_push: "2026-12-07"
   - name: "council-of-high-intelligence"
@@ -115,15 +115,20 @@ repos:
       - "opencode"
       - "prompt-engineering"
       - "structured-debate"
-    stars_fact: 4951
+    stars_fact: 5044
     first_seen: "2026-06-30T06:00:04.278254+00:00"
-    last_push: "2026-12-07"
-  - name: "llmquota"
-    title: "llmquota"
-    description: "Fun terminal roster for Claude / Codex / Cursor / Grok rate limits"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 54
+    last_push: "2026-12-14"
+  - name: "unmachined"
+    title: "unmachined"
+    description: "Anti-AI-slop agent skill: makes text read written and UI look made, not generated. Deterministic scanners + severity-tiered tell catalogs."
+    language: "Python"
+    topics:
+      - "ai-writing"
+      - "anti-slop"
+      - "claude-code"
+      - "llm"
+      - "skill"
+    stars_fact: 15
     first_seen: null
     last_push: "2026-12-03"
   - name: "awesome-agent-cortex"
@@ -140,43 +145,29 @@ repos:
       - "knowledge-graphs"
       - "mcp"
       - "solana"
-    stars_fact: 238
+    stars_fact: 242
     first_seen: null
-    last_push: "2026-12-07"
-  - name: "xint-rs"
-    title: "xint-rs"
-    description: "X Intelligence CLI — search, monitor, analyze, and engage on X/Twitter. Single Rust binary, 2.5MB, <5ms startup. AI agent skill."
-    language: "Rust"
-    topics:
-      - "ai-agents"
-      - "cli"
-      - "osint"
-      - "rust"
-      - "solana"
-      - "twitter"
-      - "x"
-    stars_fact: 31
+    last_push: "2026-12-10"
+  - name: "openclaw-to-hermes"
+    title: "openclaw-to-hermes"
+    description: "Migrate from OpenClaw to Hermes Agent — complete, battle-tested migration tool"
+    language: "Python"
+    topics: []
+    stars_fact: 41
     first_seen: null
-    last_push: "2026-12-03"
-  - name: "lacp"
-    title: "lacp"
-    description: "Local-first policy, evidence, memory, and recovery controls for Claude, Codex, Hermes, and other CLI coding agents."
-    language: "Shell"
-    topics:
-      - "agent-harness"
-      - "ai-agents"
-      - "claude-code"
-      - "codex"
-      - "control-plane"
-      - "hermes"
-      - "local-first"
-    stars_fact: 312
+    last_push: "2026-12-01"
+  - name: "llmquota"
+    title: "llmquota"
+    description: "Fun terminal roster for Claude / Codex / Cursor / Grok rate limits"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 55
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-14"
 ---
 
 # 0xNyk
 
-77 pushes across 34 repositories on 7 active days in the last 90 days of public GitHub push activity.
+75 pushes across 32 repositories on 6 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/0xNyk

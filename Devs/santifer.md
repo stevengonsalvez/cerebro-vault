@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "b68d90c0788819fd"
-pushes_per_week: [30, 20, 7, 22, 1, 1, 0, 0, 0, 2, 0, 0, 0]
+pushes_per_week: [19, 22, 6, 21, 1, 1, 0, 0, 0, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,22 +29,22 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 2
   "90d":
-    pushes: 83
-    distinct_repos: 26
-    active_days: 25
-    repos_not_owned: 24
-    not_owned_basenames: 4
-    not_owned_owners: 21
+    pushes: 72
+    distinct_repos: 23
+    active_days: 24
+    repos_not_owned: 21
+    not_owned_basenames: 3
+    not_owned_owners: 18
 automation:
   state: "clear"
-  push_per_day: 3.3200
-  repo_per_active_day: 1.0400
-  not_owned_ratio: 0.9231
-  basename_concentration: 0.6923
+  push_per_day: 3.0000
+  repo_per_active_day: 0.9583
+  not_owned_ratio: 0.9130
+  basename_concentration: 0.6957
   shapes:
     - "fork_farm_third_party"
   shape_evidence:
-    - "basename concentration 0.6923 (18 of 26 repos share one basename), 24 not owned across 4 basenames — 5 of 5 sampled repos resolved; 4 fork somebody else's repo; 1 are not forks at all; upstreams: career-ops-hq/career-ops"
+    - "basename concentration 0.6957 (16 of 23 repos share one basename), 21 not owned across 3 basenames — 5 of 5 sampled repos resolved; 4 fork somebody else's repo; 1 are not forks at all; upstreams: career-ops-hq/career-ops"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance:
@@ -55,11 +55,11 @@ automation:
     unresolved: 0
     truncated: false
     sampled:
-      - "AdilAzhariOmsan/career-ops"
       - "career-ops-hq/career-ops"
       - "IaroslavMazur/career-ops"
       - "ilyakanevskiy/career-ops"
       - "kellymmcgrath/career-ops"
+      - "marcosfemonteiro/career-ops"
     upstreams:
       - "career-ops-hq/career-ops"
   prefilter: "rest_verified"
@@ -81,16 +81,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 2
   "90d":
-    pushes: 83
-    distinct_repos: 26
-    pushes_per_repo: 3.1923
-    active_days: 25
-    repos_not_owned: 24
-    not_owned_basenames: 4
-    not_owned_owners: 21
+    pushes: 72
+    distinct_repos: 23
+    pushes_per_repo: 3.1304
+    active_days: 24
+    repos_not_owned: 21
+    not_owned_basenames: 3
+    not_owned_owners: 18
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "cv-santiago"
@@ -188,6 +188,6 @@ repos:
 
 # santifer
 
-83 pushes across 26 repositories on 25 active days in the last 90 days of public GitHub push activity.
+72 pushes across 23 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/santifer

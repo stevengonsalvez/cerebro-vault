@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "438083b2e386d259"
   - "b599dd2f1ad43e10"
@@ -79,6 +79,30 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "loopforge-sweep-evidence-20261214"
+    title: "loopforge-sweep-evidence-20261214"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "loopforge-sweep-assets-20261213"
+    title: "loopforge-sweep-assets-20261213"
+    description: "Sweep evidence 2026-12-13"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
+  - name: "loopforge-sweep-evidence-20261210"
+    title: "loopforge-sweep-evidence-20261210"
+    description: "Screenshots for the 2026-12-10 LoopForge sweep PR"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "loopforge-cr-evidence"
     title: "loopforge-cr-evidence"
     description: "LoopForge CR evidence screenshots"
@@ -86,7 +110,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-12"
   - name: "loopforge-cr-shots-1207"
     title: "loopforge-cr-shots-1207"
     description: "Review screenshots for Tencent/LoopForge PR reviews"
@@ -103,30 +127,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-07"
-  - name: "loopforge-cr1888-evidence-20261207"
-    title: "loopforge-cr1888-evidence-20261207"
-    description: "CR evidence for Tencent/LoopForge #1888 (head abaeb38) — not a code branch"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-07"
-  - name: "loopforge-sweep-1205-1600-shots"
-    title: "loopforge-sweep-1205-1600-shots"
-    description: "LoopForge 12-05 16:00 sweep PR screenshots"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-05"
-  - name: "loopforge-sweep-1205-0800-shots"
-    title: "loopforge-sweep-1205-0800-shots"
-    description: "LoopForge sweep 12-05 08:00 round PR evidence"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-05"
 ---
 
 # Robert0622

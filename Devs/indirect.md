@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -114,7 +114,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-16"
   - name: "feedyour.email"
     title: "feedyour.email"
     description: "(rss) feed your emails"
@@ -122,7 +122,7 @@ repos:
     topics: []
     stars_fact: 49
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-16"
   - name: "andre.arko.net"
     title: "andre.arko.net"
     description: "blog"
@@ -130,7 +130,7 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-09-17"
+    last_push: "2026-12-12"
 ---
 
 # indirect

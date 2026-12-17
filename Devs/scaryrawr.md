@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [38, 10, 15, 3, 1, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [37, 12, 14, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 68
+    pushes: 67
     distinct_repos: 11
     active_days: 18
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.7778
+  push_per_day: 3.7222
   repo_per_active_day: 0.6111
   not_owned_ratio: 0.0000
   basename_concentration: 0.0909
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 68
+    pushes: 67
     distinct_repos: 11
-    pushes_per_repo: 6.1818
+    pushes_per_repo: 6.0909
     active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -134,6 +134,6 @@ repos:
 
 # scaryrawr
 
-68 pushes across 11 repositories on 18 active days in the last 90 days of public GitHub push activity.
+67 pushes across 11 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/scaryrawr

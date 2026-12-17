@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "46f3c1d6124190bd"
 pushes_per_week: [0, 0, 2, 2, 0, 2, 0, 0, 0, 1, 0, 0, 0]
@@ -99,7 +99,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-15"
   - name: "proprietary_vendor_xiaomi_yupei-camera"
     title: "proprietary_vendor_xiaomi_yupei-camera"
     description: "Stock HyperOS 4 MiuiCamera port for PixelOS 17.0 on Xiaomi Pad 8 / Pad 9 (yupei)"

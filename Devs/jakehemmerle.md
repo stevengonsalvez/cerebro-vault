@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
 pushes_per_week: [0, 0, 0, 12, 2, 3, 0, 0, 0, 0, 0, 0, 0]
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-19"
+    last_push: "2026-12-16"
   - name: "nix-hlyr"
     title: "nix-hlyr"
     description: "Unofficial, auto-updating Nix flake for the HumanLayer / Riptide desktop app (aarch64-darwin)"

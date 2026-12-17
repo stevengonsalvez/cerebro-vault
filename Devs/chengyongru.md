@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [14, 23, 7, 26, 4, 14, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [19, 16, 10, 23, 9, 9, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 89
+    pushes: 87
     distinct_repos: 7
-    active_days: 28
+    active_days: 27
     repos_not_owned: 5
     not_owned_basenames: 1
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 3.1786
-  repo_per_active_day: 0.2500
+  push_per_day: 3.2222
+  repo_per_active_day: 0.2593
   not_owned_ratio: 0.7143
   basename_concentration: 0.8571
   shapes: []
@@ -65,18 +65,38 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 89
+    pushes: 87
     distinct_repos: 7
-    pushes_per_repo: 12.7143
-    active_days: 28
+    pushes_per_repo: 12.4286
+    active_days: 27
     repos_not_owned: 5
     not_owned_basenames: 1
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 28 active days in 90d — pass"
+  - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "awesome-agent-concurrency"
+    title: "awesome-agent-concurrency"
+    description: "Interactive visual explanations of modern multi-agent coordination and concurrency protocols."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-08-20"
+  - name: "xenhance"
+    title: "xenhance"
+    description: "Enhance your X timeline: hide labeled ads, play linked videos inline, and jump to detailed post analytics."
+    language: "JavaScript"
+    topics:
+      - "analytics"
+      - "tampermonkey"
+      - "twitter"
+      - "userscript"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-12"
   - name: "rlbyhand"
     title: "rlbyhand"
     description: "Interactive 8GB-VRAM LLM RL learning lab (REINFORCE, GRPO, DPO on Countdown)"
@@ -84,7 +104,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-14"
   - name: "skills"
     title: "skills"
     description: "Personal skills collection"
@@ -115,33 +135,10 @@ repos:
     stars_fact: 5
     first_seen: null
     last_push: "2026-09-23"
-  - name: "chengyongru"
-    title: "chengyongru"
-    description: null
-    language: null
-    topics:
-      - "ai-agent"
-      - "llm"
-      - "malware-detection"
-      - "open-source"
-      - "python"
-      - "reverse-engineering"
-      - "typescript"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-19"
-  - name: "gloss"
-    title: "gloss"
-    description: "Windows English reading companion powered by ChatGPT"
-    language: "Rust"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-10-14"
 ---
 
 # chengyongru
 
-89 pushes across 7 repositories on 28 active days in the last 90 days of public GitHub push activity.
+87 pushes across 7 repositories on 27 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/chengyongru

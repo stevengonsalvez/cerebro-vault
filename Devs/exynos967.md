@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [6, 1, 2, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [6, 1, 2, 5, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,30 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "komari-agent-rs-1install"
+    title: "komari-agent-rs-1install"
+    description: "Komari Agent RS (v2 JSON-RPC) 一键交互式安装/更新/卸载脚本，支持 systemd 与 Alpine OpenRC"
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "ScoreKit"
+    title: "ScoreKit"
+    description: "本地 AI 扒谱与 SynthV 1 校订工具：中文歌词对齐、多轨 MIDI、PIT 曲线、局部返修与 Agent 复核流程。"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "SubMark"
+    title: "SubMark"
+    description: "SubMark — 开源的 Android 订阅管理应用 / Open-source Android subscription tracker"
+    language: "Kotlin"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-12"
   - name: "MaiBot-Telegram-Adapter"
     title: "MaiBot-Telegram-Adapter"
     description: null
@@ -101,30 +125,6 @@ repos:
     stars_fact: 4
     first_seen: null
     last_push: "2025-11-06"
-  - name: "astrbot_plugin_smart_segmentation"
-    title: "astrbot_plugin_smart_segmentation"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-06-01"
-  - name: "astrbot_plugin_memorix"
-    title: "astrbot_plugin_memorix"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 51
-    first_seen: null
-    last_push: "2026-11-17"
-  - name: "astrbot_quotes_plugin"
-    title: "astrbot_quotes_plugin"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-10-25"
 ---
 
 # exynos967

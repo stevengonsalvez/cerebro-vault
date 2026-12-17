@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [7, 7, 13, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [7, 7, 14, 3, 0, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,21 +82,9 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "skill-trial"
-    title: "skill-trial"
-    description: "Does an agent skill help on your repo? Compare it with no skill and neutral text, then explore the results task by task."
-    language: "JavaScript"
-    topics:
-      - "agent-skills"
-      - "coding-agents"
-      - "developer-tools"
-      - "evaluation"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-09"
   - name: "cuda-anything"
     title: "cuda-anything"
-    description: "Verify and benchmark GPU ports of Python functions. On an RTX 4060, one scikit-learn MDS program went from 41.29 s to 5.21 s end to end. Explore five recorded runs."
+    description: "GPU benchmark toolkit for Python. Replay real inputs, compare CPU and CUDA results, and measure the full run including transfers."
     language: "Python"
     topics:
       - "agent-skills"
@@ -114,10 +102,43 @@ repos:
       - "testing"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-11"
+  - name: "screenlab"
+    title: "screenlab"
+    description: "Give Claude Code or Codex eyes on your app: web, iOS Simulator and Android Emulator side by side, over MCP."
+    language: "JavaScript"
+    topics:
+      - "ai-agents"
+      - "android"
+      - "android-emulator"
+      - "claude-code"
+      - "codex"
+      - "developer-tools"
+      - "ios"
+      - "ios-simulator"
+      - "mcp"
+      - "playwright"
+      - "responsive-design"
+      - "visual-testing"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
+  - name: "cargo-twice"
+    title: "cargo-twice"
+    description: "Rust dependency diff for Cargo. Compare 2 revisions and trace the parent that pulled in a second crate version. Run it locally or in CI."
+    language: "Rust"
+    topics:
+      - "cargo"
+      - "code-review"
+      - "dependency-graph"
+      - "developer-tools"
+      - "rust"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "quantum-anything"
     title: "quantum-anything"
-    description: "Test crypto agility in Python and Node.js. Run a vault under three algorithm profiles and see which signing and encryption operations change."
+    description: "Cryptography test harness for developers. Replay tests under 3 algorithm profiles and trace the calls that change across Python or Node.js examples."
     language: "Python"
     topics:
       - "agent-skills"
@@ -136,57 +157,38 @@ repos:
       - "testing"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-09"
-  - name: "agent-fence"
-    title: "agent-fence"
-    description: "See what your coding agent tried: replay your existing Claude Code and Codex logs against one permission policy, then block force pushes, secret reads and rm -rf for real."
-    language: "TypeScript"
-    topics:
-      - "audit-log"
-      - "claude-code"
-      - "cli"
-      - "codex"
-      - "coding-agents"
-      - "hooks"
-      - "permissions"
-      - "policy-engine"
-      - "security"
-      - "typescript"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-09"
-  - name: "snap-back"
-    title: "snap-back"
-    description: "Undo what your coding agent did, including what built-in checkpoints miss: overwritten .env files, deleted untracked or gitignored files, and shell side effects."
-    language: "TypeScript"
+    last_push: "2026-12-11"
+  - name: "skill-unbox"
+    title: "skill-unbox"
+    description: "Agent skill diff for release authors. Compare ZIP and tar.gz files with their source or a prior release. Inspect 36 matching files from Supabase."
+    language: "Python"
     topics:
       - "agent-skills"
-      - "claude-code"
-      - "cli"
-      - "codex"
-      - "coding-agents"
       - "developer-tools"
-      - "snapshots"
-      - "undo"
+      - "python"
+      - "release-engineering"
+      - "skill-md"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
-  - name: "nerf-watch"
-    title: "nerf-watch"
-    description: "See what loads into every Claude Code session before you type, cut the parts you never use in one command, and prove it from your own logs. Also flags silent regressions."
-    language: "TypeScript"
+    last_push: "2026-12-11"
+  - name: "notebook-to-pipeline"
+    title: "notebook-to-pipeline"
+    description: "Jupyter pipeline builder for Python. Run a notebook in a clean kernel, refactor it into stages and verify the outputs after each change."
+    language: "Python"
     topics:
-      - "agent-skills"
+      - "ai-agents"
       - "claude-code"
-      - "cli"
       - "codex"
-      - "coding-agents"
-      - "llm-evaluation"
-      - "observability"
-      - "regression-detection"
+      - "data-science"
+      - "jupyter"
+      - "mcp"
+      - "mcp-server"
+      - "notebooks"
+      - "refactoring"
+      - "reproducibility"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-11"
 ---
 
 # Abelo9996

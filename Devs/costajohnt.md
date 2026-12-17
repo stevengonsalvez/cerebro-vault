@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "2a7f0fddd2dac162"
   - "4138778ebbc75ba6"
-pushes_per_week: [27, 2, 4, 10, 1, 10, 0, 0, 1, 2, 0, 0, 0]
+pushes_per_week: [26, 2, 5, 9, 1, 10, 0, 0, 1, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -31,16 +31,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 57
+    pushes: 56
     distinct_repos: 20
-    active_days: 16
+    active_days: 15
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.5625
-  repo_per_active_day: 1.2500
+  push_per_day: 3.7333
+  repo_per_active_day: 1.3333
   not_owned_ratio: 0.0500
   basename_concentration: 0.0500
   shapes: []
@@ -67,18 +67,32 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 57
+    pushes: 56
     distinct_repos: 20
-    pushes_per_repo: 2.8500
-    active_days: 16
+    pushes_per_repo: 2.8000
+    active_days: 15
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "rbcop"
+    title: "rbcop"
+    description: "RuboCop rewritten in Rust: identical output, about 14x faster in CI"
+    language: "Rust"
+    topics:
+      - "linter"
+      - "prism"
+      - "rubocop"
+      - "ruby"
+      - "rust"
+      - "static-analysis"
+    stars_fact: 15
+    first_seen: null
+    last_push: "2026-12-16"
   - name: "oss-autopilot"
     title: "oss-autopilot"
     description: "Claude Code plugin: AI-powered autopilot for managing open source contributions. Track PRs, respond to maintainers, discover issues, maintain velocity."
@@ -100,9 +114,9 @@ repos:
       - "open-source"
       - "pr-management"
       - "typescript"
-    stars_fact: 32
+    stars_fact: 35
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-16"
   - name: "groovyfmt"
     title: "groovyfmt"
     description: "Fast formatter for Groovy, Gradle build scripts, and Jenkinsfiles (Rust, tree-sitter)"
@@ -116,23 +130,9 @@ repos:
       - "rust"
       - "spock"
       - "tree-sitter"
-    stars_fact: 3
+    stars_fact: 4
     first_seen: null
     last_push: "2026-11-23"
-  - name: "rbcop"
-    title: "rbcop"
-    description: "RuboCop rewritten in Rust: identical output, about 14x faster in CI"
-    language: "Rust"
-    topics:
-      - "linter"
-      - "prism"
-      - "rubocop"
-      - "ruby"
-      - "rust"
-      - "static-analysis"
-    stars_fact: 13
-    first_seen: null
-    last_push: "2026-12-08"
   - name: "oss-scout"
     title: "oss-scout"
     description: "Find open source issues personalized to your contribution history. Three-strategy search, deep vetting, and viability scoring."
@@ -154,7 +154,7 @@ repos:
       - "vetting"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
   - name: "costajohnt"
     title: "costajohnt"
     description: "Profile README"
@@ -162,7 +162,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-16"
   - name: "ha-halo-bassinest"
     title: "ha-halo-bassinest"
     description: "Unofficial Home Assistant integration for the HALO BassiNest Smart Swivel Sleeper (lights, sound, status)"
@@ -180,6 +180,6 @@ repos:
 
 # costajohnt
 
-57 pushes across 20 repositories on 16 active days in the last 90 days of public GitHub push activity.
+56 pushes across 20 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/costajohnt

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [2, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+pushes_per_week: [2, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 1
@@ -82,6 +82,22 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ntsc"
+    title: "ntsc"
+    description: "frei0r NTSC/VHS video filter"
+    language: "Rust"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-03-14"
+  - name: "bevy_r36s"
+    title: "bevy_r36s"
+    description: "Bevy on R36S experiments"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
   - name: "terp3d"
     title: "terp3d"
     description: null
@@ -114,22 +130,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-03"
-  - name: "v3dfx"
-    title: "v3dfx"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-11"
-  - name: "webvfx-rs"
-    title: "webvfx-rs"
-    description: "Video effects engine based on web technologies."
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-09"
 ---
 
 # rectalogic

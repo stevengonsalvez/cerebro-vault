@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [4, 4, 12, 28, 7, 25, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 3, 12, 28, 11, 21, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 80
+    pushes: 79
     distinct_repos: 4
-    active_days: 22
+    active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.6364
-  repo_per_active_day: 0.1818
+  push_per_day: 3.7619
+  repo_per_active_day: 0.1905
   not_owned_ratio: 0.0000
   basename_concentration: 0.2500
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 80
+    pushes: 79
     distinct_repos: 4
-    pushes_per_repo: 20.0000
-    active_days: 22
+    pushes_per_repo: 19.7500
+    active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Biny-Agent"
@@ -91,7 +91,7 @@ repos:
       - "typescript"
     stars_fact: 5
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-16"
   - name: "Maccy-MyGo"
     title: "Maccy-MyGo"
     description: "Unofficial Maccy rewrite in Go, powered by MyGo native UI."
@@ -112,7 +112,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-09"
   - name: "Thinkya1.github.io"
     title: "Thinkya1.github.io"
     description: "个人博客"
@@ -121,14 +121,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-24"
-  - name: "binyouo"
-    title: "binyouo"
-    description: "兴趣使然者"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-16"
   - name: "boj-backend"
     title: "boj-backend"
     description: null
@@ -137,10 +129,18 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-04-28"
+  - name: "boj-sandbox"
+    title: "boj-sandbox"
+    description: null
+    language: "Java"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-02-07"
 ---
 
 # binyouo
 
-80 pushes across 4 repositories on 22 active days in the last 90 days of public GitHub push activity.
+79 pushes across 4 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/binyouo

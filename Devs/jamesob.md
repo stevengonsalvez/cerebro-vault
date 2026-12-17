@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "fda2072231b00dde"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -82,9 +82,31 @@ repos:
     description: "Everything I know about running LLMs locally"
     language: "Shell"
     topics: []
-    stars_fact: 1903
+    stars_fact: 1910
     first_seen: "2026-07-04T06:00:03.825011+00:00"
     last_push: "2026-07-10"
+  - name: "bashwords"
+    title: "bashwords"
+    description: "BASH integrated vocabulary training."
+    language: "Python"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2010-07-17"
+  - name: "desk"
+    title: "desk"
+    description: "A lightweight workspace manager for the shell"
+    language: "Shell"
+    topics:
+      - "bash"
+      - "desk"
+      - "shell"
+      - "shell-script"
+      - "workspace-manager"
+      - "zsh"
+    stars_fact: 2570
+    first_seen: null
+    last_push: "2022-07-07"
   - name: "opvault-demo"
     title: "opvault-demo"
     description: "An example wallet using OP_VAULT"
@@ -109,25 +131,6 @@ repos:
     stars_fact: 49
     first_seen: null
     last_push: "2022-04-27"
-  - name: "coldcore"
-    title: "coldcore"
-    description: "Trust-minimized Bitcoin wallet"
-    language: "Python"
-    topics:
-      - "bitcoin"
-      - "bitcoin-wallet"
-      - "no-dependencies"
-    stars_fact: 139
-    first_seen: null
-    last_push: "2026-07-31"
-  - name: "delving-bitcoin-archive"
-    title: "delving-bitcoin-archive"
-    description: "A public archive of delvingbitcoin.org"
-    language: null
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-12-09"
 ---
 
 # jamesob

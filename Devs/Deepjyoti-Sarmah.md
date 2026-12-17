@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
 pushes_per_week: [1, 4, 0, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Ordo-assignment"
+    title: "Ordo-assignment"
+    description: "Wearable RGB-D spatial mapping take-home"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "pi-subagents"
     title: "pi-subagents"
     description: null
@@ -117,14 +125,6 @@ repos:
     stars_fact: 28
     first_seen: null
     last_push: "2026-09-08"
-  - name: "zeta-coding-agent"
-    title: "zeta-coding-agent"
-    description: "A minimalist Pi-style coding-agent harness in Python — small enough to read."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-07"
 ---
 
 # Deepjyoti-Sarmah

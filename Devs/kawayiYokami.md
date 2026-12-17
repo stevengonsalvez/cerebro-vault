@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [8, 2, 0, 1, 0, 0, 0, 0, 0, 2, 0, 1, 0]
+pushes_per_week: [7, 2, 0, 1, 0, 0, 0, 0, 0, 2, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
+    pushes: 13
     distinct_repos: 5
-    active_days: 12
+    active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.1667
-  repo_per_active_day: 0.4167
+  push_per_day: 1.1818
+  repo_per_active_day: 0.4545
   not_owned_ratio: 0.0000
   basename_concentration: 0.2000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
+    pushes: 13
     distinct_repos: 5
-    pushes_per_repo: 2.8000
-    active_days: 12
+    pushes_per_repo: 2.6000
+    active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "P-ai"
@@ -95,25 +95,25 @@ repos:
       - "tauri"
       - "vue"
       - "windows"
-    stars_fact: 111
+    stars_fact: 112
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-17"
   - name: "astrbot_plugin_angel_memory"
     title: "astrbot_plugin_angel_memory"
     description: "为AstrBot赋予真正的记忆能力：让AI不仅能记住，还能主动思考、自主进化"
     language: "Python"
     topics: []
-    stars_fact: 217
+    stars_fact: 218
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-15"
   - name: "astrbot_plugin_angel_heart"
     title: "astrbot_plugin_angel_heart"
     description: "告别“人工智障”式群聊！本插件用【4状态机】教会AI观察时机、判断气氛，实现真人般社交直觉；再以【轻重双AI核】分离思考与决策，保证回复质量的同时大幅降低API成本。"
     language: "Python"
     topics: []
-    stars_fact: 156
+    stars_fact: 155
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-15"
   - name: "p-memory"
     title: "p-memory"
     description: "Embedded memory, knowledge graph, and note storage for Rust and Python"
@@ -121,7 +121,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-15"
   - name: "astrbot_plugin_angel_smile"
     title: "astrbot_plugin_angel_smile"
     description: "你的表情很可爱，可她接下来就是我的了—— “不知名的表情包大盗天使留言”"
@@ -129,7 +129,7 @@ repos:
     topics: []
     stars_fact: 16
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-10"
   - name: "astrbot_plugin_angel_eye"
     title: "astrbot_plugin_angel_eye"
     description: "允许大语言模型（LLM）直接查询当前群聊的聊天记录。"
@@ -142,6 +142,6 @@ repos:
 
 # kawayiYokami
 
-14 pushes across 5 repositories on 12 active days in the last 90 days of public GitHub push activity.
+13 pushes across 5 repositories on 11 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kawayiYokami

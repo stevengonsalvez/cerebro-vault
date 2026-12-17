@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "25bff0b4a0ece6bc"
-pushes_per_week: [5, 7, 7, 7, 5, 4, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [6, 7, 6, 7, 6, 3, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -92,33 +92,9 @@ repos:
       - "cli"
       - "mcp"
       - "registry"
-    stars_fact: 34912
+    stars_fact: 35072
     first_seen: "2026-07-11T06:00:03.582945+00:00"
-    last_push: "2026-12-09"
-  - name: "claude-managed-agents-cookbook"
-    title: "claude-managed-agents-cookbook"
-    description: "Claude Managed Agents Cookbook"
-    language: "Jupyter Notebook"
-    topics: []
-    stars_fact: 48
-    first_seen: null
-    last_push: "2026-12-08"
-  - name: "claude_subagents"
-    title: "claude_subagents"
-    description: "Claude SubAgents"
-    language: "CSS"
-    topics: []
-    stars_fact: 120
-    first_seen: null
-    last_push: "2026-06-21"
-  - name: "model_context_protocol_associate_exam_prep"
-    title: "model_context_protocol_associate_exam_prep"
-    description: "MCPA Exam Prep - Linux Foundation Global Certification"
-    language: "MDX"
-    topics: []
-    stars_fact: 26
-    first_seen: null
-    last_push: "2026-08-01"
+    last_push: "2026-12-17"
   - name: "chaos-monkey-coding-agents"
     title: "chaos-monkey-coding-agents"
     description: "Chaos Monkey Benchmark for Coding Agents"
@@ -132,17 +108,58 @@ repos:
       - "llm-evaluation"
       - "mcp"
       - "robustness"
-    stars_fact: 8
+    stars_fact: 10
     first_seen: null
-    last_push: "2026-11-26"
-  - name: "langchain-101"
-    title: "langchain-101"
-    description: "Langchain 101 en Español"
+    last_push: "2026-12-12"
+  - name: "claude-managed-agents-cookbook"
+    title: "claude-managed-agents-cookbook"
+    description: "Runnable recipes for Claude Managed Agents with the Python SDK, the ant CLI, Terraform and OpenTofu: from a hello-world agent to subagents and dynamic workflows."
+    language: "Jupyter Notebook"
+    topics:
+      - "ai-agents"
+      - "anthropic"
+      - "claude"
+      - "claude-managed-agents"
+      - "cookbook"
+      - "jupyter-notebook"
+      - "opentofu"
+      - "python"
+      - "terraform"
+    stars_fact: 64
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "mcp-courses"
+    title: "mcp-courses"
+    description: "MCP: Build Rich-Context AI Apps with Anthropic"
     language: "Python"
     topics: []
-    stars_fact: 82
+    stars_fact: 71
     first_seen: null
-    last_push: "2023-12-12"
+    last_push: "2025-06-25"
+  - name: "davila7"
+    title: "davila7"
+    description: "Profile"
+    language: null
+    topics: []
+    stars_fact: 38
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "agent-code-academy"
+    title: "agent-code-academy"
+    description: "An open catalog of technical learning paths for AI coding agents."
+    language: "TypeScript"
+    topics:
+      - "ai-coding"
+      - "claude-code"
+      - "codex"
+      - "coding-agents"
+      - "cursor"
+      - "github-copilot"
+      - "learning-resources"
+      - "open-source"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-13"
 ---
 
 # davila7

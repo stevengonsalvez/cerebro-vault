@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [16, 12, 5, 12, 4, 3, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [18, 10, 5, 12, 4, 3, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -85,7 +85,7 @@ repos:
       - "agent-skills"
       - "humanizer"
       - "korean"
-    stars_fact: 316
+    stars_fact: 321
     first_seen: null
     last_push: "2026-05-05"
   - name: "mcpmap"
@@ -95,7 +95,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-15"
   - name: "AlgoDale"
     title: "AlgoDale"
     description: "🔮 알고달레"

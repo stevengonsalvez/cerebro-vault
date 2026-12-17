@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "3113b966f9473d7b"
   - "4d1450729e6ff44d"
-pushes_per_week: [5, 6, 0, 1, 0, 2, 0, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [6, 5, 0, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -101,32 +101,12 @@ repos:
       - "opencli"
       - "playwright"
       - "web-automation"
-    stars_fact: 33052
+    stars_fact: 33560
     first_seen: "2026-12-08T07:00:52.353020+00:00"
-    last_push: "2026-12-09"
-  - name: "bilibili-cli"
-    title: "bilibili-cli"
-    description: "A CLI for Bilibili — browse videos, users, search, and feeds from the terminal"
-    language: "Python"
-    topics:
-      - "ai-agent"
-      - "automation"
-      - "bilibili"
-      - "bilibili-cli"
-      - "claude-code"
-      - "cli"
-      - "developer-tools"
-      - "mcp"
-      - "python"
-      - "subtitles"
-      - "terminal"
-      - "video"
-    stars_fact: 1189
-    first_seen: null
-    last_push: "2026-12-08"
-  - name: "twitter-cli"
-    title: "twitter-cli"
-    description: "A CLI for Twitter/X — feed, bookmarks, and user timeline in terminal"
+    last_push: "2026-12-16"
+  - name: "xiaohongshu-cli"
+    title: "xiaohongshu-cli"
+    description: "A CLI for Xiaohongshu (小红书) — search, read, interact via reverse-engineered API"
     language: "Python"
     topics:
       - "ai-agent"
@@ -136,14 +116,22 @@ repos:
       - "developer-tools"
       - "mcp"
       - "python"
-      - "scraping"
+      - "rednote"
       - "terminal"
-      - "twitter"
-      - "twitter-cli"
-      - "x"
-    stars_fact: 3059
+      - "xhs"
+      - "xiaohongshu"
+      - "xiaohongshu-cli"
+    stars_fact: 2794
     first_seen: null
     last_push: "2026-12-08"
+  - name: "wx-cli-again"
+    title: "wx-cli-again"
+    description: "WeChat local data CLI (query/decrypt/export) — fresh start from wx-cli"
+    language: "Rust"
+    topics: []
+    stars_fact: 1262
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "DSH-Android"
     title: "DSH-Android"
     description: "免 ROOT 免 Termux，一个 APK 在安卓手机上跑 DeepSeek Harness。引擎内嵌 App 进程 · 读屏操作 App · 改系统设置 · 定时/条件自动化 · 可选 Shizuku"
@@ -156,17 +144,17 @@ repos:
       - "llm"
       - "phone-agent"
       - "shizuku"
-    stars_fact: 1186
-    first_seen: null
-    last_push: "2026-12-01"
-  - name: "wx-cli-again"
-    title: "wx-cli-again"
-    description: "WeChat local data CLI (query/decrypt/export) — fresh start from wx-cli"
-    language: "Rust"
-    topics: []
     stars_fact: 1216
     first_seen: null
-    last_push: "2026-09-14"
+    last_push: "2026-12-17"
+  - name: "BrowserMCP"
+    title: "BrowserMCP"
+    description: "Connect MCP agents to your logged-in Chrome. Persistent JavaScript workspace, browser automation, and reusable site adapters."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 185
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "Kaze"
     title: "Kaze"
     description: "A calm, quick browser for macOS, with an agent that works in your tabs."
@@ -179,9 +167,9 @@ repos:
       - "macos"
       - "productivity"
       - "web-browser"
-    stars_fact: 321
+    stars_fact: 337
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-14"
 ---
 
 # jackwener

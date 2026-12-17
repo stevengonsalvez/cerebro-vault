@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [4, 2, 3, 2, 6, 3, 0, 0, 0, 1, 0, 1, 0]
+pushes_per_week: [4, 4, 2, 1, 8, 1, 0, 0, 0, 1, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,38 @@ reasons:
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "css-animations.js"
+    title: "css-animations.js"
+    description: "A library to work with CSS3 keyframe animations from javascript"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 489
+    first_seen: null
+    last_push: "2013-03-11"
+  - name: "lljs-cloth"
+    title: "lljs-cloth"
+    description: "Cloth simulation as a large-scale test for LLJS development"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 46
+    first_seen: null
+    last_push: "2013-11-06"
+  - name: "opencode-boxes"
+    title: "opencode-boxes"
+    description: "OpenCode plugin: lease a fleet of worker boxes to agents (pick/claim/release, load, worktree GC, checkouts) with a Rune desktop panel"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "tigma"
+    title: "tigma"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 564
+    first_seen: null
+    last_push: "2025-12-25"
   - name: "absurd-sql"
     title: "absurd-sql"
     description: "sqlite3 in ur indexeddb (hopefully a better backend soon)"
@@ -93,38 +125,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-12-08"
-  - name: "grunt-nunjucks"
-    title: "grunt-nunjucks"
-    description: "A grunt plugin for nunjucks."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 39
-    first_seen: null
-    last_push: "2024-05-05"
-  - name: "jlongster.com"
-    title: "jlongster.com"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-01-29"
-  - name: "prepack-revived"
-    title: "prepack-revived"
-    description: "Experimental revival of Facebook's archived Prepack JS partial evaluator, driven by AI coding agents"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 22
-    first_seen: null
-    last_push: "2026-11-05"
-  - name: "openeval"
-    title: "openeval"
-    description: "an opencode-native eval framework"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-08-20"
 ---
 
 # jlongster

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [4, 16, 25, 10, 9, 3, 1, 0, 3, 1, 0, 0, 1]
+pushes_per_week: [4, 20, 25, 5, 10, 2, 1, 0, 3, 1, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 73
+    pushes: 72
     distinct_repos: 24
-    active_days: 25
+    active_days: 24
     repos_not_owned: 17
     not_owned_basenames: 17
     not_owned_owners: 9
 automation:
   state: "clear"
-  push_per_day: 2.9200
-  repo_per_active_day: 0.9600
+  push_per_day: 3.0000
+  repo_per_active_day: 1.0000
   not_owned_ratio: 0.7083
   basename_concentration: 0.0417
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 73
+    pushes: 72
     distinct_repos: 24
-    pushes_per_repo: 3.0417
-    active_days: 25
+    pushes_per_repo: 3.0000
+    active_days: 24
     repos_not_owned: 17
     not_owned_basenames: 17
     not_owned_owners: 9
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "steg86"
@@ -154,6 +154,6 @@ repos:
 
 # woodruffw
 
-73 pushes across 24 repositories on 25 active days in the last 90 days of public GitHub push activity.
+72 pushes across 24 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/woodruffw

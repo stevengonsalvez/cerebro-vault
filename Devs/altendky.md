@@ -9,22 +9,22 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [6, 4, 3, 20, 5, 1, 0, 0, 0, 1, 0, 1, 0]
+pushes_per_week: [7, 2, 4, 19, 5, 1, 0, 0, 0, 1, 0, 1, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 2
-    active_days: 2
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,18 +49,18 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 2
-    pushes_per_repo: 1.0000
-    active_days: 2
+    pushes_per_repo: 1.5000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -88,7 +88,7 @@ repos:
       - "rust"
     stars_fact: 24
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-17"
   - name: "scansor"
     title: "scansor"
     description: "Research toward constrained parametric geometric model fitting with explicit topology and correspondence"
@@ -102,7 +102,7 @@ repos:
       - "python"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
   - name: "motley"
     title: "motley"
     description: "Configurable ESP32-C6 Matter-over-Thread firmware and hardware"
@@ -110,7 +110,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
   - name: "openapi-mcp"
     title: "openapi-mcp"
     description: "Reusable Rust libraries and a standalone MCP server for OpenAPI specifications"
@@ -121,7 +121,7 @@ repos:
       - "rust"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-17"
   - name: "stoat"
     title: "stoat"
     description: "Streaming OAuth Transformer — a config-driven local reverse proxy for OAuth token lifecycle management"
@@ -133,7 +133,7 @@ repos:
       - "rust"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-16"
   - name: "mujou"
     title: "mujou"
     description: "Convert raster images to vector paths for sand tables, pen plotters, and CNC devices"
@@ -148,7 +148,7 @@ repos:
       - "wasm"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
 ---
 
 # altendky

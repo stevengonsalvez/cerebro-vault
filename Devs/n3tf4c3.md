@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [2, 2, 1, 10, 2, 5, 0, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [1, 2, 1, 10, 6, 1, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 23
+    pushes: 22
     distinct_repos: 8
-    active_days: 14
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.6429
-  repo_per_active_day: 0.5714
+  push_per_day: 1.6923
+  repo_per_active_day: 0.6154
   not_owned_ratio: 0.0000
   basename_concentration: 0.1250
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 23
+    pushes: 22
     distinct_repos: 8
-    pushes_per_repo: 2.8750
-    active_days: 14
+    pushes_per_repo: 2.7500
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 14 active days in 90d — pass"
+  - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "awikabot"
@@ -142,6 +142,6 @@ repos:
 
 # n3tf4c3
 
-23 pushes across 8 repositories on 14 active days in the last 90 days of public GitHub push activity.
+22 pushes across 8 repositories on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/n3tf4c3

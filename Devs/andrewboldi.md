@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "f135712f91f710c6"
 pushes_per_week: [0, 2, 0, 0, 0, 0, 0, 0, 2, 2, 0, 1, 0]
@@ -78,6 +78,55 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "markovinoff"
+    title: "markovinoff"
+    description: "Video textures for sound: a performance video, rerouted along a Markov chain of moments that sound alike."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "chess-robot"
+    title: "chess-robot"
+    description: "CS180/280A final project website: a long-arm SO-101 that plays real chess"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "acute-therapeutic-gap-dashboard"
+    title: "acute-therapeutic-gap-dashboard"
+    description: "Acute Therapeutic Gap Dashboard — frontier-vs-generic standard of care for acute conditions, on real cross-verified FDA + literature data."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "dibs"
+    title: "dibs"
+    description: "A resource queue for agents. Force your agents to share GPU, CPU, and RAM."
+    language: "Python"
+    topics:
+      - "ai-agents"
+      - "claude-code"
+      - "cli"
+      - "codex"
+      - "coding-agents"
+      - "cuda"
+      - "gemini-cli"
+      - "gpu"
+      - "job-queue"
+      - "job-scheduler"
+      - "linux"
+      - "nvidia"
+      - "opencode"
+      - "python"
+      - "resource-management"
+      - "scheduler"
+      - "slurm"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
   - name: "tmux-restore"
     title: "tmux-restore"
     description: "Reboot-proof tmux: every session, layout and scrollback comes back, and Claude Code, Codex, Gemini CLI, opencode and pi reopen the conversations they were in."
@@ -105,65 +154,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-06"
-  - name: "dibs"
-    title: "dibs"
-    description: "A job queue for one machine: Claude Code, Codex, opencode, pi and other agents reserve GPU, CPU and RAM, short jobs go first, and nothing uses the GPU behind its back."
-    language: "Python"
-    topics:
-      - "ai-agents"
-      - "claude-code"
-      - "cli"
-      - "codex"
-      - "coding-agents"
-      - "cuda"
-      - "gemini-cli"
-      - "gpu"
-      - "job-queue"
-      - "job-scheduler"
-      - "linux"
-      - "nvidia"
-      - "opencode"
-      - "python"
-      - "resource-management"
-      - "scheduler"
-      - "slurm"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-09"
-  - name: "obsidian-vault-sync"
-    title: "obsidian-vault-sync"
-    description: "Streaming REST-based GitHub sync for Obsidian. Works on iOS for vaults of any size including images."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: ".github"
-    title: ".github"
-    description: "Defaults for all my repositories: FUNDING.yml, which fills in the Sponsor button"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-19"
-  - name: "skills"
-    title: "skills"
-    description: "Skills for coding agents: get a repo ready for Show HN, write a Napkin-style book. Works with Claude Code, Codex, opencode, Gemini CLI, Cursor, Copilot and pi."
-    language: "Python"
-    topics:
-      - "agent-skills"
-      - "ai-agents"
-      - "claude-code"
-      - "claude-skills"
-      - "codex"
-      - "gemini-cli"
-      - "hacker-news"
-      - "latex"
-      - "opencode"
-      - "skills"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-19"
 ---
 
 # andrewboldi

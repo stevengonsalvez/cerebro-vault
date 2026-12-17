@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "cc2152070c02e2ab"
-pushes_per_week: [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,7 +82,7 @@ repos:
     description: "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude."
     language: "Python"
     topics: []
-    stars_fact: 23138
+    stars_fact: 23798
     first_seen: "2026-07-29T08:03:12.868339+00:00"
     last_push: "2026-09-25"
   - name: "content-ideas"
@@ -103,9 +103,33 @@ repos:
       - "tiktok"
       - "trends"
       - "youtube"
-    stars_fact: 283
+    stars_fact: 287
     first_seen: null
     last_push: "2026-05-30"
+  - name: "company-skills-marketplace-template"
+    title: "company-skills-marketplace-template"
+    description: "Fork-and-go template for a private team skills marketplace usable from Claude Code and Codex CLI"
+    language: null
+    topics: []
+    stars_fact: 92
+    first_seen: null
+    last_push: "2026-05-10"
+  - name: "head-of-content"
+    title: "head-of-content"
+    description: "Social media content research and marketing skills for Claude Code and Cowork"
+    language: "Python"
+    topics: []
+    stars_fact: 347
+    first_seen: null
+    last_push: "2026-01-23"
+  - name: "focus-group"
+    title: "focus-group"
+    description: "Clone your customers from real sales-call transcripts and run them as a standing focus group — /focus-group Agent Skill for Claude Code, Codex, Cursor, and more"
+    language: "Python"
+    topics: []
+    stars_fact: 37
+    first_seen: null
+    last_push: "2026-07-09"
   - name: "second-brain"
     title: "second-brain"
     description: null
@@ -114,30 +138,6 @@ repos:
     stars_fact: 241
     first_seen: null
     last_push: "2026-03-29"
-  - name: "head-of-content"
-    title: "head-of-content"
-    description: "Social media content research and marketing skills for Claude Code and Cowork"
-    language: "Python"
-    topics: []
-    stars_fact: 346
-    first_seen: null
-    last_push: "2026-01-23"
-  - name: "company-skills-marketplace-template"
-    title: "company-skills-marketplace-template"
-    description: "Fork-and-go template for a private team skills marketplace usable from Claude Code and Codex CLI"
-    language: null
-    topics: []
-    stars_fact: 90
-    first_seen: null
-    last_push: "2026-05-10"
-  - name: "focus-group"
-    title: "focus-group"
-    description: "Clone your customers from real sales-call transcripts and run them as a standing focus group — /focus-group Agent Skill for Claude Code, Codex, Cursor, and more"
-    language: "Python"
-    topics: []
-    stars_fact: 36
-    first_seen: null
-    last_push: "2026-07-09"
 ---
 
 # bradautomates

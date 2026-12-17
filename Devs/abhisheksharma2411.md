@@ -11,7 +11,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4138778ebbc75ba6"
   - "c489e6fb5febf2ab"
@@ -100,7 +100,32 @@ repos:
       - "sqlite"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
+  - name: "distributed-systems-skills"
+    title: "distributed-systems-skills"
+    description: "Agent skills for production correctness: idempotency, exactly-once effects, failure-mode analysis, and money-movement integrity."
+    language: "JavaScript"
+    topics:
+      - "agent-skills"
+      - "claude-code"
+      - "distributed-systems"
+      - "exactly-once"
+      - "idempotency"
+      - "payments"
+      - "reliability"
+      - "site-reliability-engineering"
+      - "skills"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "shadowmigbench"
+    title: "shadowmigbench"
+    description: "Live state and effect equivalence for stateful migrations: telling a candidate that is wrong from one that is behind"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
   - name: "STREAM-BSG"
     title: "STREAM-BSG"
     description: "STREAM-BSG is a streaming graph architecture for real-time fraud detection in B2B payment networks"
@@ -108,7 +133,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-14"
   - name: "fininvariant"
     title: "fininvariant"
     description: "Specification-guided testing and counterexample-driven repair of billing and payment code: financial-invariant DSL, provider emulators, gated repair loop, and benchmark (pre-release)"
@@ -131,31 +156,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-29"
-  - name: "streamcheck"
-    title: "streamcheck"
-    description: "Static detection of exactly-once violations in payment stream pipelines, with executable witnesses"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-21"
-  - name: "distributed-systems-skills"
-    title: "distributed-systems-skills"
-    description: "Agent skills for production correctness: idempotency, exactly-once effects, failure-mode analysis, and money-movement integrity."
-    language: "JavaScript"
-    topics:
-      - "agent-skills"
-      - "claude-code"
-      - "distributed-systems"
-      - "exactly-once"
-      - "idempotency"
-      - "payments"
-      - "reliability"
-      - "site-reliability-engineering"
-      - "skills"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-08"
 ---
 
 # abhisheksharma2411

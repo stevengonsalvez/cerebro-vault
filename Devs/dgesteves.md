@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [0, 0, 0, 41, 2, 17, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 4, 37, 10, 9, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,31 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "onsystem"
+    title: "onsystem"
+    description: "Keeps coding agents on your design system: catches palette colors, native elements and APIs your system lacks, at every edit and pull request, with the fix. Set it up once in your design-system package; every app in your monorepo gets it."
+    language: "TypeScript"
+    topics:
+      - "accessibility"
+      - "agent-guardrails"
+      - "ai-agents"
+      - "claude-code"
+      - "claude-code-plugin"
+      - "cursor"
+      - "design-system"
+      - "design-system-lint"
+      - "design-tokens"
+      - "linter"
+      - "mcp"
+      - "mcp-server"
+      - "model-context-protocol"
+      - "react"
+      - "shadcn-ui"
+      - "tailwindcss"
+      - "typescript"
+    stars_fact: 21
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "signoff-ui"
     title: "signoff-ui"
     description: "Review what your agent changed and approve what it may do: React components for multi-file diff review and tool approvals that return a result your agent acts on, for AI SDK 6 & 7, AG-UI and ACP agents, inside assistant-ui, AI Elements or your own chat."
@@ -99,9 +124,9 @@ repos:
       - "tool-approval"
       - "tool-calling"
       - "typescript"
-    stars_fact: 17
+    stars_fact: 18
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-15"
   - name: "ondocs"
     title: "ondocs"
     description: "Open-source Ask AI for your docs, with an MCP server for agents: cited answers on your own model key, from one static index built with your site. No vendor, no vector database. Starlight, Docusaurus and VitePress plugins, Next.js, or one script tag."
@@ -129,32 +154,7 @@ repos:
       - "withastro"
     stars_fact: 13
     first_seen: null
-    last_push: "2026-12-08"
-  - name: "onsystem"
-    title: "onsystem"
-    description: "Keeps coding agents on your design system: catches palette colors, native elements and APIs your system lacks, at every edit and pull request, with the fix. Set it up once in your design-system package; every app in your monorepo gets it."
-    language: "TypeScript"
-    topics:
-      - "accessibility"
-      - "agent-guardrails"
-      - "ai-agents"
-      - "claude-code"
-      - "claude-code-plugin"
-      - "cursor"
-      - "design-system"
-      - "design-system-lint"
-      - "design-tokens"
-      - "linter"
-      - "mcp"
-      - "mcp-server"
-      - "model-context-protocol"
-      - "react"
-      - "shadcn-ui"
-      - "tailwindcss"
-      - "typescript"
-    stars_fact: 20
-    first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-15"
   - name: "sigil"
     title: "sigil"
     description: "The open proving ground for AI agent capabilities. Measure whether a skill, rule, hook or MCP server actually helps, scan it, seal it, and install it into Claude Code, Codex, Cursor, Copilot, Gemini CLI and OpenCode."
@@ -174,7 +174,7 @@ repos:
       - "skills"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-13"
   - name: ".github"
     title: ".github"
     description: "Default community files for @dgesteves's public repositories"
@@ -190,7 +190,7 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
 ---
 
 # dgesteves

@@ -9,22 +9,22 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "a5e43b1572bfaf36"
-pushes_per_week: [36, 67, 70, 146, 58, 18, 2, 10, 6, 1, 0, 0, 0]
+pushes_per_week: [37, 74, 77, 129, 60, 16, 9, 3, 6, 1, 0, 0, 2]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 2
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
-    distinct_repos: 1
-    active_days: 3
+    pushes: 5
+    distinct_repos: 2
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -49,18 +49,18 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 2
+    distinct_repos: 1
+    pushes_per_repo: 2.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
-    distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 3
+    pushes: 5
+    distinct_repos: 2
+    pushes_per_repo: 2.5000
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -77,6 +77,14 @@ reasons:
   - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "scryfall-mcp"
+    title: "scryfall-mcp"
+    description: "A mcp server for interacting with the Scryfall Magic The Gathering API"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 39
+    first_seen: null
+    last_push: "2025-02-12"
   - name: "dotta-license"
     title: "dotta-license"
     description: "ERC721-based Software Licensing Framework"
@@ -93,14 +101,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-05-05"
-  - name: "scryfall-mcp"
-    title: "scryfall-mcp"
-    description: "A mcp server for interacting with the Scryfall Magic The Gathering API"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 37
-    first_seen: null
-    last_push: "2025-02-12"
   - name: "insole-studio"
     title: "insole-studio"
     description: "Browser-based parametric insole CAD with local infill controls and PrusaSlicer 3MF export"

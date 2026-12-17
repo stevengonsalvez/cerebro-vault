@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "ffccace0ba14fd15"
 pushes_per_week: [2, 0, 2, 4, 0, 4, 0, 0, 0, 0, 0, 0, 0]
@@ -82,9 +82,38 @@ repos:
     description: "Root your Samsung TV and turn off the microphones, ads & other questionable services."
     language: "Python"
     topics: []
-    stars_fact: 72
+    stars_fact: 75
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-12"
+  - name: "actions-compat"
+    title: "actions-compat"
+    description: "Run GitHub Actions YAML workflows on Cloudflare CI + Artifacts, or generate a TypeScript CI workflow and migrate it."
+    language: "TypeScript"
+    topics:
+      - "ci-cd"
+      - "cloudflare"
+      - "github-actions"
+      - "typescript"
+      - "workers"
+    stars_fact: 20
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "admission-control"
+    title: "admission-control"
+    description: "A helpful micro-framework for writing Kubernetes Admission Controllers 🔎🎟"
+    language: "Go"
+    topics:
+      - "admission"
+      - "admission-controller"
+      - "admission-webhook"
+      - "controller"
+      - "golang"
+      - "k8s"
+      - "kubernetes"
+      - "webhooks"
+    stars_fact: 172
+    first_seen: null
+    last_push: "2023-02-25"
   - name: "dotfiles"
     title: "dotfiles"
     description: "dotfiles for my macOS & Linux environments ⌨️"
@@ -97,9 +126,9 @@ repos:
       - "stow"
       - "tmux"
       - "zsh"
-    stars_fact: 227
+    stars_fact: 228
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-17"
   - name: "elithrar.github.io"
     title: "elithrar.github.io"
     description: "GitHub Pages repo for my technical blog."
@@ -107,7 +136,7 @@ repos:
     topics: []
     stars_fact: 6
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-12"
   - name: "simple-scrypt"
     title: "simple-scrypt"
     description: "A convenience library for generating, comparing and inspecting password hashes using the scrypt KDF in Go 🔑"
@@ -120,31 +149,7 @@ repos:
       - "scrypt"
     stars_fact: 205
     first_seen: null
-    last_push: "2026-08-10"
-  - name: "xgecu-web"
-    title: "xgecu-web"
-    description: "Browser WebUSB toolkit for reading and writing ROMs with XGecu T48/T56 programmers, powered by a Zig core, Wasm ABI, and TypeScript API."
-    language: "Zig"
-    topics:
-      - "eeprom-programmer"
-      - "motronic"
-      - "porsche"
-      - "t48"
-      - "t56"
-      - "wasm"
-      - "xgecu"
-      - "zig"
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-12-05"
-  - name: "qdrant-workers-demo"
-    title: "qdrant-workers-demo"
-    description: "Query vectors in Qdrant Cloud (https://qdrant.tech/) from Cloudflare Workers (https://workers.dev/)"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2023-07-11"
+    last_push: "2026-12-12"
 ---
 
 # elithrar

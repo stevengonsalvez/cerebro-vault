@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [17, 24, 19, 6, 2, 1, 0, 1, 0, 0, 1, 0, 0]
+pushes_per_week: [19, 25, 17, 5, 2, 1, 1, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -95,7 +95,7 @@ repos:
       - "memory"
     stars_fact: 138
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-17"
   - name: "jev-mcp"
     title: "jev-mcp"
     description: "An eval-first MCP server for TypeSafe's Jev, a System One model that returns typed judgments (noul, choice, score) with probabilities instead of generated text."
@@ -119,7 +119,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-03"
+    last_push: "2026-12-16"
   - name: "docker-volume-cache-action"
     title: "docker-volume-cache-action"
     description: "A GitHub Action to cache and restore Docker Volumes"

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [0, 0, 1, 3, 0, 1, 0, 0, 0, 3, 0, 0, 0]
+pushes_per_week: [0, 1, 1, 2, 1, 0, 0, 0, 0, 3, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -90,7 +90,7 @@ repos:
       - "template"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-11"
   - name: "pi-questions"
     title: "pi-questions"
     description: "A Pi extension that asks focused questions with text, single-select, and multi-select answers."

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [4, 1, 4, 0, 0, 0, 0, 0, 0, 5, 0, 0, 0]
+pushes_per_week: [2, 1, 4, 0, 0, 0, 0, 0, 0, 5, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
+    pushes: 12
     distinct_repos: 6
-    active_days: 9
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.5556
-  repo_per_active_day: 0.6667
+  push_per_day: 1.5000
+  repo_per_active_day: 0.7500
   not_owned_ratio: 0.0000
   basename_concentration: 0.1667
   shapes: []
@@ -65,111 +65,124 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
+    pushes: 12
     distinct_repos: 6
-    pushes_per_repo: 2.3333
-    active_days: 9
+    pushes_per_repo: 2.0000
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 9 active days in 90d — pass"
+  - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "ai-engineering-press"
-    title: "ai-engineering-press"
-    description: "A source-anchored book on AI engineering on Press, auto-researched from 1000+ practitioner talks. Every claim links to the exact second of the video it came from; every chapter is graded by a panel of three rival LLMs (no model grades its own style). Live at aipress.com nd fromcopilottocolleague.com"
-    language: "HTML"
+  - name: "de-slop"
+    title: "de-slop"
+    description: "Portable Claude Code skill that de-slops AI prose — detect, rewrite to a real point of view, self-score, iterate. Fidelity-first; flags hollow spans instead of faking them."
+    language: "Python"
     topics:
-      - "ai-agents"
-      - "ai-book"
-      - "ai-engineering"
-      - "autoresearch"
-      - "book"
-      - "claims-ledger"
+      - "agent-skills"
+      - "ai-slop"
+      - "ai-writing"
+      - "anthropic-claude"
+      - "claude-code"
+      - "claude-code-plugin"
+      - "claude-plugin"
+      - "claude-skill"
+      - "claude-skills"
+      - "cursor"
+      - "de-slop"
+      - "developer-tools"
+      - "humanizer"
       - "llm"
-      - "methodology"
-      - "practitioner"
-      - "production-ai"
-      - "source-anchors"
-    stars_fact: 7
+      - "prose"
+      - "writing-tools"
+    stars_fact: 9
     first_seen: null
-    last_push: "2026-12-07"
-  - name: "artifacts-timurisa"
-    title: "artifacts-timurisa"
-    description: "Catalogue of 73 open-source agent skills that turn Markdown into printable documents. Live at artifacts.timurisa.com"
-    language: "JavaScript"
+    last_push: "2026-12-16"
+  - name: "picturebook-md"
+    title: "picturebook-md"
+    description: "Give your agent a short story and pictures, get a print-ready picture book: interior with bleed, cover wrap with spine, reading view. Agent skill and zero-dependency CLI."
+    language: "HTML"
     topics:
       - "agent-skills"
-      - "catalogue"
+      - "childrens-books"
       - "claude-code"
       - "claude-skill"
-      - "printable"
-      - "static-site"
+      - "cli"
+      - "html"
+      - "picture-book"
+      - "print-on-demand"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-05"
-  - name: "sudoku-md"
-    title: "sudoku-md"
-    description: "Print a book of sudoku and logic puzzles, with solutions, from one small file. Agent skill and zero-dependency Node CLI."
+    last_push: "2026-12-14"
+  - name: "phrasebook-md"
+    title: "phrasebook-md"
+    description: "Give your agent a trip and the phrases you need, get a pocket phrasebook: an A6 booklet imposed for duplex, a cheat sheet and flash cards."
     language: "HTML"
     topics:
       - "agent-skills"
       - "claude-code"
       - "claude-skill"
-      - "printable"
-      - "puzzle"
-      - "sudoku"
+      - "cli"
+      - "flashcards"
+      - "phrasebook"
+      - "print"
+      - "travel"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-05"
-  - name: "shelftalker-md"
-    title: "shelftalker-md"
-    description: "Turn a product list into shelf talkers and price tags for a small shop. CSV, YAML or JSON in; cut-to-size sheets with crop marks, unit prices and five themes out."
-    language: "JavaScript"
-    topics:
-      - "agent-skills"
-      - "claude-code"
-      - "claude-skill"
-      - "price-tags"
-      - "printable"
-      - "retail"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-05"
-  - name: "gameboard-md"
-    title: "gameboard-md"
-    description: "Design a printable board game from a list of spaces and rules. Agent skill and CLI: a big board tiled over A4 or Letter sheets, rules, tokens and chance cards."
-    language: "HTML"
-    topics:
-      - "agent-skills"
-      - "board-game"
-      - "claude-code"
-      - "claude-skill"
-      - "game-design"
-      - "printable"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-05"
-  - name: "manual-md"
-    title: "manual-md"
-    description: "Write steps in Markdown and get a quick-start guide or assembly manual. Agent skill and zero-dependency Node CLI with five themes, part icons and warning symbols."
+    last_push: "2026-12-14"
+  - name: "gardenplan-md"
+    title: "gardenplan-md"
+    description: "Give your agent your beds and plants, get a to-scale planting plan, sowing calendar, seed list and plant labels. Agent skill and zero-dependency Node CLI."
     language: "HTML"
     topics:
       - "agent-skills"
       - "claude-code"
       - "claude-skill"
-      - "documentation"
-      - "manual"
+      - "cli"
+      - "garden-planner"
+      - "gardening"
+      - "planting-plan"
+      - "sowing-calendar"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "workout-md"
+    title: "workout-md"
+    description: "Give your agent your training plan, get workout cards and a log to print. Percentage loads, plate rounding, five themes. Agent skill and zero-dependency CLI."
+    language: "HTML"
+    topics:
+      - "agent-skill"
+      - "agent-skills"
+      - "claude-code"
+      - "claude-skill"
+      - "printable"
+      - "training-log"
+      - "workout"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "household-md"
+    title: "household-md"
+    description: "Give your agent your household details, get a printed home binder: cover, tabbed pages, guest Wi-Fi card and fridge page. Agent skill and zero-dependency CLI."
+    language: "HTML"
+    topics:
+      - "agent-skill"
+      - "agent-skills"
+      - "claude-code"
+      - "claude-skill"
+      - "home-binder"
+      - "household"
       - "printable"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-14"
 ---
 
 # isatimur
 
-14 pushes across 6 repositories on 9 active days in the last 90 days of public GitHub push activity.
+12 pushes across 6 repositories on 8 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/isatimur

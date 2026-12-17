@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "dae9f02535f7c22f"
 pushes_per_week: [2, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -89,7 +89,7 @@ repos:
       - "codex"
       - "cursor"
       - "skills"
-    stars_fact: 123633
+    stars_fact: 125353
     first_seen: "2026-06-19T17:17:12.671343+00:00"
     last_push: "2026-12-03"
   - name: "clarity"
@@ -102,21 +102,9 @@ repos:
       - "writing"
       - "writing-assistant"
       - "writing-tools"
-    stars_fact: 424
+    stars_fact: 469
     first_seen: null
     last_push: "2026-11-24"
-  - name: "factory"
-    title: "factory"
-    description: "A reference software factory for Claude Code and Codex"
-    language: "Shell"
-    topics:
-      - "agentic-engineering"
-      - "claude-code"
-      - "codex"
-      - "software-factory"
-    stars_fact: 429
-    first_seen: null
-    last_push: "2026-08-21"
   - name: "web-quality-skills"
     title: "web-quality-skills"
     description: "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals."
@@ -130,38 +118,47 @@ repos:
       - "skills"
       - "testing"
       - "web-performance"
-    stars_fact: 3189
+    stars_fact: 3320
     first_seen: null
     last_push: "2026-08-24"
-  - name: "jarvis"
-    title: "jarvis"
-    description: "JARVIS built using the Gemini Live API"
+  - name: "factory"
+    title: "factory"
+    description: "A reference software factory for Claude Code and Codex"
+    language: "Shell"
+    topics:
+      - "agentic-engineering"
+      - "claude-code"
+      - "codex"
+      - "software-factory"
+    stars_fact: 463
+    first_seen: null
+    last_push: "2026-08-21"
+  - name: "enhance"
+    title: "enhance"
+    description: "Enhance and upscale your images using AI - right in your browser"
     language: "TypeScript"
     topics:
-      - "gemini"
-      - "gemini-api"
-      - "gemini-live"
-      - "gemini-live-api"
-      - "google-cloud"
-      - "jarvis"
-      - "jarvis-assistant"
-      - "vertex-ai"
-    stars_fact: 64
+      - "enhancement"
+      - "image-processing"
+      - "images"
+      - "upscale"
+      - "upscaler"
+      - "upscalerimage"
+    stars_fact: 145
     first_seen: null
-    last_push: "2025-12-14"
-  - name: "agentic-seo"
-    title: "agentic-seo"
-    description: "Agentic SEO / Agentic Engine Optimization (AEO) tools"
-    language: "JavaScript"
+    last_push: "2025-01-03"
+  - name: "bg-remove"
+    title: "bg-remove"
+    description: "Free image background removal - private, client-side and powered by Transformers.js"
+    language: "TypeScript"
     topics:
-      - "agent-seo"
-      - "agentic-seo"
-      - "agents"
-      - "seo"
-      - "seo-optimization"
-    stars_fact: 360
+      - "background-image"
+      - "background-image-remover"
+      - "background-remover"
+      - "images"
+    stars_fact: 1043
     first_seen: null
-    last_push: "2026-04-12"
+    last_push: "2025-01-05"
 ---
 
 # addyosmani

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "6ec106f9407cdfec"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -88,9 +88,9 @@ repos:
       - "codex"
       - "cursor"
       - "design-engineering"
-    stars_fact: 63918
+    stars_fact: 66168
     first_seen: "2026-11-25T07:00:34.561487+00:00"
-    last_push: "2026-12-08"
+    last_push: "2026-12-16"
   - name: "sonner"
     title: "sonner"
     description: "An opinionated toast component for React."
@@ -99,9 +99,9 @@ repos:
       - "notifications"
       - "react"
       - "toast"
-    stars_fact: 13471
+    stars_fact: 13526
     first_seen: null
-    last_push: "2026-08-10"
+    last_push: "2026-12-13"
   - name: "vaul"
     title: "vaul"
     description: "A drawer component for React."
@@ -110,9 +110,9 @@ repos:
       - "dialog"
       - "drawer"
       - "react"
-    stars_fact: 8846
+    stars_fact: 8869
     first_seen: null
-    last_push: "2025-10-03"
+    last_push: "2026-12-11"
 ---
 
 # emilkowalski

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [3, 16, 12, 5, 1, 1, 0, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [8, 19, 4, 5, 1, 1, 0, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -85,9 +85,33 @@ repos:
       - "deepseek-harness"
       - "dsh"
       - "dsh-plugin"
-    stars_fact: 417
+    stars_fact: 424
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-17"
+  - name: "AIWolfGame"
+    title: "AIWolfGame"
+    description: "AI狼人杀"
+    language: "Python"
+    topics: []
+    stars_fact: 100
+    first_seen: null
+    last_push: "2026-05-06"
+  - name: "openkoto"
+    title: "openkoto"
+    description: "AI based foreign language reading and learning tool that allows you to learn foreign languages using any text content of interest,TextLingo是一款兴趣驱动的AI外语阅读与学习软件"
+    language: "Swift"
+    topics: []
+    stars_fact: 481
+    first_seen: null
+    last_push: "2026-11-21"
+  - name: "dsh-ee"
+    title: "dsh-ee"
+    description: "Self-hosted enterprise platform for DeepSeek Harness (DSH): connect company systems and knowledge, build AI micro-apps, and ship them reviewed and permissioned to every employee. 面向 DSH 的自托管企业平台"
+    language: "Go"
+    topics: []
+    stars_fact: 195
+    first_seen: null
+    last_push: "2026-12-16"
   - name: "irori"
     title: "irori"
     description: "Your local-first anime AI companion that actually gets work done."
@@ -106,14 +130,6 @@ repos:
     stars_fact: 3
     first_seen: null
     last_push: "2026-06-18"
-  - name: "openkoto"
-    title: "openkoto"
-    description: "AI based foreign language reading and learning tool that allows you to learn foreign languages using any text content of interest,TextLingo是一款兴趣驱动的AI外语阅读与学习软件"
-    language: "Swift"
-    topics: []
-    stars_fact: 477
-    first_seen: null
-    last_push: "2026-11-21"
   - name: "chat-dataset-baseline"
     title: "chat-dataset-baseline"
     description: "人工精调的中文对话数据集和一段chatglm的微调代码"
@@ -125,22 +141,6 @@ repos:
     stars_fact: 1189
     first_seen: null
     last_push: "2025-05-03"
-  - name: "dsh-ee"
-    title: "dsh-ee"
-    description: "Self-hosted enterprise platform for DeepSeek Harness (DSH): connect company systems and knowledge, build AI micro-apps, and ship them reviewed and permissioned to every employee. 面向 DSH 的自托管企业平台"
-    language: "Go"
-    topics: []
-    stars_fact: 193
-    first_seen: null
-    last_push: "2026-12-06"
-  - name: "anti-slop"
-    title: "anti-slop"
-    description: "Skills that teach coding agents to resist AI slop: simple, readable, honest code in TypeScript, Node.js, Java, Go, Python, Rust, Kotlin, and C#"
-    language: "Shell"
-    topics: []
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-11-24"
 ---
 
 # hikariming

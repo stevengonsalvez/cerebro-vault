@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "ccc01d626405ebd7"
   - "f9df08c201fdc4c7"
-pushes_per_week: [2, 3, 2, 8, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 3, 4, 6, 3, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,23 +79,23 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "saas-idea-generator"
-    title: "saas-idea-generator"
-    description: "SaaS idea generator guide with prompts, scoring, validation, and practical steps for finding ideas worth building."
+  - name: "personal-website"
+    title: "personal-website"
+    description: "Personal website guide covering content, portfolio structure, design, SEO, and AI-assisted building."
     language: null
     topics:
       - "ai-coding"
-      - "entrepreneurship"
-      - "idea-validation"
-      - "indie-hacker"
-      - "micro-saas"
-      - "product-development"
-      - "saas"
-      - "saas-idea-generator"
-      - "saas-ideas"
-      - "startup-ideas"
-      - "startup-validation"
-    stars_fact: 5
+      - "developer-portfolio"
+      - "personal-branding"
+      - "personal-site"
+      - "personal-website"
+      - "portfolio"
+      - "portfolio-website"
+      - "resume-website"
+      - "seo"
+      - "web-design"
+      - "website-template"
+    stars_fact: 2
     first_seen: null
     last_push: "2026-08-27"
   - name: "one-page-website"
@@ -114,26 +114,26 @@ repos:
       - "web-design"
       - "website-design"
       - "website-template"
-    stars_fact: 2
+    stars_fact: 3
     first_seen: null
     last_push: "2026-08-27"
-  - name: "personal-website"
-    title: "personal-website"
-    description: "Personal website guide covering content, portfolio structure, design, SEO, and AI-assisted building."
+  - name: "saas-idea-generator"
+    title: "saas-idea-generator"
+    description: "SaaS idea generator guide with prompts, scoring, validation, and practical steps for finding ideas worth building."
     language: null
     topics:
       - "ai-coding"
-      - "developer-portfolio"
-      - "personal-branding"
-      - "personal-site"
-      - "personal-website"
-      - "portfolio"
-      - "portfolio-website"
-      - "resume-website"
-      - "seo"
-      - "web-design"
-      - "website-template"
-    stars_fact: 1
+      - "entrepreneurship"
+      - "idea-validation"
+      - "indie-hacker"
+      - "micro-saas"
+      - "product-development"
+      - "saas"
+      - "saas-idea-generator"
+      - "saas-ideas"
+      - "startup-ideas"
+      - "startup-validation"
+    stars_fact: 6
     first_seen: null
     last_push: "2026-08-27"
   - name: "react-admin-panel"

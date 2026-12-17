@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "26de699d3e5c651e"
   - "4d1450729e6ff44d"
-pushes_per_week: [13, 11, 24, 21, 1, 14, 0, 0, 1, 3, 0, 2, 0]
+pushes_per_week: [13, 11, 26, 18, 1, 14, 0, 0, 1, 3, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -32,16 +32,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 90
+    pushes: 89
     distinct_repos: 14
-    active_days: 26
+    active_days: 25
     repos_not_owned: 11
     not_owned_basenames: 2
     not_owned_owners: 10
 automation:
   state: "clear"
-  push_per_day: 3.4615
-  repo_per_active_day: 0.5385
+  push_per_day: 3.5600
+  repo_per_active_day: 0.5600
   not_owned_ratio: 0.7857
   basename_concentration: 0.4286
   shapes: []
@@ -68,16 +68,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 90
+    pushes: 89
     distinct_repos: 14
-    pushes_per_repo: 6.4286
-    active_days: 26
+    pushes_per_repo: 6.3571
+    active_days: 25
     repos_not_owned: 11
     not_owned_basenames: 2
     not_owned_owners: 10
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "archify"
@@ -105,23 +105,9 @@ repos:
       - "software-architecture"
       - "system-design"
       - "visualization"
-    stars_fact: 106447
+    stars_fact: 111597
     first_seen: "2026-08-15T06:00:05.480092+00:00"
-    last_push: "2026-12-09"
-  - name: "skillroster"
-    title: "skillroster"
-    description: "Turn scattered, duplicated AI-agent Skills into per-Agent Rosters—with evidence, receipts, and exact undo."
-    language: "Rust"
-    topics:
-      - "ai-agents"
-      - "cli"
-      - "developer-tools"
-      - "local-first"
-      - "rust"
-      - "skill-management"
-    stars_fact: 55
-    first_seen: null
-    last_push: "2026-11-28"
+    last_push: "2026-12-17"
   - name: "simplify-codebase"
     title: "simplify-codebase"
     description: "Prove and remove accidental codebase complexity without breaking behavior."
@@ -134,7 +120,7 @@ repos:
       - "codex"
       - "developer-tools"
       - "refactoring"
-    stars_fact: 532
+    stars_fact: 533
     first_seen: null
     last_push: "2026-09-04"
   - name: "matt-skills-with-to-goal"
@@ -149,47 +135,49 @@ repos:
       - "coding-agents"
       - "developer-tools"
       - "workflow"
-    stars_fact: 199
+    stars_fact: 201
     first_seen: null
     last_push: "2026-10-30"
-  - name: "hive"
-    title: "hive"
-    description: "Browser-native hive-mind for CLI coding agents — Claude Code, Codex, Gemini, and OpenCode collaborate as real PTY processes via a team protocol."
-    language: "TypeScript"
-    topics:
-      - "agent-orchestration"
-      - "ai-agents"
-      - "claude-code"
-      - "cli"
-      - "codex"
-      - "coding-agent"
-      - "developer-tools"
-      - "local-first"
-      - "multi-agent"
-      - "nodejs"
-      - "pty"
-      - "typescript"
-    stars_fact: 616
-    first_seen: null
-    last_push: "2026-11-16"
-  - name: "copy-path-finder"
-    title: "copy-path-finder"
-    description: "A tiny native macOS Finder extension for copying absolute POSIX paths."
+  - name: "ascii-card-studio"
+    title: "ascii-card-studio"
+    description: "Turn your name, slogan, or logo into a living 3D ASCII card — donut.c in the browser"
     language: "HTML"
-    topics:
-      - "finder"
-      - "finder-extension"
-      - "macos"
-      - "open-source"
-      - "productivity"
-      - "swift"
+    topics: []
     stars_fact: 5
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-09-04"
+  - name: "agent-worker"
+    title: "agent-worker"
+    description: "An Agent Skill to orchestrate local Codex, Claude Code, Qoder, Kimi, and Devin CLIs as background coding workers and cross-model reviewers with live progress and zero context bloat."
+    language: "Python"
+    topics:
+      - "agent-skills"
+      - "claude-code"
+      - "codex"
+      - "coding-agents"
+      - "devin"
+      - "kimi"
+      - "qoder"
+    stars_fact: 21
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "awesome-skills"
+    title: "awesome-skills"
+    description: "Index of Agent Skills published under the awesome-skills GitHub organization."
+    language: null
+    topics:
+      - "agent-skills"
+      - "ai-agents"
+      - "claude-code"
+      - "codex"
+      - "skill-index"
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-10-03"
 ---
 
 # tt-a1i
 
-90 pushes across 14 repositories on 26 active days in the last 90 days of public GitHub push activity.
+89 pushes across 14 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tt-a1i

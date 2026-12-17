@@ -9,37 +9,37 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [54, 46, 41, 24, 9, 8, 0, 1, 0, 1, 0, 0, 0]
+pushes_per_week: [52, 53, 33, 21, 12, 5, 1, 0, 0, 1, 0, 0, 2]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 1
+    pushes: 2
     distinct_repos: 1
     active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "30d":
+    pushes: 3
+    distinct_repos: 2
+    active_days: 2
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 184
+    pushes: 180
     distinct_repos: 20
     active_days: 33
-    repos_not_owned: 5
-    not_owned_basenames: 5
+    repos_not_owned: 6
+    not_owned_basenames: 6
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 5.5758
+  push_per_day: 5.4545
   repo_per_active_day: 0.6061
-  not_owned_ratio: 0.2500
+  not_owned_ratio: 0.3000
   basename_concentration: 0.1000
   shapes: []
   shape_evidence: []
@@ -49,111 +49,34 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 1
+    pushes: 2
     distinct_repos: 1
-    pushes_per_repo: 1.0000
+    pushes_per_repo: 2.0000
     active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "30d":
+    pushes: 3
+    distinct_repos: 2
+    pushes_per_repo: 1.5000
+    active_days: 2
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 184
+    pushes: 180
     distinct_repos: 20
-    pushes_per_repo: 9.2000
+    pushes_per_repo: 9.0000
     active_days: 33
-    repos_not_owned: 5
-    not_owned_basenames: 5
+    repos_not_owned: 6
+    not_owned_basenames: 6
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 33 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "proven-tokens"
-    title: "proven-tokens"
-    description: "Math proofs, checked by a computer, that 15 top Ethereum tokens (WBTC, LINK, DAI, UNI, SHIB, PEPE...) do what they promise. Proved in Lean 4 on the exact deployed bytecode, for every input and caller."
-    language: "Lean"
-    topics:
-      - "bytecode"
-      - "erc20"
-      - "ethereum"
-      - "evm"
-      - "formal-verification"
-      - "lean4"
-      - "smart-contract-security"
-      - "theorem-proving"
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-11-13"
-  - name: "web3-research-mcp"
-    title: "web3-research-mcp"
-    description: "Local MCP server for deep crypto token research across CoinGecko, DeFiLlama and web search. Free, no API key."
-    language: "TypeScript"
-    topics:
-      - "claude"
-      - "coingecko"
-      - "crypto"
-      - "defillama"
-      - "mcp"
-      - "mcp-crypto"
-      - "mcp-server"
-      - "model-context-protocol"
-      - "typescript"
-      - "web3"
-    stars_fact: 173
-    first_seen: null
-    last_push: "2026-12-03"
-  - name: "agent-credit"
-    title: "agent-credit"
-    description: "Give your AI agent a credit line: it borrows and repays on Aave V3 via credit delegation, within limits you set."
-    language: "Shell"
-    topics:
-      - "aave"
-      - "agent-credit"
-      - "bankr"
-      - "claude-code-skills"
-      - "claude-skills"
-      - "credit-delegation"
-      - "credit-line"
-      - "defi"
-      - "openclaw"
-      - "openclaw-skills"
-    stars_fact: 26
-    first_seen: null
-    last_push: "2026-11-28"
-  - name: "farcaster-scraper"
-    title: "farcaster-scraper"
-    description: "Node CLI that scrapes a Farcaster channel via the Neynar API and prints popular image URLs, filtered by likes and followers."
-    language: "JavaScript"
-    topics:
-      - "cli"
-      - "farcaster"
-      - "farcaster-protocol"
-      - "memes"
-      - "neynar"
-      - "nodejs"
-      - "scraper"
-    stars_fact: 14
-    first_seen: null
-    last_push: "2026-12-03"
-  - name: ".github"
-    title: ".github"
-    description: "Org-wide community-health defaults (SECURITY, CONTRIBUTING) for @aaronjmars repositories"
-    language: null
-    topics:
-      - "community-health"
-      - "security-policy"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-07-03"
   - name: "tweazy"
     title: "tweazy"
     description: "Pay-per-query AI chat app: users pay 0.01 USDC on Base per question with a Smart Wallet or any wallet. Tambo AI + MCP"
@@ -171,11 +94,105 @@ repos:
       - "x402"
     stars_fact: 48
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-09"
+  - name: "soul-aaronjmars"
+    title: "soul-aaronjmars"
+    description: "AI soul file of Aaron Elijah Mars: identity, voice, examples and source data that let an LLM speak and think as him"
+    language: "JavaScript"
+    topics:
+      - "agent-skills"
+      - "ai"
+      - "claude-code"
+      - "digital-twin"
+      - "llm"
+      - "persona"
+      - "prompt-engineering"
+      - "soul"
+    stars_fact: 13
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "evm-decompile"
+    title: "evm-decompile"
+    description: "Agent skill: rebuild byte-identical Solidity for unverified contracts on any EVM chain and verify them on Sourcify"
+    language: "Python"
+    topics:
+      - "agent-skills"
+      - "ai-agents"
+      - "blockchain"
+      - "bytecode"
+      - "claude-code"
+      - "codex"
+      - "contract-verification"
+      - "decompiler"
+      - "ethereum"
+      - "evm"
+      - "foundry"
+      - "reverse-engineering"
+      - "security"
+      - "smart-contract-security"
+      - "smart-contracts"
+      - "solidity"
+      - "sourcify"
+      - "web3"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "web3-research-mcp"
+    title: "web3-research-mcp"
+    description: "Local MCP server for deep crypto token research across CoinGecko, DeFiLlama and web search. Free, no API key."
+    language: "TypeScript"
+    topics:
+      - "claude"
+      - "coingecko"
+      - "crypto"
+      - "defillama"
+      - "mcp"
+      - "mcp-crypto"
+      - "mcp-server"
+      - "model-context-protocol"
+      - "typescript"
+      - "web3"
+    stars_fact: 174
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "decloudflared"
+    title: "decloudflared"
+    description: "A migration guide for 76 Cloudflare products, with five alternatives per product scored out of 10, linked sources, and trade-offs."
+    language: "Python"
+    topics:
+      - "awesome-list"
+      - "cdn"
+      - "cloud-infrastructure"
+      - "cloud-migration"
+      - "cloudflare"
+      - "cloudflare-alternatives"
+      - "dns"
+      - "edge-computing"
+      - "serverless"
+      - "zero-trust"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "proven-tokens"
+    title: "proven-tokens"
+    description: "Math proofs, checked by a computer, that 15 top Ethereum tokens (WBTC, LINK, DAI, UNI, SHIB, PEPE...) do what they promise. Proved in Lean 4 on the exact deployed bytecode, for every input and caller."
+    language: "Lean"
+    topics:
+      - "bytecode"
+      - "erc20"
+      - "ethereum"
+      - "evm"
+      - "formal-verification"
+      - "lean4"
+      - "smart-contract-security"
+      - "theorem-proving"
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-11-13"
 ---
 
 # aaronjmars
 
-184 pushes across 20 repositories on 33 active days in the last 90 days of public GitHub push activity.
+180 pushes across 20 repositories on 33 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/aaronjmars

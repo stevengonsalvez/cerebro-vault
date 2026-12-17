@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "cb8f252ccaaf10b0"
-pushes_per_week: [10, 20, 37, 11, 5, 5, 1, 1, 0, 0, 1, 0, 1]
+pushes_per_week: [11, 24, 31, 11, 5, 5, 2, 0, 0, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 92
+    pushes: 91
     distinct_repos: 3
-    active_days: 25
+    active_days: 24
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.6800
-  repo_per_active_day: 0.1200
+  push_per_day: 3.7917
+  repo_per_active_day: 0.1250
   not_owned_ratio: 1.0000
   basename_concentration: 0.3333
   shapes: []
@@ -65,18 +65,54 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 92
+    pushes: 91
     distinct_repos: 3
-    pushes_per_repo: 30.6667
-    active_days: 25
+    pushes_per_repo: 30.3333
+    active_days: 24
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "node-multi-server-chat"
+    title: "node-multi-server-chat"
+    description: "A mesh topology multi-server chat example built with Node and Socket.io"
+    language: "JavaScript"
+    topics:
+      - "beginner-friendly"
+      - "chat"
+      - "chat-application"
+      - "es6"
+      - "javascript"
+      - "mesh-networks"
+      - "multi-server"
+      - "node"
+      - "nodejs"
+      - "socket"
+      - "socket-io"
+    stars_fact: 28
+    first_seen: null
+    last_push: "2018-07-08"
+  - name: "in-app-pro-shop"
+    title: "in-app-pro-shop"
+    description: "NFT-based in-app purchases for Ethereum"
+    language: "JavaScript"
+    topics:
+      - "blockchain"
+      - "erc721"
+      - "ethereum"
+      - "game-store"
+      - "in-app-purchase"
+      - "in-app-store"
+      - "react"
+      - "redux"
+      - "solidity"
+    stars_fact: 14
+    first_seen: null
+    last_push: "2023-04-28"
   - name: "cliffhall"
     title: "cliffhall"
     description: "Sea of Arrows"
@@ -105,25 +141,6 @@ repos:
     stars_fact: 17
     first_seen: null
     last_push: "2025-08-13"
-  - name: "node-multi-server-chat"
-    title: "node-multi-server-chat"
-    description: "A mesh topology multi-server chat example built with Node and Socket.io"
-    language: "JavaScript"
-    topics:
-      - "beginner-friendly"
-      - "chat"
-      - "chat-application"
-      - "es6"
-      - "javascript"
-      - "mesh-networks"
-      - "multi-server"
-      - "node"
-      - "nodejs"
-      - "socket"
-      - "socket-io"
-    stars_fact: 29
-    first_seen: null
-    last_push: "2018-07-08"
   - name: "GooseTeam"
     title: "GooseTeam"
     description: "Look, a flock of geese! An MCP server and protocol for Goose agent collaboration."
@@ -132,18 +149,10 @@ repos:
     stars_fact: 74
     first_seen: null
     last_push: "2025-07-20"
-  - name: "puzzlemaster"
-    title: "puzzlemaster"
-    description: "An MCP client for coordinating agentic teams"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2025-09-15"
 ---
 
 # cliffhall
 
-92 pushes across 3 repositories on 25 active days in the last 90 days of public GitHub push activity.
+91 pushes across 3 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cliffhall

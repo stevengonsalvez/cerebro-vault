@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [3, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [3, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,22 +82,71 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "lgtmtown-requests"
-    title: "lgtmtown-requests"
-    description: "Requests for LGTM Town: point the engine at a repo, or keep it out."
-    language: null
-    topics: []
-    stars_fact: 0
+  - name: "agent-ops"
+    title: "agent-ops"
+    description: "How to run Claude Code as a team of agents: session board, handoffs, state ledgers, config sync, and an overnight queue. Patterns run daily across 3+ parallel accounts."
+    language: "Shell"
+    topics:
+      - "ai-agents"
+      - "claude-code"
+      - "developer-tools"
+      - "multi-agent"
+      - "workflow"
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-12-07"
-  - name: "skills-viewer"
-    title: "skills-viewer"
-    description: "See every Claude Code skill on your machine and which ones you actually use. One Python file, nothing to install."
-    language: "Python"
-    topics: []
-    stars_fact: 0
+    last_push: "2026-11-18"
+  - name: "recon"
+    title: "recon"
+    description: "Explainable transaction reconciliation. A five-tier matching ladder where every match carries a receipt: which rule, which fields, how much tolerance it consumed. Integer money, property-tested invariants."
+    language: "TypeScript"
+    topics:
+      - "fintech"
+      - "payments"
+      - "property-based-testing"
+      - "reconciliation"
+      - "typescript"
+    stars_fact: 2
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-11-07"
+  - name: "claude-skills"
+    title: "claude-skills"
+    description: "Battle-tested Claude Code skills I run every day. 20 skills in 5 installable plugins: session continuity, shipping, thinking tools, launch, and skills governance"
+    language: "JavaScript"
+    topics:
+      - "ai-agents"
+      - "claude-code"
+      - "claude-skills"
+      - "developer-tools"
+      - "productivity"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-10"
+  - name: "crm-master"
+    title: "crm-master"
+    description: "A behavioral relationship engine: a personal CRM that does the discipline for you. Nudge queue, warmth decay, AI drafts that learn from your edits."
+    language: "TypeScript"
+    topics:
+      - "ai"
+      - "crm"
+      - "nextjs"
+      - "personal-crm"
+      - "supabase"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-09-04"
+  - name: "session-deck"
+    title: "session-deck"
+    description: "Mission control for parallel Claude Code sessions: a zero-dependency live dashboard over the agent-ops session board. Your agents, on one screen."
+    language: "JavaScript"
+    topics:
+      - "ai-agents"
+      - "claude-code"
+      - "dashboard"
+      - "developer-tools"
+      - "multi-agent"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-07"
   - name: "keypop"
     title: "keypop"
     description: "🔑 Stop pasting API keys into Claude Code & Cursor. keypop pops a native dialog to collect a secret your agent never sees: value goes to a local file, never the model's context. One shell script, no infra."
@@ -115,7 +164,7 @@ repos:
       - "macos"
       - "secrets-management"
       - "security"
-    stars_fact: 1
+    stars_fact: 2
     first_seen: null
     last_push: "2026-11-23"
 ---

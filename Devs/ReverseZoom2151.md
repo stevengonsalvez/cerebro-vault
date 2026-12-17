@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
-pushes_per_week: [21, 2, 0, 6, 0, 0, 0, 0, 0, 0, 3, 1, 0]
+pushes_per_week: [19, 0, 2, 4, 0, 0, 0, 0, 0, 0, 3, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 33
+    pushes: 29
     distinct_repos: 4
-    active_days: 8
+    active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.1250
-  repo_per_active_day: 0.5000
+  push_per_day: 4.1429
+  repo_per_active_day: 0.5714
   not_owned_ratio: 0.7500
   basename_concentration: 0.2500
   shapes: []
@@ -65,18 +65,26 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 33
+    pushes: 29
     distinct_repos: 4
-    pushes_per_repo: 8.2500
-    active_days: 8
+    pushes_per_repo: 7.2500
+    active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "harnessbim"
+    title: "harnessbim"
+    description: "The first fully-native, open-source Text-to-BIM agentic harness - natural language to standards-compliant IFC, no proprietary authoring tool in the loop."
+    language: "Python"
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-07-14"
   - name: "harnesscad"
     title: "harnesscad"
     description: "The verifier-first text-to-CAD agent harness, with a CUA for 3D CAD generation in real GUIs and Parts-Driven Development."
@@ -117,14 +125,6 @@ repos:
     stars_fact: 5
     first_seen: null
     last_push: "2026-07-21"
-  - name: "harnessbim"
-    title: "harnessbim"
-    description: "The first fully-native, open-source Text-to-BIM agentic harness - natural language to standards-compliant IFC, no proprietary authoring tool in the loop."
-    language: "Python"
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-07-14"
   - name: "ReverseZoom2151"
     title: "ReverseZoom2151"
     description: "My personal World Domination Index."
@@ -132,7 +132,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-16"
   - name: "economic-world-model"
     title: "economic-world-model"
     description: "Build and solve economic worlds where agents, markets, data, and learned models co-evolve. Based on Cong’s “Economic World Models and Data-Driven Generative Equilibria” and Han et al.’s “From Economic Agents to Agentic Economies: A Systems Blueprint for Economic World Models”: https://arxiv.org/abs/2608.06020v1"
@@ -176,6 +176,6 @@ repos:
 
 # ReverseZoom2151
 
-33 pushes across 4 repositories on 8 active days in the last 90 days of public GitHub push activity.
+29 pushes across 4 repositories on 7 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ReverseZoom2151

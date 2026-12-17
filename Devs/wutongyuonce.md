@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [7, 12, 3, 5, 4, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [9, 8, 3, 5, 4, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 31
-    distinct_repos: 10
-    active_days: 18
+    pushes: 29
+    distinct_repos: 9
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.7222
-  repo_per_active_day: 0.5556
+  push_per_day: 1.7059
+  repo_per_active_day: 0.5294
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1000
+  basename_concentration: 0.1111
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 31
-    distinct_repos: 10
-    pushes_per_repo: 3.1000
-    active_days: 18
+    pushes: 29
+    distinct_repos: 9
+    pushes_per_repo: 3.2222
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 18 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "RepoMirror"
@@ -145,6 +145,6 @@ repos:
 
 # wutongyuonce
 
-31 pushes across 10 repositories on 18 active days in the last 90 days of public GitHub push activity.
+29 pushes across 9 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/wutongyuonce

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "e6357f1e7e944cc8"
-pushes_per_week: [10, 8, 9, 5, 4, 1, 0, 0, 4, 0, 0, 0, 0]
+pushes_per_week: [9, 8, 9, 5, 4, 1, 0, 0, 4, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 41
-    distinct_repos: 18
-    active_days: 22
+    pushes: 40
+    distinct_repos: 17
+    active_days: 21
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.8636
-  repo_per_active_day: 0.8182
-  not_owned_ratio: 0.0556
-  basename_concentration: 0.0556
+  push_per_day: 1.9048
+  repo_per_active_day: 0.8095
+  not_owned_ratio: 0.0588
+  basename_concentration: 0.0588
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 41
-    distinct_repos: 18
-    pushes_per_repo: 2.2778
-    active_days: 22
+    pushes: 40
+    distinct_repos: 17
+    pushes_per_repo: 2.3529
+    active_days: 21
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "patch-mentor"
@@ -159,6 +159,6 @@ repos:
 
 # Totopo27
 
-41 pushes across 18 repositories on 22 active days in the last 90 days of public GitHub push activity.
+40 pushes across 17 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Totopo27

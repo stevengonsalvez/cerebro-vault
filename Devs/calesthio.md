@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "6d3bd03b49986330"
 pushes_per_week: [0, 0, 1, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,29 +77,6 @@ reasons:
   - "activity: 2 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
-  - name: "OpenFusion"
-    title: "OpenFusion"
-    description: "Multi-model routing for any AI coding agent: send each task to the cheapest model that can do it well. Works with Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, Antigravity, OpenCode."
-    language: "Python"
-    topics:
-      - "agent-orchestration"
-      - "ai-agents"
-      - "antigravity"
-      - "claude-code"
-      - "codex"
-      - "coding-agent"
-      - "cursor"
-      - "gemini-cli"
-      - "github-copilot"
-      - "llm"
-      - "model-routing"
-      - "multi-model"
-      - "opencode"
-      - "python"
-      - "subagents"
-    stars_fact: 20
-    first_seen: null
-    last_push: "2026-10-29"
   - name: "generative-media-skills"
     title: "generative-media-skills"
     description: "Research-backed agent skills and tools for premium image, video, audio, voice, and generative media production across AI coding assistants."
@@ -125,7 +102,7 @@ repos:
       - "text-to-video"
       - "video-generation"
       - "video-production"
-    stars_fact: 275
+    stars_fact: 287
     first_seen: null
     last_push: "2026-07-14"
   - name: "Crucix"
@@ -136,7 +113,7 @@ repos:
       - "ai"
       - "intelligence"
       - "osint"
-    stars_fact: 12285
+    stars_fact: 12283
     first_seen: null
     last_push: "2026-05-20"
   - name: "Resonant"
@@ -155,17 +132,9 @@ repos:
       - "open-source"
       - "typescript"
       - "windows"
-    stars_fact: 184
+    stars_fact: 188
     first_seen: null
     last_push: "2026-08-07"
-  - name: "BreakoutAnalysis"
-    title: "BreakoutAnalysis"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 290
-    first_seen: null
-    last_push: "2026-02-23"
   - name: "PhantomReach"
     title: "PhantomReach"
     description: "Free, open-source local business intelligence audits for marketers and agencies. Run on your machine with real public data, and agentic workflow"
@@ -188,9 +157,41 @@ repos:
       - "seo"
       - "sqlite"
       - "typescript"
-    stars_fact: 77
+    stars_fact: 76
     first_seen: null
     last_push: "2026-06-27"
+  - name: "BreakoutAnalysis"
+    title: "BreakoutAnalysis"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 289
+    first_seen: null
+    last_push: "2026-02-23"
+  - name: "OptionsCanvas"
+    title: "OptionsCanvas"
+    description: "Stop getting your stops hunted. SL/TP never touch your broker - only fires when the underlying actually breaches your level. And skip the options chain: drag your levels on the chart, we auto-pick the strike + DTE + contracts. The first open-source platform that does both."
+    language: "Python"
+    topics:
+      - "0dte"
+      - "algorithmic-trading"
+      - "alpaca"
+      - "charting"
+      - "day-trading"
+      - "fintech"
+      - "flask"
+      - "lightweight-charts"
+      - "local-first"
+      - "open-source"
+      - "options"
+      - "options-trading"
+      - "python"
+      - "self-hosted"
+      - "trading-platform"
+      - "vanilla-js"
+    stars_fact: 73
+    first_seen: null
+    last_push: "2026-05-28"
 ---
 
 # calesthio

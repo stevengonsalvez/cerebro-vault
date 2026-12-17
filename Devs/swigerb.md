@@ -9,37 +9,37 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [7, 44, 240, 87, 34, 3, 0, 0, 0, 2, 0, 1, 0]
+pushes_per_week: [8, 51, 262, 57, 37, 0, 0, 0, 0, 2, 0, 1, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
+    pushes: 4
     distinct_repos: 2
-    active_days: 3
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 418
+    pushes: 419
     distinct_repos: 12
-    active_days: 29
+    active_days: 30
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 14.4138
-  repo_per_active_day: 0.4138
+  push_per_day: 13.9667
+  repo_per_active_day: 0.4000
   not_owned_ratio: 0.0000
   basename_concentration: 0.0833
   shapes: []
@@ -50,34 +50,42 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
+    pushes: 4
     distinct_repos: 2
-    pushes_per_repo: 1.5000
-    active_days: 3
+    pushes_per_repo: 2.0000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 418
+    pushes: 419
     distinct_repos: 12
-    pushes_per_repo: 34.8333
-    active_days: 29
+    pushes_per_repo: 34.9167
+    active_days: 30
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 29 active days in 90d — pass"
+  - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "MediaMatch"
+    title: "MediaMatch"
+    description: "A modern, open-source media file organizer"
+    language: "C#"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-17"
   - name: "PodWin"
     title: "PodWin"
     description: "A free, native Windows 11 WSLc container manager built with WinUI 3 and Fluent design."
@@ -94,7 +102,7 @@ repos:
       - "wslc"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
   - name: "gh-ledger"
     title: "gh-ledger"
     description: "A local ledger of what GitHub Copilot costs you, by repository, branch, PR, model, agent, and prompt: AI credits, Foundry BYOK spend, and local-model savings. A GitHub CLI extension with no Docker or cloud service, and no prompt content stored."
@@ -121,14 +129,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-22"
-  - name: "MediaMatch"
-    title: "MediaMatch"
-    description: "Modern open-source successor to FileBot — .NET 10, WinUI 3, Fluent 2"
-    language: "C#"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-10-20"
   - name: "sku-to-scene"
     title: "sku-to-scene"
     description: "SKU to Scene: AI-Directed Retail Video at Enterprise Scale. Agent-orchestrated creative supply chain routing retail briefs to fal video models (Kling v3 Pro, LTX-2.5 Fast/Pro, MiniMax H3 Max/Turbo) in Microsoft Foundry, with Squad + GitHub Copilot."
@@ -149,6 +149,6 @@ repos:
 
 # swigerb
 
-418 pushes across 12 repositories on 29 active days in the last 90 days of public GitHub push activity.
+419 pushes across 12 repositories on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/swigerb

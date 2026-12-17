@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [95, 21, 61, 23, 10, 37, 0, 3, 4, 7, 6, 0, 0]
+pushes_per_week: [87, 27, 53, 21, 16, 31, 0, 4, 3, 7, 6, 0, 2]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 2
+    distinct_repos: 1
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 13
-    distinct_repos: 1
-    active_days: 4
+    pushes: 15
+    distinct_repos: 2
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 267
-    distinct_repos: 1
-    active_days: 42
+    pushes: 257
+    distinct_repos: 2
+    active_days: 43
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.3571
-  repo_per_active_day: 0.0238
+  push_per_day: 5.9767
+  repo_per_active_day: 0.0465
   not_owned_ratio: 0.0000
-  basename_concentration: 1.0000
+  basename_concentration: 0.5000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,86 +49,86 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 2
+    distinct_repos: 1
+    pushes_per_repo: 2.0000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 13
-    distinct_repos: 1
-    pushes_per_repo: 13.0000
-    active_days: 4
+    pushes: 15
+    distinct_repos: 2
+    pushes_per_repo: 7.5000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 267
-    distinct_repos: 1
-    pushes_per_repo: 267.0000
-    active_days: 42
+    pushes: 257
+    distinct_repos: 2
+    pushes_per_repo: 128.5000
+    active_days: 43
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 42 active days in 90d — pass"
+  - "activity: 43 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "shuffler"
-    title: "shuffler"
-    description: "Quiet, drop-in, appliance-grade card shuffler — market research, cross-domain mechanisms, and architecture options"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-09"
-  - name: "harness"
-    title: "harness"
-    description: "Agent harness setup across Claude Code, Codex, OpenCode, and Antigravity: hooks, relay, rules, and shared global/project memory."
+  - name: "gametable"
+    title: "gametable"
+    description: "An heirloom digital gaming table: walnut and bronze, a shared screen under the center, a private screen at every seat."
     language: "Python"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
-  - name: "polite-confessions"
-    title: "polite-confessions"
-    description: "Polite Confessions: A human guide to AI folly — a 30-page illustrated coffee-table picture book."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-07"
-  - name: "shortbigwords"
-    title: "shortbigwords"
-    description: "Short Big Words — Picture books for young minds about the small, everyday words that shape clear thinking. Book 1: It's Getting Dark."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-08"
-  - name: "homesodamachine"
-    title: "homesodamachine"
-    description: "Soda flavor injector to be paired with cold carbonated water machine to make soda"
+    last_push: "2026-12-14"
+  - name: "derekbreden.com"
+    title: "derekbreden.com"
+    description: "derekbreden.com: a gallery of books, apps and products, and door, the Rust server that answers for it, records every request in full, and serves a private analysis site over those records."
     language: "Rust"
     topics: []
-    stars_fact: 1
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
-  - name: "truce-web"
-    title: "truce-web"
-    description: "Truce. No escalations. No judgments. No name calling."
+    last_push: "2026-12-14"
+  - name: "repo-replay"
+    title: "repo-replay"
+    description: "Zero-copy time-travel evaluation harness to A/B test coding agents, models, AGENTS.md rules, and MCP tools on your own real repo."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
+  - name: "nobody-home"
+    title: "nobody-home"
+    description: "Nobody Home — a wordless mid-century cartoon about a man, a talking box, and the mountain ahead."
     language: "JavaScript"
     topics: []
-    stars_fact: 1
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-10-23"
+    last_push: "2026-12-11"
+  - name: "calipers"
+    title: "calipers"
+    description: "Geometry instruments for coding agents: measure, look at, point into and check any CAD export."
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
+  - name: "bomcad"
+    title: "bomcad"
+    description: "Local-first macOS desktop app and pure-Rust toolkit for 3D CAD, sliced print playback, fit checks, BOM/cost/stock planning, changes, guides, and local MCP agent tools"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
 ---
 
 # derekbreden
 
-267 pushes across 1 repository on 42 active days in the last 90 days of public GitHub push activity.
+257 pushes across 2 repositories on 43 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/derekbreden

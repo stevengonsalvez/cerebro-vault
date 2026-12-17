@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "716cf9e2237ac9db"
 pushes_per_week: [1, 5, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -81,7 +81,7 @@ repos:
   - name: "system_prompts_leaks"
     title: "system_prompts_leaks"
     description: "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily."
-    language: "Python"
+    language: "JavaScript"
     topics:
       - "ai"
       - "ai-agents"
@@ -103,9 +103,9 @@ repos:
       - "prompt-engineering"
       - "system-prompt"
       - "system-prompts"
-    stars_fact: 74309
+    stars_fact: 74799
     first_seen: "2026-07-14T06:00:06.632654+00:00"
-    last_push: "2026-12-07"
+    last_push: "2026-12-15"
 ---
 
 # asgeirtj

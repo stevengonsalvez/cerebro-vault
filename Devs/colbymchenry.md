@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "5ae8aede20b52732"
-pushes_per_week: [3, 27, 16, 6, 16, 3, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 31, 12, 6, 19, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,9 +82,17 @@ repos:
     description: "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local"
     language: "TypeScript"
     topics: []
-    stars_fact: 79888
+    stars_fact: 80336
     first_seen: "2026-10-01T06:00:50.112518+00:00"
-    last_push: "2026-12-09"
+    last_push: "2026-12-13"
+  - name: "shopify-graphql-admin-mcp"
+    title: "shopify-graphql-admin-mcp"
+    description: "Connect Claude to your Shopify store, and unlock the full power of Claude for your store."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 22
+    first_seen: null
+    last_push: "2026-03-24"
   - name: "frontend-audit-skill"
     title: "frontend-audit-skill"
     description: "Measured visual-regression gate for frontends. Compares live renders to design PNGs."
@@ -117,14 +125,6 @@ repos:
     stars_fact: 8
     first_seen: null
     last_push: "2025-04-03"
-  - name: "shopify-graphql-admin-mcp"
-    title: "shopify-graphql-admin-mcp"
-    description: "Connect Claude to your Shopify store, and unlock the full power of Claude for your store."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 23
-    first_seen: null
-    last_push: "2026-03-24"
 ---
 
 # colbymchenry

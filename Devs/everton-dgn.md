@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [3, 12, 6, 7, 8, 4, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [4, 14, 3, 7, 8, 4, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,26 @@ reasons:
   - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "boilerplate_nextjs_app"
+    title: "boilerplate_nextjs_app"
+    description: "This project is a complete Next.js boilerplate, constantly updated, configured in the smallest details to serve as the basis for large professional projects that intend to scale."
+    language: "TypeScript"
+    topics:
+      - "commitlint"
+      - "eslint"
+      - "hooks"
+      - "husky"
+      - "jest"
+      - "nextjs"
+      - "prettier"
+      - "react"
+      - "rtl"
+      - "storybook"
+      - "typescript"
+      - "vitest"
+    stars_fact: 17
+    first_seen: null
+    last_push: "2026-10-15"
   - name: "carreira-guiada"
     title: "carreira-guiada"
     description: "AI agent workflow that automates the job search: ATS résumé, job matching, form filling, applications and e-mail follow-ups. Works with Claude Code, Codex CLI or your preferred model."
@@ -173,34 +193,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-08-04"
-  - name: "content-lens"
-    title: "content-lens"
-    description: "Local-first browser extension that filters algorithmic feeds with explicit, explainable rules. Optional AI classification and rule authoring; no account or backend. YouTube, LinkedIn, X, Reddit, Hacker News."
-    language: "TypeScript"
-    topics:
-      - "browser-extension"
-      - "chrome-extension"
-      - "clickbait"
-      - "content-filtering"
-      - "digital-wellbeing"
-      - "feed-filter"
-      - "firefox-addon"
-      - "hackernews"
-      - "linkedin"
-      - "local-first"
-      - "manifest-v3"
-      - "privacy"
-      - "react"
-      - "reddit"
-      - "rss"
-      - "tailwindcss"
-      - "twitter"
-      - "typescript"
-      - "wxt"
-      - "youtube"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-16"
 ---
 
 # everton-dgn

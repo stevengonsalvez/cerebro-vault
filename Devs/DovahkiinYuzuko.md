@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [1, 2, 5, 1, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 0, 5, 1, 3, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,26 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "probatio-ire"
+    title: "probatio-ire"
+    description: "[ENG]A language and compiler toolchain for Go with type definitions for variables, functions, and file I/O. / [JPN]変数だけでなく関数とファイルI/Oにも型定義を持たせるGo向け言語・コンパイラツールチェーン"
+    language: "Go"
+    topics:
+      - "capability-security"
+      - "compiler"
+      - "effect-system"
+      - "formal-verification"
+      - "go"
+      - "golang"
+      - "language-design"
+      - "refinement-types"
+      - "smt"
+      - "static-analysis"
+      - "type-system"
+      - "z3"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
   - name: "lyric-card-maker"
     title: "lyric-card-maker"
     description: "[ENG] Browser-based vertical scrolling lyric card, transparent video, and subtitle (.srt / .exo) generator from .lrc files / [JPN] .lrc 歌詞ファイルから縦スクロール歌詞カード・透過動画・字幕 (.srt / .exo) をブラウザ上で生成・書き出しできる静的 Web アプリ"
@@ -157,7 +177,7 @@ repos:
       - "web-search"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-12"
   - name: "breakthrough"
     title: "breakthrough"
     description: "[ENG]An Agent Skill that breaks AI free from conventional constraints to spark explosive creativity and out-of-the-box ideas. / [JPN]AIに常識の枷を捨てさせて自由に考えさせ、発想を爆発させるためのエージェントスキル。"
@@ -173,27 +193,7 @@ repos:
       - "prompt-engineering"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-06"
-  - name: "Windows-Gosk-Manager"
-    title: "Windows-Gosk-Manager"
-    description: "[ENG]Lightweight TUI task manager for Windows written in Go / [JPN]Go製のWindows向け軽量TUIタスクマネージャー"
-    language: "Go"
-    topics:
-      - "cli"
-      - "go"
-      - "golang"
-      - "lightweight"
-      - "process-manager"
-      - "system-monitor"
-      - "task-manager"
-      - "tui"
-      - "tview"
-      - "win32"
-      - "windows"
-      - "windows-terminal"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-12"
 ---
 
 # DovahkiinYuzuko

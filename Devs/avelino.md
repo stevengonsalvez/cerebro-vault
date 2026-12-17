@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4138778ebbc75ba6"
 pushes_per_week: [0, 0, 4, 12, 7, 0, 0, 1, 1, 1, 1, 0, 0]
@@ -88,9 +88,32 @@ repos:
       - "golang"
       - "golang-library"
       - "hacktoberfest"
-    stars_fact: 198541
+    stars_fact: 200001
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-16"
+  - name: "mcp"
+    title: "mcp"
+    description: "CLI that turns MCP servers into terminal commands, single binary"
+    language: "Rust"
+    topics:
+      - "cli"
+      - "mcp"
+      - "mcp-server"
+    stars_fact: 87
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "avelino-outl"
+    title: "avelino-outl"
+    description: "Avelino's outl workspace structure and templates"
+    language: null
+    topics:
+      - "notes"
+      - "outl"
+      - "outliner"
+      - "templates"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "mads"
     title: "mads"
     description: "Run your Google Ads account from a text file. Open source, built for real accounts that spend real money"
@@ -101,20 +124,9 @@ repos:
       - "ads"
       - "campaign-management"
       - "google-ads"
-    stars_fact: 2
+    stars_fact: 3
     first_seen: null
-    last_push: "2026-12-08"
-  - name: "mcp"
-    title: "mcp"
-    description: "CLI that turns MCP servers into terminal commands, single binary"
-    language: "Rust"
-    topics:
-      - "cli"
-      - "mcp"
-      - "mcp-server"
-    stars_fact: 86
-    first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-16"
   - name: "jbundle"
     title: "jbundle"
     description: "Package JVM applications (Clojure, Java) into self-contained binaries. No JVM installation required to run the output."
@@ -126,9 +138,9 @@ repos:
       - "jlink"
       - "jvm"
       - "rust"
-    stars_fact: 188
+    stars_fact: 189
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-11"
   - name: "awesome-racket"
     title: "awesome-racket"
     description: "A curated list of awesome Racket frameworks, libraries and software, maintained by Community"
@@ -143,14 +155,6 @@ repos:
     stars_fact: 506
     first_seen: null
     last_push: "2023-06-24"
-  - name: "flexoki-logseq"
-    title: "flexoki-logseq"
-    description: "A beautifully crafted, accessible theme for Logseq inspired by Steph Ango's Flexoki color scheme. Enhanced with professional design system, accessibility features, and performance optimizations"
-    language: "CSS"
-    topics: []
-    stars_fact: 19
-    first_seen: null
-    last_push: "2026-05-08"
 ---
 
 # avelino

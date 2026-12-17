@@ -11,16 +11,16 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4138778ebbc75ba6"
   - "7b553354eb544407"
-pushes_per_week: [0, 19, 19, 10, 10, 6, 0, 0, 1, 1, 0, 1, 0]
+pushes_per_week: [4, 22, 13, 9, 16, 0, 0, 0, 1, 1, 0, 1, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -32,16 +32,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 67
+    pushes: 68
     distinct_repos: 8
-    active_days: 23
+    active_days: 24
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.9130
-  repo_per_active_day: 0.3478
+  push_per_day: 2.8333
+  repo_per_active_day: 0.3333
   not_owned_ratio: 0.2500
   basename_concentration: 0.2500
   shapes: []
@@ -52,10 +52,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -68,18 +68,43 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 67
+    pushes: 68
     distinct_repos: 8
-    pushes_per_repo: 8.3750
-    active_days: 23
+    pushes_per_repo: 8.5000
+    active_days: 24
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "agentmemory"
+    title: "agentmemory"
+    description: "#1 Persistent memory for AI coding agents based on real-world benchmarks"
+    language: "TypeScript"
+    topics:
+      - "agentmemory"
+      - "agents"
+      - "ai"
+      - "claude"
+      - "claudecode"
+      - "codex"
+      - "copilot"
+      - "cursor"
+      - "dsh-plugin"
+      - "genai"
+      - "harness"
+      - "hermes"
+      - "memory"
+      - "omp"
+      - "openclaw"
+      - "opencode"
+      - "pi"
+    stars_fact: 30963
+    first_seen: null
+    last_push: "2026-12-17"
   - name: "ai-engineering-from-scratch"
     title: "ai-engineering-from-scratch"
     description: "Learn AI Engineering! Learn it. Build it. Ship it for others."
@@ -105,34 +130,24 @@ repos:
       - "transformers"
       - "tutorial"
       - "typescript"
-    stars_fact: 82592
+    stars_fact: 83430
     first_seen: "2026-07-21T06:00:01.973180+00:00"
-    last_push: "2026-12-08"
-  - name: "agentmemory"
-    title: "agentmemory"
-    description: "#1 Persistent memory for AI coding agents based on real-world benchmarks"
-    language: "TypeScript"
+    last_push: "2026-12-16"
+  - name: "devops-interview-questions"
+    title: "devops-interview-questions"
+    description: "Creating this repository as a central hub for all DevOps interview questions to help you land your next job."
+    language: null
     topics:
-      - "agentmemory"
-      - "agents"
-      - "ai"
-      - "claude"
-      - "claudecode"
-      - "codex"
-      - "copilot"
-      - "cursor"
-      - "dsh-plugin"
-      - "genai"
-      - "harness"
-      - "hermes"
-      - "memory"
-      - "omp"
-      - "openclaw"
-      - "opencode"
-      - "pi"
-    stars_fact: 30835
+      - "devops"
+      - "helper"
+      - "interview"
+      - "interview-questions"
+      - "jobs"
+      - "jobsearch"
+      - "questions"
+    stars_fact: 2113
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-10-16"
   - name: "awesome-claude-code-toolkit"
     title: "awesome-claude-code-toolkit"
     description: "The most comprehensive toolkit for Claude Code -- 135 agents, 35 curated skills, 42 commands, 176+ plugins, 20 hooks, 15 rules, 7 templates, 14 MCP configs, 26 companion apps, 52 ecosystem entries, and more."
@@ -144,7 +159,7 @@ repos:
       - "claudecode-hooks"
       - "plugins"
       - "skills"
-    stars_fact: 2902
+    stars_fact: 2912
     first_seen: null
     last_push: "2026-05-12"
   - name: "awesome-claude-design"
@@ -161,41 +176,27 @@ repos:
       - "claude-skills"
       - "design-md"
       - "design-system"
-    stars_fact: 1272
+    stars_fact: 1291
     first_seen: null
     last_push: "2026-04-23"
-  - name: "kubectl-mcp-server"
-    title: "kubectl-mcp-server"
-    description: "Published in CNCF Landscape: A MCP server for Kubernetes."
-    language: "Python"
+  - name: "awesome-devops-mcp-servers"
+    title: "awesome-devops-mcp-servers"
+    description: "A curated list of awesome MCP servers focused on DevOps tools and capabilities."
+    language: null
     topics:
       - "ai"
-      - "deployment"
+      - "cloudnative"
       - "devops"
       - "genai"
-      - "kubernetes"
-      - "kubernetes-cluster"
-      - "kubernetes-tools"
-      - "llms"
+      - "llm"
       - "mcp"
-      - "mcp-server"
-      - "npm"
-      - "pypi"
-    stars_fact: 974
+    stars_fact: 1033
     first_seen: null
-    last_push: "2026-10-22"
-  - name: "DevOps_Books"
-    title: "DevOps_Books"
-    description: "Contribute to Open-Source"
-    language: null
-    topics: []
-    stars_fact: 2176
-    first_seen: null
-    last_push: "2025-05-29"
+    last_push: "2026-05-12"
 ---
 
 # rohitg00
 
-67 pushes across 8 repositories on 23 active days in the last 90 days of public GitHub push activity.
+68 pushes across 8 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rohitg00

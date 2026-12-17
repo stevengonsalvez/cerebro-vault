@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [4, 0, 1, 2, 2, 0, 0, 1, 0, 0, 0, 0, 1]
+pushes_per_week: [1, 1, 0, 2, 2, 0, 1, 0, 0, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 11
-    distinct_repos: 3
-    active_days: 8
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 8
+    distinct_repos: 2
+    active_days: 7
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.3750
-  repo_per_active_day: 0.3750
-  not_owned_ratio: 0.3333
-  basename_concentration: 0.3333
+  push_per_day: 1.1429
+  repo_per_active_day: 0.2857
+  not_owned_ratio: 0.0000
+  basename_concentration: 0.5000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 11
-    distinct_repos: 3
-    pushes_per_repo: 3.6667
-    active_days: 8
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 8
+    distinct_repos: 2
+    pushes_per_repo: 4.0000
+    active_days: 7
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "playwright-bot-bypass"
@@ -88,7 +88,7 @@ repos:
       - "playwright"
       - "stealth"
       - "web-scraping"
-    stars_fact: 221
+    stars_fact: 225
     first_seen: null
     last_push: "2026-11-30"
   - name: "rever-browser"
@@ -108,25 +108,9 @@ repos:
       - "mcp"
       - "reverse-engineering"
       - "web-scraping"
-    stars_fact: 75
+    stars_fact: 81
     first_seen: null
-    last_push: "2026-12-09"
-  - name: "amped-web"
-    title: "amped-web"
-    description: "싱글 겟앰프드(GetAmped 1.0.12)를 CheerpJ+WebGL로 브라우저에서 돌리는 포팅"
-    language: "Java"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-10-14"
-  - name: "Viruagent"
-    title: "Viruagent"
-    description: "AI-powered Tistory blog automation from the CLI: an AI Agent handles the entire process from writing and editing to publishing."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 17
-    first_seen: null
-    last_push: "2026-02-20"
+    last_push: "2026-12-17"
   - name: "viruagent-cli"
     title: "viruagent-cli"
     description: "AI agent-powered CLI for blog publishing, Naver Cafe, Instagram, X (Twitter) & Reddit automation"
@@ -151,9 +135,25 @@ repos:
       - "tistory"
       - "twitter"
       - "x-twitter"
-    stars_fact: 48
+    stars_fact: 47
     first_seen: null
     last_push: "2026-09-15"
+  - name: "amped-web"
+    title: "amped-web"
+    description: "싱글 겟앰프드(GetAmped 1.0.12)를 CheerpJ+WebGL로 브라우저에서 돌리는 포팅"
+    language: "Java"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-10-14"
+  - name: "Viruagent"
+    title: "Viruagent"
+    description: "AI-powered Tistory blog automation from the CLI: an AI Agent handles the entire process from writing and editing to publishing."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 17
+    first_seen: null
+    last_push: "2026-02-20"
   - name: "canvas-ui"
     title: "canvas-ui"
     description: "HTML-in-Canvas API (drawElementImage) demos & Claude skill"
@@ -166,6 +166,6 @@ repos:
 
 # greekr4
 
-11 pushes across 3 repositories on 8 active days in the last 90 days of public GitHub push activity.
+8 pushes across 2 repositories on 7 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/greekr4

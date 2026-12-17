@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [149, 175, 66, 25, 47, 37, 1, 2, 2, 14, 1, 2, 1]
+pushes_per_week: [149, 208, 28, 11, 53, 31, 2, 1, 2, 14, 1, 2, 2]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    pushes: 2
+    distinct_repos: 2
+    active_days: 2
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
     pushes: 20
-    distinct_repos: 12
+    distinct_repos: 11
     active_days: 9
     repos_not_owned: 11
     not_owned_basenames: 10
     not_owned_owners: 2
   "90d":
-    pushes: 522
-    distinct_repos: 99
+    pushes: 504
+    distinct_repos: 96
     active_days: 42
-    repos_not_owned: 93
-    not_owned_basenames: 87
-    not_owned_owners: 6
+    repos_not_owned: 90
+    not_owned_basenames: 85
+    not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 12.4286
-  repo_per_active_day: 2.3571
-  not_owned_ratio: 0.9394
-  basename_concentration: 0.0303
+  push_per_day: 12.0000
+  repo_per_active_day: 2.2857
+  not_owned_ratio: 0.9375
+  basename_concentration: 0.0312
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,29 +49,29 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
+    pushes: 2
+    distinct_repos: 2
     pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    active_days: 2
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
     pushes: 20
-    distinct_repos: 12
-    pushes_per_repo: 1.6667
+    distinct_repos: 11
+    pushes_per_repo: 1.8182
     active_days: 9
     repos_not_owned: 11
     not_owned_basenames: 10
     not_owned_owners: 2
   "90d":
-    pushes: 522
-    distinct_repos: 99
-    pushes_per_repo: 5.2727
+    pushes: 504
+    distinct_repos: 96
+    pushes_per_repo: 5.2500
     active_days: 42
-    repos_not_owned: 93
-    not_owned_basenames: 87
-    not_owned_owners: 6
+    repos_not_owned: 90
+    not_owned_basenames: 85
+    not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 42 active days in 90d — pass"
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-16"
   - name: "wow-quickroute"
     title: "wow-quickroute"
     description: "World of Warcraft addon for optimal travel routing using teleports, portals, spells and items"
@@ -110,7 +110,7 @@ repos:
       - "wow-addon"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-10"
   - name: "cv"
     title: "cv"
     description: "CV-as-Code for Sebastian Mendel — CTO, engineering governance, platform engineering, and AI enablement."
@@ -161,6 +161,6 @@ repos:
 
 # CybotTM
 
-522 pushes across 99 repositories on 42 active days in the last 90 days of public GitHub push activity.
+504 pushes across 96 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/CybotTM

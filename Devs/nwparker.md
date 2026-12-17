@@ -11,37 +11,37 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "0a8884baa5f55aa6"
   - "2a7f0fddd2dac162"
-pushes_per_week: [112, 106, 175, 126, 85, 129, 0, 2, 11, 19, 2, 7, 7]
+pushes_per_week: [108, 105, 173, 122, 116, 98, 0, 2, 11, 19, 3, 10, 10]
 windows:
   "7d":
-    pushes: 7
+    pushes: 14
     distinct_repos: 5
-    active_days: 2
+    active_days: 5
     repos_not_owned: 5
     not_owned_basenames: 1
     not_owned_owners: 5
   "30d":
-    pushes: 35
+    pushes: 42
     distinct_repos: 16
-    active_days: 12
+    active_days: 15
     repos_not_owned: 16
     not_owned_basenames: 3
     not_owned_owners: 15
   "90d":
-    pushes: 781
+    pushes: 777
     distinct_repos: 39
-    active_days: 53
+    active_days: 55
     repos_not_owned: 38
     not_owned_basenames: 5
     not_owned_owners: 35
 automation:
   state: "clear"
-  push_per_day: 14.7358
-  repo_per_active_day: 0.7358
+  push_per_day: 14.1273
+  repo_per_active_day: 0.7091
   not_owned_ratio: 0.9744
   basename_concentration: 0.8974
   shapes:
@@ -60,40 +60,40 @@ automation:
     sampled:
       - "abena07/orca"
       - "alksv1/orca"
-      - "AmoabaKelvin/orca"
-      - "anajuliabit/orca"
       - "apple-ouyang/orca"
+      - "audichuang/orca"
+      - "beattlekid/orca"
     upstreams:
       - "stablyai/orca"
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 7
+    pushes: 14
     distinct_repos: 5
-    pushes_per_repo: 1.4000
-    active_days: 2
+    pushes_per_repo: 2.8000
+    active_days: 5
     repos_not_owned: 5
     not_owned_basenames: 1
     not_owned_owners: 5
   "30d":
-    pushes: 35
+    pushes: 42
     distinct_repos: 16
-    pushes_per_repo: 2.1875
-    active_days: 12
+    pushes_per_repo: 2.6250
+    active_days: 15
     repos_not_owned: 16
     not_owned_basenames: 3
     not_owned_owners: 15
   "90d":
-    pushes: 781
+    pushes: 777
     distinct_repos: 39
-    pushes_per_repo: 20.0256
-    active_days: 53
+    pushes_per_repo: 19.9231
+    active_days: 55
     repos_not_owned: 38
     not_owned_basenames: 5
     not_owned_owners: 35
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 53 active days in 90d — pass"
+  - "activity: 55 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "orca-mirror"
@@ -101,7 +101,7 @@ repos:
     description: "Mirror of stablyai/orca"
     language: "TypeScript"
     topics: []
-    stars_fact: 6
+    stars_fact: 7
     first_seen: null
     last_push: "2026-11-19"
   - name: "agent-browser-local"
@@ -148,6 +148,6 @@ repos:
 
 # nwparker
 
-781 pushes across 39 repositories on 53 active days in the last 90 days of public GitHub push activity.
+777 pushes across 39 repositories on 55 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nwparker

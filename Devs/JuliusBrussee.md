@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "bac657e60ae022eb"
-pushes_per_week: [5, 6, 8, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [5, 7, 7, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -92,50 +92,9 @@ repos:
       - "prompt-engineering"
       - "skill"
       - "tokens"
-    stars_fact: 125690
+    stars_fact: 127134
     first_seen: "2026-07-03T06:00:07.803484+00:00"
-    last_push: "2026-12-08"
-  - name: "cavemem"
-    title: "cavemem"
-    description: "Frozen — cross-agent persistent memory for coding assistants. Still works; the compressed-memory core now ships inside JuliusBrussee/caveman."
-    language: "TypeScript"
-    topics:
-      - "ai"
-      - "caveman"
-      - "claude"
-      - "claude-code"
-      - "compress"
-      - "memory"
-      - "rag"
-      - "rag-chatbot"
-    stars_fact: 678
-    first_seen: null
-    last_push: "2026-11-17"
-  - name: "Loop-Factory"
-    title: "Loop-Factory"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 19
-    first_seen: null
-    last_push: "2026-06-08"
-  - name: "auto-karpathy"
-    title: "auto-karpathy"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 31
-    first_seen: null
-    last_push: "2026-04-26"
-  - name: "pitchr"
-    title: "pitchr"
-    description: "Pitchr is an AI pitch coaching app for founder pitch practice. It supports live recording + transcription, async analysis runs, run history, deck upload/generation, and Miro fix-board export."
-    language: "TypeScript"
-    topics:
-      - "pitching"
-    stars_fact: 38
-    first_seen: null
-    last_push: "2026-05-12"
+    last_push: "2026-12-16"
   - name: "logo-designer"
     title: "logo-designer"
     description: "A pixel-grid logo editor that draws on a grid and outputs clean, smooth SVG/PNG — no illustrator required. Paint on a configurable grid, dial in the curve smoothing, then export production-ready vector art in light mode, dark mode, or both at once"
@@ -144,9 +103,56 @@ repos:
       - "designer"
       - "logo"
       - "svg"
-    stars_fact: 48
+    stars_fact: 50
     first_seen: null
     last_push: "2026-04-04"
+  - name: "cavegemma"
+    title: "cavegemma"
+    description: "LoRA fine-tune Gemma 4 31B to speak caveman-mode natively. Style: github.com/JuliusBrussee/caveman"
+    language: "Python"
+    topics:
+      - "caveman"
+      - "fine-tuning"
+      - "gemma"
+      - "llm"
+      - "lora"
+      - "qlora"
+      - "style-transfer"
+      - "unsloth"
+    stars_fact: 127
+    first_seen: null
+    last_push: "2026-11-17"
+  - name: "skills"
+    title: "skills"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 184
+    first_seen: null
+    last_push: "2026-11-17"
+  - name: "revu-swift"
+    title: "revu-swift"
+    description: "Local-first macOS study app with FSRS review, decks, study guides, exams, import/export, and a polished SwiftUI desktop interface."
+    language: "Swift"
+    topics:
+      - "macos"
+      - "productivity"
+      - "swift"
+    stars_fact: 393
+    first_seen: null
+    last_push: "2026-04-12"
+  - name: "the-prompt-library"
+    title: "the-prompt-library"
+    description: "A curated collection of production‑ready AI prompts with MCP integration, organised for humans and machines alike."
+    language: "Python"
+    topics:
+      - "claude"
+      - "gemini"
+      - "mcp"
+      - "prompts"
+    stars_fact: 80
+    first_seen: null
+    last_push: "2025-08-04"
 ---
 
 # JuliusBrussee

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "ffccace0ba14fd15"
 pushes_per_week: [0, 13, 22, 15, 1, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-17"
   - name: "raydian-releases"
     title: "raydian-releases"
     description: null
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-17"
   - name: "nurpkgs"
     title: "nurpkgs"
     description: "annt's personal NUR (nixpkgs) repository"
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-16"
   - name: "_nixrice"
     title: "_nixrice"
     description: "@anntnzrb's *nix environment; managed by the Nix ecosystem"
@@ -110,7 +110,7 @@ repos:
       - "nix"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-15"
   - name: "xi"
     title: "xi"
     description: "Deterministic EA SPORTS FC 27 lineup picker: CLI and static site"

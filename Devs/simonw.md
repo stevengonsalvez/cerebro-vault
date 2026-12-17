@@ -26,7 +26,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "0726bc457d4dcf89"
   - "0eec722f11509f67"
@@ -52,7 +52,7 @@ provenance:
   - "e9879ff70aa53e1e"
   - "f37003b32e1952f4"
   - "f5034dade94eb802"
-pushes_per_week: [5, 3, 4, 13, 3, 1, 0, 0, 0, 6, 0, 0, 0]
+pushes_per_week: [7, 2, 4, 12, 3, 1, 0, 0, 0, 6, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -117,25 +117,49 @@ reasons:
   - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "re2-pyodide"
+    title: "re2-pyodide"
+    description: "google-re2 compiled to WebAssembly for Pyodide"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
   - name: "cohere-transcribe-ui"
     title: "cohere-transcribe-ui"
     description: "A web UI for running the Cohere Transcribe 2 models on a Mac"
-    language: "HTML"
+    language: "Zig"
     topics: []
-    stars_fact: 47
+    stars_fact: 102
     first_seen: null
-    last_push: "2026-12-07"
-  - name: "datasette-lite"
-    title: "datasette-lite"
-    description: "Datasette running in your browser using WebAssembly and Pyodide"
+    last_push: "2026-12-10"
+  - name: "llm"
+    title: "llm"
+    description: "Access large language models from the command-line"
     language: "Python"
     topics:
-      - "datasette"
-      - "pyodide"
-      - "webassembly"
-    stars_fact: 423
+      - "ai"
+      - "llms"
+      - "openai"
+    stars_fact: 12959
+    first_seen: "2026-07-31T06:00:06.780986+00:00"
+    last_push: "2026-12-14"
+  - name: "files-to-prompt"
+    title: "files-to-prompt"
+    description: "Concatenate a directory full of files into a single prompt for use with LLMs"
+    language: "Python"
+    topics: []
+    stars_fact: 2812
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2025-02-19"
+  - name: "tools"
+    title: "tools"
+    description: "Assorted useful tools, almost entirely generated using LLMs"
+    language: "HTML"
+    topics: []
+    stars_fact: 1956
+    first_seen: "2026-11-14T07:00:49.186545+00:00"
+    last_push: "2026-12-13"
   - name: "datasette"
     title: "datasette"
     description: "An open source multi-tool for exploring and publishing data"
@@ -152,46 +176,9 @@ repos:
       - "python"
       - "sql"
       - "sqlite"
-    stars_fact: 11872
+    stars_fact: 11823
     first_seen: null
-    last_push: "2026-12-09"
-  - name: "datasette-graphql"
-    title: "datasette-graphql"
-    description: "Datasette plugin providing an automatic GraphQL API for your SQLite databases"
-    language: "Python"
-    topics:
-      - "datasette"
-      - "datasette-io"
-      - "datasette-plugin"
-      - "graphql"
-      - "sqlite"
-    stars_fact: 113
-    first_seen: null
-    last_push: "2026-12-03"
-  - name: "shot-scraper"
-    title: "shot-scraper"
-    description: "A CLI utility for taking screenshots of websites, recording video demos and scraping sites using JavaScript"
-    language: "Python"
-    topics:
-      - "playwright"
-      - "playwright-python"
-      - "scraping"
-      - "screenshot-utility"
-      - "screenshots"
-    stars_fact: 2620
-    first_seen: "2026-12-09T07:03:19.716531+00:00"
-    last_push: "2026-12-07"
-  - name: "simonwillisonblog"
-    title: "simonwillisonblog"
-    description: "The source code behind my blog"
-    language: "Python"
-    topics:
-      - "blogging"
-      - "django"
-      - "python"
-    stars_fact: 435
-    first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-16"
 ---
 
 # simonw

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [27, 33, 9, 33, 11, 7, 0, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [30, 28, 11, 28, 18, 0, 0, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 121
-    distinct_repos: 20
-    active_days: 25
-    repos_not_owned: 17
+    pushes: 116
+    distinct_repos: 18
+    active_days: 24
+    repos_not_owned: 15
     not_owned_basenames: 8
-    not_owned_owners: 14
+    not_owned_owners: 12
 automation:
   state: "clear"
-  push_per_day: 4.8400
-  repo_per_active_day: 0.8000
-  not_owned_ratio: 0.8500
-  basename_concentration: 0.4500
+  push_per_day: 4.8333
+  repo_per_active_day: 0.7500
+  not_owned_ratio: 0.8333
+  basename_concentration: 0.4444
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,45 +57,26 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 121
-    distinct_repos: 20
-    pushes_per_repo: 6.0500
-    active_days: 25
-    repos_not_owned: 17
+    pushes: 116
+    distinct_repos: 18
+    pushes_per_repo: 6.4444
+    active_days: 24
+    repos_not_owned: 15
     not_owned_basenames: 8
-    not_owned_owners: 14
+    not_owned_owners: 12
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "kiira"
-    title: "kiira"
-    description: "Type-check the TypeScript & JavaScript code in your Markdown against your real project — in your editor, the CLI, and CI."
-    language: "TypeScript"
-    topics:
-      - "cli"
-      - "developer-tools"
-      - "docs-as-code"
-      - "documentation"
-      - "javascript"
-      - "linter"
-      - "markdown"
-      - "monorepo"
-      - "type-checking"
-      - "typescript"
-      - "vscode-extension"
-    stars_fact: 82
-    first_seen: null
-    last_push: "2026-11-25"
   - name: "skills"
     title: "skills"
     description: "Personal AI agent skills for Claude Code, Copilot, Codex, Gemini & Cursor — turn a PR or idea into marketing content, technical Slidev presentations, courses, changelogs, and rendered videos."
@@ -116,9 +97,28 @@ repos:
       - "presentations"
       - "skills"
       - "slidev"
-    stars_fact: 45
+    stars_fact: 46
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-15"
+  - name: "kiira"
+    title: "kiira"
+    description: "Type-check the TypeScript & JavaScript code in your Markdown against your real project — in your editor, the CLI, and CI."
+    language: "TypeScript"
+    topics:
+      - "cli"
+      - "developer-tools"
+      - "docs-as-code"
+      - "documentation"
+      - "javascript"
+      - "linter"
+      - "markdown"
+      - "monorepo"
+      - "type-checking"
+      - "typescript"
+      - "vscode-extension"
+    stars_fact: 82
+    first_seen: null
+    last_push: "2026-11-25"
   - name: "heddle"
     title: "heddle"
     description: "A terminal coding agent built on the TanStack AI harness"
@@ -155,6 +155,6 @@ repos:
 
 # AlemTuzlak
 
-121 pushes across 20 repositories on 25 active days in the last 90 days of public GitHub push activity.
+116 pushes across 18 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AlemTuzlak

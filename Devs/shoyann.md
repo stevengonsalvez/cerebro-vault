@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
@@ -83,7 +83,7 @@ repos:
     description: "A parasitic investigation skill for AI agents. Adaptive research, verified sources, traceable evidence."
     language: "Python"
     topics: []
-    stars_fact: 130
+    stars_fact: 122
     first_seen: null
     last_push: "2026-11-18"
   - name: "thrush-swe-agent"
@@ -91,7 +91,7 @@ repos:
     description: "Thrush is a SWE agent: it reads, reasons, and chambers code changes for you"
     language: "TypeScript"
     topics: []
-    stars_fact: 63
+    stars_fact: 62
     first_seen: null
     last_push: "2026-10-28"
   - name: "shoyann"

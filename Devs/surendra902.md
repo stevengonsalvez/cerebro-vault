@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "3c90af76cbde0363"
 pushes_per_week: [0, 0, 3, 3, 0, 4, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,34 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "vavetek-navigation-agent"
+    title: "vavetek-navigation-agent"
+    description: "Simulated 3D navigation agent with model-selected planning tools, continuous path validation, session replanning and offline tests."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "opsreplay"
+    title: "opsreplay"
+    description: "Evaluate asynchronous AI agents against CRM state and outbox effects. LangGraph, MCP, fault injection and a live Cloudflare demo."
+    language: "Python"
+    topics:
+      - "agent-evaluation"
+      - "ai-agents"
+      - "asyncio"
+      - "cloudflare-pages"
+      - "fastapi"
+      - "fault-injection"
+      - "langgraph"
+      - "model-context-protocol"
+      - "multi-agent-systems"
+      - "openrouter"
+      - "python"
+      - "sqlite"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-12"
   - name: "viscan-opg"
     title: "viscan-opg"
     description: "Dental OPG finding detector and CBCT segmentation assistant for dentist review - Faster R-CNN on DENTEX, per-finding FDI tooth numbers, CPU FastAPI service, 4-page technical report. Not a diagnosis."
@@ -109,22 +137,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-16"
-  - name: "velozity-project-dashboard"
-    title: "velozity-project-dashboard"
-    description: "Real-time client project dashboard: role-based access, live activity feed, WebSocket notifications, scheduled overdue sweep. React 19 + TypeScript, Express 5 + TypeScript, PostgreSQL + Prisma."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-11"
-  - name: "hiver-support-agent"
-    title: "hiver-support-agent"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-11"
 ---
 
 # surendra902

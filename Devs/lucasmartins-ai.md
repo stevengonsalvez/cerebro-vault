@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
 pushes_per_week: [0, 0, 3, 4, 4, 1, 0, 0, 0, 1, 0, 0, 0]
@@ -77,6 +77,26 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "LookAPQC"
+    title: "LookAPQC"
+    description: "Local-first Rust CLI and MCP guardrail for Post-Quantum Cryptography (PQC) migrations"
+    language: "Rust"
+    topics:
+      - "cbom"
+      - "cyclonedx"
+      - "devsecops"
+      - "mcp"
+      - "ml-dsa"
+      - "ml-kem"
+      - "post-quantum-cryptography"
+      - "pqc"
+      - "rust"
+      - "sarif"
+      - "security"
+      - "tls"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
   - name: "lookacrawler"
     title: "lookacrawler"
     description: "Free, open-source, token-efficient local alternative to Firecrawl with native MCP Server for LLMs (>73% token reduction)."
@@ -130,27 +150,7 @@ repos:
       - "token-reduction"
     stars_fact: 21
     first_seen: null
-    last_push: "2026-12-09"
-  - name: "LookAPQC"
-    title: "LookAPQC"
-    description: "Local-first Rust CLI and MCP guardrail for Post-Quantum Cryptography (PQC) migrations"
-    language: "Rust"
-    topics:
-      - "cbom"
-      - "cyclonedx"
-      - "devsecops"
-      - "mcp"
-      - "ml-dsa"
-      - "ml-kem"
-      - "post-quantum-cryptography"
-      - "pqc"
-      - "rust"
-      - "sarif"
-      - "security"
-      - "tls"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-12"
   - name: "ai-reception-lite"
     title: "ai-reception-lite"
     description: "AI receptionist that captures, classifies and qualifies enquiries, then routes hot leads to a human."

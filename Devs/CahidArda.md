@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [14, 9, 17, 6, 8, 17, 0, 1, 1, 0, 0, 0, 0]
+pushes_per_week: [15, 14, 15, 1, 9, 16, 0, 1, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 73
+    pushes: 72
     distinct_repos: 17
     active_days: 20
     repos_not_owned: 12
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.6500
+  push_per_day: 3.6000
   repo_per_active_day: 0.8500
   not_owned_ratio: 0.7059
   basename_concentration: 0.1765
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 73
+    pushes: 72
     distinct_repos: 17
-    pushes_per_repo: 4.2941
+    pushes_per_repo: 4.2353
     active_days: 20
     repos_not_owned: 12
     not_owned_basenames: 10
@@ -77,6 +77,14 @@ reasons:
   - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "wormhole"
+    title: "wormhole"
+    description: "A ray-traced Ellis wormhole you can fly through, orbit and spiral around, in one HTML file."
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "SkySim.rs"
     title: "SkySim.rs"
     description: "A simple flight simulator written in Rust"
@@ -119,19 +127,11 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "bosphore-1819"
-    title: "bosphore-1819"
-    description: "An 1819 French map of the Bosphorus with every label read, mapped and translated. French original, Ottoman Turkish, and the names we use today."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-12"
+    last_push: "2026-12-09"
 ---
 
 # CahidArda
 
-73 pushes across 17 repositories on 20 active days in the last 90 days of public GitHub push activity.
+72 pushes across 17 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/CahidArda

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [4, 2, 1, 3, 2, 4, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 3, 0, 3, 2, 4, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,28 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "mcp-macos"
+    title: "mcp-macos"
+    description: "Safe-by-default MCP server to observe & operate a Mac — files, processes, apps, shell, AppleScript, GUI."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "mcp-kafka"
+    title: "mcp-kafka"
+    description: "MCP server for Apache Kafka — monitor & manage clusters, topics, and consumer groups (with lag), with security modes and access-control flags."
+    language: "TypeScript"
+    topics:
+      - "apache-kafka"
+      - "kafka"
+      - "llm"
+      - "mcp"
+      - "model-context-protocol"
+      - "observability"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "mind"
     title: "mind"
     description: "MIND — Multi-agent Intelligence & Networked Delegation: an extensible agentic operating system built on OpenClaw"
@@ -84,7 +106,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-12"
   - name: "keycloak-configurable-theme"
     title: "keycloak-configurable-theme"
     description: "Keycloak 26.x SPI: one configurable theme for all realms — layout, colours, logo, favicon, console & email branding via JSON, admin console or REST API"
@@ -103,7 +125,7 @@ repos:
       - "theming"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-12-16"
   - name: "ossian-mcp"
     title: "ossian-mcp"
     description: "MCP server for Ossian — ask your own documents with citations, and give an agent memory that persists"
@@ -120,7 +142,7 @@ repos:
       - "retrieval"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-14"
   - name: "ossian"
     title: "ossian"
     description: "Open-book RAG over your own documents: Spring Boot + Spring AI, React console, Keycloak OAuth2, Postgres/pgvector, Redis. Answers with citations, plus a maintenance side for ingestion, re-indexing and coverage gaps."
@@ -141,36 +163,6 @@ repos:
     stars_fact: 3
     first_seen: null
     last_push: "2026-11-11"
-  - name: "mcp-postgres"
-    title: "mcp-postgres"
-    description: "Governed PostgreSQL MCP server: schema exploration, read-only SQL, query plans & safe changes for AI agents. Read-only by default."
-    language: "TypeScript"
-    topics:
-      - "ai-agents"
-      - "database"
-      - "devops"
-      - "mcp"
-      - "model-context-protocol"
-      - "postgres"
-      - "postgresql"
-      - "sql"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-07"
-  - name: "mcp-kafka"
-    title: "mcp-kafka"
-    description: "MCP server for Apache Kafka — monitor & manage clusters, topics, and consumer groups (with lag), with security modes and access-control flags."
-    language: "TypeScript"
-    topics:
-      - "apache-kafka"
-      - "kafka"
-      - "llm"
-      - "mcp"
-      - "model-context-protocol"
-      - "observability"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-07"
 ---
 
 # dockndevai

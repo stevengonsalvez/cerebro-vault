@@ -11,12 +11,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4d1450729e6ff44d"
   - "541318303a272608"
   - "c489e6fb5febf2ab"
-pushes_per_week: [3, 4, 2, 34, 3, 4, 0, 1, 0, 0, 0, 1, 0]
+pushes_per_week: [2, 4, 2, 34, 6, 1, 0, 1, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -33,16 +33,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 52
+    pushes: 51
     distinct_repos: 14
-    active_days: 18
+    active_days: 17
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.8889
-  repo_per_active_day: 0.7778
+  push_per_day: 3.0000
+  repo_per_active_day: 0.8235
   not_owned_ratio: 0.0714
   basename_concentration: 0.0714
   shapes: []
@@ -69,42 +69,18 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 52
+    pushes: 51
     distinct_repos: 14
-    pushes_per_repo: 3.7143
-    active_days: 18
+    pushes_per_repo: 3.6429
+    active_days: 17
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 3 vault signal(s) — pass"
-  - "activity: 18 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "GoldMind"
-    title: "GoldMind"
-    description: "AI-powered gold market analysis platform. 基于 LangChain Multi-Agent 架构 的黄金市场智能分析平台"
-    language: "Python"
-    topics: []
-    stars_fact: 74
-    first_seen: null
-    last_push: "2026-12-03"
-  - name: "pilearning"
-    title: "pilearning"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-06"
-  - name: "JasonBuildAI.github.io"
-    title: "JasonBuildAI.github.io"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-26"
   - name: "cairn-notes"
     title: "cairn-notes"
     description: "我学习 AI Agent 时整理的 Pi、OpenSandbox 与 AI 工程笔记。"
@@ -118,9 +94,33 @@ repos:
       - "learning-notes"
       - "sandbox"
       - "starlight"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "GoldMind"
+    title: "GoldMind"
+    description: "AI-powered gold market analysis platform."
+    language: "Python"
+    topics: []
+    stars_fact: 75
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "dshlearning"
+    title: "dshlearning"
+    description: null
+    language: "TypeScript"
+    topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-09"
+  - name: "tech-article-assets"
+    title: "tech-article-assets"
+    description: "技术文章图片托管（publish skill 上传）"
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-10"
   - name: "JasonBuildAI"
     title: "JasonBuildAI"
     description: "My GitHub profile - AI Agent Runtime & Execution Safety | 专注 AI Agent 运行时与执行安全"
@@ -129,31 +129,21 @@ repos:
       - "ai-agents"
       - "open-source"
       - "profile"
-    stars_fact: 1
+    stars_fact: 4
     first_seen: null
-    last_push: "2026-12-08"
-  - name: "agents-md-playbook"
-    title: "agents-md-playbook"
-    description: "AGENTS.md playbook: a general-purpose how-to-work charter for AI coding agents (Codex, Claude Code, etc.) - single source of truth, commit only when green, gates and a staged process. Bilingual: Chinese and English."
-    language: null
-    topics:
-      - "agents"
-      - "agents-md"
-      - "ai-agents"
-      - "chinese"
-      - "claude-code"
-      - "codex"
-      - "coding-agents"
-      - "conventional-commits"
-      - "spec-driven-development"
-      - "template"
-    stars_fact: 1
+    last_push: "2026-12-17"
+  - name: "pilearning"
+    title: "pilearning"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-09-29"
+    last_push: "2026-12-06"
 ---
 
 # JasonBuildAI
 
-52 pushes across 14 repositories on 18 active days in the last 90 days of public GitHub push activity.
+51 pushes across 14 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/JasonBuildAI

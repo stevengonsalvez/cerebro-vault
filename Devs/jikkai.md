@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "d148e3d2c2843c2b"
 pushes_per_week: [5, 2, 1, 2, 0, 0, 0, 0, 0, 1, 0, 1, 0]
@@ -77,6 +77,22 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "oh-fow"
+    title: "oh-fow"
+    description: "Fog of World alternative"
+    language: "ArkTS"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "icons"
+    title: "icons"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-10"
   - name: "jikkai"
     title: "jikkai"
     description: "生も死も 残照比ひ 呑み込めり"
@@ -111,22 +127,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-27"
-  - name: "ai-tab"
-    title: "ai-tab"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-12"
-  - name: "doctrine"
-    title: "doctrine"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-08-31"
 ---
 
 # jikkai

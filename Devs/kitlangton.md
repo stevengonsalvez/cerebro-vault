@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [10, 1, 30, 18, 64, 55, 1, 0, 1, 4, 1, 1, 1]
+pushes_per_week: [8, 1, 30, 18, 74, 45, 1, 0, 1, 5, 0, 2, 0]
 windows:
   "7d":
     pushes: 1
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 187
+    pushes: 185
     distinct_repos: 18
     active_days: 31
     repos_not_owned: 13
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 6.0323
+  push_per_day: 5.9677
   repo_per_active_day: 0.5806
   not_owned_ratio: 0.7222
   basename_concentration: 0.1667
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 187
+    pushes: 185
     distinct_repos: 18
-    pushes_per_repo: 10.3889
+    pushes_per_repo: 10.2778
     active_days: 31
     repos_not_owned: 13
     not_owned_basenames: 12
@@ -77,23 +77,42 @@ reasons:
   - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "scrawl"
-    title: "scrawl"
-    description: "Show an agent a problem: mark up, record, send"
+  - name: "psychopomp"
+    title: "psychopomp"
+    description: null
     language: "Rust"
-    topics:
-      - "ai-agents"
-      - "claude-code"
-      - "coding-agents"
-      - "developer-tools"
-      - "gpui"
-      - "macos"
-      - "opencode"
-      - "rust"
-      - "screen-recording"
-    stars_fact: 1003
+    topics: []
+    stars_fact: 460
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-11-06"
+  - name: "homebrew-tap"
+    title: "homebrew-tap"
+    description: "Homebrew tap for Kit Langton's projects"
+    language: "Ruby"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "neotype"
+    title: "neotype"
+    description: "A friendly newtype library for Scala 3"
+    language: "Scala"
+    topics: []
+    stars_fact: 266
+    first_seen: null
+    last_push: "2026-09-02"
+  - name: "visual-effect"
+    title: "visual-effect"
+    description: "Interactive Effect Visualizations"
+    language: "TypeScript"
+    topics:
+      - "effect"
+      - "examples"
+      - "tutorial"
+      - "typescript"
+    stars_fact: 1183
+    first_seen: null
+    last_push: "2026-07-06"
   - name: "2password"
     title: "2password"
     description: "1Password for coding agents: find, use, and save secrets without exposing them"
@@ -104,55 +123,21 @@ repos:
       - "ai-agents"
       - "cli"
       - "secrets"
-    stars_fact: 347
+    stars_fact: 353
     first_seen: null
     last_push: "2026-10-04"
-  - name: "psychopomp"
-    title: "psychopomp"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 456
-    first_seen: null
-    last_push: "2026-11-06"
-  - name: "effect-institute"
-    title: "effect-institute"
-    description: "Strange, semi-interactive, voice-narrated lessons for learning Effect. Built with Effect v4."
-    language: "TypeScript"
-    topics:
-      - "cloudflare-workers"
-      - "effect"
-      - "effect-ts"
-      - "pixijs"
-      - "tanstack-start"
-      - "typescript"
-    stars_fact: 168
-    first_seen: null
-    last_push: "2026-11-28"
-  - name: "skulk"
-    title: "skulk"
-    description: "Your agent sleeps. The event wakes it. Durable timers and event triggers that wake OpenCode sessions."
-    language: "TypeScript"
-    topics:
-      - "agents"
-      - "cli"
-      - "launchd"
-      - "opencode"
-    stars_fact: 29
-    first_seen: null
-    last_push: "2026-10-13"
   - name: "ghui"
     title: "ghui"
     description: "A GitHub TUI"
     language: "TypeScript"
     topics: []
-    stars_fact: 1164
+    stars_fact: 1172
     first_seen: null
     last_push: "2026-10-25"
 ---
 
 # kitlangton
 
-187 pushes across 18 repositories on 31 active days in the last 90 days of public GitHub push activity.
+185 pushes across 18 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kitlangton

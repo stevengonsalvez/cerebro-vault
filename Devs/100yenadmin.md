@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [9, 41, 71, 56, 43, 13, 1, 3, 6, 5, 0, 1, 0]
+pushes_per_week: [15, 54, 53, 55, 48, 8, 2, 2, 6, 5, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,67 +77,6 @@ reasons:
   - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "hermes-plan-mode"
-    title: "hermes-plan-mode"
-    description: "Plan mode for Hermes Agent: it explores read-only and writes a plan, and its edit tools stay blocked until you approve."
-    language: "Python"
-    topics:
-      - "ai-agent"
-      - "ai-agents"
-      - "hermes"
-      - "hermes-agent"
-      - "hermes-plugin"
-      - "plan-mode"
-    stars_fact: 759
-    first_seen: null
-    last_push: "2026-11-28"
-  - name: "hermes-teammates"
-    title: "hermes-teammates"
-    description: "Give your Hermes agent a fixed team: named teammates with roles, follow-ups that keep context, and a Kanban review lane."
-    language: "Python"
-    topics:
-      - "ai-agent"
-      - "ai-agents"
-      - "hermes"
-      - "hermes-agent"
-      - "hermes-plugin"
-      - "kanban"
-      - "multi-agent"
-      - "subagents"
-    stars_fact: 212
-    first_seen: null
-    last_push: "2026-12-01"
-  - name: "hermes-personal-assistant"
-    title: "hermes-personal-assistant"
-    description: "Your Hermes agent runs errands on the real sites, fills every field, and stops at the last button until you say yes."
-    language: "Python"
-    topics:
-      - "ai-agent"
-      - "hermes"
-      - "hermes-agent"
-      - "hermes-plugin"
-      - "personal-assistant"
-      - "travel"
-    stars_fact: 160
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "boardstate"
-    title: "boardstate"
-    description: "Your dashboard is data. Any AI can build it; any human can edit it. A protocol + runtime for agent-composable dashboards — layout-as-data, one guarded control plane, sandboxed agent-authored widgets, MCP server included."
-    language: "TypeScript"
-    topics:
-      - "agent-tools"
-      - "ai-agents"
-      - "dashboard"
-      - "lit"
-      - "mcp"
-      - "model-context-protocol"
-      - "sandbox"
-      - "typescript"
-      - "web-components"
-    stars_fact: 74
-    first_seen: null
-    last_push: "2026-11-14"
   - name: "glasses-platform"
     title: "glasses-platform"
     description: "Your own Hermes agent on smart glasses and voice devices: it sees what you see, answers by voice, and reminds you."
@@ -152,25 +91,78 @@ repos:
       - "smart-glasses"
       - "voice-assistant"
       - "wearables"
-    stars_fact: 8
+    stars_fact: 10
     first_seen: null
     last_push: "2026-11-21"
-  - name: "boardstate-hermes-plugin"
-    title: "boardstate-hermes-plugin"
-    description: "From one ask, your Hermes agent builds a live board of KPIs, tables and charts, and keeps it current as plans change."
-    language: "JavaScript"
+  - name: "hermes-plan-mode"
+    title: "hermes-plan-mode"
+    description: "Plan mode for Hermes Agent: it explores read-only and writes a plan, and its edit tools stay blocked until you approve."
+    language: "Python"
     topics:
-      - "agent"
       - "ai-agent"
-      - "dashboard"
+      - "ai-agents"
       - "hermes"
       - "hermes-agent"
       - "hermes-plugin"
-      - "mcp"
-      - "widgets"
-    stars_fact: 15
+      - "plan-mode"
+    stars_fact: 1290
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-11-28"
+  - name: "hermes-personal-assistant"
+    title: "hermes-personal-assistant"
+    description: "Your Hermes agent runs errands on the real sites, fills every field, and stops at the last button until you say yes."
+    language: "Python"
+    topics:
+      - "ai-agent"
+      - "hermes"
+      - "hermes-agent"
+      - "hermes-plugin"
+      - "personal-assistant"
+      - "travel"
+    stars_fact: 408
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "hermes-teammates"
+    title: "hermes-teammates"
+    description: "Give your Hermes agent a fixed team: named teammates with roles, follow-ups that keep context, and a Kanban review lane."
+    language: "Python"
+    topics:
+      - "ai-agent"
+      - "ai-agents"
+      - "hermes"
+      - "hermes-agent"
+      - "hermes-plugin"
+      - "kanban"
+      - "multi-agent"
+      - "subagents"
+    stars_fact: 216
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "boardstate"
+    title: "boardstate"
+    description: "Your dashboard is data. Any AI can build it; any human can edit it. A protocol + runtime for agent-composable dashboards — layout-as-data, one guarded control plane, sandboxed agent-authored widgets, MCP server included."
+    language: "TypeScript"
+    topics:
+      - "agent-tools"
+      - "ai-agents"
+      - "dashboard"
+      - "lit"
+      - "mcp"
+      - "model-context-protocol"
+      - "sandbox"
+      - "typescript"
+      - "web-components"
+    stars_fact: 73
+    first_seen: null
+    last_push: "2026-11-14"
+  - name: "hermes-plugin-first-words"
+    title: "hermes-plugin-first-words"
+    description: "Hermes Agent plugin: reminds the model to briefly announce tool work before making tool calls."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-12"
 ---
 
 # 100yenadmin

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "05a74004d0aa7653"
-pushes_per_week: [8, 17, 26, 8, 0, 5, 0, 1, 0, 4, 1, 1, 0]
+pushes_per_week: [5, 22, 26, 3, 3, 2, 0, 1, 0, 5, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 71
+    pushes: 68
     distinct_repos: 2
-    active_days: 23
+    active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.0870
-  repo_per_active_day: 0.0870
+  push_per_day: 3.2381
+  repo_per_active_day: 0.0952
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 71
+    pushes: 68
     distinct_repos: 2
-    pushes_per_repo: 35.5000
-    active_days: 23
+    pushes_per_repo: 34.0000
+    active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "text-to-cad"
@@ -91,9 +91,33 @@ repos:
       - "stl"
       - "stp"
       - "text-to-cad"
-    stars_fact: 28349
+    stars_fact: 28928
     first_seen: "2026-10-05T06:00:40.753623+00:00"
-    last_push: "2026-12-09"
+    last_push: "2026-12-17"
+  - name: "swingverse"
+    title: "swingverse"
+    description: "Swing between towers through a painted city at sunset. A free browser game in Three.js: explore, or race the clock."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 295
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "mcp-for-blender"
+    title: "mcp-for-blender"
+    description: "Working copy of MCP for Blender for the RenderBoy integration"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "kicode"
+    title: "kicode"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-11-28"
   - name: "step.parts"
     title: "step.parts"
     description: "12,000+ open source STEP parts for your next CAD project"
@@ -108,49 +132,21 @@ repos:
       - "open-source"
       - "skills"
       - "step"
-    stars_fact: 437
+    stars_fact: 484
     first_seen: null
-    last_push: "2026-06-13"
-  - name: "implicit.js"
-    title: "implicit.js"
-    description: "A library for modelling 3D objects with mathematical primitives"
-    language: "JavaScript"
-    topics:
-      - "agents"
-      - "cad"
-      - "implicits"
-      - "threejs"
-    stars_fact: 73
-    first_seen: null
-    last_push: "2026-12-07"
-  - name: "touchgrass"
-    title: "touchgrass"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-07"
-  - name: "kicode"
-    title: "kicode"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-11-28"
+    last_push: "2026-12-11"
   - name: "aether"
     title: "aether"
     description: null
     language: "C++"
     topics: []
-    stars_fact: 0
+    stars_fact: 1
     first_seen: null
     last_push: "2026-12-05"
 ---
 
 # earthtojake
 
-71 pushes across 2 repositories on 23 active days in the last 90 days of public GitHub push activity.
+68 pushes across 2 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/earthtojake

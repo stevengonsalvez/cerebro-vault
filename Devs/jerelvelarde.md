@@ -12,12 +12,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "10a12acb9645adcc"
   - "229b322ed982d40b"
   - "c4281af03270173b"
-pushes_per_week: [4, 6, 29, 0, 1, 8, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [8, 9, 22, 0, 2, 7, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,6 +82,14 @@ reasons:
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "awesome-openbot-agents"
+    title: "awesome-openbot-agents"
+    description: "Coworkers for OpenBot, as files. Configuration travels; capability does not."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-09-04"
   - name: "world-monitor-copilotkit"
     title: "world-monitor-copilotkit"
     description: null
@@ -126,14 +134,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-27"
-  - name: "chiefclaw"
-    title: "chiefclaw"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-02-25"
 ---
 
 # jerelvelarde

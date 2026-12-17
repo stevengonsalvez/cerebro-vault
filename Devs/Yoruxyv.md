@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [4, 5, 5, 5, 2, 1, 0, 0, 0, 0, 1, 1, 1]
+pushes_per_week: [4, 6, 4, 5, 2, 1, 0, 0, 0, 0, 1, 2, 0]
 windows:
   "7d":
     pushes: 1
@@ -77,14 +77,48 @@ reasons:
   - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "hans-portfolio-web"
-    title: "hans-portfolio-web"
-    description: "Starry Night portfolio"
+  - name: "ocr-translation-watcher"
+    title: "ocr-translation-watcher"
+    description: "A lightweight translation drift watcher for OpenCodeReview, powered by GitHub Actions."
     language: "TypeScript"
-    topics: []
+    topics:
+      - "github-actions"
+      - "i18n"
+      - "localization"
+      - "open-code-review"
+      - "translation"
+      - "typescript"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-16"
+  - name: "yoruxyv-portfolio-web"
+    title: "yoruxyv-portfolio-web"
+    description: "An interactive developer portfolio inspired by Vincent van Gogh's The Starry Night, with hidden experiences, living artwork and an original ambient soundtrack."
+    language: "TypeScript"
+    topics:
+      - "accessibility"
+      - "astro"
+      - "canvas"
+      - "creative-coding"
+      - "generative-art"
+      - "i18n"
+      - "interactive-art"
+      - "personal-website"
+      - "playwright"
+      - "portfolio"
+      - "portfolio-website"
+      - "responsive-design"
+      - "starry-night"
+      - "typescript"
+      - "van-gogh"
+      - "web-animation"
+      - "web-audio-api"
+      - "web-performance"
+      - "webgl"
+      - "yorushika"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-17"
   - name: "RepoDitor"
     title: "RepoDitor"
     description: "Standalone, dynamic open-source R.E.P.O. save editor for Windows — no BepInEx required."
@@ -134,7 +168,7 @@ repos:
       - "python"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-16"
   - name: "semantix"
     title: "semantix"
     description: "Contract-first semantic caching for Python. Async APIs, pluggable storage, confirmed cache hits, and inspectable decisions."
@@ -159,22 +193,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-01"
-  - name: "Daily-Heartbeats"
-    title: "Daily-Heartbeats"
-    description: "Keep your GitHub streak alive - a tiny script that makes one daily contribution"
-    language: "Python"
-    topics:
-      - "contribution"
-      - "python"
-      - "streak"
-      - "streaks"
-      - "template"
-      - "templates"
-      - "workflow"
-      - "workflow-automation"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-12-08"
 ---
 
 # Yoruxyv

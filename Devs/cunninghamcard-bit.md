@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [2, 16, 9, 33, 20, 27, 0, 3, 0, 1, 0, 0, 2]
+pushes_per_week: [3, 17, 9, 31, 20, 27, 3, 0, 0, 1, 0, 2, 0]
 windows:
   "7d":
     pushes: 2
@@ -88,7 +88,7 @@ repos:
       - "mcp"
       - "model-context-protocol"
       - "typescript"
-    stars_fact: 130
+    stars_fact: 139
     first_seen: null
     last_push: "2026-12-08"
   - name: "attention"
@@ -98,7 +98,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-12"
+    last_push: "2026-12-09"
   - name: "dsh-auto-research"
     title: "dsh-auto-research"
     description: null

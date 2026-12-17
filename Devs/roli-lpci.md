@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "0eec722f11509f67"
   - "3cb7ff1cdcf97c6b"
@@ -19,7 +19,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [44, 40, 7, 0, 4, 0, 0, 0, 0, 0, 0, 0, 1]
+pushes_per_week: [43, 39, 4, 0, 4, 0, 0, 0, 0, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -36,18 +36,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 96
-    distinct_repos: 38
-    active_days: 16
-    repos_not_owned: 27
-    not_owned_basenames: 27
+    pushes: 91
+    distinct_repos: 37
+    active_days: 15
+    repos_not_owned: 26
+    not_owned_basenames: 26
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.0000
-  repo_per_active_day: 2.3750
-  not_owned_ratio: 0.7105
-  basename_concentration: 0.0526
+  push_per_day: 6.0667
+  repo_per_active_day: 2.4667
+  not_owned_ratio: 0.7027
+  basename_concentration: 0.0541
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -72,44 +72,18 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 96
-    distinct_repos: 38
-    pushes_per_repo: 2.5263
-    active_days: 16
-    repos_not_owned: 27
-    not_owned_basenames: 27
+    pushes: 91
+    distinct_repos: 37
+    pushes_per_repo: 2.4595
+    active_days: 15
+    repos_not_owned: 26
+    not_owned_basenames: 26
     not_owned_owners: 1
 reasons:
   - "provenance: 7 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "claude-router"
-    title: "claude-router"
-    description: "claude-router is a local prompt router that picks the right Claude model tier and prepends the right scaffold using local embeddings before you call the API. A deterministic routing layer for eval, research, content, and review prompts that helps teams stop overspending on Sonnet and Opus when Haiku plus structure is enough."
-    language: "Python"
-    topics:
-      - "ai-reliability"
-      - "anthropic"
-      - "claude"
-      - "cost-optimization"
-      - "developer-tools"
-      - "embeddings"
-      - "hermes-labs"
-      - "llm"
-      - "llm-cost"
-      - "llm-ops"
-      - "llm-routing"
-      - "local-embeddings"
-      - "local-first"
-      - "model-routing"
-      - "ollama"
-      - "prompt-engineering"
-      - "prompt-routing"
-      - "python"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-12-08"
   - name: "quick-gate-python"
     title: "quick-gate-python"
     description: "quick-gate-python (PyPI: pygate-ci) is a deterministic Python CI quality gate that normalizes Ruff, Pyright, and pytest results into one fail-fast decision, attempts bounded auto-repair, and escalates with machine-readable evidence for humans or agents when it cannot finish safely. A gate-and-escalate wrapper, not a lint dashboard."
@@ -135,63 +109,12 @@ repos:
       - "pytest"
       - "python"
       - "quality-gate"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-08"
-  - name: "roli-lpci"
-    title: "roli-lpci"
-    description: "Roli Bosch, founder of Hermes Labs. Philosophy of language applied to how AI systems are instructed and evaluated. Research, open-source tools, upstream fixes."
-    language: null
-    topics: []
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-08"
-  - name: "agent-trash-guard"
-    title: "agent-trash-guard"
-    description: "Recoverable deletion guard and trash workflow for Claude Code, Codex, and Gemini CLI agents"
-    language: "Python"
-    topics:
-      - "agent-skills"
-      - "ai-agents"
-      - "claude-code"
-      - "claude-code-plugin"
-      - "cli"
-      - "codex"
-      - "developer-tools"
-      - "file-recovery"
-      - "gemini-cli-extension"
-      - "git"
-      - "hermes-labs"
-      - "safety"
-      - "undo"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-10-08"
-  - name: "hermes-gate"
-    title: "hermes-gate"
-    description: "Receipt-bound completion rail for coding agents"
-    language: "Python"
-    topics:
-      - "agent-skills"
-      - "ai-agents"
-      - "ci-cd"
-      - "claude-code"
-      - "claude-code-plugin"
-      - "code-quality"
-      - "coding-agents"
-      - "continuous-integration"
-      - "developer-tools"
-      - "github-actions"
-      - "hermes-labs"
-      - "python"
-      - "quality-gate"
-      - "reproducibility"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-26"
   - name: "csv-quality-gate"
     title: "csv-quality-gate"
-    description: "csv-quality-gate is a command-line data quality gate that runs CSV preflight validation, failing fast before an ML or LLM pipeline ingests broken, incomplete, duplicated, or junk input. It checks missing columns, empty files, empty cells, and duplicate rows, returning pass, warn, or fail with matching exit codes. Stdlib-only, CI-ready."
+    description: "CSV validation for data pipelines. A pre-commit hook catches duplicate headers and uneven record widths. Share synthetic examples with the CLI. Use the CLI or GitHub Action for profile checks on required columns, empty cells and duplicate rows."
     language: "Python"
     topics:
       - "agent-skills"
@@ -216,11 +139,11 @@ repos:
       - "quality-gate"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-09-29"
+    last_push: "2026-12-15"
 ---
 
 # roli-lpci
 
-96 pushes across 38 repositories on 16 active days in the last 90 days of public GitHub push activity.
+91 pushes across 37 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/roli-lpci

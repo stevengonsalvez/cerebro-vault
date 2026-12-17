@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [2, 3, 1, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 3, 1, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 11
+    pushes: 9
     distinct_repos: 8
-    active_days: 8
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.3750
-  repo_per_active_day: 1.0000
+  push_per_day: 1.2857
+  repo_per_active_day: 1.1429
   not_owned_ratio: 0.2500
   basename_concentration: 0.2500
   shapes: []
@@ -65,18 +65,43 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 11
+    pushes: 9
     distinct_repos: 8
-    pushes_per_repo: 1.3750
-    active_days: 8
+    pushes_per_repo: 1.1250
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "dvhcvn"
+    title: "dvhcvn"
+    description: "Bộ dữ liệu các đơn vị hành chính Việt Nam (3 cấp)"
+    language: "TypeScript"
+    topics:
+      - "cities"
+      - "districts"
+      - "gis"
+      - "json"
+      - "provinces"
+      - "vietnam"
+      - "wards"
+    stars_fact: 340
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "flutter_widget_from_html"
+    title: "flutter_widget_from_html"
+    description: "Flutter package to render html as widgets that supports hyperlink, image, audio, video, iframe and many other tags."
+    language: "Dart"
+    topics:
+      - "flutter"
+      - "html"
+    stars_fact: 781
+    first_seen: null
+    last_push: "2026-12-16"
   - name: "bigbaddomains"
     title: "bigbaddomains"
     description: "Big Bad Domains"
@@ -88,16 +113,6 @@ repos:
     stars_fact: 4
     first_seen: null
     last_push: "2026-10-12"
-  - name: "flutter_widget_from_html"
-    title: "flutter_widget_from_html"
-    description: "Flutter package to render html as widgets that supports hyperlink, image, audio, video, iframe and many other tags."
-    language: "Dart"
-    topics:
-      - "flutter"
-      - "html"
-    stars_fact: 782
-    first_seen: null
-    last_push: "2026-12-09"
   - name: "android-notification-listener"
     title: "android-notification-listener"
     description: null
@@ -120,22 +135,7 @@ repos:
       - "markdown"
     stars_fact: 5
     first_seen: null
-    last_push: "2026-12-08"
-  - name: "dvhcvn"
-    title: "dvhcvn"
-    description: "Bộ dữ liệu các đơn vị hành chính Việt Nam (3 cấp)"
-    language: "TypeScript"
-    topics:
-      - "cities"
-      - "districts"
-      - "gis"
-      - "json"
-      - "provinces"
-      - "vietnam"
-      - "wards"
-    stars_fact: 342
-    first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
   - name: "flutter-progressive_jpeg"
     title: "flutter-progressive_jpeg"
     description: "This is a PoC to show how to download and display a progressive JPEG image in Flutter."
@@ -148,6 +148,6 @@ repos:
 
 # daohoangson
 
-11 pushes across 8 repositories on 8 active days in the last 90 days of public GitHub push activity.
+9 pushes across 8 repositories on 7 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/daohoangson

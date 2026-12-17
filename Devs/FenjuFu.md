@@ -11,13 +11,13 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "46f3c1d6124190bd"
   - "c489e6fb5febf2ab"
   - "edb3a626875732de"
-pushes_per_week: [2, 4, 3, 12, 2, 1, 0, 0, 0, 1, 0, 1, 0]
+pushes_per_week: [2, 7, 0, 12, 3, 0, 0, 0, 0, 1, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,6 +82,23 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Awesome-Astron-Workflow"
+    title: "Awesome-Astron-Workflow"
+    description: "A curated collection of Astron workflow examples and user cases for AI-powered applications, featuring real-world implementations including AI Resume Assistant, Translator, Content Writing, Podcast Generator, and Course Generator."
+    language: "TypeScript"
+    topics:
+      - "agent"
+    stars_fact: 18
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "cileme"
+    title: "cileme"
+    description: "辞了么 · 打工人的职场嘴替、上班模拟器和离职账单。Spark-X2.6-4B 在线体验与 Android 离线推理。"
+    language: "HTML"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "ScentMate"
     title: "ScentMate"
     description: "记录嗅觉记忆，把香水收藏变成可视化的气味星云。Capture olfactory memories — turn your perfume collection into a scent nebula."
@@ -95,7 +112,7 @@ repos:
       - "vercel"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-11"
   - name: "goodaction-ocean-classroom"
     title: "goodaction-ocean-classroom"
     description: "蓝海课堂 · A bilingual 3D ocean conservation classroom with AI-generated lessons powered by Astron Agent and Spark-X2.6-4B. https://goodaction-ocean-classroom.vercel.app"
@@ -104,15 +121,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-25"
-  - name: "Awesome-Astron-Workflow"
-    title: "Awesome-Astron-Workflow"
-    description: "A curated collection of Astron workflow examples and user cases for AI-powered applications, featuring real-world implementations including AI Resume Assistant, Translator, Content Writing, Podcast Generator, and Course Generator."
-    language: "TypeScript"
-    topics:
-      - "agent"
-    stars_fact: 17
-    first_seen: null
-    last_push: "2026-12-09"
   - name: "xhtoken-images"
     title: "xhtoken-images"
     description: "Public image library for xhtoken-trending-content distribution (file name = title, model picks images by content)"
@@ -120,7 +128,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-16"
   - name: "astron-images"
     title: "astron-images"
     description: null
@@ -128,15 +136,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-09"
-  - name: "FenjuFu"
-    title: "FenjuFu"
-    description: "GitHub profile README"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-17"
 ---
 
 # FenjuFu

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "e6357f1e7e944cc8"
-pushes_per_week: [1, 1, 3, 17, 1, 2, 0, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [1, 1, 3, 17, 3, 0, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "tax-atlas"
+    title: "tax-atlas"
+    description: "拠点の市区町村で変わる税の率・申告先・期限を出典つきで調べ、概算と経費整理もするAIエージェント用スキル"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
   - name: "prototypes"
     title: "prototypes"
     description: "止まっている公開の試作と小さな道具を1か所にまとめた保管庫（apps/<名前>/）/ Paused public prototypes and small tools in one place"
@@ -84,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-13"
   - name: "oss-apps"
     title: "oss-apps"
     description: "Rust製の小さなアプリとツールを1か所で保守するリポジトリ（勤怠・会計・営業リスト・3Dモデル確認） | Small Rust apps maintained in one repository"
@@ -107,7 +115,7 @@ repos:
       - "wgpu"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-15"
   - name: "rairakku"
     title: "rairakku"
     description: "秋田・由利本荘のWeb制作「ライラック」の公式サイト（rairakku.com）"
@@ -115,7 +123,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-16"
   - name: "zaridasu-oss"
     title: "zaridasu-oss"
     description: "Zaridasu: a citizen-science web app for recording invasive crayfish and bullfrog sightings in Akita, Japan. Source only - no production data or credentials."
@@ -131,7 +139,7 @@ repos:
       - "typescript"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-14"
   - name: "rill-chat"
     title: "rill-chat"
     description: "チャンネル・スレッド・個別メッセージで会話できる、Rust製のセルフホスト型チームチャット"
@@ -144,29 +152,7 @@ repos:
       - "team-chat"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-04"
-  - name: "hundred-days"
-    title: "hundred-days"
-    description: "1日1個、AIと一緒にWebアプリを作って公開する100日チャレンジ。登録なし・無料で使えて、ソースコードと制作記録つき。 / One web app a day for 100 days, built with AI. Free, no sign-up, with source code and build logs."
-    language: "JavaScript"
-    topics:
-      - "100daysofcode"
-      - "ai-assisted-development"
-      - "browser-game"
-      - "build-in-public"
-      - "canvas"
-      - "cloudflare-pages"
-      - "japanese"
-      - "javascript"
-      - "playwright"
-      - "puzzle-game"
-      - "threejs"
-      - "vanilla-js"
-      - "web-apps"
-      - "web-audio-api"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-14"
 ---
 
 # haranishi

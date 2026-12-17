@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4a45ac7a449df20e"
 pushes_per_week: [4, 0, 0, 3, 1, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-13"
   - name: "ntopng-exporter"
     title: "ntopng-exporter"
     description: "A Prometheus Exporter for ntopng Metrics"

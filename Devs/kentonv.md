@@ -11,7 +11,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "36da1b921f121c1d"
   - "386c24cf5e18fd90"
@@ -81,6 +81,14 @@ reasons:
   - "activity: 3 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "dvorak-qwerty"
+    title: "dvorak-qwerty"
+    description: "\"Dvorak-Qwerty ⌘\" (DQ) keyboard layout for Windows and Unix/Linux/X"
+    language: "C++"
+    topics: []
+    stars_fact: 178
+    first_seen: null
+    last_push: "2026-09-16"
   - name: "lanparty"
     title: "lanparty"
     description: "Netboot a fleet of desktop machines from a single base image"
@@ -89,14 +97,6 @@ repos:
     stars_fact: 977
     first_seen: null
     last_push: "2026-08-28"
-  - name: "dvorak-qwerty"
-    title: "dvorak-qwerty"
-    description: "\"Dvorak-Qwerty ⌘\" (DQ) keyboard layout for Windows and Unix/Linux/X"
-    language: "C++"
-    topics: []
-    stars_fact: 179
-    first_seen: null
-    last_push: "2026-09-16"
   - name: "home-container"
     title: "home-container"
     description: "Containerize your home directory"

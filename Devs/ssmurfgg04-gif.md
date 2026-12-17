@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [52, 16, 84, 8, 3, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [48, 15, 85, 7, 3, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -34,16 +34,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 164
+    pushes: 159
     distinct_repos: 17
-    active_days: 23
+    active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 7.1304
-  repo_per_active_day: 0.7391
+  push_per_day: 7.2273
+  repo_per_active_day: 0.7727
   not_owned_ratio: 0.0000
   basename_concentration: 0.0588
   shapes: []
@@ -70,18 +70,68 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 164
+    pushes: 159
     distinct_repos: 17
-    pushes_per_repo: 9.6471
-    active_days: 23
+    pushes_per_repo: 9.3529
+    active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 6 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "sieveplate"
+    title: "sieveplate"
+    description: "A living cell-grid runtime: sleeping transactional cells, capability-gated channels, content-addressed memory, declarative system closures. Rust."
+    language: "Rust"
+    topics:
+      - "actor-model"
+      - "capabilities"
+      - "capability-based"
+      - "cell-based"
+      - "content-addressed"
+      - "datalog"
+      - "durable-objects"
+      - "ebpf"
+      - "microkernel"
+      - "operating-system"
+      - "persistent-actors"
+      - "promise-pipelining"
+      - "runtime"
+      - "rust"
+      - "rust-runtime"
+      - "sel4"
+      - "unikernel"
+      - "wasm"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "Go-Hybrid"
+    title: "Go-Hybrid"
+    description: "Hybrid — just add a .hy file. It's still Go. Compiler proves .hy files race-free, one file at a time. (Rescued 2026-12-14 from limitlessprojects archive)"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "grade10-kit"
+    title: "grade10-kit"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "helb-tefa-checker-ke"
+    title: "helb-tefa-checker-ke"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-12"
   - name: "runner-verify-openreview"
     title: "runner-verify-openreview"
     description: "Temporary verification repo for openreview self-hosted runner support"
@@ -98,42 +148,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-08"
-  - name: "mr-bean-motion-swap"
-    title: "mr-bean-motion-swap"
-    description: "Full-body character swap pipeline: Jackie Chan -> Mr. Bean via Wan2.2-Animate (no local GPU). Includes GitHub Actions orchestration."
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-09-24"
-  - name: "pos-system"
-    title: "pos-system"
-    description: "White-label multi-terminal POS: Go + React single binary. M-Pesa STK + manual receipt fallback, dynamic RBAC, offline sync, ESC/POS printing, shifts & reports. Built for Kenyan retail."
-    language: "Go"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-08"
-  - name: "cairn"
-    title: "cairn"
-    description: "Cairn v4 - content-addressed chunked sync & storage engine for professional video teams (Rust)"
-    language: "Rust"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-12-02"
-  - name: "kilimall-marketplace-archive"
-    title: "kilimall-marketplace-archive"
-    description: "Auditable, provenance-first snapshot of public Kilimall marketplace listings for research and analysis."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-06"
 ---
 
 # ssmurfgg04-gif
 
-164 pushes across 17 repositories on 23 active days in the last 90 days of public GitHub push activity.
+159 pushes across 17 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ssmurfgg04-gif

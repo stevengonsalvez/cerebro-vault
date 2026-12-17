@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "b03e856411c0697d"
 pushes_per_week: [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -84,9 +84,9 @@ repos:
     topics:
       - "artificial-intelligence"
       - "large-language-model"
-    stars_fact: 76175
+    stars_fact: 77259
     first_seen: "2026-09-01T06:00:03.096534+00:00"
-    last_push: "2026-11-26"
+    last_push: "2026-12-16"
   - name: "minimind-o"
     title: "minimind-o"
     description: "🎙️ A 0.1B Omni model trained from scratch, capable of listening, speaking, and seeing!"
@@ -95,7 +95,7 @@ repos:
       - "artificial-intelligence"
       - "chatgpt"
       - "omni"
-    stars_fact: 2832
+    stars_fact: 2855
     first_seen: null
     last_push: "2026-10-27"
   - name: "minimind-v"
@@ -106,7 +106,7 @@ repos:
       - "artificial-intelligence"
       - "chatgpt"
       - "vision-language-model"
-    stars_fact: 8963
+    stars_fact: 8976
     first_seen: null
     last_push: "2026-10-27"
   - name: "face_rec"
@@ -124,7 +124,7 @@ repos:
     topics: []
     stars_fact: 9
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
   - name: "jingyaogong.github.io"
     title: "jingyaogong.github.io"
     description: "page"

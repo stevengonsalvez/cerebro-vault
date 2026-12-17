@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [0, 1, 1, 11, 29, 11, 0, 0, 2, 7, 2, 8, 0]
+pushes_per_week: [0, 1, 1, 11, 36, 4, 0, 0, 2, 7, 3, 7, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,6 @@ reasons:
   - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "PingFang-SF"
-    title: "PingFang-SF"
-    description: "超集合并字体 — 以苹方为底本，合并 SF Pro + MiSans + Source Han Sans"
-    language: "Python"
-    topics: []
-    stars_fact: 30
-    first_seen: null
-    last_push: "2026-10-26"
   - name: "Zephyr"
     title: "Zephyr"
     description: "Zephyr: A modern, lightweight, and secure Mihomo / Clash Meta GUI client built with Tauri and Rust."
@@ -110,23 +102,17 @@ repos:
       - "vibe-coding"
       - "vpn"
       - "windows"
-    stars_fact: 759
+    stars_fact: 755
     first_seen: null
-    last_push: "2026-12-09"
-  - name: "macOS27-Cursors"
-    title: "macOS27-Cursors"
-    description: "The complete macOS 27 Golden Gate cursor set, extracted from Apple's restore image and packaged for older macOS, Windows and Linux."
-    language: "Python"
-    topics:
-      - "cursor-theme"
-      - "macos"
-      - "mouse-cursor"
-      - "mousecape"
-      - "windows-cursors"
-      - "xcursor"
-    stars_fact: 41
+    last_push: "2026-12-17"
+  - name: "openhuman"
+    title: "openhuman"
+    description: "Human-as-an-API runtime — turn a real person into a standard OpenAI-compatible endpoint so other people can reach you through their own AI agents."
+    language: "Rust"
+    topics: []
+    stars_fact: 3
     first_seen: null
-    last_push: "2026-11-07"
+    last_push: "2026-12-14"
   - name: "Autoqqpet"
     title: "Autoqqpet"
     description: "QQ 宠物自动托管 · LSPosed/Vector 模块（停止维护，源码公开，仅限非商业 · PolyForm Noncommercial 1.0.0）"
@@ -139,9 +125,31 @@ repos:
       - "qqpet"
       - "source-available"
       - "xposed-module"
-    stars_fact: 51
+    stars_fact: 56
     first_seen: null
-    last_push: "2026-11-18"
+    last_push: "2026-12-10"
+  - name: "macOS27-Cursors"
+    title: "macOS27-Cursors"
+    description: "The complete macOS 27 Golden Gate cursor set, extracted from Apple's restore image and packaged for older macOS, Windows and Linux."
+    language: "Python"
+    topics:
+      - "cursor-theme"
+      - "macos"
+      - "mouse-cursor"
+      - "mousecape"
+      - "windows-cursors"
+      - "xcursor"
+    stars_fact: 43
+    first_seen: null
+    last_push: "2026-11-07"
+  - name: "PingFang-SF"
+    title: "PingFang-SF"
+    description: "超集合并字体 — 以苹方为底本，合并 SF Pro + MiSans + Source Han Sans"
+    language: "Python"
+    topics: []
+    stars_fact: 31
+    first_seen: null
+    last_push: "2026-10-26"
   - name: "omni2api"
     title: "omni2api"
     description: "Anything to API (万物皆可2API): put an AI agent, a script, or even yourself behind an OpenAI-compatible API"
@@ -163,14 +171,6 @@ repos:
     stars_fact: 59
     first_seen: null
     last_push: "2026-11-03"
-  - name: "KK2Blender"
-    title: "KK2Blender"
-    description: "One-click Koikatsu CharaStudio to Blender pipeline: export, import, auto-lighting, headless batch render"
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-01"
 ---
 
 # Juwan-Hwang

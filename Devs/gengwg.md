@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [3, 3, 3, 3, 2, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 3, 3, 3, 2, 2, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 16
+    pushes: 15
     distinct_repos: 4
-    active_days: 11
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.4545
-  repo_per_active_day: 0.3636
+  push_per_day: 1.5000
+  repo_per_active_day: 0.4000
   not_owned_ratio: 0.0000
   basename_concentration: 0.2500
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 16
+    pushes: 15
     distinct_repos: 4
-    pushes_per_repo: 4.0000
-    active_days: 11
+    pushes_per_repo: 3.7500
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "g5a"
@@ -93,9 +93,45 @@ repos:
       - "sre"
       - "terminal"
       - "tui"
-    stars_fact: 26
+    stars_fact: 29
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-17"
+  - name: "dsh-agent-router"
+    title: "dsh-agent-router"
+    description: "Deterministic, inspectable delegation-time model routing for DeepSeek Harness (dsh) subagents"
+    language: "JavaScript"
+    topics:
+      - "deepseek-harness"
+      - "dsh"
+      - "dsh-plugin"
+      - "model-routing"
+      - "subagent"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-13"
+  - name: "planestep"
+    title: "planestep"
+    description: "Gated, one-member-at-a-time changes to a self-managed Kubernetes control plane (kubeadm, Kubespray): snapshot, apply, declared-diff gate, restart check, hold."
+    language: "Go"
+    topics:
+      - "audit-logging"
+      - "control-plane"
+      - "gpu-cloud"
+      - "kubeadm"
+      - "kubernetes"
+      - "kubespray"
+      - "sre"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-10"
+  - name: "rookguard"
+    title: "rookguard"
+    description: "Gated, self-service Rook and Ceph upgrades and cephx key rotation (CVE-2025-30156) for Kubernetes"
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
   - name: "stackline"
     title: "stackline"
     description: "Independent open-source Linux desktop shell for Substack"
@@ -103,7 +139,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-15"
   - name: "dsh-session-nav"
     title: "dsh-session-nav"
     description: "DeepSeek Harness plugin: Alt+Up/Down for sessions, Alt+Shift+Up/Down for workspaces"
@@ -117,51 +153,10 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-12-06"
-  - name: "dsh-message-links"
-    title: "dsh-message-links"
-    description: "DeepSeek Harness plugin: clickable links in the messages you send, without unmasking secrets"
-    language: "JavaScript"
-    topics:
-      - "deepseek-harness"
-      - "dsh"
-      - "dsh-plugin"
-      - "links"
-      - "markdown"
-      - "url"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-06"
-  - name: "dsh-kubectl-guard"
-    title: "dsh-kubectl-guard"
-    description: "A dsh policy plugin that gates kubectl by kubeconfig context: deny irreversible verbs outside local clusters, ask for the rest."
-    language: "JavaScript"
-    topics:
-      - "deepseek-harness"
-      - "dsh"
-      - "dsh-plugin"
-      - "kubectl"
-      - "kubernetes"
-      - "safety"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-20"
-  - name: "dsh-agent-router"
-    title: "dsh-agent-router"
-    description: "Deterministic, inspectable delegation-time model routing for DeepSeek Harness (dsh) subagents"
-    language: "TypeScript"
-    topics:
-      - "deepseek-harness"
-      - "dsh"
-      - "dsh-plugin"
-      - "model-routing"
-      - "subagent"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-06"
 ---
 
 # gengwg
 
-16 pushes across 4 repositories on 11 active days in the last 90 days of public GitHub push activity.
+15 pushes across 4 repositories on 10 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/gengwg

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "3eacb4655aba2497"
 pushes_per_week: [3, 3, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,22 +77,22 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "pig"
-    title: "pig"
-    description: "Pi Gui"
-    language: "Rust"
-    topics: []
-    stars_fact: 17
-    first_seen: null
-    last_push: "2026-10-19"
   - name: "CVE-2025-55182-research"
     title: "CVE-2025-55182-research"
     description: "CVE-2025-55182 POC"
     language: "JavaScript"
     topics: []
-    stars_fact: 789
+    stars_fact: 788
     first_seen: null
     last_push: "2025-12-08"
+  - name: "pig"
+    title: "pig"
+    description: "Pi Gui"
+    language: "Rust"
+    topics: []
+    stars_fact: 18
+    first_seen: null
+    last_push: "2026-10-19"
   - name: "uponor-virtual-thermostat"
     title: "uponor-virtual-thermostat"
     description: "uponor-virtual-thermostat"

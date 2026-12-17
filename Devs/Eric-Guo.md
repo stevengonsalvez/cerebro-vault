@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [35, 31, 29, 14, 7, 15, 0, 1, 2, 6, 0, 0, 0]
+pushes_per_week: [36, 32, 26, 12, 9, 13, 1, 0, 2, 6, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 140
+    pushes: 137
     distinct_repos: 19
-    active_days: 35
+    active_days: 34
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.0000
-  repo_per_active_day: 0.5429
+  push_per_day: 4.0294
+  repo_per_active_day: 0.5588
   not_owned_ratio: 0.2632
   basename_concentration: 0.0526
   shapes: []
@@ -65,18 +65,41 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 140
+    pushes: 137
     distinct_repos: 19
-    pushes_per_repo: 7.3684
-    active_days: 35
+    pushes_per_repo: 7.2105
+    active_days: 34
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 35 active days in 90d — pass"
+  - "activity: 34 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "weui-rails"
+    title: "weui-rails"
+    description: "An UI library for WeChat, includes widgets/modules in mobile web app."
+    language: "Ruby"
+    topics:
+      - "css-framework"
+      - "weui"
+      - "weui-extension"
+    stars_fact: 140
+    first_seen: null
+    last_push: "2021-06-28"
+  - name: "wechat"
+    title: "wechat"
+    description: "API, command and message handling for WeChat in Rails"
+    language: "Ruby"
+    topics:
+      - "wechat"
+      - "wechat-framework"
+      - "wechat-oauth"
+      - "wechat-sdk"
+    stars_fact: 1350
+    first_seen: null
+    last_push: "2026-11-10"
   - name: "opencode-electron-desktop-debug"
     title: "opencode-electron-desktop-debug"
     description: null
@@ -92,7 +115,7 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-17"
   - name: "opencode-db-viewer"
     title: "opencode-db-viewer"
     description: ".local/share/opencode/opencode.db Viewer in Rails 7.2"
@@ -112,37 +135,11 @@ repos:
       - "template"
     stars_fact: 13
     first_seen: null
-    last_push: "2026-12-06"
-  - name: "wechat"
-    title: "wechat"
-    description: "API, command and message handling for WeChat in Rails"
-    language: "Ruby"
-    topics:
-      - "wechat"
-      - "wechat-framework"
-      - "wechat-oauth"
-      - "wechat-sdk"
-    stars_fact: 1348
-    first_seen: null
-    last_push: "2026-11-10"
-  - name: "vali-admin-rails"
-    title: "vali-admin-rails"
-    description: "Starting using vali-admin, an Free Bootstrap 4 Admin Template in Rails 5.2"
-    language: "Ruby"
-    topics:
-      - "admin-dashboard"
-      - "bootstrap"
-      - "bootstrap4"
-      - "rails"
-      - "template"
-      - "vali-admin"
-    stars_fact: 10
-    first_seen: null
-    last_push: "2024-01-07"
+    last_push: "2026-12-15"
 ---
 
 # Eric-Guo
 
-140 pushes across 19 repositories on 35 active days in the last 90 days of public GitHub push activity.
+137 pushes across 19 repositories on 34 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Eric-Guo

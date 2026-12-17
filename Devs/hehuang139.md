@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "541318303a272608"
 pushes_per_week: [8, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,19 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "batocera-firefly-rk3288"
+    title: "batocera-firefly-rk3288"
+    description: "Firefly-RK3288 的 Batocera 39 社区适配：设备树、U-Boot 配置、补丁与可复现镜像构建脚本。"
+    language: "C"
+    topics:
+      - "batocera"
+      - "firefly"
+      - "retrogaming"
+      - "rk3288"
+      - "rockchip"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-03"
   - name: "k4-jammy-gnome"
     title: "k4-jammy-gnome"
     description: "Liontron K4 V3.0: reproducible Ubuntu 22.04 arm64 GNOME image recipes for TF and eMMC"
@@ -117,21 +130,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-19"
-  - name: "batocera-firefly-rk3399"
-    title: "batocera-firefly-rk3399"
-    description: "Batocera 43.1 for original Firefly RK3399 DDR3: eMMC, TF installer and Select hotkey"
-    language: "Python"
-    topics:
-      - "batocera"
-      - "emmc"
-      - "firefly"
-      - "linux"
-      - "retrogaming"
-      - "rk3399"
-      - "rockchip"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-20"
 ---
 
 # hehuang139

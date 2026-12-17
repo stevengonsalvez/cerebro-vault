@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
   - "8baedcc9c29d068b"
-pushes_per_week: [6, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [6, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,6 +79,27 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "awesome-agents-backgrounds"
+    title: "awesome-agents-backgrounds"
+    description: "A tiny, open gallery of animated backgrounds for the VS Code Agents window."
+    language: "JavaScript"
+    topics:
+      - "agents"
+      - "ascii-art"
+      - "github-pages"
+      - "vscode"
+      - "wallpapers"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "slides"
+    title: "slides"
+    description: "Published presentation slides"
+    language: "CSS"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-10"
   - name: "now-we-re-talking-app"
     title: "now-we-re-talking-app"
     description: null
@@ -86,7 +107,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-17"
   - name: "layover-pocket-fitness"
     title: "layover-pocket-fitness"
     description: null
@@ -94,7 +115,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-17"
   - name: "vscode-paste-as-markdown"
     title: "vscode-paste-as-markdown"
     description: "Copy from anywhere. Paste clean Markdown. Zero config."
@@ -114,28 +135,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-06-27"
-  - name: "planwerk"
-    title: "planwerk"
-    description: "A local inbox and kanban board for agentic software development"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-30"
-  - name: "mx-keypad-ahp-bridge"
-    title: "mx-keypad-ahp-bridge"
-    description: "Direct-HID Logitech MX Creative Keypad console for Agent Host Protocol sessions"
-    language: "TypeScript"
-    topics:
-      - "agent-host-protocol"
-      - "ahp"
-      - "hid"
-      - "logitech"
-      - "macos"
-      - "typescript"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-09-28"
 ---
 
 # digitarald

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "322930b634f9932d"
-pushes_per_week: [1, 14, 5, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [5, 10, 5, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,24 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "minimal-intelligence"
+    title: "minimal-intelligence"
+    description: "Two agents share 17 learned weights, explore unfamiliar mazes and relearn a four-signal code when the rules change. Includes interactive demos, a C controller and reproducible experiments with tiny neural networks."
+    language: "Python"
+    topics:
+      - "emergent-communication"
+      - "language-modeling"
+      - "maze-solving"
+      - "multi-agent-systems"
+      - "neural-networks"
+      - "neuroevolution"
+      - "pytorch"
+      - "recurrent-neural-networks"
+      - "reproducible-research"
+      - "tinyml"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "inkling.nvim"
     title: "inkling.nvim"
     description: "Copilot-style inline completions for Neovim with your choice of model (OpenAI, Anthropic, Ollama) and project-aware context"
@@ -129,17 +147,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-09-04"
-  - name: "tmuxcontrollib"
-    title: "tmuxcontrollib"
-    description: "Python Library and MCP server enabling agents to control and communicate with Tmux sessions"
-    language: "Python"
-    topics:
-      - "mcp"
-      - "mcp-server"
-      - "tmux"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2025-06-13"
 ---
 
 # jbwinters

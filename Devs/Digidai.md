@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [3, 4, 6, 0, 0, 3, 0, 1, 0, 4, 0, 0, 0]
+pushes_per_week: [3, 5, 5, 0, 0, 3, 1, 0, 0, 4, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,22 +77,6 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "mails-gtm-agent"
-    title: "mails-gtm-agent"
-    description: "Open-source AI SDR agent on Cloudflare Workers. Generates personalized cold outreach, classifies replies, adapts strategy. Built on mails-agent."
-    language: "TypeScript"
-    topics:
-      - "ai-agent"
-      - "anthropic-claude"
-      - "cloudflare-workers"
-      - "cold-email"
-      - "d1-database"
-      - "email"
-      - "open-source"
-      - "sdr"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-05-31"
   - name: "product-manager-skills"
     title: "product-manager-skills"
     description: "PM skill for Claude Code, Codex, Cursor, and Windsurf: diagnose SaaS metrics, critique PRDs, plan roadmaps, run discovery, and coach PM career transitions."
@@ -118,9 +102,25 @@ repos:
       - "saas-metrics"
       - "skill-md"
       - "windsurf-skill"
-    stars_fact: 212
+    stars_fact: 213
     first_seen: null
     last_push: "2026-04-12"
+  - name: "mails-gtm-agent"
+    title: "mails-gtm-agent"
+    description: "Open-source AI SDR agent on Cloudflare Workers. Generates personalized cold outreach, classifies replies, adapts strategy. Built on mails-agent."
+    language: "TypeScript"
+    topics:
+      - "ai-agent"
+      - "anthropic-claude"
+      - "cloudflare-workers"
+      - "cold-email"
+      - "d1-database"
+      - "email"
+      - "open-source"
+      - "sdr"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-05-31"
   - name: "niche-jobs-atlas"
     title: "niche-jobs-atlas"
     description: "小众职业图鉴：把冷门职业当成稀有物种来观察的野外手册。48 种少有人知的职业，每一条事实都注明来源。"
@@ -164,7 +164,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
 ---
 
 # Digidai

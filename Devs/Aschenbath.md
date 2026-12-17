@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "10a12acb9645adcc"
   - "4138778ebbc75ba6"
-pushes_per_week: [0, 1, 0, 5, 2, 2, 0, 1, 1, 1, 0, 0, 0]
+pushes_per_week: [0, 1, 1, 4, 2, 2, 1, 0, 1, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,21 +78,7 @@ reasons:
   - "provenance: 2 vault signal(s) — pass"
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "Sysiphus"
-    title: "Sysiphus"
-    description: "A local-first Chrome and Edge todo extension with Quick Add, reminders, snooze, and recurring tasks."
-    language: "JavaScript"
-    topics:
-      - "browser-extension"
-      - "chrome-extension"
-      - "edge-extension"
-      - "local-first"
-      - "reminders"
-      - "todo-list"
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-11-07"
+repos: []
 ---
 
 # Aschenbath

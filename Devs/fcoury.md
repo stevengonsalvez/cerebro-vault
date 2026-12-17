@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "0388a4f55f4206c8"
   - "04567b42b2d69636"
@@ -67,7 +67,7 @@ provenance:
   - "f4325bf458dce49e"
   - "f810fa430d585988"
   - "f8edf485bd740dbb"
-pushes_per_week: [1, 8, 0, 4, 2, 0, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 8, 0, 4, 2, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -132,6 +132,43 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "tsql"
+    title: "tsql"
+    description: "🐘 tsql — A modern PostgreSQL and MongoDB manager TUI"
+    language: "Rust"
+    topics: []
+    stars_fact: 470
+    first_seen: null
+    last_push: "2026-11-03"
+  - name: "silkwake"
+    title: "silkwake"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "oxide"
+    title: "oxide"
+    description: ":floppy_disk: Teach your PostgreSQL database how to speak MongoDB Wire Protocol"
+    language: "Rust"
+    topics:
+      - "database"
+      - "mongodb"
+      - "postgres"
+      - "postgresql"
+      - "rust"
+    stars_fact: 287
+    first_seen: null
+    last_push: "2026-11-03"
+  - name: "duo"
+    title: "duo"
+    description: null
+    language: "Swift"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-10"
   - name: "huskog"
     title: "huskog"
     description: ":deciduous_tree: Script Language Inspired by Rust"
@@ -148,51 +185,6 @@ repos:
     stars_fact: 6
     first_seen: null
     last_push: "2026-11-29"
-  - name: "logictl"
-    title: "logictl"
-    description: "Lightweight, set-and-forget Rust replacement for Logitech G Hub on macOS (PRO X2 SUPERSTRIKE, POWERPLAY, Litra Glow)"
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-29"
-  - name: "lexx-solidcraft"
-    title: "lexx-solidcraft"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-28"
-  - name: "husk"
-    title: "husk"
-    description: "🌳 Inspired by Rust, Complies to JS"
-    language: "Rust"
-    topics: []
-    stars_fact: 10
-    first_seen: null
-    last_push: "2026-04-25"
-  - name: "hoshi"
-    title: "hoshi"
-    description: "Open-source SSH and Mosh terminal for iPhone and iPad, built for checking on coding agents. Ghostty rendering, tmux and Herdr built in, Mosh written in Swift."
-    language: "Swift"
-    topics:
-      - "coding-agents"
-      - "ghostty"
-      - "herdr"
-      - "ios"
-      - "ipad"
-      - "libghostty"
-      - "mosh"
-      - "ssh"
-      - "swift"
-      - "swiftui"
-      - "terminal"
-      - "terminal-emulator"
-      - "tmux"
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-11-09"
 ---
 
 # fcoury

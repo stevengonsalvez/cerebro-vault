@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "624efc8fafcad404"
 pushes_per_week: [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -101,39 +101,17 @@ repos:
       - "typescript"
       - "web-scraping"
       - "website-clone"
-    stars_fact: 40908
+    stars_fact: 41224
     first_seen: "2026-06-23T06:00:02.599193+00:00"
-    last_push: "2026-12-08"
-  - name: "youtube-for-ai-agents"
-    title: "youtube-for-ai-agents"
-    description: "Your AI agent can now search Youtube, watch videos, create highlight reels, and more"
-    language: "TypeScript"
-    topics:
-      - "agent"
-      - "ai"
-      - "claude"
-      - "claude-code"
-      - "mcp"
-      - "plugin"
-      - "youtube"
-    stars_fact: 81
-    first_seen: null
-    last_push: "2026-11-27"
-  - name: "ai-chrome-extension-template"
-    title: "ai-chrome-extension-template"
-    description: "Make any Chrome extension with AI agents — autonomous dev loop: plan, build, test in a real browser, iterate, package, release."
+    last_push: "2026-12-16"
+  - name: "agent-recall"
+    title: "agent-recall"
+    description: "Let your AI agents find and read any past conversation from Claude Code, Codex, OpenCode and Cursor."
     language: "JavaScript"
-    topics:
-      - "ai-agents"
-      - "chrome-extension"
-      - "claude-code"
-      - "codex"
-      - "mv3"
-      - "skills"
-      - "template"
-    stars_fact: 16
+    topics: []
+    stars_fact: 17
     first_seen: null
-    last_push: "2026-08-15"
+    last_push: "2026-11-23"
   - name: "ai-animated-website"
     title: "ai-animated-website"
     description: null
@@ -142,20 +120,6 @@ repos:
     stars_fact: 35
     first_seen: null
     last_push: "2026-01-22"
-  - name: "discord-for-ai-agents"
-    title: "discord-for-ai-agents"
-    description: "Connect your AI agent to Discord - create servers, moderate, and more"
-    language: "TypeScript"
-    topics:
-      - "agent"
-      - "ai"
-      - "claude-code"
-      - "discord"
-      - "mcp"
-      - "plugin"
-    stars_fact: 13
-    first_seen: null
-    last_push: "2026-05-07"
   - name: "Powerful-Websites-You-Should-Know-About"
     title: "Powerful-Websites-You-Should-Know-About"
     description: null
@@ -164,6 +128,29 @@ repos:
     stars_fact: 33
     first_seen: null
     last_push: "2026-04-30"
+  - name: "fix-claude-code"
+    title: "fix-claude-code"
+    description: "Fix and optimize Claude Code performance the easy way"
+    language: null
+    topics:
+      - "ai"
+      - "ai-agents"
+      - "claude"
+      - "claude-code"
+      - "fix"
+      - "performance"
+      - "plugin"
+    stars_fact: 23
+    first_seen: null
+    last_push: "2026-08-15"
+  - name: "headliner"
+    title: "headliner"
+    description: "A five-fret rhythm game in the browser: drop in any song, it is charted on your own computer, and you play it. Built with Autochart."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
 ---
 
 # JCodesMore

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [7, 4, 6, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [6, 8, 2, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 19
+    pushes: 18
     distinct_repos: 7
-    active_days: 11
+    active_days: 10
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.7273
-  repo_per_active_day: 0.6364
+  push_per_day: 1.8000
+  repo_per_active_day: 0.7000
   not_owned_ratio: 0.2857
   basename_concentration: 0.1429
   shapes: []
@@ -65,18 +65,41 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 19
+    pushes: 18
     distinct_repos: 7
-    pushes_per_repo: 2.7143
-    active_days: 11
+    pushes_per_repo: 2.5714
+    active_days: 10
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "loom"
+    title: "loom"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "animesubs"
+    title: "animesubs"
+    description: "Desktop app to extract, translate and embed subtitles into videos."
+    language: "Rust"
+    topics:
+      - "ai"
+      - "lib"
+      - "library"
+      - "llm"
+      - "python"
+      - "subtitles"
+      - "translation"
+    stars_fact: 10
+    first_seen: null
+    last_push: "2026-11-09"
   - name: "rustquty-coexist-test"
     title: "rustquty-coexist-test"
     description: null
@@ -84,7 +107,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-13"
   - name: "rustquty-example"
     title: "rustquty-example"
     description: "Example repository demonstrating rustquty quality gates in CI"
@@ -107,7 +130,7 @@ repos:
       - "terminal"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-17"
   - name: "accela"
     title: "accela"
     description: "A fast, GPU-rendered terminal for Linux with its own VT core: kitty keyboard and graphics, sixel, tabs and splits, 0 wakeups when idle."
@@ -125,28 +148,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-09"
-  - name: "enrell"
-    title: "enrell"
-    description: "Config files for my GitHub profile."
-    language: null
-    topics:
-      - "config"
-      - "github-config"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-06"
-  - name: "nexo"
-    title: "nexo"
-    description: "Chat, voz e lives P2P entre amigos, com cara de Discord e sem servidor central"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-12-07"
 ---
 
 # enrell
 
-19 pushes across 7 repositories on 11 active days in the last 90 days of public GitHub push activity.
+18 pushes across 7 repositories on 10 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/enrell

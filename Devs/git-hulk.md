@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [0, 0, 0, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 4, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "spectl"
+    title: "spectl"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "tcpkit"
     title: "tcpkit"
     description: "the tcpkit was designed to make network packets programable with Lua script"
@@ -100,7 +108,7 @@ repos:
     topics: []
     stars_fact: 12
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-09"
   - name: "skills"
     title: "skills"
     description: null
@@ -108,7 +116,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-16"
   - name: "cula"
     title: "cula"
     description: null
@@ -117,14 +125,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-09-03"
-  - name: "yoka"
-    title: "yoka"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-07-06"
 ---
 
 # git-hulk

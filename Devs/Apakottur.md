@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "e1f0381c8cfc61e3"
-pushes_per_week: [0, 0, 0, 23, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 4, 19, 0, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,19 +78,6 @@ reasons:
   - "activity: 4 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
-  - name: "unref-pre-commit"
-    title: "unref-pre-commit"
-    description: "A pre-commit hook for unref, installed from the prebuilt wheels on PyPI."
-    language: "Python"
-    topics:
-      - "dead-code"
-      - "pre-commit"
-      - "prek"
-      - "python"
-      - "unused-code"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-08"
   - name: "unref"
     title: "unref"
     description: "An extremely fast Python dead code finder, written in Rust."
@@ -103,9 +90,22 @@ repos:
       - "ruff"
       - "static-analysis"
       - "unused-code"
-    stars_fact: 176
+    stars_fact: 203
     first_seen: "2026-11-18T07:00:33.085223+00:00"
-    last_push: "2026-12-08"
+    last_push: "2026-12-16"
+  - name: "unref-pre-commit"
+    title: "unref-pre-commit"
+    description: "A pre-commit hook for unref, installed from the prebuilt wheels on PyPI."
+    language: "Python"
+    topics:
+      - "dead-code"
+      - "pre-commit"
+      - "prek"
+      - "python"
+      - "unused-code"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-16"
   - name: "pgmig"
     title: "pgmig"
     description: "Generate migrations between Postgres databases"

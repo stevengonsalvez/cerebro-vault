@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "ca6e9330cc1b2a53"
-pushes_per_week: [6, 16, 0, 0, 2, 0, 0, 0, 3, 5, 0, 0, 0]
+pushes_per_week: [10, 12, 0, 0, 2, 0, 0, 0, 3, 5, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,30 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "gptlang"
+    title: "gptlang"
+    description: "A new programming language implemented by GPT-4."
+    language: "Python"
+    topics: []
+    stars_fact: 345
+    first_seen: null
+    last_push: "2023-03-15"
+  - name: "practical-python-programming-cn"
+    title: "practical-python-programming-cn"
+    description: "翻译 Practical Python Programming https://dabeaz-course.github.io/practical-python/"
+    language: null
+    topics: []
+    stars_fact: 33
+    first_seen: null
+    last_push: "2020-06-30"
+  - name: "worktree-workflow"
+    title: "worktree-workflow"
+    description: "A toolkit for parallel development with git worktrees, designed for Claude Code"
+    language: "Shell"
+    topics: []
+    stars_fact: 109
+    first_seen: null
+    last_push: "2026-02-01"
   - name: "glue"
     title: "glue"
     description: null
@@ -85,22 +109,6 @@ repos:
     stars_fact: 71
     first_seen: null
     last_push: "2026-06-10"
-  - name: "gptlang"
-    title: "gptlang"
-    description: "A new programming language implemented by GPT-4."
-    language: "Python"
-    topics: []
-    stars_fact: 344
-    first_seen: null
-    last_push: "2023-03-15"
-  - name: "practical-python-programming-cn"
-    title: "practical-python-programming-cn"
-    description: "翻译 Practical Python Programming https://dabeaz-course.github.io/practical-python/"
-    language: null
-    topics: []
-    stars_fact: 32
-    first_seen: null
-    last_push: "2020-06-30"
   - name: "roam-enhancement"
     title: "roam-enhancement"
     description: null
@@ -117,14 +125,6 @@ repos:
     stars_fact: 3
     first_seen: null
     last_push: "2025-08-09"
-  - name: "roam-logbook"
-    title: "roam-logbook"
-    description: "org-mode style clock tracking (LOGBOOK / CLOCK) for Roam Research TODOs"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-08-17"
 ---
 
 # forrestchang

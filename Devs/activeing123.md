@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "69d1a861b67c373a"
-pushes_per_week: [0, 2, 8, 2, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 2, 7, 2, 3, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -80,7 +80,7 @@ reasons:
 repos:
   - name: "mcptoon"
     title: "mcptoon"
-    description: "All agents share one set of skills and MCP. Built-in compression, measured with tiktoken: MCP tool schemas -99.2% tokens, 1,838,061 tokens of skill text -> a 39-token pointer. Zero-dependency CLI, one config for Claude Code, Codex, Cursor and 103+ other agents. 561KB, pure Python. | 零依赖 CLI：所有 Agent 共用一套 skills 和 MCP，自带压缩。"
+    description: "All agents share one set of skills and MCP, saving up to 99% of context tokens: tiktoken-measured, MCP tool schemas -99.2%, 1.8M tokens of skill text -> one 39-token pointer. Zero-dependency CLI, one config for Claude Code, Codex, Cursor and 103+ other agents. 561KB, pure Python. | 零依赖 CLI：所有 Agent 共用一套 skills 和 MCP，自带压缩，节省 99% token。"
     language: "Python"
     topics:
       - "agent-skills"
@@ -103,9 +103,9 @@ repos:
       - "tool-discovery"
       - "windsurf"
       - "zero-dependencies"
-    stars_fact: 449
+    stars_fact: 453
     first_seen: "2026-08-11T06:00:08.519377+00:00"
-    last_push: "2026-12-06"
+    last_push: "2026-12-16"
   - name: "scoop-mcptoon"
     title: "scoop-mcptoon"
     description: "Scoop bucket for mcptoon - zero-dependency MCP gateway CLI that keeps tool and skill schemas out of your context window."
@@ -113,7 +113,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-16"
   - name: "zhanting-hero-720"
     title: "zhanting-hero-720"
     description: "样板间展厅可拖动展示(用确认的透视效果图)"
@@ -145,7 +145,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-15"
 ---
 
 # activeing123

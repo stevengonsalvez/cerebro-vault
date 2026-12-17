@@ -13,7 +13,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
   - "4a45ac7a449df20e"
@@ -85,14 +85,6 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "fittube"
-    title: "fittube"
-    description: "Fitness videos recommended by Reddit fitness communities, not the algorithm"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-07"
   - name: "Echo-Backend"
     title: "Echo-Backend"
     description: "Echo Social API using Node.JS and Express.JS"
@@ -108,9 +100,17 @@ repos:
       - "nodejs"
       - "passport"
       - "social-media"
-    stars_fact: 5
+    stars_fact: 4
     first_seen: null
     last_push: "2025-02-25"
+  - name: "fittube"
+    title: "fittube"
+    description: "Fitness videos recommended by Reddit fitness communities, not the algorithm"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
   - name: "hearth"
     title: "hearth"
     description: "Self-hosted personal agent host: one isolated cloud desktop per session, built on pi"
@@ -141,7 +141,7 @@ repos:
       - "system-audio"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-10"
   - name: "Echo-Frontend"
     title: "Echo-Frontend"
     description: "Echo Social Frontend using Next.JS and TailwindCSS"

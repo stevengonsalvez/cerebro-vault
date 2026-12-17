@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [11, 4, 1, 2, 1, 5, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [10, 4, 1, 2, 1, 5, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 24
+    pushes: 23
     distinct_repos: 11
-    active_days: 12
+    active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.0000
-  repo_per_active_day: 0.9167
+  push_per_day: 2.0909
+  repo_per_active_day: 1.0000
   not_owned_ratio: 0.0000
   basename_concentration: 0.0909
   shapes: []
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 24
+    pushes: 23
     distinct_repos: 11
-    pushes_per_repo: 2.1818
-    active_days: 12
+    pushes_per_repo: 2.0909
+    active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "cli-faq-shortcuts"
@@ -103,9 +103,17 @@ repos:
       - "skill"
       - "slash-commands"
       - "workflow-automation"
-    stars_fact: 134
+    stars_fact: 135
     first_seen: null
     last_push: "2026-12-09"
+  - name: "ams560-fake-plays"
+    title: "ams560-fake-plays"
+    description: "AMS 560 Group 16: Fake Plays, Real Losses (royalty-fraud benchmark and detectors)"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-10"
   - name: "nightaudit"
     title: "nightaudit"
     description: "Your AI works the night shift — read-only reviews of your projects while you're busy, one digest every morning."
@@ -126,9 +134,30 @@ repos:
       - "python"
       - "security-audit"
       - "static-analysis"
-    stars_fact: 30
+    stars_fact: 31
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-17"
+  - name: "BanglaNLP-Hub"
+    title: "BanglaNLP-Hub"
+    description: "A community-maintained catalog of Bangla (Bengali) NLP resources — papers, datasets, models, tools, and benchmarks."
+    language: "TypeScript"
+    topics:
+      - "astro"
+      - "awesome-list"
+      - "bangla"
+      - "bangla-nlp"
+      - "benchmark"
+      - "bengali"
+      - "datasets"
+      - "indic-nlp"
+      - "language-resources"
+      - "low-resource-languages"
+      - "machine-learning"
+      - "natural-language-processing"
+      - "nlp"
+    stars_fact: 10
+    first_seen: null
+    last_push: "2026-12-17"
   - name: "thinkdiff"
     title: "thinkdiff"
     description: "Comparative visualization of LLM reasoning traces — see how Claude, DeepSeek, and GPT think about the same problem"
@@ -145,7 +174,7 @@ repos:
       - "visualization"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-17"
   - name: "song2sheet"
     title: "song2sheet"
     description: "Any song → readable sheet music, MIDI and playable guitar tab. Built on open models."
@@ -161,40 +190,11 @@ repos:
       - "sheet-music"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-10-30"
-  - name: "blast-radius"
-    title: "blast-radius"
-    description: "An Agent Skill for the moment before a bulk write: classify every affected row before touching any of them."
-    language: "Shell"
-    topics:
-      - "agent-skills"
-      - "ai-agents"
-      - "claude"
-      - "claude-code"
-      - "skill"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-17"
-  - name: "alexa-language-bridge"
-    title: "alexa-language-bridge"
-    description: "An Alexa+ MCP add-on that gives a household member who does not speak English the run of the house — lists, reminders, devices and messages, each rendered in the language and script of whoever is asking."
-    language: "TypeScript"
-    topics:
-      - "accessibility"
-      - "alexa"
-      - "amazon-bedrock"
-      - "hackathon"
-      - "mcp"
-      - "model-context-protocol"
-      - "oauth2"
-      - "typescript"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-27"
+    last_push: "2026-12-17"
 ---
 
 # kishormorol
 
-24 pushes across 11 repositories on 12 active days in the last 90 days of public GitHub push activity.
+23 pushes across 11 repositories on 11 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kishormorol

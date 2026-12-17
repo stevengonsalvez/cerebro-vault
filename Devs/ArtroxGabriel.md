@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4138778ebbc75ba6"
 pushes_per_week: [5, 2, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "recap-comp-22"
+    title: "recap-comp-22"
+    description: "Computação 22 — All-Time Wrapped (2022–2026) 8-Bit Edition"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "gvpn"
     title: "gvpn"
     description: null
@@ -84,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-09"
   - name: "ArtroxGabriel"
     title: "ArtroxGabriel"
     description: "Config files for my GitHub profile."
@@ -94,7 +102,7 @@ repos:
       - "github-config"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
   - name: "clerk"
     title: "clerk"
     description: "Fast, end-to-end local pipeline for meeting audio/video transcription and structured summary generation using faster-whisper and local Ollama LLMs."
@@ -105,7 +113,7 @@ repos:
       - "transcriptions"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-11"
+    last_push: "2026-12-16"
   - name: "frequencia-matrix-easy"
     title: "frequencia-matrix-easy"
     description: null
@@ -122,14 +130,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-12-03"
-  - name: "aniup"
-    title: "aniup"
-    description: null
-    language: "Go"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-03"
 ---
 
 # ArtroxGabriel

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [1, 2, 4, 14, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 1, 4, 14, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Naiwa-Gatekeeper"
+    title: "Naiwa-Gatekeeper"
+    description: "极简防摸鱼 Windows 桌面小组件：专注期间摸鱼超时，巨型奶蛙入场捧腹大笑提醒回归专注（Tauri v2 + Rust）"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "nailong-share"
+    title: "nailong-share"
+    description: "https://nailong-share.vercel.app/"
+    language: "Astro"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "nailong-vault"
     title: "nailong-vault"
     description: "Curated local-first knowledge vault on Cloudflare D1 + Workers + Remote MCP"
@@ -109,22 +125,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-28"
-  - name: "eval_bench"
-    title: "eval_bench"
-    description: "Agent trajectory replay & two-tier evaluation workbench plugin for Akashic (L1 deterministic assertions, L2 checklist/pairwise LLM judge, train/test overfit guardrails & native sidebar UI)"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-28"
-  - name: "nailong-share"
-    title: "nailong-share"
-    description: "https://nailong-share.vercel.app/"
-    language: "Astro"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-06"
 ---
 
 # CxHsin

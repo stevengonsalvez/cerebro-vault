@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "122530937a82ec1d"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "codex-orange-book"
+    title: "codex-orange-book"
+    description: "Codex 橙皮书：从安装到实战案例的全链路 Codex 使用指南（非官方开源，含可下载 PDF）"
+    language: "HTML"
+    topics: []
+    stars_fact: 3633
+    first_seen: "2026-06-26T06:00:06.940894+00:00"
+    last_push: "2026-12-11"
   - name: "video-skills-toolkit"
     title: "video-skills-toolkit"
     description: "Video skills toolkit for Remotion talking-head, sketch story, and audio-to-subtitles workflows."
@@ -87,49 +95,50 @@ repos:
       - "subtitles"
       - "tts"
       - "video"
-    stars_fact: 174
+    stars_fact: 175
     first_seen: null
     last_push: "2026-07-27"
-  - name: "ipqc"
-    title: "ipqc"
-    description: "ipqc.cc - 中立、透明、无广告的中文 IP 纯净度与网络环境检测站"
-    language: "TypeScript"
+  - name: "finding-unknowns-skills"
+    title: "finding-unknowns-skills"
+    description: "Unknown-discovery guidelines for Claude Code, derived from Thariq's (Anthropic) 'A Field Guide to Fable: Finding Your Unknowns'"
+    language: null
     topics: []
-    stars_fact: 0
+    stars_fact: 74
     first_seen: null
-    last_push: "2026-12-09"
-  - name: "codex-orange-book"
-    title: "codex-orange-book"
-    description: "Codex 橙皮书：从安装到实战案例的全链路 Codex 使用指南（非官方开源，含可下载 PDF）"
-    language: "HTML"
-    topics: []
-    stars_fact: 3624
-    first_seen: "2026-06-26T06:00:06.940894+00:00"
-    last_push: "2026-08-14"
-  - name: "limaqian"
-    title: "limaqian"
-    description: "立马签 (limaqian.ink) — 免登录跨端手写与艺术签名合同工具，支持手机手写、一笔签艺术签名生成、AI Skill 自动化签署与无损导出"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-07-06"
   - name: "x-growth-handbook"
     title: "x-growth-handbook"
     description: "X（Twitter）账号从注册、定位、冷启动到互动增长的操作手册"
     language: null
     topics: []
-    stars_fact: 161
+    stars_fact: 163
     first_seen: null
     last_push: "2026-08-07"
-  - name: "14days-build-claude-code-cli"
-    title: "14days-build-claude-code-cli"
-    description: "网页版教程，看起来会舒服一点"
-    language: "Python"
+  - name: "ipqc"
+    title: "ipqc"
+    description: "ipqc.cc - 中立、透明、无广告的中文 IP 纯净度与网络环境检测站"
+    language: "TypeScript"
     topics: []
-    stars_fact: 248
+    stars_fact: 4
     first_seen: null
-    last_push: "2026-06-24"
+    last_push: "2026-12-17"
+  - name: "ipqc-toolkit"
+    title: "ipqc-toolkit"
+    description: "IPQC 网络工具箱 · 真住宅 IP 四关核验、IP 纯净度检测与 9 家 DNSBL 黑名单开源 Agent Skill | https://ipqc.cc"
+    language: "JavaScript"
+    topics:
+      - "agent-skill"
+      - "bgp"
+      - "dnsbl"
+      - "ip"
+      - "ip-purity"
+      - "proxy-check"
+      - "rdap"
+      - "residential"
+      - "residential-ip"
+    stars_fact: 18
+    first_seen: null
+    last_push: "2026-12-11"
 ---
 
 # bozhouDev

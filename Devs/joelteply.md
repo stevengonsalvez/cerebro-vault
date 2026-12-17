@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [61, 83, 84, 47, 28, 88, 1, 2, 10, 8, 1, 3, 0]
+pushes_per_week: [56, 97, 71, 46, 35, 81, 3, 0, 11, 7, 1, 3, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 13
+    pushes: 12
     distinct_repos: 3
-    active_days: 8
+    active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 416
+    pushes: 411
     distinct_repos: 8
-    active_days: 46
+    active_days: 45
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 9.0435
-  repo_per_active_day: 0.1739
+  push_per_day: 9.1333
+  repo_per_active_day: 0.1778
   not_owned_ratio: 0.8750
   basename_concentration: 0.1250
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 13
+    pushes: 12
     distinct_repos: 3
-    pushes_per_repo: 4.3333
-    active_days: 8
+    pushes_per_repo: 4.0000
+    active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 416
+    pushes: 411
     distinct_repos: 8
-    pushes_per_repo: 52.0000
-    active_days: 46
+    pushes_per_repo: 51.3750
+    active_days: 45
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 46 active days in 90d — pass"
+  - "activity: 45 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "llm-interrogation"
@@ -121,6 +121,6 @@ repos:
 
 # joelteply
 
-416 pushes across 8 repositories on 46 active days in the last 90 days of public GitHub push activity.
+411 pushes across 8 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/joelteply

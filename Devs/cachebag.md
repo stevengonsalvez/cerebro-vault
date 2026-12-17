@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "9612918e3494c974"
-pushes_per_week: [1, 6, 3, 5, 1, 0, 0, 1, 0, 0, 1, 0, 0]
+pushes_per_week: [2, 6, 2, 5, 1, 0, 1, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "payme"
+    title: "payme"
+    description: "Personal finance tracking application."
+    language: "Rust"
+    topics: []
+    stars_fact: 389
+    first_seen: null
+    last_push: "2026-12-15"
   - name: "gnucash-jammy"
     title: "gnucash-jammy"
     description: "GnuCash 5.16 built from the upstream release for Ubuntu 22.04 (amd64)"
@@ -93,14 +101,6 @@ repos:
     stars_fact: 27
     first_seen: null
     last_push: "2026-11-30"
-  - name: "payme"
-    title: "payme"
-    description: "Personal finance tracking application."
-    language: "Rust"
-    topics: []
-    stars_fact: 389
-    first_seen: null
-    last_push: "2026-12-09"
   - name: "rustup-update-cleanup-race"
     title: "rustup-update-cleanup-race"
     description: "Reproduction: rustup update wipes downloads/ and tmp/ under other rustup processes"
@@ -124,7 +124,7 @@ repos:
     topics: []
     stars_fact: 4
     first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-09"
 ---
 
 # cachebag

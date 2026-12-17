@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "82f6447f851685ec"
-pushes_per_week: [13, 30, 23, 26, 9, 3, 0, 0, 1, 2, 5, 0, 0]
+pushes_per_week: [15, 33, 16, 26, 11, 1, 0, 0, 1, 2, 5, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 112
+    pushes: 110
     distinct_repos: 8
-    active_days: 30
+    active_days: 29
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.7333
-  repo_per_active_day: 0.2667
+  push_per_day: 3.7931
+  repo_per_active_day: 0.2759
   not_owned_ratio: 0.3750
   basename_concentration: 0.5000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 112
+    pushes: 110
     distinct_repos: 8
-    pushes_per_repo: 14.0000
-    active_days: 30
+    pushes_per_repo: 13.7500
+    active_days: 29
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 30 active days in 90d — pass"
+  - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Soup"
@@ -166,6 +166,6 @@ repos:
 
 # MakazhanAlpamys
 
-112 pushes across 8 repositories on 30 active days in the last 90 days of public GitHub push activity.
+110 pushes across 8 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/MakazhanAlpamys

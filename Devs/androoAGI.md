@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4733826595ed972b"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]
@@ -78,19 +78,6 @@ reasons:
   - "activity: 1 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
-  - name: "starnet-releases"
-    title: "starnet-releases"
-    description: "StarNet desktop installers and signed auto-update feed (Windows, macOS). Source: github.com/androoAGI/starnet"
-    language: null
-    topics:
-      - "ai-agents"
-      - "desktop-app"
-      - "installers"
-      - "releases"
-      - "starnet"
-    stars_fact: 43
-    first_seen: null
-    last_push: "2026-11-30"
   - name: "starnet"
     title: "starnet"
     description: "A living pixel-art station where real AI agents do real work. Local-first desktop agent harness - bring your own key, watch your crew actually run."
@@ -108,8 +95,21 @@ repos:
       - "openrouter"
       - "pixel-art"
       - "tauri"
-    stars_fact: 2040
+    stars_fact: 2086
     first_seen: "2026-09-26T06:01:15.987126+00:00"
+    last_push: "2026-12-09"
+  - name: "starnet-releases"
+    title: "starnet-releases"
+    description: "StarNet desktop installers and signed auto-update feed (Windows, macOS). Source: github.com/androoAGI/starnet"
+    language: null
+    topics:
+      - "ai-agents"
+      - "desktop-app"
+      - "installers"
+      - "releases"
+      - "starnet"
+    stars_fact: 46
+    first_seen: null
     last_push: "2026-12-09"
   - name: "academy-clips"
     title: "academy-clips"

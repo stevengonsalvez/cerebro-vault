@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "c47cbc7eb3e22410"
-pushes_per_week: [202, 154, 79, 62, 47, 109, 0, 1, 14, 19, 3, 15, 9]
+pushes_per_week: [184, 153, 76, 54, 51, 105, 0, 2, 13, 19, 3, 24, 2]
 windows:
   "7d":
-    pushes: 9
-    distinct_repos: 1
-    active_days: 1
+    pushes: 11
+    distinct_repos: 2
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 50
+    pushes: 49
     distinct_repos: 5
     active_days: 14
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 714
-    distinct_repos: 40
+    pushes: 686
+    distinct_repos: 39
     active_days: 51
-    repos_not_owned: 31
+    repos_not_owned: 30
     not_owned_basenames: 11
-    not_owned_owners: 23
+    not_owned_owners: 22
 automation:
   state: "clear"
-  push_per_day: 14.0000
-  repo_per_active_day: 0.7843
-  not_owned_ratio: 0.7750
-  basename_concentration: 0.5500
+  push_per_day: 13.4510
+  repo_per_active_day: 0.7647
+  not_owned_ratio: 0.7692
+  basename_concentration: 0.5385
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,29 +49,29 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 9
-    distinct_repos: 1
-    pushes_per_repo: 9.0000
-    active_days: 1
+    pushes: 11
+    distinct_repos: 2
+    pushes_per_repo: 5.5000
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 50
+    pushes: 49
     distinct_repos: 5
-    pushes_per_repo: 10.0000
+    pushes_per_repo: 9.8000
     active_days: 14
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 714
-    distinct_repos: 40
-    pushes_per_repo: 17.8500
+    pushes: 686
+    distinct_repos: 39
+    pushes_per_repo: 17.5897
     active_days: 51
-    repos_not_owned: 31
+    repos_not_owned: 30
     not_owned_basenames: 11
-    not_owned_owners: 23
+    not_owned_owners: 22
 reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 51 active days in 90d — pass"
@@ -174,6 +174,6 @@ repos:
 
 # lidge-jun
 
-714 pushes across 40 repositories on 51 active days in the last 90 days of public GitHub push activity.
+686 pushes across 39 repositories on 51 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/lidge-jun

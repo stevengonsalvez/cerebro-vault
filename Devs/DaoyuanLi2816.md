@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "50b9cd6dfa9f75d1"
   - "939f60d749009d51"
@@ -78,6 +78,22 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "RepoGuardBench"
+    title: "RepoGuardBench"
+    description: "Benchmarking repository-borne prompt injection attacks and lightweight defenses for local coding agents. DL4C @ ICML 2026."
+    language: "Python"
+    topics:
+      - "ai-security"
+      - "benchmark"
+      - "coding-agents"
+      - "llm-security"
+      - "local-llm"
+      - "prompt-injection"
+      - "reproducible-research"
+      - "software-engineering"
+    stars_fact: 77
+    first_seen: null
+    last_push: "2026-10-03"
   - name: "mini-verl"
     title: "mini-verl"
     description: "verl for a single consumer GPU. PPO, GRPO and on-policy distillation on NVIDIA GPUs."
@@ -104,22 +120,6 @@ repos:
     stars_fact: 314
     first_seen: null
     last_push: "2026-09-15"
-  - name: "RepoGuardBench"
-    title: "RepoGuardBench"
-    description: "Benchmarking repository-borne prompt injection attacks and lightweight defenses for local coding agents. DL4C @ ICML 2026."
-    language: "Python"
-    topics:
-      - "ai-security"
-      - "benchmark"
-      - "coding-agents"
-      - "llm-security"
-      - "local-llm"
-      - "prompt-injection"
-      - "reproducible-research"
-      - "software-engineering"
-    stars_fact: 76
-    first_seen: null
-    last_push: "2026-10-03"
   - name: "pairjudge"
     title: "pairjudge"
     description: "Pairwise LLM judges (A/B/tie): budget-aware multi-turn packing, position-bias correction, pseudo-label distillation. Generalized from the 4th-place (gold) solution to Kaggle LMSYS Chatbot Arena."
@@ -138,7 +138,7 @@ repos:
       - "rlhf"
     stars_fact: 172
     first_seen: null
-    last_push: "2026-10-09"
+    last_push: "2026-12-13"
   - name: "mcp-fence"
     title: "mcp-fence"
     description: "Local-first security scanner, MCP protocol inspector, dynamic fuzzer, Docker sandbox, and report generator for Model Context Protocol servers."
@@ -176,7 +176,7 @@ repos:
       - "vram"
     stars_fact: 796
     first_seen: null
-    last_push: "2026-10-08"
+    last_push: "2026-12-10"
   - name: "labelbank"
     title: "labelbank"
     description: "Retrieve + rerank over a closed label bank: LLM bi-encoders with self-mined hard negatives and a generative listwise reranker. Generalized from a silver-medal solution to Kaggle Eedi — Mining Misconceptions in Mathematics."

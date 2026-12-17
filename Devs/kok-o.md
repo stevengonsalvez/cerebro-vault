@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "24e1aea537d2f659"
-pushes_per_week: [11, 10, 9, 8, 5, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [12, 10, 9, 7, 5, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,45 @@ reasons:
   - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ai-miky"
+    title: "ai-miky"
+    description: "flutter + firebase + ai. AI assistant app, simple conversations"
+    language: "Dart"
+    topics:
+      - "ai"
+      - "chat"
+      - "dart"
+      - "gemini"
+      - "vercel"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-08-19"
+  - name: "story-forecaster"
+    title: "story-forecaster"
+    description: "Predict story developments and write leak-free fanfic continuations with AI."
+    language: "Python"
+    topics:
+      - "bm25"
+      - "computational-narratology"
+      - "creative-writing"
+      - "creative-writing-ai"
+      - "fanfiction"
+      - "fastapi"
+      - "gemini"
+      - "llm"
+      - "model-agnostic"
+      - "narrative-intelligence"
+      - "narrative-structure"
+      - "neuro-symbolic"
+      - "nlp"
+      - "pydantic"
+      - "python"
+      - "rag"
+      - "story-generation"
+      - "theory-of-mind"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-09-20"
   - name: "kok-o"
     title: "kok-o"
     description: null
@@ -84,7 +123,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
   - name: "ml-research-kit"
     title: "ml-research-kit"
     description: "Two standalone Agent Skills: research for evidence-based decisions and ml-research for ML experiments and benchmark evaluation."
@@ -120,22 +159,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-08"
-  - name: "soup-kernel-lab"
-    title: "soup-kernel-lab"
-    description: "Independent Soup training experiments with a GitHub-fed Kaggle notebook and preserved qualified baseline"
-    language: "Jupyter Notebook"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-01"
-  - name: "my-site"
-    title: "my-site"
-    description: "My website"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-27"
 ---
 
 # kok-o

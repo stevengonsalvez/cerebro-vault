@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [2, 1, 2, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 2, 1, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,6 +78,22 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "brandforge"
+    title: "brandforge"
+    description: "Logo design and full brand identity system skill and native Antigravity plugin (OKLCH, WCAG 2.2, design tokens, guidelines, 1,456-SVG library)"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "turev-yayi"
+    title: "turev-yayi"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "BarePDF"
     title: "BarePDF"
     description: "An ultra-fast, lightweight, and modern native PDF reader for Windows built with Rust and Slint."
@@ -88,15 +104,7 @@ repos:
       - "slint-ui"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-12-04"
-  - name: "turev-yayi"
-    title: "turev-yayi"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
   - name: "PathoAI"
     title: "PathoAI"
     description: "AI-powered histopathology image analysis system. Automated tissue classification (Benign/Adenocarcinoma/Squamous Cell Carcinoma) with Grad-CAM visualization, nucleus segmentation, morphometric analysis & PDF reports. Built with TensorFlow, Streamlit & Docker. AGPL-3.0 licensed."
@@ -128,14 +136,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-19"
-  - name: "VOID-SaaS-Template"
-    title: "VOID-SaaS-Template"
-    description: "VOID is an anti-boring, relentlessly minimalist SaaS landing page template engineered for Edge Computing & Developer Runtimes. Built with React, Vite, and GSAP, it blends architectural precision with high-end creative technology."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-03-01"
 ---
 
 # Woffluon

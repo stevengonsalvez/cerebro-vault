@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [18, 73, 23, 7, 3, 8, 0, 0, 0, 4, 0, 0, 0]
+pushes_per_week: [18, 73, 23, 7, 6, 5, 0, 0, 0, 4, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -100,7 +100,7 @@ repos:
       - "statusline"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-15"
   - name: "kesha-voice-kit"
     title: "kesha-voice-kit"
     description: "Kesha listens and talks back: local speech to text and text to speech for agents and scripts, fastest on Apple Silicon."
@@ -128,7 +128,7 @@ repos:
       - "voice"
     stars_fact: 83
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-16"
   - name: "oura-cli"
     title: "oura-cli"
     description: "Own your Oura Ring data — local CLI with TTY-aware output and JSON manifest, built for humans and AI agents"
@@ -147,7 +147,7 @@ repos:
       - "typescript"
     stars_fact: 8
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-15"
   - name: "bite-the-diff"
     title: "bite-the-diff"
     description: "🐘 bite-the-diff flags a PR that is too big to review and says how to cut it into bites: one comment, a soft status, a red check at the top."
@@ -180,7 +180,7 @@ repos:
       - "uae"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-15"
   - name: "bowser"
     title: "bowser"
     description: "bowser gives your AI agent a browser on your Mac: nothing to install beyond Bun, and snapshots never show a password's value."
@@ -188,7 +188,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-15"
 ---
 
 # drakulavich

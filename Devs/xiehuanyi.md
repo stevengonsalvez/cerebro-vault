@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [0, 0, 7, 19, 1, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 10, 16, 2, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -83,7 +83,7 @@ repos:
     description: "Apple Music 风格的洛雪音乐客户端 · Rust + Tauri 2 · macOS / Windows / Linux"
     language: "Rust"
     topics: []
-    stars_fact: 20
+    stars_fact: 35
     first_seen: null
     last_push: "2026-12-07"
   - name: "cs224-mario-e3b"

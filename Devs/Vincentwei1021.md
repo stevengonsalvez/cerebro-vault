@@ -7,12 +7,12 @@ discovered_via_all:
 provenance_repos:
   - "Vincentwei1021/video-shotcraft"
 admitted: true
-low_n: false
+low_n: true
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "3e09ebb04c002f64"
-pushes_per_week: [3, 0, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 0, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 8
+    pushes: 7
     distinct_repos: 4
-    active_days: 5
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.6000
-  repo_per_active_day: 0.8000
+  push_per_day: 1.7500
+  repo_per_active_day: 1.0000
   not_owned_ratio: 0.2500
   basename_concentration: 0.5000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 8
+    pushes: 7
     distinct_repos: 4
-    pushes_per_repo: 2.0000
-    active_days: 5
+    pushes_per_repo: 1.7500
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 5 active days in 90d — pass"
+  - "activity: 4 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
   - name: "video-shotcraft"
@@ -173,6 +173,6 @@ repos:
 
 # Vincentwei1021
 
-8 pushes across 4 repositories on 5 active days in the last 90 days of public GitHub push activity.
+7 pushes across 4 repositories on 4 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Vincentwei1021

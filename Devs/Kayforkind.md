@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -105,85 +105,89 @@ repos:
       - "svg"
       - "threejs"
       - "webgl"
-    stars_fact: 219
+    stars_fact: 221
     first_seen: null
-    last_push: "2026-12-05"
-  - name: "NavigatorsLab-PDF-Studio"
-    title: "NavigatorsLab-PDF-Studio"
-    description: "PDF Studio by NavigatorsLab — the free, open-source PDF editor that edits the text inside your PDF, fills forms, OCRs scans, signs, redacts, diffs revisions, and runs an on-device AI. 100% in-browser. No uploads, no accounts, no watermarks, no page caps."
-    language: "TypeScript"
+    last_push: "2026-12-12"
+  - name: "NavigatorsLab-Join-Cardinality-Debugger"
+    title: "NavigatorsLab-Join-Cardinality-Debugger"
+    description: "Air-gapped CSV, TSV & JSONL relational join debugger — maps exact 1:1/1:N/N:1/M:N fan-out multipliers, orphan drop rates, NULL/whitespace/leading-zero traps & generates pre-join deduplication SQL (+4 merged) + SARIF 2.1.0."
+    language: "JavaScript"
     topics:
-      - "hacktoberfest"
-      - "ocr"
-      - "offline-first"
-      - "open-source"
+      - "csv"
+      - "data-engineering"
+      - "data-quality"
+      - "join-debugger"
+      - "jsonl"
+      - "local-first"
+      - "sarif"
+      - "sql"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
+  - name: "NavigatorsLab-GGUF-VRAM-Inspector"
+    title: "NavigatorsLab-GGUF-VRAM-Inspector"
+    description: "Zero-copy 2 MB File.slice() binary header inspector for .gguf, .safetensors & HuggingFace config.json — computes exact weights + GQA KV-cache VRAM across 7 GPUs and commercial license rules (+T557/+T563) + SARIF 2.1.0."
+    language: "JavaScript"
+    topics:
+      - "ai-licensing"
+      - "gguf"
+      - "llama-cpp"
+      - "local-first"
+      - "local-llm"
+      - "safetensors"
+      - "sarif"
+      - "vram"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
+  - name: "NavigatorsLab-GitHub-Actions-Cost-Linter"
+    title: "NavigatorsLab-GitHub-Actions-Cost-Linter"
+    description: "Air-gapped CI FinOps & supply-chain linter for .github/workflows/*.yml — catches missing timeout-minutes, concurrency, 10x macOS bleed, uncached installs, @main tags & pull_request_target injection with hardened YAML patches + SARIF 2.1.0."
+    language: "JavaScript"
+    topics:
+      - "ci-cd"
+      - "devsecops"
+      - "finops"
+      - "github-actions"
+      - "local-first"
+      - "sarif"
+      - "yaml-linter"
+      - "zero-upload"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
+  - name: "NavigatorsLab-PDF-Forensic-X-Ray"
+    title: "NavigatorsLab-PDF-Forensic-X-Ray"
+    description: "Air-gapped byte-level PDF forensics for fake black-rect redactions, multi-revision %%EOF leaks, CropBox clipping, hidden OCG layers, 3 Tr invisible OCR text & XMP egress (+7 merged) with SARIF 2.1.0."
+    language: "JavaScript"
+    topics:
+      - "forensics"
+      - "local-first"
       - "pdf"
-      - "pdf-editor"
-      - "pdf-tools"
+      - "pdf-security"
       - "privacy"
-      - "react"
-      - "typescript"
-      - "wasm"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-08"
-  - name: "NavigatorsLab-Tools"
-    title: "NavigatorsLab-Tools"
-    description: "🧭 24 free in-browser tools — zero uploads, zero accounts. EXIF strip, image shrink, scan clean, PDF sign/pages, OCR, QR, diff, stats, password breach check + an MCP endpoint for AI agents. MIT."
-    language: "TypeScript"
-    topics: []
+      - "redaction"
+      - "sarif"
+      - "zero-upload"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-04"
-  - name: "Kayforkind"
-    title: "Kayforkind"
-    description: "Local-first agent tooling · founder of NavigatorsLab — private-by-default software, built in public"
-    language: "Python"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-07"
-  - name: "NavigatorsLab-Text-Stats"
-    title: "NavigatorsLab-Text-Stats"
-    description: "NavigatorsLab - Text Stats: runs free on GitHub Pages AND navigatorslab.com — 100% in-browser, no uploads. MIT."
-    language: "HTML"
+    last_push: "2026-12-13"
+  - name: "NavigatorsLab-Log-Redactor"
+    title: "NavigatorsLab-Log-Redactor"
+    description: "Pre-LLM air-gapped scrubber for .log, .jsonl, Chrome .har, .env & .zip support bundles using correlated pseudonyms (<JWT_01>, <IPV4_01>, Luhn <CARD_01>) + SARIF 2.1.0."
+    language: "JavaScript"
     topics:
-      - "browser"
-      - "client-side"
-      - "flesch"
-      - "javascript"
-      - "mit-license"
-      - "navigatorslab-tools"
-      - "no-upload"
-      - "offline-first"
-      - "privacy-tools"
-      - "readability"
-      - "text-analysis"
-      - "textstats"
-      - "word-count"
+      - "devsecops"
+      - "har"
+      - "local-first"
+      - "log-redaction"
+      - "pii"
+      - "privacy"
+      - "sarif"
+      - "zero-upload"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-04"
-  - name: "NavigatorsLab-Text-Diff"
-    title: "NavigatorsLab-Text-Diff"
-    description: "NavigatorsLab - Text Diff: runs free on GitHub Pages AND navigatorslab.com — 100% in-browser, no uploads. MIT."
-    language: "HTML"
-    topics:
-      - "browser"
-      - "client-side"
-      - "diff"
-      - "javascript"
-      - "lcs"
-      - "mit-license"
-      - "navigatorslab-tools"
-      - "no-upload"
-      - "offline-first"
-      - "privacy-tools"
-      - "text-comparison"
-      - "textdiff"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-13"
 ---
 
 # Kayforkind

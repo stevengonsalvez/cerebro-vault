@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "e1f0381c8cfc61e3"
-pushes_per_week: [19, 37, 22, 17, 4, 12, 0, 1, 0, 2, 0, 0, 0]
+pushes_per_week: [16, 37, 19, 17, 6, 10, 1, 0, 0, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 114
+    pushes: 108
     distinct_repos: 16
-    active_days: 31
+    active_days: 30
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.6774
-  repo_per_active_day: 0.5161
+  push_per_day: 3.6000
+  repo_per_active_day: 0.5333
   not_owned_ratio: 0.0000
   basename_concentration: 0.0625
   shapes: []
@@ -65,18 +65,47 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 114
+    pushes: 108
     distinct_repos: 16
-    pushes_per_repo: 7.1250
-    active_days: 31
+    pushes_per_repo: 6.7500
+    active_days: 30
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 31 active days in 90d — pass"
+  - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "formatparse"
+    title: "formatparse"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "hedron"
+    title: "hedron"
+    description: "Python components for FastAPI and HTMX—dashboards, admin tools, and CRUD apps without a JavaScript app stack."
+    language: "Python"
+    topics:
+      - "components"
+      - "fastapi"
+      - "htmx"
+      - "python"
+      - "server-rendered"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "semblance"
+    title: "semblance"
+    description: "Build local REST API simulators from Pydantic models with generated test data, simulated failures, and OAuth. Includes Foundry and Databricks adapters."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "react-data-management-app"
     title: "react-data-management-app"
     description: null
@@ -92,7 +121,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
   - name: "moltres"
     title: "moltres"
     description: "DataFrame-style SQL with pushdown execution, CRUD operations, and async support."
@@ -101,34 +130,10 @@ repos:
     stars_fact: 5
     first_seen: null
     last_push: "2026-07-12"
-  - name: "robin-sparkless"
-    title: "robin-sparkless"
-    description: "PySpark-compatible DataFrames without the JVM—fast local pipelines and unit tests powered by Rust."
-    language: "Rust"
-    topics: []
-    stars_fact: 11
-    first_seen: null
-    last_push: "2026-11-08"
-  - name: "strixonomy"
-    title: "strixonomy"
-    description: "Ontology engineering in VS Code—edit, query, reason over, and validate OWL, RDF, and OBO with a Rust engine."
-    language: "Rust"
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-08-06"
-  - name: "skarmory"
-    title: "skarmory"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-03"
 ---
 
 # eddiethedean
 
-114 pushes across 16 repositories on 31 active days in the last 90 days of public GitHub push activity.
+108 pushes across 16 repositories on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/eddiethedean

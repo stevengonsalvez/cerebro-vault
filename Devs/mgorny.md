@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [19, 4, 13, 4, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [11, 3, 13, 4, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 41
-    distinct_repos: 19
-    active_days: 14
+    pushes: 32
+    distinct_repos: 18
+    active_days: 13
     repos_not_owned: 14
     not_owned_basenames: 14
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.9286
-  repo_per_active_day: 1.3571
-  not_owned_ratio: 0.7368
-  basename_concentration: 0.0526
+  push_per_day: 2.4615
+  repo_per_active_day: 1.3846
+  not_owned_ratio: 0.7778
+  basename_concentration: 0.0556
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 41
-    distinct_repos: 19
-    pushes_per_repo: 2.1579
-    active_days: 14
+    pushes: 32
+    distinct_repos: 18
+    pushes_per_repo: 1.7778
+    active_days: 13
     repos_not_owned: 14
     not_owned_basenames: 14
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 14 active days in 90d — pass"
+  - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "gha-artifact-test"
@@ -97,6 +97,6 @@ repos:
 
 # mgorny
 
-41 pushes across 19 repositories on 14 active days in the last 90 days of public GitHub push activity.
+32 pushes across 18 repositories on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mgorny

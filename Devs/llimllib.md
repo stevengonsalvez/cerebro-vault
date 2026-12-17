@@ -9,14 +9,14 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "1be978947e68d1f2"
   - "98a2deac3e2f9725"
   - "9a8fde6cfa9ab68c"
   - "b949a65ff91f9791"
   - "e9879ff70aa53e1e"
-pushes_per_week: [2, 2, 5, 4, 0, 1, 0, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [2, 5, 2, 4, 0, 1, 0, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -81,6 +81,14 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "bergbattle"
+    title: "bergbattle"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "personal_code"
     title: "personal_code"
     description: "random code that I have lying around"
@@ -128,14 +136,6 @@ repos:
     stars_fact: 695
     first_seen: null
     last_push: "2024-10-09"
-  - name: "yarapm"
-    title: "yarapm"
-    description: "Yet Another RAPM - A Regularized Adjusted plus/minus NBA ranking optimized for rating teams"
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-25"
 ---
 
 # llimllib

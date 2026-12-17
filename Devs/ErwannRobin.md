@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "d1946b21c02e5fa5"
-pushes_per_week: [1, 5, 6, 2, 3, 1, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [2, 4, 7, 1, 3, 1, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,30 @@ reasons:
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Voxal"
+    title: "Voxal"
+    description: "Serverless P2P push-to-talk voice chat — no accounts, no server. Works on desktop (macOS), iOS, Android, and web."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 19
+    first_seen: null
+    last_push: "2026-12-07"
+  - name: "SkitchCraft"
+    title: "SkitchCraft"
+    description: "Screenshot management tool, inspired by Skitch"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "TrampoVision"
+    title: "TrampoVision"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "bg-eraser"
     title: "bg-eraser"
     description: "Background Eraser tool fully on device"
@@ -100,33 +124,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-25"
-  - name: "TrampoVision"
-    title: "TrampoVision"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-16"
-  - name: "Voxal"
-    title: "Voxal"
-    description: "Serverless P2P push-to-talk voice chat — no accounts, no server. Works on desktop (macOS), iOS, Android, and web."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 17
-    first_seen: null
-    last_push: "2026-12-07"
-  - name: "erwann"
-    title: "erwann"
-    description: "Source of my portfolio"
-    language: "TypeScript"
-    topics:
-      - "portfolio"
-      - "portfolio-website"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-09"
 ---
 
 # ErwannRobin

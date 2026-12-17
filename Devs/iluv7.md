@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "541318303a272608"
   - "c489e6fb5febf2ab"
-pushes_per_week: [1, 3, 2, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [1, 4, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,6 +79,14 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "DiegoC-Harness"
+    title: "DiegoC-Harness"
+    description: "An agent development pipeline driven entirely by prompts, involving roles such as PM, RD, QA, etc."
+    language: "Shell"
+    topics: []
+    stars_fact: 31
+    first_seen: null
+    last_push: "2026-11-14"
   - name: "DiegoC-Agent"
     title: "DiegoC-Agent"
     description: "A Go CLI agent harness for exploring cutting-edge agentic AI."
@@ -87,14 +95,6 @@ repos:
     stars_fact: 3
     first_seen: null
     last_push: "2026-11-30"
-  - name: "DiegoC-Harness"
-    title: "DiegoC-Harness"
-    description: "An agent development pipeline driven entirely by prompts, involving roles such as PM, RD, QA, etc."
-    language: "Shell"
-    topics: []
-    stars_fact: 32
-    first_seen: null
-    last_push: "2026-11-14"
   - name: "iluv7"
     title: "iluv7"
     description: null
@@ -102,7 +102,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
   - name: "learn-k8s"
     title: "learn-k8s"
     description: "Learn Kubernetes Architecture with a Minimal Go Simulation: Java Service Deployment, Failure Recovery, Configuration, Storage, and HPA"

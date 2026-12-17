@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "234088bc43763aa2"
 pushes_per_week: [0, 1, 2, 7, 1, 4, 0, 0, 0, 0, 0, 0, 0]
@@ -77,62 +77,109 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "diabetes-prediction-stacking"
-    title: "diabetes-prediction-stacking"
-    description: "Predicts diabetes from 8 health measurements by stacking six classifiers. Code for our 2021 paper."
-    language: "Jupyter Notebook"
-    topics:
-      - "classification"
-      - "diabetes-prediction"
-      - "ensemble-learning"
-      - "jupyter-notebook"
-      - "machine-learning"
-      - "pima-indians-diabetes"
-      - "python"
-      - "scikit-learn"
-      - "stacking"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-09"
-  - name: "cpu-scheduling-algorithms"
-    title: "cpu-scheduling-algorithms"
-    description: "CPU Scheduling Algorithms Visualization - IEEE Research Paper Implementation"
-    language: "JavaScript"
-    topics:
-      - "algorithms"
-      - "cpu-scheduling"
-      - "educational"
-      - "gantt-chart"
-      - "javascript"
-      - "operating-systems"
-      - "round-robin"
-      - "visualization"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-09"
-  - name: "rubiks-cube"
-    title: "rubiks-cube"
-    description: "A speedcubing timer in your browser that shows each scramble on a 3D cube, from 2x2 to 7x7."
-    language: "JavaScript"
-    topics:
-      - "javascript"
-      - "pwa"
-      - "rubiks-cube"
-      - "speedcubing"
-      - "threejs"
-      - "timer"
-      - "visualizer"
-      - "vite"
-      - "wca"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-09"
-  - name: "confidence-weighted-kg"
-    title: "confidence-weighted-kg"
-    description: null
+  - name: "fifa-soccer-ds"
+    title: "fifa-soccer-ds"
+    description: "Tracks soccer players in video and builds graphs of their movement, for sports analytics developers."
     language: "Python"
-    topics: []
+    topics:
+      - "computer-vision"
+      - "fastapi"
+      - "graph-neural-networks"
+      - "mlops"
+      - "object-tracking"
+      - "python"
+      - "pytorch"
+      - "soccer"
+      - "sports-analytics"
+      - "yolov8"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "webcrawler"
+    title: "webcrawler"
+    description: "Watch the websites you pick, keep every version of every page, and search the whole history."
+    language: "Python"
+    topics:
+      - "archivebox"
+      - "change-detection"
+      - "flask"
+      - "full-text-search"
+      - "python"
+      - "sqlite"
+      - "web-archiving"
+      - "web-crawler"
+      - "website-monitoring"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "rigseal"
+    title: "rigseal"
+    description: "A lockfile for your AI agent setup: skills, plugins, hooks and MCP servers"
+    language: "Python"
+    topics:
+      - "ai-agents"
+      - "claude-code"
+      - "cli"
+      - "cursor"
+      - "lockfile"
+      - "mcp"
+      - "model-context-protocol"
+      - "python"
+      - "security"
+      - "supply-chain-security"
     stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "travel-booking-platform"
+    title: "travel-booking-platform"
+    description: "Flight, hotel and car booking site built as Node and Python microservices that talk over Kafka."
+    language: "TypeScript"
+    topics:
+      - "docker-compose"
+      - "kafka"
+      - "kubernetes"
+      - "microservices"
+      - "mongodb"
+      - "mysql"
+      - "react"
+      - "travel-booking"
+      - "typescript"
+      - "vite"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-06"
+  - name: "jod-skills"
+    title: "jod-skills"
+    description: "Four Claude Code skills: audit a codebase, digest Hacker News and GitHub trending, track open PRs."
+    language: "Python"
+    topics:
+      - "claude-code"
+      - "claude-code-plugin"
+      - "claude-skills"
+      - "code-audit"
+      - "developer-tools"
+      - "github-trending"
+      - "hacker-news"
+      - "python"
+      - "static-analysis"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-11-06"
+  - name: "soccer-vision-research"
+    title: "soccer-vision-research"
+    description: "Soccer video experiments: keyframes for a vision model, plus a draft player recognition package."
+    language: "Python"
+    topics:
+      - "computer-vision"
+      - "opencv"
+      - "python"
+      - "pytorch"
+      - "qwen2-vl"
+      - "soccer"
+      - "sports-analytics"
+      - "video-analysis"
+      - "vision-language-model"
+    stars_fact: 4
     first_seen: null
     last_push: "2026-12-09"
 ---

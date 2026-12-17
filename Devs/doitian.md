@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [14, 16, 10, 5, 1, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [15, 17, 8, 5, 1, 2, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "video-agent"
+    title: "video-agent"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
   - name: "live2dviewer"
     title: "live2dviewer"
     description: "Live2D 模型批量查看器"
@@ -94,7 +102,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-13"
   - name: "aliyun-ansible-inventory"
     title: "aliyun-ansible-inventory"
     description: "Ailyun Ansible Inventory"
@@ -115,7 +123,7 @@ repos:
       - "tui"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-12"
   - name: "ulanzi-studio-niri"
     title: "ulanzi-studio-niri"
     description: null
@@ -124,14 +132,6 @@ repos:
     stars_fact: 5
     first_seen: null
     last_push: "2026-10-04"
-  - name: "gtasks-mcp"
-    title: "gtasks-mcp"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-04"
 ---
 
 # doitian

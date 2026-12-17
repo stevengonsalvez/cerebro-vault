@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [17, 64, 133, 60, 13, 10, 0, 0, 2, 35, 1, 3, 0]
+pushes_per_week: [28, 75, 121, 50, 17, 6, 0, 0, 2, 35, 1, 3, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "heki"
+    title: "heki"
+    description: "A Python static checker for side effects, mutations, and the architecture rules you declare, across calls. Written in Rust."
+    language: "Rust"
+    topics:
+      - "checker"
+      - "cli"
+      - "lint"
+      - "linter"
+      - "lsp"
+      - "python"
+      - "semantic-analysis"
+      - "typing"
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-12-16"
   - name: "ruff-pycharm-plugin"
     title: "ruff-pycharm-plugin"
     description: "PyCharm plugin for ruff. This plugin provides reformat code using ruff."
@@ -109,22 +125,6 @@ repos:
     stars_fact: 535
     first_seen: null
     last_push: "2026-11-19"
-  - name: "heki"
-    title: "heki"
-    description: "A Python static checker for side effects, mutations, and the architecture rules you declare, across calls. Written in Rust."
-    language: "Rust"
-    topics:
-      - "checker"
-      - "cli"
-      - "lint"
-      - "linter"
-      - "lsp"
-      - "python"
-      - "semantic-analysis"
-      - "typing"
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-12-09"
   - name: "tstring-structured-data"
     title: "tstring-structured-data"
     description: "Parser-first JSON, TOML, and YAML backends for Python 3.14 PEP 750 template strings"
@@ -140,7 +140,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-16"
   - name: "tstring-html"
     title: "tstring-html"
     description: "XSS-safe HTML templating for Python 3.14 t-strings (PEP 750), written in Rust"

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "1f49d0119cedbc84"
-pushes_per_week: [8, 1, 5, 6, 4, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [8, 3, 2, 6, 4, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 24
-    distinct_repos: 9
-    active_days: 12
-    repos_not_owned: 7
-    not_owned_basenames: 6
+    pushes: 23
+    distinct_repos: 8
+    active_days: 11
+    repos_not_owned: 6
+    not_owned_basenames: 5
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 2.0000
-  repo_per_active_day: 0.7500
-  not_owned_ratio: 0.7778
-  basename_concentration: 0.2222
+  push_per_day: 2.0909
+  repo_per_active_day: 0.7273
+  not_owned_ratio: 0.7500
+  basename_concentration: 0.2500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 24
-    distinct_repos: 9
-    pushes_per_repo: 2.6667
-    active_days: 12
-    repos_not_owned: 7
-    not_owned_basenames: 6
+    pushes: 23
+    distinct_repos: 8
+    pushes_per_repo: 2.8750
+    active_days: 11
+    repos_not_owned: 6
+    not_owned_basenames: 5
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "idiomatic-rust"
@@ -150,6 +150,6 @@ repos:
 
 # mre
 
-24 pushes across 9 repositories on 12 active days in the last 90 days of public GitHub push activity.
+23 pushes across 8 repositories on 11 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mre

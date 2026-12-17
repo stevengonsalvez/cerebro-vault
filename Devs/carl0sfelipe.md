@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [2, 3, 2, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [3, 2, 3, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "llms.surf"
+    title: "llms.surf"
+    description: null
+    language: "Shell"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-17"
   - name: "bonsai25-m6"
     title: "bonsai25-m6"
     description: "Ternary Bonsai 2.5 27B with MTP on a 24 GB Mac mini M6: patches and measurements"
@@ -117,14 +125,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-10"
-  - name: "llms.surf"
-    title: "llms.surf"
-    description: null
-    language: "Shell"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-04"
 ---
 
 # carl0sfelipe

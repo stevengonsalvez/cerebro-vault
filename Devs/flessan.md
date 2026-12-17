@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [15, 43, 7, 7, 1, 47, 0, 0, 0, 2, 0, 0, 0]
+pushes_per_week: [16, 44, 5, 7, 2, 46, 0, 0, 0, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,46 @@ reasons:
   - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "kotacet-fless.cc.cd"
+    title: "kotacet-fless.cc.cd"
+    description: "kotacet personal use"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "watsap"
+    title: "watsap"
+    description: "Zeus fork x Zapfast-plus | Literally WhatsApp on Stereoids. for educational purposes only"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "stubuika"
+    title: "stubuika"
+    description: "Android/iOS translation layer for the desktop, intended for use within Android functions - (yui0/Lunaria Fork)"
+    language: "C"
+    topics:
+      - "apk"
+      - "dvm"
+      - "layer"
+      - "linux"
+    stars_fact: 30
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "kotacet"
+    title: "kotacet"
+    description: "Chat, Mediashare, dan lainnya, untuk viewers ke streamer secara real-time! self-host! open-source!"
+    language: "TypeScript"
+    topics:
+      - "free"
+      - "mediashare"
+      - "saweria"
+      - "streaming"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "iqro"
     title: "iqro"
     description: "Daily Quran verse on your lock screen wallpaper. Based on DaKlok/BibleLockScreen"
@@ -93,46 +133,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-26"
-  - name: "rekaluna-dev"
-    title: "rekaluna-dev"
-    description: "tempat kerdja boeat nge-print print sesoeatoe tanpa haroes ketjekang banjak software gak djelas, tjoekoep browser sadja, dan ini lotjal-first (WIP still -dev)"
-    language: "TypeScript"
-    topics:
-      - "photo-editing"
-      - "printing"
-      - "work"
-      - "workshop"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-07"
-  - name: "laravel"
-    title: "laravel"
-    description: "Gudang proyek flessan selama menggunakan framework larapel"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-19"
-  - name: "github-mobile"
-    title: "github-mobile"
-    description: "An open-source unofficial GitHub mobile client. (NamanShergill/diohub fork)"
-    language: null
-    topics:
-      - "github"
-      - "github-mobile"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-07-12"
-  - name: "slate-script"
-    title: "slate-script"
-    description: "💥 Blazing fast terminal TUI command environment written in Rust, based on async I/O."
-    language: "Rust"
-    topics:
-      - "tty"
-      - "tui"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-06"
 ---
 
 # flessan

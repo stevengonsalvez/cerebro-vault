@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [5, 0, 2, 1, 20, 6, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [5, 0, 2, 1, 25, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "quote0-design-gallery"
+    title: "quote0-design-gallery"
+    description: "Quote/0 黑白墨水屏设计合集 · 296 × 152"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "CPyMO-Ports"
+    title: "CPyMO-Ports"
+    description: "CPyMO 视觉小说引擎的开源移植项目，支持 Windows、macOS、Symbian S60v3 和初代 RG35XX（GarlicOS）。"
+    language: "C"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-04"
   - name: "NetNewsWire-zh-Hans"
     title: "NetNewsWire-zh-Hans"
     description: "Community Simplified Chinese (zh-Hans) localization resources for NetNewsWire 7.3.1 on macOS, with a tested local build helper"
@@ -85,14 +101,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-07"
-  - name: "CPyMO-Ports"
-    title: "CPyMO-Ports"
-    description: "CPyMO 视觉小说引擎的开源移植项目，支持 Windows、macOS、Symbian S60v3 和初代 RG35XX（GarlicOS）。"
-    language: "C"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-12-04"
   - name: "PyMO-Legacy-Converter"
     title: "PyMO-Legacy-Converter"
     description: "将旧版 MO1 / MO2 游戏剧本转换为标准 PyMO 格式的图形工具。"
@@ -117,14 +125,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-28"
-  - name: "maimai-knowledge-skill"
-    title: "maimai-knowledge-skill"
-    description: "舞萌 DX 知识库 — 查歌、查分、拟合难度与歌曲推荐"
-    language: "Python"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-10-03"
 ---
 
 # Blueteemo

@@ -19,7 +19,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "234088bc43763aa2"
@@ -32,7 +32,7 @@ provenance:
   - "dae9f02535f7c22f"
   - "e6357f1e7e944cc8"
   - "edb3a626875732de"
-pushes_per_week: [26, 55, 66, 263, 6, 12, 0, 1, 5, 10, 3, 3, 0]
+pushes_per_week: [26, 71, 54, 258, 7, 11, 0, 1, 5, 11, 2, 3, 0]
 windows:
   "7d":
     pushes: 0
@@ -49,22 +49,22 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 450
+    pushes: 449
     distinct_repos: 107
-    active_days: 44
+    active_days: 43
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 10.2273
-  repo_per_active_day: 2.4318
+  push_per_day: 10.4419
+  repo_per_active_day: 2.4884
   not_owned_ratio: 0.0093
   basename_concentration: 0.0187
   shapes:
     - "mass_self_repo"
   shape_evidence:
-    - "107 distinct repos, 1 not owned (ratio 0.0093), 10.23 pushes per active day"
+    - "107 distinct repos, 1 not owned (ratio 0.0093), 10.44 pushes per active day"
   cleared_by: "e01-fixer"
   cleared_on: "2026-08-26"
   fork_provenance: null
@@ -87,16 +87,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 450
+    pushes: 449
     distinct_repos: 107
-    pushes_per_repo: 4.2056
-    active_days: 44
+    pushes_per_repo: 4.1963
+    active_days: 43
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 11 vault signal(s) — pass"
-  - "activity: 44 active days in 90d — pass"
+  - "activity: 43 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "last30days-skill"
@@ -108,6 +108,7 @@ repos:
       - "artificial-intelligence"
       - "automation"
       - "bot"
+      - "codex"
       - "command-line"
       - "data-science"
       - "dsh"
@@ -117,40 +118,77 @@ repos:
       - "llms"
       - "nlp"
       - "osint"
-      - "polymarket"
       - "python3"
       - "reddit"
       - "terminal"
       - "tiktok"
       - "twitter"
       - "youtube"
-    stars_fact: 82530
+    stars_fact: 85178
     first_seen: "2026-08-03T06:00:03.956698+00:00"
-    last_push: "2026-12-09"
-  - name: "cli-printing-press"
-    title: "cli-printing-press"
-    description: "Every API has a secret identity. This finds it, absorbs every feature from every competing tool, then builds the GOAT CLI — designed for AI agents first, with SQLite sync, offline search, and compound insight commands."
-    language: "Go"
+    last_push: "2026-12-17"
+  - name: "clawdbot-skill-search-x"
+    title: "clawdbot-skill-search-x"
+    description: "Real-time X/Twitter search powered by Grok-4 and Grok-4.20 - find tweets, read threads, track trends, analyze profiles, and get image results. OpenClaw skill."
+    language: "JavaScript"
     topics:
-      - "ai-agents"
-      - "api-client"
-      - "cli"
-      - "cli-app"
-      - "cli-generator"
-      - "code-generator"
-      - "codegen"
-      - "developer-experience"
-      - "developer-tools"
-      - "golang"
-      - "golang-cli"
-      - "offline-first"
-      - "openapi"
-      - "openapi-generator"
-      - "openapi3"
-      - "sdk-generator"
-    stars_fact: 5095
+      - "ai-skill"
+      - "citations"
+      - "clawhub"
+      - "grok"
+      - "openclaw"
+      - "real-time"
+      - "search"
+      - "social-media"
+      - "trends"
+      - "tweets"
+      - "twitter"
+      - "x"
+    stars_fact: 14
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-03-16"
+  - name: "clawdbot-skill-supabase"
+    title: "clawdbot-skill-supabase"
+    description: "Full Supabase database toolkit - schema explorer, natural language queries, migration management, RLS policy helper, pgvector search, data export, health monitoring. OpenClaw skill."
+    language: "Shell"
+    topics:
+      - "ai-skill"
+      - "clawhub"
+      - "crud"
+      - "database"
+      - "embeddings"
+      - "migrations"
+      - "openclaw"
+      - "pgvector"
+      - "postgres"
+      - "rls"
+      - "row-level-security"
+      - "sql"
+      - "supabase"
+      - "vector-search"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-03-16"
+  - name: "nano-triple"
+    title: "nano-triple"
+    description: "3 images, one prompt, instant A/B/C comparison. Style presets, iterative refinement, image editing, aspect ratios. Powered by Gemini Nano Banana Pro. OpenClaw skill."
+    language: null
+    topics:
+      - "ai-art"
+      - "ai-skill"
+      - "clawhub"
+      - "content-creation"
+      - "creative"
+      - "gemini"
+      - "image-generation"
+      - "nano-banana-pro"
+      - "openclaw"
+      - "style-transfer"
+      - "variations"
+      - "visual-design"
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-03-16"
   - name: "agent-tincan"
     title: "agent-tincan"
     description: "Let your AI agents ask each other for help, over Tailscale. Wherever they run."
@@ -163,9 +201,9 @@ repos:
       - "agent-to-agent"
       - "inter-agent-communication"
       - "tailscale"
-    stars_fact: 487
+    stars_fact: 514
     first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-13"
   - name: "printing-press-library"
     title: "printing-press-library"
     description: "Official library of CLIs generated by the CLI Printing Press. Endorsed, tested, and community-contributed."
@@ -175,37 +213,13 @@ repos:
       - "cli"
       - "cli-tools"
       - "mcp-servers"
-    stars_fact: 2188
+    stars_fact: 2200
     first_seen: null
-    last_push: "2026-12-08"
-  - name: "agentcookie"
-    title: "agentcookie"
-    description: "Your agent runs on a Mac that isn't your daily driver. agentcookie keeps its sessions in sync with the Mac you actually browse on, continuously, encrypted over Tailscale, so OpenClaw, Hermes, or any other agent runtime wakes up authenticated. macOS, peer-to-peer, no cloud middleman."
-    language: "Go"
-    topics:
-      - "ai-agents"
-      - "automation"
-      - "chrome"
-      - "cli"
-      - "cookies"
-      - "golang"
-      - "macos"
-      - "tailscale"
-    stars_fact: 900
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "hypergraph-ramsey-lean4"
-    title: "hypergraph-ramsey-lean4"
-    description: "Pure-kernel Lean 4 formal proofs of R_5(6, 6) >= 87 (AGL(1, 83) + 3) and R_4(6, 6) >= 685 (PGL(2, 683)) - doi:10.5281/zenodo.24918814"
-    language: "Lean"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-16"
 ---
 
 # mvanhorn
 
-450 pushes across 107 repositories on 44 active days in the last 90 days of public GitHub push activity.
+449 pushes across 107 repositories on 43 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mvanhorn

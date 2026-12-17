@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "06b6387dd3484f1c"
   - "c133b93b912dffd6"
-pushes_per_week: [4, 2, 2, 3, 2, 0, 0, 1, 1, 1, 0, 0, 1]
+pushes_per_week: [4, 3, 1, 3, 2, 0, 1, 0, 1, 1, 0, 1, 0]
 windows:
   "7d":
     pushes: 1
@@ -79,54 +79,60 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "sitegeist"
-    title: "sitegeist"
-    description: "An AI assistant that lives in your browser. Built for collaboration, not autonomy theater. You guide, it executes. Automate repetitive web tasks, extract data from any website, and transform it into whatever you need."
+  - name: "pi-build-your-pi"
+    title: "pi-build-your-pi"
+    description: null
     language: "TypeScript"
     topics: []
-    stars_fact: 926
+    stars_fact: 3
     first_seen: null
-    last_push: "2026-03-18"
+    last_push: "2026-12-17"
   - name: "pi-skills"
     title: "pi-skills"
     description: "Skills for pi coding agent (compatible with Claude Code and Codex CLI)"
     language: "JavaScript"
     topics: []
-    stars_fact: 2690
+    stars_fact: 2701
     first_seen: null
     last_push: "2026-06-06"
-  - name: "pibot"
-    title: "pibot"
-    description: null
+  - name: "sitegeist"
+    title: "sitegeist"
+    description: "An AI assistant that lives in your browser. Built for collaboration, not autonomy theater. You guide, it executes. Automate repetitive web tasks, extract data from any website, and transform it into whatever you need."
     language: "TypeScript"
     topics: []
-    stars_fact: 65
+    stars_fact: 938
     first_seen: null
-    last_push: "2026-06-07"
-  - name: "heissepreise"
-    title: "heissepreise"
-    description: "Jo eh."
+    last_push: "2026-03-18"
+  - name: "r96"
+    title: "r96"
+    description: "Repository for the blog post series \"Rendering like it's 1996\""
+    language: "C"
+    topics:
+      - "emscripten"
+      - "game-development"
+      - "game-engine"
+      - "game-engine-framework"
+      - "graphics-programming"
+      - "webassembly"
+    stars_fact: 172
+    first_seen: null
+    last_push: "2023-01-28"
+  - name: "pi-share-hf"
+    title: "pi-share-hf"
+    description: "Collect, review, and upload redacted pi session files to a Hugging Face dataset"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 272
+    first_seen: null
+    last_push: "2026-04-13"
+  - name: "jot"
+    title: "jot"
+    description: "Minimal self-hosted markdown editor with inline comment threads"
     language: "JavaScript"
     topics: []
-    stars_fact: 1041
+    stars_fact: 363
     first_seen: null
-    last_push: "2026-02-17"
-  - name: "pi-subagent"
-    title: "pi-subagent"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 273
-    first_seen: null
-    last_push: "2026-09-30"
-  - name: "pi-doom"
-    title: "pi-doom"
-    description: "Play DOOM in your terminal with pi"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 37
-    first_seen: null
-    last_push: "2026-02-02"
+    last_push: "2026-04-03"
 ---
 
 # badlogic

@@ -10,39 +10,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "022c4327710cbfe7"
   - "b599dd2f1ad43e10"
-pushes_per_week: [8, 3, 2, 10, 9, 3, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [6, 4, 2, 9, 11, 1, 0, 0, 0, 0, 0, 0, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 35
-    distinct_repos: 8
+    pushes: 34
+    distinct_repos: 7
     active_days: 18
-    repos_not_owned: 6
+    repos_not_owned: 5
     not_owned_basenames: 2
-    not_owned_owners: 6
+    not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 1.9444
-  repo_per_active_day: 0.4444
-  not_owned_ratio: 0.7500
-  basename_concentration: 0.5000
+  push_per_day: 1.8889
+  repo_per_active_day: 0.3889
+  not_owned_ratio: 0.7143
+  basename_concentration: 0.4286
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -51,29 +51,29 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 35
-    distinct_repos: 8
-    pushes_per_repo: 4.3750
+    pushes: 34
+    distinct_repos: 7
+    pushes_per_repo: 4.8571
     active_days: 18
-    repos_not_owned: 6
+    repos_not_owned: 5
     not_owned_basenames: 2
-    not_owned_owners: 6
+    not_owned_owners: 5
 reasons:
   - "provenance: 2 vault signal(s) — pass"
   - "activity: 18 active days in 90d — pass"
@@ -84,7 +84,7 @@ repos:
     description: "这个仓库有1426个star，不信你试试"
     language: "Python"
     topics: []
-    stars_fact: 1414
+    stars_fact: 1413
     first_seen: null
     last_push: "2022-09-13"
   - name: "My-Easy-Pic-Bed"
@@ -92,7 +92,7 @@ repos:
     description: "一个轻量级的图床程序"
     language: "CSS"
     topics: []
-    stars_fact: 158
+    stars_fact: 157
     first_seen: null
     last_push: "2022-04-15"
   - name: "TextRecogn"
@@ -131,6 +131,6 @@ repos:
 
 # fslongjin
 
-35 pushes across 8 repositories on 18 active days in the last 90 days of public GitHub push activity.
+34 pushes across 7 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/fslongjin

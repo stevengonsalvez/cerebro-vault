@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [6, 12, 23, 8, 0, 16, 0, 0, 7, 15, 5, 3, 0]
+pushes_per_week: [9, 16, 18, 6, 1, 15, 0, 0, 7, 15, 5, 3, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 23
+    pushes: 24
     distinct_repos: 3
-    active_days: 8
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 95
+    pushes: 96
     distinct_repos: 15
-    active_days: 28
+    active_days: 29
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.3929
-  repo_per_active_day: 0.5357
+  push_per_day: 3.3103
+  repo_per_active_day: 0.5172
   not_owned_ratio: 0.1333
   basename_concentration: 0.2000
   shapes: []
@@ -49,91 +49,101 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 23
+    pushes: 24
     distinct_repos: 3
-    pushes_per_repo: 7.6667
-    active_days: 8
+    pushes_per_repo: 8.0000
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 95
+    pushes: 96
     distinct_repos: 15
-    pushes_per_repo: 6.3333
-    active_days: 28
+    pushes_per_repo: 6.4000
+    active_days: 29
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 28 active days in 90d — pass"
+  - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "portfolio"
-    title: "portfolio"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-01-13"
-  - name: "cohall"
-    title: "cohall"
-    description: "Let coding agents delegate work across your own devices."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 14
-    first_seen: null
-    last_push: "2026-12-04"
-  - name: "hyfrme"
-    title: "hyfrme"
-    description: "Cinematic motion components ported from Remotion to HyperFrames"
-    language: "HTML"
-    topics: []
-    stars_fact: 10
-    first_seen: null
-    last_push: "2026-12-03"
-  - name: "blippy"
-    title: "blippy"
-    description: "GitHub in your terminal"
-    language: "Rust"
-    topics: []
-    stars_fact: 28
-    first_seen: null
-    last_push: "2026-12-01"
   - name: "apstack"
     title: "apstack"
     description: "Agent skills for writing restrained code and finding real bugs to fix"
     language: null
     topics: []
-    stars_fact: 4
+    stars_fact: 5
     first_seen: null
     last_push: "2026-11-25"
-  - name: "relay"
-    title: "relay"
-    description: "Carry one coding task between Codex and OpenCode."
-    language: "TypeScript"
+  - name: "omarchy-radio-atlas"
+    title: "omarchy-radio-atlas"
+    description: "Explore live radio on a rotatable globe from the Omarchy bar."
+    language: "Python"
     topics:
-      - "cli"
-      - "codex"
-      - "coding-agents"
-      - "effect-ts"
-      - "opencode"
-    stars_fact: 4
+      - "internet-radio"
+      - "linux"
+      - "mpv"
+      - "omarchy"
+      - "omarchy-plugin"
+      - "quickshell"
+      - "radio-browser"
+      - "wayland"
+    stars_fact: 119
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-16"
+  - name: "cutroom"
+    title: "cutroom"
+    description: "A local video studio with native agents, visual review, script editing, and MCP."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "yt-music-gpui"
+    title: "yt-music-gpui"
+    description: "Native YouTube Music client for Linux and macOS, built with Rust and GPUI"
+    language: "Rust"
+    topics:
+      - "gpui"
+      - "linux"
+      - "macos"
+      - "music-player"
+      - "omarchy"
+      - "rust"
+      - "youtube-music"
+    stars_fact: 11
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "glass"
+    title: "glass"
+    description: "A streaming library for interactive browser previews"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "galley"
+    title: "galley"
+    description: "Render streaming AI replies in React. Reuse finished Markdown, code and custom components."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
 ---
 
 # AksharP5
 
-95 pushes across 15 repositories on 28 active days in the last 90 days of public GitHub push activity.
+96 pushes across 15 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AksharP5

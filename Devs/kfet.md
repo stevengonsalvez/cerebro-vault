@@ -9,14 +9,14 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "1be978947e68d1f2"
   - "98a2deac3e2f9725"
   - "9a8fde6cfa9ab68c"
   - "b949a65ff91f9791"
   - "e9879ff70aa53e1e"
-pushes_per_week: [11, 5, 11, 7, 4, 8, 0, 0, 1, 1, 0, 0, 0]
+pushes_per_week: [8, 10, 7, 6, 5, 7, 0, 0, 1, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -33,16 +33,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 48
+    pushes: 45
     distinct_repos: 9
-    active_days: 24
+    active_days: 23
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.0000
-  repo_per_active_day: 0.3750
+  push_per_day: 1.9565
+  repo_per_active_day: 0.3913
   not_owned_ratio: 0.0000
   basename_concentration: 0.1111
   shapes: []
@@ -69,18 +69,26 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 48
+    pushes: 45
     distinct_repos: 9
-    pushes_per_repo: 5.3333
-    active_days: 24
+    pushes_per_repo: 5.0000
+    active_days: 23
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 5 vault signal(s) — pass"
-  - "activity: 24 active days in 90d — pass"
+  - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "tui"
+    title: "tui"
+    description: "Small, dependency-light terminal UI toolkit in Go: ANSI parsing, grapheme-aware wrapping, key/keybinding parsing (legacy + Kitty), inline images, overlay render loop."
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-08"
   - name: "zulip-seal"
     title: "zulip-seal"
     description: "Sealed Zulip content: zb1 envelopes, topic tokens, key files (Go library)"
@@ -104,7 +112,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-16"
   - name: "slack-acp"
     title: "slack-acp"
     description: "Standalone Slack bot relaying threads to ACP-speaking agents (fir, claude-code, etc.)"
@@ -112,7 +120,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-12"
   - name: "poe-acp"
     title: "poe-acp"
     description: "HTTP relay between Poe server bots and ACP-speaking agents"
@@ -120,24 +128,11 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
-  - name: "zulip-acp"
-    title: "zulip-acp"
-    description: "Zulip relay for ACP coding agents — bridges a self-hosted Zulip server to fir/Claude Code over stdio"
-    language: "Go"
-    topics:
-      - "acp"
-      - "ai-agents"
-      - "chatops"
-      - "golang"
-      - "zulip"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-12"
 ---
 
 # kfet
 
-48 pushes across 9 repositories on 24 active days in the last 90 days of public GitHub push activity.
+45 pushes across 9 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kfet

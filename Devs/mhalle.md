@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [5, 12, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [5, 12, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,6 +82,14 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "spl-brain-atlas"
+    title: "spl-brain-atlas"
+    description: "Draft of the SPL Multi-modal brain atlas"
+    language: null
+    topics: []
+    stars_fact: 23
+    first_seen: null
+    last_push: "2017-12-12"
   - name: "haversack"
     title: "haversack"
     description: "Medical-image segmentation models, many families behind one door - TotalSegmentator, MOOSE, MRSegmentator, stock nnU-Net and more - on MPS, CUDA or CPU, with a CLI and a local REST server"
@@ -113,7 +121,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-13"
   - name: "qtilab"
     title: "qtilab"
     description: null
@@ -122,14 +130,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-07"
-  - name: "tractline"
-    title: "tractline"
-    description: "Accelerated modular tractography pipelines."
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-30"
 ---
 
 # mhalle

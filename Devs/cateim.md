@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [5, 3, 3, 1, 2, 0, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [6, 3, 2, 1, 2, 0, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,14 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "DIY"
-    title: "DIY"
-    description: "Repositório de projetos DIY para resolver problemas reais com tecnologia de baixo custo. Sem frescura, só solução. 🛠️💡🚀"
-    language: "Shell"
+  - name: "adguard"
+    title: "adguard"
+    description: "Public iOS DoH profile installer for Self-Labs AdGuard Home"
+    language: "HTML"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-13"
   - name: "drive-sync"
     title: "drive-sync"
     description: "Omarchy app (Qt 6, QML) that shows and controls the rclone bisync of ~/Drive with Google Drive: a window, a bar widget and a CLI"
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-16"
   - name: "cateim.github.io"
     title: "cateim.github.io"
     description: "User site: project list and the Search Console check for cateim.github.io"
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-14"
+    last_push: "2026-12-16"
   - name: "cups"
     title: "cups"
     description: "Multi-arch CUPS print server for Ubuntu and Debian: turns any USB printer into an AirPrint network printer. Rebuilt every Sunday, published only when a package actually changed."
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 4
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-13"
   - name: "waveshares3"
     title: "waveshares3"
     description: "Jade DIY Waveshare S3"

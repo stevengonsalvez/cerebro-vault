@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [0, 1, 3, 5, 7, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 0, 3, 5, 7, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -88,7 +88,6 @@ repos:
       - "backtesting"
       - "candlestick-chart"
       - "charting"
-      - "charts"
       - "claude-code"
       - "crypto"
       - "cryptocurrency"
@@ -97,71 +96,16 @@ repos:
       - "mcp"
       - "mcp-server"
       - "open-source"
+      - "pinescript"
       - "stock-market"
       - "stocks"
       - "technical-analysis"
       - "trading"
       - "trading-tools"
       - "tradingview-alternative"
-    stars_fact: 57
+    stars_fact: 79
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "vesper"
-    title: "vesper"
-    description: "All-in-one AI coding agent for your terminal and desktop. Plans, edits, checks its work, undoes, reviews diffs. MCP, skills, 17 providers or offline with Ollama."
-    language: "Python"
-    topics:
-      - "agent-harness"
-      - "ai-agent"
-      - "ai-coding"
-      - "ai-coding-assistant"
-      - "claude-code-alternative"
-      - "cli"
-      - "coding-agent"
-      - "coding-agents"
-      - "desktop-app"
-      - "developer-tools"
-      - "electron"
-      - "langchain"
-      - "langgraph"
-      - "llm"
-      - "mcp"
-      - "mcp-client"
-      - "ollama"
-      - "open-source"
-      - "python"
-      - "terminal"
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-12-07"
-  - name: "boost"
-    title: "boost"
-    description: "Free, open source Mac menu bar app for memory and disk. See what uses your RAM, keep a week of history, pause idle apps, find large files, and uninstall cleanly. No network access."
-    language: "Swift"
-    topics:
-      - "appcleaner-alternative"
-      - "apple-silicon"
-      - "cleanmymac-alternative"
-      - "disk-cleaner"
-      - "homebrew-cask"
-      - "large-files"
-      - "macos"
-      - "macos-app"
-      - "macos-utility"
-      - "memory-cleaner"
-      - "memory-management"
-      - "menu-bar-app"
-      - "menubar"
-      - "open-source"
-      - "ram-cleaner"
-      - "swap"
-      - "swift"
-      - "swiftui"
-      - "system-monitor"
-      - "uninstaller"
-    stars_fact: 31
-    first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-17"
   - name: "mudroom"
     title: "mudroom"
     description: "Run Claude Code, Codex and other coding agents in a local VM on a clone of your project, then review their changes like a pull request. Mac app, CLI for Linux and Windows."
@@ -187,9 +131,65 @@ repos:
       - "swift"
       - "swiftui"
       - "virtualization"
-    stars_fact: 22
+    stars_fact: 24
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-16"
+  - name: "boost"
+    title: "boost"
+    description: "Free, open source Mac menu bar app for memory and disk. See what uses your RAM, keep a week of history, pause idle apps, find large files, and uninstall cleanly. No network access."
+    language: "Swift"
+    topics:
+      - "appcleaner-alternative"
+      - "apple-silicon"
+      - "cleanmymac-alternative"
+      - "disk-cleaner"
+      - "homebrew-cask"
+      - "large-files"
+      - "macos"
+      - "macos-app"
+      - "macos-utility"
+      - "memory-cleaner"
+      - "memory-management"
+      - "menu-bar-app"
+      - "menubar"
+      - "open-source"
+      - "ram-cleaner"
+      - "swap"
+      - "swift"
+      - "swiftui"
+      - "system-monitor"
+      - "uninstaller"
+    stars_fact: 32
+    first_seen: null
+    last_push: "2026-12-10"
+  - name: "vesper"
+    title: "vesper"
+    description: "All-in-one AI coding agent for your terminal and desktop. Plans, edits, checks its work, undoes, reviews diffs. MCP, skills, 17 providers or offline with Ollama."
+    language: "Python"
+    topics:
+      - "agent-harness"
+      - "ai-agent"
+      - "ai-coding"
+      - "ai-coding-assistant"
+      - "claude-code-alternative"
+      - "cli"
+      - "coding-agent"
+      - "coding-agents"
+      - "desktop-app"
+      - "developer-tools"
+      - "electron"
+      - "langchain"
+      - "langgraph"
+      - "llm"
+      - "mcp"
+      - "mcp-client"
+      - "ollama"
+      - "open-source"
+      - "python"
+      - "terminal"
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-12-10"
   - name: "SMUhub"
     title: "SMUhub"
     description: "The private home of SMU students"
@@ -197,7 +197,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-16"
   - name: "narrata"
     title: "narrata"
     description: "Free, open-source alternative to Speechify. Reads PDFs, EPUBs and web pages aloud with word highlighting; the voice runs in your browser. Web app and Chrome extension."
@@ -225,7 +225,7 @@ repos:
       - "webgpu"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-09"
 ---
 
 # Kernel-Hunter

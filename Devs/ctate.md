@@ -11,40 +11,40 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "0dadaefdea9260e5"
   - "23746973c38c4e68"
   - "401c6af5b51d16a5"
-pushes_per_week: [13, 43, 25, 62, 50, 66, 1, 1, 6, 9, 6, 7, 5]
+pushes_per_week: [16, 41, 46, 39, 66, 50, 2, 0, 7, 8, 6, 9, 4]
 windows:
   "7d":
-    pushes: 5
-    distinct_repos: 3
-    active_days: 2
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 1
-  "30d":
-    pushes: 28
+    pushes: 6
     distinct_repos: 4
-    active_days: 13
+    active_days: 3
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
+  "30d":
+    pushes: 28
+    distinct_repos: 5
+    active_days: 13
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 1
   "90d":
     pushes: 294
-    distinct_repos: 8
+    distinct_repos: 9
     active_days: 49
-    repos_not_owned: 8
-    not_owned_basenames: 8
+    repos_not_owned: 9
+    not_owned_basenames: 9
     not_owned_owners: 1
 automation:
   state: "clear"
   push_per_day: 6.0000
-  repo_per_active_day: 0.1633
+  repo_per_active_day: 0.1837
   not_owned_ratio: 1.0000
-  basename_concentration: 0.1250
+  basename_concentration: 0.1111
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -53,28 +53,28 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
-    distinct_repos: 3
-    pushes_per_repo: 1.6667
-    active_days: 2
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 1
-  "30d":
-    pushes: 28
+    pushes: 6
     distinct_repos: 4
-    pushes_per_repo: 7.0000
-    active_days: 13
+    pushes_per_repo: 1.5000
+    active_days: 3
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
+  "30d":
+    pushes: 28
+    distinct_repos: 5
+    pushes_per_repo: 5.6000
+    active_days: 13
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 1
   "90d":
     pushes: 294
-    distinct_repos: 8
-    pushes_per_repo: 36.7500
+    distinct_repos: 9
+    pushes_per_repo: 32.6667
     active_days: 49
-    repos_not_owned: 8
-    not_owned_basenames: 8
+    repos_not_owned: 9
+    not_owned_basenames: 9
     not_owned_owners: 1
 reasons:
   - "provenance: 3 vault signal(s) — pass"
@@ -86,7 +86,7 @@ repos:
     description: "Generate 3D models with AI"
     language: "TypeScript"
     topics: []
-    stars_fact: 287
+    stars_fact: 288
     first_seen: null
     last_push: "2026-02-05"
   - name: "openui"
@@ -142,6 +142,6 @@ repos:
 
 # ctate
 
-294 pushes across 8 repositories on 49 active days in the last 90 days of public GitHub push activity.
+294 pushes across 9 repositories on 49 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ctate

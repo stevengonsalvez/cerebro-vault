@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4f795faf4eede06c"
-pushes_per_week: [0, 0, 3, 2, 20, 25, 0, 0, 1, 1, 0, 0, 0]
+pushes_per_week: [0, 2, 1, 2, 27, 18, 0, 0, 1, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,46 +77,19 @@ reasons:
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "autopilot-dev"
-    title: "autopilot-dev"
-    description: "DSH PTC 许愿式开发插件 · Semantic Anchors + Worker ↔ Advisor + 证据驱动验收"
-    language: "JavaScript"
-    topics:
-      - "ai-agents"
-      - "claude-code"
-      - "multi-agent"
-      - "workflow-template"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-29"
-  - name: "Embodied-Harness-Daily"
-    title: "Embodied-Harness-Daily"
-    description: "Embodied agent harness research radar: evidence-grounded discovery, pattern cards, and local review"
+  - name: "softparent-cfm"
+    title: "softparent-cfm"
+    description: "Code and trained weights for: Probabilistic Bathymetric Fusion Under Nonuniform Survey Coverage and Coarse-Product Mismatch (SoftParent-CFM)"
     language: "Python"
     topics:
-      - "ai-agents"
-      - "arxiv-daily"
-      - "embodied-ai"
-      - "humanoid-robot"
-      - "llm-agents"
-      - "paper-recommendation"
-      - "pattern-mining"
-      - "research-radar"
-      - "robot-learning"
-      - "robot-manipulation"
-      - "vision-language-navigation"
-      - "vla"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-08"
-  - name: "open-scientist"
-    title: "open-scientist"
-    description: "Open Scientist 0.4: ResearchStudio idea_spark backbone + research-taste selection layers (innovation lens, gap-code filter, problem selection) for Claude Code"
-    language: "Python"
-    topics: []
+      - "bathymetry"
+      - "conditional-flow-matching"
+      - "generative-model"
+      - "remote-sensing"
+      - "seafloor"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-13"
+    last_push: "2026-12-13"
   - name: "HarnessRSI-Daily"
     title: "HarnessRSI-Daily"
     description: "Daily radar for harness-level recursive self-improvement (RSI): self-evolving / self-improving LLM agent papers scored with quote-backed evidence, research-pattern cards, and paper posters. arXiv daily · awesome list · 递归自我改进"
@@ -142,9 +115,51 @@ repos:
       - "self-evolving-agents"
       - "self-improving-agents"
       - "skill-library"
-    stars_fact: 4
+    stars_fact: 5
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-16"
+  - name: "poteto-wish-coding"
+    title: "poteto-wish-coding"
+    description: "Poteto Wish Coding · An independent wish-driven development template for native DSH PTC, with asynchronous advisors, visual polish and evidence-based review."
+    language: "JavaScript"
+    topics:
+      - "ai-agents"
+      - "dsh"
+      - "multi-agent"
+      - "visual-polish"
+      - "wish-driven-development"
+      - "workflow-template"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "Embodied-Harness-Daily"
+    title: "Embodied-Harness-Daily"
+    description: "Embodied agent harness research radar: evidence-grounded discovery, pattern cards, and local review"
+    language: "Python"
+    topics:
+      - "ai-agents"
+      - "arxiv-daily"
+      - "embodied-ai"
+      - "humanoid-robot"
+      - "llm-agents"
+      - "paper-recommendation"
+      - "pattern-mining"
+      - "research-radar"
+      - "robot-learning"
+      - "robot-manipulation"
+      - "vision-language-navigation"
+      - "vla"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "open-scientist"
+    title: "open-scientist"
+    description: "Open Scientist 0.4: ResearchStudio idea_spark backbone + research-taste selection layers (innovation lens, gap-code filter, problem selection) for Claude Code"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-13"
   - name: "ugra-rgbd-robust"
     title: "ugra-rgbd-robust"
     description: "Missing Is Not Zero: well-posed modality removal for RGB-D segmentation robustness. A removal-equivalence criterion with an inference-time test, plus 293 SHA-256-verified result artifacts the paper's headline table recomputes from."
@@ -163,18 +178,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-16"
-  - name: "design-card-atlas"
-    title: "design-card-atlas"
-    description: "Citadel 视觉设计卡：给 3D 场景、镜头与 UI 的参考图册（光 · 尺度 · 材质 · 镜头 · 排版）"
-    language: "Python"
-    topics:
-      - "reference"
-      - "threejs"
-      - "visual-design"
-      - "webgl"
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-12-08"
 ---
 
 # CrepuscularIRIS

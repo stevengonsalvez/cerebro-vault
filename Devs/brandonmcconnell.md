@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [2, 0, 3, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 2, 1, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 7
-    distinct_repos: 4
-    active_days: 6
+    pushes: 6
+    distinct_repos: 3
+    active_days: 5
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.1667
-  repo_per_active_day: 0.6667
-  not_owned_ratio: 0.5000
-  basename_concentration: 0.2500
+  push_per_day: 1.2000
+  repo_per_active_day: 0.6000
+  not_owned_ratio: 0.6667
+  basename_concentration: 0.3333
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,26 +65,39 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 7
-    distinct_repos: 4
-    pushes_per_repo: 1.7500
-    active_days: 6
+    pushes: 6
+    distinct_repos: 3
+    pushes_per_repo: 2.0000
+    active_days: 5
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 6 active days in 90d — pass"
+  - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "render-hooks"
+    title: "render-hooks"
+    description: "Inline render-block-stable React hooks"
+    language: "TypeScript"
+    topics:
+      - "context"
+      - "hooks"
+      - "hooks-api-react"
+      - "react"
+      - "reactdom"
+    stars_fact: 412
+    first_seen: null
+    last_push: "2025-05-16"
   - name: "geld"
     title: "geld"
     description: "Browser extension to hide tests when reviewing PRs on Github"
     language: "TypeScript"
     topics: []
-    stars_fact: 127
+    stars_fact: 128
     first_seen: null
-    last_push: "2026-11-28"
+    last_push: "2026-12-17"
   - name: "brandonmcconnell"
     title: "brandonmcconnell"
     description: "Welcome to the repo for my GitHub profile. Feel free to fork, and if you want to support me, please visit me on BuyMeACoffee @ https://www.buymeacoffee.com/brandonmcconnell"
@@ -92,7 +105,7 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-15"
   - name: "bible"
     title: "bible"
     description: null
@@ -117,23 +130,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-12"
-  - name: "render-hooks"
-    title: "render-hooks"
-    description: "Inline render-block-stable React hooks"
-    language: "TypeScript"
-    topics:
-      - "context"
-      - "hooks"
-      - "hooks-api-react"
-      - "react"
-      - "reactdom"
-    stars_fact: 412
-    first_seen: null
-    last_push: "2025-05-16"
 ---
 
 # brandonmcconnell
 
-7 pushes across 4 repositories on 6 active days in the last 90 days of public GitHub push activity.
+6 pushes across 3 repositories on 5 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/brandonmcconnell

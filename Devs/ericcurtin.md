@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [17, 50, 44, 37, 4, 2, 0, 0, 2, 2, 0, 0, 0]
+pushes_per_week: [16, 53, 43, 34, 4, 2, 0, 0, 2, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
-    distinct_repos: 3
-    active_days: 3
+    pushes: 2
+    distinct_repos: 2
+    active_days: 2
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 158
+    pushes: 156
     distinct_repos: 40
-    active_days: 35
+    active_days: 34
     repos_not_owned: 13
     not_owned_basenames: 9
     not_owned_owners: 10
 automation:
   state: "clear"
-  push_per_day: 4.5143
-  repo_per_active_day: 1.1429
+  push_per_day: 4.5882
+  repo_per_active_day: 1.1765
   not_owned_ratio: 0.3250
   basename_concentration: 0.1000
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
-    distinct_repos: 3
+    pushes: 2
+    distinct_repos: 2
     pushes_per_repo: 1.0000
-    active_days: 3
+    active_days: 2
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 158
+    pushes: 156
     distinct_repos: 40
-    pushes_per_repo: 3.9500
-    active_days: 35
+    pushes_per_repo: 3.9000
+    active_days: 34
     repos_not_owned: 13
     not_owned_basenames: 9
     not_owned_owners: 10
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 35 active days in 90d — pass"
+  - "activity: 34 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "vllm-vulkan"
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-14"
   - name: "falabichos"
     title: "falabichos"
     description: "Falabichos: a Pokemon Red/Blue-style game that teaches European Portuguese to English speakers. Rust, Bevy, open source."
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-13"
   - name: "nvsystemd"
     title: "nvsystemd"
     description: "NVRC-style GPU microVM init built from stock systemd unit files (Fedora and CentOS Stream 10 bases), benchmarked against NVIDIA/nvrc"
@@ -129,6 +129,6 @@ repos:
 
 # ericcurtin
 
-158 pushes across 40 repositories on 35 active days in the last 90 days of public GitHub push activity.
+156 pushes across 40 repositories on 34 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ericcurtin

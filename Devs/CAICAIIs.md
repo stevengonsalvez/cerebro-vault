@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [9, 5, 3, 6, 2, 0, 0, 0, 0, 1, 1, 0, 0]
+pushes_per_week: [7, 4, 3, 6, 2, 0, 0, 0, 0, 1, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 27
+    pushes: 24
     distinct_repos: 3
-    active_days: 19
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.4211
-  repo_per_active_day: 0.1579
+  push_per_day: 1.3333
+  repo_per_active_day: 0.1667
   not_owned_ratio: 0.0000
   basename_concentration: 0.3333
   shapes: []
@@ -65,26 +65,34 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 27
+    pushes: 24
     distinct_repos: 3
-    pushes_per_repo: 9.0000
-    active_days: 19
+    pushes_per_repo: 8.0000
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "CAICAIIs"
     title: "CAICAIIs"
     description: null
-    language: null
+    language: "JavaScript"
     topics: []
     stars_fact: 6
     first_seen: null
-    last_push: "2026-10-31"
+    last_push: "2026-12-15"
+  - name: "mooncake-master-bench-tracker"
+    title: "mooncake-master-bench-tracker"
+    description: "Automated daily A/B performance tracker, CPU hotspot profiler, and regression reporter for Mooncake Master (master_trace_bench)"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
   - name: "caicaiis.cc-releases"
     title: "caicaiis.cc-releases"
     description: null
@@ -117,18 +125,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2025-09-28"
-  - name: "po_extra"
-    title: "po_extra"
-    description: "平台推文内容提取爬虫，接入llm技术处理"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2025-09-07"
 ---
 
 # CAICAIIs
 
-27 pushes across 3 repositories on 19 active days in the last 90 days of public GitHub push activity.
+24 pushes across 3 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/CAICAIIs

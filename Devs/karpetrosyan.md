@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [4, 1, 3, 1, 1, 2, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [4, 1, 3, 1, 2, 1, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,6 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "http-snapshot"
-    title: "http-snapshot"
-    description: "pytest plugin that snapshots requests made with popular Python HTTP clients."
-    language: "Python"
-    topics: []
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-02-24"
   - name: "hishel"
     title: "hishel"
     description: "Elegant HTTP Caching for Python"
@@ -101,7 +93,7 @@ repos:
       - "web"
       - "web-cache"
       - "web-caching"
-    stars_fact: 422
+    stars_fact: 425
     first_seen: null
     last_push: "2026-12-05"
   - name: "httpx-aiohttp"
@@ -113,9 +105,17 @@ repos:
       - "http"
       - "http-client"
       - "httpx"
-    stars_fact: 51
+    stars_fact: 52
     first_seen: null
     last_push: "2026-12-05"
+  - name: "http-snapshot"
+    title: "http-snapshot"
+    description: "pytest plugin that snapshots requests made with popular Python HTTP clients."
+    language: "Python"
+    topics: []
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-02-24"
   - name: "uv-vscode"
     title: "uv-vscode"
     description: "A Visual Studio Code extension with support for the Uv package manager."

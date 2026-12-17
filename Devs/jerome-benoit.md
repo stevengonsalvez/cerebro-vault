@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [33, 76, 36, 21, 7, 9, 0, 1, 2, 6, 0, 3, 0]
+pushes_per_week: [34, 79, 31, 21, 11, 5, 1, 1, 1, 6, 0, 3, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 9
-    distinct_repos: 7
-    active_days: 7
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
+  "30d":
+    pushes: 10
+    distinct_repos: 8
+    active_days: 8
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
   "90d":
     pushes: 194
-    distinct_repos: 18
+    distinct_repos: 19
     active_days: 42
-    repos_not_owned: 6
-    not_owned_basenames: 5
-    not_owned_owners: 4
+    repos_not_owned: 7
+    not_owned_basenames: 6
+    not_owned_owners: 5
 automation:
   state: "clear"
   push_per_day: 4.6190
-  repo_per_active_day: 0.4286
-  not_owned_ratio: 0.3333
-  basename_concentration: 0.1667
+  repo_per_active_day: 0.4524
+  not_owned_ratio: 0.3684
+  basename_concentration: 0.1579
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,29 +49,29 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 9
-    distinct_repos: 7
-    pushes_per_repo: 1.2857
-    active_days: 7
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
+  "30d":
+    pushes: 10
+    distinct_repos: 8
+    pushes_per_repo: 1.2500
+    active_days: 8
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
   "90d":
     pushes: 194
-    distinct_repos: 18
-    pushes_per_repo: 10.7778
+    distinct_repos: 19
+    pushes_per_repo: 10.2105
     active_days: 42
-    repos_not_owned: 6
-    not_owned_basenames: 5
-    not_owned_owners: 4
+    repos_not_owned: 7
+    not_owned_basenames: 6
+    not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 42 active days in 90d — pass"
@@ -82,9 +82,9 @@ repos:
     description: "Freqtrade FreqAI strategies"
     language: "Python"
     topics: []
-    stars_fact: 65
+    stars_fact: 64
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-14"
   - name: "ts-eslint-no-unsafe-class-instance-assignment-repro"
     title: "ts-eslint-no-unsafe-class-instance-assignment-repro"
     description: "Minimal reproduction: @typescript-eslint/no-unsafe-class-instance-assignment false positive on winston transports"
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-11"
   - name: "dotfiles"
     title: "dotfiles"
     description: "dotfiles"
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-17"
   - name: "sap-ai-provider"
     title: "sap-ai-provider"
     description: "Vercel AI Provider for running LLMs on SAP BTP using AI Core"
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 6
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
   - name: "benchmarks-js"
     title: "benchmarks-js"
     description: "JS code pattern benchmarks"
@@ -116,7 +116,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-17"
   - name: "e-mobility-charging-stations-simulator"
     title: "e-mobility-charging-stations-simulator"
     description: "OCPP-J charging stations simulator"
@@ -133,6 +133,6 @@ repos:
 
 # jerome-benoit
 
-194 pushes across 18 repositories on 42 active days in the last 90 days of public GitHub push activity.
+194 pushes across 19 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jerome-benoit

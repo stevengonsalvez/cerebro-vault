@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-09T07:07:16.045844+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "f8a707d9ac993687"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -102,9 +102,26 @@ repos:
       - "video-analysis"
       - "video-understanding"
       - "whisper"
-    stars_fact: 2396
+    stars_fact: 2445
     first_seen: "2026-07-03T06:00:07.569198+00:00"
-    last_push: "2026-12-04"
+    last_push: "2026-12-15"
+  - name: "solar-atlas-gesture"
+    title: "solar-atlas-gesture"
+    description: "Pinch from Saturn until the Solar System becomes a dot — then keep going, to the nearby stars, the Milky Way and the Local Group. A hand-gesture browser atlas: MediaPipe + Three.js, NASA data, EN/中文. Works with mouse or a camera-free tour too."
+    language: "HTML"
+    topics:
+      - "computer-vision"
+      - "creative-coding"
+      - "gesture-recognition"
+      - "hand-tracking"
+      - "mediapipe"
+      - "nasa"
+      - "solar-system"
+      - "threejs"
+      - "webgl"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-09-07"
   - name: "claude-memory-framework"
     title: "claude-memory-framework"
     description: "Give Claude Code a structured business memory — 7 categories, why+how-to-apply pattern, session hooks. 讓 Claude Code 記住你的生意，不只是 code。"
@@ -165,23 +182,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-23"
-  - name: "solar-atlas-gesture"
-    title: "solar-atlas-gesture"
-    description: "Pinch from Saturn until the Solar System becomes a dot — then keep going, to the nearby stars, the Milky Way and the Local Group. A hand-gesture browser atlas: MediaPipe + Three.js, NASA data, EN/中文. Works with mouse or a camera-free tour too."
-    language: "HTML"
-    topics:
-      - "computer-vision"
-      - "creative-coding"
-      - "gesture-recognition"
-      - "hand-tracking"
-      - "mediapipe"
-      - "nasa"
-      - "solar-system"
-      - "threejs"
-      - "webgl"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-07"
 ---
 
 # HUANGCHIHHUNGLeo

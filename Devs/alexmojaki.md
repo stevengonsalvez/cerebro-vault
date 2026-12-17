@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [0, 1, 0, 3, 6, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 2, 1, 6, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,27 +77,6 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "futurecoder"
-    title: "futurecoder"
-    description: "100% free and interactive Python course for beginners"
-    language: "Python"
-    topics:
-      - "education"
-      - "learning"
-      - "learning-by-doing"
-      - "python"
-    stars_fact: 1566
-    first_seen: null
-    last_push: "2026-05-09"
-  - name: "executing"
-    title: "executing"
-    description: "Get information about what a Python frame is currently doing, particularly the AST node being executed"
-    language: "Python"
-    topics:
-      - "python"
-    stars_fact: 406
-    first_seen: null
-    last_push: "2026-11-30"
   - name: "snoop"
     title: "snoop"
     description: "A powerful set of Python debugging tools, based on PySnooper"
@@ -108,9 +87,55 @@ repos:
       - "debugging-tools"
       - "logging"
       - "python"
-    stars_fact: 1462
+    stars_fact: 1463
     first_seen: null
-    last_push: "2026-07-18"
+    last_push: "2026-12-10"
+  - name: "futurecoder"
+    title: "futurecoder"
+    description: "100% free and interactive Python course for beginners"
+    language: "Python"
+    topics:
+      - "education"
+      - "learning"
+      - "learning-by-doing"
+      - "python"
+    stars_fact: 1571
+    first_seen: null
+    last_push: "2026-05-09"
+  - name: "heartrate"
+    title: "heartrate"
+    description: "Simple real time visualisation of the execution of a Python program."
+    language: "Python"
+    topics:
+      - "debugger"
+      - "python"
+      - "visualization"
+    stars_fact: 1840
+    first_seen: null
+    last_push: "2021-11-13"
+  - name: "birdseye"
+    title: "birdseye"
+    description: "Graphical Python debugger which lets you easily view the values of all evaluated expressions"
+    language: "JavaScript"
+    topics:
+      - "ast"
+      - "birdseye"
+      - "debugger"
+      - "debugging"
+      - "python"
+      - "python-debugger"
+    stars_fact: 1775
+    first_seen: null
+    last_push: "2026-12-10"
+  - name: "executing"
+    title: "executing"
+    description: "Get information about what a Python frame is currently doing, particularly the AST node being executed"
+    language: "Python"
+    topics:
+      - "python"
+    stars_fact: 406
+    first_seen: null
+    last_push: "2026-12-10"
   - name: "sorcery"
     title: "sorcery"
     description: "Dark magic delights in Python"
@@ -125,39 +150,7 @@ repos:
       - "python3"
     stars_fact: 430
     first_seen: null
-    last_push: "2021-11-11"
-  - name: "birdseye"
-    title: "birdseye"
-    description: "Graphical Python debugger which lets you easily view the values of all evaluated expressions"
-    language: "JavaScript"
-    topics:
-      - "ast"
-      - "birdseye"
-      - "debugger"
-      - "debugging"
-      - "python"
-      - "python-debugger"
-    stars_fact: 1774
-    first_seen: null
-    last_push: "2026-01-11"
-  - name: "quiggles"
-    title: "quiggles"
-    description: "Android app for drawing symmetrical patterns"
-    language: "Kotlin"
-    topics:
-      - "android"
-      - "android-app"
-      - "android-application"
-      - "art"
-      - "drawing"
-      - "drawing-app"
-      - "fun"
-      - "kotlin"
-      - "kotlin-android"
-      - "leisure"
-    stars_fact: 7
-    first_seen: null
-    last_push: "2024-12-07"
+    last_push: "2026-12-15"
 ---
 
 # alexmojaki

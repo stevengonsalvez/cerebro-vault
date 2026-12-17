@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4d1450729e6ff44d"
 pushes_per_week: [3, 4, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,22 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "langchao"
+    title: "langchao"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2021-10-19"
+  - name: "astryx-nsh"
+    title: "astryx-nsh"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
   - name: "pi-extensions"
     title: "pi-extensions"
     description: "My pi-agent extensions"
@@ -100,7 +116,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
   - name: "Fling"
     title: "Fling"
     description: "Vim-style macOS window manager"
@@ -109,22 +125,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-07-06"
-  - name: "mini-vue"
-    title: "mini-vue"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2022-10-29"
-  - name: "mafs-vue"
-    title: "mafs-vue"
-    description: "Vue component for interactive math, vue implement of mafs"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 8
-    first_seen: null
-    last_push: "2025-10-29"
 ---
 
 # faga295

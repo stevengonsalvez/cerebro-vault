@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "a8880d67c967e370"
-pushes_per_week: [9, 30, 63, 40, 34, 34, 1, 5, 1, 7, 2, 3, 1]
+pushes_per_week: [13, 35, 60, 34, 45, 23, 2, 4, 1, 7, 2, 3, 1]
 windows:
   "7d":
     pushes: 1
@@ -22,9 +22,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 14
+    pushes: 13
     distinct_repos: 4
-    active_days: 8
+    active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -57,10 +57,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 14
+    pushes: 13
     distinct_repos: 4
-    pushes_per_repo: 3.5000
-    active_days: 8
+    pushes_per_repo: 3.2500
+    active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -77,21 +77,6 @@ reasons:
   - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "marmot"
-    title: "marmot"
-    description: "A Go compiler built on MLIR and LLVM: small, fast native executables from unchanged Go code"
-    language: "Go"
-    topics:
-      - "cgo"
-      - "compiler"
-      - "go"
-      - "golang"
-      - "llvm"
-      - "mlir"
-      - "native-code"
-    stars_fact: 194
-    first_seen: null
-    last_push: "2026-12-09"
   - name: "tuios"
     title: "tuios"
     description: "A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this repo. tuios has no X/Twitter account."
@@ -117,9 +102,56 @@ repos:
       - "tui"
       - "window-manager"
       - "zellij-alternative"
-    stars_fact: 6936
+    stars_fact: 6992
     first_seen: "2026-10-06T06:00:56.718163+00:00"
-    last_push: "2026-12-09"
+    last_push: "2026-12-17"
+  - name: "golars"
+    title: "golars"
+    description: "Pure-Go DataFrames modeled on polars, built on Apache Arrow. No cgo."
+    language: "Go"
+    topics: []
+    stars_fact: 30
+    first_seen: null
+    last_push: "2026-10-09"
+  - name: "marmot"
+    title: "marmot"
+    description: "A Go compiler built on MLIR and LLVM: small, fast native executables from unchanged Go code"
+    language: "Go"
+    topics:
+      - "cgo"
+      - "compiler"
+      - "go"
+      - "golang"
+      - "llvm"
+      - "mlir"
+      - "native-code"
+    stars_fact: 216
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "tuios-history"
+    title: "tuios-history"
+    description: "The history of tuios, from the first commit, in 3D terminal cells. history.tuios.dev"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "webterm"
+    title: "webterm"
+    description: "An embeddable browser terminal built on xterm.js, with kitty graphics, a clipboard that works on insecure origins, and reference-checked unicode widths."
+    language: "TypeScript"
+    topics:
+      - "browser-terminal"
+      - "kitty-graphics"
+      - "pty"
+      - "terminal"
+      - "typescript"
+      - "webgl"
+      - "xterm"
+      - "xterm-js"
+    stars_fact: 9
+    first_seen: null
+    last_push: "2026-10-26"
   - name: "goplz"
     title: "goplz"
     description: "A fast, light Go language server: one shared daemon for every editor"
@@ -127,41 +159,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-09"
-  - name: "quickjs"
-    title: "quickjs"
-    description: "CGO-free Go bindings for QuickJS-ng, a modern ES2023+ JavaScript engine. Uses WebAssembly and wazero for pure Go execution without any C dependencies."
-    language: "C"
-    topics: []
-    stars_fact: 7
-    first_seen: null
-    last_push: "2025-12-29"
-  - name: "goated"
-    title: "goated"
-    description: "Go stdlib bindings for Python - Write Python, Get Go Speed"
-    language: "Python"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-03-27"
-  - name: "scraped"
-    title: "scraped"
-    description: "A fast, parallelized CLI tool that scrapes web pages and converts them to markdown with an interactive TUI browser."
-    language: "Go"
-    topics:
-      - "bubbletea"
-      - "cli"
-      - "go"
-      - "golang"
-      - "html-to-markdown"
-      - "markdown"
-      - "scraper"
-      - "terminal"
-      - "tui"
-      - "web-scraper"
-    stars_fact: 21
-    first_seen: null
-    last_push: "2026-04-24"
+    last_push: "2026-12-13"
 ---
 
 # Gaurav-Gosain

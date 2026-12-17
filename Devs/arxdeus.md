@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [10, 4, 8, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [10, 3, 9, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 29
-    distinct_repos: 7
-    active_days: 15
+    pushes: 28
+    distinct_repos: 6
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.9333
-  repo_per_active_day: 0.4667
+  push_per_day: 2.0000
+  repo_per_active_day: 0.4286
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1429
+  basename_concentration: 0.1667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,21 +65,21 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 29
-    distinct_repos: 7
-    pushes_per_repo: 4.1429
-    active_days: 15
+    pushes: 28
+    distinct_repos: 6
+    pushes_per_repo: 4.6667
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "xcross"
     title: "xcross"
-    description: "Build, sign and run Flutter & Compose Multiplatform iOS apps on a real iPhone from Windows or Linux. Hot reload, IDE debugging, TestFlight/App Store upload, CI/CD. No Mac, no Xcode."
+    description: "Build, sign and run iOS apps on a real iPhone from Windows or Linux. Hot reload, IDE debugging, TestFlight/App Store upload, CI/CD. No Mac, no Xcode."
     language: "Dart"
     topics:
       - "app-store-connect"
@@ -100,9 +100,9 @@ repos:
       - "testflight"
       - "windows"
       - "xcode"
-    stars_fact: 198
+    stars_fact: 245
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-17"
   - name: "typhon"
     title: "typhon"
     description: "Ahead-of-time compiler for a statically typed Python dialect. Python syntax, native binaries, built with Rust and LLVM."
@@ -130,7 +130,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-12"
   - name: "jcode-maki-migrator"
     title: "jcode-maki-migrator"
     description: "Move local session history between Maki and Jcode with a Rust CLI"
@@ -180,6 +180,6 @@ repos:
 
 # arxdeus
 
-29 pushes across 7 repositories on 15 active days in the last 90 days of public GitHub push activity.
+28 pushes across 6 repositories on 14 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/arxdeus

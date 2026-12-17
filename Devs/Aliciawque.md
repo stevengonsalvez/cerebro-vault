@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "1a4e40e8e8763b4b"
   - "dae9f02535f7c22f"
@@ -79,6 +79,30 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "blender-image-role-audit"
+    title: "blender-image-role-audit"
+    description: "Read-only Blender material audit for images shared between color and raw data inputs."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "note-evidence-gate"
+    title: "note-evidence-gate"
+    description: "Verify that smaller Markdown note responses retain required evidence."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
+  - name: "meshopt-sidecar-audit"
+    title: "meshopt-sidecar-audit"
+    description: "Check glTF Meshopt fallback sidecars before shipping a GLB bundle."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "udim-delivery-check"
     title: "udim-delivery-check"
     description: "Verify every required UDIM texture file before handing off an asset."
@@ -103,30 +127,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-09"
-  - name: "terrain-seam-audit"
-    title: "terrain-seam-audit"
-    description: "Check paired terrain tile seams for position gaps and normal jumps."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-05"
-  - name: "gltf-anchor-contract"
-    title: "gltf-anchor-contract"
-    description: "Check named glTF scene anchors for world-space position drift."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-30"
-  - name: "asset-download-guard"
-    title: "asset-download-guard"
-    description: "A Python CLI that validates HTTPS assets before replacing a local file."
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-29"
 ---
 
 # Aliciawque

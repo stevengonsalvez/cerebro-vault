@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4f795faf4eede06c"
-pushes_per_week: [0, 4, 9, 7, 1, 4, 0, 0, 1, 1, 0, 0, 0]
+pushes_per_week: [0, 6, 7, 7, 4, 1, 0, 0, 1, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,53 +77,34 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "VerifyLoop"
-    title: "VerifyLoop"
-    description: "Git-aware checks for AI coding agents. Hooks for Claude Code, Codex, Gemini, Kimi and Qwen. Muse Code wrapper, bounded retries and local HTML reports. No runtime dependencies."
+  - name: "tierdecay"
+    title: "tierdecay"
+    description: "Use past coding results in each repository to identify tasks that a less expensive model can handle. Works with existing model routers."
     language: "JavaScript"
     topics:
+      - "agent-skills"
+      - "agents-md"
       - "ai-agents"
+      - "ai-coding"
       - "claude-code"
-      - "codex-cli"
-      - "coding-agents"
+      - "cost-optimization"
       - "developer-tools"
-      - "gemini-cli"
-      - "git-hooks"
-      - "kimi-code"
-      - "muse-code"
-      - "nodejs"
-      - "qwen-code"
-      - "test-automation"
-      - "verification"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-07"
-  - name: "claude-inc"
-    title: "claude-inc"
-    description: "Structured project workflows for Claude Code. Published v1.5.1: 54 skill manuals / 8 departments. Development source: 64 / 9, with peer CEO, CTO and CAIO."
-    language: "Python"
-    topics:
-      - "agentic-ai"
-      - "agentic-workflow"
-      - "ai-agents"
-      - "ai-orchestration"
-      - "automation"
-      - "claude"
-      - "claude-code"
-      - "claude-code-plugin"
-      - "claude-skills"
-      - "developer-tools"
+      - "finops"
       - "generative-ai"
+      - "google-antigravity"
       - "llm"
-      - "multi-agent"
-      - "multi-agent-systems"
-      - "productivity"
-    stars_fact: 23
+      - "llm-finops"
+      - "llmops"
+      - "mcp"
+      - "model-context-protocol"
+      - "model-routing"
+      - "openai-codex"
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-11-08"
   - name: "open-shadow-ai"
     title: "open-shadow-ai"
-    description: "Self-hosted Shadow AI discovery and governance. Evidence-first visibility across network, endpoints, Active Directory and Entra ID."
+    description: "Self-hosted discovery of AI tools across networks and devices. See which tools are installed and where there is evidence of actual use."
     language: "Python"
     topics:
       - "active-directory"
@@ -144,10 +125,82 @@ repos:
       - "shadow-ai"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-08"
+    last_push: "2026-12-13"
+  - name: "VerifyLoop"
+    title: "VerifyLoop"
+    description: "Run project checks after an AI coding agent edits files. Flag weakened test thresholds and request corrections when checks fail."
+    language: "JavaScript"
+    topics:
+      - "ai-agents"
+      - "claude-code"
+      - "codex-cli"
+      - "coding-agents"
+      - "developer-tools"
+      - "gemini-cli"
+      - "git-hooks"
+      - "kimi-code"
+      - "muse-code"
+      - "nodejs"
+      - "qwen-code"
+      - "test-automation"
+      - "verification"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "grafana-llmops-forge"
+    title: "grafana-llmops-forge"
+    description: "Generate Grafana dashboards and alerts from existing telemetry to investigate LLM costs, token usage and model quality."
+    language: "Python"
+    topics:
+      - "agent-skills"
+      - "ai-governance"
+      - "ai-observability"
+      - "claude-code"
+      - "claude-skills"
+      - "eu-ai-act"
+      - "finops"
+      - "generative-ai"
+      - "grafana"
+      - "grafana-dashboards"
+      - "iso-42001"
+      - "litellm"
+      - "llm-finops"
+      - "llm-observability"
+      - "llmops"
+      - "nist-ai-rmf"
+      - "opentelemetry"
+      - "prometheus"
+      - "sre"
+      - "vllm"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "claude-inc"
+    title: "claude-inc"
+    description: "Reusable workflows for Claude Code and other coding agents. Plan a release, review a design or resolve conflicting business data."
+    language: "Python"
+    topics:
+      - "agentic-ai"
+      - "agentic-workflow"
+      - "ai-agents"
+      - "ai-orchestration"
+      - "automation"
+      - "claude"
+      - "claude-code"
+      - "claude-code-plugin"
+      - "claude-skills"
+      - "developer-tools"
+      - "generative-ai"
+      - "llm"
+      - "multi-agent"
+      - "multi-agent-systems"
+      - "productivity"
+    stars_fact: 23
+    first_seen: null
+    last_push: "2026-12-15"
   - name: "ai-factory"
     title: "ai-factory"
-    description: "Open-source control plane for enterprise AI operations, agent governance, human approvals, and hybrid model routing."
+    description: "Review AI agent actions, inspect the evidence behind each decision and track model usage and token costs in one workspace."
     language: "Python"
     topics:
       - "agent-orchestration"
@@ -164,43 +217,7 @@ repos:
       - "threejs"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-07"
-  - name: "ftp-deploy-mcp"
-    title: "ftp-deploy-mcp"
-    description: "MCP server for FTP/FTPS/SFTP deployment, inspection and transfer. Local confinement, host-key pinning, read-only mode and dry runs; optional durable workflow with verified promotion, confirmation and rollback. EN/FR."
-    language: "JavaScript"
-    topics:
-      - "ai-agents"
-      - "ai-coding"
-      - "claude"
-      - "claude-code"
-      - "cursor"
-      - "deployment"
-      - "deployment-automation"
-      - "devops"
-      - "filezilla"
-      - "ftp"
-      - "ftps"
-      - "mcp"
-      - "mcp-server"
-      - "mcp-tools"
-      - "model-context-protocol"
-      - "nodejs"
-      - "secure-deployment"
-      - "sftp"
-      - "shared-hosting"
-      - "windsurf"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-02"
-  - name: "AnswerLineage"
-    title: "AnswerLineage"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-14"
 ---
 
 # alebgl77

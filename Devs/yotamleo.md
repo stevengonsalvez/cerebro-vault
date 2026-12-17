@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "dc9094c987231bcf"
-pushes_per_week: [108, 116, 131, 148, 73, 91, 0, 3, 3, 9, 3, 3, 0]
+pushes_per_week: [112, 126, 129, 133, 91, 73, 2, 1, 3, 9, 3, 3, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 15
+    pushes: 1
     distinct_repos: 1
-    active_days: 9
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "30d":
+    pushes: 16
+    distinct_repos: 1
+    active_days: 10
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 688
+    pushes: 686
     distinct_repos: 4
     active_days: 48
     repos_not_owned: 2
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 14.3333
+  push_per_day: 14.2917
   repo_per_active_day: 0.0833
   not_owned_ratio: 0.5000
   basename_concentration: 0.5000
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 15
+    pushes: 1
     distinct_repos: 1
-    pushes_per_repo: 15.0000
-    active_days: 9
+    pushes_per_repo: 1.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "30d":
+    pushes: 16
+    distinct_repos: 1
+    pushes_per_repo: 16.0000
+    active_days: 10
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 688
+    pushes: 686
     distinct_repos: 4
-    pushes_per_repo: 172.0000
+    pushes_per_repo: 171.5000
     active_days: 48
     repos_not_owned: 2
     not_owned_basenames: 2
@@ -89,6 +89,6 @@ repos:
 
 # yotamleo
 
-688 pushes across 4 repositories on 48 active days in the last 90 days of public GitHub push activity.
+686 pushes across 4 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/yotamleo

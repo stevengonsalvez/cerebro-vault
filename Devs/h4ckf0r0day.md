@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "f467fac388ed8e8c"
 pushes_per_week: [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -91,9 +91,9 @@ repos:
       - "playwright"
       - "puppeteer"
       - "rust"
-    stars_fact: 39427
+    stars_fact: 41633
     first_seen: "2026-08-09T06:00:06.171858+00:00"
-    last_push: "2026-12-09"
+    last_push: "2026-12-17"
   - name: "awesome-ai-web-scraping"
     title: "awesome-ai-web-scraping"
     description: "A curated list of AI-powered web scraping tools, LLM-friendly crawlers, MCP servers, and infrastructure for turning the web into data."
@@ -105,25 +105,9 @@ repos:
       - "llm"
       - "scraping"
       - "web-scraping"
-    stars_fact: 140
+    stars_fact: 144
     first_seen: null
     last_push: "2026-05-18"
-  - name: "obscura-benchmark"
-    title: "obscura-benchmark"
-    description: "Obscura browser benchmark"
-    language: "Python"
-    topics: []
-    stars_fact: 14
-    first_seen: null
-    last_push: "2026-10-04"
-  - name: "h4ckf0r0day"
-    title: "h4ckf0r0day"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-05-16"
   - name: "reCaptchaV3-Invisible-Solver"
     title: "reCaptchaV3-Invisible-Solver"
     description: "reCaptcha V3 Invisible Solver"
@@ -132,9 +116,25 @@ repos:
       - "captcha"
       - "recaptcha"
       - "solver"
-    stars_fact: 65
+    stars_fact: 66
     first_seen: null
     last_push: "2026-04-04"
+  - name: "h4ckf0r0day"
+    title: "h4ckf0r0day"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-05-16"
+  - name: "obscura-benchmark"
+    title: "obscura-benchmark"
+    description: "Obscura browser benchmark"
+    language: "Python"
+    topics: []
+    stars_fact: 14
+    first_seen: null
+    last_push: "2026-10-04"
 ---
 
 # h4ckf0r0day

@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "29dc868a13d9ac7a"
   - "ef1d62b18b98cdd0"
-pushes_per_week: [33, 23, 37, 21, 10, 5, 0, 0, 1, 2, 0, 1, 1]
+pushes_per_week: [33, 21, 39, 17, 12, 3, 0, 0, 1, 2, 0, 1, 1]
 windows:
   "7d":
     pushes: 1
@@ -24,23 +24,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
-    distinct_repos: 3
-    active_days: 4
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 4
+    distinct_repos: 2
+    active_days: 3
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 134
+    pushes: 130
     distinct_repos: 17
-    active_days: 33
+    active_days: 32
     repos_not_owned: 11
     not_owned_basenames: 4
     not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 4.0606
-  repo_per_active_day: 0.5152
+  push_per_day: 4.0625
+  repo_per_active_day: 0.5312
   not_owned_ratio: 0.6471
   basename_concentration: 0.4706
   shapes: []
@@ -59,24 +59,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
-    distinct_repos: 3
-    pushes_per_repo: 1.6667
-    active_days: 4
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 4
+    distinct_repos: 2
+    pushes_per_repo: 2.0000
+    active_days: 3
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 134
+    pushes: 130
     distinct_repos: 17
-    pushes_per_repo: 7.8824
-    active_days: 33
+    pushes_per_repo: 7.6471
+    active_days: 32
     repos_not_owned: 11
     not_owned_basenames: 4
     not_owned_owners: 8
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 33 active days in 90d — pass"
+  - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pulsar-io-examples"
@@ -131,6 +131,6 @@ repos:
 
 # nicoloboschi
 
-134 pushes across 17 repositories on 33 active days in the last 90 days of public GitHub push activity.
+130 pushes across 17 repositories on 32 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nicoloboschi

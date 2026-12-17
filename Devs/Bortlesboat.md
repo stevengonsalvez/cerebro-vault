@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
   - "dae9f02535f7c22f"
@@ -79,6 +79,17 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Bortlesboat"
+    title: "Bortlesboat"
+    description: "FP&A work sample with a budget variance analysis, an editable Excel forecast and a recommendation for budget owners."
+    language: "Python"
+    topics:
+      - "developer-portfolio"
+      - "github-profile"
+      - "profile-readme"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "bitcoin-protocol-guide"
     title: "bitcoin-protocol-guide"
     description: "Bitcoin protocol internals — UTXOs, Script, SegWit, Taproot, Ordinals. Real transaction examples with CLI verification."
@@ -120,7 +131,7 @@ repos:
       - "self-hosted"
     stars_fact: 6
     first_seen: null
-    last_push: "2026-11-04"
+    last_push: "2026-12-13"
   - name: "hypelens"
     title: "hypelens"
     description: "Open-source Hyperliquid wallet analyzer"
@@ -164,7 +175,7 @@ repos:
       - "self-hosted"
     stars_fact: 5
     first_seen: null
-    last_push: "2026-11-03"
+    last_push: "2026-12-13"
   - name: "firstcut"
     title: "firstcut"
     description: "First Cut public website and publishing policies."
@@ -173,22 +184,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-14"
-  - name: "x402-seller-testkit"
-    title: "x402-seller-testkit"
-    description: "Seller-side x402 conformance and regression harness."
-    language: "TypeScript"
-    topics:
-      - "cli"
-      - "conformance"
-      - "harness"
-      - "payments"
-      - "seller"
-      - "testing"
-      - "typescript"
-      - "x402"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-08"
 ---
 
 # Bortlesboat

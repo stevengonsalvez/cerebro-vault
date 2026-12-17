@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [0, 1, 0, 1, 0, 3, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 0, 1, 1, 2, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,17 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "dotfiles"
+    title: "dotfiles"
+    description: "My dotfiles, heyyyy"
+    language: "Lua"
+    topics:
+      - "dotfiles"
+      - "neovim"
+      - "tmux"
+    stars_fact: 50
+    first_seen: null
+    last_push: "2026-07-03"
   - name: "good-repo"
     title: "good-repo"
     description: "Preeeeetty, pretty good"
@@ -93,17 +104,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-13"
-  - name: "dotfiles"
-    title: "dotfiles"
-    description: "My dotfiles, heyyyy"
-    language: "Lua"
-    topics:
-      - "dotfiles"
-      - "neovim"
-      - "tmux"
-    stars_fact: 49
-    first_seen: null
-    last_push: "2026-07-03"
   - name: "adamdotdev"
     title: "adamdotdev"
     description: "personal site at https://adam.dev"

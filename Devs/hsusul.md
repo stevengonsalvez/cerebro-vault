@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [2, 2, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 1, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,12 +79,12 @@ reasons:
 repos:
   - name: "lore"
     title: "lore"
-    description: "Local archive of your Claude Code and Codex sessions, plus reviewed long-term memory for coding agents and a doctor for their skill folders. Runs offline; no accounts."
+    description: "Long-term memory for your coding agents, learned from the corrections you already gave them. Runs offline; no accounts."
     language: "Rust"
     topics: []
     stars_fact: 107
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-09"
   - name: "das-hyperdas"
     title: "das-hyperdas"
     description: null

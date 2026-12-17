@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "3eacb4655aba2497"
 pushes_per_week: [3, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,22 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ds4-v41-m3ultra"
+    title: "ds4-v41-m3ultra"
+    description: "DeepSeek V4.1 Flash on the Apple M3 Ultra: Metal decode and prefill kernels, DSpark speculative decoding, KV disk store. Built on antirez/ds4 (upstream base bd66c40)."
+    language: "C"
+    topics: []
+    stars_fact: 14
+    first_seen: null
+    last_push: "2026-11-02"
+  - name: "libfprint-mafp"
+    title: "libfprint-mafp"
+    description: "Open-source Linux fingerprint driver for the Microarray MAFP8800 SPI sensor (GPD MicroPC 2 and others)"
+    language: "C"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "pennyroyal-qwen38-flash-optimized"
     title: "pennyroyal-qwen38-flash-optimized"
     description: "Fastest SM120 inference stack for Qwen3.8-Flash-Next (NVFP4) on a single NVIDIA RTX PRO 6000 Blackwell (96 GB), built on Penny Royal v3.1.7"
@@ -85,14 +101,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-03"
-  - name: "ds4-v41-m3ultra"
-    title: "ds4-v41-m3ultra"
-    description: "DeepSeek V4.1 Flash on the Apple M3 Ultra: Metal decode and prefill kernels, DSpark speculative decoding, KV disk store. Built on antirez/ds4 (upstream base bd66c40)."
-    language: "C"
-    topics: []
-    stars_fact: 13
-    first_seen: null
-    last_push: "2026-11-02"
   - name: "LocalLLMMailScreener"
     title: "LocalLLMMailScreener"
     description: "Node.js (ESM) service that polls Gmail, sends each new email to a local OpenAI-compatible LLM, and optionally forwards summarized mobile notifications based on the LLMs assessment of importance via Twilio SMS or Pushover (emergency mode). Includes a lightweight dashboard and JSON status API."
@@ -117,14 +125,6 @@ repos:
     stars_fact: 8
     first_seen: null
     last_push: "2026-04-13"
-  - name: "skills"
-    title: "skills"
-    description: "Custom Claude Code skills"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-20"
 ---
 
 # IngeniousIdiocy

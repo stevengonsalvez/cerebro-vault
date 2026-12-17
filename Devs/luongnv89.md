@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "98a99d0df7599b35"
-pushes_per_week: [63, 30, 20, 26, 13, 2, 2, 0, 5, 5, 1, 0, 0]
+pushes_per_week: [63, 29, 16, 24, 13, 2, 2, 0, 5, 5, 1, 0, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
     pushes: 9
-    distinct_repos: 7
+    distinct_repos: 8
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 167
-    distinct_repos: 39
+    pushes: 161
+    distinct_repos: 38
     active_days: 39
     repos_not_owned: 9
     not_owned_basenames: 9
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 4.2821
-  repo_per_active_day: 1.0000
-  not_owned_ratio: 0.2308
-  basename_concentration: 0.0513
+  push_per_day: 4.1282
+  repo_per_active_day: 0.9744
+  not_owned_ratio: 0.2368
+  basename_concentration: 0.0526
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
     pushes: 9
-    distinct_repos: 7
-    pushes_per_repo: 1.2857
+    distinct_repos: 8
+    pushes_per_repo: 1.1250
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 167
-    distinct_repos: 39
-    pushes_per_repo: 4.2821
+    pushes: 161
+    distinct_repos: 38
+    pushes_per_repo: 4.2368
     active_days: 39
     repos_not_owned: 9
     not_owned_basenames: 9
@@ -144,6 +144,6 @@ repos:
 
 # luongnv89
 
-167 pushes across 39 repositories on 39 active days in the last 90 days of public GitHub push activity.
+161 pushes across 38 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/luongnv89

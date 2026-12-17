@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "3eacb4655aba2497"
 pushes_per_week: [2, 3, 2, 1, 2, 0, 0, 0, 0, 0, 1, 0, 0]
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 52
     first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-14"
   - name: "ietf-draft"
     title: "ietf-draft"
     description: "IETF draft editor page deployment dir"

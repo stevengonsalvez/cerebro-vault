@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "fb0827c68cc0b5d0"
-pushes_per_week: [3, 5, 22, 1, 2, 8, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 6, 20, 1, 2, 8, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -100,9 +100,22 @@ repos:
       - "qwen"
       - "qwen3"
       - "swift"
-    stars_fact: 681
+    stars_fact: 683
     first_seen: "2026-09-02T06:00:06.666008+00:00"
-    last_push: "2026-12-07"
+    last_push: "2026-12-14"
+  - name: "trump-dial"
+    title: "trump-dial"
+    description: "I gave Qwen4 a volume knob for Donald Trump. Code, all 936 main answers, controls and a native Splash replication."
+    language: "Python"
+    topics:
+      - "activation-steering"
+      - "apple-silicon"
+      - "mechanistic-interpretability"
+      - "mlx"
+      - "qwen4"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "figma-community-plugins"
     title: "figma-community-plugins"
     description: "A collection of trusted community plugins for Figma."
@@ -143,19 +156,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-02"
-  - name: "aven"
-    title: "aven"
-    description: "Claude Computer Use desktop app built with Tauri and the Vercel AI SDK."
-    language: "TypeScript"
-    topics:
-      - "agents"
-      - "ai"
-      - "claude"
-      - "claude-3-5-sonnet"
-      - "claude-ai"
-    stars_fact: 16
-    first_seen: null
-    last_push: "2024-10-28"
 ---
 
 # carloslfu

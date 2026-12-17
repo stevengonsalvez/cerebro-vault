@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [8, 6, 1, 4, 0, 3, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [14, 0, 2, 3, 0, 3, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -93,9 +93,17 @@ repos:
       - "printing"
       - "scanner"
       - "self-hosted"
-    stars_fact: 8
+    stars_fact: 47
     first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-15"
+  - name: "ai-memory-lite"
+    title: "ai-memory-lite"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "esp32-webremote"
     title: "esp32-webremote"
     description: "Wi-Fi web remote for Android TV, smart projectors and stubborn set-top boxes. Flash an ESP32-S3, plug it into the HDMI device's USB port, open the device's web UI from any phone or laptop, control it like a remote: arrows, OK, home, back, media keys, mouse, keyboard, custom buttons."
@@ -135,14 +143,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-12"
-  - name: "portfolio"
-    title: "portfolio"
-    description: "Source of giovanni.dev.br"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-13"
 ---
 
 # giovannirco

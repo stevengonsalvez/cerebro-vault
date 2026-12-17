@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "541318303a272608"
   - "d1946b21c02e5fa5"
-pushes_per_week: [9, 1, 0, 3, 1, 3, 0, 0, 2, 0, 0, 0, 0]
+pushes_per_week: [5, 1, 0, 3, 1, 3, 0, 2, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -31,16 +31,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 19
+    pushes: 15
     distinct_repos: 10
-    active_days: 11
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.7273
-  repo_per_active_day: 0.9091
+  push_per_day: 1.6667
+  repo_per_active_day: 1.1111
   not_owned_ratio: 0.0000
   basename_concentration: 0.1000
   shapes: []
@@ -67,18 +67,37 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 19
+    pushes: 15
     distinct_repos: 10
-    pushes_per_repo: 1.9000
-    active_days: 11
+    pushes_per_repo: 1.5000
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "goofish-cli"
+    title: "goofish-cli"
+    description: "闲鱼 CLI · 原生支持 MCP · 为 AI Agent 而生 | Goofish (Xianyu) automation CLI · MCP-ready · Built for AI Agents"
+    language: "Python"
+    topics:
+      - "ai-agent"
+      - "automation"
+      - "claude"
+      - "cli"
+      - "goofish"
+      - "mcp"
+      - "mcp-server"
+      - "python"
+      - "typer"
+      - "websocket"
+      - "xianyu"
+    stars_fact: 574
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "ai-engineering-from-scratch-zh"
     title: "ai-engineering-from-scratch-zh"
     description: "Agent工程师最全学习路径 · 从零精通 AI 工程 · 20 阶段 542 课 · 中文全量翻译 + 配套站点 + 动画讲解视频 · 如何成为 AI Agent 工程师的修成指南"
@@ -104,44 +123,9 @@ repos:
       - "reinforcement-learning"
       - "transformers"
       - "tutorial"
-    stars_fact: 1398
+    stars_fact: 1414
     first_seen: null
-    last_push: "2026-12-07"
-  - name: "goofish-cli"
-    title: "goofish-cli"
-    description: "闲鱼 CLI · 原生支持 MCP · 为 AI Agent 而生 | Goofish (Xianyu) automation CLI · MCP-ready · Built for AI Agents"
-    language: "Python"
-    topics:
-      - "ai-agent"
-      - "automation"
-      - "claude"
-      - "cli"
-      - "goofish"
-      - "mcp"
-      - "mcp-server"
-      - "python"
-      - "typer"
-      - "websocket"
-      - "xianyu"
-    stars_fact: 548
-    first_seen: null
-    last_push: "2026-12-01"
-  - name: "self-hosted-vpn"
-    title: "self-hosted-vpn"
-    description: "Domainless single-tenant VPS proxy skill (VLESS Reality + Hysteria2, Let's Encrypt IP cert subscriptions, and slot-decoupled desktop/mobile routing)"
-    language: "Python"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-17"
-  - name: "weixin_search_mcp"
-    title: "weixin_search_mcp"
-    description: "微信公众号搜索，及文章内容获取，大模型mcp服务"
-    language: "Python"
-    topics: []
-    stars_fact: 208
-    first_seen: null
-    last_push: "2026-08-17"
+    last_push: "2026-12-16"
   - name: "Loomic"
     title: "Loomic"
     description: "Open-source AI canvas design agent — alternative to Lovart / CapCut Video Studio / Canva AI. Chat-driven image & video generation on an infinite canvas."
@@ -167,9 +151,17 @@ repos:
       - "text-to-video"
       - "typescript"
       - "video-generation"
-    stars_fact: 333
+    stars_fact: 336
     first_seen: null
     last_push: "2026-09-30"
+  - name: "weixin_search_mcp"
+    title: "weixin_search_mcp"
+    description: "微信公众号搜索，及文章内容获取，大模型mcp服务"
+    language: "Python"
+    topics: []
+    stars_fact: 209
+    first_seen: null
+    last_push: "2026-08-17"
   - name: "open-tag"
     title: "open-tag"
     description: "Open-source, self-hostable alternative to Claude Tag — a Slack-style workspace where your team and its AI agents (Claude Code, Codex, GitHub Copilot, and more) work as teammates in channels, threads, DMs, and shared tasks. Your data stays on your machines."
@@ -195,10 +187,18 @@ repos:
     stars_fact: 221
     first_seen: null
     last_push: "2026-08-22"
+  - name: "self-hosted-vpn"
+    title: "self-hosted-vpn"
+    description: "Domainless single-tenant VPS proxy skill (VLESS Reality + Hysteria2, Let's Encrypt IP cert subscriptions, and slot-decoupled desktop/mobile routing)"
+    language: "Python"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-11-17"
 ---
 
 # fancyboi999
 
-19 pushes across 10 repositories on 11 active days in the last 90 days of public GitHub push activity.
+15 pushes across 10 repositories on 9 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/fancyboi999

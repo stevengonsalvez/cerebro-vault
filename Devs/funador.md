@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-02T07:04:57.186876+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "1437405ffd8a6211"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -82,7 +82,7 @@ repos:
     description: "Social authentication with React and Node"
     language: "TypeScript"
     topics: []
-    stars_fact: 263
+    stars_fact: 262
     first_seen: null
     last_push: "2026-07-13"
   - name: "claude-code-merge-queue"

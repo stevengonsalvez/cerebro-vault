@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "1c2c00360e1569ed"
-pushes_per_week: [3, 7, 7, 3, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 6, 7, 3, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -97,9 +97,25 @@ repos:
       - "ratatui"
       - "structural-diff"
       - "syntax-aware-diff"
-    stars_fact: 1595
+    stars_fact: 1618
     first_seen: "2026-11-02T07:00:34.552516+00:00"
-    last_push: "2026-12-08"
+    last_push: "2026-12-16"
+  - name: "language-learning"
+    title: "language-learning"
+    description: "Language learning web app"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-10-10"
+  - name: "omnidiff-vscode"
+    title: "omnidiff-vscode"
+    description: "VSCode Plugin for OmniDiff"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 9
+    first_seen: null
+    last_push: "2026-12-16"
   - name: "detect-big-tech"
     title: "detect-big-tech"
     description: "Library that tries its best to detect if it is running on a Big Tech machine"
@@ -108,14 +124,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-07"
-  - name: "omnidiff-vscode"
-    title: "omnidiff-vscode"
-    description: "VSCode Plugin for OmniDiff"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-12-02"
   - name: "gentoo-overlay"
     title: "gentoo-overlay"
     description: "Gentoo ebuild repository for OmniDiff, the content-aware diff tool"
@@ -131,15 +139,7 @@ repos:
     topics: []
     stars_fact: 12
     first_seen: null
-    last_push: "2026-12-07"
-  - name: "omnidiff.nvim"
-    title: "omnidiff.nvim"
-    description: "NeoVim plugin for omnidiff"
-    language: "Lua"
-    topics: []
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-10-10"
+    last_push: "2026-12-17"
 ---
 
 # ivankovic

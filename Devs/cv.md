@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [21, 20, 11, 24, 15, 0, 0, 0, 1, 4, 0, 1, 0]
+pushes_per_week: [17, 18, 14, 21, 15, 0, 0, 0, 1, 4, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 97
+    pushes: 91
     distinct_repos: 9
-    active_days: 32
+    active_days: 31
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.0312
-  repo_per_active_day: 0.2812
+  push_per_day: 2.9355
+  repo_per_active_day: 0.2903
   not_owned_ratio: 0.3333
   basename_concentration: 0.2222
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 97
+    pushes: 91
     distinct_repos: 9
-    pushes_per_repo: 10.7778
-    active_days: 32
+    pushes_per_repo: 10.1111
+    active_days: 31
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 32 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pi-action"
@@ -82,7 +82,7 @@ repos:
     description: "GitHub Action to invoke the PI coding agent on issues and PRs via comment triggers"
     language: "TypeScript"
     topics: []
-    stars_fact: 46
+    stars_fact: 47
     first_seen: null
     last_push: "2026-11-24"
   - name: "music-assistant-mqtt"
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-11"
   - name: "pit"
     title: "pit"
     description: "Give Pi one typed tool instead of a toolbox."
@@ -107,7 +107,7 @@ repos:
       - "typescript"
     stars_fact: 23
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-14"
   - name: "kotatsu"
     title: "kotatsu"
     description: "Glue-free, hardware-free kotatsu (Japanese heated table) CNC-cut from 18 mm birch plywood: parametric Python generator, DXFs, web viewer"
@@ -126,7 +126,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-11"
   - name: "mcs"
     title: "mcs"
     description: "CLI tool for controlling Mazda Connected Services vehicles"
@@ -134,11 +134,11 @@ repos:
     topics: []
     stars_fact: 6
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-11"
 ---
 
 # cv
 
-97 pushes across 9 repositories on 32 active days in the last 90 days of public GitHub push activity.
+91 pushes across 9 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cv

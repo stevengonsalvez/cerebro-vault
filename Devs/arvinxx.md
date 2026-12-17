@@ -9,22 +9,22 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "51d6155061d60774"
-pushes_per_week: [44, 98, 66, 74, 20, 14, 0, 1, 4, 7, 0, 1, 0]
+pushes_per_week: [46, 103, 62, 70, 22, 12, 0, 1, 4, 7, 0, 1, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 8
+    pushes: 9
     distinct_repos: 2
-    active_days: 3
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
@@ -49,18 +49,18 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 8
+    pushes: 9
     distinct_repos: 2
-    pushes_per_repo: 4.0000
-    active_days: 3
+    pushes_per_repo: 4.5000
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
@@ -77,6 +77,17 @@ reasons:
   - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "umi-chrome-extensions-template"
+    title: "umi-chrome-extensions-template"
+    description: "基于 Umi 的 Chrome 插件开发模板"
+    language: "TypeScript"
+    topics:
+      - "chrome-extension"
+      - "template"
+      - "umi"
+    stars_fact: 69
+    first_seen: null
+    last_push: "2022-11-27"
   - name: "dumi-theme-antd-style"
     title: "dumi-theme-antd-style"
     description: "dumi-theme for antd-style site"
@@ -112,7 +123,7 @@ repos:
       - "semantic-release-config"
     stars_fact: 238
     first_seen: null
-    last_push: "2024-08-23"
+    last_push: "2026-12-10"
   - name: "user-journey-map-template"
     title: "user-journey-map-template"
     description: "用户旅程地图使用模板"
@@ -129,14 +140,6 @@ repos:
     stars_fact: 57
     first_seen: null
     last_push: "2022-12-03"
-  - name: "arvinxx"
-    title: "arvinxx"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2025-07-31"
 ---
 
 # arvinxx

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "4a45ac7a449df20e"
 pushes_per_week: [1, 1, 1, 4, 1, 2, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,16 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "doc2go"
+    title: "doc2go"
+    description: "Your Go project's documentation, to-go."
+    language: "Go"
+    topics:
+      - "documentation"
+      - "golang"
+    stars_fact: 121
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "git-spice"
     title: "git-spice"
     description: "Manage stacked Git branches"
@@ -84,9 +94,9 @@ repos:
     topics:
       - "developer-tools"
       - "git"
-    stars_fact: 789
+    stars_fact: 790
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-14"
   - name: "requiredfield"
     title: "requiredfield"
     description: "Go linter that checks for required fields in structs."
@@ -97,16 +107,6 @@ repos:
     stars_fact: 35
     first_seen: null
     last_push: "2026-11-11"
-  - name: "doc2go"
-    title: "doc2go"
-    description: "Your Go project's documentation, to-go."
-    language: "Go"
-    topics:
-      - "documentation"
-      - "golang"
-    stars_fact: 120
-    first_seen: null
-    last_push: "2026-11-30"
   - name: "goldmark-mermaid"
     title: "goldmark-mermaid"
     description: "Mermaid diagram support for Goldmark Markdown parser."
@@ -117,7 +117,7 @@ repos:
       - "mermaidjs"
     stars_fact: 63
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-17"
   - name: "cardamom"
     title: "cardamom"
     description: "Work tracker for agents with visibility for humans."
@@ -125,7 +125,7 @@ repos:
     topics: []
     stars_fact: 8
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-16"
   - name: "stitchmd-action"
     title: "stitchmd-action"
     description: "Stitch together Markdown files with stitchmd."

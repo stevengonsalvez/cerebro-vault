@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [2, 1, 1, 0, 0, 1, 0, 0, 0, 0, 1, 2, 0]
+pushes_per_week: [2, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 2
   "90d":
-    pushes: 8
+    pushes: 7
     distinct_repos: 4
-    active_days: 8
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
   push_per_day: 1.0000
-  repo_per_active_day: 0.5000
+  repo_per_active_day: 0.5714
   not_owned_ratio: 0.5000
   basename_concentration: 0.7500
   shapes: []
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 2
   "90d":
-    pushes: 8
+    pushes: 7
     distinct_repos: 4
-    pushes_per_repo: 2.0000
-    active_days: 8
+    pushes_per_repo: 1.7500
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "GitNexus"
@@ -83,9 +83,9 @@ repos:
     description: "GitNexus: The Zero-Server Code Intelligence Engine"
     language: "TypeScript"
     topics: []
-    stars_fact: 49111
+    stars_fact: 49189
     first_seen: "2026-08-29T06:00:06.818585+00:00"
-    last_push: "2026-12-09"
+    last_push: "2026-12-16"
   - name: "SmartStoneAI"
     title: "SmartStoneAI"
     description: "SmartStoneAI: Revolutionize project planning with GPT-4 powered intelligence. This AI assistant transforms complex project descriptions into clear, actionable milestones. Featuring dynamic time allocation, interactive refinement, and persistent SQLite storage. Built with FastAPI, React, and LangChain for seamless AI integration."
@@ -130,6 +130,6 @@ repos:
 
 # abhigyanpatwari
 
-8 pushes across 4 repositories on 8 active days in the last 90 days of public GitHub push activity.
+7 pushes across 4 repositories on 7 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/abhigyanpatwari

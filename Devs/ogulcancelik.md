@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "576c6507cbdd1cf3"
   - "c87b77df69f1bb71"
-pushes_per_week: [3, 7, 5, 4, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [4, 6, 6, 3, 0, 0, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,6 +79,30 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "pi-extensions"
+    title: "pi-extensions"
+    description: "Extensions for pi, the terminal-based coding agent"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 589
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "unity-bridge"
+    title: "unity-bridge"
+    description: "Minimal HTTP bridge for AI-driven Unity Editor control. Single C# file, no dependencies."
+    language: "C#"
+    topics: []
+    stars_fact: 55
+    first_seen: null
+    last_push: "2026-03-23"
+  - name: "agent-skills"
+    title: "agent-skills"
+    description: "Small, opinionated, agent-agnostic skills for coding agents"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 85
+    first_seen: null
+    last_push: "2026-10-23"
   - name: "herdr-browser"
     title: "herdr-browser"
     description: "Render a real Chromium view inside a Herdr pane and drive it over CDP."
@@ -91,17 +115,9 @@ repos:
       - "herdr-plugin"
       - "kitty-graphics"
       - "terminal"
-    stars_fact: 364
+    stars_fact: 367
     first_seen: null
     last_push: "2026-08-22"
-  - name: "pi-extensions"
-    title: "pi-extensions"
-    description: "Extensions for pi, the terminal-based coding agent"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 586
-    first_seen: null
-    last_push: "2026-11-04"
   - name: "claudify"
     title: "claudify"
     description: "AI-powered Spotify playlist generator using Claude API. Create personalized playlists from text prompts or transform your liked songs into curated collections. Seamlessly blends AI creativity with music discovery."
@@ -116,22 +132,6 @@ repos:
     stars_fact: 35
     first_seen: null
     last_push: "2024-07-22"
-  - name: "unity-bridge"
-    title: "unity-bridge"
-    description: "Minimal HTTP bridge for AI-driven Unity Editor control. Single C# file, no dependencies."
-    language: "C#"
-    topics: []
-    stars_fact: 53
-    first_seen: null
-    last_push: "2026-03-23"
-  - name: "agent-skills"
-    title: "agent-skills"
-    description: "Small, opinionated, agent-agnostic skills for coding agents"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 84
-    first_seen: null
-    last_push: "2026-10-23"
   - name: "herdr-plugin-github-start"
     title: "herdr-plugin-github-start"
     description: "Herdr plugin that starts Codex or Claude from a GitHub issue, PR, or discussion"

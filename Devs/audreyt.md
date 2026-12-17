@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [10, 10, 11, 5, 0, 0, 0, 0, 0, 2, 0, 0, 1]
+pushes_per_week: [11, 13, 8, 4, 0, 0, 0, 0, 0, 2, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,22 +77,40 @@ reasons:
   - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "civic.ai"
-    title: "civic.ai"
-    description: "A governance framework by Audrey Tang and Dr Caroline Emmer De Albuquerque Green that translates Joan Tronto's care ethics into six machine-codeable design primitives for Civic AI — bounded, place-specific AI stewards engineered for relational health, not unbounded optimisation."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 29
-    first_seen: null
-    last_push: "2026-12-07"
   - name: "ethercalc"
     title: "ethercalc"
     description: "Web spreadsheet — no sign-up, no install."
     language: "TypeScript"
     topics: []
-    stars_fact: 3070
+    stars_fact: 3071
     first_seen: null
     last_push: "2026-11-29"
+  - name: "rm-music"
+    title: "rm-music"
+    description: "Bluetooth headphones (A2DP, AAC/SBC) and an iPod-style music player for the reMarkable Paper Pro family, in the stock UI."
+    language: "QML"
+    topics:
+      - "a2dp"
+      - "airpods"
+      - "bluealsa"
+      - "bluetooth"
+      - "e-ink"
+      - "music-player"
+      - "qml"
+      - "remarkable"
+      - "remarkable-paper-pro"
+      - "xovi"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
+  - name: "civic.ai"
+    title: "civic.ai"
+    description: "A governance framework by Audrey Tang and Dr Caroline Emmer De Albuquerque Green that translates Joan Tronto's care ethics into six machine-codeable design primitives for Civic AI — bounded, place-specific AI stewards engineered for relational health, not unbounded optimisation."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 28
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "node-webworker-threads"
     title: "node-webworker-threads"
     description: "Lightweight Web Worker API implementation with native threads"
@@ -117,14 +135,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-29"
-  - name: "lingua-sinica-perlyuyan"
-    title: "lingua-sinica-perlyuyan"
-    description: "Perl in Classical Chinese in Perl"
-    language: "Perl"
-    topics: []
-    stars_fact: 294
-    first_seen: null
-    last_push: "2015-01-10"
 ---
 
 # audreyt

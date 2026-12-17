@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [5, 4, 48, 4, 8, 4, 0, 0, 1, 2, 0, 0, 0]
+pushes_per_week: [5, 13, 43, 0, 10, 2, 0, 0, 1, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-04-17"
+    last_push: "2026-12-15"
   - name: "x-skill"
     title: "x-skill"
     description: "Claude Code skill for X (Twitter) — search, bookmarks, post, and more via xurl"

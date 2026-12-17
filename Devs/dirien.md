@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-15T07:07:29.789676+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [2, 0, 0, 4, 0, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 0, 0, 4, 1, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 8
-    distinct_repos: 6
-    active_days: 6
+    pushes: 7
+    distinct_repos: 5
+    active_days: 5
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.3333
+  push_per_day: 1.4000
   repo_per_active_day: 1.0000
-  not_owned_ratio: 0.3333
-  basename_concentration: 0.1667
+  not_owned_ratio: 0.4000
+  basename_concentration: 0.2000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,18 +65,26 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 8
-    distinct_repos: 6
-    pushes_per_repo: 1.3333
-    active_days: 6
+    pushes: 7
+    distinct_repos: 5
+    pushes_per_repo: 1.4000
+    active_days: 5
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 6 active days in 90d — pass"
+  - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "agents-kitchensink"
+    title: "agents-kitchensink"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "rex-sandbox-kit"
     title: "rex-sandbox-kit"
     description: null
@@ -104,7 +112,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-14"
   - name: "jev-router"
     title: "jev-router"
     description: "Pass-through model router for Claude Code and Codex CLI that picks a model tier per human turn with Jev, TypeSafe AI's decision model"
@@ -127,19 +135,11 @@ repos:
     topics: []
     stars_fact: 9
     first_seen: null
-    last_push: "2026-12-08"
-  - name: "stop-wasting-gpus-how-we-built-a-golden-path-for-gpu-sharing-on-kubernetes"
-    title: "stop-wasting-gpus-how-we-built-a-golden-path-for-gpu-sharing-on-kubernetes"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-10"
+    last_push: "2026-12-17"
 ---
 
 # dirien
 
-8 pushes across 6 repositories on 6 active days in the last 90 days of public GitHub push activity.
+7 pushes across 5 repositories on 5 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/dirien

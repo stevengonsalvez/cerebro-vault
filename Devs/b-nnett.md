@@ -12,11 +12,11 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-10T07:07:22.797624+00:00"
+generated_at: "2026-12-17T07:04:55.574215+00:00"
 provenance:
   - "47417b643909abb5"
   - "afe9ef77456d9360"
-pushes_per_week: [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -81,14 +81,30 @@ reasons:
   - "activity: 1 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "codex-plusplus-ios-simulator"
+    title: "codex-plusplus-ios-simulator"
+    description: "iOS Simulator tweak for Codex++ — embeds a headless, mirrored simulator in Codex's right panel."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 571
+    first_seen: null
+    last_push: "2026-05-07"
   - name: "codex-plusplus"
     title: "codex-plusplus"
     description: "Codex++ tweak system for the Codex desktop app"
     language: "JavaScript"
     topics: []
-    stars_fact: 3774
+    stars_fact: 3770
     first_seen: "2026-10-16T08:25:05.455247+00:00"
     last_push: "2026-10-15"
+  - name: "codex-apple-watch"
+    title: "codex-apple-watch"
+    description: null
+    language: "Swift"
+    topics: []
+    stars_fact: 111
+    first_seen: null
+    last_push: "2026-05-24"
   - name: "codex-subscription-router"
     title: "codex-subscription-router"
     description: null
@@ -113,22 +129,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-05-02"
-  - name: "codex-plusplus-bennett-ui"
-    title: "codex-plusplus-bennett-ui"
-    description: "Codex++ tweak with Bennett's UI improvements"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-05-08"
-  - name: "codex-plusplus-ios-simulator"
-    title: "codex-plusplus-ios-simulator"
-    description: "iOS Simulator tweak for Codex++ — embeds a headless, mirrored simulator in Codex's right panel."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 570
-    first_seen: null
-    last_push: "2026-05-07"
 ---
 
 # b-nnett
