@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [16, 18, 1, 3, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [22, 11, 0, 3, 0, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 39
+    pushes: 37
     distinct_repos: 1
-    active_days: 12
+    active_days: 11
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.2500
-  repo_per_active_day: 0.0833
+  push_per_day: 3.3636
+  repo_per_active_day: 0.0909
   not_owned_ratio: 1.0000
   basename_concentration: 1.0000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 39
+    pushes: 37
     distinct_repos: 1
-    pushes_per_repo: 39.0000
-    active_days: 12
+    pushes_per_repo: 37.0000
+    active_days: 11
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "jevkit"
@@ -129,6 +129,6 @@ repos:
 
 # tylerslaton
 
-39 pushes across 1 repository on 12 active days in the last 90 days of public GitHub push activity.
+37 pushes across 1 repository on 11 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tylerslaton

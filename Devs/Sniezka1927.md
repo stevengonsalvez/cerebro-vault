@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "59f086ad2f833f7e"
-pushes_per_week: [8, 23, 17, 19, 19, 0, 1, 1, 5, 16, 3, 2, 0]
+pushes_per_week: [8, 25, 17, 16, 19, 0, 1, 1, 6, 15, 4, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 24
+    pushes: 23
     distinct_repos: 1
-    active_days: 11
+    active_days: 10
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 114
+    pushes: 113
     distinct_repos: 4
-    active_days: 37
+    active_days: 36
     repos_not_owned: 4
     not_owned_basenames: 2
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 3.0811
-  repo_per_active_day: 0.1081
+  push_per_day: 3.1389
+  repo_per_active_day: 0.1111
   not_owned_ratio: 1.0000
   basename_concentration: 0.7500
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 24
+    pushes: 23
     distinct_repos: 1
-    pushes_per_repo: 24.0000
-    active_days: 11
+    pushes_per_repo: 23.0000
+    active_days: 10
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 114
+    pushes: 113
     distinct_repos: 4
-    pushes_per_repo: 28.5000
-    active_days: 37
+    pushes_per_repo: 28.2500
+    active_days: 36
     repos_not_owned: 4
     not_owned_basenames: 2
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 37 active days in 90d — pass"
+  - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "agentic-marketplace"
@@ -121,6 +121,6 @@ repos:
 
 # Sniezka1927
 
-114 pushes across 4 repositories on 37 active days in the last 90 days of public GitHub push activity.
+113 pushes across 4 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Sniezka1927

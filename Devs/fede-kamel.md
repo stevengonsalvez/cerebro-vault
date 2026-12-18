@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [4, 3, 8, 4, 1, 0, 0, 0, 1, 3, 0, 0, 0]
+pushes_per_week: [3, 6, 4, 4, 1, 0, 0, 0, 3, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 4
+    pushes: 3
     distinct_repos: 2
-    active_days: 3
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 24
-    distinct_repos: 14
-    active_days: 14
+    pushes: 22
+    distinct_repos: 12
+    active_days: 13
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.7143
-  repo_per_active_day: 1.0000
-  not_owned_ratio: 0.2143
-  basename_concentration: 0.0714
+  push_per_day: 1.6923
+  repo_per_active_day: 0.9231
+  not_owned_ratio: 0.2500
+  basename_concentration: 0.0833
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 4
+    pushes: 3
     distinct_repos: 2
-    pushes_per_repo: 2.0000
-    active_days: 3
+    pushes_per_repo: 1.5000
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 24
-    distinct_repos: 14
-    pushes_per_repo: 1.7143
-    active_days: 14
+    pushes: 22
+    distinct_repos: 12
+    pushes_per_repo: 1.8333
+    active_days: 13
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 14 active days in 90d — pass"
+  - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "lemonade-locus-oci-demo"
@@ -129,6 +129,6 @@ repos:
 
 # fede-kamel
 
-24 pushes across 14 repositories on 14 active days in the last 90 days of public GitHub push activity.
+22 pushes across 12 repositories on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/fede-kamel

@@ -9,18 +9,18 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [33, 30, 27, 13, 1, 8, 0, 0, 1, 0, 0, 1, 0]
+pushes_per_week: [26, 33, 24, 12, 1, 8, 0, 0, 1, 0, 0, 1, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 2
     distinct_repos: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 114
+    pushes: 106
     distinct_repos: 7
-    active_days: 30
+    active_days: 28
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.8000
-  repo_per_active_day: 0.2333
+  push_per_day: 3.7857
+  repo_per_active_day: 0.2500
   not_owned_ratio: 0.7143
   basename_concentration: 0.1429
   shapes: []
@@ -49,13 +49,13 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 2
     distinct_repos: 1
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 114
+    pushes: 106
     distinct_repos: 7
-    pushes_per_repo: 16.2857
-    active_days: 30
+    pushes_per_repo: 15.1429
+    active_days: 28
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 30 active days in 90d — pass"
+  - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "aeronautics-fabric-26.3"
@@ -129,6 +129,6 @@ repos:
 
 # RhysSullivan
 
-114 pushes across 7 repositories on 30 active days in the last 90 days of public GitHub push activity.
+106 pushes across 7 repositories on 28 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/RhysSullivan

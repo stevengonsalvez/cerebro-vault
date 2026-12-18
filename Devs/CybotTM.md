@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [149, 208, 28, 11, 53, 31, 2, 1, 2, 14, 1, 2, 2]
+pushes_per_week: [123, 199, 32, 7, 53, 31, 3, 0, 2, 15, 1, 2, 1]
 windows:
   "7d":
     pushes: 2
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 10
     not_owned_owners: 2
   "90d":
-    pushes: 504
-    distinct_repos: 96
-    active_days: 42
+    pushes: 469
+    distinct_repos: 93
+    active_days: 41
     repos_not_owned: 90
     not_owned_basenames: 85
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 12.0000
-  repo_per_active_day: 2.2857
-  not_owned_ratio: 0.9375
-  basename_concentration: 0.0312
+  push_per_day: 11.4390
+  repo_per_active_day: 2.2683
+  not_owned_ratio: 0.9677
+  basename_concentration: 0.0323
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 10
     not_owned_owners: 2
   "90d":
-    pushes: 504
-    distinct_repos: 96
-    pushes_per_repo: 5.2500
-    active_days: 42
+    pushes: 469
+    distinct_repos: 93
+    pushes_per_repo: 5.0430
+    active_days: 41
     repos_not_owned: 90
     not_owned_basenames: 85
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 42 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "engineering-notes"
@@ -161,6 +161,6 @@ repos:
 
 # CybotTM
 
-504 pushes across 96 repositories on 42 active days in the last 90 days of public GitHub push activity.
+469 pushes across 93 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/CybotTM

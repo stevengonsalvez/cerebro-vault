@@ -10,38 +10,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [53, 32, 10, 77, 38, 12, 1, 2, 3, 10, 0, 2, 1]
+pushes_per_week: [42, 28, 11, 76, 38, 12, 2, 1, 3, 10, 0, 2, 1]
 windows:
   "7d":
-    pushes: 2
+    pushes: 1
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 14
+    pushes: 13
     distinct_repos: 3
-    active_days: 6
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 241
-    distinct_repos: 11
-    active_days: 40
+    pushes: 226
+    distinct_repos: 8
+    active_days: 38
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.0250
-  repo_per_active_day: 0.2750
-  not_owned_ratio: 0.0909
-  basename_concentration: 0.1818
+  push_per_day: 5.9474
+  repo_per_active_day: 0.2105
+  not_owned_ratio: 0.1250
+  basename_concentration: 0.2500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -50,32 +50,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
+    pushes: 1
     distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 2
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 14
+    pushes: 13
     distinct_repos: 3
-    pushes_per_repo: 4.6667
-    active_days: 6
+    pushes_per_repo: 4.3333
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 241
-    distinct_repos: 11
-    pushes_per_repo: 21.9091
-    active_days: 40
+    pushes: 226
+    distinct_repos: 8
+    pushes_per_repo: 28.2500
+    active_days: 38
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 40 active days in 90d — pass"
+  - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "jcode"
@@ -156,6 +156,6 @@ repos:
 
 # 1jehuang
 
-241 pushes across 11 repositories on 40 active days in the last 90 days of public GitHub push activity.
+226 pushes across 8 repositories on 38 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/1jehuang

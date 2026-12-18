@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [34, 79, 31, 21, 11, 5, 1, 1, 1, 6, 0, 3, 1]
+pushes_per_week: [42, 72, 23, 21, 11, 5, 1, 1, 3, 4, 1, 2, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 194
+    pushes: 187
     distinct_repos: 19
-    active_days: 42
+    active_days: 41
     repos_not_owned: 7
     not_owned_basenames: 6
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 4.6190
-  repo_per_active_day: 0.4524
+  push_per_day: 4.5610
+  repo_per_active_day: 0.4634
   not_owned_ratio: 0.3684
   basename_concentration: 0.1579
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 194
+    pushes: 187
     distinct_repos: 19
-    pushes_per_repo: 10.2105
-    active_days: 42
+    pushes_per_repo: 9.8421
+    active_days: 41
     repos_not_owned: 7
     not_owned_basenames: 6
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 42 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "freqai-strategies"
@@ -133,6 +133,6 @@ repos:
 
 # jerome-benoit
 
-194 pushes across 19 repositories on 42 active days in the last 90 days of public GitHub push activity.
+187 pushes across 19 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jerome-benoit

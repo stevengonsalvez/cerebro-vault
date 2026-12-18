@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [8, 17, 8, 14, 6, 5, 1, 0, 0, 3, 0, 0, 0]
+pushes_per_week: [8, 16, 7, 14, 6, 5, 1, 0, 2, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 62
-    distinct_repos: 18
-    active_days: 27
+    pushes: 60
+    distinct_repos: 17
+    active_days: 26
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.2963
-  repo_per_active_day: 0.6667
-  not_owned_ratio: 0.2222
-  basename_concentration: 0.1111
+  push_per_day: 2.3077
+  repo_per_active_day: 0.6538
+  not_owned_ratio: 0.2353
+  basename_concentration: 0.0588
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 62
-    distinct_repos: 18
-    pushes_per_repo: 3.4444
-    active_days: 27
+    pushes: 60
+    distinct_repos: 17
+    pushes_per_repo: 3.5294
+    active_days: 26
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 27 active days in 90d — pass"
+  - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "multirotor-esc-handbook"
@@ -129,6 +129,6 @@ repos:
 
 # nerdCopter
 
-62 pushes across 18 repositories on 27 active days in the last 90 days of public GitHub push activity.
+60 pushes across 17 repositories on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nerdCopter

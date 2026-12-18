@@ -9,14 +9,14 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "1be978947e68d1f2"
   - "98a2deac3e2f9725"
   - "9a8fde6cfa9ab68c"
   - "b949a65ff91f9791"
   - "e9879ff70aa53e1e"
-pushes_per_week: [27, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [26, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -33,7 +33,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 29
+    pushes: 28
     distinct_repos: 2
     active_days: 5
     repos_not_owned: 2
@@ -41,7 +41,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.8000
+  push_per_day: 5.6000
   repo_per_active_day: 0.4000
   not_owned_ratio: 1.0000
   basename_concentration: 0.5000
@@ -69,9 +69,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 29
+    pushes: 28
     distinct_repos: 2
-    pushes_per_repo: 14.5000
+    pushes_per_repo: 14.0000
     active_days: 5
     repos_not_owned: 2
     not_owned_basenames: 2
@@ -138,6 +138,6 @@ repos:
 
 # jvmncs
 
-29 pushes across 2 repositories on 5 active days in the last 90 days of public GitHub push activity.
+28 pushes across 2 repositories on 5 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jvmncs

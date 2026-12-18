@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [4, 7, 3, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 6, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 16
+    pushes: 14
     distinct_repos: 11
-    active_days: 11
+    active_days: 10
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 1.4545
-  repo_per_active_day: 1.0000
+  push_per_day: 1.4000
+  repo_per_active_day: 1.1000
   not_owned_ratio: 0.5455
   basename_concentration: 0.0909
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 16
+    pushes: 14
     distinct_repos: 11
-    pushes_per_repo: 1.4545
-    active_days: 11
+    pushes_per_repo: 1.2727
+    active_days: 10
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ida-pro-mcp"
@@ -167,6 +167,6 @@ repos:
 
 # mrexodia
 
-16 pushes across 11 repositories on 11 active days in the last 90 days of public GitHub push activity.
+14 pushes across 11 repositories on 10 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mrexodia

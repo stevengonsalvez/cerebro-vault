@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "51d6155061d60774"
-pushes_per_week: [46, 103, 62, 70, 22, 12, 0, 1, 4, 7, 0, 1, 1]
+pushes_per_week: [56, 94, 65, 64, 22, 12, 0, 1, 4, 7, 0, 1, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 329
+    pushes: 327
     distinct_repos: 5
-    active_days: 41
+    active_days: 40
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 8.0244
-  repo_per_active_day: 0.1220
+  push_per_day: 8.1750
+  repo_per_active_day: 0.1250
   not_owned_ratio: 1.0000
   basename_concentration: 0.4000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 329
+    pushes: 327
     distinct_repos: 5
-    pushes_per_repo: 65.8000
-    active_days: 41
+    pushes_per_repo: 65.4000
+    active_days: 40
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "umi-chrome-extensions-template"
@@ -144,6 +144,6 @@ repos:
 
 # arvinxx
 
-329 pushes across 5 repositories on 41 active days in the last 90 days of public GitHub push activity.
+327 pushes across 5 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/arvinxx

@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [14, 6, 19, 20, 12, 0, 1, 0, 0, 1, 0, 1, 1]
+pushes_per_week: [12, 8, 16, 20, 12, 0, 1, 0, 0, 1, 0, 1, 1]
 windows:
   "7d":
-    pushes: 2
-    distinct_repos: 2
-    active_days: 2
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 75
+    pushes: 72
     distinct_repos: 18
-    active_days: 29
+    active_days: 28
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 2.5862
-  repo_per_active_day: 0.6207
+  push_per_day: 2.5714
+  repo_per_active_day: 0.6429
   not_owned_ratio: 0.4444
   basename_concentration: 0.1111
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
-    distinct_repos: 2
+    pushes: 1
+    distinct_repos: 1
     pushes_per_repo: 1.0000
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 75
+    pushes: 72
     distinct_repos: 18
-    pushes_per_repo: 4.1667
-    active_days: 29
+    pushes_per_repo: 4.0000
+    active_days: 28
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 29 active days in 90d — pass"
+  - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "script.trakt"
@@ -131,6 +131,6 @@ repos:
 
 # razzeee
 
-75 pushes across 18 repositories on 29 active days in the last 90 days of public GitHub push activity.
+72 pushes across 18 repositories on 28 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/razzeee

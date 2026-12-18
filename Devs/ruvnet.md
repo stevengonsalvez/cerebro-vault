@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "c60b77ce50fb8910"
-pushes_per_week: [9, 69, 44, 73, 18, 17, 2, 2, 1, 0, 0, 2, 0]
+pushes_per_week: [8, 77, 43, 66, 18, 17, 2, 2, 1, 0, 0, 2, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 237
+    pushes: 236
     distinct_repos: 25
-    active_days: 36
+    active_days: 35
     repos_not_owned: 7
     not_owned_basenames: 3
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 6.5833
-  repo_per_active_day: 0.6944
+  push_per_day: 6.7429
+  repo_per_active_day: 0.7143
   not_owned_ratio: 0.2800
   basename_concentration: 0.2400
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 237
+    pushes: 236
     distinct_repos: 25
-    pushes_per_repo: 9.4800
-    active_days: 36
+    pushes_per_repo: 9.4400
+    active_days: 35
     repos_not_owned: 7
     not_owned_basenames: 3
     not_owned_owners: 7
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 36 active days in 90d — pass"
+  - "activity: 35 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ruflo"
@@ -227,6 +227,6 @@ repos:
 
 # ruvnet
 
-237 pushes across 25 repositories on 36 active days in the last 90 days of public GitHub push activity.
+236 pushes across 25 repositories on 35 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ruvnet

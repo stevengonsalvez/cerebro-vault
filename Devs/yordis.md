@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [22, 24, 36, 37, 15, 14, 0, 4, 8, 6, 1, 0, 1]
+pushes_per_week: [24, 22, 38, 34, 15, 14, 0, 4, 8, 7, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 168
+    pushes: 167
     distinct_repos: 26
-    active_days: 36
+    active_days: 35
     repos_not_owned: 20
     not_owned_basenames: 19
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 4.6667
-  repo_per_active_day: 0.7222
+  push_per_day: 4.7714
+  repo_per_active_day: 0.7429
   not_owned_ratio: 0.7692
   basename_concentration: 0.0769
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 168
+    pushes: 167
     distinct_repos: 26
-    pushes_per_repo: 6.4615
-    active_days: 36
+    pushes_per_repo: 6.4231
+    active_days: 35
     repos_not_owned: 20
     not_owned_basenames: 19
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 36 active days in 90d — pass"
+  - "activity: 35 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: ".github"
@@ -109,6 +109,6 @@ repos:
 
 # yordis
 
-168 pushes across 26 repositories on 36 active days in the last 90 days of public GitHub push activity.
+167 pushes across 26 repositories on 35 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/yordis

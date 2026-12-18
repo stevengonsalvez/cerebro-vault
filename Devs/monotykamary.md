@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [30, 22, 12, 19, 11, 7, 0, 0, 1, 2, 0, 0, 0]
+pushes_per_week: [28, 23, 10, 19, 11, 7, 0, 0, 1, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 104
-    distinct_repos: 58
+    pushes: 101
+    distinct_repos: 56
     active_days: 30
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.4667
-  repo_per_active_day: 1.9333
-  not_owned_ratio: 0.0517
-  basename_concentration: 0.0345
+  push_per_day: 3.3667
+  repo_per_active_day: 1.8667
+  not_owned_ratio: 0.0536
+  basename_concentration: 0.0357
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 104
-    distinct_repos: 58
-    pushes_per_repo: 1.7931
+    pushes: 101
+    distinct_repos: 56
+    pushes_per_repo: 1.8036
     active_days: 30
     repos_not_owned: 3
     not_owned_basenames: 3
@@ -134,6 +134,6 @@ repos:
 
 # monotykamary
 
-104 pushes across 58 repositories on 30 active days in the last 90 days of public GitHub push activity.
+101 pushes across 56 repositories on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/monotykamary

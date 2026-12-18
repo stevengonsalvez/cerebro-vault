@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "623376f479d42fb7"
-pushes_per_week: [2, 11, 27, 3, 0, 0, 0, 0, 0, 0, 0, 0, 2]
+pushes_per_week: [1, 16, 22, 3, 0, 0, 0, 0, 0, 0, 0, 1, 1]
 windows:
   "7d":
-    pushes: 2
+    pushes: 1
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 45
+    pushes: 44
     distinct_repos: 2
-    active_days: 14
+    active_days: 13
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.2143
-  repo_per_active_day: 0.1429
+  push_per_day: 3.3846
+  repo_per_active_day: 0.1538
   not_owned_ratio: 1.0000
   basename_concentration: 0.5000
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
+    pushes: 1
     distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 2
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 45
+    pushes: 44
     distinct_repos: 2
-    pushes_per_repo: 22.5000
-    active_days: 14
+    pushes_per_repo: 22.0000
+    active_days: 13
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 14 active days in 90d — pass"
+  - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "superlinked_code_walkthrough"
@@ -129,6 +129,6 @@ repos:
 
 # krisztian-gajdar
 
-45 pushes across 2 repositories on 14 active days in the last 90 days of public GitHub push activity.
+44 pushes across 2 repositories on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/krisztian-gajdar

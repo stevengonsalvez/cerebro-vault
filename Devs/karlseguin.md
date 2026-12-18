@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "3fbb0d0462685f17"
-pushes_per_week: [10, 10, 20, 15, 7, 4, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [9, 13, 17, 15, 7, 4, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 67
+    pushes: 66
     distinct_repos: 15
-    active_days: 27
+    active_days: 26
     repos_not_owned: 9
     not_owned_basenames: 4
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 2.4815
-  repo_per_active_day: 0.5556
+  push_per_day: 2.5385
+  repo_per_active_day: 0.5769
   not_owned_ratio: 0.6000
   basename_concentration: 0.3333
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 67
+    pushes: 66
     distinct_repos: 15
-    pushes_per_repo: 4.4667
-    active_days: 27
+    pushes_per_repo: 4.4000
+    active_days: 26
     repos_not_owned: 9
     not_owned_basenames: 4
     not_owned_owners: 7
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 27 active days in 90d — pass"
+  - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "http.zig"
@@ -148,6 +148,6 @@ repos:
 
 # karlseguin
 
-67 pushes across 15 repositories on 27 active days in the last 90 days of public GitHub push activity.
+66 pushes across 15 repositories on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/karlseguin

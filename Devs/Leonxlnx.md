@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "291d5eb46511b79f"
-pushes_per_week: [17, 3, 9, 27, 8, 8, 0, 0, 0, 2, 0, 0, 1]
+pushes_per_week: [16, 3, 9, 27, 8, 8, 0, 0, 0, 2, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 75
+    pushes: 74
     distinct_repos: 9
-    active_days: 18
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.1667
-  repo_per_active_day: 0.5000
+  push_per_day: 4.3529
+  repo_per_active_day: 0.5294
   not_owned_ratio: 0.0000
   basename_concentration: 0.1111
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 75
+    pushes: 74
     distinct_repos: 9
-    pushes_per_repo: 8.3333
-    active_days: 18
+    pushes_per_repo: 8.2222
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 18 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "escapement"
@@ -166,6 +166,6 @@ repos:
 
 # Leonxlnx
 
-75 pushes across 9 repositories on 18 active days in the last 90 days of public GitHub push activity.
+74 pushes across 9 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Leonxlnx

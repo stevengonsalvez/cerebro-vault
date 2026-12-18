@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [12, 23, 5, 17, 2, 6, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [14, 18, 5, 17, 2, 6, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 65
+    pushes: 62
     distinct_repos: 22
-    active_days: 20
+    active_days: 19
     repos_not_owned: 21
     not_owned_basenames: 17
     not_owned_owners: 11
 automation:
   state: "clear"
-  push_per_day: 3.2500
-  repo_per_active_day: 1.1000
+  push_per_day: 3.2632
+  repo_per_active_day: 1.1579
   not_owned_ratio: 0.9545
   basename_concentration: 0.2273
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 65
+    pushes: 62
     distinct_repos: 22
-    pushes_per_repo: 2.9545
-    active_days: 20
+    pushes_per_repo: 2.8182
+    active_days: 19
     repos_not_owned: 21
     not_owned_basenames: 17
     not_owned_owners: 11
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "awesome-cryptography"
@@ -167,6 +167,6 @@ repos:
 
 # sobolevn
 
-65 pushes across 22 repositories on 20 active days in the last 90 days of public GitHub push activity.
+62 pushes across 22 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/sobolevn

@@ -9,18 +9,18 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [1, 1, 7, 14, 10, 3, 0, 0, 0, 0, 1, 2, 0]
+pushes_per_week: [0, 1, 11, 10, 10, 3, 0, 0, 0, 0, 1, 2, 0]
 windows:
   "7d":
-    pushes: 2
-    distinct_repos: 2
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 3
     distinct_repos: 3
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 39
+    pushes: 38
     distinct_repos: 8
-    active_days: 18
+    active_days: 17
     repos_not_owned: 6
     not_owned_basenames: 5
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.1667
-  repo_per_active_day: 0.4444
+  push_per_day: 2.2353
+  repo_per_active_day: 0.4706
   not_owned_ratio: 0.7500
   basename_concentration: 0.2500
   shapes: []
@@ -49,13 +49,13 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
-    distinct_repos: 2
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 3
     distinct_repos: 3
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 39
+    pushes: 38
     distinct_repos: 8
-    pushes_per_repo: 4.8750
-    active_days: 18
+    pushes_per_repo: 4.7500
+    active_days: 17
     repos_not_owned: 6
     not_owned_basenames: 5
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 18 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ngrep"
@@ -131,6 +131,6 @@ repos:
 
 # jpr5
 
-39 pushes across 8 repositories on 18 active days in the last 90 days of public GitHub push activity.
+38 pushes across 8 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jpr5

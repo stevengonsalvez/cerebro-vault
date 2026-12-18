@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "0388a4f55f4206c8"
   - "04567b42b2d69636"
@@ -61,13 +61,15 @@ provenance:
   - "e2dc7d6c2b6f2a82"
   - "e3b26e5322bd2d5c"
   - "e5ae1311283a70d2"
+  - "e9702929cb1d730a"
   - "ebcfec7c9567507a"
   - "ef941f27734bd4e9"
   - "f298ad4f7ea3ce82"
   - "f4325bf458dce49e"
   - "f810fa430d585988"
   - "f8edf485bd740dbb"
-pushes_per_week: [15, 47, 80, 55, 78, 43, 3, 0, 1, 11, 0, 3, 6]
+  - "fdbc306787800d20"
+pushes_per_week: [11, 64, 65, 50, 79, 42, 3, 0, 2, 10, 0, 3, 6]
 windows:
   "7d":
     pushes: 6
@@ -84,16 +86,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 342
+    pushes: 335
     distinct_repos: 27
-    active_days: 43
+    active_days: 42
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 7.9535
-  repo_per_active_day: 0.6279
+  push_per_day: 7.9762
+  repo_per_active_day: 0.6429
   not_owned_ratio: 0.1111
   basename_concentration: 0.0741
   shapes: []
@@ -120,16 +122,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 342
+    pushes: 335
     distinct_repos: 27
-    pushes_per_repo: 12.6667
-    active_days: 43
+    pushes_per_repo: 12.4074
+    active_days: 42
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
-  - "provenance: 56 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "provenance: 58 vault signal(s) — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "public-inbox"
@@ -152,6 +154,6 @@ repos:
 
 # tamird
 
-342 pushes across 27 repositories on 43 active days in the last 90 days of public GitHub push activity.
+335 pushes across 27 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tamird

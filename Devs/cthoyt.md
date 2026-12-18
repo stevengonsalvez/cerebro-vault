@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [15, 33, 14, 21, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [19, 28, 17, 17, 2, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 85
+    pushes: 83
     distinct_repos: 26
-    active_days: 25
+    active_days: 24
     repos_not_owned: 14
     not_owned_basenames: 12
     not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 3.4000
-  repo_per_active_day: 1.0400
+  push_per_day: 3.4583
+  repo_per_active_day: 1.0833
   not_owned_ratio: 0.5385
   basename_concentration: 0.0769
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 85
+    pushes: 83
     distinct_repos: 26
-    pushes_per_repo: 3.2692
-    active_days: 25
+    pushes_per_repo: 3.1923
+    active_days: 24
     repos_not_owned: 14
     not_owned_basenames: 12
     not_owned_owners: 8
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "sparql-endpoint-assessment"
@@ -129,6 +129,6 @@ repos:
 
 # cthoyt
 
-85 pushes across 26 repositories on 25 active days in the last 90 days of public GitHub push activity.
+83 pushes across 26 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cthoyt

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "745308b2b7085095"
-pushes_per_week: [1047, 397, 96, 112, 53, 31, 1, 0, 4, 5, 1, 0, 0]
+pushes_per_week: [845, 254, 103, 84, 55, 29, 1, 1, 3, 6, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,22 +29,22 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 1747
+    pushes: 1381
     distinct_repos: 5
-    active_days: 42
+    active_days: 41
     repos_not_owned: 5
     not_owned_basenames: 1
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 41.5952
-  repo_per_active_day: 0.1190
+  push_per_day: 33.6829
+  repo_per_active_day: 0.1220
   not_owned_ratio: 1.0000
   basename_concentration: 1.0000
   shapes:
     - "high_push_rate"
   shape_evidence:
-    - "41.60 pushes per active day over 90d (1747 pushes / 42 active days), above the 15 review line"
+    - "33.68 pushes per active day over 90d (1381 pushes / 41 active days), above the 15 review line"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance: null
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 1747
+    pushes: 1381
     distinct_repos: 5
-    pushes_per_repo: 349.4000
-    active_days: 42
+    pushes_per_repo: 276.2000
+    active_days: 41
     repos_not_owned: 5
     not_owned_basenames: 1
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 42 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "jev-browser-benchmark"
@@ -131,6 +131,6 @@ repos:
 
 # steve8708
 
-1747 pushes across 5 repositories on 42 active days in the last 90 days of public GitHub push activity.
+1381 pushes across 5 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/steve8708

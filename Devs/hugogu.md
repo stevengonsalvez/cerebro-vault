@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [12, 5, 11, 6, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [8, 8, 9, 5, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 35
+    pushes: 31
     distinct_repos: 4
     active_days: 15
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.3333
+  push_per_day: 2.0667
   repo_per_active_day: 0.2667
   not_owned_ratio: 0.0000
   basename_concentration: 0.2500
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 35
+    pushes: 31
     distinct_repos: 4
-    pushes_per_repo: 8.7500
+    pushes_per_repo: 7.7500
     active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -169,6 +169,6 @@ repos:
 
 # hugogu
 
-35 pushes across 4 repositories on 15 active days in the last 90 days of public GitHub push activity.
+31 pushes across 4 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/hugogu

@@ -9,18 +9,18 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "8ed2cce02536b2fa"
-pushes_per_week: [177, 154, 94, 320, 185, 34, 0, 0, 2, 7, 0, 0, 1]
+pushes_per_week: [162, 154, 93, 298, 186, 33, 0, 1, 1, 7, 0, 1, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 8
     distinct_repos: 3
@@ -29,35 +29,35 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 974
-    distinct_repos: 92
-    active_days: 40
+    pushes: 936
+    distinct_repos: 91
+    active_days: 39
     repos_not_owned: 58
     not_owned_basenames: 46
     not_owned_owners: 13
 automation:
   state: "clear"
-  push_per_day: 24.3500
-  repo_per_active_day: 2.3000
-  not_owned_ratio: 0.6304
-  basename_concentration: 0.0870
+  push_per_day: 24.0000
+  repo_per_active_day: 2.3333
+  not_owned_ratio: 0.6374
+  basename_concentration: 0.0879
   shapes:
     - "high_push_rate"
   shape_evidence:
-    - "24.35 pushes per active day over 90d (974 pushes / 40 active days), above the 15 review line"
+    - "24.00 pushes per active day over 90d (936 pushes / 39 active days), above the 15 review line"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance: null
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 8
     distinct_repos: 3
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 974
-    distinct_repos: 92
-    pushes_per_repo: 10.5870
-    active_days: 40
+    pushes: 936
+    distinct_repos: 91
+    pushes_per_repo: 10.2857
+    active_days: 39
     repos_not_owned: 58
     not_owned_basenames: 46
     not_owned_owners: 13
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 40 active days in 90d — pass"
+  - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "lls-grh"
@@ -131,6 +131,6 @@ repos:
 
 # senamakel
 
-974 pushes across 92 repositories on 40 active days in the last 90 days of public GitHub push activity.
+936 pushes across 91 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/senamakel

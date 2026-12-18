@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "5fce3c914fe93bcc"
-pushes_per_week: [56, 33, 43, 21, 27, 11, 3, 2, 4, 2, 0, 1, 2]
+pushes_per_week: [58, 33, 42, 17, 27, 11, 3, 2, 4, 2, 0, 3, 0]
 windows:
   "7d":
-    pushes: 3
+    pushes: 1
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
+    pushes: 5
     distinct_repos: 1
-    active_days: 4
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 205
+    pushes: 202
     distinct_repos: 3
-    active_days: 44
+    active_days: 43
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.6591
-  repo_per_active_day: 0.0682
+  push_per_day: 4.6977
+  repo_per_active_day: 0.0698
   not_owned_ratio: 0.6667
   basename_concentration: 1.0000
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
+    pushes: 1
     distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 2
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
+    pushes: 5
     distinct_repos: 1
-    pushes_per_repo: 6.0000
-    active_days: 4
+    pushes_per_repo: 5.0000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 205
+    pushes: 202
     distinct_repos: 3
-    pushes_per_repo: 68.3333
-    active_days: 44
+    pushes_per_repo: 67.3333
+    active_days: 43
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 44 active days in 90d — pass"
+  - "activity: 43 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "worldmonitor"
@@ -142,6 +142,6 @@ repos:
 
 # koala73
 
-205 pushes across 3 repositories on 44 active days in the last 90 days of public GitHub push activity.
+202 pushes across 3 repositories on 43 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/koala73

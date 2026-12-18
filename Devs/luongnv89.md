@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "98a99d0df7599b35"
-pushes_per_week: [63, 29, 16, 24, 13, 2, 2, 0, 5, 5, 1, 0, 1]
+pushes_per_week: [47, 24, 22, 18, 13, 2, 2, 0, 5, 5, 1, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 9
-    distinct_repos: 8
-    active_days: 7
+    pushes: 8
+    distinct_repos: 7
+    active_days: 6
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 161
+    pushes: 140
     distinct_repos: 38
-    active_days: 39
+    active_days: 38
     repos_not_owned: 9
     not_owned_basenames: 9
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 4.1282
-  repo_per_active_day: 0.9744
+  push_per_day: 3.6842
+  repo_per_active_day: 1.0000
   not_owned_ratio: 0.2368
   basename_concentration: 0.0526
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 9
-    distinct_repos: 8
-    pushes_per_repo: 1.1250
-    active_days: 7
+    pushes: 8
+    distinct_repos: 7
+    pushes_per_repo: 1.1429
+    active_days: 6
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 161
+    pushes: 140
     distinct_repos: 38
-    pushes_per_repo: 4.2368
-    active_days: 39
+    pushes_per_repo: 3.6842
+    active_days: 38
     repos_not_owned: 9
     not_owned_basenames: 9
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 39 active days in 90d — pass"
+  - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "claude-howto"
@@ -144,6 +144,6 @@ repos:
 
 # luongnv89
 
-161 pushes across 38 repositories on 39 active days in the last 90 days of public GitHub push activity.
+140 pushes across 38 repositories on 38 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/luongnv89

@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [5, 15, 21, 10, 6, 10, 0, 0, 0, 1, 1, 1, 2]
+pushes_per_week: [5, 22, 13, 10, 6, 10, 0, 0, 0, 1, 1, 2, 1]
 windows:
   "7d":
-    pushes: 3
+    pushes: 1
     distinct_repos: 1
-    active_days: 3
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 72
-    distinct_repos: 14
+    pushes: 71
+    distinct_repos: 13
     active_days: 32
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.2500
-  repo_per_active_day: 0.4375
-  not_owned_ratio: 0.1429
-  basename_concentration: 0.2143
+  push_per_day: 2.2188
+  repo_per_active_day: 0.4062
+  not_owned_ratio: 0.1538
+  basename_concentration: 0.2308
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
+    pushes: 1
     distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 3
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 72
-    distinct_repos: 14
-    pushes_per_repo: 5.1429
+    pushes: 71
+    distinct_repos: 13
+    pushes_per_repo: 5.4615
     active_days: 32
     repos_not_owned: 2
     not_owned_basenames: 1
@@ -159,6 +159,6 @@ repos:
 
 # leepokai
 
-72 pushes across 14 repositories on 32 active days in the last 90 days of public GitHub push activity.
+71 pushes across 13 repositories on 32 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/leepokai

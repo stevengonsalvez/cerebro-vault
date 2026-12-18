@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-18T07:05:25.023064+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [6, 6, 2, 6, 0, 2, 1, 1, 2, 3, 0, 0, 0]
+pushes_per_week: [5, 7, 2, 5, 0, 2, 1, 1, 2, 3, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 29
+    pushes: 28
     distinct_repos: 1
     active_days: 18
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.6111
+  push_per_day: 1.5556
   repo_per_active_day: 0.0556
   not_owned_ratio: 0.0000
   basename_concentration: 1.0000
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 29
+    pushes: 28
     distinct_repos: 1
-    pushes_per_repo: 29.0000
+    pushes_per_repo: 28.0000
     active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -130,6 +130,6 @@ repos:
 
 # telometto
 
-29 pushes across 1 repository on 18 active days in the last 90 days of public GitHub push activity.
+28 pushes across 1 repository on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/telometto
