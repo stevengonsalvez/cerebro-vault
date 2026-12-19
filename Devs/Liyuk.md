@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [3, 3, 0, 1, 5, 0, 0, 0, 6, 0, 0, 0, 0]
+pushes_per_week: [5, 1, 0, 1, 5, 0, 0, 0, 6, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,92 +77,113 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "astro-fourfold"
-    title: "astro-fourfold"
-    description: "A static-first personal publication theme for Astro: writing, columns, tags, projects, research, photo essays, search, favorites, RSS, and GitHub Pages support."
-    language: "Astro"
+  - name: "dsh-quota-router"
+    title: "dsh-quota-router"
+    description: "Policy-only multi-source quota router for DeepSeek Harness (DSH v0.3): peak-hour avoidance, prompt cache affinity, daily token budgets, vertical escalation & bundled setup skill"
+    language: "TypeScript"
     topics:
-      - "astro"
-      - "astro-blog"
-      - "astro-starter"
-      - "astro-template"
-      - "astro-theme"
-      - "github-pages"
-      - "markdown"
-      - "personal-blog"
-      - "personal-website"
-      - "static-site-generator"
-    stars_fact: 12
-    first_seen: null
-    last_push: "2026-12-04"
-  - name: "Interview-Book"
-    title: "Interview-Book"
-    description: "Frontend interview questions and an engineering knowledge guide, from web fundamentals to systems, frameworks, and career growth."
-    language: null
-    topics:
-      - "career-development"
-      - "computer-science"
-      - "frontend"
-      - "interview"
-      - "interview-questions"
-      - "javascript"
-      - "software-engineering"
-      - "vitepress"
-    stars_fact: 439
-    first_seen: null
-    last_push: "2026-10-28"
-  - name: "openbars"
-    title: "openbars"
-    description: "Free, multi-market, multi-source OHLCV bar collection, cleaning and reconciliation into one canonical dataset."
-    language: "Python"
-    topics:
-      - "crypto"
-      - "duckdb"
-      - "market-data"
-      - "ohlcv"
-      - "parquet"
-      - "python"
-      - "self-hosted"
-      - "stock-data"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-10"
-  - name: "roundtable-work"
-    title: "roundtable-work"
-    description: "An agent-guided setup and operating model for autonomous collaborative work."
-    language: "JavaScript"
-    topics:
-      - "agent-orchestration"
-      - "agentic-workflows"
-      - "ai-agents"
-      - "autonomous-agents"
-      - "developer-tools"
-      - "multi-agent"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-11"
-  - name: "nuska"
-    title: "nuska"
-    description: "Research and experiments on autonomous agents: from human intent to verified delivery."
-    language: "Python"
-    topics:
-      - "agent-evaluation"
-      - "agent-harness"
-      - "ai-agents"
-      - "autonomous-agents"
-      - "human-ai-collaboration"
-      - "multi-agent"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-13"
-  - name: "liyuk.github.io"
-    title: "liyuk.github.io"
-    description: "Personal site: writing, research, projects & photography. Bilingual, built with Astro."
-    language: "JavaScript"
-    topics: []
+      - "budget"
+      - "cost-control"
+      - "deepseek"
+      - "deepseek-harness"
+      - "dsh"
+      - "dsh-plugin"
+      - "failover"
+      - "fallback"
+      - "llm-routing"
+      - "model-router"
+      - "peak-hours"
+      - "prompt-cache"
+      - "quota-router"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-18"
+  - name: "planet-wars-reborn"
+    title: "planet-wars-reborn"
+    description: "Clean-room remake of the 2010 Google AI Challenge: Planet Wars — PixiJS v8 WebGL2 tactical HUD, 30 calibrated bots, 25-floor Roguelike Spire (Fog of War, Fuel Range, Dynamic Graphs), 2v2 Co-op, QuickJS WASM sandbox & Cloudflare Workers Elo arena."
+    language: "TypeScript"
+    topics:
+      - "ai-agents"
+      - "ai-arena"
+      - "browser-game"
+      - "cloudflare-workers"
+      - "game-ai"
+      - "google-ai-challenge"
+      - "llms-txt"
+      - "pixijs"
+      - "planet-wars"
+      - "quickjs"
+      - "react"
+      - "roguelike"
+      - "rts-game"
+      - "typescript"
+      - "webgl"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-19"
+  - name: "low-friction-meals"
+    title: "low-friction-meals"
+    description: "Local-first, AI-harness-native solo & household meal scheduler: 3-tier kitchen inventory, energy-based modular meal picker, zero-thought waterline, and native home-ledger-harness receipt import."
+    language: "Python"
+    topics:
+      - "cooking"
+      - "kitchen-inventory"
+      - "local-first"
+      - "meal-planning"
+      - "python"
+      - "recipes"
+      - "solo-cooking"
+      - "typescript"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "gift-waymark"
+    title: "gift-waymark"
+    description: "Local-first, AI-harness-native relationship clue notebook & 3-track gifting decision workbench: epistemic clue grading, confirm-before-surprise risk guardrails, and Generic / Custom / Experience planner."
+    language: "Python"
+    topics:
+      - "bilingual"
+      - "decision-tool"
+      - "gift-ideas"
+      - "gifting"
+      - "local-first"
+      - "python"
+      - "typescript"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "resume-prism"
+    title: "resume-prism"
+    description: "Bilingual, local-first resume evidence diagnostics across 5 hiring reader spectra (HR + 4 interviewers): flags AI-polish fragility, denominator-free claims, and stage mismatch with interview-compass links."
+    language: "TypeScript"
+    topics:
+      - "bilingual"
+      - "career"
+      - "hiring"
+      - "interview-prep"
+      - "local-first"
+      - "pdf-parser"
+      - "resume"
+      - "typescript"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "domain-config-engine"
+    title: "domain-config-engine"
+    description: "Configuration-driven multi-domain platform engine: 4-layer isolated schemas, multi-dimensional market inheritance with provenance, shadow-tx boundary linter, and 10-state rollout."
+    language: "TypeScript"
+    topics:
+      - "configuration"
+      - "ecommerce"
+      - "feature-flags"
+      - "gitops"
+      - "multi-market"
+      - "openfeature"
+      - "policy-engine"
+      - "typescript"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
 ---
 
 # Liyuk

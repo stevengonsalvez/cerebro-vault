@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "91ad171deae90329"
-pushes_per_week: [2, 1, 2, 2, 1, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 2, 2, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 10
-    distinct_repos: 8
-    active_days: 8
+    pushes: 8
+    distinct_repos: 6
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.2500
-  repo_per_active_day: 1.0000
+  push_per_day: 1.1429
+  repo_per_active_day: 0.8571
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1250
+  basename_concentration: 0.1667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,70 +65,70 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 10
-    distinct_repos: 8
-    pushes_per_repo: 1.2500
-    active_days: 8
+    pushes: 8
+    distinct_repos: 6
+    pushes_per_repo: 1.3333
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "agnesse"
-    title: "agnesse"
-    description: "FitNesse, forked for use by AI agents"
-    language: "Java"
-    topics: []
-    stars_fact: 25
-    first_seen: null
-    last_push: "2026-11-24"
   - name: "ub-mode"
     title: "ub-mode"
     description: null
     language: null
     topics: []
-    stars_fact: 9398
+    stars_fact: 9575
     first_seen: null
     last_push: "2026-11-02"
-  - name: "FunctionalDesign"
-    title: "FunctionalDesign"
-    description: "The source code for the examples in Functional Design"
-    language: "Clojure"
-    topics: []
-    stars_fact: 106
-    first_seen: null
-    last_push: "2023-06-15"
-  - name: "Pharaoh-js"
-    title: "Pharaoh-js"
-    description: "Old Pharaoh game from the 80s generated from gherkin by Claude in Javascript."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-02-22"
-  - name: "sf-orbit-simulator"
-    title: "sf-orbit-simulator"
-    description: null
+  - name: "mutate4java"
+    title: "mutate4java"
+    description: "Mutation testing tool for my java projects."
     language: "Java"
     topics: []
-    stars_fact: 7
+    stars_fact: 36
     first_seen: null
-    last_push: "2026-05-16"
+    last_push: "2026-03-14"
+  - name: "crapper"
+    title: "crapper"
+    description: "CRAP scores for Clojure, Java, Go, TypeScript, Rust, and Python, in the snapshot uml-viewer reads."
+    language: "Python"
+    topics: []
+    stars_fact: 282
+    first_seen: null
+    last_push: "2026-11-26"
   - name: "uml-viewer"
     title: "uml-viewer"
     description: "Live Quil UML class-diagram viewer driven by EDN"
     language: "Clojure"
     topics: []
-    stars_fact: 512
+    stars_fact: 517
     first_seen: null
     last_push: "2026-11-10"
+  - name: "fitnesse"
+    title: "fitnesse"
+    description: "FitNesse -- The Acceptance Test Wiki"
+    language: "Java"
+    topics: []
+    stars_fact: 2163
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "mutator"
+    title: "mutator"
+    description: "Mutation testing for Clojure, Java, Go, TypeScript, Rust, and Python, in the snapshot uml-viewer reads."
+    language: "Python"
+    topics: []
+    stars_fact: 151
+    first_seen: null
+    last_push: "2026-11-26"
 ---
 
 # unclebob
 
-10 pushes across 8 repositories on 8 active days in the last 90 days of public GitHub push activity.
+8 pushes across 6 repositories on 7 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/unclebob

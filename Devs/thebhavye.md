@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "3c90af76cbde0363"
 pushes_per_week: [1, 2, 2, 2, 0, 2, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "citewatch"
+    title: "citewatch"
+    description: "Checks every French tax code citation in a firm's documents against the law on its date. Built on SelfGraph and HydraDB."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
   - name: "thebhavye"
     title: "thebhavye"
     description: null
@@ -127,14 +135,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-24"
-  - name: "subtitle-studio"
-    title: "subtitle-studio"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-23"
 ---
 
 # thebhavye

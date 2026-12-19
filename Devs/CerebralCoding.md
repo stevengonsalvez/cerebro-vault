@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "3eacb4655aba2497"
 pushes_per_week: [0, 11, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,34 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "refract"
+    title: "refract"
+    description: "Experimental pure-Zig & Metal 4 LLM inference engine for Apple Silicon with PHOTON, pure 8-bit HINT8-PC, and DFlash-2 drafting."
+    language: "Zig"
+    topics:
+      - "apple-silicon"
+      - "inference-engine"
+      - "llm-inference"
+      - "local-llm"
+      - "machine-learning"
+      - "metal"
+      - "moe"
+      - "photon"
+      - "quantization"
+      - "speculative-decoding"
+      - "vision-language-model"
+      - "zig"
+    stars_fact: 26
+    first_seen: null
+    last_push: "2026-12-18"
+  - name: "homebrew-tap"
+    title: "homebrew-tap"
+    description: null
+    language: "Ruby"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "Latch"
     title: "Latch"
     description: "Local workload scheduler for autonomous agents sharing an Apple Silicon Mac."

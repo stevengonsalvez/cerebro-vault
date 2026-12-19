@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
 pushes_per_week: [0, 1, 0, 3, 1, 0, 0, 0, 0, 1, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "containerd-shim-runsc-v2"
+    title: "containerd-shim-runsc-v2"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
   - name: "dotclaude"
     title: "dotclaude"
     description: null
@@ -92,7 +100,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-11"
+    last_push: "2026-12-17"
   - name: "milantracy.github.io"
     title: "milantracy.github.io"
     description: null

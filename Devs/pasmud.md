@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
@@ -78,14 +78,14 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "Agent_Business_Hub"
-    title: "Agent_Business_Hub"
-    description: "A game-inspired office for managing coding agent sessions."
-    language: null
+  - name: "taskbar-meter"
+    title: "taskbar-meter"
+    description: "A lightweight C++ taskbar monitor for Windows 11 with live CPU, RAM, GPU, disk and network stats and a 60-second hover summary."
+    language: "C++"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-12"
   - name: "csv-schema-check"
     title: "csv-schema-check"
     description: "Validate CSV exports against declarative schemas"

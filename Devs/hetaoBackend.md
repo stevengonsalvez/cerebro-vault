@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "006c7eeb54ff362f"
-pushes_per_week: [10, 7, 3, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [7, 7, 3, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 21
+    pushes: 18
     distinct_repos: 2
-    active_days: 14
+    active_days: 13
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.5000
-  repo_per_active_day: 0.1429
+  push_per_day: 1.3846
+  repo_per_active_day: 0.1538
   not_owned_ratio: 1.0000
   basename_concentration: 0.5000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 21
+    pushes: 18
     distinct_repos: 2
-    pushes_per_repo: 10.5000
-    active_days: 14
+    pushes_per_repo: 9.0000
+    active_days: 13
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 14 active days in 90d — pass"
+  - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "mcode-bunny-passport"
@@ -82,9 +82,17 @@ repos:
     description: "MiniMax Bunny Hardware Companion for FoloToy AI Passport (ESP32-C3 Cyber-Deck UI, Hold-to-Talk MiniMax ASR, Live Streaming & ask_user Cards)"
     language: "C"
     topics: []
-    stars_fact: 12
+    stars_fact: 13
     first_seen: null
     last_push: "2026-12-08"
+  - name: "deer-trade"
+    title: "deer-trade"
+    description: "The Trading Research Framework inspired by Deerflow Multi-Agent!"
+    language: "Python"
+    topics: []
+    stars_fact: 115
+    first_seen: null
+    last_push: "2025-10-24"
   - name: "hetaoBackend"
     title: "hetaoBackend"
     description: "Let's Go AGI!"
@@ -124,18 +132,10 @@ repos:
     stars_fact: 48
     first_seen: null
     last_push: "2025-04-02"
-  - name: "deer-trade"
-    title: "deer-trade"
-    description: "The Trading Research Framework inspired by Deerflow Multi-Agent!"
-    language: "Python"
-    topics: []
-    stars_fact: 114
-    first_seen: null
-    last_push: "2025-10-24"
 ---
 
 # hetaoBackend
 
-21 pushes across 2 repositories on 14 active days in the last 90 days of public GitHub push activity.
+18 pushes across 2 repositories on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/hetaoBackend

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [48, 53, 27, 21, 12, 5, 1, 0, 0, 1, 0, 0, 2]
+pushes_per_week: [46, 53, 20, 21, 13, 4, 1, 0, 1, 0, 0, 0, 2]
 windows:
   "7d":
     pushes: 2
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 170
+    pushes: 161
     distinct_repos: 20
-    active_days: 32
+    active_days: 31
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 5.3125
-  repo_per_active_day: 0.6250
+  push_per_day: 5.1935
+  repo_per_active_day: 0.6452
   not_owned_ratio: 0.3000
   basename_concentration: 0.1000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 170
+    pushes: 161
     distinct_repos: 20
-    pushes_per_repo: 8.5000
-    active_days: 32
+    pushes_per_repo: 8.0500
+    active_days: 31
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 32 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "tweazy"
@@ -193,6 +193,6 @@ repos:
 
 # aaronjmars
 
-170 pushes across 20 repositories on 32 active days in the last 90 days of public GitHub push activity.
+161 pushes across 20 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/aaronjmars

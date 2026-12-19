@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "6df1aababb3856e0"
-pushes_per_week: [4, 18, 4, 5, 3, 1, 1, 0, 2, 3, 2, 1, 0]
+pushes_per_week: [4, 18, 6, 3, 3, 1, 1, 0, 2, 3, 2, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,31 +77,6 @@ reasons:
   - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "pptwise"
-    title: "pptwise"
-    description: "A real PowerPoint, not HTML. Tell your AI what to cover and pptwise builds an editable deck on your own machine. Agent skill + DSH plugin, no account and no API key to render. | 真正的 PPT，不是 HTML。跟 AI 说要讲什么，pptwise 在你自己电脑上做出一份能改的 PPT。Agent skill + DSH 插件，不用注册，渲染不用 API key。"
-    language: "TypeScript"
-    topics:
-      - "agent-skill"
-      - "agent-skills"
-      - "ai-agent"
-      - "claude-code"
-      - "claude-skills"
-      - "codex"
-      - "cordis"
-      - "deck-generation"
-      - "deepseek"
-      - "drawingml"
-      - "dsh"
-      - "dsh-plugin"
-      - "harness"
-      - "powerpoint"
-      - "pptx"
-      - "presentation"
-      - "slides"
-    stars_fact: 31
-    first_seen: null
-    last_push: "2026-10-23"
   - name: "modlens"
     title: "modlens"
     description: "The first vision plugin for DeepSeek Harness, and the vision bridge for every text-only coding agent. Paste an image, get structured JSON evidence (OCR, layout, semantics). | 全网最强 DeepSeek Harness 外挂视觉插件，为 DeepSeek、GLM 等纯文本模型外挂视觉能力，粘贴图片即得结构化 JSON 证据（OCR、版面、语义）。"
@@ -127,26 +102,9 @@ repos:
       - "text-only-llm"
       - "vision"
       - "vision-transformer"
-    stars_fact: 5164
+    stars_fact: 5200
     first_seen: "2026-08-25T06:00:04.386196+00:00"
     last_push: "2026-12-08"
-  - name: "sqlite"
-    title: "sqlite"
-    description: "The fastest cgo-free SQLite driver for Go's database/sql. It builds with CGO_ENABLED=0, and on most workloads it beats the cgo driver too."
-    language: "Assembly"
-    topics:
-      - "cgo-free"
-      - "database"
-      - "go"
-      - "golang"
-      - "message-queue"
-      - "purego"
-      - "sql-driver"
-      - "sqlite"
-      - "sqlite3"
-    stars_fact: 253
-    first_seen: null
-    last_push: "2026-12-10"
   - name: "modsearch"
     title: "modsearch"
     description: "🥇 The strongest free web search plugin for DeepSeek Harness, and the search bridge for every model without native web access. Free, no signup, no API key. Ask the web or X, get structured JSON evidence. | 🥇 全网最强的 DeepSeek Harness 免费联网搜索插件，免费免注册免 API key。为不能联网的模型补上搜索，问网页或 X，拿回结构化 JSON 证据（搜索、抓取、引用）。"
@@ -171,30 +129,40 @@ repos:
       - "pi-agent"
       - "web-fetch"
       - "web-search"
-    stars_fact: 1093
+    stars_fact: 1117
     first_seen: null
     last_push: "2026-11-25"
-  - name: "summono"
-    title: "summono"
-    description: "One click and DeepSeek Harness is running — the free launcher & installer for AI harnesses. 一键安装启动 DeepSeek Harness。"
-    language: "TypeScript"
+  - name: "vibemaster"
+    title: "vibemaster"
+    description: "The lighter, stronger Superpowers alternative: four skills, one working loop. Shape it, code it, dig it, snapshot it."
+    language: "Python"
     topics:
-      - "ai"
-      - "ai-agents"
-      - "deepseek"
-      - "deepseek-harness"
-      - "desktop-app"
-      - "dsh"
-      - "dsh-plugin"
-      - "electron"
-      - "installer"
-      - "launcher"
-      - "one-click"
-      - "react"
-      - "typescript"
-    stars_fact: 5
+      - "agent-skills"
+      - "claude-code"
+      - "codex"
+      - "debugging"
+      - "superpowers-alternative"
+      - "tdd"
+    stars_fact: 16
     first_seen: null
-    last_push: "2026-08-23"
+    last_push: "2026-08-14"
+  - name: "sqlite"
+    title: "sqlite"
+    description: "The fastest cgo-free SQLite driver for Go's database/sql. It builds with CGO_ENABLED=0, and on most workloads it beats the cgo driver too."
+    language: "Assembly"
+    topics:
+      - "cgo-free"
+      - "database"
+      - "go"
+      - "golang"
+      - "message-queue"
+      - "purego"
+      - "sql-driver"
+      - "sqlite"
+      - "sqlite3"
+    stars_fact: 261
+    first_seen: null
+    last_push: "2026-12-17"
   - name: "beastjs"
     title: "beastjs"
     description: "The fastest pure Go JavaScript engine for rendering React."
@@ -211,9 +179,36 @@ repos:
       - "server-side-rendering"
       - "ssr"
       - "tifa"
-    stars_fact: 61
+    stars_fact: 64
     first_seen: null
     last_push: "2026-12-10"
+  - name: "tifa"
+    title: "tifa"
+    description: "Full-stack Go web framework with pure-Go React SSR. Ships as one executable with no Node in production."
+    language: "Go"
+    topics:
+      - "fullstack"
+      - "go"
+      - "go-framework"
+      - "golang"
+      - "javascript-engine"
+      - "markdown"
+      - "nextjs-alternative"
+      - "quickjs"
+      - "react"
+      - "self-hosted"
+      - "server-side-rendering"
+      - "single-binary"
+      - "ssr"
+      - "tanstack-router"
+      - "typesafe"
+      - "typescript"
+      - "vite"
+      - "vps"
+      - "web-framework"
+    stars_fact: 72
+    first_seen: null
+    last_push: "2026-12-18"
 ---
 
 # liustack

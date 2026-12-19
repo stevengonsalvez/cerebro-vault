@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "2a7f0fddd2dac162"
 pushes_per_week: [4, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "maki-claude"
+    title: "maki-claude"
+    description: "Use a Claude subscription in Maki. Fork: no env grant, no atis header, inference-only scopes."
+    language: "Lua"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-27"
   - name: "jimpy"
     title: "jimpy"
     description: "Agent skills for the smallest code that does the job, in the right place"
@@ -128,14 +136,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-11"
-  - name: "a_swaybar"
-    title: "a_swaybar"
-    description: "An 808-line C status bar for sway: event-driven volume over libpulse, one coloured block per maki session"
-    language: "C"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-04"
 ---
 
 # zipadoodlez

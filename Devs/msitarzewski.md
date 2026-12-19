@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "0b6244279772ea4c"
-pushes_per_week: [2, 4, 2, 1, 0, 0, 0, 0, 0, 2, 0, 0, 0]
+pushes_per_week: [3, 3, 3, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,7 +82,7 @@ repos:
     description: "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables."
     language: "Shell"
     topics: []
-    stars_fact: 174130
+    stars_fact: 176861
     first_seen: "2026-08-14T06:00:04.069258+00:00"
     last_push: "2026-12-03"
   - name: "agency-agents-app"
@@ -90,41 +90,41 @@ repos:
     description: "Agency Agents is a small, native app for browsing, installing, and tracking the agent personas from msitarzewski/agency-agents across the AI coding tools you actually use."
     language: "TypeScript"
     topics: []
-    stars_fact: 1158
+    stars_fact: 1205
     first_seen: null
-    last_push: "2026-11-28"
-  - name: "bedrock"
-    title: "bedrock"
-    description: "A library about how a person becomes who they are, and what to do about it. One page per thing: the mechanism named, who benefits asked both ways, the decision handed back. Sources and dates on every claim. Free to read, always."
-    language: "Shell"
+    last_push: "2026-12-14"
+  - name: "duh"
+    title: "duh"
+    description: "Multi-model consensus engine — because one LLM opinion isn't enough"
+    language: "Python"
     topics: []
-    stars_fact: 12
+    stars_fact: 83
     first_seen: null
-    last_push: "2026-08-30"
-  - name: "multi-vision"
-    title: "multi-vision"
-    description: "Cross-device gaze fusion: MacBook webcam + iPhone TrueDepth. Research PoC."
-    language: "Swift"
+    last_push: "2026-12-15"
+  - name: "AGENT-ZERO"
+    title: "AGENT-ZERO"
+    description: "Operational framework and patterns for high-quality, AI-assisted software development. This repository provides a single canonical guide for AGENTS.md and a lightweight workflow for repeatable, auditable, and architecture-first delivery."
+    language: null
     topics: []
-    stars_fact: 4
+    stars_fact: 298
     first_seen: null
-    last_push: "2026-07-25"
-  - name: "prediction-space"
-    title: "prediction-space"
-    description: "WebXR visualization of live Polymarket prediction markets. Gaze + pinch interaction for Apple Vision Pro and Quest. Three.js, zero build tools."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 12
-    first_seen: null
-    last_push: "2026-03-15"
+    last_push: "2026-03-05"
   - name: "openstudio"
     title: "openstudio"
     description: "OpenStudio is a self-hosted, open-source virtual broadcast studio that puts power back in the hands of creators. Run live call-in shows, multi-host podcasts, and community radio—all from infrastructure you control."
     language: "JavaScript"
     topics: []
-    stars_fact: 149
+    stars_fact: 150
     first_seen: null
     last_push: "2026-09-12"
+  - name: "glas.sh"
+    title: "glas.sh"
+    description: "glas.sh brings native terminal experiences to visionOS through multiple floating \"glass-style\" terminal windows, each connected to remote Linux hosts."
+    language: "Swift"
+    topics: []
+    stars_fact: 38
+    first_seen: null
+    last_push: "2026-09-05"
 ---
 
 # msitarzewski

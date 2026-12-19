@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "03dc7a9cfb878de8"
 pushes_per_week: [3, 2, 1, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -82,17 +82,33 @@ repos:
     description: "A community trust management system based on explicit vouches to participate."
     language: "Nushell"
     topics: []
-    stars_fact: 5228
+    stars_fact: 5245
     first_seen: null
     last_push: "2026-10-11"
-  - name: "tree-sitter-proto"
-    title: "tree-sitter-proto"
-    description: "A tree-sitter grammar for protocol buffer files (proto3)."
-    language: "C"
+  - name: "nixos-config"
+    title: "nixos-config"
+    description: "My NixOS configurations."
+    language: "Nix"
     topics: []
-    stars_fact: 76
+    stars_fact: 3151
     first_seen: null
-    last_push: "2024-06-21"
+    last_push: "2026-12-11"
+  - name: "tlaplus-radix-tree"
+    title: "tlaplus-radix-tree"
+    description: "TLA+ modules, specifications, and models for Radix trees."
+    language: "TLA"
+    topics: []
+    stars_fact: 35
+    first_seen: null
+    last_push: "2021-07-09"
+  - name: "vim-misc"
+    title: "vim-misc"
+    description: "My Vim configuration files."
+    language: "Vim Script"
+    topics: []
+    stars_fact: 137
+    first_seen: null
+    last_push: "2025-04-13"
   - name: "libxev"
     title: "libxev"
     description: "libxev is a cross-platform, high-performance event loop that provides abstractions for non-blocking IO, timers, events, and more and works on Linux (io_uring or epoll), macOS (kqueue), and Wasm + WASI. Available as both a Zig and C API."
@@ -106,33 +122,19 @@ repos:
       - "wasi"
       - "webassembly"
       - "zig"
-    stars_fact: 3626
+    stars_fact: 3632
     first_seen: null
     last_push: "2026-10-20"
-  - name: "nixos-config"
-    title: "nixos-config"
-    description: "My NixOS configurations."
-    language: "Nix"
-    topics: []
-    stars_fact: 3143
+  - name: "go-libghostty"
+    title: "go-libghostty"
+    description: "[Mirror] Go bindings for libghostty-vt. Source of truth: https://tangled.org/mitchellh.com/go-libghostty"
+    language: "Go"
+    topics:
+      - "ghostty"
+      - "libghostty"
+    stars_fact: 171
     first_seen: null
-    last_push: "2026-11-30"
-  - name: "zig-overlay"
-    title: "zig-overlay"
-    description: "Nix flake for the Zig compiler."
-    language: "Nix"
-    topics: []
-    stars_fact: 565
-    first_seen: null
-    last_push: "2026-12-09"
-  - name: "zig-objc"
-    title: "zig-objc"
-    description: "Objective-C runtime bindings for Zig (Zig calling ObjC)."
-    language: "Zig"
-    topics: []
-    stars_fact: 365
-    first_seen: null
-    last_push: "2026-10-20"
+    last_push: "2026-12-10"
 ---
 
 # mitchellh

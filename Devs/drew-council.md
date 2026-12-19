@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [7, 7, 8, 6, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [7, 9, 6, 6, 0, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "nu-step"
+    title: "nu-step"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "oxvim"
+    title: "oxvim"
+    description: null
+    language: "Nix"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "gh-tuis"
     title: "gh-tuis"
     description: null
@@ -84,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-17"
   - name: "pi-vertex-gemini-search"
     title: "pi-vertex-gemini-search"
     description: "Vertex AI Gemini grounded web search and research tools for Pi, using Pi's google-vertex provider"
@@ -108,23 +124,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
-  - name: "nixconf"
-    title: "nixconf"
-    description: "Nix Configuration Files"
-    language: "Nix"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-10"
-  - name: "ttrpgtui"
-    title: "ttrpgtui"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-08"
+    last_push: "2026-12-18"
 ---
 
 # drew-council

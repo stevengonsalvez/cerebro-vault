@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "30e283a9b3f70e35"
 pushes_per_week: [3, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -98,7 +98,7 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
   - name: "a-n-plus-b"
     title: "a-n-plus-b"
     description: "A toy parser for the An+B CSS microsyntax"
@@ -108,7 +108,7 @@ repos:
       - "css-syntax"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-03"
+    last_push: "2026-12-15"
   - name: "pyright-for-pycharm"
     title: "pyright-for-pycharm"
     description: "Pyright integration for PyCharm"

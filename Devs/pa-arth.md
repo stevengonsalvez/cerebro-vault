@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "0b22ca37fd3884c9"
 pushes_per_week: [6, 1, 2, 0, 3, 1, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,22 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "cc-audit"
+    title: "cc-audit"
+    description: "Local-first CLI that audits Claude Code transcripts for spend by model, avoidable context-carry waste, always-on config cost, and AI-fluency signals. Runs fully offline by default; opt-in tiers gate any egress."
+    language: "TypeScript"
+    topics:
+      - "ai-fluency"
+      - "anthropic"
+      - "claude-code"
+      - "cli"
+      - "cost-analysis"
+      - "developer-tools"
+      - "local-first"
+      - "observability"
+    stars_fact: 10
+    first_seen: null
+    last_push: "2026-11-17"
   - name: "promptster-teams-cli"
     title: "promptster-teams-cli"
     description: "Moved to promptster-ai/promptster-teams-cli — this repo only hosts the bridge release for pre-move installs"
@@ -92,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-04"
+    last_push: "2026-12-16"
   - name: "promptster-setup"
     title: "promptster-setup"
     description: "Promptster enrollment installer for Claude Code and Codex telemetry — readable before you run it"
@@ -101,22 +117,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-26"
-  - name: "cc-audit"
-    title: "cc-audit"
-    description: "Local-first CLI that audits Claude Code transcripts for spend by model, avoidable context-carry waste, always-on config cost, and AI-fluency signals. Runs fully offline by default; opt-in tiers gate any egress."
-    language: "TypeScript"
-    topics:
-      - "ai-fluency"
-      - "anthropic"
-      - "claude-code"
-      - "cli"
-      - "cost-analysis"
-      - "developer-tools"
-      - "local-first"
-      - "observability"
-    stars_fact: 9
-    first_seen: null
-    last_push: "2026-11-17"
   - name: "fine-tuned-computer-use-jev-like-model"
     title: "fine-tuned-computer-use-jev-like-model"
     description: null

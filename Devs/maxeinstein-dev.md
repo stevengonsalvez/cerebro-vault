@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [3, 4, 6, 0, 2, 0, 1, 0, 0, 0, 0, 2, 1]
+pushes_per_week: [3, 6, 4, 0, 2, 0, 1, 0, 0, 0, 0, 2, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,30 +77,6 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "prumo-frontend"
-    title: "prumo-frontend"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-10"
-  - name: "prumo-backend"
-    title: "prumo-backend"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-10"
-  - name: "Dockyard"
-    title: "Dockyard"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-08"
   - name: "my-portfolio"
     title: "my-portfolio"
     description: null
@@ -108,7 +84,31 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-16"
+  - name: "prumo-frontend"
+    title: "prumo-frontend"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-18"
+  - name: "prumo-backend"
+    title: "prumo-backend"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-18"
+  - name: "Dockyard"
+    title: "Dockyard"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
   - name: "onde-investir"
     title: "onde-investir"
     description: null
@@ -124,7 +124,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-15"
 ---
 
 # maxeinstein-dev

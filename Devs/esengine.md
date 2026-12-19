@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "b5590ec052a4f771"
-pushes_per_week: [45, 147, 67, 129, 37, 15, 2, 0, 2, 6, 2, 1, 0]
+pushes_per_week: [78, 130, 56, 123, 41, 11, 2, 0, 3, 5, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 453
+    pushes: 452
     distinct_repos: 8
     active_days: 42
     repos_not_owned: 4
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 10.7857
+  push_per_day: 10.7619
   repo_per_active_day: 0.1905
   not_owned_ratio: 0.5000
   basename_concentration: 0.6250
@@ -81,9 +81,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 453
+    pushes: 452
     distinct_repos: 8
-    pushes_per_repo: 56.6250
+    pushes_per_repo: 56.5000
     active_days: 42
     repos_not_owned: 4
     not_owned_basenames: 1
@@ -163,6 +163,6 @@ repos:
 
 # esengine
 
-453 pushes across 8 repositories on 42 active days in the last 90 days of public GitHub push activity.
+452 pushes across 8 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/esengine

@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "5fce3c914fe93bcc"
-pushes_per_week: [58, 33, 42, 17, 27, 11, 3, 2, 4, 2, 0, 3, 0]
+pushes_per_week: [47, 35, 40, 14, 31, 7, 3, 3, 3, 2, 0, 3, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 202
+    pushes: 188
     distinct_repos: 3
-    active_days: 43
+    active_days: 42
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.6977
-  repo_per_active_day: 0.0698
+  push_per_day: 4.4762
+  repo_per_active_day: 0.0714
   not_owned_ratio: 0.6667
   basename_concentration: 1.0000
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 202
+    pushes: 188
     distinct_repos: 3
-    pushes_per_repo: 67.3333
-    active_days: 43
+    pushes_per_repo: 62.6667
+    active_days: 42
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "worldmonitor"
@@ -95,9 +95,17 @@ repos:
       - "osint"
       - "palantir"
       - "situation"
-    stars_fact: 92483
+    stars_fact: 95635
     first_seen: "2026-08-01T06:00:04.424073+00:00"
-    last_push: "2026-12-11"
+    last_push: "2026-12-19"
+  - name: "worldmonitor-antigravity"
+    title: "worldmonitor-antigravity"
+    description: "WorldMonitor plugin for Google Antigravity: live global intelligence MCP server and skills (MIT). Mirrored from koala73/worldmonitor/antigravity-plugin."
+    language: null
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-12"
   - name: "worldmonitor-plugins"
     title: "worldmonitor-plugins"
     description: "World Monitor plugins for AI assistants. Mirrored from koala73/worldmonitor; edit there."
@@ -105,15 +113,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-10"
-  - name: "worldmonitor-antigravity"
-    title: "worldmonitor-antigravity"
-    description: "WorldMonitor plugin for Google Antigravity: live global intelligence MCP server and skills (MIT). Mirrored from koala73/worldmonitor/antigravity-plugin."
-    language: null
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-13"
   - name: "whoopskill"
     title: "whoopskill"
     description: "CLI to Get Whoop wearable data via Rest API, perfect for Agents to be taught as a SKILL"
@@ -142,6 +142,6 @@ repos:
 
 # koala73
 
-202 pushes across 3 repositories on 43 active days in the last 90 days of public GitHub push activity.
+188 pushes across 3 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/koala73

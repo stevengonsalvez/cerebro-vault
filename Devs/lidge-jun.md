@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "c47cbc7eb3e22410"
-pushes_per_week: [189, 139, 77, 40, 51, 105, 0, 2, 15, 17, 6, 21, 2]
+pushes_per_week: [152, 118, 69, 35, 96, 60, 0, 5, 18, 11, 13, 14, 2]
 windows:
   "7d":
     pushes: 2
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 664
-    distinct_repos: 38
-    active_days: 50
-    repos_not_owned: 30
+    pushes: 593
+    distinct_repos: 28
+    active_days: 49
+    repos_not_owned: 21
     not_owned_basenames: 11
-    not_owned_owners: 22
+    not_owned_owners: 13
 automation:
   state: "clear"
-  push_per_day: 13.2800
-  repo_per_active_day: 0.7600
-  not_owned_ratio: 0.7895
-  basename_concentration: 0.5526
+  push_per_day: 12.1020
+  repo_per_active_day: 0.5714
+  not_owned_ratio: 0.7500
+  basename_concentration: 0.4286
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 664
-    distinct_repos: 38
-    pushes_per_repo: 17.4737
-    active_days: 50
-    repos_not_owned: 30
+    pushes: 593
+    distinct_repos: 28
+    pushes_per_repo: 21.1786
+    active_days: 49
+    repos_not_owned: 21
     not_owned_basenames: 11
-    not_owned_owners: 22
+    not_owned_owners: 13
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 50 active days in 90d — pass"
+  - "activity: 49 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "opencodex"
@@ -102,9 +102,54 @@ repos:
       - "openrouter"
       - "proxy"
       - "typescript"
-    stars_fact: 18988
+    stars_fact: 19141
     first_seen: "2026-08-09T06:00:06.171867+00:00"
-    last_push: "2026-12-10"
+    last_push: "2026-12-19"
+  - name: "fuck-powershell"
+    title: "fuck-powershell"
+    description: "PowerShell landmine archive: reproducible cases where POSIX assumptions explode. With an installable agent skill + docs site."
+    language: "JavaScript"
+    topics:
+      - "agent-skills"
+      - "cross-platform"
+      - "gotchas"
+      - "powershell"
+      - "windows"
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "claude-e"
+    title: "claude-e"
+    description: "PTY-backed claude -p-style executor for Claude Code, packaged as the claude-e npm CLI"
+    language: "Rust"
+    topics:
+      - "ai-agents"
+      - "claude"
+      - "claude-code"
+      - "cli"
+      - "cli-jaw"
+      - "npm-package"
+      - "pty"
+      - "rust"
+    stars_fact: 19
+    first_seen: null
+    last_push: "2026-06-01"
+  - name: "noslopdesign"
+    title: "noslopdesign"
+    description: "Anti-slop design skills for coding agents: noslop-frontend builds pages that don't look AI-made, noslop-uiux sets the direction first. Korean-first, synced from CodexClaw."
+    language: "JavaScript"
+    topics:
+      - "agent-skills"
+      - "anti-slop"
+      - "claude-code"
+      - "codex"
+      - "design"
+      - "frontend"
+      - "korean"
+      - "ui-ux"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "codexclaw"
     title: "codexclaw"
     description: "Development discipline + multi-model subagents for OpenAI Codex — 13 dev skills, PABCD workflow, repo map, recall, skill search. Single plugin, no external harness."
@@ -122,58 +167,36 @@ repos:
       - "repo-map"
       - "subagents"
       - "workflow-automation"
-    stars_fact: 57
-    first_seen: null
-    last_push: "2026-11-22"
-  - name: "aside-skill"
-    title: "aside-skill"
-    description: "Codex skill for driving the Aside browser CLI without triggering unrecoverable hangs"
-    language: "PowerShell"
-    topics: []
-    stars_fact: 15
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "fuck-powershell"
-    title: "fuck-powershell"
-    description: "PowerShell landmine archive: reproducible cases where POSIX assumptions explode. With an installable agent skill + docs site."
-    language: "JavaScript"
-    topics:
-      - "agent-skills"
-      - "cross-platform"
-      - "gotchas"
-      - "powershell"
-      - "windows"
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-12-09"
-  - name: "design-isms"
-    title: "design-isms"
-    description: "35 design -isms visual reference board with AI mockups, live examples, prompts, and component-level dev notes."
-    language: "JavaScript"
-    topics:
-      - "design"
-      - "design-systems"
-      - "frontend"
-      - "github-pages"
-      - "reference"
-      - "typescript"
-      - "ui"
-      - "web-design"
     stars_fact: 59
     first_seen: null
-    last_push: "2026-09-22"
-  - name: "agbrowse"
-    title: "agbrowse"
-    description: "Ultimate browser automation toolkit for AI agents. Zero MCP token tax, JS evaluate, vision-click with DPR correction."
+    last_push: "2026-11-22"
+  - name: "aside-codemode"
+    title: "aside-codemode"
+    description: "One call where Aside used to spend fifty — rg-backed search, Aside-shaped file tools, and batched browser work inside a single sandboxed JavaScript block. On a real folder, 55s of find+grep became 1s."
     language: "JavaScript"
-    topics: []
-    stars_fact: 236
+    topics:
+      - "agent-tools"
+      - "ai-agents"
+      - "aside"
+      - "browser-agent"
+      - "browser-automation"
+      - "cli"
+      - "code-mode"
+      - "codex"
+      - "developer-tools"
+      - "llm-tools"
+      - "nodejs"
+      - "npm-package"
+      - "playwright"
+      - "ripgrep"
+      - "sandbox"
+    stars_fact: 133
     first_seen: null
     last_push: "2026-10-16"
 ---
 
 # lidge-jun
 
-664 pushes across 38 repositories on 50 active days in the last 90 days of public GitHub push activity.
+593 pushes across 28 repositories on 49 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/lidge-jun

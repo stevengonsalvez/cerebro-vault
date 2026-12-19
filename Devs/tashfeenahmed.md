@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "f9d54d6e051498a6"
-pushes_per_week: [26, 12, 5, 5, 6, 3, 0, 0, 0, 4, 0, 0, 1]
+pushes_per_week: [26, 13, 4, 5, 8, 1, 0, 0, 3, 1, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -82,9 +82,32 @@ repos:
     description: "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only."
     language: "TypeScript"
     topics: []
-    stars_fact: 64367
+    stars_fact: 66933
     first_seen: "2026-06-25T06:00:03.189917+00:00"
-    last_push: "2026-12-10"
+    last_push: "2026-12-18"
+  - name: "circlechat"
+    title: "circlechat"
+    description: "A group chat where your team and AI agents work together. Real CLI agents (Hermes, OpenClaw, Claude Code and more) in their own sandboxes. Self-hosted, AGPL-3.0."
+    language: "TypeScript"
+    topics:
+      - "agent-client-protocol"
+      - "agpl"
+      - "ai-agents"
+      - "claude-code"
+      - "mcp"
+      - "self-hosted"
+      - "team-chat"
+    stars_fact: 125
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "offline-ai-chat-releases"
+    title: "offline-ai-chat-releases"
+    description: "Public desktop installers (macOS, Windows, Linux) for Offline AI Chat (https://offlineaichat.net)"
+    language: null
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-18"
   - name: "tashfeenahmed"
     title: "tashfeenahmed"
     description: "Profile Introduction"
@@ -98,42 +121,17 @@ repos:
     description: "Personal operations dashboard for a one-person company"
     language: "TypeScript"
     topics: []
-    stars_fact: 90
+    stars_fact: 95
     first_seen: null
-    last_push: "2026-10-21"
-  - name: "AgentDomains-skill"
-    title: "AgentDomains-skill"
-    description: "Free subdomains under makes.fyi / agentdomains.co, as a Claude Code skill: agents claim a name and set DNS records, auto-HTTPS proxy or forwarding."
-    language: "Shell"
-    topics:
-      - "agent-skills"
-      - "agentdomains"
-      - "ai-agents"
-      - "claude-code"
-      - "claude-skills"
-      - "dns"
-      - "free-subdomain"
-      - "skill"
-      - "subdomain"
-    stars_fact: 12
-    first_seen: null
-    last_push: "2026-10-17"
-  - name: "cashmaxx"
-    title: "cashmaxx"
-    description: "Cashmaxx: an autonomous money-making agent with a guarded crypto wallet, built on a fork of HKUDS/nanobot"
-    language: "Python"
-    topics: []
-    stars_fact: 12
-    first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-13"
   - name: "kinetic"
     title: "kinetic"
     description: "GTM tables (enrichment, AI research, signals) + cold email outreach in one self-hosted app"
     language: "TypeScript"
     topics: []
-    stars_fact: 38
+    stars_fact: 39
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-15"
 ---
 
 # tashfeenahmed

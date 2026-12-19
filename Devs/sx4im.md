@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [5, 4, 1, 5, 4, 1, 0, 0, 0, 2, 0, 0, 1]
+pushes_per_week: [5, 3, 1, 5, 4, 1, 0, 0, 1, 1, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 23
+    pushes: 22
     distinct_repos: 11
-    active_days: 19
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.2105
-  repo_per_active_day: 0.5789
+  push_per_day: 1.2222
+  repo_per_active_day: 0.6111
   not_owned_ratio: 0.0000
   basename_concentration: 0.0909
   shapes: []
@@ -66,18 +66,26 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 23
+    pushes: 22
     distinct_repos: 11
-    pushes_per_repo: 2.0909
-    active_days: 19
+    pushes_per_repo: 2.0000
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "dify-plugin-imagineart"
+    title: "dify-plugin-imagineart"
+    description: "ImagineArt image and frame-video tools for Dify: generate and edit images, turn an image plus audio into video."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-18"
   - name: "programming-books-pdf"
     title: "programming-books-pdf"
     description: "Curated programming books for 32 languages, beginner to advanced. Searchable library for Python, JavaScript, Rust, Go, and more."
@@ -103,37 +111,9 @@ repos:
       - "resource"
       - "rust"
       - "swift"
-    stars_fact: 92
+    stars_fact: 99
     first_seen: null
     last_push: "2026-12-02"
-  - name: "replaylens"
-    title: "replaylens"
-    description: "Local DevTools for Claude Code & coding agents — inspect 100MB JSONL timelines, scrub file diffs, detect token waste, and export offline HTML replays."
-    language: "TypeScript"
-    topics:
-      - "agentic-ai"
-      - "ai-agents"
-      - "ai-coding"
-      - "anthropic"
-      - "claude"
-      - "claude-code"
-      - "cli"
-      - "coding-agent"
-      - "cost-tracking"
-      - "debugging"
-      - "developer-tools"
-      - "devtools"
-      - "diff-viewer"
-      - "jsonl"
-      - "llm"
-      - "llm-observability"
-      - "local-first"
-      - "terminal"
-      - "token-usage"
-      - "typescript"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-10"
   - name: "resultseal"
     title: "resultseal"
     description: "Deterministic Python validation for AI-agent & MCP tool results. Block empty [], HTTP 200 errors, stale cache & partial outputs."
@@ -159,9 +139,37 @@ repos:
       - "smolagents"
       - "tool-calling"
       - "tool-validation"
-    stars_fact: 6
+    stars_fact: 7
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-16"
+  - name: "replaylens"
+    title: "replaylens"
+    description: "Local DevTools for Claude Code & coding agents — inspect 100MB JSONL timelines, scrub file diffs, detect token waste, and export offline HTML replays."
+    language: "TypeScript"
+    topics:
+      - "agentic-ai"
+      - "ai-agents"
+      - "ai-coding"
+      - "anthropic"
+      - "claude"
+      - "claude-code"
+      - "cli"
+      - "coding-agent"
+      - "cost-tracking"
+      - "debugging"
+      - "developer-tools"
+      - "devtools"
+      - "diff-viewer"
+      - "jsonl"
+      - "llm"
+      - "llm-observability"
+      - "local-first"
+      - "terminal"
+      - "token-usage"
+      - "typescript"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-17"
   - name: "skillcheck"
     title: "skillcheck"
     description: "Blind A/B testing for AI agent skills, .cursorrules, CLAUDE.md, and system prompts. Detects placebo and harmful instructions."
@@ -187,9 +195,9 @@ repos:
       - "system-prompts"
       - "typescript"
       - "windsurf"
-    stars_fact: 32
+    stars_fact: 33
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-15"
   - name: "chronos"
     title: "chronos"
     description: "Deterministic Simulation Testing (DST) framework for TypeScript & Node.js. Reproduce distributed systems race conditions, network partitions, and heisenbugs bit-for-bit from a single integer seed. Inspired by FoundationDB & TigerBeetle."
@@ -218,28 +226,10 @@ repos:
     stars_fact: 18
     first_seen: null
     last_push: "2026-11-27"
-  - name: "InkSolver"
-    title: "InkSolver"
-    description: "AI whiteboard that solves STEM problems as you draw them. Draw equations on an infinite canvas, select any region, and get step-by-step LaTeX solutions powered by NVIDIA NIM vision AI."
-    language: "TypeScript"
-    topics:
-      - "ai"
-      - "canvas"
-      - "chemistry"
-      - "latex"
-      - "math"
-      - "nvidia-nim"
-      - "physics"
-      - "stem"
-      - "tldraw"
-      - "whiteboard"
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-08-16"
 ---
 
 # sx4im
 
-23 pushes across 11 repositories on 19 active days in the last 90 days of public GitHub push activity.
+22 pushes across 11 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/sx4im

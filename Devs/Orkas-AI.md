@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "c876a536f70a15e7"
 pushes_per_week: [1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,34 +77,6 @@ reasons:
   - "activity: 3 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
-  - name: "Orkas"
-    title: "Orkas"
-    description: "Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, OpenCode, OpenClaw and Hermes, with projects, scheduled automations and connectors. Free app for macOS & Windows; built-in models or your own keys."
-    language: "JavaScript"
-    topics:
-      - "agent-collaboration"
-      - "agent-harness"
-      - "agent-orchestration"
-      - "agent-team"
-      - "agent-workflow"
-      - "ai-assistant"
-      - "ai-automation"
-      - "ai-employee"
-      - "ai-productivity"
-      - "ai-team"
-      - "ai-workflow"
-      - "autonomous-agents"
-      - "claude-code-gui"
-      - "claude-cowork"
-      - "desktop-agent"
-      - "local-first"
-      - "multi-agent"
-      - "multi-agent-system"
-      - "self-evolving-agents"
-      - "task-automation"
-    stars_fact: 7724
-    first_seen: "2026-11-01T07:00:37.933063+00:00"
-    last_push: "2026-12-11"
   - name: "Orkas-VideoStudio"
     title: "Orkas-VideoStudio"
     description: "AI video editor for coding agents: Claude Code, Codex or Cursor edits your footage, makes motion graphics, adds narration and captions, and renders a checked MP4. Open-source alternative to Claude Motion, CapCut and Higgsfield. Also built into the Orkas desktop app."
@@ -130,9 +102,37 @@ repos:
       - "video-editing"
       - "video-editor"
       - "video-generation"
-    stars_fact: 574
+    stars_fact: 677
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-13"
+  - name: "Orkas"
+    title: "Orkas"
+    description: "Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, OpenCode, OpenClaw and Hermes, with projects, scheduled automations and connectors. Free app for macOS & Windows; built-in models or your own keys."
+    language: "JavaScript"
+    topics:
+      - "agent-collaboration"
+      - "agent-harness"
+      - "agent-orchestration"
+      - "agent-team"
+      - "agent-workflow"
+      - "ai-assistant"
+      - "ai-automation"
+      - "ai-employee"
+      - "ai-productivity"
+      - "ai-team"
+      - "ai-workflow"
+      - "autonomous-agents"
+      - "claude-code-gui"
+      - "claude-cowork"
+      - "desktop-agent"
+      - "local-first"
+      - "multi-agent"
+      - "multi-agent-system"
+      - "self-evolving-agents"
+      - "task-automation"
+    stars_fact: 6434
+    first_seen: "2026-11-01T07:00:37.933063+00:00"
+    last_push: "2026-12-18"
   - name: "Orkas-Awesome-AgentSkills"
     title: "Orkas-Awesome-AgentSkills"
     description: "Curated Orkas agents and skills for education, product development, content creation, data analysis, office automation, and e-commerce workflows."

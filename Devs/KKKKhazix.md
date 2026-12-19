@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "223708bc50ca802e"
-pushes_per_week: [0, 4, 5, 2, 0, 0, 4, 1, 1, 0, 0, 1, 0]
+pushes_per_week: [0, 5, 4, 2, 0, 0, 4, 1, 1, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -91,7 +91,7 @@ repos:
       - "llm"
       - "skills"
       - "vibe-coding"
-    stars_fact: 23554
+    stars_fact: 24232
     first_seen: "2026-12-12T07:03:33.747017+00:00"
     last_push: "2026-12-09"
   - name: "AIHOT"
@@ -111,9 +111,9 @@ repos:
       - "rss"
       - "self-hosted"
       - "typescript"
-    stars_fact: 12092
+    stars_fact: 12332
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2026-12-18"
   - name: "agent-autoloop"
     title: "agent-autoloop"
     description: "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。"
@@ -130,9 +130,9 @@ repos:
       - "self-hosted"
       - "typescript"
       - "workflow"
-    stars_fact: 7356
+    stars_fact: 7516
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-18"
   - name: "human-writing"
     title: "human-writing"
     description: "让 AI 写的中文读起来像一个具体的人在说话。通用创作与改稿 Skill，开箱即用。"
@@ -142,7 +142,7 @@ repos:
       - "chinese-writing"
       - "creative-writing"
       - "writing-skill"
-    stars_fact: 4953
+    stars_fact: 5032
     first_seen: null
     last_push: "2026-11-15"
 ---

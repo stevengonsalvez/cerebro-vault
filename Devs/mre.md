@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "1f49d0119cedbc84"
-pushes_per_week: [7, 3, 2, 6, 4, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [6, 3, 2, 6, 4, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 22
+    pushes: 21
     distinct_repos: 8
-    active_days: 10
+    active_days: 9
     repos_not_owned: 6
     not_owned_basenames: 5
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 2.2000
-  repo_per_active_day: 0.8000
+  push_per_day: 2.3333
+  repo_per_active_day: 0.8889
   not_owned_ratio: 0.7500
   basename_concentration: 0.2500
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 22
+    pushes: 21
     distinct_repos: 8
-    pushes_per_repo: 2.7500
-    active_days: 10
+    pushes_per_repo: 2.6250
+    active_days: 9
     repos_not_owned: 6
     not_owned_basenames: 5
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 10 active days in 90d — pass"
+  - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "idiomatic-rust"
@@ -86,9 +86,32 @@ repos:
       - "idiomatic"
       - "idiomatic-rust"
       - "rust"
-    stars_fact: 7922
+    stars_fact: 7927
     first_seen: null
     last_push: "2026-02-12"
+  - name: "the-coding-interview"
+    title: "the-coding-interview"
+    description: "Programming exercises, code katas and puzzles for your job interview training - or just for fun."
+    language: "Python"
+    topics:
+      - "coding-interview"
+      - "interview-practice"
+      - "interview-test-task"
+      - "language-learning"
+    stars_fact: 1745
+    first_seen: null
+    last_push: "2023-10-30"
+  - name: "thundervim"
+    title: "thundervim"
+    description: "Native VIM keybindings for Thunderbird; compose text with your favorite editor shortcuts."
+    language: "TypeScript"
+    topics:
+      - "editing"
+      - "thunderbird"
+      - "vim"
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "mos6502"
     title: "mos6502"
     description: "Standard-compliant, no_std MOS 6502 emulator written in Rust with support for different variants (Revision A, NMOS 6502, Ricoh 2A03, 65C02)"
@@ -121,35 +144,10 @@ repos:
     stars_fact: 256
     first_seen: null
     last_push: "2025-11-18"
-  - name: "cargo-inspect"
-    title: "cargo-inspect"
-    description: "Pssst!... see what Rust is doing behind the curtains 🕵🤫"
-    language: "Rust"
-    topics:
-      - "desugar"
-      - "inspect"
-      - "static-analysis"
-      - "syntactic-sugar"
-      - "unpretty"
-    stars_fact: 380
-    first_seen: null
-    last_push: "2023-02-27"
-  - name: "the-coding-interview"
-    title: "the-coding-interview"
-    description: "Programming exercises, code katas and puzzles for your job interview training - or just for fun."
-    language: "Python"
-    topics:
-      - "coding-interview"
-      - "interview-practice"
-      - "interview-test-task"
-      - "language-learning"
-    stars_fact: 1745
-    first_seen: null
-    last_push: "2023-10-30"
 ---
 
 # mre
 
-22 pushes across 8 repositories on 10 active days in the last 90 days of public GitHub push activity.
+21 pushes across 8 repositories on 9 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mre

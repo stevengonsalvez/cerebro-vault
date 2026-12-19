@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [52, 21, 5, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [35, 18, 4, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 84
+    pushes: 63
     distinct_repos: 3
-    active_days: 17
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.9412
-  repo_per_active_day: 0.1765
+  push_per_day: 3.9375
+  repo_per_active_day: 0.1875
   not_owned_ratio: 0.0000
   basename_concentration: 0.3333
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 84
+    pushes: 63
     distinct_repos: 3
-    pushes_per_repo: 28.0000
-    active_days: 17
+    pushes_per_repo: 21.0000
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 17 active days in 90d — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "gemma-4-abliteration"
@@ -82,7 +82,7 @@ repos:
     description: "Gemma 4 abliteration research: biprojection + EGA for E2B, E4B, 12B, 26B MoE, 31B"
     language: "Python"
     topics: []
-    stars_fact: 149
+    stars_fact: 152
     first_seen: null
     last_push: "2026-06-13"
   - name: "voxtral-mini-realtime-rs"
@@ -101,17 +101,9 @@ repos:
       - "voxtral"
       - "voxtral-mini-realtime"
       - "wasm"
-    stars_fact: 826
+    stars_fact: 827
     first_seen: null
     last_push: "2026-10-12"
-  - name: "llama.cpp-inkling2"
-    title: "llama.cpp-inkling2"
-    description: "llama.cpp with Inkling 2 Mini DSpark speculative decoding, NVFP4 Metal kernels, and Unsloth GGUF support"
-    language: "C++"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-26"
   - name: "qwen3-tts-rs"
     title: "qwen3-tts-rs"
     description: "Rust implementation of Qwen3-TTS speech synthesis"
@@ -122,9 +114,17 @@ repos:
       - "qwen3"
       - "rust"
       - "tts"
-    stars_fact: 152
+    stars_fact: 153
     first_seen: null
     last_push: "2026-02-06"
+  - name: "llama.cpp-inkling2"
+    title: "llama.cpp-inkling2"
+    description: "llama.cpp with Inkling 2 Mini DSpark speculative decoding, NVFP4 Metal kernels, and Unsloth GGUF support"
+    language: "C++"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-26"
   - name: "hubot-open-weather-map"
     title: "hubot-open-weather-map"
     description: "Get weather information using OpenWeatherMap for Hubot."
@@ -145,6 +145,6 @@ repos:
 
 # TrevorS
 
-84 pushes across 3 repositories on 17 active days in the last 90 days of public GitHub push activity.
+63 pushes across 3 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/TrevorS

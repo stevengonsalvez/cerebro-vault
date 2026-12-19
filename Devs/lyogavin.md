@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "759119abe3ffdb8f"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -95,17 +95,25 @@ repos:
       - "open-source"
       - "open-source-models"
       - "qlora"
-    stars_fact: 44173
+    stars_fact: 44473
     first_seen: "2026-06-23T06:00:02.600201+00:00"
-    last_push: "2026-12-11"
+    last_push: "2026-12-19"
   - name: "Anima"
     title: "Anima"
     description: "Moved to here: https://github.com/lyogavin/airllm"
     language: null
     topics: []
-    stars_fact: 40
+    stars_fact: 39
     first_seen: null
     last_push: "2024-08-01"
+  - name: "train_your_own_sora"
+    title: "train_your_own_sora"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 232
+    first_seen: null
+    last_push: "2024-03-07"
   - name: "godmodeanimation"
     title: "godmodeanimation"
     description: "2D Game Animation in God Mode"
@@ -122,14 +130,6 @@ repos:
     stars_fact: 115
     first_seen: null
     last_push: "2015-06-14"
-  - name: "train_your_own_sora"
-    title: "train_your_own_sora"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 231
-    first_seen: null
-    last_push: "2024-03-07"
   - name: "godmodeai-sprites-skill"
     title: "godmodeai-sprites-skill"
     description: null

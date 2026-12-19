@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "0388a4f55f4206c8"
   - "04567b42b2d69636"
@@ -69,7 +69,7 @@ provenance:
   - "f810fa430d585988"
   - "f8edf485bd740dbb"
   - "fdbc306787800d20"
-pushes_per_week: [1, 8, 0, 4, 2, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 4, 0, 4, 2, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -86,16 +86,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 16
+    pushes: 15
     distinct_repos: 5
-    active_days: 9
+    active_days: 8
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.7778
-  repo_per_active_day: 0.5556
+  push_per_day: 1.8750
+  repo_per_active_day: 0.6250
   not_owned_ratio: 0.4000
   basename_concentration: 0.2000
   shapes: []
@@ -122,16 +122,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 16
+    pushes: 15
     distinct_repos: 5
-    pushes_per_repo: 3.2000
-    active_days: 9
+    pushes_per_repo: 3.0000
+    active_days: 8
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 58 vault signal(s) — pass"
-  - "activity: 9 active days in 90d — pass"
+  - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "tsql"
@@ -191,6 +191,6 @@ repos:
 
 # fcoury
 
-16 pushes across 5 repositories on 9 active days in the last 90 days of public GitHub push activity.
+15 pushes across 5 repositories on 8 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/fcoury

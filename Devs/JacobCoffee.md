@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [7, 10, 17, 22, 3, 2, 0, 0, 1, 0, 0, 2, 0]
+pushes_per_week: [0, 10, 21, 18, 3, 2, 0, 1, 0, 0, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 64
-    distinct_repos: 21
-    active_days: 16
-    repos_not_owned: 13
+    pushes: 57
+    distinct_repos: 20
+    active_days: 15
+    repos_not_owned: 12
     not_owned_basenames: 10
-    not_owned_owners: 10
+    not_owned_owners: 9
 automation:
   state: "clear"
-  push_per_day: 4.0000
-  repo_per_active_day: 1.3125
-  not_owned_ratio: 0.6190
-  basename_concentration: 0.0952
+  push_per_day: 3.8000
+  repo_per_active_day: 1.3333
+  not_owned_ratio: 0.6000
+  basename_concentration: 0.1000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 64
-    distinct_repos: 21
-    pushes_per_repo: 3.0476
-    active_days: 16
-    repos_not_owned: 13
+    pushes: 57
+    distinct_repos: 20
+    pushes_per_repo: 2.8500
+    active_days: 15
+    repos_not_owned: 12
     not_owned_basenames: 10
-    not_owned_owners: 10
+    not_owned_owners: 9
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "loopbacker"
@@ -120,7 +120,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-19"
   - name: "homelab"
     title: "homelab"
     description: "Its a lab, but at home."
@@ -128,7 +128,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-19"
   - name: "hearth"
     title: "hearth"
     description: "Fire TV launcher with seasonal themes, homelab status and a remote-only command rail"
@@ -139,7 +139,7 @@ repos:
       - "launcher"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-05"
+    last_push: "2026-12-13"
   - name: "nubbin"
     title: "nubbin"
     description: "Notch/island notications"
@@ -154,6 +154,6 @@ repos:
 
 # JacobCoffee
 
-64 pushes across 21 repositories on 16 active days in the last 90 days of public GitHub push activity.
+57 pushes across 20 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/JacobCoffee

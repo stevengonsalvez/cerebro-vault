@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [4, 4, 0, 1, 0, 2, 0, 0, 0, 1, 0, 5, 0]
+pushes_per_week: [6, 2, 0, 1, 0, 2, 0, 0, 0, 1, 0, 5, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ferropy"
+    title: "ferropy"
+    description: "Typed Python to Rust transpiler built on the ty type checker"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-19"
   - name: "redis-rs"
     title: "redis-rs"
     description: "Redis clone"
@@ -86,7 +94,7 @@ repos:
       - "redis-server"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-12"
   - name: "opthash-rs"
     title: "opthash-rs"
     description: "Optimal open-addressing hash maps (Elastic Hashing & Funnel Hashing) in Rust, with Python bindings."
@@ -102,7 +110,7 @@ repos:
       - "rust"
     stars_fact: 19
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-18"
   - name: "aaron-ang.github.io"
     title: "aaron-ang.github.io"
     description: "Personal blog and project portfolio, built with Hugo."
@@ -139,18 +147,7 @@ repos:
       - "telegram-bot"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-11"
-  - name: "letter-boxed"
-    title: "letter-boxed"
-    description: "Puzzle solver and visualizer"
-    language: "TypeScript"
-    topics:
-      - "google-cloud-functions"
-      - "letter-boxed"
-      - "nytimes"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-18"
 ---
 
 # aaron-ang

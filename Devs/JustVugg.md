@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "8a70d410b1973fe6"
-pushes_per_week: [22, 10, 21, 2, 15, 0, 0, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [22, 15, 16, 2, 15, 0, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,9 +82,76 @@ repos:
     description: "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own."
     language: "C"
     topics: []
-    stars_fact: 55822
+    stars_fact: 57146
     first_seen: "2026-11-03T07:00:47.945544+00:00"
-    last_push: "2026-12-09"
+    last_push: "2026-12-19"
+  - name: "anybridge"
+    title: "anybridge"
+    description: "Any website, within reach of any agent. Captures a site's native WebMCP tools and generates the bridge from the live DOM when there are none, exposing both over MCP to Claude Code, Codex and any MCP client."
+    language: "Python"
+    topics:
+      - "agentic-ai"
+      - "ai-agents"
+      - "browser-automation"
+      - "claude"
+      - "claude-code"
+      - "codex"
+      - "langchain"
+      - "llm-tools"
+      - "mcp"
+      - "model-context-protocol"
+      - "playwright"
+      - "python"
+      - "textual"
+      - "tui"
+      - "web-automation"
+      - "webmcp"
+    stars_fact: 34
+    first_seen: null
+    last_push: "2026-09-03"
+  - name: "loomabase"
+    title: "loomabase"
+    description: "Offline-first synchronization engine for SQLite and PostgreSQL, built in Rust with column-level CRDTs, authoritative partial replicas, and secure multi- tenancy."
+    language: "Rust"
+    topics:
+      - "baas"
+      - "crdt"
+      - "database"
+      - "distributed-systems"
+      - "embedded-database"
+      - "eventual-consistency"
+      - "lamport-clock"
+      - "local-first"
+      - "multi-tenant"
+      - "offline-first"
+      - "postgresql"
+      - "rust"
+      - "sqlite"
+      - "supabase"
+      - "synchronization"
+    stars_fact: 95
+    first_seen: null
+    last_push: "2026-06-28"
+  - name: "cubicle"
+    title: "cubicle"
+    description: "A pixel campus for your AI staff. Hire agents that run on your own Claude Code, Codex or a local model: each gets a desk, a branch of your project and a life of their own. Runs on your computer."
+    language: "JavaScript"
+    topics:
+      - "ai-agents"
+      - "claude-code"
+      - "codex"
+      - "developer-tools"
+      - "git-worktree"
+      - "llm"
+      - "local-first"
+      - "multi-agent"
+      - "nodejs"
+      - "ollama"
+      - "open-source"
+      - "pixel-art"
+    stars_fact: 14
+    first_seen: null
+    last_push: "2026-12-02"
   - name: "lumabri"
     title: "lumabri"
     description: "Run large AI models across your computers and servers. Powered by Colibri. Pure C."
@@ -99,85 +166,29 @@ repos:
       - "mixture-of-experts"
       - "peer-to-peer"
       - "self-hosted"
-    stars_fact: 243
+    stars_fact: 247
     first_seen: null
     last_push: "2026-12-09"
-  - name: "tools-factory"
-    title: "tools-factory"
-    description: "From any API surface to verified AI agent tools: Go CLI + MCP + skills + SQLite + policy + proofs."
-    language: "Go"
+  - name: "bunshin"
+    title: "bunshin"
+    description: "Linux desktops for AI agents, on our own microVM engine: a new desktop in milliseconds by copying a running one. KVM, MCP tools, local console."
+    language: "HTML"
     topics:
-      - "agent-tools"
+      - "agent-infrastructure"
       - "ai-agents"
-      - "api-tools"
-      - "automation"
-      - "cli"
-      - "code-generation"
-      - "developer-tools"
-      - "go"
-      - "graphql"
-      - "har"
-      - "llm"
-      - "local-first"
-      - "mcp"
-      - "model-context-protocol"
-      - "openapi"
-      - "playwright"
-      - "policy"
-      - "scorecard"
-      - "sqlite"
-      - "verification"
-    stars_fact: 66
-    first_seen: null
-    last_push: "2026-07-06"
-  - name: "JustVugg"
-    title: "JustVugg"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 38
-    first_seen: null
-    last_push: "2026-12-02"
-  - name: "nanoeuler"
-    title: "nanoeuler"
-    description: "GPT-2-style LLM built from scratch in C/CUDA with hand-written backprop, BPE tokenizer, FlashAttention, pretraining, and SFT."
-    language: "Cuda"
-    topics:
-      - "bpe-tokenizer"
-      - "byte-pair-encoding"
+      - "browser-automation"
       - "c"
-      - "cublas"
-      - "cuda"
-      - "deep-learning"
-      - "flashattention"
-      - "from-scratch"
-      - "gpt2"
-      - "language-model"
-      - "llm"
-      - "machine-learning"
-      - "neural-network"
-      - "nlp"
-      - "openmp"
-      - "training"
-      - "trasformer"
-    stars_fact: 128
+      - "computer-use"
+      - "golang"
+      - "kvm"
+      - "linux-desktop"
+      - "mcp"
+      - "microvm"
+      - "sandbox"
+      - "virtual-machine"
+    stars_fact: 24
     first_seen: null
-    last_push: "2026-06-18"
-  - name: "nalo"
-    title: "nalo"
-    description: "Open-source Durable Objects for live applications."
-    language: "JavaScript"
-    topics:
-      - "durable-objects"
-      - "live-apps"
-      - "nodejs"
-      - "realtime"
-      - "stateful-runtime"
-      - "websocket"
-      - "zero-dependencies"
-    stars_fact: 18
-    first_seen: null
-    last_push: "2026-06-30"
+    last_push: "2026-11-29"
 ---
 
 # JustVugg

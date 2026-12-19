@@ -11,7 +11,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "01cd6a498d377caf"
   - "02eab667df448997"
@@ -49,6 +49,7 @@ provenance:
   - "3f88ef2405b8fae7"
   - "41881323f9c13078"
   - "44423c0a85b4d691"
+  - "4c4897cedac81cde"
   - "4c4af2f7b88d62ce"
   - "4e2b4f1543d14800"
   - "557818547b5e5732"
@@ -120,7 +121,7 @@ provenance:
   - "fdc4cffb6fa79465"
   - "fe9e50bf2d5b21fe"
   - "ff1ca072bf39e471"
-pushes_per_week: [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -137,18 +138,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.0000
-  repo_per_active_day: 1.0000
+  push_per_day: 0.0000
+  repo_per_active_day: 0.0000
   not_owned_ratio: 0.0000
-  basename_concentration: 1.0000
+  basename_concentration: 0.0000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -173,16 +174,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
-  - "provenance: 107 vault signal(s) — pass"
-  - "activity: 1 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
+  - "provenance: 108 vault signal(s) — pass"
+  - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
   - name: "json-schema-to-typescript"
@@ -260,6 +261,6 @@ repos:
 
 # bcherny
 
-1 push across 1 repository on 1 active day in the last 90 days of public GitHub push activity.
+no pushes attributed in the last 90 days of public GitHub push activity.
 
 https://github.com/bcherny

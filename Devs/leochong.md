@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "40eb8bc568eaac35"
 pushes_per_week: [2, 1, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "AttestClaw"
+    title: "AttestClaw"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "survival-prep"
     title: "survival-prep"
     description: null
@@ -125,14 +133,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2025-12-31"
-  - name: "HoboCode"
-    title: "HoboCode"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2025-12-28"
 ---
 
 # leochong

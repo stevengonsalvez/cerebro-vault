@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [4, 5, 9, 1, 14, 9, 0, 0, 1, 7, 2, 0, 0]
+pushes_per_week: [4, 5, 9, 1, 14, 9, 0, 0, 4, 4, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,20 @@ reasons:
   - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "enshittification"
+    title: "enshittification"
+    description: "💩 Tracking every price rise, new ad format, paywall and API lockdown that big services imposes upon us"
+    language: "TypeScript"
+    topics:
+      - "big-tech"
+      - "consumer-rights"
+      - "enshittification"
+      - "open-data"
+      - "price-history"
+      - "subscription-prices"
+    stars_fact: 29
+    first_seen: null
+    last_push: "2026-12-19"
   - name: "fineprint"
     title: "fineprint"
     description: "🔍 The unsponsored VPN comparison. Logging, jurisdiction, audits and payment, side by side, with a source for every claim"
@@ -90,60 +104,9 @@ repos:
       - "vpn-comparison"
       - "vpn-providers"
       - "wireguard"
-    stars_fact: 39
+    stars_fact: 40
     first_seen: null
-    last_push: "2026-12-08"
-  - name: "git-star-ranking"
-    title: "git-star-ranking"
-    description: ":octocat: GitHub star ranking for users, organizations and repositories"
-    language: "TypeScript"
-    topics:
-      - "github-ranking"
-      - "github-stars"
-      - "github-statistics"
-      - "leaderboard"
-      - "readme-badges"
-      - "readme-stats"
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-12-10"
-  - name: "napkin-games"
-    title: "napkin-games"
-    description: "Battleships for your phone. Play the computer, pass one phone round, or play across two, with the rules you grew up with"
-    language: "TypeScript"
-    topics:
-      - "battleship"
-      - "battleship-game"
-      - "browser-game"
-      - "multiplayer"
-      - "pwa"
-      - "sveltekit"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-09"
-  - name: "tubespotting"
-    title: "tubespotting"
-    description: "🚇 Real-time London Underground train map"
-    language: "TypeScript"
-    topics:
-      - "canvas"
-      - "cloudflare-workers"
-      - "live-map"
-      - "london"
-      - "london-underground"
-      - "open-data"
-      - "public-transport"
-      - "realtime"
-      - "svelte"
-      - "sveltekit"
-      - "tfl"
-      - "tfl-api"
-      - "trains"
-      - "transit"
-      - "tube-map"
-    stars_fact: 10
-    first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-19"
   - name: "token-usage-dashboard"
     title: "token-usage-dashboard"
     description: "📊 Beautiful dashboard for historical token usage for Claude, Codex and OpenCode"
@@ -166,21 +129,69 @@ repos:
       - "usage-dashboard"
     stars_fact: 16
     first_seen: null
-    last_push: "2026-12-10"
-  - name: "enshittification"
-    title: "enshittification"
-    description: "💩 Every price rise, new ad format, paywall and API lockdown at the big services, dated, sourced and archived"
+    last_push: "2026-12-18"
+  - name: "android-rom-compat"
+    title: "android-rom-compat"
+    description: "📱 Which Android ROMs run on your phone, feature availability and boot-loader unlock status"
+    language: "JavaScript"
+    topics:
+      - "android"
+      - "android-rom"
+      - "astro"
+      - "bootloader"
+      - "calyxos"
+      - "crdroid"
+      - "custom-rom"
+      - "degoogle"
+      - "device-support"
+      - "eos"
+      - "grapheneos"
+      - "iodeos"
+      - "lineageos"
+      - "open-data"
+      - "privacy"
+      - "static-site"
+      - "yaml"
+    stars_fact: 14
+    first_seen: null
+    last_push: "2026-12-18"
+  - name: "tubespotting"
+    title: "tubespotting"
+    description: "🚇 Real-time London Underground train map"
     language: "TypeScript"
     topics:
-      - "big-tech"
-      - "consumer-rights"
-      - "enshittification"
+      - "canvas"
+      - "cloudflare-workers"
+      - "live-map"
+      - "london"
+      - "london-underground"
       - "open-data"
-      - "price-history"
-      - "subscription-prices"
-    stars_fact: 7
+      - "public-transport"
+      - "realtime"
+      - "svelte"
+      - "sveltekit"
+      - "tfl"
+      - "tfl-api"
+      - "trains"
+      - "transit"
+      - "tube-map"
+    stars_fact: 11
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-17"
+  - name: "exitformat"
+    title: "exitformat"
+    description: "🚪 How to get your data out of online services, what formats you get, what's missing, and where you can take it"
+    language: "TypeScript"
+    topics:
+      - "data-export"
+      - "data-migration"
+      - "data-portability"
+      - "file-formats"
+      - "open-data"
+      - "privacy"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-18"
 ---
 
 # NotAFlightRisk

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
 pushes_per_week: [0, 0, 4, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,14 +77,22 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "micro-demos"
+    title: "micro-demos"
+    description: "Scripted automation for live CLI demos"
+    language: "Shell"
+    topics: []
+    stars_fact: 192
+    first_seen: null
+    last_push: "2024-08-01"
   - name: "go-build-template"
     title: "go-build-template"
     description: "A Makefile/Dockerfile example for Go projects."
     language: "Makefile"
     topics: []
-    stars_fact: 3332
+    stars_fact: 3333
     first_seen: null
-    last_push: "2026-11-18"
+    last_push: "2026-12-12"
   - name: "dotfiles"
     title: "dotfiles"
     description: "My dotfiles"
@@ -92,7 +100,7 @@ repos:
     topics: []
     stars_fact: 12
     first_seen: null
-    last_push: "2026-11-28"
+    last_push: "2026-12-13"
   - name: "exploding-clusters-online"
     title: "exploding-clusters-online"
     description: "exploding-clusters-online"
@@ -117,14 +125,6 @@ repos:
     stars_fact: 4
     first_seen: null
     last_push: "2023-07-25"
-  - name: "micro-demos"
-    title: "micro-demos"
-    description: "Scripted automation for live CLI demos"
-    language: "Shell"
-    topics: []
-    stars_fact: 191
-    first_seen: null
-    last_push: "2024-08-01"
 ---
 
 # thockin

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "4d1450729e6ff44d"
 pushes_per_week: [5, 2, 1, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-14"
   - name: "schquery-ai"
     title: "schquery-ai"
     description: "基于Spring Boot和Spring AI实现的问答助手"

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [1, 2, 0, 29, 3, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 1, 2, 27, 3, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,43 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "syspeek"
+    title: "syspeek"
+    description: "Point-in-time system health snapshot for Linux: CPU, memory, swap, disk, network, processes, and temperatures, as text or JSON."
+    language: "Shell"
+    topics:
+      - "devops"
+      - "devops-tools"
+      - "gnu-linux"
+      - "linux"
+      - "monitor"
+      - "monitoring-tool"
+      - "server"
+      - "shell-script"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-13"
+  - name: "hybrid-infra-observability"
+    title: "hybrid-infra-observability"
+    description: "Linux nodes managed with Compose and Ansible, plus a Kubernetes observability loop where every hardening control has an observable signal."
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-02"
+  - name: "starter-kit-laravue"
+    title: "starter-kit-laravue"
+    description: "Laravel + Vue 3 (Quasar) full-stack starter kit with authentication, RBAC, REST APIs, and automated testing."
+    language: "PHP"
+    topics:
+      - "docker"
+      - "laravel"
+      - "laravel-framework"
+      - "quasar"
+      - "vue"
+    stars_fact: 15
+    first_seen: null
+    last_push: "2026-12-10"
   - name: "context-spec-develop"
     title: "context-spec-develop"
     description: "An agent-neutral, conversation-first development kit—from context to verified production change."
@@ -101,37 +138,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-11"
-  - name: "clean-gnu-linux"
-    title: "clean-gnu-linux"
-    description: "This script is designed to clean and remove logs, browser files, and temporary files. It ensures optimal system performance by regularly deleting unnecessary data, freeing up disk space, and maintaining privacy. Ideal for routine maintenance and keeping your system clutter-free."
-    language: "Shell"
-    topics:
-      - "cleaner"
-      - "linux"
-      - "shell-script"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-09"
-  - name: "hybrid-infra-observability"
-    title: "hybrid-infra-observability"
-    description: "Hybrid nodes (Compose+Ansible) with a Kubernetes observability loop: every hardening control has an observable signal."
-    language: "Shell"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-02"
-  - name: "yanpenalva.github.io"
-    title: "yanpenalva.github.io"
-    description: "Personal portfolio built with Vue 3, Vite, and Tailwind CSS, showcasing selected projects and software engineering experience with a focus on performance, accessibility, and responsive design."
-    language: "Vue"
-    topics:
-      - "javascript"
-      - "portfolio-website"
-      - "vue"
-      - "vue3"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-26"
 ---
 
 # yanpenalva

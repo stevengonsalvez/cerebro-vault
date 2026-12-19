@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [2, 23, 11, 16, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 25, 9, 16, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,30 @@ reasons:
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "SMTPP"
+    title: "SMTPP"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "astrbot_plugin_cost_control"
+    title: "astrbot_plugin_cost_control"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 11
+    first_seen: null
+    last_push: "2026-10-06"
+  - name: "astrbot_plugin_iris_chat_memory"
+    title: "astrbot_plugin_iris_chat_memory"
+    description: "For Astrbot, Smart 3 tier long term memory, completed memory circle."
+    language: "Python"
+    topics: []
+    stars_fact: 32
+    first_seen: null
+    last_push: "2026-09-12"
   - name: "website-blog"
     title: "website-blog"
     description: null
@@ -92,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-15"
   - name: "bellis-game-runtime"
     title: "bellis-game-runtime"
     description: "Bellis 游戏运行时：采集、感知、VLA 控制与输入代理"
@@ -101,30 +125,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-24"
-  - name: "website-ai-impact"
-    title: "website-ai-impact"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-18"
-  - name: "website-blog-archive"
-    title: "website-blog-archive"
-    description: null
-    language: "Astro"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-07-26"
-  - name: "website-hoyo-subscribe"
-    title: "website-hoyo-subscribe"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-30"
 ---
 
 # leafliber

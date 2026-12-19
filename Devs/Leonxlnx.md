@@ -5,14 +5,16 @@ discovered_via: "vault"
 discovered_via_all:
   - "vault"
 provenance_repos:
+  - "Leonxlnx/cinetic"
   - "Leonxlnx/taste-skill"
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "291d5eb46511b79f"
-pushes_per_week: [16, 3, 9, 27, 8, 8, 0, 0, 0, 2, 0, 0, 1]
+  - "a6956d85716c0f69"
+pushes_per_week: [6, 3, 10, 26, 12, 4, 0, 0, 0, 2, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +31,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 74
+    pushes: 64
     distinct_repos: 9
-    active_days: 17
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.3529
-  repo_per_active_day: 0.5294
+  push_per_day: 4.0000
+  repo_per_active_day: 0.5625
   not_owned_ratio: 0.0000
   basename_concentration: 0.1111
   shapes: []
@@ -65,41 +67,40 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 74
+    pushes: 64
     distinct_repos: 9
-    pushes_per_repo: 8.2222
-    active_days: 17
+    pushes_per_repo: 7.1111
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
-  - "provenance: 1 vault signal(s) — pass"
-  - "activity: 17 active days in 90d — pass"
+  - "provenance: 2 vault signal(s) — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "escapement"
-    title: "escapement"
-    description: "A 36s cinematic short film made by Claude Code (Opus 5.5) driving Blender 5.2 headless from Python"
-    language: "Python"
-    topics: []
-    stars_fact: 256
-    first_seen: null
-    last_push: "2026-11-08"
-  - name: "earshot"
-    title: "earshot"
-    description: "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source."
-    language: "Python"
+  - name: "cinetic"
+    title: "cinetic"
+    description: "Cinematic launch films and motion design from code, directed by your coding agent."
+    language: "TypeScript"
     topics:
-      - "ai-agents"
-      - "audio"
+      - "agent-skills"
       - "claude-code"
-      - "mcp"
-      - "sfx"
-      - "sound-design"
-      - "sound-effects"
-    stars_fact: 6890
+      - "claude-skills"
+      - "launch-video"
+      - "motion-design"
+      - "remotion"
+    stars_fact: 4336
+    first_seen: "2026-12-19T07:02:42.230200+00:00"
+    last_push: "2026-12-16"
+  - name: "Strada"
+    title: "Strada"
+    description: "Drive 24 km from an alpine lake to the Italian coast. Three cars, changing weather, time trials and racing in WebGL 2."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 173
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-15"
   - name: "taste-skill"
     title: "taste-skill"
     description: "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages"
@@ -116,56 +117,54 @@ repos:
       - "landing-page"
       - "ui-design"
       - "web-design"
-    stars_fact: 128090
+    stars_fact: 131108
     first_seen: "2026-07-07T06:00:04.098731+00:00"
-    last_push: "2026-12-11"
-  - name: "cook"
-    title: "cook"
-    description: "Give your agent a target, a bar and time, then let it cook. An agent skill for visual builds that have to match reference images or videos."
-    language: "JavaScript"
+    last_push: "2026-12-19"
+  - name: "earshot"
+    title: "earshot"
+    description: "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source."
+    language: "Python"
     topics:
-      - "agent-skills"
+      - "ai-agents"
+      - "audio"
       - "claude-code"
-      - "codex"
-      - "prompting"
-      - "threejs"
-    stars_fact: 1155
+      - "mcp"
+      - "sfx"
+      - "sound-design"
+      - "sound-effects"
+    stars_fact: 7459
     first_seen: null
-    last_push: "2026-10-31"
-  - name: "cinetic"
-    title: "cinetic"
-    description: "Cinematic launch films and motion design from code, directed by your coding agent."
-    language: "TypeScript"
+    last_push: "2026-11-22"
+  - name: "roma"
+    title: "roma"
+    description: "A 40-second flight through the Colosseum. Built with Blender, Python and Codex. Includes the original scenes, film and source code."
+    language: "Python"
     topics:
-      - "agent-skills"
-      - "claude-code"
-      - "claude-skills"
-      - "launch-video"
-      - "motion-design"
-      - "remotion"
-    stars_fact: 1778
+      - "ancient-rome"
+      - "animation"
+      - "blender"
+      - "blender-python"
+      - "procedural-generation"
+    stars_fact: 9
     first_seen: null
-    last_push: "2026-11-29"
-  - name: "tastecode"
-    title: "tastecode"
-    description: "One desktop app for your coding agents, made for creative work. Early beta, Windows and macOS."
-    language: "TypeScript"
+    last_push: "2026-12-13"
+  - name: "agentic-ai-prompt-research"
+    title: "agentic-ai-prompt-research"
+    description: "Research into how agentic AI coding assistants work. Reconstructed prompt patterns, agent coordination, and security classification"
+    language: null
     topics:
-      - "claude-code"
-      - "codex"
-      - "coding-agents"
-      - "creative-coding"
-      - "cursor"
-      - "design"
-      - "electron"
-      - "grok"
-    stars_fact: 705
+      - "agentic-ai"
+      - "ai-research"
+      - "claude"
+      - "prompt-engineering"
+      - "system-prompts"
+    stars_fact: 2580
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-03-31"
 ---
 
 # Leonxlnx
 
-74 pushes across 9 repositories on 17 active days in the last 90 days of public GitHub push activity.
+64 pushes across 9 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Leonxlnx

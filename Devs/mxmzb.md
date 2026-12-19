@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "10a12acb9645adcc"
 pushes_per_week: [2, 4, 2, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,20 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "autowiki"
+    title: "autowiki"
+    description: "Initialize and maintain Karpathy-style LLM wikis in any project (CLI)"
+    language: "HTML"
+    topics:
+      - "ai"
+      - "ai-memory"
+      - "documentation"
+      - "karpathy-llm-wiki"
+      - "notebook"
+      - "wiki"
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-11-09"
   - name: "copilotkit-teams-tab"
     title: "copilotkit-teams-tab"
     description: "A full CopilotKit app (UI + chat) running inside Microsoft Teams as a tab app, with an agent guide to do the same to yours"
@@ -93,20 +107,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-08-03"
-  - name: "autowiki"
-    title: "autowiki"
-    description: "Initialize and maintain Karpathy-style LLM wikis in any project (CLI)"
-    language: "HTML"
-    topics:
-      - "ai"
-      - "ai-memory"
-      - "documentation"
-      - "karpathy-llm-wiki"
-      - "notebook"
-      - "wiki"
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-11-09"
   - name: "genaiui-exploration-apps"
     title: "genaiui-exploration-apps"
     description: null

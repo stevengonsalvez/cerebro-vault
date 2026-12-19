@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "82f6447f851685ec"
-pushes_per_week: [14, 31, 14, 26, 11, 1, 0, 0, 1, 2, 5, 0, 0]
+pushes_per_week: [16, 27, 14, 26, 12, 0, 0, 1, 0, 2, 5, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 105
+    pushes: 103
     distinct_repos: 8
-    active_days: 28
+    active_days: 27
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.7500
-  repo_per_active_day: 0.2857
+  push_per_day: 3.8148
+  repo_per_active_day: 0.2963
   not_owned_ratio: 0.3750
   basename_concentration: 0.5000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 105
+    pushes: 103
     distinct_repos: 8
-    pushes_per_repo: 13.1250
-    active_days: 28
+    pushes_per_repo: 12.8750
+    active_days: 27
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 28 active days in 90d — pass"
+  - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Soup"
@@ -102,9 +102,45 @@ repos:
       - "qlora"
       - "sft"
       - "transformers"
-    stars_fact: 11174
+    stars_fact: 11282
     first_seen: "2026-08-16T06:00:08.851157+00:00"
     last_push: "2026-12-05"
+  - name: "MakazhanAlpamys"
+    title: "MakazhanAlpamys"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 15
+    first_seen: null
+    last_push: "2026-12-19"
+  - name: "NASA-Exoplanet-Detection-AI"
+    title: "NASA-Exoplanet-Detection-AI"
+    description: "Detects exoplanet candidates in NASA Kepler, K2 and TESS data — ensemble ML (LightGBM, XGBoost, stacking) with SHAP explainability and external validation. NASA Space Apps Global Nominee."
+    language: "Python"
+    topics:
+      - "astronomy"
+      - "exoplanets"
+      - "machine-learning"
+      - "nasa"
+      - "shap"
+      - "streamlit"
+    stars_fact: 10
+    first_seen: null
+    last_push: "2025-12-16"
+  - name: "Kaspi-Analytics-Platform"
+    title: "Kaspi-Analytics-Platform"
+    description: "Analytics platform over 210,000+ Kaspi.kz marketplace products — price and demand insights with ML forecasting. Next.js 16 + FastAPI + scikit-learn."
+    language: "TypeScript"
+    topics:
+      - "analytics"
+      - "ecommerce"
+      - "fastapi"
+      - "kazakhstan"
+      - "machine-learning"
+      - "nextjs"
+    stars_fact: 12
+    first_seen: null
+    last_push: "2026-02-14"
   - name: "Permit-Forge"
     title: "Permit-Forge"
     description: "AI assistant for Dubai building-code compliance — hybrid RAG over 5 Dubai Municipality regulations. Next.js 15, Gemini 2.5 Flash, Supabase pgvector, 1202 passing tests."
@@ -133,39 +169,10 @@ repos:
     stars_fact: 6
     first_seen: null
     last_push: "2026-04-05"
-  - name: "MakazhanAlpamys"
-    title: "MakazhanAlpamys"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 14
-    first_seen: null
-    last_push: "2026-12-11"
-  - name: "G1-Ping-Pong-Lab"
-    title: "G1-Ping-Pong-Lab"
-    description: "A reproducible Unitree G1 table-tennis simulation demo with native physics validation."
-    language: "Python"
-    topics:
-      - "mujoco"
-      - "robotics"
-      - "simulation"
-      - "table-tennis"
-      - "unitree-g1"
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-10-22"
-  - name: "deskpilot"
-    title: "deskpilot"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-02"
 ---
 
 # MakazhanAlpamys
 
-105 pushes across 8 repositories on 28 active days in the last 90 days of public GitHub push activity.
+103 pushes across 8 repositories on 27 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/MakazhanAlpamys

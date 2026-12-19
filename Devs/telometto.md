@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [5, 7, 2, 5, 0, 2, 1, 1, 2, 3, 0, 0, 0]
+pushes_per_week: [5, 6, 2, 5, 0, 2, 1, 3, 0, 3, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 28
+    pushes: 27
     distinct_repos: 1
-    active_days: 18
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.5556
-  repo_per_active_day: 0.0556
+  push_per_day: 1.5882
+  repo_per_active_day: 0.0588
   not_owned_ratio: 0.0000
   basename_concentration: 1.0000
   shapes: []
@@ -65,18 +65,26 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 28
+    pushes: 27
     distinct_repos: 1
-    pushes_per_repo: 28.0000
-    active_days: 18
+    pushes_per_repo: 27.0000
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 18 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "codex-ci-concurrency-probe-20261211-2059"
+    title: "codex-ci-concurrency-probe-20261211-2059"
+    description: "Disposable synthetic GitHub Actions concurrency probe for nix-config PR 7486. No Nix configuration or secrets."
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-12"
   - name: "nix-microvms"
     title: "nix-microvms"
     description: "Reusable NixOS MicroVM guest modules and service profiles"
@@ -100,7 +108,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-19"
   - name: "telometto"
     title: "telometto"
     description: null
@@ -117,19 +125,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2021-08-21"
-  - name: "ansible-personal"
-    title: "ansible-personal"
-    description: "Personal ansible setup to get up and running hassle-free."
-    language: null
-    topics:
-      - "ansible"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2024-06-30"
 ---
 
 # telometto
 
-28 pushes across 1 repository on 18 active days in the last 90 days of public GitHub push activity.
+27 pushes across 1 repository on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/telometto

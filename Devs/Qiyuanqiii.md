@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [3, 5, 6, 8, 17, 0, 0, 4, 1, 0, 0, 0, 0]
+pushes_per_week: [3, 4, 7, 7, 17, 0, 0, 4, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 44
+    pushes: 43
     distinct_repos: 4
-    active_days: 22
+    active_days: 21
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.0000
-  repo_per_active_day: 0.1818
+  push_per_day: 2.0476
+  repo_per_active_day: 0.1905
   not_owned_ratio: 0.5000
   basename_concentration: 0.2500
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 44
+    pushes: 43
     distinct_repos: 4
-    pushes_per_repo: 11.0000
-    active_days: 22
+    pushes_per_repo: 10.7500
+    active_days: 21
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "aah-studio"
@@ -129,6 +129,6 @@ repos:
 
 # Qiyuanqiii
 
-44 pushes across 4 repositories on 22 active days in the last 90 days of public GitHub push activity.
+43 pushes across 4 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Qiyuanqiii

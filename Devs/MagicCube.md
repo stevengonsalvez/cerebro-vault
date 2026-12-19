@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "16389f32495280ea"
 pushes_per_week: [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -89,9 +89,40 @@ repos:
       - "cli"
       - "coding"
       - "skills"
-    stars_fact: 692
+    stars_fact: 691
     first_seen: null
     last_push: "2026-05-21"
+  - name: "tensorflow-rex-run"
+    title: "tensorflow-rex-run"
+    description: "A TensorFlow.js based AI player platform for T-Rex Runner. T-Rex Runner is originally an easter egg game inside chrome."
+    language: "JavaScript"
+    topics:
+      - "ai"
+      - "chrome"
+      - "easter-egg"
+      - "es6"
+      - "es7"
+      - "javascript"
+      - "neural-network"
+      - "t-rex-runner"
+      - "tensorflow"
+      - "tensorflow-js"
+    stars_fact: 671
+    first_seen: null
+    last_push: "2023-03-07"
+  - name: "g3d"
+    title: "g3d"
+    description: "Realtime WebGL rendering maps and big data visualizations based on MXFramework and Three.js."
+    language: "JavaScript"
+    topics:
+      - "3d-gis"
+      - "blue-3d-glasses"
+      - "gis"
+      - "threejs"
+      - "webgl"
+    stars_fact: 54
+    first_seen: null
+    last_push: "2017-06-02"
   - name: "dayring-mono"
     title: "dayring-mono"
     description: "PaperMono application platform"
@@ -121,32 +152,6 @@ repos:
     stars_fact: 135
     first_seen: null
     last_push: "2022-02-12"
-  - name: "agentara"
-    title: "agentara"
-    description: "Your 24/7 personal assistant powered by Claude Code and OpenAI Codex. Multi-channel messaging, long-term memory, skills, task scheduling, session management, and more — all running locally."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 523
-    first_seen: null
-    last_push: "2026-05-11"
-  - name: "tensorflow-rex-run"
-    title: "tensorflow-rex-run"
-    description: "A TensorFlow.js based AI player platform for T-Rex Runner. T-Rex Runner is originally an easter egg game inside chrome."
-    language: "JavaScript"
-    topics:
-      - "ai"
-      - "chrome"
-      - "easter-egg"
-      - "es6"
-      - "es7"
-      - "javascript"
-      - "neural-network"
-      - "t-rex-runner"
-      - "tensorflow"
-      - "tensorflow-js"
-    stars_fact: 672
-    first_seen: null
-    last_push: "2023-03-07"
 ---
 
 # MagicCube

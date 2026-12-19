@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [2, 2, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 1, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,23 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "opencode-gpt-live"
+    title: "opencode-gpt-live"
+    description: "Talk to OpenCode out loud: real-time GPT-Live voice calls on your ChatGPT subscription"
+    language: "TypeScript"
+    topics:
+      - "chatgpt"
+      - "gpt-live"
+      - "opencode"
+      - "opencode-plugin"
+      - "realtime"
+      - "rust"
+      - "tui"
+      - "voice-assistant"
+      - "webrtc"
+    stars_fact: 57
+    first_seen: null
+    last_push: "2026-10-07"
   - name: "opencode-dynamic-workflows"
     title: "opencode-dynamic-workflows"
     description: "Deterministic multi-agent Workflows for OpenCode: TypeScript scripts that fan work out to subagents and combine their typed results."
@@ -101,23 +118,6 @@ repos:
     stars_fact: 180
     first_seen: null
     last_push: "2025-10-30"
-  - name: "opencode-gpt-live"
-    title: "opencode-gpt-live"
-    description: "Talk to OpenCode out loud: real-time GPT-Live voice calls on your ChatGPT subscription"
-    language: "TypeScript"
-    topics:
-      - "chatgpt"
-      - "gpt-live"
-      - "opencode"
-      - "opencode-plugin"
-      - "realtime"
-      - "rust"
-      - "tui"
-      - "voice-assistant"
-      - "webrtc"
-    stars_fact: 52
-    first_seen: null
-    last_push: "2026-10-07"
   - name: "dubstack"
     title: "dubstack"
     description: "The development lifecycle where you and your agents work from the same understanding. 19 agent skills for interviews on interactive pages, goals tracked from idea to merge, outlines, implementation, and pull requests."

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [1, 3, 2, 1, 0, 2, 0, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [1, 2, 2, 1, 0, 2, 0, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 10
+    pushes: 9
     distinct_repos: 4
-    active_days: 8
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.2500
-  repo_per_active_day: 0.5000
+  push_per_day: 1.2857
+  repo_per_active_day: 0.5714
   not_owned_ratio: 0.0000
   basename_concentration: 0.2500
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 10
+    pushes: 9
     distinct_repos: 4
-    pushes_per_repo: 2.5000
-    active_days: 8
+    pushes_per_repo: 2.2500
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "atlas"
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-18"
   - name: "elip-intelligence-lab"
     title: "elip-intelligence-lab"
     description: "Independent career intelligence lab: temporal memory, real match impact previews, application events and consent-based feedback."
@@ -113,7 +113,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-19"
   - name: "ControlSurface"
     title: "ControlSurface"
     description: "Production engineering for AI agents — observability, reliability, incident intelligence, regression testing, and release gates."
@@ -133,7 +133,7 @@ repos:
       - "sre"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-14"
   - name: "CortexOS"
     title: "CortexOS"
     description: "CortexOS is an AI-native intelligence operating system that uses autonomous agents to research companies, analyze market signals, verify insights, and generate actionable business intelligence in real time through scalable multi-agent workflows and verification-first pipelines."
@@ -146,6 +146,6 @@ repos:
 
 # DevChiniwala
 
-10 pushes across 4 repositories on 8 active days in the last 90 days of public GitHub push activity.
+9 pushes across 4 repositories on 7 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/DevChiniwala

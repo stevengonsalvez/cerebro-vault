@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "d46d1480c37c463a"
-pushes_per_week: [3, 1, 6, 3, 3, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 2, 5, 3, 3, 2, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -98,25 +98,32 @@ repos:
       - "web-crawler"
       - "web-crawling"
       - "web-scraping"
-    stars_fact: 88844
+    stars_fact: 89171
     first_seen: "2026-08-31T06:00:05.898998+00:00"
-    last_push: "2026-11-30"
-  - name: "groqcall"
-    title: "groqcall"
-    description: "A Function Calls Proxy for Groq, the fastest AI alive!"
+    last_push: "2026-12-18"
+  - name: "garvis"
+    title: "garvis"
+    description: "Garvis: Realtime AI Voice Assistant"
     language: "Python"
     topics: []
-    stars_fact: 211
+    stars_fact: 41
     first_seen: null
-    last_push: "2024-03-20"
-  - name: "groqchat"
-    title: "groqchat"
-    description: "GroqChat: Local ChatGPT-like environment in your browser using best open model LLama 3.1 Series on the Grow fastest inference engine."
-    language: "HTML"
-    topics: []
-    stars_fact: 94
+    last_push: "2024-05-27"
+  - name: "toolshrink"
+    title: "toolshrink"
+    description: "Cut large agent tool output by what it means, not by where it was cut. 13 content-aware reducers + DeepSeek Harness plugin."
+    language: "TypeScript"
+    topics:
+      - "ai-agents"
+      - "claude-code"
+      - "context-engineering"
+      - "deepseek-harness"
+      - "developer-tools"
+      - "dsh-plugin"
+      - "llm"
+    stars_fact: 11
     first_seen: null
-    last_push: "2024-08-09"
+    last_push: "2026-08-19"
   - name: "modelprint"
     title: "modelprint"
     description: "Who is really behind that API? Fingerprint any OpenAI-compatible endpoint in the browser: 9 infrastructure probes, side-by-side comparison, community-extensible."
@@ -126,25 +133,25 @@ repos:
       - "fingerprinting"
       - "llm"
       - "openrouter"
-    stars_fact: 139
+    stars_fact: 140
     first_seen: null
-    last_push: "2026-12-10"
-  - name: "gitin"
-    title: "gitin"
-    description: "A CLI converts a GitHub repo into one text file for LLMs."
-    language: "Python"
-    topics: []
-    stars_fact: 15
-    first_seen: null
-    last_push: "2025-01-02"
+    last_push: "2026-12-18"
   - name: "twikit"
     title: "twikit"
     description: "Maintained fork of d60/twikit with 2026 patches for X (formerly Twitter) internal API changes. Drop-in replacement: pip install git+https://github.com/unclecode/twikit.git"
     language: "Python"
     topics: []
-    stars_fact: 22
+    stars_fact: 23
     first_seen: null
     last_push: "2026-05-17"
+  - name: "groqcall"
+    title: "groqcall"
+    description: "A Function Calls Proxy for Groq, the fastest AI alive!"
+    language: "Python"
+    topics: []
+    stars_fact: 211
+    first_seen: null
+    last_push: "2024-03-20"
 ---
 
 # unclecode

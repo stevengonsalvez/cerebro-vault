@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [3, 30, 3, 0, 4, 7, 1, 0, 6, 2, 1, 0, 0]
+pushes_per_week: [6, 29, 1, 0, 6, 5, 1, 3, 4, 1, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "spur-ranch-play"
+    title: "spur-ranch-play"
+    description: "Spur Ranch: cozy western slots, web play builds (no ads, no real money)"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "mpcboy"
     title: "mpcboy"
     description: "Gameboy VST for Akai MPCs"
@@ -108,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-15"
+    last_push: "2026-12-12"
   - name: "lotel-rs"
     title: "lotel-rs"
     description: "A local OpenTelemetry CLI with an importable recreation of the otel collector"
@@ -117,14 +125,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-05-25"
-  - name: "beans"
-    title: "beans"
-    description: "A CLI with a Beads like interface and git backed persistence"
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-15"
 ---
 
 # mattsp1290

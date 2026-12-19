@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [1, 5, 0, 3, 0, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 5, 0, 3, 0, 2, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 11
-    distinct_repos: 7
-    active_days: 8
+    pushes: 10
+    distinct_repos: 6
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.3750
-  repo_per_active_day: 0.8750
+  push_per_day: 1.4286
+  repo_per_active_day: 0.8571
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1429
+  basename_concentration: 0.1667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,18 +65,34 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 11
-    distinct_repos: 7
-    pushes_per_repo: 1.5714
-    active_days: 8
+    pushes: 10
+    distinct_repos: 6
+    pushes_per_repo: 1.6667
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "SmartHaul"
+    title: "SmartHaul"
+    description: null
+    language: "PHP"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "SAKIPRO"
+    title: "SAKIPRO"
+    description: "SAKIPRO adalah AI CLI Agent untuk Kasubbag Perencanaan OPD yang membantu membaca folder dokumen SAKIP, mengecek indikator, cascading, PK, LKjIP, evidence, lalu menyusun rekomendasi dan laporan perbaikan secara cepat di laptop kantor."
+    language: "HTML"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-05-30"
   - name: "siwanita"
     title: "siwanita"
     description: "SIWANITA — buku tamu digital & survei Indeks Kepuasan Masyarakat (IKM) BKPSDM Kab. Hulu Sungai Selatan. PHP 8.1+ native, MySQL/MariaDB, tanpa dependensi."
@@ -102,7 +118,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-17"
   - name: "Teori-Idris-I"
     title: "Teori-Idris-I"
     description: null
@@ -119,26 +135,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-12"
-  - name: "smart-hospital"
-    title: "smart-hospital"
-    description: "Sistem Informasi Rumah Sakit modern dan pintar berbasis AI"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-01"
-  - name: "SEMANGAT"
-    title: "SEMANGAT"
-    description: null
-    language: "PHP"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-01"
 ---
 
 # Syamsuddin
 
-11 pushes across 7 repositories on 8 active days in the last 90 days of public GitHub push activity.
+10 pushes across 6 repositories on 7 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Syamsuddin

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "7af51f043b61b8b5"
-pushes_per_week: [4, 32, 17, 3, 0, 0, 0, 0, 7, 5, 3, 2, 0]
+pushes_per_week: [4, 43, 6, 3, 0, 0, 0, 2, 5, 5, 4, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,7 +79,7 @@ reasons:
 repos:
   - name: "PraisonAI"
     title: "PraisonAI"
-    description: "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline."
+    description: "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer."
     language: "Python"
     topics:
       - "agents"
@@ -101,9 +101,33 @@ repos:
       - "python"
       - "regulated-industries"
       - "self-hosted"
-    stars_fact: 10092
+    stars_fact: 10556
     first_seen: "2026-12-12T07:03:33.748241+00:00"
-    last_push: "2026-12-11"
+    last_push: "2026-12-18"
+  - name: "homebrew-tap"
+    title: "homebrew-tap"
+    description: "Official Homebrew Tap for PraisonAI Desktop"
+    language: "Ruby"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-18"
+  - name: "PraisonAI-Tools"
+    title: "PraisonAI-Tools"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 34
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "PraisonAIUI"
+    title: "PraisonAIUI"
+    description: "PraisonAIUI gives you a full-featured AI dashboard with multi-agent chat, memory, skills, sessions, and 19 admin pages — all from a single app.py. It also supports YAML-driven chat bots and static documentation sites."
+    language: "Python"
+    topics: []
+    stars_fact: 19
+    first_seen: null
+    last_push: "2026-12-16"
   - name: "moodle-slot-poll"
     title: "moodle-slot-poll"
     description: "PraisonAI Slot Poll (mod_praisonslotpoll) - Timezone-aware group scheduling & time-slot availability poll activity for Moodle 4.5 LTS - 5.3 LTS"
@@ -120,30 +144,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-12-10"
-  - name: "seo-wordpress"
-    title: "seo-wordpress"
-    description: "PraisonAI SEO WordPress"
-    language: "PHP"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-10"
-  - name: "featured-image"
-    title: "featured-image"
-    description: null
-    language: "Shell"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-10"
-  - name: "PraisonAI-Skills"
-    title: "PraisonAI-Skills"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-05"
 ---
 
 # MervinPraison

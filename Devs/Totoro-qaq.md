@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [2, 2, 0, 5, 1, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 1, 0, 5, 1, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,28 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "dsh-jot"
+    title: "dsh-jot"
+    description: "Human-editable notes, todos and documents for DeepSeek Harness, with search, tables, attachments, export and optional agent collaboration."
+    language: "TypeScript"
+    topics:
+      - "agent-tools"
+      - "deepseek-harness"
+      - "desktop"
+      - "document-editor"
+      - "dsh-plugin"
+      - "local-first"
+      - "markdown"
+      - "note-taking"
+      - "notes"
+      - "pdf"
+      - "productivity"
+      - "rich-text"
+      - "todo"
+      - "typescript"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-10-17"
   - name: "flowforge"
     title: "flowforge"
     description: "AI builder that turns natural-language requirements into safe, persistent web apps"
@@ -132,28 +154,6 @@ repos:
     stars_fact: 6
     first_seen: null
     last_push: "2026-10-15"
-  - name: "dsh-jot"
-    title: "dsh-jot"
-    description: "Human-editable notes, todos and documents for DeepSeek Harness, with search, tables, attachments, export and optional agent collaboration."
-    language: "TypeScript"
-    topics:
-      - "agent-tools"
-      - "deepseek-harness"
-      - "desktop"
-      - "document-editor"
-      - "dsh-plugin"
-      - "local-first"
-      - "markdown"
-      - "note-taking"
-      - "notes"
-      - "pdf"
-      - "productivity"
-      - "rich-text"
-      - "todo"
-      - "typescript"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-17"
 ---
 
 # Totoro-qaq

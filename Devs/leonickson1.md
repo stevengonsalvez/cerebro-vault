@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "2c81603e7aea49b9"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -87,9 +87,9 @@ repos:
       - "on-device-ai"
       - "qwen"
       - "swift"
-    stars_fact: 671
+    stars_fact: 680
     first_seen: "2026-08-04T06:00:07.487421+00:00"
-    last_push: "2026-11-17"
+    last_push: "2026-12-18"
   - name: "localLLM"
     title: "localLLM"
     description: "Privacy-first iOS app with on-device LLM inference via llama.cpp. Chat with local models, get AI health insights from HealthKit, and track finances from PDF statements."

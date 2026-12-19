@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "4a45ac7a449df20e"
 pushes_per_week: [3, 1, 0, 0, 1, 1, 0, 0, 1, 0, 0, 0, 1]
@@ -102,9 +102,9 @@ repos:
       - "python"
       - "semantic-search"
       - "vector-database"
-    stars_fact: 471
+    stars_fact: 470
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-13"
   - name: "ultimate-caving-app-legal"
     title: "ultimate-caving-app-legal"
     description: "Ultimate Caving App: privacy policy, terms of use, and demo video (100% free, ad-free offline 3D caving navigation)"
@@ -136,7 +136,7 @@ repos:
       - "webcam"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-15"
   - name: "homebrew-tap"
     title: "homebrew-tap"
     description: "Official Homebrew tap for Max Watch (free offline encrypted Mac video recorder with motion detection)."
@@ -152,7 +152,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-19"
 ---
 
 # MaxFreedomPollard

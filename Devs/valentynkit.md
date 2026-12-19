@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "8a25523a85f8c594"
-pushes_per_week: [4, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 10
-    distinct_repos: 5
-    active_days: 7
+    pushes: 8
+    distinct_repos: 4
+    active_days: 6
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.4286
-  repo_per_active_day: 0.7143
-  not_owned_ratio: 0.2000
-  basename_concentration: 0.2000
+  push_per_day: 1.3333
+  repo_per_active_day: 0.6667
+  not_owned_ratio: 0.2500
+  basename_concentration: 0.2500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 10
-    distinct_repos: 5
+    pushes: 8
+    distinct_repos: 4
     pushes_per_repo: 2.0000
-    active_days: 7
+    active_days: 6
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 7 active days in 90d — pass"
+  - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "awesome-jev-typesafe"
@@ -95,21 +95,21 @@ repos:
       - "typesafe"
     stars_fact: 191
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-18"
+  - name: "jev-skip"
+    title: "jev-skip"
+    description: "YouTube sponsor skipper that reads the captions and decides at watch time: a probability heatmap on the seek bar, no crowd database"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 9
+    first_seen: null
+    last_push: "2026-10-09"
   - name: "jev-plays-pokemon-red"
     title: "jev-plays-pokemon-red"
     description: "Pokemon Red on PyBoy: code owns the route and the arithmetic, Jev picks at branches in about 100 ms, calibration measured instead of assumed"
     language: "Python"
     topics: []
     stars_fact: 8
-    first_seen: null
-    last_push: "2026-10-09"
-  - name: "jev-skip"
-    title: "jev-skip"
-    description: "YouTube sponsor skipper that reads the captions and decides at watch time: a probability heatmap on the seek bar, no crowd database"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 10
     first_seen: null
     last_push: "2026-10-09"
   - name: "jev-belay"
@@ -148,6 +148,6 @@ repos:
 
 # valentynkit
 
-10 pushes across 5 repositories on 7 active days in the last 90 days of public GitHub push activity.
+8 pushes across 4 repositories on 6 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/valentynkit

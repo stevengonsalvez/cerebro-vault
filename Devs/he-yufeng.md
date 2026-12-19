@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "10a12acb9645adcc"
   - "78a5846a75cc0fbb"
-pushes_per_week: [10, 14, 16, 13, 4, 1, 1, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [9, 14, 15, 12, 5, 0, 1, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -31,18 +31,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 60
-    distinct_repos: 23
-    active_days: 26
+    pushes: 57
+    distinct_repos: 22
+    active_days: 25
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.3077
-  repo_per_active_day: 0.8846
-  not_owned_ratio: 0.0435
-  basename_concentration: 0.0870
+  push_per_day: 2.2800
+  repo_per_active_day: 0.8800
+  not_owned_ratio: 0.0455
+  basename_concentration: 0.0909
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 60
-    distinct_repos: 23
-    pushes_per_repo: 2.6087
-    active_days: 26
+    pushes: 57
+    distinct_repos: 22
+    pushes_per_repo: 2.5909
+    active_days: 25
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "CoreCoder"
@@ -94,25 +94,27 @@ repos:
       - "llm"
       - "openai"
       - "python"
-    stars_fact: 1994
+    stars_fact: 1999
     first_seen: null
-    last_push: "2026-12-10"
-  - name: "RepoWiki"
-    title: "RepoWiki"
-    description: "Open-source DeepWiki alternative — generate comprehensive wiki documentation for any codebase from terminal or browser"
+    last_push: "2026-12-19"
+  - name: "ContractGuard"
+    title: "ContractGuard"
+    description: "AI agent that reads the fine print so you don't have to. Upload any contract → get red flags, unfair terms, and plain-English explanations in seconds."
     language: "Python"
     topics:
+      - "ai-agent"
       - "cli"
-      - "deepwiki"
-      - "documentation"
+      - "contract-review"
+      - "document-analysis"
+      - "legal-tech"
       - "llm"
-      - "pagerank"
+      - "openai"
+      - "pdf"
       - "python"
-      - "react"
-      - "wiki"
-    stars_fact: 322
+      - "risk-analysis"
+    stars_fact: 156
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-17"
   - name: "FindJobs-Agent"
     title: "FindJobs-Agent"
     description: "LLM-powered toolkit for skill analysis, AI interviews, resume scoring, and job structuring. Automates professional skill taxonomy and interview processes with adaptive difficulty."
@@ -126,29 +128,25 @@ repos:
       - "python"
       - "react"
       - "resume"
-    stars_fact: 243
+    stars_fact: 250
     first_seen: null
-    last_push: "2026-12-07"
-  - name: "AnyCoder"
-    title: "AnyCoder"
-    description: "AI coding agent in your terminal. Works with any LLM - DeepSeek, Qwen, GPT-5, Claude, Gemini, Kimi, Ollama. 100+ models via litellm. ~1300 lines of Python."
+    last_push: "2026-12-19"
+  - name: "RepoWiki"
+    title: "RepoWiki"
+    description: "Open-source DeepWiki alternative — generate comprehensive wiki documentation for any codebase from terminal or browser"
     language: "Python"
     topics:
-      - "ai"
-      - "anycoder"
-      - "claude"
       - "cli"
-      - "coding-agent"
-      - "deepseek"
-      - "gpt"
-      - "litellm"
+      - "deepwiki"
+      - "documentation"
       - "llm"
+      - "pagerank"
       - "python"
-      - "qwen"
-      - "terminal"
-    stars_fact: 31
+      - "react"
+      - "wiki"
+    stars_fact: 324
     first_seen: null
-    last_push: "2026-10-22"
+    last_push: "2026-12-19"
   - name: "CodeABC"
     title: "CodeABC"
     description: "AI-powered code reader for non-programmers | 码上懂 — 不用学编程，也能读懂代码"
@@ -164,33 +162,21 @@ repos:
       - "non-programmer"
       - "python"
       - "react"
-    stars_fact: 21
+    stars_fact: 22
     first_seen: null
     last_push: "2026-11-05"
-  - name: "IslandEscape"
-    title: "IslandEscape"
-    description: "2D pixel-art survival trading game — four LLM-powered AI agents compete to escape the island"
-    language: "TypeScript"
-    topics:
-      - "ai-agents"
-      - "deepseek"
-      - "fastify"
-      - "game"
-      - "generative-agents"
-      - "llm"
-      - "llm-agents"
-      - "multi-agent"
-      - "pixijs"
-      - "simulation"
-      - "typescript"
-      - "vue3"
-    stars_fact: 10
+  - name: "ai-infra-notes"
+    title: "ai-infra-notes"
+    description: "AI Infra 技术分析与源码笔记：推理系统、KV Cache、调度、协议与 Agent 运行时。"
+    language: "Python"
+    topics: []
+    stars_fact: 11
     first_seen: null
-    last_push: "2026-08-04"
+    last_push: "2026-10-24"
 ---
 
 # he-yufeng
 
-60 pushes across 23 repositories on 26 active days in the last 90 days of public GitHub push activity.
+57 pushes across 22 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/he-yufeng

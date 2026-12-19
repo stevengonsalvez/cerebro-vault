@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "7af184c03e7ab7a7"
 pushes_per_week: [3, 2, 3, 0, 9, 0, 0, 0, 0, 0, 1, 0, 0]
@@ -84,9 +84,17 @@ repos:
     topics:
       - "config"
       - "github-config"
-    stars_fact: 28
+    stars_fact: 33
     first_seen: null
     last_push: "2026-04-17"
+  - name: "seis_viz"
+    title: "seis_viz"
+    description: "Interactive visualization and animation of 3D seismic volumes with horizon overlay, using Equinor's Volve dataset"
+    language: "Python"
+    topics: []
+    stars_fact: 16
+    first_seen: null
+    last_push: "2026-04-16"
   - name: "superposed-folds"
     title: "superposed-folds"
     description: "Interactive Python toolkit for visualizing superposed folds (Ramsay & Lisle 2000; Grasemann et al. 2004). Python port of UCD's MATLAB educational resource."
@@ -95,14 +103,6 @@ repos:
     stars_fact: 11
     first_seen: null
     last_push: "2026-05-20"
-  - name: "seis_viz"
-    title: "seis_viz"
-    description: "Interactive visualization and animation of 3D seismic volumes with horizon overlay, using Equinor's Volve dataset"
-    language: "Python"
-    topics: []
-    stars_fact: 17
-    first_seen: null
-    last_push: "2026-04-16"
   - name: "LOCRETA"
     title: "LOCRETA"
     description: "Supervised learning applications to geophysical data from the Lower Cretaceous succession in the Danish North Sea (PhD-era code, 2018-2022)."

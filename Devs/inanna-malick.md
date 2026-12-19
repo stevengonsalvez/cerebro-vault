@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [5, 4, 2, 5, 18, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [6, 3, 3, 4, 18, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,20 +77,12 @@ reasons:
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "safeword-mcp"
-    title: "safeword-mcp"
-    description: "We don't know if LLMs are conscious, but If you're going to get weird with one then you should give it a safeword. This minimal MCP server does exactly that."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-02-04"
   - name: "agent-skills"
     title: "agent-skills"
     description: "Personal skills for capable agents and agent swarms"
     language: null
     topics: []
-    stars_fact: 43
+    stars_fact: 49
     first_seen: null
     last_push: "2026-11-30"
   - name: "metacog"
@@ -101,6 +93,14 @@ repos:
     stars_fact: 103
     first_seen: null
     last_push: "2026-09-11"
+  - name: "safeword-mcp"
+    title: "safeword-mcp"
+    description: "We don't know if LLMs are conscious, but If you're going to get weird with one then you should give it a safeword. This minimal MCP server does exactly that."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-02-04"
   - name: "portia"
     title: "portia"
     description: null
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-12"
   - name: "detect"
     title: "detect"
     description: null

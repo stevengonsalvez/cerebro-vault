@@ -8,12 +8,12 @@ discovered_via_all:
 provenance_repos:
   - "0xNyk/council-of-high-intelligence"
 admitted: true
-low_n: false
+low_n: true
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "635453fe3b6ecc12"
-pushes_per_week: [47, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [28, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -30,18 +30,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 49
-    distinct_repos: 26
-    active_days: 5
+    pushes: 30
+    distinct_repos: 21
+    active_days: 4
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 9.8000
-  repo_per_active_day: 5.2000
-  not_owned_ratio: 0.2692
-  basename_concentration: 0.0385
+  push_per_day: 7.5000
+  repo_per_active_day: 5.2500
+  not_owned_ratio: 0.3333
+  basename_concentration: 0.0476
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 49
-    distinct_repos: 26
-    pushes_per_repo: 1.8846
-    active_days: 5
+    pushes: 30
+    distinct_repos: 21
+    pushes_per_repo: 1.4286
+    active_days: 4
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 5 active days in 90d — pass"
+  - "activity: 4 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
   - name: "awesome-hermes-agent"
@@ -168,6 +168,6 @@ repos:
 
 # 0xNyk
 
-49 pushes across 26 repositories on 5 active days in the last 90 days of public GitHub push activity.
+30 pushes across 21 repositories on 4 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/0xNyk

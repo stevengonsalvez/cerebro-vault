@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [8, 1, 2, 3, 1, 0, 0, 0, 0, 0, 1, 1, 0]
+pushes_per_week: [8, 0, 2, 3, 1, 0, 0, 0, 0, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 17
+    pushes: 16
     distinct_repos: 9
-    active_days: 12
+    active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.4167
-  repo_per_active_day: 0.7500
+  push_per_day: 1.4545
+  repo_per_active_day: 0.8182
   not_owned_ratio: 0.0000
   basename_concentration: 0.1111
   shapes: []
@@ -65,70 +65,70 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 17
+    pushes: 16
     distinct_repos: 9
-    pushes_per_repo: 1.8889
-    active_days: 12
+    pushes_per_repo: 1.7778
+    active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "amd-r9700-vllm-toolboxes"
+    title: "amd-r9700-vllm-toolboxes"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 210
+    first_seen: null
+    last_push: "2026-10-05"
   - name: "amd-strix-halo-toolboxes"
     title: "amd-strix-halo-toolboxes"
     description: null
     language: "Python"
     topics: []
-    stars_fact: 2053
+    stars_fact: 2060
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-11"
   - name: "ai-toolbox-cockpit"
     title: "ai-toolbox-cockpit"
     description: null
     language: "Python"
     topics: []
-    stars_fact: 262
+    stars_fact: 273
     first_seen: null
-    last_push: "2026-12-08"
-  - name: "ai-sandbox-factory"
-    title: "ai-sandbox-factory"
-    description: "Run Pi, Codex, Claude Code and Antigravity in isolated coding workspaces with protected credentials and configurable access."
-    language: "Python"
-    topics: []
-    stars_fact: 10
-    first_seen: null
-    last_push: "2026-12-11"
-  - name: "strix-halo-ds4-toolbox"
-    title: "strix-halo-ds4-toolbox"
+    last_push: "2026-12-18"
+  - name: "amd-strix-halo-gfx1151-toolboxes"
+    title: "amd-strix-halo-gfx1151-toolboxes"
     description: null
     language: "Python"
     topics: []
-    stars_fact: 98
+    stars_fact: 66
     first_seen: null
-    last_push: "2026-10-23"
+    last_push: "2026-12-04"
   - name: "amd-strix-halo-vllm-toolboxes"
     title: "amd-strix-halo-vllm-toolboxes"
     description: null
     language: "Python"
     topics: []
-    stars_fact: 553
+    stars_fact: 555
     first_seen: null
-    last_push: "2026-12-08"
-  - name: "amd-strix-halo-comfyui-toolboxes"
-    title: "amd-strix-halo-comfyui-toolboxes"
+    last_push: "2026-12-18"
+  - name: "amd-r9700-ai-toolboxes"
+    title: "amd-r9700-ai-toolboxes"
     description: null
     language: "Python"
     topics: []
-    stars_fact: 193
+    stars_fact: 118
     first_seen: null
-    last_push: "2026-09-02"
+    last_push: "2026-12-15"
 ---
 
 # kyuz0
 
-17 pushes across 9 repositories on 12 active days in the last 90 days of public GitHub push activity.
+16 pushes across 9 repositories on 11 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kyuz0

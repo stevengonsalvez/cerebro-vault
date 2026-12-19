@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "30e283a9b3f70e35"
 pushes_per_week: [2, 8, 3, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -82,7 +82,7 @@ repos:
     description: "A Rust implementation of an interpreter for the Lox language."
     language: "Rust"
     topics: []
-    stars_fact: 2
+    stars_fact: 1
     first_seen: null
     last_push: "2024-09-15"
   - name: "curryon2018"

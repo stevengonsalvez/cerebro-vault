@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "57ecd5833b895331"
-pushes_per_week: [26, 40, 33, 12, 3, 0, 1, 0, 1, 4, 2, 0, 0]
+pushes_per_week: [25, 43, 37, 5, 3, 0, 1, 0, 1, 4, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 122
+    pushes: 121
     distinct_repos: 14
-    active_days: 30
+    active_days: 29
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.0667
-  repo_per_active_day: 0.4667
+  push_per_day: 4.1724
+  repo_per_active_day: 0.4828
   not_owned_ratio: 0.1429
   basename_concentration: 0.2143
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 122
+    pushes: 121
     distinct_repos: 14
-    pushes_per_repo: 8.7143
-    active_days: 30
+    pushes_per_repo: 8.6429
+    active_days: 29
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 30 active days in 90d — pass"
+  - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pstack-claude"
@@ -102,21 +102,21 @@ repos:
       - "muse-plugin"
       - "opencode"
       - "pstack"
-    stars_fact: 5476
+    stars_fact: 5728
     first_seen: "2026-10-05T06:00:40.760152+00:00"
-    last_push: "2026-12-10"
-  - name: "pySusie"
-    title: "pySusie"
-    description: "Python wrapped rust Port of SuSiE 2.0: improved methods and implementations for genetic fine-mapping and phenotype prediction"
-    language: "Rust"
+    last_push: "2026-12-17"
+  - name: "michael-denyer.github.io"
+    title: "michael-denyer.github.io"
+    description: "The Aether Works — steampunk landing page, run by cats, powered by commits"
+    language: "JavaScript"
     topics: []
-    stars_fact: 1
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-18"
   - name: "agent-formal-verify"
     title: "agent-formal-verify"
-    description: "TLA+ model checking and Lean proofs for coding agents, with explicit tool setup."
-    language: "JavaScript"
+    description: "Find hidden bugs, prove critical rules and add lasting checks. Formal verification skills for coding agents with TLA+, Lean 4 and Kani."
+    language: "Python"
     topics:
       - "agent"
       - "agent-plugin"
@@ -138,9 +138,17 @@ repos:
       - "tla"
       - "verification"
       - "verify"
-    stars_fact: 71
+    stars_fact: 74
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-19"
+  - name: "pySusie"
+    title: "pySusie"
+    description: "Python wrapped rust Port of SuSiE 2.0: improved methods and implementations for genetic fine-mapping and phenotype prediction"
+    language: "Rust"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-18"
   - name: "black-box-unlock"
     title: "black-box-unlock"
     description: "Agentic code forensics and analysis tool - investigate your codebase like a crime scene"
@@ -159,7 +167,7 @@ repos:
       - "technical-debt"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-18"
   - name: "homebrew-tap"
     title: "homebrew-tap"
     description: "Homebrew formulae for michael-denyer projects"
@@ -167,20 +175,11 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-10"
-  - name: "claude-output-styles"
-    title: "claude-output-styles"
-    description: "Output styles for Claude Code. Signal answers first and gives every number its unit and source. Wabi-Sabi writes plain prose that leaves open questions open."
-    language: null
-    topics:
-      - "claude-code"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-17"
 ---
 
 # michael-denyer
 
-122 pushes across 14 repositories on 30 active days in the last 90 days of public GitHub push activity.
+121 pushes across 14 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/michael-denyer

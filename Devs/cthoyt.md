@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [19, 28, 17, 17, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [27, 20, 17, 16, 2, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 83
-    distinct_repos: 26
-    active_days: 24
+    pushes: 82
+    distinct_repos: 25
+    active_days: 23
     repos_not_owned: 14
     not_owned_basenames: 12
     not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 3.4583
-  repo_per_active_day: 1.0833
-  not_owned_ratio: 0.5385
-  basename_concentration: 0.0769
+  push_per_day: 3.5652
+  repo_per_active_day: 1.0870
+  not_owned_ratio: 0.5600
+  basename_concentration: 0.0800
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,18 +65,34 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 83
-    distinct_repos: 26
-    pushes_per_repo: 3.1923
-    active_days: 24
+    pushes: 82
+    distinct_repos: 25
+    pushes_per_repo: 3.2800
+    active_days: 23
     repos_not_owned: 14
     not_owned_basenames: 12
     not_owned_owners: 8
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 24 active days in 90d — pass"
+  - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "snekpack-demo"
+    title: "snekpack-demo"
+    description: "Demonstrates using the cookecutter-snekpack template."
+    language: "Just"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "biotools-client"
+    title: "biotools-client"
+    description: "A client for the biotools API"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "sparql-endpoint-assessment"
     title: "sparql-endpoint-assessment"
     description: null
@@ -84,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-12"
   - name: "sssea"
     title: "sssea"
     description: "simple standard for sharing entity annotations"
@@ -92,7 +108,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-12"
   - name: "hypothesis-ebnf"
     title: "hypothesis-ebnf"
     description: "A Hypothesis strategy for generating sentences from an EBNF grammar"
@@ -109,26 +125,10 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2018-11-17"
-  - name: "icdo-doid-mappings"
-    title: "icdo-doid-mappings"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2021-11-11"
-  - name: "umlsst"
-    title: "umlsst"
-    description: "An ad-hoc site to show information about UMLS Semantic Types"
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2022-09-09"
 ---
 
 # cthoyt
 
-83 pushes across 26 repositories on 24 active days in the last 90 days of public GitHub push activity.
+82 pushes across 25 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cthoyt

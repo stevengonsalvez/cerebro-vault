@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [5, 22, 13, 10, 6, 10, 0, 0, 0, 1, 1, 2, 1]
+pushes_per_week: [4, 24, 12, 8, 7, 9, 0, 0, 0, 1, 1, 2, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 71
-    distinct_repos: 13
-    active_days: 32
+    pushes: 69
+    distinct_repos: 12
+    active_days: 31
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.2188
-  repo_per_active_day: 0.4062
-  not_owned_ratio: 0.1538
-  basename_concentration: 0.2308
+  push_per_day: 2.2258
+  repo_per_active_day: 0.3871
+  not_owned_ratio: 0.1667
+  basename_concentration: 0.2500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 71
-    distinct_repos: 13
-    pushes_per_repo: 5.4615
-    active_days: 32
+    pushes: 69
+    distinct_repos: 12
+    pushes_per_repo: 5.7500
+    active_days: 31
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 32 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Codync"
@@ -102,9 +102,9 @@ repos:
       - "open-source"
       - "rust"
       - "self-hosted"
-    stars_fact: 2678
+    stars_fact: 2744
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-19"
   - name: "jev-guard"
     title: "jev-guard"
     description: "Auto mode for every coding agent, built on Jev: risk-scores every tool call with session context (deny / ask / allow), flags prompt injection in results, checks skills and plugins. Claude Code, Codex, Copilot, Gemini, Cursor, pi, OpenCode, ACP."
@@ -120,9 +120,17 @@ repos:
       - "opencode"
       - "prompt-injection"
       - "security"
-    stars_fact: 159
+    stars_fact: 162
     first_seen: null
     last_push: "2026-10-02"
+  - name: "codync-sandbox"
+    title: "codync-sandbox"
+    description: "Run a process tree under an OS sandbox: macOS Seatbelt, Linux bubblewrap or Landlock, Windows MXC. Read-only mirror of Codync's host/crates/sandbox."
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-18"
   - name: "claude-startup-email"
     title: "claude-startup-email"
     description: "Set up company email with Cloudflare, Resend, and Gmail using free email-service plans. An agent skill with Ego Browser recommended."
@@ -138,7 +146,7 @@ repos:
     topics: []
     stars_fact: 36
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-18"
   - name: "codync-mem"
     title: "codync-mem"
     description: "Memory for coding-agent bots: one store, the rules for who may write it, and what each session sees. Read-only mirror of Codync's host/crates/memory."
@@ -146,19 +154,11 @@ repos:
     topics: []
     stars_fact: 13
     first_seen: null
-    last_push: "2026-12-07"
-  - name: "conjecture-hunt"
-    title: "conjecture-hunt"
-    description: "Computer search for counterexamples to open graph conjectures + kernel-checked Lean 4 proofs"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-28"
+    last_push: "2026-12-15"
 ---
 
 # leepokai
 
-71 pushes across 13 repositories on 32 active days in the last 90 days of public GitHub push activity.
+69 pushes across 12 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/leepokai

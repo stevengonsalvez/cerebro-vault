@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "ffccace0ba14fd15"
 pushes_per_week: [3, 5, 2, 4, 2, 0, 0, 0, 0, 0, 0, 1, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "LabVisionWebsite"
+    title: "LabVisionWebsite"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2023-01-05"
   - name: "DataSense-Site"
     title: "DataSense-Site"
     description: "Open-source AI-powered data insight engine. Turn raw data into actionable intelligence with natural language."
@@ -117,18 +125,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2025-01-09"
-  - name: "brownie_fund_me"
-    title: "brownie_fund_me"
-    description: "Smart Contract Application"
-    language: "Solidity"
-    topics:
-      - "brownie"
-      - "chainlink"
-      - "python"
-      - "solidity"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2022-04-27"
 ---
 
 # MrMushrooooom

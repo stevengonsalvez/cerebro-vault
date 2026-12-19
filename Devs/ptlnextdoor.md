@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [0, 0, 0, 0, 1, 10, 0, 0, 1, 6, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 0, 1, 10, 0, 1, 3, 3, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-19"
   - name: "stemrankings"
     title: "stemrankings"
     description: "Science & engineering rankings across all of STEM. CSRankings-style UI over OpenAlex data."

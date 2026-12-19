@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [13, 46, 2, 7, 2, 46, 0, 0, 0, 2, 0, 0, 0]
+pushes_per_week: [26, 33, 2, 6, 3, 45, 0, 0, 0, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 118
-    distinct_repos: 21
-    active_days: 26
-    repos_not_owned: 6
-    not_owned_basenames: 6
-    not_owned_owners: 3
+    pushes: 117
+    distinct_repos: 20
+    active_days: 25
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.5385
-  repo_per_active_day: 0.8077
-  not_owned_ratio: 0.2857
-  basename_concentration: 0.0476
+  push_per_day: 4.6800
+  repo_per_active_day: 0.8000
+  not_owned_ratio: 0.2500
+  basename_concentration: 0.0500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 118
-    distinct_repos: 21
-    pushes_per_repo: 5.6190
-    active_days: 26
-    repos_not_owned: 6
-    not_owned_basenames: 6
-    not_owned_owners: 3
+    pushes: 117
+    distinct_repos: 20
+    pushes_per_repo: 5.8500
+    active_days: 25
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "kotacet-fless.cc.cd"
@@ -137,6 +137,6 @@ repos:
 
 # flessan
 
-118 pushes across 21 repositories on 26 active days in the last 90 days of public GitHub push activity.
+117 pushes across 20 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/flessan

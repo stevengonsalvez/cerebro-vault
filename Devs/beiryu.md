@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [0, 0, 0, 0, 19, 7, 1, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 0, 21, 5, 1, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-19"
   - name: "vn-skills"
     title: "vn-skills"
     description: "Agent Skills, CLI, MCP server and TS library for Vietnam-specific logic: VietQR, 34-province addresses, tax IDs, money in words, lunar calendar, e-invoices"
@@ -98,7 +98,7 @@ repos:
       - "vietqr"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-17"
   - name: "thumbly-space-releases"
     title: "thumbly-space-releases"
     description: "Thumbly Space for Mac — downloads (release assets only; no source code)"

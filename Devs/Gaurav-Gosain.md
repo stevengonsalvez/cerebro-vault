@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "a8880d67c967e370"
-pushes_per_week: [12, 43, 53, 31, 45, 23, 2, 4, 1, 7, 2, 4, 0]
+pushes_per_week: [10, 50, 47, 30, 49, 19, 2, 4, 3, 5, 5, 1, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 227
+    pushes: 225
     distinct_repos: 11
-    active_days: 40
+    active_days: 39
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 5.6750
-  repo_per_active_day: 0.2750
+  push_per_day: 5.7692
+  repo_per_active_day: 0.2821
   not_owned_ratio: 0.2727
   basename_concentration: 0.3636
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 227
+    pushes: 225
     distinct_repos: 11
-    pushes_per_repo: 20.6364
-    active_days: 40
+    pushes_per_repo: 20.4545
+    active_days: 39
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 40 active days in 90d — pass"
+  - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "tuios"
@@ -164,6 +164,6 @@ repos:
 
 # Gaurav-Gosain
 
-227 pushes across 11 repositories on 40 active days in the last 90 days of public GitHub push activity.
+225 pushes across 11 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Gaurav-Gosain

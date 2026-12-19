@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "1a4e40e8e8763b4b"
-pushes_per_week: [1, 3, 2, 7, 2, 0, 0, 0, 2, 0, 0, 0, 0]
+pushes_per_week: [1, 3, 3, 6, 2, 0, 0, 0, 2, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,28 +78,6 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "huashu-chrome"
-    title: "huashu-chrome"
-    description: "让任何 AI agent 操控你自己的 Chrome——带着全部登录态。MCP + Chrome 扩展，Claude Code / Codex / Cursor / Gemini CLI 通用。"
-    language: "JavaScript"
-    topics:
-      - "ai-agents"
-      - "browser-automation"
-      - "chrome-extension"
-      - "claude-code"
-      - "codex"
-      - "cursor"
-      - "gemini-cli"
-      - "huashu-skills"
-      - "mcp"
-      - "mcp-server"
-      - "openclaw"
-      - "opencode"
-      - "web-scraping"
-      - "windsurf"
-    stars_fact: 711
-    first_seen: null
-    last_push: "2026-12-08"
   - name: "huashu-design"
     title: "huashu-design"
     description: "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent"
@@ -125,50 +103,8 @@ repos:
       - "skills"
       - "slides"
       - "ui-design"
-    stars_fact: 32097
+    stars_fact: 32533
     first_seen: "2026-10-27T07:00:53.776131+00:00"
-    last_push: "2026-12-10"
-  - name: "darwin-skill"
-    title: "darwin-skill"
-    description: "达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonomous skill optimization for Claude Code. Evaluate, improve, test, keep or revert."
-    language: "HTML"
-    topics:
-      - "agent-skills"
-      - "ai-agents"
-      - "autoresearch"
-      - "claude-code"
-      - "claude-code-skills"
-      - "claude-skills"
-      - "codex"
-      - "evaluation"
-      - "huashu-skills"
-      - "llm"
-      - "openclaw"
-      - "prompt-optimization"
-      - "self-improving"
-      - "skills"
-    stars_fact: 7265
-    first_seen: null
-    last_push: "2026-12-08"
-  - name: "huashu-art-motion"
-    title: "huashu-art-motion"
-    description: "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。"
-    language: "JavaScript"
-    topics:
-      - "agent-skills"
-      - "animation"
-      - "claude-code"
-      - "claude-code-skills"
-      - "claude-skills"
-      - "codex"
-      - "explainer-video"
-      - "generative-art"
-      - "huashu-skills"
-      - "motion-graphics"
-      - "skills"
-      - "video"
-    stars_fact: 8566
-    first_seen: null
     last_push: "2026-12-10"
   - name: "nuwa-skill"
     title: "nuwa-skill"
@@ -195,28 +131,106 @@ repos:
       - "persona"
       - "prompt-engineering"
       - "skills"
-    stars_fact: 40200
+    stars_fact: 40757
     first_seen: null
     last_push: "2026-12-10"
-  - name: "deepseek-harness-orange-book"
-    title: "deepseek-harness-orange-book"
-    description: "DeepSeek Harness橙皮书《从开机到拆开》：完整系统提示词、129行启动清单、三份原始会话日志——官方文档没有的一手实测。PDF/EPUB/HTML免费下载"
-    language: "HTML"
+  - name: "huashu-art-motion"
+    title: "huashu-art-motion"
+    description: "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。"
+    language: "JavaScript"
     topics:
-      - "agent-framework"
-      - "ai-agents"
-      - "deepseek"
-      - "deepseek-harness"
-      - "dsh"
-      - "ebook"
-      - "epub"
-      - "guide"
-      - "orange-book"
-      - "pdf"
-      - "tutorial"
-    stars_fact: 1467
+      - "agent-skills"
+      - "animation"
+      - "claude-code"
+      - "claude-code-skills"
+      - "claude-skills"
+      - "codex"
+      - "explainer-video"
+      - "generative-art"
+      - "huashu-skills"
+      - "motion-graphics"
+      - "skills"
+      - "video"
+    stars_fact: 8882
+    first_seen: null
+    last_push: "2026-12-11"
+  - name: "zhangxuefeng-skill"
+    title: "zhangxuefeng-skill"
+    description: "张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。"
+    language: null
+    topics:
+      - "agent-skills"
+      - "career-planning"
+      - "claude-code"
+      - "claude-code-skills"
+      - "claude-skills"
+      - "codex"
+      - "cursor"
+      - "decision-making"
+      - "education"
+      - "gaokao"
+      - "gemini-cli"
+      - "hermes-agent"
+      - "huashu-skills"
+      - "mental-models"
+      - "nuwa-skill"
+      - "openclaw"
+      - "opencode"
+      - "persona"
+      - "prompt-engineering"
+      - "skills"
+    stars_fact: 10916
+    first_seen: null
+    last_push: "2026-10-13"
+  - name: "x-mentor-skill"
+    title: "x-mentor-skill"
+    description: "X导师.skill — 女娲的第一个「非人类」作品。蒸馏6位顶级X创作者方法论 + 开源算法数据，提炼完整的选题-写作-增长操作手册。Made with 女娲.skill"
+    language: null
+    topics:
+      - "agent-skills"
+      - "claude-code"
+      - "claude-code-skills"
+      - "claude-skills"
+      - "codex"
+      - "content-creation"
+      - "content-strategy"
+      - "cursor"
+      - "decision-making"
+      - "gemini-cli"
+      - "hermes-agent"
+      - "huashu-skills"
+      - "mental-models"
+      - "nuwa-skill"
+      - "openclaw"
+      - "opencode"
+      - "persona"
+      - "prompt-engineering"
+      - "skills"
+      - "twitter"
+    stars_fact: 1380
     first_seen: null
     last_push: "2026-12-08"
+  - name: "huashu-motion"
+    title: "huashu-motion"
+    description: "让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it."
+    language: "JavaScript"
+    topics:
+      - "agent-skills"
+      - "animation"
+      - "claude-code"
+      - "claude-code-skills"
+      - "claude-skills"
+      - "codex"
+      - "explainer-video"
+      - "gsap"
+      - "huashu-skills"
+      - "launch-video"
+      - "motion-graphics"
+      - "skills"
+      - "video"
+    stars_fact: 3778
+    first_seen: null
+    last_push: "2026-12-10"
 ---
 
 # alchaincyf

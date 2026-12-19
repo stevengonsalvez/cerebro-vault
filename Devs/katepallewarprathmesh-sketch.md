@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [5, 2, 14, 13, 3, 1, 0, 0, 1, 1, 0, 0, 0]
+pushes_per_week: [4, 3, 15, 11, 4, 0, 0, 1, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 40
+    pushes: 39
     distinct_repos: 3
-    active_days: 22
+    active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.8182
-  repo_per_active_day: 0.1364
+  push_per_day: 1.8571
+  repo_per_active_day: 0.1429
   not_owned_ratio: 0.0000
   basename_concentration: 0.3333
   shapes: []
@@ -65,18 +65,51 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 40
+    pushes: 39
     distinct_repos: 3
-    pushes_per_repo: 13.3333
-    active_days: 22
+    pushes_per_repo: 13.0000
+    active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Dropsort"
+    title: "Dropsort"
+    description: "A local-first file organizer, built with Rust and Tauri."
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "Care-Compass"
+    title: "Care-Compass"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "Rentcheck"
+    title: "Rentcheck"
+    description: "Is your rent fair? RentCheck compares any asking rent against real, dated rental observations and tells you whether it's a good deal, fair, or overpriced. Live in Pune, expanding city by city. Next.js 15 · TypeScript · Supabase Postgres · Vercel."
+    language: "TypeScript"
+    topics:
+      - "data-viz"
+      - "nextjs"
+      - "open-data"
+      - "postgres"
+      - "price-intelligence"
+      - "real-estate"
+      - "rent-estimator"
+      - "rental"
+      - "typescript"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "Neurosign"
     title: "Neurosign"
     description: null
@@ -84,7 +117,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-11"
   - name: "QShield-PQC"
     title: "QShield-PQC"
     description: null
@@ -111,38 +144,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-29"
-  - name: "NeuroAudio"
-    title: "NeuroAudio"
-    description: "Event-driven audio intelligence on CPU. Sound becomes sparse spikes, a digital spiking network classifies it, and an adaptive event budget decides how much computation each moment deserves: 15% fewer synaptic operations at higher accuracy. Live dashboard, event-driven engine, INT8 fixed-point deployment."
-    language: "Python"
-    topics:
-      - "neuromorphic-computing"
-      - "pytorch"
-      - "spiking-neural-networks"
-      - "streaming-inference"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-02"
-  - name: "NeuroBench"
-    title: "NeuroBench"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-29"
-  - name: "SpikeForge"
-    title: "SpikeForge"
-    description: "Software-only SNN analysis toolkit for graph extraction, IR transforms, INT8 quantization, and resource estimates for generic hardware profiles."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-26"
 ---
 
 # katepallewarprathmesh-sketch
 
-40 pushes across 3 repositories on 22 active days in the last 90 days of public GitHub push activity.
+39 pushes across 3 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/katepallewarprathmesh-sketch

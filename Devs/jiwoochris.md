@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "9f632cab038b694b"
-pushes_per_week: [0, 5, 22, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 9, 18, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -96,9 +96,25 @@ repos:
       - "security-tools"
       - "sigma-rules"
       - "threat-detection"
-    stars_fact: 6259
+    stars_fact: 6663
     first_seen: "2026-12-03T15:10:44.383323+00:00"
     last_push: "2026-11-19"
+  - name: "AI-driven-Asset-Allocation-Model"
+    title: "AI-driven-Asset-Allocation-Model"
+    description: "AI model to predict the asset prices with economical factors for optimal asset allocation portfolio"
+    language: "Python"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2023-05-29"
+  - name: "robot-llm"
+    title: "robot-llm"
+    description: "Robot-LLM: Expanding AGI Capabilities with a Language Learning Model for Robotics 🤖"
+    language: "Python"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2023-08-07"
   - name: "digital-culture-center"
     title: "digital-culture-center"
     description: null
@@ -123,22 +139,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2025-03-27"
-  - name: "In-Memory-Vector-DB"
-    title: "In-Memory-Vector-DB"
-    description: "Construct a vector database through sentence embedding. And make your LLM respond based on this database."
-    language: "Python"
-    topics: []
-    stars_fact: 14
-    first_seen: null
-    last_push: "2024-02-05"
-  - name: "kwater-runtime"
-    title: "kwater-runtime"
-    description: "K-water AI challenge runtime image"
-    language: "Dockerfile"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
 ---
 
 # jiwoochris

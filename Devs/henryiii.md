@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [9, 14, 6, 2, 3, 0, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [6, 14, 5, 2, 3, 0, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 35
-    distinct_repos: 20
-    active_days: 17
+    pushes: 31
+    distinct_repos: 18
+    active_days: 16
     repos_not_owned: 14
     not_owned_basenames: 13
     not_owned_owners: 10
 automation:
   state: "clear"
-  push_per_day: 2.0588
-  repo_per_active_day: 1.1765
-  not_owned_ratio: 0.7000
-  basename_concentration: 0.1000
+  push_per_day: 1.9375
+  repo_per_active_day: 1.1250
+  not_owned_ratio: 0.7778
+  basename_concentration: 0.1111
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,18 +65,26 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 35
-    distinct_repos: 20
-    pushes_per_repo: 1.7500
-    active_days: 17
+    pushes: 31
+    distinct_repos: 18
+    pushes_per_repo: 1.7222
+    active_days: 16
     repos_not_owned: 14
     not_owned_basenames: 13
     not_owned_owners: 10
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 17 active days in 90d — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "henryiii"
+    title: "henryiii"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-09-07"
   - name: "level-up-your-python"
     title: "level-up-your-python"
     description: "Course over intermediate Python"
@@ -84,9 +92,28 @@ repos:
     topics:
       - "pyhep"
       - "pyhep-2021"
-    stars_fact: 130
+    stars_fact: 131
     first_seen: null
     last_push: "2026-10-26"
+  - name: "prnotes"
+    title: "prnotes"
+    description: "PR changelog system"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "flake8-lazy"
+    title: "flake8-lazy"
+    description: "Detect modules that can be lazy imported in Python 3.15+"
+    language: "Python"
+    topics:
+      - "flake8"
+      - "lazy"
+      - "python"
+    stars_fact: 26
+    first_seen: null
+    last_push: "2026-12-03"
   - name: "validate-pyproject-schema-store"
     title: "validate-pyproject-schema-store"
     description: "Daily automatic mirror of SchemaStore for validate-pyproject"
@@ -94,7 +121,7 @@ repos:
     topics: []
     stars_fact: 7
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-19"
   - name: "check-sdist"
     title: "check-sdist"
     description: "Check to see if an SDist matches Git"
@@ -105,34 +132,10 @@ repos:
     stars_fact: 11
     first_seen: null
     last_push: "2026-12-07"
-  - name: "flake8-errmsg"
-    title: "flake8-errmsg"
-    description: "Flake8 checker for raw literals inside raises."
-    language: "Python"
-    topics: []
-    stars_fact: 18
-    first_seen: null
-    last_push: "2026-12-07"
-  - name: "python-performance-minicourse"
-    title: "python-performance-minicourse"
-    description: "Mini-course at Princeton on High Performance Python"
-    language: "Jupyter Notebook"
-    topics: []
-    stars_fact: 82
-    first_seen: null
-    last_push: "2026-10-20"
-  - name: "aoc2026"
-    title: "aoc2026"
-    description: "Learning Go for AoC 2026"
-    language: "Go"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-10"
 ---
 
 # henryiii
 
-35 pushes across 20 repositories on 17 active days in the last 90 days of public GitHub push activity.
+31 pushes across 18 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/henryiii

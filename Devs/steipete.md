@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "0b5c4741d1c147be"
-pushes_per_week: [1012, 1266, 572, 1147, 537, 388, 10, 1, 10, 10, 2, 3, 1]
+pushes_per_week: [1066, 1179, 468, 1068, 590, 335, 10, 7, 9, 5, 3, 2, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,22 +29,22 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 4959
-    distinct_repos: 187
-    active_days: 50
-    repos_not_owned: 166
+    pushes: 4743
+    distinct_repos: 185
+    active_days: 49
+    repos_not_owned: 164
     not_owned_basenames: 59
-    not_owned_owners: 106
+    not_owned_owners: 104
 automation:
   state: "clear"
-  push_per_day: 99.1800
-  repo_per_active_day: 3.7400
-  not_owned_ratio: 0.8877
-  basename_concentration: 0.2888
+  push_per_day: 96.7959
+  repo_per_active_day: 3.7755
+  not_owned_ratio: 0.8865
+  basename_concentration: 0.2919
   shapes:
     - "high_push_rate"
   shape_evidence:
-    - "99.18 pushes per active day over 90d (4959 pushes / 50 active days), above the 15 review line"
+    - "96.80 pushes per active day over 90d (4743 pushes / 49 active days), above the 15 review line"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance: null
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 4959
-    distinct_repos: 187
-    pushes_per_repo: 26.5187
-    active_days: 50
-    repos_not_owned: 166
+    pushes: 4743
+    distinct_repos: 185
+    pushes_per_repo: 25.6378
+    active_days: 49
+    repos_not_owned: 164
     not_owned_basenames: 59
-    not_owned_owners: 106
+    not_owned_owners: 104
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 50 active days in 90d — pass"
+  - "activity: 49 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "CodexBar"
@@ -143,6 +143,6 @@ repos:
 
 # steipete
 
-4959 pushes across 187 repositories on 50 active days in the last 90 days of public GitHub push activity.
+4743 pushes across 185 repositories on 49 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/steipete

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [4, 0, 0, 3, 2, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 0, 0, 3, 3, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "deepseek-1214-boundary"
+    title: "deepseek-1214-boundary"
+    description: "DeepSeek V4.1 Flash 1214 中文 Skill，控制过度探索、擅自修改和未经授权的推送"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
   - name: "qac-skill"
     title: "qac-skill"
     description: null
@@ -100,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-18"
   - name: "LuckVd.github.io"
     title: "LuckVd.github.io"
     description: "个人博客 · Hexo"
@@ -108,21 +116,13 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-11"
+    last_push: "2026-12-14"
   - name: "qswarm"
     title: "qswarm"
     description: "蜂群代码安全审查系统（设计 v0.3.4）· M0/M1 闭环 + M2 放行"
     language: "Python"
     topics: []
     stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-29"
-  - name: "learn-weave"
-    title: "learn-weave"
-    description: "面向个人的、可本地部署、通过浏览器使用的学习与知识记录工具(Vue 3 + FastAPI)"
-    language: "Python"
-    topics: []
-    stars_fact: 0
     first_seen: null
     last_push: "2026-11-29"
 ---

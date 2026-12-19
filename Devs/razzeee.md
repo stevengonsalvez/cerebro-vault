@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [12, 8, 16, 20, 12, 0, 1, 0, 0, 1, 0, 1, 1]
+pushes_per_week: [11, 8, 14, 20, 12, 0, 1, 0, 0, 1, 0, 1, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 72
+    pushes: 69
     distinct_repos: 18
-    active_days: 28
+    active_days: 27
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 2.5714
-  repo_per_active_day: 0.6429
+  push_per_day: 2.5556
+  repo_per_active_day: 0.6667
   not_owned_ratio: 0.4444
   basename_concentration: 0.1111
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 72
+    pushes: 69
     distinct_repos: 18
-    pushes_per_repo: 4.0000
-    active_days: 28
+    pushes_per_repo: 3.8333
+    active_days: 27
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 28 active days in 90d — pass"
+  - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "script.trakt"
@@ -131,6 +131,6 @@ repos:
 
 # razzeee
 
-72 pushes across 18 repositories on 28 active days in the last 90 days of public GitHub push activity.
+69 pushes across 18 repositories on 27 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/razzeee

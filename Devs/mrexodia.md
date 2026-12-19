@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [3, 6, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [6, 3, 3, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
-    distinct_repos: 11
-    active_days: 10
-    repos_not_owned: 6
-    not_owned_basenames: 6
-    not_owned_owners: 3
+    pushes: 13
+    distinct_repos: 10
+    active_days: 9
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.4000
-  repo_per_active_day: 1.1000
-  not_owned_ratio: 0.5455
-  basename_concentration: 0.0909
+  push_per_day: 1.4444
+  repo_per_active_day: 1.1111
+  not_owned_ratio: 0.5000
+  basename_concentration: 0.1000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
-    distinct_repos: 11
-    pushes_per_repo: 1.2727
-    active_days: 10
-    repos_not_owned: 6
-    not_owned_basenames: 6
-    not_owned_owners: 3
+    pushes: 13
+    distinct_repos: 10
+    pushes_per_repo: 1.3000
+    active_days: 9
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 10 active days in 90d — pass"
+  - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ida-pro-mcp"
@@ -91,20 +91,9 @@ repos:
       - "mcp-server"
       - "modelcontextprotocol"
       - "reverse-engineering"
-    stars_fact: 13737
+    stars_fact: 13803
     first_seen: null
     last_push: "2026-12-02"
-  - name: "logging-proxy"
-    title: "logging-proxy"
-    description: "High performance reverse proxy for logging LLM traces (OpenRouter/LiteLLM)"
-    language: "Go"
-    topics:
-      - "golang"
-      - "llm"
-      - "reverse-proxy"
-    stars_fact: 24
-    first_seen: null
-    last_push: "2026-12-07"
   - name: "TitanHide"
     title: "TitanHide"
     description: "Hiding kernel-driver for x86/x64."
@@ -115,9 +104,19 @@ repos:
       - "hacktoberfest"
       - "rootkit"
       - "windows"
-    stars_fact: 2989
+    stars_fact: 2994
     first_seen: null
     last_push: "2026-12-09"
+  - name: "toilet-pi"
+    title: "toilet-pi"
+    description: "Control agent sessions across machines with your browser (or mobile PWA)."
+    language: "JavaScript"
+    topics:
+      - "pi"
+      - "pi-extension"
+    stars_fact: 44
+    first_seen: null
+    last_push: "2026-12-06"
   - name: "dumpulator"
     title: "dumpulator"
     description: "An easy-to-use library for emulating memory dumps. Useful for malware analysis (config extraction, unpacking) and dynamic analysis in general (sandboxing)."
@@ -142,31 +141,43 @@ repos:
       - "windows"
       - "windows-internals"
       - "x64"
-    stars_fact: 900
+    stars_fact: 901
     first_seen: null
     last_push: "2024-02-02"
-  - name: "rustdesk-minimal-api"
-    title: "rustdesk-minimal-api"
-    description: "[Slop] Minimal API server for RustDesk."
-    language: "Go"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-04-19"
-  - name: "toilet-pi"
-    title: "toilet-pi"
-    description: "Control pi sessions across machines with your browser (or mobile PWA)."
-    language: "JavaScript"
+  - name: "perfect-dll-proxy"
+    title: "perfect-dll-proxy"
+    description: "Perfect DLL Proxying using forwards with absolute paths."
+    language: "Python"
     topics:
-      - "pi"
-      - "pi-extension"
-    stars_fact: 44
+      - "dll-hijacking"
+      - "redteam-tools"
+      - "reverse-engineering"
+      - "security"
+      - "windows"
+    stars_fact: 383
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2025-11-03"
+  - name: "phnt-single-header"
+    title: "phnt-single-header"
+    description: "Single header version of System Informer's phnt library."
+    language: "CMake"
+    topics:
+      - "debugger"
+      - "native"
+      - "processhacker"
+      - "sdk"
+      - "security"
+      - "systeminformer"
+      - "wdk"
+      - "windows"
+      - "windows-internals"
+    stars_fact: 253
+    first_seen: null
+    last_push: "2026-03-27"
 ---
 
 # mrexodia
 
-14 pushes across 11 repositories on 10 active days in the last 90 days of public GitHub push activity.
+13 pushes across 10 repositories on 9 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mrexodia

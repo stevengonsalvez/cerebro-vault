@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "a50b0e08dbaee74a"
 pushes_per_week: [2, 0, 3, 3, 1, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,16 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "jsii-struct-builder"
+    title: "jsii-struct-builder"
+    description: "Build jsii structs with ease."
+    language: "TypeScript"
+    topics:
+      - "jsii"
+      - "projen"
+    stars_fact: 34
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "cdk-esbuild"
     title: "cdk-esbuild"
     description: "CDK constructs for esbuild, an extremely fast JavaScript bundler"
@@ -90,19 +100,9 @@ repos:
       - "esbuild"
       - "lambda"
       - "static-website"
-    stars_fact: 138
+    stars_fact: 137
     first_seen: null
-    last_push: "2026-12-10"
-  - name: "jsii-struct-builder"
-    title: "jsii-struct-builder"
-    description: "Build jsii structs with ease."
-    language: "TypeScript"
-    topics:
-      - "jsii"
-      - "projen"
-    stars_fact: 34
-    first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-19"
   - name: "projen-projects"
     title: "projen-projects"
     description: "Opinionated projen project types for everyone."
@@ -110,7 +110,7 @@ repos:
     topics: []
     stars_fact: 12
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
   - name: "cdk-esbuild-go"
     title: "cdk-esbuild-go"
     description: "Go bindings for cdk-esbuild"
@@ -118,7 +118,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
   - name: "streamlink-serverless"
     title: "streamlink-serverless"
     description: "Streamlink as a Serverless Service"

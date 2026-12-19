@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "68551dc8cb2a5ed6"
-pushes_per_week: [18, 34, 51, 79, 66, 12, 2, 2, 5, 2, 2, 0, 0]
+pushes_per_week: [16, 49, 40, 75, 72, 6, 2, 3, 4, 2, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 273
+    pushes: 271
     distinct_repos: 29
-    active_days: 43
+    active_days: 42
     repos_not_owned: 21
     not_owned_basenames: 8
     not_owned_owners: 11
 automation:
   state: "clear"
-  push_per_day: 6.3488
-  repo_per_active_day: 0.6744
+  push_per_day: 6.4524
+  repo_per_active_day: 0.6905
   not_owned_ratio: 0.7241
   basename_concentration: 0.3103
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 273
+    pushes: 271
     distinct_repos: 29
-    pushes_per_repo: 9.4138
-    active_days: 43
+    pushes_per_repo: 9.3448
+    active_days: 42
     repos_not_owned: 21
     not_owned_basenames: 8
     not_owned_owners: 11
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "basedin.nyc"
@@ -129,6 +129,6 @@ repos:
 
 # rodboev
 
-273 pushes across 29 repositories on 43 active days in the last 90 days of public GitHub push activity.
+271 pushes across 29 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rodboev

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "335e94a0914635a1"
-pushes_per_week: [7, 8, 8, 13, 8, 0, 0, 0, 0, 4, 0, 0, 0]
+pushes_per_week: [12, 3, 8, 13, 8, 0, 0, 0, 0, 4, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,19 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "VisualProgrammingLanguage"
+    title: "VisualProgrammingLanguage"
+    description: "Visual programming language written in Swift that assembles to executable Swift code."
+    language: "Swift"
+    topics:
+      - "coreml"
+      - "ios"
+      - "playground"
+      - "swift"
+      - "vpl"
+    stars_fact: 1207
+    first_seen: null
+    last_push: "2026-03-11"
   - name: "herdr-plugin-jj-workspace"
     title: "herdr-plugin-jj-workspace"
     description: "Create and remove Jujutsu (jj) workspaces as Herdr workspaces"
@@ -96,19 +109,6 @@ repos:
     stars_fact: 8
     first_seen: null
     last_push: "2016-05-09"
-  - name: "VisualProgrammingLanguage"
-    title: "VisualProgrammingLanguage"
-    description: "Visual programming language written in Swift that assembles to executable Swift code."
-    language: "Swift"
-    topics:
-      - "coreml"
-      - "ios"
-      - "playground"
-      - "swift"
-      - "vpl"
-    stars_fact: 1208
-    first_seen: null
-    last_push: "2026-03-11"
   - name: "tokio-tungstenite-rivet"
     title: "tokio-tungstenite-rivet"
     description: "Rivet fork of tokio-tungstenite with write-pressure stats"

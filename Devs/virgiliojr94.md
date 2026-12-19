@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "16a73b8e53c5832a"
 pushes_per_week: [0, 0, 1, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -95,25 +95,33 @@ repos:
       - "rag"
       - "self-study"
       - "study-tools"
-    stars_fact: 40175
+    stars_fact: 40566
     first_seen: "2026-08-15T06:00:05.480011+00:00"
-    last_push: "2026-12-09"
-  - name: "x-to-skill"
-    title: "x-to-skill"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 27
-    first_seen: null
-    last_push: "2026-08-27"
+    last_push: "2026-12-19"
   - name: "modulo-devops-11"
     title: "modulo-devops-11"
     description: null
     language: "Python"
     topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "x-to-skill"
+    title: "x-to-skill"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 28
+    first_seen: null
+    last_push: "2026-08-27"
+  - name: "iteam-cicd-demo-20261214"
+    title: "iteam-cicd-demo-20261214"
+    description: null
+    language: null
+    topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-14"
   - name: "book-to-skill-use-cases"
     title: "book-to-skill-use-cases"
     description: "Community use cases for book-to-skill — one line here, the full account in the author's own Gist. No generated skills, no book content."
@@ -123,7 +131,7 @@ repos:
       - "book-to-skill"
       - "showcase"
       - "use-cases"
-    stars_fact: 26
+    stars_fact: 27
     first_seen: null
     last_push: "2026-09-15"
   - name: "duolingo-ux-reference"
@@ -131,17 +139,9 @@ repos:
     description: "Unofficial UI/UX reference distilled from Duolingo's public design guidelines — an agent skill for frontend devs. Not affiliated with Duolingo."
     language: null
     topics: []
-    stars_fact: 10
+    stars_fact: 11
     first_seen: null
     last_push: "2026-07-17"
-  - name: "localpdf.io"
-    title: "localpdf.io"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 280
-    first_seen: null
-    last_push: "2026-05-11"
 ---
 
 # virgiliojr94

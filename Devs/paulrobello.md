@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [37, 51, 16, 2, 5, 4, 0, 0, 0, 1, 0, 1, 0]
+pushes_per_week: [45, 41, 15, 2, 6, 3, 0, 0, 0, 1, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 117
+    pushes: 114
     distinct_repos: 15
-    active_days: 28
+    active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.1786
-  repo_per_active_day: 0.5357
+  push_per_day: 4.2222
+  repo_per_active_day: 0.5556
   not_owned_ratio: 0.0000
   basename_concentration: 0.0667
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 117
+    pushes: 114
     distinct_repos: 15
-    pushes_per_repo: 7.8000
-    active_days: 28
+    pushes_per_repo: 7.6000
+    active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 28 active days in 90d — pass"
+  - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "department-of-death"
@@ -132,6 +132,6 @@ repos:
 
 # paulrobello
 
-117 pushes across 15 repositories on 28 active days in the last 90 days of public GitHub push activity.
+114 pushes across 15 repositories on 27 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/paulrobello

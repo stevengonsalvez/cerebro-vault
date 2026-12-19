@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [1, 14, 14, 23, 4, 3, 0, 0, 1, 3, 1, 4, 2]
+pushes_per_week: [4, 11, 17, 20, 4, 3, 0, 0, 2, 2, 2, 3, 2]
 windows:
   "7d":
     pushes: 2
@@ -77,31 +77,6 @@ reasons:
   - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "CUDA"
-    title: "CUDA"
-    description: "Learn how a GPU works, then write CUDA code. Plain-English lessons with interactive diagrams."
-    language: "Cuda"
-    topics:
-      - "cpp"
-      - "cuda"
-      - "gpu"
-      - "gpu-computing"
-      - "gpu-optimization"
-      - "gpu-programming"
-      - "learning"
-      - "nvidia"
-      - "parallel-computing"
-    stars_fact: 120
-    first_seen: null
-    last_push: "2026-10-02"
-  - name: "lab-notes"
-    title: "lab-notes"
-    description: null
-    language: "Makefile"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-06"
   - name: "siltide"
     title: "siltide"
     description: "Terminal fleet monitor for GPUs, NPUs, and 13 other accelerator kinds, from utilization down to which pod is using them."
@@ -122,9 +97,34 @@ repos:
       - "slurm"
       - "terminal"
       - "tui"
-    stars_fact: 39
+    stars_fact: 38
     first_seen: null
     last_push: "2026-11-30"
+  - name: "CUDA"
+    title: "CUDA"
+    description: "Learn how a GPU works, then write CUDA code. Plain-English lessons with interactive diagrams."
+    language: "Cuda"
+    topics:
+      - "cpp"
+      - "cuda"
+      - "gpu"
+      - "gpu-computing"
+      - "gpu-optimization"
+      - "gpu-programming"
+      - "learning"
+      - "nvidia"
+      - "parallel-computing"
+    stars_fact: 122
+    first_seen: null
+    last_push: "2026-10-02"
+  - name: "lab-notes"
+    title: "lab-notes"
+    description: null
+    language: "Makefile"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-06"
   - name: "pr-sync"
     title: "pr-sync"
     description: "Keeps my open pull requests level with their base branch"
@@ -132,7 +132,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-19"
   - name: "moezdil"
     title: "moezdil"
     description: null
@@ -140,7 +140,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-19"
   - name: "openbao-credential-broker-demo"
     title: "openbao-credential-broker-demo"
     description: null

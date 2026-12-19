@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "3024da90105b00f2"
 pushes_per_week: [2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 3 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "inventory-management-system"
+    title: "inventory-management-system"
+    description: "Simple PHP, MySQL inventory control system"
+    language: "PHP"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
   - name: "jev-opus"
     title: "jev-opus"
     description: "Claude Opus 5.5 with the effort level re-decided every step by the TypeSafe Jev reflex — without breaking the prompt cache. CLI + Claude Code plugin."
@@ -89,9 +97,9 @@ repos:
       - "effort"
       - "opus"
       - "prompt-caching"
-    stars_fact: 21
+    stars_fact: 22
     first_seen: "2026-10-05T06:00:42.527572+00:00"
-    last_push: "2026-10-10"
+    last_push: "2026-12-15"
   - name: "WXK-AI"
     title: "WXK-AI"
     description: "Profile README"
@@ -99,7 +107,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-09-27"
+    last_push: "2026-12-15"
   - name: "jev-ex"
     title: "jev-ex"
     description: null
@@ -107,7 +115,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-09-17"
+    last_push: "2026-12-15"
   - name: "apple-menubar-design"
     title: "apple-menubar-design"
     description: "A Codex skill for native macOS menu bar apps and interfaces. Apple HIG guidance, macOS 27 design studies, SwiftUI/AppKit, and accessibility."
@@ -122,7 +130,7 @@ repos:
       - "swiftui"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-15"
   - name: "razer-viper-control"
     title: "razer-viper-control"
     description: "Native macOS menu-bar control for Razer Viper V3 HyperSpeed (IOHID / OpenRazer protocol)"
@@ -136,24 +144,7 @@ repos:
       - "swift"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-09"
-  - name: "langfuse-menubar"
-    title: "langfuse-menubar"
-    description: "Native macOS menu-bar dashboard for Langfuse cost, tokens, latency, errors, and model usage"
-    language: "Swift"
-    topics:
-      - "developer-tools"
-      - "langfuse"
-      - "llmops"
-      - "macos"
-      - "menu-bar"
-      - "observability"
-      - "self-hosted"
-      - "swift"
-      - "swiftui"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-10"
+    last_push: "2026-12-15"
 ---
 
 # WXK-AI

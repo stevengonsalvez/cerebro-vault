@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "1ee39ec6496bfca4"
 pushes_per_week: [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -82,52 +82,47 @@ repos:
     description: "SwiftUI agent skill for Claude Code, Codex, and other AI tools."
     language: null
     topics: []
-    stars_fact: 6752
+    stars_fact: 6792
     first_seen: "2026-10-10T06:01:25.363111+00:00"
     last_push: "2026-10-26"
-  - name: "Swift-Concurrency-Agent-Skill"
-    title: "Swift-Concurrency-Agent-Skill"
-    description: "Swift Concurrency agent skill for Claude Code, Codex, and other AI tools."
-    language: null
-    topics: []
-    stars_fact: 610
-    first_seen: null
-    last_push: "2026-05-17"
-  - name: "whats-new-in-swift-5-0"
-    title: "whats-new-in-swift-5-0"
-    description: "An Xcode playground that demonstrates the new features introduced in Swift 5.0."
-    language: "Swift"
-    topics:
-      - "features-introduced"
-      - "playground"
-      - "swift"
-      - "xcode"
-      - "xcode-playground"
-    stars_fact: 743
-    first_seen: null
-    last_push: "2020-06-10"
   - name: "Swift-Agent-Skills"
     title: "Swift-Agent-Skills"
     description: "A curated directory of open-source AI agent skills for Swift and Apple platform development."
     language: null
     topics: []
-    stars_fact: 3134
+    stars_fact: 3154
     first_seen: null
     last_push: "2026-11-25"
+  - name: "SwiftData-Agent-Skill"
+    title: "SwiftData-Agent-Skill"
+    description: "SwiftData agent skill for Claude Code, Codex, and other AI tools."
+    language: null
+    topics: []
+    stars_fact: 480
+    first_seen: null
+    last_push: "2026-10-19"
   - name: "HackingWithSwift"
     title: "HackingWithSwift"
     description: "The project source code for Hacking with iOS."
     language: "Swift"
     topics: []
-    stars_fact: 6402
+    stars_fact: 6405
     first_seen: null
     last_push: "2025-06-22"
+  - name: "Inferno"
+    title: "Inferno"
+    description: "Metal shaders for SwiftUI."
+    language: "Metal"
+    topics: []
+    stars_fact: 2948
+    first_seen: null
+    last_push: "2026-05-17"
   - name: "SwiftAgents"
     title: "SwiftAgents"
     description: "An AGENTS.md file for Swift and SwiftUI projects."
     language: null
     topics: []
-    stars_fact: 1491
+    stars_fact: 1495
     first_seen: null
     last_push: "2026-03-05"
 ---

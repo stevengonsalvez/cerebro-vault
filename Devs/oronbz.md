@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "4a45ac7a449df20e"
 pushes_per_week: [10, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-16"
   - name: "visor"
     title: "visor"
     description: "A terminal dashboard your coding agent sets up: PRs, Jira, calendar and anything else, with Plugins in any language."
@@ -123,7 +123,7 @@ repos:
       - "tui"
     stars_fact: 15
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-11"
   - name: "pullfather"
     title: "pullfather"
     description: "macOS menu bar app for GitHub pull requests. It's not personal. It's just business logic."
@@ -131,7 +131,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-13"
   - name: "homebrew-tap"
     title: "homebrew-tap"
     description: "Homebrew tap for personal tools"
@@ -139,7 +139,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-13"
   - name: "shepherd"
     title: "shepherd"
     description: "A cute macOS desktop companion for coding agents in Herdr."

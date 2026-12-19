@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "dd9400311fbaa816"
-pushes_per_week: [13, 30, 37, 103, 61, 31, 0, 0, 0, 0, 1, 1, 0]
+pushes_per_week: [32, 26, 29, 96, 66, 26, 0, 0, 0, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -83,15 +83,15 @@ repos:
     description: "The agent skills I use every day. Works with Claude Code and Codex."
     language: "Python"
     topics: []
-    stars_fact: 4621
+    stars_fact: 5172
     first_seen: "2026-10-24T06:00:35.391503+00:00"
-    last_push: "2026-12-11"
+    last_push: "2026-12-14"
   - name: "t3dotgg"
     title: "t3dotgg"
     description: null
     language: null
     topics: []
-    stars_fact: 74
+    stars_fact: 77
     first_seen: null
     last_push: "2026-10-29"
   - name: "stripe-recommendations"
@@ -105,25 +105,25 @@ repos:
       - "payments"
       - "stripe"
       - "typescript"
-    stars_fact: 6487
+    stars_fact: 6488
     first_seen: null
     last_push: "2025-02-07"
-  - name: "quickpic"
-    title: "quickpic"
-    description: "Turn SVGs into high resolution PNGs in 2 clicks"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1308
-    first_seen: null
-    last_push: "2024-11-24"
   - name: "lust-lang"
     title: "lust-lang"
     description: "lust: a Rust-subset compiler with an incremental daemon (fast dev checks for ts-rust)"
     language: "Rust"
     topics: []
-    stars_fact: 112
+    stars_fact: 115
     first_seen: null
     last_push: "2026-10-22"
+  - name: "quickpic"
+    title: "quickpic"
+    description: "Turn SVGs into high resolution PNGs in 2 clicks"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1307
+    first_seen: null
+    last_push: "2024-11-24"
   - name: "yerba"
     title: "yerba"
     description: "Electron Turborepo monorepo with Next.js, Typescript, Vite and more"

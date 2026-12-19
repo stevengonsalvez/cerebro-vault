@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [3, 9, 9, 5, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 10, 8, 5, 3, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ps5-custom-payloads"
+    title: "ps5-custom-payloads"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-17"
   - name: "opencode-openai-proxy"
     title: "opencode-openai-proxy"
     description: "docker image to expose openai compatible api from opencode"
@@ -87,7 +95,7 @@ repos:
       - "opencode"
     stars_fact: 16
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-13"
   - name: "arrmate"
     title: "arrmate"
     description: "A companion app for Radarr and Sonarr instances."
@@ -102,7 +110,7 @@ repos:
       - "sonarr"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-12-14"
   - name: "opencode-classifier-plugin"
     title: "opencode-classifier-plugin"
     description: null
@@ -110,15 +118,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-10-13"
-  - name: "ps5-custom-payloads"
-    title: "ps5-custom-payloads"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-18"
   - name: "opencode-mem"
     title: "opencode-mem"
     description: "Memory persistence between sessions in project scope for opencode"

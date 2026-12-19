@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [28, 23, 10, 19, 11, 7, 0, 0, 1, 2, 0, 0, 0]
+pushes_per_week: [14, 24, 10, 18, 15, 3, 0, 0, 1, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 101
-    distinct_repos: 56
-    active_days: 30
+    pushes: 87
+    distinct_repos: 46
+    active_days: 29
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.3667
-  repo_per_active_day: 1.8667
-  not_owned_ratio: 0.0536
-  basename_concentration: 0.0357
+  push_per_day: 3.0000
+  repo_per_active_day: 1.5862
+  not_owned_ratio: 0.0652
+  basename_concentration: 0.0435
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 101
-    distinct_repos: 56
-    pushes_per_repo: 1.8036
-    active_days: 30
+    pushes: 87
+    distinct_repos: 46
+    pushes_per_repo: 1.8913
+    active_days: 29
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 30 active days in 90d — pass"
+  - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "reflex"
@@ -134,6 +134,6 @@ repos:
 
 # monotykamary
 
-101 pushes across 56 repositories on 30 active days in the last 90 days of public GitHub push activity.
+87 pushes across 46 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/monotykamary

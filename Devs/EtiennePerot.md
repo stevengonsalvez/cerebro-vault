@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [0, 2, 1, 10, 0, 4, 0, 0, 0, 0, 1, 2, 1]
+pushes_per_week: [0, 2, 3, 8, 1, 3, 0, 0, 0, 0, 1, 2, 1]
 windows:
   "7d":
     pushes: 1
@@ -77,6 +77,14 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "gladosvoicegen"
+    title: "gladosvoicegen"
+    description: "GLaDOS voice generator - Windows/Melodyne GUI automation code"
+    language: "Python"
+    topics: []
+    stars_fact: 216
+    first_seen: null
+    last_push: "2014-08-01"
   - name: "safe-code-execution"
     title: "safe-code-execution"
     description: "Code execution utilities for Open WebUI & Ollama"
@@ -96,14 +104,6 @@ repos:
     stars_fact: 18
     first_seen: null
     last_push: "2018-07-01"
-  - name: "gladosvoicegen"
-    title: "gladosvoicegen"
-    description: "GLaDOS voice generator - Windows/Melodyne GUI automation code"
-    language: "Python"
-    topics: []
-    stars_fact: 216
-    first_seen: null
-    last_push: "2014-08-01"
   - name: "fuse-jna"
     title: "fuse-jna"
     description: "No-nonsense, actually-working Java bindings to FUSE using JNA."

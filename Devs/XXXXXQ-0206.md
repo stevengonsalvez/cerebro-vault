@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -82,6 +82,20 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "mips32-five-stage-cpu"
+    title: "mips32-five-stage-cpu"
+    description: "A MIPS32 five-stage pipelined CPU with SRAM-like and AXI interface variants."
+    language: "Verilog"
+    topics:
+      - "axi"
+      - "computer-architecture"
+      - "five-stage-pipeline"
+      - "fpga"
+      - "mips32"
+      - "verilog"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-15"
   - name: "PodPond"
     title: "PodPond"
     description: "Native K3s Multi-Agent AIOps Console with Fast Path noise suppression, zero-credential Go/Norma isolation, HITL YAML Diff approvals, and project docs portal"
@@ -89,7 +103,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-15"
   - name: "focus-agent"
     title: "focus-agent"
     description: "基于 Autumn-27/ARTEX 的 AGPL-3.0 自主安全测试平台：planner/worker、多图态势、范围审批、会话与内网编排；仅供源码学习和本地隔离验证。两套前端：类 Codex 风格客户端（开发中，默认嵌进单体）与 ARTEX 原生 Web（兜底）；本仓库不区分 main/dev。"
@@ -136,15 +150,7 @@ repos:
       - "vite"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-11"
-  - name: "CquAutoLogin"
-    title: "CquAutoLogin"
-    description: "Windows tray utility for CQU portal sign-in assistance"
-    language: "C#"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-15"
 ---
 
 # XXXXXQ-0206

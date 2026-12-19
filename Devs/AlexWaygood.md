@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [8, 3, 10, 6, 12, 1, 0, 0, 0, 1, 1, 0, 0]
+pushes_per_week: [8, 2, 10, 6, 12, 1, 0, 0, 0, 1, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 42
+    pushes: 41
     distinct_repos: 12
-    active_days: 18
+    active_days: 17
     repos_not_owned: 11
     not_owned_basenames: 11
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 2.3333
-  repo_per_active_day: 0.6667
+  push_per_day: 2.4118
+  repo_per_active_day: 0.7059
   not_owned_ratio: 0.9167
   basename_concentration: 0.1667
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 42
+    pushes: 41
     distinct_repos: 12
-    pushes_per_repo: 3.5000
-    active_days: 18
+    pushes_per_repo: 3.4167
+    active_days: 17
     repos_not_owned: 11
     not_owned_basenames: 11
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 18 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "aoc2026"
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-13"
   - name: "ultrafaster"
     title: "ultrafaster"
     description: "The world's fastest Python type checker, implemented in raw ARM64 assembly."
@@ -104,7 +104,7 @@ repos:
       - "typing"
     stars_fact: 15
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-19"
   - name: "ty-redundant-conditions-talk"
     title: "ty-redundant-conditions-talk"
     description: "Source code and interactive demos for a talk on ty redundant-condition rules."
@@ -133,6 +133,6 @@ repos:
 
 # AlexWaygood
 
-42 pushes across 12 repositories on 18 active days in the last 90 days of public GitHub push activity.
+41 pushes across 12 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AlexWaygood

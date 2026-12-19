@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
 pushes_per_week: [1, 9, 2, 2, 4, 0, 0, 0, 0, 0, 0, 1, 1]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "tk2019.github.io"
+    title: "tk2019.github.io"
+    description: null
+    language: "Astro"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-19"
   - name: "tensorrt-llm-builds"
     title: "tensorrt-llm-builds"
     description: "External staged CPU build control for pinned TensorRT-LLM validation images"
@@ -101,14 +109,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-09-03"
-  - name: "tk2019.github.io"
-    title: "tk2019.github.io"
-    description: null
-    language: "SCSS"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-03"
   - name: "aisc-evidence"
     title: "aisc-evidence"
     description: null

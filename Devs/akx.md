@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "30e283a9b3f70e35"
 pushes_per_week: [6, 5, 5, 5, 0, 2, 0, 0, 0, 0, 1, 0, 0]
@@ -77,6 +77,26 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ollama-dl"
+    title: "ollama-dl"
+    description: "Download models from the Ollama library, without Ollama"
+    language: "Python"
+    topics:
+      - "downloader"
+      - "gguf"
+      - "llm"
+      - "ollama"
+    stars_fact: 153
+    first_seen: null
+    last_push: "2026-08-12"
+  - name: "svg-calendar-generator"
+    title: "svg-calendar-generator"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2021-01-19"
   - name: "walletool"
     title: "walletool"
     description: "a tool for reading wallet.dat files"
@@ -117,22 +137,6 @@ repos:
     stars_fact: 100
     first_seen: null
     last_push: "2020-02-24"
-  - name: "dot3k-c"
-    title: "dot3k-c"
-    description: "A C library for Pimoroni's Display-O-Tron 3000"
-    language: "C"
-    topics: []
-    stars_fact: 8
-    first_seen: null
-    last_push: "2018-05-14"
-  - name: "cardinal-mcp"
-    title: "cardinal-mcp"
-    description: "Control the Cardinal modular synthesizer via MCP"
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-03-27"
 ---
 
 # akx

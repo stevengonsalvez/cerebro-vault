@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [4, 7, 11, 4, 4, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 9, 9, 4, 4, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 31
+    pushes: 30
     distinct_repos: 7
-    active_days: 13
+    active_days: 12
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.3846
-  repo_per_active_day: 0.5385
+  push_per_day: 2.5000
+  repo_per_active_day: 0.5833
   not_owned_ratio: 0.1429
   basename_concentration: 0.1429
   shapes: []
@@ -65,18 +65,34 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 31
+    pushes: 30
     distinct_repos: 7
-    pushes_per_repo: 4.4286
-    active_days: 13
+    pushes_per_repo: 4.2857
+    active_days: 12
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 13 active days in 90d — pass"
+  - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "MySQLTuner-perl"
+    title: "MySQLTuner-perl"
+    description: "MySQLTuner is a script written in Perl that will assist you with your MySQL configuration and make recommendations for increased performance and stability."
+    language: "Perl"
+    topics: []
+    stars_fact: 9484
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "vl-tv-bridge"
+    title: "vl-tv-bridge"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "stopdisablingselinux.com"
     title: "stopdisablingselinux.com"
     description: "Files for hosting stopdisablingselinux.com"
@@ -95,7 +111,7 @@ repos:
       - "trading"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-18"
   - name: "fedora-rpm-specs"
     title: "fedora-rpm-specs"
     description: "Tracking changes to Fedora RPM spec files"
@@ -103,15 +119,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-10"
-  - name: "MySQLTuner-perl"
-    title: "MySQLTuner-perl"
-    description: "MySQLTuner is a script written in Perl that will assist you with your MySQL configuration and make recommendations for increased performance and stability."
-    language: "Perl"
-    topics: []
-    stars_fact: 9479
-    first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-19"
   - name: "major.io"
     title: "major.io"
     description: "Source code for major.io"
@@ -119,19 +127,11 @@ repos:
     topics: []
     stars_fact: 13
     first_seen: null
-    last_push: "2026-12-05"
-  - name: "ansible-role-cis"
-    title: "ansible-role-cis"
-    description: "DEPRECATED: Use https://github.com/major/cis-rhel-ansible"
-    language: null
-    topics: []
-    stars_fact: 41
-    first_seen: null
-    last_push: "2023-12-15"
+    last_push: "2026-12-14"
 ---
 
 # major
 
-31 pushes across 7 repositories on 13 active days in the last 90 days of public GitHub push activity.
+30 pushes across 7 repositories on 12 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/major

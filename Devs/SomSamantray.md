@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [3, 1, 2, 9, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 1, 2, 9, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 16
-    distinct_repos: 11
-    active_days: 10
+    pushes: 15
+    distinct_repos: 10
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.6000
-  repo_per_active_day: 1.1000
+  push_per_day: 1.6667
+  repo_per_active_day: 1.1111
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0909
+  basename_concentration: 0.1000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,18 +65,26 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 16
-    distinct_repos: 11
-    pushes_per_repo: 1.4545
-    active_days: 10
+    pushes: 15
+    distinct_repos: 10
+    pushes_per_repo: 1.5000
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 10 active days in 90d — pass"
+  - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "hinglish-micro-voice"
+    title: "hinglish-micro-voice"
+    description: "Modular sub-10MB zero-GPL Indian English & Hinglish TTS, 3-5s Voice-DNA cloning, and real-time Live V2V engine"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "platos-key-130m"
     title: "platos-key-130m"
     description: "Zero-backprop <=130M LLM built with Plato's Key Orthogonal Procrustes alignment, pre-indexed 256D donor key-bank, live ON/OFF toggle demo, and reproducible ablations"
@@ -100,7 +108,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-15"
   - name: "webgpu-cinema"
     title: "webgpu-cinema"
     description: "AI Agent Skill & reusable Three.js WebGPU/TSL engine toolkit for first-shot photorealistic single-file 3D worlds and deterministic 4K/8K 60 FPS videos purely from code"
@@ -124,18 +132,10 @@ repos:
     stars_fact: 3
     first_seen: null
     last_push: "2026-07-28"
-  - name: "JS-Animation-Webpage"
-    title: "JS-Animation-Webpage"
-    description: "Claude Code skill for adding stunning JavaScript animations to any web project. Covers GSAP, Three.js, anime.js, Motion.dev, and 30+ libraries with production-ready code recipes."
-    language: null
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-02-25"
 ---
 
 # SomSamantray
 
-16 pushes across 11 repositories on 10 active days in the last 90 days of public GitHub push activity.
+15 pushes across 10 repositories on 9 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/SomSamantray

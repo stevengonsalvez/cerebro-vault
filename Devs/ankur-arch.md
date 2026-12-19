@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
 pushes_per_week: [0, 2, 1, 1, 2, 3, 0, 0, 0, 0, 0, 1, 0]
@@ -85,35 +85,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-17"
-  - name: "prisma-postgres-integration-examples"
-    title: "prisma-postgres-integration-examples"
-    description: "Tested examples that connect third-party tools and frameworks to Prisma Postgres"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-17"
-  - name: "temporal-prisma-order-saga"
-    title: "temporal-prisma-order-saga"
-    description: "Order saga with the Temporal TypeScript SDK: idempotent Activities and retry-safe compensation on Prisma Postgres with Prisma ORM"
-    language: "TypeScript"
-    topics:
-      - "postgres"
-      - "prisma"
-      - "saga"
-      - "temporal"
-      - "typescript"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-17"
-  - name: "wasp-prisma-compute"
-    title: "wasp-prisma-compute"
-    description: "Wasp app on Prisma Postgres, deployed to Prisma Compute"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-16"
 ---
 
 # ankur-arch

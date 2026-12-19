@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "9ee133e6f5024f08"
-pushes_per_week: [2, 1, 2, 0, 3, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 2, 1, 0, 3, 2, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,21 +77,21 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "china-gpu-tracker"
-    title: "china-gpu-tracker"
-    description: "Counting Nvidia B300 GPUs visible in public Chinese GitHub repositories: reproduction of a LessWrong analysis plus a UUID-level lower bound"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-11"
   - name: "livenerf"
     title: "livenerf"
     description: "Benchmark for tracking model capability after release."
     language: "Python"
     topics: []
-    stars_fact: 2132
+    stars_fact: 2229
     first_seen: "2026-09-30T06:02:10.916514+00:00"
+    last_push: "2026-12-19"
+  - name: "china-gpu-tracker"
+    title: "china-gpu-tracker"
+    description: "Counting Nvidia B300 GPUs visible in public Chinese GitHub repositories"
+    language: "HTML"
+    topics: []
+    stars_fact: 2
+    first_seen: null
     last_push: "2026-12-11"
   - name: "XViral"
     title: "XViral"
@@ -123,7 +123,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-18"
   - name: "backrooms-support"
     title: "backrooms-support"
     description: "Support and privacy policy for Backrooms: Office Simulator (iOS)"

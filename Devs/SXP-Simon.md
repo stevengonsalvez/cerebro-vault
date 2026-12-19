@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [2, 17, 5, 1, 3, 5, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [9, 12, 4, 0, 5, 3, 0, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -87,12 +87,20 @@ repos:
       - "handwriting-generator"
       - "handwriting-simulator"
       - "rust"
-    stars_fact: 1046
+    stars_fact: 1130
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-17"
+  - name: "world-im"
+    title: "world-im"
+    description: "独立 IM 服务与 CLI，按账号和频道接收事件、查询能力并管理订阅"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-18"
   - name: "astrbot_plugin_qq_group_daily_analysis"
     title: "astrbot_plugin_qq_group_daily_analysis"
-    description: "✨ AstrBot 群日常分析总结插件 —— 自动总结群聊提取有趣信息并生成精美海报或网页链接，还能制作群趣味连环漫画；自带管理后台，可查看运行链路、历史报告、异常日志和数据审计；支持 QQ 官方机器人、Telegram 与 Discord、OneBot v11 (NapCat / LLOneBot / SnowLuma) 等消息平台。"
+    description: "✨ AstrBot 群分析总结插件 —— 每日自动总结群聊生成精美海报，自带管理后台，还能制作群趣味连环漫画；支持 QQ、Telegram 与 Discord、OneBot v11 (NapCat / LLOneBot / SnowLuma) 等消息平台。在线 Demo: https://heliannuits.me/astrbot_plugin_qq_group_daily_analysis/"
     language: "Python"
     topics:
       - "analyze"
@@ -102,33 +110,9 @@ repos:
       - "qq"
       - "summary"
       - "telegram"
-    stars_fact: 568
+    stars_fact: 570
     first_seen: null
-    last_push: "2026-12-10"
-  - name: "astrbot_plugin_love_formula"
-    title: "astrbot_plugin_love_formula"
-    description: "本插件基于“恋爱动力学”逻辑，通过分析群成员每日的社交行为数据，利用大语言模型生成一份极具“二次元/亚文化”色彩的恋爱成分诊断报告。"
-    language: "Python"
-    topics: []
-    stars_fact: 33
-    first_seen: null
-    last_push: "2026-02-01"
-  - name: "awesome-cs-major-transition"
-    title: "awesome-cs-major-transition"
-    description: "奶茶u 大一下转专业转入计算机学科的相关攻略（含 24 25 26 真题 与 面试准备 ），转计科、大数据、软工、网安意向者可以参考。PDF格式文档见 ./docs/pdf/"
-    language: null
-    topics: []
-    stars_fact: 29
-    first_seen: null
-    last_push: "2026-04-14"
-  - name: "umbra-landing-pr1-temp"
-    title: "umbra-landing-pr1-temp"
-    description: "Umbrae 落地页 PR #1 的 diff 快照（e64bfa1）"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-15"
   - name: "bili-dl"
     title: "bili-dl"
     description: "美观、现代、便捷的 B 站媒体下载油猴脚本，右键一键下载丝滑入口，使用 Transformers.js + Whisper-Tiny/Base 浏览器内解决 AI 转写视频，配合 Gemini 多模态模型获得 B 站快速学习体验，也可以搭配 buxuku/SmartSub 或 k2-fsa/sherpa-onnx 等开源 stt 工具使用"
@@ -136,9 +120,25 @@ repos:
     topics:
       - "bilibili"
       - "bilibili-downloader"
-    stars_fact: 16
+    stars_fact: 17
     first_seen: null
     last_push: "2026-11-20"
+  - name: "SXP-Simon"
+    title: "SXP-Simon"
+    description: "成一事者，矢志不渝之愚者。"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 15
+    first_seen: null
+    last_push: "2026-12-18"
+  - name: "astrbot_plugin_love_formula"
+    title: "astrbot_plugin_love_formula"
+    description: "本插件基于“恋爱动力学”逻辑，通过分析群成员每日的社交行为数据，利用大语言模型生成一份极具“二次元/亚文化”色彩的恋爱成分诊断报告。"
+    language: "Python"
+    topics: []
+    stars_fact: 32
+    first_seen: null
+    last_push: "2026-02-01"
 ---
 
 # SXP-Simon

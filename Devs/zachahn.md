@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-14T07:07:02.783559+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "09523f683853cee9"
 pushes_per_week: [0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -85,7 +85,7 @@ repos:
       - "ai"
       - "ai-tools"
       - "claude-code"
-    stars_fact: 207
+    stars_fact: 208
     first_seen: "2026-08-21T06:00:20.713166+00:00"
     last_push: "2026-09-09"
   - name: "squiggly"
@@ -95,7 +95,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-16"
   - name: "claude-cloud-setup"
     title: "claude-cloud-setup"
     description: null
@@ -127,7 +127,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-10-21"
+    last_push: "2026-12-16"
 ---
 
 # zachahn

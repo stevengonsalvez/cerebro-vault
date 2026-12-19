@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [1, 14, 10, 8, 7, 2, 0, 2, 0, 2, 0, 0, 0]
+pushes_per_week: [1, 18, 7, 7, 7, 2, 0, 2, 1, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,17 @@ reasons:
   - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "coq_nvim"
+    title: "coq_nvim"
+    description: "Fast as FUCK nvim completion. SQLite, concurrent scheduler, hundreds of hours of optimization."
+    language: "Lua"
+    topics:
+      - "completion"
+      - "neovim"
+      - "neovim-plugin"
+    stars_fact: 3811
+    first_seen: null
+    last_push: "2026-12-09"
   - name: "sad"
     title: "sad"
     description: "CLI search and replace | Space Age seD"
@@ -91,38 +102,41 @@ repos:
       - "sed"
       - "terminal"
       - "tui"
-    stars_fact: 2062
+    stars_fact: 2064
     first_seen: null
     last_push: "2026-12-06"
-  - name: "lua-async-await"
-    title: "lua-async-await"
-    description: "Async Await in 90 lines of code."
-    language: "Lua"
+  - name: "gay"
+    title: "gay"
+    description: "Colour your text / terminal to be more gay. 🏳️‍🌈"
+    language: "Python"
     topics:
-      - "lua"
-      - "neovim"
-    stars_fact: 378
+      - "asexual"
+      - "bisexual"
+      - "cli"
+      - "gay"
+      - "gay-pride"
+      - "lgbt"
+      - "lgbtq"
+      - "non-binary"
+      - "python"
+      - "queer"
+      - "terminal"
+      - "trans"
+      - "transgender"
+    stars_fact: 351
     first_seen: null
-    last_push: "2024-11-19"
-  - name: "coq.thirdparty"
-    title: "coq.thirdparty"
-    description: "Module lua sources for `coq.nvim`, first & third party"
-    language: "Lua"
-    topics: []
-    stars_fact: 64
-    first_seen: null
-    last_push: "2026-10-19"
-  - name: "coq_nvim"
-    title: "coq_nvim"
-    description: "Fast as FUCK nvim completion. SQLite, concurrent scheduler, hundreds of hours of optimization."
-    language: "Lua"
+    last_push: "2026-12-06"
+  - name: "kde-in-docker"
+    title: "kde-in-docker"
+    description: "So you can run KDE inside a browser"
+    language: "Dockerfile"
     topics:
-      - "completion"
-      - "neovim"
-      - "neovim-plugin"
-    stars_fact: 3813
+      - "docker"
+      - "kde"
+      - "vnc"
+    stars_fact: 128
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2023-08-22"
   - name: "chadtree"
     title: "chadtree"
     description: "File manager for Neovim. Better than NERDTree."
@@ -140,17 +154,19 @@ repos:
       - "nvim"
       - "python"
       - "tree"
-    stars_fact: 1688
+    stars_fact: 1687
     first_seen: null
-    last_push: "2026-12-10"
-  - name: "deepslop"
-    title: "deepslop"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 3
+    last_push: "2026-12-19"
+  - name: "lua-async-await"
+    title: "lua-async-await"
+    description: "Async Await in 90 lines of code."
+    language: "Lua"
+    topics:
+      - "lua"
+      - "neovim"
+    stars_fact: 378
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2024-11-19"
 ---
 
 # ms-jpq

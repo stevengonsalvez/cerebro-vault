@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [14, 10, 6, 0, 4, 1, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [15, 6, 6, 0, 4, 1, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 36
+    pushes: 33
     distinct_repos: 7
-    active_days: 19
+    active_days: 18
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.8947
-  repo_per_active_day: 0.3684
+  push_per_day: 1.8333
+  repo_per_active_day: 0.3889
   not_owned_ratio: 0.4286
   basename_concentration: 0.1429
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 36
+    pushes: 33
     distinct_repos: 7
-    pushes_per_repo: 5.1429
-    active_days: 19
+    pushes_per_repo: 4.7143
+    active_days: 18
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "promptscript"
@@ -98,9 +98,24 @@ repos:
       - "promptops"
       - "promptscript"
       - "typescript"
-    stars_fact: 327
+    stars_fact: 326
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-14"
+  - name: "claude-lock-in"
+    title: "claude-lock-in"
+    description: "Keeps Claude Code and you on one goal: blockers get fixed, detours get parked, and the work ends with proof."
+    language: "JavaScript"
+    topics:
+      - "agent-skills"
+      - "claude-code"
+      - "claude-code-plugin"
+      - "claude-skills"
+      - "focus"
+      - "productivity"
+      - "scope-creep"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
   - name: "hassio-addons"
     title: "hassio-addons"
     description: "Home Assistant add-on wrappers around upstream projects with automated releases and security gates."
@@ -118,7 +133,7 @@ repos:
       - "tududi"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-18"
   - name: "logstrip"
     title: "logstrip"
     description: "Library that compresses massive CI/system logs into dense, AI-ready error context, reducing LLM input tokens and filtering noise with streaming-safe parsing."
@@ -139,7 +154,7 @@ repos:
       - "zero-dependency"
     stars_fact: 8
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-18"
   - name: "factory-droid-openai"
     title: "factory-droid-openai"
     description: "Unofficial OpenAI-compatible bridge for Factory Droid"
@@ -160,7 +175,7 @@ repos:
       - "tool-calling"
     stars_fact: 12
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-14"
   - name: "xiaomi-smart-fan-card"
     title: "xiaomi-smart-fan-card"
     description: "Capability-aware Lovelace card for Xiaomi and generic Home Assistant fans"
@@ -174,19 +189,11 @@ repos:
       - "xiaomi"
     stars_fact: 12
     first_seen: null
-    last_push: "2026-12-11"
-  - name: "PoolMind"
-    title: "PoolMind"
-    description: "PoolMind — Open-source computer vision system for pool games."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-07-20"
+    last_push: "2026-12-19"
 ---
 
 # mrwogu
 
-36 pushes across 7 repositories on 19 active days in the last 90 days of public GitHub push activity.
+33 pushes across 7 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mrwogu

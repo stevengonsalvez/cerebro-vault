@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "1a4e40e8e8763b4b"
-pushes_per_week: [4, 1, 3, 2, 3, 4, 0, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [4, 3, 1, 2, 3, 4, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,42 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Subterra-SAR"
+    title: "Subterra-SAR"
+    description: null
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "atelier"
+    title: "atelier"
+    description: "Studio-grade explorable STEM labs — any AI agent, any harness. npx skills add namandhakad712/atelier"
+    language: "HTML"
+    topics:
+      - "agent-skills"
+      - "canvas2d"
+      - "claude-code"
+      - "cursor"
+      - "data-visualization"
+      - "explorable-explanations"
+      - "gemini-cli"
+      - "interactive-learning"
+      - "pedagogy"
+      - "skills-sh"
+      - "stem-education"
+      - "threejs"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "LRB-Beacon"
+    title: "LRB-Beacon"
+    description: null
+    language: "Kotlin"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-19"
   - name: "Tuya-OS"
     title: "Tuya-OS"
     description: "Tuya OS (Web UI) for Tuya T5AI Development Board"
@@ -127,14 +163,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-05"
-  - name: "Subterra-SAR"
-    title: "Subterra-SAR"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-05"
   - name: "Mirage"
     title: "Mirage"
     description: "Open-source tripwires and decoys against AI attack agents: see who scouts your site, waste their time, never break your traffic. Fail-open by design."
@@ -153,31 +181,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-07"
-  - name: "whisperflow"
-    title: "whisperflow"
-    description: "WhisperFlow — open-source, local-first AI voice dictation. Your voice, your models, your machine. (whisper.cpp + llama.cpp + HuggingFace)"
-    language: "TypeScript"
-    topics:
-      - "asr"
-      - "dictation"
-      - "huggin"
-      - "huggingface-models"
-      - "llama-cpp"
-      - "local-first"
-      - "speech-to-text"
-      - "transcription"
-      - "voice-to-text"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "Shrink-toybox"
-    title: "Shrink-toybox"
-    description: "Games into a single line of data url"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-03"
 ---
 
 # namandhakad712

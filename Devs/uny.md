@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [51, 12, 5, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [41, 7, 4, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 71
-    distinct_repos: 10
-    active_days: 17
+    pushes: 54
+    distinct_repos: 8
+    active_days: 16
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.1765
-  repo_per_active_day: 0.5882
-  not_owned_ratio: 0.1000
-  basename_concentration: 0.1000
+  push_per_day: 3.3750
+  repo_per_active_day: 0.5000
+  not_owned_ratio: 0.1250
+  basename_concentration: 0.1250
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,18 +65,34 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 71
-    distinct_repos: 10
-    pushes_per_repo: 7.1000
-    active_days: 17
+    pushes: 54
+    distinct_repos: 8
+    pushes_per_repo: 6.7500
+    active_days: 16
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 17 active days in 90d — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "a2ui-compose"
+    title: "a2ui-compose"
+    description: "A2UI protocol renderer for Compose Multiplatform — Android, iOS, desktop, and web (wasmJs) from a single commonMain"
+    language: "Kotlin"
+    topics:
+      - "a2ui"
+      - "agent-ui"
+      - "compose-multiplatform"
+      - "generative-ui"
+      - "jetpack-compose"
+      - "kotlin"
+      - "kotlin-multiplatform"
+      - "wasm"
+    stars_fact: 12
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "ondevice-llm"
     title: "ondevice-llm"
     description: "Unified Kotlin API for on-device LLMs using each platform's built-in models."
@@ -111,22 +127,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-10-24"
-  - name: "a2ui-compose"
-    title: "a2ui-compose"
-    description: "A2UI protocol renderer for Compose Multiplatform — Android, iOS, desktop, and web (wasmJs) from a single commonMain"
-    language: "Kotlin"
-    topics:
-      - "a2ui"
-      - "agent-ui"
-      - "compose-multiplatform"
-      - "generative-ui"
-      - "jetpack-compose"
-      - "kotlin"
-      - "kotlin-multiplatform"
-      - "wasm"
-    stars_fact: 10
-    first_seen: null
-    last_push: "2026-12-10"
   - name: "autograph"
     title: "autograph"
     description: "Self-writing analytics for Kotlin & Compose Multiplatform — auto-tracked screens, impressions, and clicks, with a pluggable event envelope for dedup, ordering, and loss detection. Runs on Segment."
@@ -141,7 +141,7 @@ repos:
       - "segment"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-18"
   - name: "agui-compose"
     title: "agui-compose"
     description: "Compose Multiplatform client for the AG-UI protocol — streaming text, tool calls, reasoning, human-in-the-loop and A2UI surfaces on Android, iOS, desktop and web."
@@ -179,6 +179,6 @@ repos:
 
 # uny
 
-71 pushes across 10 repositories on 17 active days in the last 90 days of public GitHub push activity.
+54 pushes across 8 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/uny

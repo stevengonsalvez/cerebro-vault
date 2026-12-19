@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [14, 8, 11, 16, 4, 0, 0, 0, 1, 0, 2, 1, 0]
+pushes_per_week: [17, 6, 9, 16, 4, 0, 0, 0, 1, 0, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 57
+    pushes: 56
     distinct_repos: 22
-    active_days: 23
+    active_days: 22
     repos_not_owned: 17
     not_owned_basenames: 16
     not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 2.4783
-  repo_per_active_day: 0.9565
+  push_per_day: 2.5455
+  repo_per_active_day: 1.0000
   not_owned_ratio: 0.7727
   basename_concentration: 0.0909
   shapes: []
@@ -65,56 +65,56 @@ facets:
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 57
+    pushes: 56
     distinct_repos: 22
-    pushes_per_repo: 2.5909
-    active_days: 23
+    pushes_per_repo: 2.5455
+    active_days: 22
     repos_not_owned: 17
     not_owned_basenames: 16
     not_owned_owners: 8
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "fastq"
-    title: "fastq"
-    description: "Fast, in memory work queue"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 1142
-    first_seen: null
-    last_push: "2026-12-10"
   - name: "autocannon"
     title: "autocannon"
     description: "fast HTTP/1.1 benchmarking tool written in Node.js"
     language: "JavaScript"
     topics: []
-    stars_fact: 8555
+    stars_fact: 8557
     first_seen: null
     last_push: "2026-11-16"
+  - name: "async-cache-dedupe"
+    title: "async-cache-dedupe"
+    description: "Async cache with dedupe support"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 716
+    first_seen: null
+    last_push: "2026-12-11"
+  - name: "close-with-grace"
+    title: "close-with-grace"
+    description: "Exit your process, gracefully (if possible) - for Node.js"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 307
+    first_seen: null
+    last_push: "2026-05-13"
   - name: "skills"
     title: "skills"
     description: "My own collection of skills for modern Node.js development"
     language: "TypeScript"
     topics: []
-    stars_fact: 1986
+    stars_fact: 1999
     first_seen: null
-    last_push: "2026-12-09"
-  - name: "githuman"
-    title: "githuman"
-    description: "Keep the Human in the Loop of coding"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 262
-    first_seen: null
-    last_push: "2026-04-12"
+    last_push: "2026-12-14"
   - name: "nodejs-download-stats"
     title: "nodejs-download-stats"
     description: "Node.js Download Statistics"
     language: "JavaScript"
     topics: []
-    stars_fact: 21
+    stars_fact: 23
     first_seen: null
     last_push: "2026-02-13"
   - name: "fastify-astro"
@@ -122,13 +122,13 @@ repos:
     description: "Let's wrap Astro in a Fastify plugin"
     language: null
     topics: []
-    stars_fact: 24
+    stars_fact: 23
     first_seen: null
     last_push: "2023-01-27"
 ---
 
 # mcollina
 
-57 pushes across 22 repositories on 23 active days in the last 90 days of public GitHub push activity.
+56 pushes across 22 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mcollina

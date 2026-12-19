@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "ae05babd8ff3098f"
 pushes_per_week: [2, 0, 2, 13, 3, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,42 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "sdrspy-app"
+    title: "sdrspy-app"
+    description: "Automatic Airspy HF+ scanner for Mac. Sweeps short wave and VHF by itself, records conversations, reads FT8, APRS, SSTV and Morse. Native macOS SDR app."
+    language: "Swift"
+    topics:
+      - "airspy"
+      - "airspy-hf"
+      - "airspyhf"
+      - "amateur-radio"
+      - "aprs"
+      - "ft8"
+      - "ham-radio"
+      - "hamradio"
+      - "macos"
+      - "macos-app"
+      - "morse-code"
+      - "radio-scanner"
+      - "rds"
+      - "sdr"
+      - "shortwave"
+      - "software-defined-radio"
+      - "spectrum-analyzer"
+      - "sstv"
+      - "swiftui"
+      - "swl"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "grabber"
+    title: "grabber"
+    description: "A friendly app for downloading video and audio from YouTube and over a thousand other sites, powered by yt-dlp"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
   - name: "syp"
     title: "syp"
     description: "SYP (Sync Your Playlists): browser extension to export, import and copy playlists between Spotify, YouTube Music, Apple Music and Amazon Music, locally in your browser."
@@ -100,7 +136,7 @@ repos:
       - "time-machine"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-12"
   - name: "hidemyemail-oneclick"
     title: "hidemyemail-oneclick"
     description: "macOS menu bar app: create an iCloud Hide My Email address in one click, labelled with the site you're on"
@@ -117,31 +153,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-08"
-  - name: "chattrace"
-    title: "chattrace"
-    description: "ChatTrace Forensic: read-only viewer and evidence exporter for the Microsoft Teams desktop cache. Use Microsoft Purview when you can; this is for when you can't."
-    language: "Rust"
-    topics:
-      - "digital-forensics"
-      - "ediscovery"
-      - "egui"
-      - "evidence"
-      - "forensics"
-      - "indexeddb"
-      - "leveldb"
-      - "microsoft-teams"
-      - "rust"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-16"
-  - name: "idlewild"
-    title: "idlewild"
-    description: null
-    language: "Swift"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-19"
 ---
 
 # lgibelli

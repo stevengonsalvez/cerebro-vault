@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "cf64edd36b9e7709"
-pushes_per_week: [2, 10, 0, 0, 3, 0, 0, 0, 0, 9, 0, 0, 0]
+pushes_per_week: [8, 4, 0, 0, 3, 0, 0, 0, 6, 3, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -88,7 +88,7 @@ repos:
       - "rust"
       - "state-space-model"
       - "tui"
-    stars_fact: 122
+    stars_fact: 123
     first_seen: "2026-09-30T06:02:10.916657+00:00"
     last_push: "2026-12-03"
   - name: "israce-probe"
@@ -106,7 +106,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-16"
   - name: "horizon-pickup-notifications"
     title: "horizon-pickup-notifications"
     description: "Pickup Notifications (Roundaround) ported to Horizon as a native Rust mod (slice 1)"
@@ -114,7 +114,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-16"
   - name: "horizon-centered-crosshair"
     title: "horizon-centered-crosshair"
     description: "centered-crosshair ported to Horizon native Rust mods (MIT, (c) 2023 JustAlittleWolf)"

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "a5babe6eb0c3a37f"
-pushes_per_week: [1, 41, 84, 41, 52, 37, 0, 3, 5, 11, 0, 4, 1]
+pushes_per_week: [2, 59, 66, 40, 58, 31, 0, 7, 4, 8, 1, 3, 1]
 windows:
   "7d":
     pushes: 1
@@ -93,50 +93,58 @@ repos:
       - "multi-agent-systems"
       - "tmux"
       - "typescript"
-    stars_fact: 9078
+    stars_fact: 9125
     first_seen: "2026-09-28T06:01:28.341049+00:00"
-    last_push: "2026-12-11"
-  - name: "openrig-studio"
-    title: "openrig-studio"
-    description: "Official OpenRig Studio SDK (@openrig/studio)"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 16
-    first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-18"
   - name: "openrig-world"
     title: "openrig-world"
     description: "Project world for building OpenRig with coding agents: a context pack and a small contributor rig."
     language: "JavaScript"
     topics: []
-    stars_fact: 17
+    stars_fact: 18
     first_seen: null
-    last_push: "2026-12-10"
-  - name: "openrig-registry"
-    title: "openrig-registry"
-    description: null
+    last_push: "2026-12-12"
+  - name: "rex-openrig"
+    title: "rex-openrig"
+    description: "OpenRig inside Rex"
+    language: "Python"
+    topics:
+      - "openrig"
+      - "rex"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "herdr-resume"
+    title: "herdr-resume"
+    description: "Every agent comes back after a Herdr restart"
+    language: "Python"
+    topics:
+      - "herdr"
+      - "herdr-core"
+      - "openrig"
+      - "osc-7577"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "herdr-openrig-window"
+    title: "herdr-openrig-window"
+    description: "The OpenRig window for the Herdr Mac app"
+    language: "JavaScript"
+    topics:
+      - "herdr"
+      - "herdr-layout"
+      - "openrig"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "openrig-studio"
+    title: "openrig-studio"
+    description: "Official OpenRig Studio SDK (@openrig/studio)"
     language: "JavaScript"
     topics: []
-    stars_fact: 4
+    stars_fact: 17
     first_seen: null
-    last_push: "2026-11-16"
-  - name: "herdr-openrig"
-    title: "herdr-openrig"
-    description: "OpenRig for Herdr: open your OpenRig agent team’s operator and advisor, see needs-you, follow tasks and message agents from inside Herdr."
-    language: "Shell"
-    topics:
-      - "herdr-plugin"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-12"
-  - name: "lymegpt"
-    title: "lymegpt"
-    description: "LymeGPT is a RAG app using AWS Bedrock and Streamlit to provide information on Lyme disease treatment. It can be used as a template for any RAG app on AWS Bedrock."
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2024-07-05"
+    last_push: "2026-12-18"
 ---
 
 # mvschwarz

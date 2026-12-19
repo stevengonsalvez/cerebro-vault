@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "301f2d14985e5303"
   - "a4978faa7e166cdb"
-pushes_per_week: [1, 4, 2, 7, 8, 0, 2, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [2, 3, 2, 7, 8, 0, 2, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -24,12 +24,12 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
     pushes: 25
     distinct_repos: 4
@@ -59,13 +59,13 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
     pushes: 25
     distinct_repos: 4
@@ -84,33 +84,17 @@ repos:
     description: "60-120fps / 2160p tab video/audio capture from Chrome"
     language: "TypeScript"
     topics: []
-    stars_fact: 588
+    stars_fact: 594
     first_seen: null
     last_push: "2026-11-17"
-  - name: "git-recent"
-    title: "git-recent"
-    description: "See your latest local git branches, formatted real fancy"
-    language: "Shell"
+  - name: "speedline"
+    title: "speedline"
+    description: "Calculate the speed index from devtools performance trace"
+    language: "JavaScript"
     topics: []
-    stars_fact: 1045
+    stars_fact: 813
     first_seen: null
-    last_push: "2026-06-04"
-  - name: "skills"
-    title: "skills"
-    description: "Personal agent skills and CLIs"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-04"
-  - name: "lite-youtube-embed"
-    title: "lite-youtube-embed"
-    description: "A faster youtube embed."
-    language: "HTML"
-    topics: []
-    stars_fact: 6358
-    first_seen: null
-    last_push: "2026-11-16"
+    last_push: "2026-12-13"
   - name: "dotfiles"
     title: "dotfiles"
     description: "paul's fish, bash, git, etc config files. good stuff."
@@ -120,7 +104,7 @@ repos:
       - "fish"
       - "homebrew"
       - "yay"
-    stars_fact: 4364
+    stars_fact: 4366
     first_seen: null
     last_push: "2026-11-15"
   - name: "headless-cat-n-mouse"
@@ -128,9 +112,25 @@ repos:
     description: "Is headless chrome currently detectable? Let's pit the detections and detection evasions against eachother."
     language: "JavaScript"
     topics: []
-    stars_fact: 655
+    stars_fact: 653
     first_seen: null
     last_push: "2021-06-05"
+  - name: "google-hangouts-grid-view"
+    title: "google-hangouts-grid-view"
+    description: "chrome extension to get a basic grid view in Google Hangouts"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 45
+    first_seen: null
+    last_push: "2020-04-11"
+  - name: "lite-youtube-embed"
+    title: "lite-youtube-embed"
+    description: "A faster youtube embed."
+    language: "HTML"
+    topics: []
+    stars_fact: 6358
+    first_seen: null
+    last_push: "2026-12-17"
 ---
 
 # paulirish

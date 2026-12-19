@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "24e1aea537d2f659"
-pushes_per_week: [0, 0, 7, 4, 5, 3, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [0, 0, 7, 4, 6, 2, 0, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,6 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "music-app"
-    title: "music-app"
-    description: null
-    language: "Dart"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-06-23"
   - name: "agent-roast"
     title: "agent-roast"
     description: "Stops AI coding agents from making the build green by weakening tests, coverage gates or CI. Stop hook for Claude Code, Codex and Cursor, pre-commit, GitHub Action. Offline, no tokens."
@@ -93,22 +85,34 @@ repos:
       - "ai-agents"
       - "ai-coding"
       - "claude-code"
+      - "claude-code-hooks"
+      - "claude-code-plugin"
       - "cli"
       - "code-review"
       - "codex"
+      - "codex-cli"
       - "cursor"
       - "developer-tools"
       - "git"
       - "github-actions"
       - "guardrails"
       - "llm"
+      - "mcp-server"
       - "pre-commit"
       - "static-analysis"
       - "testing"
       - "typescript"
     stars_fact: 11
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-15"
+  - name: "music-app"
+    title: "music-app"
+    description: null
+    language: "Dart"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-06-23"
   - name: "shadowbox"
     title: "shadowbox"
     description: "Zero-trust copy-on-write sandbox and interactive time-machine for AI coding agents."
@@ -141,7 +145,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-19"
   - name: "semvibe"
     title: "semvibe"
     description: null

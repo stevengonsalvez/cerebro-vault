@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [29, 45, 33, 31, 7, 6, 1, 0, 0, 4, 3, 1, 0]
+pushes_per_week: [34, 41, 27, 29, 9, 4, 1, 0, 2, 2, 4, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 160
+    pushes: 153
     distinct_repos: 8
-    active_days: 37
+    active_days: 36
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.3243
-  repo_per_active_day: 0.2162
+  push_per_day: 4.2500
+  repo_per_active_day: 0.2222
   not_owned_ratio: 0.0000
   basename_concentration: 0.1250
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 160
+    pushes: 153
     distinct_repos: 8
-    pushes_per_repo: 20.0000
-    active_days: 37
+    pushes_per_repo: 19.1250
+    active_days: 36
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 37 active days in 90d — pass"
+  - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "omk-model-optimizer"
@@ -82,31 +82,31 @@ repos:
     description: "Private fork of NVIDIA/Model-Optimizer: model-agnostic 2-bit QAD (IQ2 family) to GGUF"
     language: "Python"
     topics: []
-    stars_fact: 2
+    stars_fact: 3
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-19"
   - name: "xollama"
     title: "xollama"
     description: "xollama — an ollama fork with the fixes and PRs upstream has not merged, and the opencoti-llamafile inference engine"
     language: "Go"
     topics: []
-    stars_fact: 24
+    stars_fact: 25
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-18"
   - name: "omnimergekit"
     title: "omnimergekit"
     description: "Tools for model merging (omnimerge_v2), Gemma 4 MoE expert pruning, differential competence-map extraction, and GGUF quantization."
     language: "Python"
     topics: []
-    stars_fact: 9
+    stars_fact: 10
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-18"
   - name: "CPUDoc"
     title: "CPUDoc"
     description: null
     language: "C#"
     topics: []
-    stars_fact: 147
+    stars_fact: 148
     first_seen: null
     last_push: "2025-11-01"
   - name: "automaticum"
@@ -116,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-18"
   - name: "BSManager"
     title: "BSManager"
     description: "VR Base Stations Manager for HMD"
@@ -124,11 +124,11 @@ repos:
     topics: []
     stars_fact: 27
     first_seen: null
-    last_push: "2026-11-10"
+    last_push: "2026-12-17"
 ---
 
 # mann1x
 
-160 pushes across 8 repositories on 37 active days in the last 90 days of public GitHub push activity.
+153 pushes across 8 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mann1x

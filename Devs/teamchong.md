@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "1320ae46b426dee5"
-pushes_per_week: [1, 0, 0, 0, 6, 4, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 0, 0, 0, 7, 3, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,9 +82,9 @@ repos:
     description: "cut Claude Code token usage by rendering text context as images"
     language: "TypeScript"
     topics: []
-    stars_fact: 8070
+    stars_fact: 8083
     first_seen: "2026-07-06T06:00:04.675243+00:00"
-    last_push: "2026-12-09"
+    last_push: "2026-12-16"
   - name: "turboquant-wasm"
     title: "turboquant-wasm"
     description: "TurboQuant WASM SIMD vector compression — 3 bits/dim with fast dot product. Requires relaxed SIMD (Chrome 114+, Firefox 128+, Safari 18+, Node 20+)"
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-17"
   - name: "doppler-geo"
     title: "doppler-geo"
     description: "Find where and when a recording was made from the Doppler shift of small planes, matched against ADS-B flight history. Runs in the browser."

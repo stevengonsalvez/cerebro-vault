@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "419a4253687fd7a1"
   - "5296c7a0f81cc1ae"
-pushes_per_week: [21, 47, 25, 0, 15, 3, 2, 0, 2, 1, 0, 1, 0]
+pushes_per_week: [22, 46, 24, 0, 17, 1, 2, 2, 0, 1, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -31,16 +31,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 117
+    pushes: 116
     distinct_repos: 3
-    active_days: 26
+    active_days: 25
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 4.5000
-  repo_per_active_day: 0.1154
+  push_per_day: 4.6400
+  repo_per_active_day: 0.1200
   not_owned_ratio: 1.0000
   basename_concentration: 1.0000
   shapes: []
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 117
+    pushes: 116
     distinct_repos: 3
-    pushes_per_repo: 39.0000
-    active_days: 26
+    pushes_per_repo: 38.6667
+    active_days: 25
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "bb-plugins"
@@ -134,6 +134,6 @@ repos:
 
 # ymichael
 
-117 pushes across 3 repositories on 26 active days in the last 90 days of public GitHub push activity.
+116 pushes across 3 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ymichael

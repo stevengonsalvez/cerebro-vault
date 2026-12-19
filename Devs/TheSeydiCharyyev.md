@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [10, 8, 4, 5, 1, 2, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [8, 9, 3, 5, 1, 2, 0, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 31
+    pushes: 29
     distinct_repos: 11
-    active_days: 24
+    active_days: 22
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 1.2917
-  repo_per_active_day: 0.4583
+  push_per_day: 1.3182
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.2727
   basename_concentration: 0.0909
   shapes: []
@@ -65,18 +65,26 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 31
+    pushes: 29
     distinct_repos: 11
-    pushes_per_repo: 2.8182
-    active_days: 24
+    pushes_per_repo: 2.6364
+    active_days: 22
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 24 active days in 90d — pass"
+  - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "storybook-test-errors-filter-repro"
+    title: "storybook-test-errors-filter-repro"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "kust-oyny"
     title: "kust-oyny"
     description: "Küşt oýny: learn chess from zero in Turkmen. Offline mobile app in Delphi (FireMonkey)."
@@ -126,7 +134,7 @@ repos:
       - "github-config"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-19"
   - name: "quotaburn"
     title: "quotaburn"
     description: "Find out WHERE your Claude Code quota burns - per-tool attribution, cache expiry bills, repeated reads, savings ledger. Local logs only, zero deps."
@@ -142,18 +150,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-19"
-  - name: "typescript-essentials"
-    title: "typescript-essentials"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-13"
 ---
 
 # TheSeydiCharyyev
 
-31 pushes across 11 repositories on 24 active days in the last 90 days of public GitHub push activity.
+29 pushes across 11 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/TheSeydiCharyyev

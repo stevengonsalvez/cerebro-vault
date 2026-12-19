@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [3, 3, 1, 5, 3, 0, 0, 0, 0, 1, 0, 1, 0]
+pushes_per_week: [3, 3, 1, 5, 3, 0, 0, 0, 1, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 46
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-18"
   - name: "everyrss"
     title: "everyrss"
     description: "Feeds for YouTube channels and Spotify shows"

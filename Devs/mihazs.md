@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [0, 0, 0, 1, 0, 22, 2, 2, 8, 15, 1, 5, 0]
+pushes_per_week: [0, 0, 0, 1, 0, 22, 2, 2, 10, 13, 2, 4, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,9 +22,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 23
+    pushes: 22
     distinct_repos: 2
-    active_days: 11
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -57,10 +57,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 23
+    pushes: 22
     distinct_repos: 2
-    pushes_per_repo: 11.5000
-    active_days: 11
+    pushes_per_repo: 11.0000
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -82,7 +82,7 @@ repos:
     description: "Evidence-driven agent harness diagnosis, process mining, and paired evaluation"
     language: "Python"
     topics: []
-    stars_fact: 4
+    stars_fact: 5
     first_seen: null
     last_push: "2026-12-04"
   - name: "lazysh"
@@ -108,7 +108,7 @@ repos:
       - "tmux"
     stars_fact: 7
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-19"
   - name: "oh-my-grok"
     title: "oh-my-grok"
     description: "oh-my-grok: Essential productivity plugin for Grok Build CLI — skill gate, Ralph & Ultrawork loops, todo/boulder continuation, handoff, unified Stop chain (oh-my-openagent inspired)"

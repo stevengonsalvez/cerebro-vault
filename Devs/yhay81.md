@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [0, 0, 0, 1, 23, 6, 1, 0, 2, 15, 3, 0, 0]
+pushes_per_week: [0, 0, 0, 1, 23, 6, 1, 0, 15, 2, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -102,9 +102,37 @@ repos:
       - "tsv"
       - "typescript"
       - "vscode-extension"
-    stars_fact: 13
+    stars_fact: 15
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-15"
+  - name: "sqrail"
+    title: "sqrail"
+    description: "A bounded SQL-on-files CLI for coding agents. SQL in, files out."
+    language: "C++"
+    topics:
+      - "agent-skills"
+      - "ai-agents"
+      - "ai-tools"
+      - "claude-code"
+      - "cli"
+      - "codex"
+      - "command-line-tool"
+      - "cpp"
+      - "cpp20"
+      - "csv"
+      - "data-engineering"
+      - "data-processing"
+      - "developer-tools"
+      - "duckdb"
+      - "file-processing"
+      - "jsonl"
+      - "llms-txt"
+      - "parquet"
+      - "sql"
+      - "sql-on-files"
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "tree-hardy"
     title: "tree-hardy"
     description: "Lean 4 formalization: TREE(n) lies between two consecutive values of the Hardy function at ϑ(Ω^ω ω)"
@@ -112,7 +140,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-12"
   - name: "googology"
     title: "googology"
     description: "Large numbers, compared by proof: a Lean 4 library of large numbers and the comparisons between them"
@@ -145,15 +173,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-10"
-  - name: "markdown-translation-preview"
-    title: "markdown-translation-preview"
-    description: "VS Code extension: Markdown preview with side-by-side LLM translation. GitHub Copilot, local models, or your own key for Anthropic, OpenAI, OpenRouter, Gemini, DeepSeek, Mistral or xAI"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-17"
 ---
 
 # yhay81

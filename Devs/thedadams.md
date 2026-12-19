@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "4a45ac7a449df20e"
 pushes_per_week: [7, 5, 3, 4, 4, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,14 +77,6 @@ reasons:
   - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "fresh-inline-blame"
-    title: "fresh-inline-blame"
-    description: "Inline blame text for the Fresh editor"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-10-30"
   - name: "zed-comment"
     title: "zed-comment"
     description: "A comment extension for the Zed editor"
@@ -93,6 +85,14 @@ repos:
     stars_fact: 191
     first_seen: null
     last_push: "2026-09-12"
+  - name: "fresh-inline-blame"
+    title: "fresh-inline-blame"
+    description: "Inline blame text for the Fresh editor"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-10-30"
   - name: "software-factory"
     title: "software-factory"
     description: null
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-15"
   - name: "ember-one"
     title: "ember-one"
     description: "A theme collection based on my personal color scheme derived from the Atom One palette"
@@ -116,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-16"
   - name: "website"
     title: "website"
     description: null

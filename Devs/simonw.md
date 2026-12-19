@@ -26,7 +26,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "0726bc457d4dcf89"
   - "0eec722f11509f67"
@@ -52,7 +52,7 @@ provenance:
   - "e9879ff70aa53e1e"
   - "f37003b32e1952f4"
   - "f5034dade94eb802"
-pushes_per_week: [7, 3, 5, 10, 3, 1, 0, 0, 0, 6, 0, 0, 0]
+pushes_per_week: [2, 3, 5, 10, 3, 1, 0, 0, 0, 6, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -69,18 +69,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 35
-    distinct_repos: 23
-    active_days: 18
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 2
+    pushes: 30
+    distinct_repos: 20
+    active_days: 16
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.9444
-  repo_per_active_day: 1.2778
-  not_owned_ratio: 0.1304
-  basename_concentration: 0.0870
+  push_per_day: 1.8750
+  repo_per_active_day: 1.2500
+  not_owned_ratio: 0.1000
+  basename_concentration: 0.0500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -105,16 +105,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 35
-    distinct_repos: 23
-    pushes_per_repo: 1.5217
-    active_days: 18
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 2
+    pushes: 30
+    distinct_repos: 20
+    pushes_per_repo: 1.5000
+    active_days: 16
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
 reasons:
   - "provenance: 24 vault signal(s) — pass"
-  - "activity: 18 active days in 90d — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "re2-pyodide"
@@ -183,6 +183,6 @@ repos:
 
 # simonw
 
-35 pushes across 23 repositories on 18 active days in the last 90 days of public GitHub push activity.
+30 pushes across 20 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/simonw

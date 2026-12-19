@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "30e283a9b3f70e35"
 pushes_per_week: [3, 5, 1, 8, 17, 1, 0, 0, 0, 0, 0, 2, 0]
@@ -77,14 +77,6 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "marimo.nvim"
-    title: "marimo.nvim"
-    description: "a neovim client for marimo"
-    language: "Lua"
-    topics: []
-    stars_fact: 12
-    first_seen: null
-    last_push: "2026-12-08"
   - name: "anywidget"
     title: "anywidget"
     description: "reusable widgets made easy"
@@ -94,9 +86,17 @@ repos:
       - "marimo"
       - "python"
       - "widgets"
-    stars_fact: 957
+    stars_fact: 960
     first_seen: null
     last_push: "2026-11-06"
+  - name: "marimo.nvim"
+    title: "marimo.nvim"
+    description: "a neovim client for marimo"
+    language: "Lua"
+    topics: []
+    stars_fact: 15
+    first_seen: null
+    last_push: "2026-12-08"
   - name: "quak"
     title: "quak"
     description: "a scalable data profiler"
@@ -117,7 +117,7 @@ repos:
     topics: []
     stars_fact: 323
     first_seen: null
-    last_push: "2026-03-30"
+    last_push: "2026-12-18"
   - name: "numcodecs.js"
     title: "numcodecs.js"
     description: "Buffer compression and transformation codecs"

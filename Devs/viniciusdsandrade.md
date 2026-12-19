@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [3, 2, 4, 9, 4, 3, 0, 1, 0, 2, 0, 1, 0]
+pushes_per_week: [3, 5, 1, 9, 5, 2, 0, 1, 2, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,30 @@ reasons:
   - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "lan-cameras-android"
+    title: "lan-cameras-android"
+    description: "App Android para câmeras IP XiongMai na rede local (RTSP, ONVIF e DVRIP), sem a nuvem do fabricante"
+    language: "Kotlin"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-23"
+  - name: "lan-cameras-ios"
+    title: "lan-cameras-ios"
+    description: "App nativo para iPhone que mostra e controla câmeras IP XiongMai pela rede local, sem depender da nuvem"
+    language: "Swift"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-04"
+  - name: "lan-cameras-mac"
+    title: "lan-cameras-mac"
+    description: "App nativo para macOS que mostra e controla câmeras IP XiongMai pela rede local, sem depender da nuvem"
+    language: "Swift"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-04"
   - name: "viniciusdsandrade"
     title: "viniciusdsandrade"
     description: "Config files for my GitHub profile."
@@ -88,7 +112,7 @@ repos:
       - "github-config"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-19"
   - name: "atuacao-publica"
     title: "atuacao-publica"
     description: "Portal de transparência sobre a atividade de políticos brasileiros a partir de fontes oficiais"
@@ -96,7 +120,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-14"
   - name: "lan-remote-ios"
     title: "lan-remote-ios"
     description: "Local network remote control application for iOS"
@@ -105,30 +129,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-16"
-  - name: "lan-cameras-mac"
-    title: "lan-cameras-mac"
-    description: "App nativo para macOS que mostra e controla câmeras IP XiongMai pela rede local, sem depender da nuvem"
-    language: "Swift"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-04"
-  - name: "lan-cameras-ios"
-    title: "lan-cameras-ios"
-    description: "App nativo para iPhone que mostra e controla câmeras IP XiongMai pela rede local, sem depender da nuvem"
-    language: "Swift"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-04"
-  - name: "lan-cameras-android"
-    title: "lan-cameras-android"
-    description: "App Android para câmeras IP XiongMai na rede local (RTSP, ONVIF e DVRIP), sem a nuvem do fabricante"
-    language: "Kotlin"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-23"
 ---
 
 # viniciusdsandrade

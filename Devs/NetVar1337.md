@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [4, 0, 2, 0, 3, 5, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 1, 1, 0, 3, 5, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,34 +77,6 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "NetVar1337"
-    title: "NetVar1337"
-    description: "Security research, harness engineering and agentic AI - autonomous security agents, reverse-engineering tooling and agent infrastructure."
-    language: "Python"
-    topics:
-      - "agent-harness"
-      - "ai-agents"
-      - "detection-engineering"
-      - "mcp"
-      - "reverse-engineering"
-      - "security-research"
-      - "windows-internals"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-10"
-  - name: "SlopStation"
-    title: "SlopStation"
-    description: "SlopStation — PS4 reverse-engineering workbench: live memory, debugger, scanner, decompiler, x86-64 emulator, Lua, MCP, bundled ps4debug-NG."
-    language: "C++"
-    topics:
-      - "debugger"
-      - "mcp"
-      - "ps4"
-      - "reverse-engineering"
-      - "tauri"
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-12-09"
   - name: "claude-for-firefox"
     title: "claude-for-firefox"
     description: "Claude for Firefox - community browser extension with sidebar chat and automation"
@@ -116,9 +88,26 @@ repos:
       - "firefox"
       - "javascript"
       - "webextension"
-    stars_fact: 39
+    stars_fact: 45
     first_seen: null
     last_push: "2026-11-18"
+  - name: "omniwire"
+    title: "omniwire"
+    description: "Infrastructure for AI agent swarms - 88 MCP tools, A2A, mesh VPN, CDP browser, 2FA"
+    language: "TypeScript"
+    topics:
+      - "a2a"
+      - "ai-agents"
+      - "devops"
+      - "infrastructure"
+      - "mcp"
+      - "model-context-protocol"
+      - "npm"
+      - "typescript"
+      - "wireguard"
+    stars_fact: 19
+    first_seen: null
+    last_push: "2026-11-24"
   - name: "ps4debug-mcp"
     title: "ps4debug-mcp"
     description: "MCP server + Python client for the ps4debug-NG payload (jailbroken PS4 debugger) - AI-driven dynamic RE of PS4 games"
@@ -131,7 +120,7 @@ repos:
       - "ps4"
       - "python"
       - "reverse-engineering"
-    stars_fact: 2
+    stars_fact: 1
     first_seen: null
     last_push: "2026-11-18"
   - name: "Kevlar"
@@ -149,23 +138,37 @@ repos:
       - "unicorn"
       - "windows"
       - "windows-internals"
-    stars_fact: 21
+    stars_fact: 22
     first_seen: null
     last_push: "2026-11-18"
-  - name: "EchoDebug"
-    title: "EchoDebug"
-    description: "Windows reverse-engineering workbench (Tauri + React) with a WebSocket relay and MCP server, backed by Echo's Universal API"
-    language: "TypeScript"
+  - name: "NetVar1337"
+    title: "NetVar1337"
+    description: "Security research, harness engineering and agentic AI - autonomous security agents, reverse-engineering tooling and agent infrastructure."
+    language: "Python"
+    topics:
+      - "agent-harness"
+      - "ai-agents"
+      - "detection-engineering"
+      - "mcp"
+      - "reverse-engineering"
+      - "security-research"
+      - "windows-internals"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-18"
+  - name: "SlopStation"
+    title: "SlopStation"
+    description: "SlopStation — PS4 reverse-engineering workbench: live memory, debugger, scanner, decompiler, x86-64 emulator, Lua, MCP, bundled ps4debug-NG."
+    language: "C++"
     topics:
       - "debugger"
       - "mcp"
-      - "memory-analysis"
+      - "ps4"
       - "reverse-engineering"
       - "tauri"
-      - "windows"
-    stars_fact: 2
+    stars_fact: 4
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-16"
 ---
 
 # NetVar1337

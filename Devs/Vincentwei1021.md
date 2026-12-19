@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "3e09ebb04c002f64"
 pushes_per_week: [2, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -96,9 +96,9 @@ repos:
       - "remotion"
       - "video-generation"
       - "video-production"
-    stars_fact: 26401
+    stars_fact: 27877
     first_seen: "2026-08-12T06:00:07.613191+00:00"
-    last_push: "2026-12-09"
+    last_push: "2026-12-17"
   - name: "video-talkcraft"
     title: "video-talkcraft"
     description: "Agent skill that turns Claude Code / Codex into a motion-design studio for voiceover-driven explainer videos — word-level voiceover sync, 109 motion recipe cards, an anti-slideshow camera system, Remotion rendering."
@@ -116,17 +116,17 @@ repos:
       - "remotion"
       - "talking-head"
       - "video-production"
-    stars_fact: 2782
+    stars_fact: 2889
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-14"
   - name: "mg-styles-15"
     title: "mg-styles-15"
     description: "15 motion design styles, each made by Claude Opus 5.5 writing code from one prompt: watch the films, copy the prompts, read the full source."
     language: "Python"
     topics: []
-    stars_fact: 4770
+    stars_fact: 4977
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-14"
   - name: "anything2explainer"
     title: "anything2explainer"
     description: "Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canvas motion-graphics explainer video with TTS voiceover, subtitles and a chapter progress bar. Chinese or English; every frame drawn in code with Remotion."
@@ -150,25 +150,25 @@ repos:
       - "tts"
       - "typescript"
       - "video-generation"
-    stars_fact: 4031
+    stars_fact: 4162
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-14"
+  - name: "Vincentwei1021"
+    title: "Vincentwei1021"
+    description: "Build in public · 我相信，代码可以创造世界。"
+    language: null
+    topics: []
+    stars_fact: 60
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "Synapse"
     title: "Synapse"
     description: "Research orchestration platform where human researchers and AI agents collaborate"
     language: "TypeScript"
     topics: []
-    stars_fact: 46
+    stars_fact: 47
     first_seen: null
     last_push: "2026-07-21"
-  - name: "photo-doodle"
-    title: "photo-doodle"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-08-25"
 ---
 
 # Vincentwei1021

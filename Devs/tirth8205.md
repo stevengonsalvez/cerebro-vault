@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "344d46b0f790a3ec"
 pushes_per_week: [0, 0, 3, 8, 4, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -94,9 +94,9 @@ repos:
       - "python"
       - "static-analysis"
       - "tree-sitter"
-    stars_fact: 33125
+    stars_fact: 33215
     first_seen: "2026-08-07T06:00:03.620287+00:00"
-    last_push: "2026-11-16"
+    last_push: "2026-12-17"
   - name: "tirth8205"
     title: "tirth8205"
     description: "My Personal Repository"
@@ -104,7 +104,7 @@ repos:
     topics: []
     stars_fact: 5
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-18"
   - name: "claude-games"
     title: "claude-games"
     description: null

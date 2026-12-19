@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "ef17663e884139a8"
-pushes_per_week: [6, 12, 3, 4, 5, 1, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [7, 12, 2, 3, 5, 1, 0, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 32
+    pushes: 31
     distinct_repos: 5
-    active_days: 21
+    active_days: 20
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.5238
-  repo_per_active_day: 0.2381
+  push_per_day: 1.5500
+  repo_per_active_day: 0.2500
   not_owned_ratio: 0.6000
   basename_concentration: 0.2000
   shapes: []
@@ -65,18 +65,51 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 32
+    pushes: 31
     distinct_repos: 5
-    pushes_per_repo: 6.4000
-    active_days: 21
+    pushes_per_repo: 6.2000
+    active_days: 20
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Make-Bilibili-Great-Than-Ever-Before"
+    title: "Make-Bilibili-Great-Than-Ever-Before"
+    description: "A fork of the userscript \"Make Bilibili Great Again\", but with some experimental features"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1031
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "location-guard-ng"
+    title: "location-guard-ng"
+    description: "A UserScript that hide/spoof your geographic location from websites."
+    language: "TypeScript"
+    topics:
+      - "adguard"
+      - "location-guard"
+      - "location-guard-ng"
+      - "privacy"
+      - "privacy-protection"
+      - "tampermonkey"
+      - "userscript"
+      - "violentmonkey"
+      - "violentmonkey-script"
+    stars_fact: 359
+    first_seen: null
+    last_push: "2026-08-26"
+  - name: "speed.skk.moe"
+    title: "speed.skk.moe"
+    description: "The source code of the https://speed.skk.moe"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 121
+    first_seen: null
+    last_push: "2026-11-25"
   - name: "Surge"
     title: "Surge"
     description: "Rule Snippet & Rule Set for Surge / Mihomo (Clash.Meta) / Clash Premium (Dreamacro) / sing-box / Surfboard for Android / Stash"
@@ -96,65 +129,36 @@ repos:
       - "surfboard"
       - "surge"
       - "surge-rules"
-    stars_fact: 4793
+    stars_fact: 4820
     first_seen: null
-    last_push: "2026-12-08"
-  - name: "speed.skk.moe"
-    title: "speed.skk.moe"
-    description: "The source code of the https://speed.skk.moe"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 118
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "hikyaku"
-    title: "hikyaku"
-    description: "A high-performance multiplexing proxy that stays lightning fast and highly reliable everywhere, from fiber broadband to lossy in-flight Wi-Fi."
-    language: "Go"
-    topics: []
-    stars_fact: 180
-    first_seen: null
-    last_push: "2026-12-01"
-  - name: "Make-Bilibili-Great-Than-Ever-Before"
-    title: "Make-Bilibili-Great-Than-Ever-Before"
-    description: "A fork of the userscript \"Make Bilibili Great Again\", but with some experimental features"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1019
-    first_seen: null
-    last_push: "2026-12-09"
-  - name: "cloudflare-workers-async-google-analytics"
-    title: "cloudflare-workers-async-google-analytics"
-    description: ":cloud: The Cloudflare Workers implementation of an async Google Analytics"
-    language: "JavaScript"
+    last_push: "2026-12-18"
+  - name: "dotfiles"
+    title: "dotfiles"
+    description: "🔧 My development environment and config"
+    language: "Shell"
     topics:
-      - "cloudflare"
-      - "cloudflare-workers"
-      - "google-analytics"
-    stars_fact: 219
+      - "dotfile"
+      - "dotfiles"
+      - "zsh"
+      - "zsh-plugin"
+      - "zsh-theme"
+      - "zshrc"
+      - "zshrc-enhancements"
+    stars_fact: 108
     first_seen: null
-    last_push: "2022-01-26"
-  - name: "location-guard-ng"
-    title: "location-guard-ng"
-    description: "A UserScript that hide/spoof your geographic location from websites."
+    last_push: "2026-11-13"
+  - name: "eslint-plugin-vibe-proof"
+    title: "eslint-plugin-vibe-proof"
+    description: "An ESLint plugin that tries its best to prevent your coding agents from pooping your bed."
     language: "TypeScript"
-    topics:
-      - "adguard"
-      - "location-guard"
-      - "location-guard-ng"
-      - "privacy"
-      - "privacy-protection"
-      - "tampermonkey"
-      - "userscript"
-      - "violentmonkey"
-      - "violentmonkey-script"
-    stars_fact: 357
+    topics: []
+    stars_fact: 16
     first_seen: null
-    last_push: "2026-08-26"
+    last_push: "2026-11-18"
 ---
 
 # SukkaW
 
-32 pushes across 5 repositories on 21 active days in the last 90 days of public GitHub push activity.
+31 pushes across 5 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/SukkaW

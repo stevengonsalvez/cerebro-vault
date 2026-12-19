@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "c489e6fb5febf2ab"
 pushes_per_week: [13, 7, 4, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -93,31 +93,9 @@ repos:
       - "react"
       - "stock-market"
       - "typescript"
-    stars_fact: 183
+    stars_fact: 180
     first_seen: null
-    last_push: "2026-12-10"
-  - name: "ydflow"
-    title: "ydflow"
-    description: "AI Agent & 智能工作流 · Building observable, trustworthy AI agents"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-12-10"
-  - name: "cyber-girlfriend-16gb"
-    title: "cyber-girlfriend-16gb"
-    description: "面向 16GB 显存设备的 AI 陪伴项目：自定义角色、语音聊天、情绪表情与口型视频。React + Node.js + Python，结合 DeepSeek、火山引擎、LivePortrait 与 MuseTalk，探索从一句话到数字人回应的完整流程。"
-    language: "TypeScript"
-    topics:
-      - "agent"
-      - "ai-companion"
-      - "deepseek"
-      - "digital-human"
-      - "liveportrait"
-      - "musetalk"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-18"
   - name: "research-trail"
     title: "research-trail"
     description: "研迹 ResearchTrail｜本地 AI Native投资研究工作台。串联证券、组合、证据报告、论点复审与 Today 简报，让研究有据、判断留痕。Python 业务内核 · Electron 桌面 · 可复现 Agent 评测。"
@@ -133,9 +111,31 @@ repos:
       - "python"
       - "react"
       - "research-workbench"
-    stars_fact: 34
+    stars_fact: 30
     first_seen: null
     last_push: "2026-10-16"
+  - name: "ydflow"
+    title: "ydflow"
+    description: "AI Agent & 智能工作流 · Building observable, trustworthy AI agents"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-12-19"
+  - name: "cyber-girlfriend-16gb"
+    title: "cyber-girlfriend-16gb"
+    description: "面向 16GB 显存设备的 AI 陪伴项目：自定义角色、语音聊天、情绪表情与口型视频。React + Node.js + Python，结合 DeepSeek、火山引擎、LivePortrait 与 MuseTalk，探索从一句话到数字人回应的完整流程。"
+    language: "TypeScript"
+    topics:
+      - "agent"
+      - "ai-companion"
+      - "deepseek"
+      - "digital-human"
+      - "liveportrait"
+      - "musetalk"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-22"
   - name: "pi-native-crm"
     title: "pi-native-crm"
     description: "Agent-native CRM 工作台 —— 让 AI Agent 在受控、可审计的边界下可信地读写真实 CRM 业务数据。"

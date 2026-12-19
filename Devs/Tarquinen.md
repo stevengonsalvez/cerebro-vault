@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [3, 16, 0, 0, 0, 3, 0, 0, 1, 2, 0, 1, 2]
+pushes_per_week: [4, 15, 0, 0, 1, 2, 0, 0, 1, 2, 0, 1, 2]
 windows:
   "7d":
     pushes: 2
@@ -82,9 +82,17 @@ repos:
     description: "Dynamic context pruning plugin for OpenCode - intelligently manages conversation context to optimize token usage"
     language: "TypeScript"
     topics: []
-    stars_fact: 4582
+    stars_fact: 4613
     first_seen: null
     last_push: "2026-12-03"
+  - name: "opencode-vim"
+    title: "opencode-vim"
+    description: "Vim-style editing and conversation navigation for OpenCode. Edit prompts, select and copy text, and browse your chats—all from the keyboard."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 100
+    first_seen: null
+    last_push: "2026-11-19"
   - name: "oc-tps"
     title: "oc-tps"
     description: "OpenCode plugin for viewing LLM Tokens Per Second (TPS) rates"
@@ -100,15 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-07"
-  - name: "opencode-vim"
-    title: "opencode-vim"
-    description: "Vim-style editing and conversation navigation for OpenCode. Edit prompts, select and copy text, and browse your chats—all from the keyboard."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 95
-    first_seen: null
-    last_push: "2026-11-19"
+    last_push: "2026-12-16"
   - name: "opencode-smart-title"
     title: "opencode-smart-title"
     description: "Auto-generate meaningful session titles for OpenCode conversations using AI"
@@ -124,7 +124,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-18"
 ---
 
 # Tarquinen

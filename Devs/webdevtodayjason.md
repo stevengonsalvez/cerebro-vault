@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [20, 9, 5, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [12, 7, 3, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 40
-    distinct_repos: 14
-    active_days: 14
+    pushes: 28
+    distinct_repos: 13
+    active_days: 13
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.8571
+  push_per_day: 2.1538
   repo_per_active_day: 1.0000
-  not_owned_ratio: 0.4286
-  basename_concentration: 0.0714
+  not_owned_ratio: 0.4615
+  basename_concentration: 0.0769
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,18 +65,38 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 40
-    distinct_repos: 14
-    pushes_per_repo: 2.8571
-    active_days: 14
+    pushes: 28
+    distinct_repos: 13
+    pushes_per_repo: 2.1538
+    active_days: 13
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 14 active days in 90d — pass"
+  - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "context-forge"
+    title: "context-forge"
+    description: "CLI tool that scaffolds context engineering documentation for Claude Code projects. Transforms requirements into staged implementation plans, project structures, and workflow rules. From idea to AI-ready project in minutes."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 149
+    first_seen: null
+    last_push: "2026-10-31"
+  - name: "mct2032"
+    title: "mct2032"
+    description: "ESP32 Pen Testing Dev Project"
+    language: "C++"
+    topics:
+      - "cybersecurity"
+      - "esp32"
+      - "penetration-testing"
+      - "pentesting"
+    stars_fact: 22
+    first_seen: null
+    last_push: "2025-06-02"
   - name: "hermes"
     title: "hermes"
     description: "Hermes Familiar — ESP32-S3 desk companion, a native Hermes gateway plugin: live agent state, tap-to-approve, desk pings, cron/vitals pages"
@@ -128,26 +148,10 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-09-24"
-  - name: "archiver"
-    title: "archiver"
-    description: "Turns a shelf of PDFs, or a folder of your own notes, into text an AI can cite. Runs on a Tiiny."
-    language: "Python"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-10-31"
-  - name: "story-lantern"
-    title: "story-lantern"
-    description: "A bedside lamp your kid talks to. Writes, paints and narrates a new story every night, entirely on a Tiiny Pocket. An open book with a real page turn, recurring characters, fail-closed child safety, and a parent transparency log. Python stdlib only."
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-09-24"
 ---
 
 # webdevtodayjason
 
-40 pushes across 14 repositories on 14 active days in the last 90 days of public GitHub push activity.
+28 pushes across 13 repositories on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/webdevtodayjason

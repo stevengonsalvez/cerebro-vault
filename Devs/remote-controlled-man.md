@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -99,7 +99,7 @@ repos:
       - "mcp"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
   - name: "remote-controlled-man.github.io"
     title: "remote-controlled-man.github.io"
     description: "Steven Huang — projects, agent harnesses, evaluation, and notes"
@@ -115,7 +115,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-15"
   - name: "device-agent-arena"
     title: "device-agent-arena"
     description: "Auditable benchmark, post-training pipeline, and compound-agent harness for stateful Chinese tool-use agents."

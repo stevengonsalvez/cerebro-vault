@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [8, 0, 0, 5, 3, 0, 0, 0, 0, 1, 0, 1, 0]
+pushes_per_week: [7, 0, 0, 5, 3, 0, 0, 0, 0, 1, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 18
+    pushes: 17
     distinct_repos: 15
-    active_days: 9
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.0000
-  repo_per_active_day: 1.6667
+  push_per_day: 2.1250
+  repo_per_active_day: 1.8750
   not_owned_ratio: 0.0000
   basename_concentration: 0.0667
   shapes: []
@@ -65,18 +65,34 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 18
+    pushes: 17
     distinct_repos: 15
-    pushes_per_repo: 1.2000
-    active_days: 9
+    pushes_per_repo: 1.1333
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 9 active days in 90d — pass"
+  - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "interview-mate"
+    title: "interview-mate"
+    description: "🎯 AI Agent 驱动的面试训练系统：智能体教练 / 模拟面试 / 间隔重复 / 岗位雷达 / 简历工坊，零依赖本地运行"
+    language: "JavaScript"
+    topics:
+      - "ai-agent"
+      - "flashcards"
+      - "interview"
+      - "job-search"
+      - "llm"
+      - "mock-interview"
+      - "self-hosted"
+      - "spaced-repetition"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-03"
   - name: "bug-vet"
     title: "bug-vet"
     description: "Vet silent contract bugs with executable red/green proof: structural oracles, adversarial falsification, fail-closed evidence ledger, SARIF, and an MCP server any coding agent can call."
@@ -101,23 +117,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
-  - name: "interview-mate"
-    title: "interview-mate"
-    description: "🎯 AI Agent 驱动的面试训练系统：智能体教练 / 模拟面试 / 间隔重复 / 岗位雷达 / 简历工坊，零依赖本地运行"
-    language: "JavaScript"
-    topics:
-      - "ai-agent"
-      - "flashcards"
-      - "interview"
-      - "job-search"
-      - "llm"
-      - "mock-interview"
-      - "self-hosted"
-      - "spaced-repetition"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-15"
   - name: "dsh-extra-income"
     title: "dsh-extra-income"
     description: "DeepSeek Harness plugin that bundles the monetize skill: turn a career history into an honest, actionable side-income plan"
@@ -154,6 +154,6 @@ repos:
 
 # zhengqiuyang
 
-18 pushes across 15 repositories on 9 active days in the last 90 days of public GitHub push activity.
+17 pushes across 15 repositories on 8 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/zhengqiuyang

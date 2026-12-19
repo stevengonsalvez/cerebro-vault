@@ -10,15 +10,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [15, 6, 17, 13, 11, 8, 6, 1, 3, 15, 3, 19, 11]
+pushes_per_week: [14, 6, 18, 12, 11, 8, 6, 3, 1, 15, 3, 19, 11]
 windows:
   "7d":
-    pushes: 12
+    pushes: 11
     distinct_repos: 3
-    active_days: 4
+    active_days: 3
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
@@ -30,7 +30,7 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 128
+    pushes: 127
     distinct_repos: 15
     active_days: 39
     repos_not_owned: 5
@@ -38,7 +38,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.2821
+  push_per_day: 3.2564
   repo_per_active_day: 0.3846
   not_owned_ratio: 0.3333
   basename_concentration: 0.1333
@@ -50,10 +50,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 12
+    pushes: 11
     distinct_repos: 3
-    pushes_per_repo: 4.0000
-    active_days: 4
+    pushes_per_repo: 3.6667
+    active_days: 3
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
@@ -66,9 +66,9 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 128
+    pushes: 127
     distinct_repos: 15
-    pushes_per_repo: 8.5333
+    pushes_per_repo: 8.4667
     active_days: 39
     repos_not_owned: 5
     not_owned_basenames: 5
@@ -130,6 +130,6 @@ repos:
 
 # Hona
 
-128 pushes across 15 repositories on 39 active days in the last 90 days of public GitHub push activity.
+127 pushes across 15 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Hona

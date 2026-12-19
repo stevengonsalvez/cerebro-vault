@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [1, 5, 11, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 8, 7, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,6 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "opencode-translate"
-    title: "opencode-translate"
-    description: "Use opencode in your native language. LLM always hears English."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 14
-    first_seen: null
-    last_push: "2026-11-01"
   - name: "cpdown"
     title: "cpdown"
     description: "📥 cpdown - Copy to clipboard any webpage content/youtube subtitle as clean markdown with one click or shortcut"
@@ -98,9 +90,17 @@ repos:
       - "subtitle"
       - "wxt"
       - "youtube"
-    stars_fact: 583
+    stars_fact: 584
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-14"
+  - name: "opencode-translate"
+    title: "opencode-translate"
+    description: "Use opencode in your native language. LLM always hears English."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 14
+    first_seen: null
+    last_push: "2026-11-01"
   - name: "atom"
     title: "atom"
     description: null
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-19"
   - name: "movie-noti"
     title: "movie-noti"
     description: null
@@ -116,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-19"
   - name: "ddgr-skill"
     title: "ddgr-skill"
     description: "DuckDuckGo search skill for AI coding agents via ddgr CLI"

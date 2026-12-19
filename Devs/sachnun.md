@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [17, 14, 16, 12, 3, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [18, 12, 17, 11, 3, 2, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 64
+    pushes: 63
     distinct_repos: 7
-    active_days: 23
+    active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.7826
-  repo_per_active_day: 0.3043
+  push_per_day: 2.8636
+  repo_per_active_day: 0.3182
   not_owned_ratio: 0.0000
   basename_concentration: 0.1429
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 64
+    pushes: 63
     distinct_repos: 7
-    pushes_per_repo: 9.1429
-    active_days: 23
+    pushes_per_repo: 9.0000
+    active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "opendum"
@@ -138,6 +138,6 @@ repos:
 
 # sachnun
 
-64 pushes across 7 repositories on 23 active days in the last 90 days of public GitHub push activity.
+63 pushes across 7 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/sachnun

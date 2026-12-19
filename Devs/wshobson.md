@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "31661aae5fd34dec"
-pushes_per_week: [3, 16, 2, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0]
+pushes_per_week: [11, 8, 2, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -102,9 +102,9 @@ repos:
       - "opencode"
       - "pi-coding-agent"
       - "subagents"
-    stars_fact: 43444
+    stars_fact: 43933
     first_seen: "2026-10-21T06:01:17.877066+00:00"
-    last_push: "2026-12-08"
+    last_push: "2026-12-14"
   - name: "maverick-mcp"
     title: "maverick-mcp"
     description: "Stock market MCP server for Yahoo Finance data, technical analysis, portfolio tracking, and Python backtesting. Runs locally with no API key for core tools."
@@ -130,9 +130,9 @@ repos:
       - "stocks"
       - "technical-analysis"
       - "yfinance"
-    stars_fact: 744
+    stars_fact: 745
     first_seen: null
-    last_push: "2026-11-13"
+    last_push: "2026-12-14"
   - name: "financial-chat"
     title: "financial-chat"
     description: "A financial chat application powered by LangChain, OpenBB, and Claude 3 Opus."
@@ -166,7 +166,7 @@ repos:
     topics: []
     stars_fact: 28
     first_seen: null
-    last_push: "2026-11-06"
+    last_push: "2026-12-16"
   - name: "wshobson.github.io"
     title: "wshobson.github.io"
     description: "sethhobson.com — single-page personal site on GitHub Pages"
@@ -174,7 +174,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-06"
+    last_push: "2026-12-16"
   - name: "minimax-dgx-spark"
     title: "minimax-dgx-spark"
     description: "MiniMax M2 inference server for NVIDIA DGX Spark"

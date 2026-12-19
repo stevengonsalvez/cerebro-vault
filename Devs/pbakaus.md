@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "ec673bd7694d3a65"
 pushes_per_week: [1, 12, 23, 3, 3, 0, 0, 0, 0, 2, 0, 1, 0]
@@ -87,49 +87,49 @@ repos:
       - "anti-slop"
       - "design"
       - "slop"
-    stars_fact: 125133
+    stars_fact: 128244
     first_seen: "2026-10-25T07:00:44.509744+00:00"
-    last_push: "2026-12-11"
+    last_push: "2026-12-19"
   - name: "radiant"
     title: "radiant"
     description: "A curated collection of generative shader art"
     language: "HTML"
     topics: []
-    stars_fact: 1080
+    stars_fact: 1088
     first_seen: null
     last_push: "2026-09-10"
+  - name: "burn-after-login"
+    title: "burn-after-login"
+    description: "Self-destructing skill to solve browser automation login pain."
+    language: "Svelte"
+    topics: []
+    stars_fact: 61
+    first_seen: null
+    last_push: "2026-03-11"
   - name: "agent-reviews"
     title: "agent-reviews"
     description: "Token efficient, automated Github review workflows and bug fixing."
     language: "JavaScript"
     topics: []
-    stars_fact: 350
+    stars_fact: 352
     first_seen: null
     last_push: "2026-11-16"
-  - name: "viewporter"
-    title: "viewporter"
-    description: "Meta viewport done right."
+  - name: "code-review-assistant"
+    title: "code-review-assistant"
+    description: "Skill for Claude Code that provides code review assistance"
     language: "JavaScript"
     topics: []
-    stars_fact: 595
+    stars_fact: 12
     first_seen: null
-    last_push: "2013-02-15"
-  - name: "impeccable-talks"
-    title: "impeccable-talks"
-    description: "Talks for the Impeccable project."
-    language: "HTML"
-    topics: []
-    stars_fact: 62
-    first_seen: null
-    last_push: "2026-07-01"
-  - name: "grunt-dependency-resolver"
-    title: "grunt-dependency-resolver"
-    description: "Automatic dependency resolution for your JavaScript/Grunt projects."
+    last_push: "2025-11-24"
+  - name: "epubslicer"
+    title: "epubslicer"
+    description: "This utility has the ability to remove sections/chapters from an epub (e.g. to create a preview epub)"
     language: "JavaScript"
     topics: []
-    stars_fact: 27
+    stars_fact: 5
     first_seen: null
-    last_push: "2016-06-06"
+    last_push: "2023-03-04"
 ---
 
 # pbakaus

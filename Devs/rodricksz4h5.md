@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "9d67ce648f6a8919"
 pushes_per_week: [4, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "flightspect"
+    title: "flightspect"
+    description: "Find what went wrong in a PX4 flight log: ULog checks, stats and export as a CLI, MCP server and Hermes plugin"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "canspect"
     title: "canspect"
     description: "Inspect CAN bus logs (candump, Vector ASC, BLF) with a DBC from the command line or any AI agent over MCP"
@@ -150,14 +158,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-17"
-  - name: "scansift"
-    title: "scansift"
-    description: "Exact, local triage of SARIF static-analysis results as Hermes tools"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-15"
 ---
 
 # rodricksz4h5

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "10a12acb9645adcc"
 pushes_per_week: [0, 5, 11, 5, 3, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "presentation-voice"
+    title: "presentation-voice"
+    description: "https://presentation-demo-mu.vercel.app"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2024-05-20"
   - name: "amon"
     title: "amon"
     description: "Agent monitor for Omarchy"
@@ -99,14 +107,6 @@ repos:
     stars_fact: 339
     first_seen: null
     last_push: "2019-02-16"
-  - name: "presentation-voice"
-    title: "presentation-voice"
-    description: "https://presentation-demo-mu.vercel.app"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2024-05-20"
   - name: "langforge"
     title: "langforge"
     description: "A Toolkit for Creating and Deploying LangChain Apps"

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [3, 3, 1, 4, 3, 0, 0, 1, 1, 1, 0, 0, 0]
+pushes_per_week: [2, 3, 1, 4, 3, 0, 0, 2, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 17
-    distinct_repos: 8
-    active_days: 13
-    repos_not_owned: 2
+    pushes: 16
+    distinct_repos: 7
+    active_days: 12
+    repos_not_owned: 1
     not_owned_basenames: 1
-    not_owned_owners: 2
+    not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.3077
-  repo_per_active_day: 0.6154
-  not_owned_ratio: 0.2500
-  basename_concentration: 0.2500
+  push_per_day: 1.3333
+  repo_per_active_day: 0.5833
+  not_owned_ratio: 0.1429
+  basename_concentration: 0.1429
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 17
-    distinct_repos: 8
-    pushes_per_repo: 2.1250
-    active_days: 13
-    repos_not_owned: 2
+    pushes: 16
+    distinct_repos: 7
+    pushes_per_repo: 2.2857
+    active_days: 12
+    repos_not_owned: 1
     not_owned_basenames: 1
-    not_owned_owners: 2
+    not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 13 active days in 90d — pass"
+  - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pigeon"
@@ -101,6 +101,6 @@ repos:
 
 # ktsoator
 
-17 pushes across 8 repositories on 13 active days in the last 90 days of public GitHub push activity.
+16 pushes across 7 repositories on 12 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ktsoator

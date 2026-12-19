@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "0fac85644c675eea"
-pushes_per_week: [3, 3, 15, 1, 1, 7, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [5, 9, 7, 1, 1, 7, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -101,9 +101,17 @@ repos:
       - "subtitles"
       - "video-editing"
       - "video-editor"
-    stars_fact: 23
+    stars_fact: 26
     first_seen: "2026-12-11T07:03:44.553140+00:00"
-    last_push: "2026-11-03"
+    last_push: "2026-12-15"
+  - name: "safesh"
+    title: "safesh"
+    description: "Warm PowerShell for Claude Code: faster commands, batched lookups, fewer tokens. One readable file, zero dependencies."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-15"
   - name: "weightrank"
     title: "weightrank"
     description: "Free Android fitness game for people who train at home: the phone camera counts only clean reps, with ranked 60-second duels against players or fair bots."
@@ -159,33 +167,6 @@ repos:
     stars_fact: 4
     first_seen: null
     last_push: "2026-11-15"
-  - name: "claude-meta-ads-god-mode"
-    title: "claude-meta-ads-god-mode"
-    description: "Meta Ads and Google Ads plugin for Claude Code: build, audit, optimize and report on campaigns. Everything starts paused and no money is spent without your approval."
-    language: "Python"
-    topics:
-      - "ad-automation"
-      - "agency"
-      - "ai-agents"
-      - "anthropic"
-      - "claude"
-      - "claude-code"
-      - "claude-plugin"
-      - "claude-skills"
-      - "digital-marketing"
-      - "facebook-ads"
-      - "google-ads"
-      - "instagram-ads"
-      - "llm"
-      - "marketing-automation"
-      - "mcp"
-      - "mcp-server"
-      - "meta-ads"
-      - "paid-media"
-      - "ppc"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-03"
 ---
 
 # F0rger123

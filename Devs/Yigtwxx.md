@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [0, 3, 11, 2, 0, 0, 0, 0, 1, 2, 0, 0, 0]
+pushes_per_week: [0, 7, 7, 2, 0, 0, 0, 1, 2, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -102,84 +102,25 @@ repos:
       - "rag"
       - "retrieval-augmented-generation"
       - "vector-database"
-    stars_fact: 304
+    stars_fact: 306
     first_seen: null
-    last_push: "2026-12-11"
-  - name: "awesome-claude-multi-agent"
-    title: "awesome-claude-multi-agent"
-    description: "A curated list of frameworks, patterns, and research for orchestrating multi-agent systems built on Claude, including subagent collections and primary sources from Anthropic."
-    language: "Shell"
-    topics:
-      - "agent-orchestration"
-      - "ai-agents"
-      - "anthropic"
-      - "awesome"
-      - "awesome-list"
-      - "claude"
-      - "llm"
-      - "multi-agent"
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "OracleX"
-    title: "OracleX"
-    description: "Open-source financial intelligence terminal for equities, Borsa İstanbul and digital assets. Real-time market data, LLM news analysis and a ChromaDB vector memory on a provider-agnostic reasoning layer — local via Ollama or a dozen cloud providers. Next.js 15 and FastAPI."
+    last_push: "2026-12-16"
+  - name: "quarry"
+    title: "quarry"
+    description: "GAIA Level 1 agent for the Hugging Face Agents Course final, built on Claude Opus 5.5 and the Messages API"
     language: "Python"
     topics:
-      - "ai"
-      - "ai-finance"
-      - "chromadb"
-      - "cryptocurrency"
-      - "fastapi"
-      - "financial-analysis"
+      - "agents-course"
+      - "ai-agents"
+      - "anthropic"
+      - "claude"
+      - "gaia-benchmark"
+      - "gradio"
+      - "huggingface"
       - "llm"
-      - "market-data"
-      - "nextjs"
-      - "ollama"
-      - "python"
-      - "rag"
-      - "sentiment-analysis"
-      - "stocks"
-      - "supabase"
-      - "trading"
-      - "tradingview"
-      - "typescript"
-      - "vector-database"
-      - "websocket"
-    stars_fact: 3
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-12-10"
-  - name: "AuraPet"
-    title: "AuraPet"
-    description: null
-    language: "TypeScript"
-    topics:
-      - "ai"
-      - "model"
-      - "nextjs"
-      - "python"
-      - "sentiment-analysis"
-      - "typescript"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-03"
-  - name: "Yigtwxx"
-    title: "Yigtwxx"
-    description: null
-    language: null
-    topics:
-      - "deep-learning"
-      - "docker"
-      - "llm"
-      - "machine-learning"
-      - "nlp"
-      - "pandas"
-      - "python"
-      - "pytorch"
-      - "rag"
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-15"
   - name: "J.A.R.V.I.S"
     title: "J.A.R.V.I.S"
     description: "J.A.R.V.I.S: An AI-powered Open Source Intelligence (OSINT) system. It orchestrates deep web scraping and local LLMs to autonomously generate comprehensive intelligence dossiers."
@@ -203,9 +144,51 @@ repos:
       - "react"
       - "typescript"
       - "web-scraping"
-    stars_fact: 14
+    stars_fact: 15
     first_seen: null
     last_push: "2026-11-27"
+  - name: "local-llm-rag-hr-assistant"
+    title: "local-llm-rag-hr-assistant"
+    description: "Fully offline Turkish RAG document assistant with a reproducible local-LLM benchmark harness — FastAPI + Ollama + React 19, no external API calls."
+    language: "Python"
+    topics:
+      - "benchmark"
+      - "chromadb"
+      - "embeddings"
+      - "fastapi"
+      - "llm"
+      - "local-llm"
+      - "offline-first"
+      - "ollama"
+      - "python"
+      - "rag"
+      - "react"
+      - "retrieval-augmented-generation"
+      - "self-hosted"
+      - "server-sent-events"
+      - "shadcn-ui"
+      - "turkish"
+      - "typescript"
+      - "vector-search"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-07-22"
+  - name: "code-review-agent"
+    title: "code-review-agent"
+    description: "Multi-agent AI code review and security analysis: layered LangGraph agents, hybrid static+LLM cross-validation, PR-style UI, and a model benchmark harness."
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-07-24"
+  - name: "clawhub-skill-metadata-proof"
+    title: "clawhub-skill-metadata-proof"
+    description: "Dry-run proof caller for a ClawHub skill-publish workflow PR"
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-08-13"
 ---
 
 # Yigtwxx

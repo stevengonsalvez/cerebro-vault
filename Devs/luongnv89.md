@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "98a99d0df7599b35"
-pushes_per_week: [47, 24, 22, 18, 13, 2, 2, 0, 5, 5, 1, 0, 1]
+pushes_per_week: [38, 11, 24, 16, 14, 1, 2, 1, 6, 3, 1, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 8
-    distinct_repos: 7
-    active_days: 6
+    pushes: 7
+    distinct_repos: 6
+    active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 140
-    distinct_repos: 38
-    active_days: 38
-    repos_not_owned: 9
-    not_owned_basenames: 9
+    pushes: 118
+    distinct_repos: 34
+    active_days: 37
+    repos_not_owned: 7
+    not_owned_basenames: 7
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.6842
-  repo_per_active_day: 1.0000
-  not_owned_ratio: 0.2368
-  basename_concentration: 0.0526
+  push_per_day: 3.1892
+  repo_per_active_day: 0.9189
+  not_owned_ratio: 0.2059
+  basename_concentration: 0.0588
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 8
-    distinct_repos: 7
-    pushes_per_repo: 1.1429
-    active_days: 6
+    pushes: 7
+    distinct_repos: 6
+    pushes_per_repo: 1.1667
+    active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 140
-    distinct_repos: 38
-    pushes_per_repo: 3.6842
-    active_days: 38
-    repos_not_owned: 9
-    not_owned_basenames: 9
+    pushes: 118
+    distinct_repos: 34
+    pushes_per_repo: 3.4706
+    active_days: 37
+    repos_not_owned: 7
+    not_owned_basenames: 7
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 38 active days in 90d — pass"
+  - "activity: 37 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "claude-howto"
@@ -85,9 +85,9 @@ repos:
       - "claude-code"
       - "guide"
       - "tutorial"
-    stars_fact: 47980
+    stars_fact: 48055
     first_seen: "2026-06-28T06:00:06.755641+00:00"
-    last_push: "2026-12-07"
+    last_push: "2026-12-12"
   - name: "rex-extensions"
     title: "rex-extensions"
     description: "Extensions for the Rex terminal multiplexer: PR/issue panel, Claude usage panel, tab locations, same-machine ssh tabs"
@@ -98,19 +98,17 @@ repos:
       - "rex"
       - "terminal"
       - "terminal-multiplexer"
-    stars_fact: 32
+    stars_fact: 51
     first_seen: null
-    last_push: "2026-12-10"
-  - name: "skills"
-    title: "skills"
-    description: "Supercharge your AI agents/bots with reusable skills"
-    language: "Python"
-    topics:
-      - "agent"
-      - "skills"
-    stars_fact: 151
+    last_push: "2026-12-17"
+  - name: "pi-extensions"
+    title: "pi-extensions"
+    description: "Collection of extensions and themes for Pi Coding Agent"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 172
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-08"
   - name: "asm"
     title: "asm"
     description: "The universal skill manager for AI coding agents."
@@ -121,29 +119,32 @@ repos:
       - "aiagents"
       - "coding"
       - "skills"
-    stars_fact: 978
+    stars_fact: 980
     first_seen: null
-    last_push: "2026-12-08"
-  - name: "pi-extensions"
-    title: "pi-extensions"
-    description: "Collection of extensions and themes for Pi Coding Agent"
+    last_push: "2026-12-18"
+  - name: "idd"
+    title: "idd"
+    description: "Turn GitHub Issues Into Structured, Agent-Ready Work Orders"
+    language: "Python"
+    topics:
+      - "ai"
+      - "development"
+      - "workflow"
+    stars_fact: 19
+    first_seen: null
+    last_push: "2026-12-19"
+  - name: "freetokens"
+    title: "freetokens"
+    description: "Free AI Credits — aggregated, hand-verified free AI token/credit offers"
     language: "TypeScript"
     topics: []
-    stars_fact: 171
+    stars_fact: 15
     first_seen: null
-    last_push: "2026-12-08"
-  - name: "posts"
-    title: "posts"
-    description: "Public copies of published blog posts (GitHub Pages)"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-19"
 ---
 
 # luongnv89
 
-140 pushes across 38 repositories on 38 active days in the last 90 days of public GitHub push activity.
+118 pushes across 34 repositories on 37 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/luongnv89

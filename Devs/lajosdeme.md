@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-12T07:07:32.433986+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "5a94dd163bfbe84d"
-pushes_per_week: [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,7 +82,7 @@ repos:
     description: "A deep-research agent with an enforced budget, verified quotes, and a privacy boundary for local data."
     language: "Go"
     topics: []
-    stars_fact: 322
+    stars_fact: 323
     first_seen: "2026-08-15T06:00:07.075101+00:00"
     last_push: "2026-11-24"
   - name: "watchtower"
@@ -90,7 +90,7 @@ repos:
     description: "A clean, minimal, terminal-based global intelligence dashboard."
     language: "Go"
     topics: []
-    stars_fact: 339
+    stars_fact: 340
     first_seen: null
     last_push: "2026-03-04"
   - name: "xcclear"

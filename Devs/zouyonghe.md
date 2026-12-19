@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "78a5846a75cc0fbb"
 pushes_per_week: [1, 0, 4, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-18"
   - name: "astrbot_plugin_agentmemory"
     title: "astrbot_plugin_agentmemory"
     description: null
@@ -124,7 +124,7 @@ repos:
     topics: []
     stars_fact: 29
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-14"
 ---
 
 # zouyonghe

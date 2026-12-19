@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "47dca59f5e85d3b9"
-pushes_per_week: [11, 12, 13, 3, 7, 2, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [7, 15, 10, 3, 7, 2, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 49
+    pushes: 45
     distinct_repos: 11
-    active_days: 22
+    active_days: 21
     repos_not_owned: 7
     not_owned_basenames: 4
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 2.2273
-  repo_per_active_day: 0.5000
+  push_per_day: 2.1429
+  repo_per_active_day: 0.5238
   not_owned_ratio: 0.6364
   basename_concentration: 0.2727
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 49
+    pushes: 45
     distinct_repos: 11
-    pushes_per_repo: 4.4545
-    active_days: 22
+    pushes_per_repo: 4.0909
+    active_days: 21
     repos_not_owned: 7
     not_owned_basenames: 4
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "hermes-kids-profile-blueprint"
@@ -88,7 +88,7 @@ repos:
       - "education"
       - "hermes-agent"
       - "parenting"
-    stars_fact: 33
+    stars_fact: 35
     first_seen: null
     last_push: "2026-09-11"
   - name: "illo-skill"
@@ -101,7 +101,7 @@ repos:
       - "illustration"
       - "image-generation"
       - "skill"
-    stars_fact: 455
+    stars_fact: 456
     first_seen: null
     last_push: "2026-10-28"
   - name: "illo-characters"
@@ -144,6 +144,6 @@ repos:
 
 # tmchow
 
-49 pushes across 11 repositories on 22 active days in the last 90 days of public GitHub push activity.
+45 pushes across 11 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tmchow

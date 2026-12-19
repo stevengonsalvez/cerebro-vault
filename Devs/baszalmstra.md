@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-19T07:06:46.025387+00:00"
 provenance:
   - "30e283a9b3f70e35"
 pushes_per_week: [2, 8, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -89,23 +89,7 @@ repos:
       - "pixi"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-10"
-  - name: "resolvo-cargo"
-    title: "resolvo-cargo"
-    description: "Generate and update Cargo.lock without cargo, with a resolvo-based resolver"
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-26"
-  - name: "header-parser"
-    title: "header-parser"
-    description: "Extracts information from an annotated C++ header and outputs it as JSON for use in code generation tools."
-    language: "C++"
-    topics: []
-    stars_fact: 92
-    first_seen: null
-    last_push: "2025-01-09"
+    last_push: "2026-12-18"
 ---
 
 # baszalmstra
