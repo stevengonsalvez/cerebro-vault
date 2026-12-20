@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [11, 9, 0, 7, 8, 4, 0, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [12, 7, 4, 3, 12, 0, 0, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 40
+    pushes: 39
     distinct_repos: 11
     active_days: 17
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.3529
+  push_per_day: 2.2941
   repo_per_active_day: 0.6471
   not_owned_ratio: 0.0000
   basename_concentration: 0.0909
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 40
+    pushes: 39
     distinct_repos: 11
-    pushes_per_repo: 3.6364
+    pushes_per_repo: 3.5455
     active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -197,6 +197,6 @@ repos:
 
 # everton-dgn
 
-40 pushes across 11 repositories on 17 active days in the last 90 days of public GitHub push activity.
+39 pushes across 11 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/everton-dgn

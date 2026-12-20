@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [41, 25, 40, 4, 10, 0, 0, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [49, 33, 25, 4, 8, 0, 0, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 121
+    pushes: 120
     distinct_repos: 3
-    active_days: 23
+    active_days: 22
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 5.2609
-  repo_per_active_day: 0.1304
+  push_per_day: 5.4545
+  repo_per_active_day: 0.1364
   not_owned_ratio: 0.6667
   basename_concentration: 0.6667
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 121
+    pushes: 120
     distinct_repos: 3
-    pushes_per_repo: 40.3333
-    active_days: 23
+    pushes_per_repo: 40.0000
+    active_days: 22
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "clipclap"
@@ -136,6 +136,6 @@ repos:
 
 # navidemad
 
-121 pushes across 3 repositories on 23 active days in the last 90 days of public GitHub push activity.
+120 pushes across 3 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/navidemad

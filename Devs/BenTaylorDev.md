@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [5, 11, 9, 3, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 11, 9, 3, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 29
+    pushes: 28
     distinct_repos: 1
-    active_days: 14
+    active_days: 13
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.0714
-  repo_per_active_day: 0.0714
+  push_per_day: 2.1538
+  repo_per_active_day: 0.0769
   not_owned_ratio: 1.0000
   basename_concentration: 1.0000
   shapes: []
@@ -65,22 +65,22 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 29
+    pushes: 28
     distinct_repos: 1
-    pushes_per_repo: 29.0000
-    active_days: 14
+    pushes_per_repo: 28.0000
+    active_days: 13
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 14 active days in 90d — pass"
+  - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos: []
 ---
 
 # BenTaylorDev
 
-29 pushes across 1 repository on 14 active days in the last 90 days of public GitHub push activity.
+28 pushes across 1 repository on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/BenTaylorDev

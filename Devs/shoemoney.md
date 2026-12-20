@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [19, 96, 4, 0, 1, 0, 0, 0, 1, 0, 5, 0, 0]
+pushes_per_week: [23, 91, 4, 0, 1, 0, 0, 0, 1, 0, 5, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 126
-    distinct_repos: 23
-    active_days: 18
+    pushes: 125
+    distinct_repos: 22
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 7.0000
-  repo_per_active_day: 1.2778
+  push_per_day: 7.3529
+  repo_per_active_day: 1.2941
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0435
+  basename_concentration: 0.0455
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 126
-    distinct_repos: 23
-    pushes_per_repo: 5.4783
-    active_days: 18
+    pushes: 125
+    distinct_repos: 22
+    pushes_per_repo: 5.6818
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 18 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Ai_Memory"
@@ -139,6 +139,6 @@ repos:
 
 # shoemoney
 
-126 pushes across 23 repositories on 18 active days in the last 90 days of public GitHub push activity.
+125 pushes across 22 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/shoemoney

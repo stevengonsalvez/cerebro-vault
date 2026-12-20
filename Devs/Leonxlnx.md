@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "291d5eb46511b79f"
   - "a6956d85716c0f69"
-pushes_per_week: [6, 3, 10, 26, 12, 4, 0, 0, 0, 2, 0, 0, 1]
+pushes_per_week: [3, 9, 9, 20, 12, 4, 0, 0, 2, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -31,16 +31,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 64
+    pushes: 60
     distinct_repos: 9
-    active_days: 16
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
   push_per_day: 4.0000
-  repo_per_active_day: 0.5625
+  repo_per_active_day: 0.6000
   not_owned_ratio: 0.0000
   basename_concentration: 0.1111
   shapes: []
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 64
+    pushes: 60
     distinct_repos: 9
-    pushes_per_repo: 7.1111
-    active_days: 16
+    pushes_per_repo: 6.6667
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "cinetic"
@@ -165,6 +165,6 @@ repos:
 
 # Leonxlnx
 
-64 pushes across 9 repositories on 16 active days in the last 90 days of public GitHub push activity.
+60 pushes across 9 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Leonxlnx

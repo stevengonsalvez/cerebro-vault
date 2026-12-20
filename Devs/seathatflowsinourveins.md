@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [81, 115, 97, 71, 3, 0, 0, 8, 9, 1, 1, 4, 0]
+pushes_per_week: [103, 109, 97, 51, 3, 0, 0, 14, 4, 0, 1, 4, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 390
+    pushes: 386
     distinct_repos: 11
-    active_days: 37
+    active_days: 35
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 10.5405
-  repo_per_active_day: 0.2973
+  push_per_day: 11.0286
+  repo_per_active_day: 0.3143
   not_owned_ratio: 0.2727
   basename_concentration: 0.1818
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 390
+    pushes: 386
     distinct_repos: 11
-    pushes_per_repo: 35.4545
-    active_days: 37
+    pushes_per_repo: 35.0909
+    active_days: 35
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 37 active days in 90d — pass"
+  - "activity: 35 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "mac-sota-ecosystem"
@@ -114,6 +114,6 @@ repos:
 
 # seathatflowsinourveins
 
-390 pushes across 11 repositories on 37 active days in the last 90 days of public GitHub push activity.
+386 pushes across 11 repositories on 35 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/seathatflowsinourveins

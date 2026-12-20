@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [15, 56, 298, 9, 37, 0, 0, 0, 1, 1, 1, 0, 1]
+pushes_per_week: [41, 55, 270, 9, 37, 0, 0, 0, 2, 0, 1, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -30,18 +30,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 419
-    distinct_repos: 12
-    active_days: 30
+    pushes: 416
+    distinct_repos: 10
+    active_days: 29
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 13.9667
-  repo_per_active_day: 0.4000
+  push_per_day: 14.3448
+  repo_per_active_day: 0.3448
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0833
+  basename_concentration: 0.1000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 419
-    distinct_repos: 12
-    pushes_per_repo: 34.9167
-    active_days: 30
+    pushes: 416
+    distinct_repos: 10
+    pushes_per_repo: 41.6000
+    active_days: 29
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 30 active days in 90d — pass"
+  - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "MediaMatch"
@@ -149,6 +149,6 @@ repos:
 
 # swigerb
 
-419 pushes across 12 repositories on 30 active days in the last 90 days of public GitHub push activity.
+416 pushes across 10 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/swigerb

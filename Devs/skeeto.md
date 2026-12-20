@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "c6ad98147159ef5c"
-pushes_per_week: [2, 4, 3, 1, 2, 0, 0, 0, 1, 0, 1, 0, 0]
+pushes_per_week: [2, 3, 3, 1, 2, 0, 0, 0, 1, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
+    pushes: 13
     distinct_repos: 10
-    active_days: 12
+    active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.1667
-  repo_per_active_day: 0.8333
+  push_per_day: 1.1818
+  repo_per_active_day: 0.9091
   not_owned_ratio: 0.0000
   basename_concentration: 0.1000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
+    pushes: 13
     distinct_repos: 10
-    pushes_per_repo: 1.4000
-    active_days: 12
+    pushes_per_repo: 1.3000
+    active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "w64devkit"
@@ -129,6 +129,6 @@ repos:
 
 # skeeto
 
-14 pushes across 10 repositories on 12 active days in the last 90 days of public GitHub push activity.
+13 pushes across 10 repositories on 11 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/skeeto

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "820d99afe5e883a3"
-pushes_per_week: [3, 23, 10, 13, 28, 7, 3, 3, 0, 1, 0, 0, 0]
+pushes_per_week: [1, 26, 10, 10, 32, 3, 3, 3, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 91
+    pushes: 89
     distinct_repos: 8
-    active_days: 26
+    active_days: 25
     repos_not_owned: 6
     not_owned_basenames: 5
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.5000
-  repo_per_active_day: 0.3077
+  push_per_day: 3.5600
+  repo_per_active_day: 0.3200
   not_owned_ratio: 0.7500
   basename_concentration: 0.3750
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 91
+    pushes: 89
     distinct_repos: 8
-    pushes_per_repo: 11.3750
-    active_days: 26
+    pushes_per_repo: 11.1250
+    active_days: 25
     repos_not_owned: 6
     not_owned_basenames: 5
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "GameServer"
@@ -129,6 +129,6 @@ repos:
 
 # johnlanni
 
-91 pushes across 8 repositories on 26 active days in the last 90 days of public GitHub push activity.
+89 pushes across 8 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/johnlanni

@@ -18,7 +18,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "234088bc43763aa2"
@@ -30,7 +30,7 @@ provenance:
   - "d1946b21c02e5fa5"
   - "dae9f02535f7c22f"
   - "edb3a626875732de"
-pushes_per_week: [26, 83, 171, 114, 8, 10, 0, 1, 8, 9, 4, 0, 0]
+pushes_per_week: [32, 83, 259, 15, 18, 0, 0, 4, 11, 3, 4, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -47,22 +47,22 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 434
-    distinct_repos: 98
-    active_days: 41
+    pushes: 429
+    distinct_repos: 97
+    active_days: 40
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 10.5854
-  repo_per_active_day: 2.3902
-  not_owned_ratio: 0.0102
-  basename_concentration: 0.0204
+  push_per_day: 10.7250
+  repo_per_active_day: 2.4250
+  not_owned_ratio: 0.0103
+  basename_concentration: 0.0206
   shapes:
     - "mass_self_repo"
   shape_evidence:
-    - "98 distinct repos, 1 not owned (ratio 0.0102), 10.59 pushes per active day"
+    - "97 distinct repos, 1 not owned (ratio 0.0103), 10.72 pushes per active day"
   cleared_by: "e01-fixer"
   cleared_on: "2026-08-26"
   fork_provenance: null
@@ -85,16 +85,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 434
-    distinct_repos: 98
-    pushes_per_repo: 4.4286
-    active_days: 41
+    pushes: 429
+    distinct_repos: 97
+    pushes_per_repo: 4.4227
+    active_days: 40
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 10 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "last30days-skill"
@@ -218,6 +218,6 @@ repos:
 
 # mvanhorn
 
-434 pushes across 98 repositories on 41 active days in the last 90 days of public GitHub push activity.
+429 pushes across 97 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mvanhorn

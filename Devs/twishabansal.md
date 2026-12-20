@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "02eab667df448997"
-pushes_per_week: [15, 2, 1, 1, 3, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [14, 2, 1, 1, 3, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 23
+    pushes: 22
     distinct_repos: 5
-    active_days: 10
+    active_days: 9
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.3000
-  repo_per_active_day: 0.5000
+  push_per_day: 2.4444
+  repo_per_active_day: 0.5556
   not_owned_ratio: 1.0000
   basename_concentration: 0.4000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 23
+    pushes: 22
     distinct_repos: 5
-    pushes_per_repo: 4.6000
-    active_days: 10
+    pushes_per_repo: 4.4000
+    active_days: 9
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 10 active days in 90d — pass"
+  - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "twishabansal.github.io"
@@ -129,6 +129,6 @@ repos:
 
 # twishabansal
 
-23 pushes across 5 repositories on 10 active days in the last 90 days of public GitHub push activity.
+22 pushes across 5 repositories on 9 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/twishabansal

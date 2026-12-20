@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [23, 4, 7, 3, 9, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [15, 5, 7, 2, 10, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 47
+    pushes: 39
     distinct_repos: 10
     active_days: 16
     repos_not_owned: 4
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.9375
+  push_per_day: 2.4375
   repo_per_active_day: 0.6250
   not_owned_ratio: 0.4000
   basename_concentration: 0.1000
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 47
+    pushes: 39
     distinct_repos: 10
-    pushes_per_repo: 4.7000
+    pushes_per_repo: 3.9000
     active_days: 16
     repos_not_owned: 4
     not_owned_basenames: 4
@@ -186,6 +186,6 @@ repos:
 
 # zydo
 
-47 pushes across 10 repositories on 16 active days in the last 90 days of public GitHub push activity.
+39 pushes across 10 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/zydo

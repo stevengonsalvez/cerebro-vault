@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [30, 33, 23, 5, 11, 11, 1, 2, 0, 6, 0, 0, 0]
+pushes_per_week: [30, 37, 18, 3, 18, 4, 1, 2, 4, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 122
+    pushes: 119
     distinct_repos: 17
-    active_days: 32
+    active_days: 31
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.8125
-  repo_per_active_day: 0.5312
+  push_per_day: 3.8387
+  repo_per_active_day: 0.5484
   not_owned_ratio: 0.2353
   basename_concentration: 0.0588
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 122
+    pushes: 119
     distinct_repos: 17
-    pushes_per_repo: 7.1765
-    active_days: 32
+    pushes_per_repo: 7.0000
+    active_days: 31
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 32 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "weui-rails"
@@ -140,6 +140,6 @@ repos:
 
 # Eric-Guo
 
-122 pushes across 17 repositories on 32 active days in the last 90 days of public GitHub push activity.
+119 pushes across 17 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Eric-Guo

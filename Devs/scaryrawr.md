@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [8, 19, 3, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [10, 16, 3, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 34
+    pushes: 32
     distinct_repos: 9
-    active_days: 16
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.1250
-  repo_per_active_day: 0.5625
+  push_per_day: 2.1333
+  repo_per_active_day: 0.6000
   not_owned_ratio: 0.0000
   basename_concentration: 0.1111
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 34
+    pushes: 32
     distinct_repos: 9
-    pushes_per_repo: 3.7778
-    active_days: 16
+    pushes_per_repo: 3.5556
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "winwal"
@@ -134,6 +134,6 @@ repos:
 
 # scaryrawr
 
-34 pushes across 9 repositories on 16 active days in the last 90 days of public GitHub push activity.
+32 pushes across 9 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/scaryrawr

@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [19, 88, 52, 30, 18, 2, 8, 7, 15, 13, 7, 0, 0]
+pushes_per_week: [28, 76, 52, 29, 20, 0, 9, 11, 17, 6, 7, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 6
     not_owned_owners: 2
   "90d":
-    pushes: 259
+    pushes: 255
     distinct_repos: 32
-    active_days: 44
+    active_days: 42
     repos_not_owned: 31
     not_owned_basenames: 28
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 5.8864
-  repo_per_active_day: 0.7273
+  push_per_day: 6.0714
+  repo_per_active_day: 0.7619
   not_owned_ratio: 0.9688
   basename_concentration: 0.0938
   shapes: []
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 6
     not_owned_owners: 2
   "90d":
-    pushes: 259
+    pushes: 255
     distinct_repos: 32
-    pushes_per_repo: 8.0938
-    active_days: 44
+    pushes_per_repo: 7.9688
+    active_days: 42
     repos_not_owned: 31
     not_owned_basenames: 28
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 44 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "script"
@@ -130,6 +130,6 @@ repos:
 
 # charliermarsh
 
-259 pushes across 32 repositories on 44 active days in the last 90 days of public GitHub push activity.
+255 pushes across 32 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/charliermarsh

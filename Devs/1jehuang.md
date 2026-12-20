@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [50, 20, 12, 75, 40, 10, 2, 1, 4, 9, 0, 2, 1]
+pushes_per_week: [51, 9, 27, 58, 42, 7, 3, 1, 12, 0, 0, 3, 0]
 windows:
   "7d":
     pushes: 1
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 226
+    pushes: 213
     distinct_repos: 8
-    active_days: 38
+    active_days: 36
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.9474
-  repo_per_active_day: 0.2105
+  push_per_day: 5.9167
+  repo_per_active_day: 0.2222
   not_owned_ratio: 0.1250
   basename_concentration: 0.2500
   shapes: []
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 226
+    pushes: 213
     distinct_repos: 8
-    pushes_per_repo: 28.2500
-    active_days: 38
+    pushes_per_repo: 26.6250
+    active_days: 36
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 38 active days in 90d — pass"
+  - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "jcode"
@@ -156,6 +156,6 @@ repos:
 
 # 1jehuang
 
-226 pushes across 8 repositories on 38 active days in the last 90 days of public GitHub push activity.
+213 pushes across 8 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/1jehuang

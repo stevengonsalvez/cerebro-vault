@@ -9,14 +9,14 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "1be978947e68d1f2"
   - "98a2deac3e2f9725"
   - "9a8fde6cfa9ab68c"
   - "b949a65ff91f9791"
   - "e9879ff70aa53e1e"
-pushes_per_week: [4, 16, 3, 4, 5, 7, 0, 0, 1, 1, 0, 0, 0]
+pushes_per_week: [4, 14, 3, 4, 11, 1, 0, 0, 2, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -33,16 +33,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 41
+    pushes: 39
     distinct_repos: 9
-    active_days: 21
+    active_days: 19
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.9524
-  repo_per_active_day: 0.4286
+  push_per_day: 2.0526
+  repo_per_active_day: 0.4737
   not_owned_ratio: 0.0000
   basename_concentration: 0.1111
   shapes: []
@@ -69,16 +69,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 41
+    pushes: 39
     distinct_repos: 9
-    pushes_per_repo: 4.5556
-    active_days: 21
+    pushes_per_repo: 4.3333
+    active_days: 19
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 5 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "tui"
@@ -133,6 +133,6 @@ repos:
 
 # kfet
 
-41 pushes across 9 repositories on 21 active days in the last 90 days of public GitHub push activity.
+39 pushes across 9 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kfet

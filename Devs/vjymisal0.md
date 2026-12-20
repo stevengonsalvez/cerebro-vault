@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [9, 17, 5, 2, 0, 0, 0, 1, 0, 1, 3, 5, 2]
+pushes_per_week: [6, 17, 6, 1, 0, 0, 0, 1, 0, 1, 3, 5, 2]
 windows:
   "7d":
     pushes: 2
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 45
-    distinct_repos: 28
-    active_days: 18
+    pushes: 42
+    distinct_repos: 27
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.5000
-  repo_per_active_day: 1.5556
+  push_per_day: 2.4706
+  repo_per_active_day: 1.5882
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0357
+  basename_concentration: 0.0370
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 45
-    distinct_repos: 28
-    pushes_per_repo: 1.6071
-    active_days: 18
+    pushes: 42
+    distinct_repos: 27
+    pushes_per_repo: 1.5556
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 18 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "mcp-toolscore"
@@ -186,6 +186,6 @@ repos:
 
 # vjymisal0
 
-45 pushes across 28 repositories on 18 active days in the last 90 days of public GitHub push activity.
+42 pushes across 27 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/vjymisal0

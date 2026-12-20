@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "dffbb846389f9a26"
-pushes_per_week: [8, 2, 8, 4, 5, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [7, 2, 8, 4, 5, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 27
+    pushes: 26
     distinct_repos: 3
     active_days: 13
     repos_not_owned: 2
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.0769
+  push_per_day: 2.0000
   repo_per_active_day: 0.2308
   not_owned_ratio: 0.6667
   basename_concentration: 0.6667
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 27
+    pushes: 26
     distinct_repos: 3
-    pushes_per_repo: 9.0000
+    pushes_per_repo: 8.6667
     active_days: 13
     repos_not_owned: 2
     not_owned_basenames: 2
@@ -129,6 +129,6 @@ repos:
 
 # goldmedal
 
-27 pushes across 3 repositories on 13 active days in the last 90 days of public GitHub push activity.
+26 pushes across 3 repositories on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/goldmedal

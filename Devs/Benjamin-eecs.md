@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [13, 11, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [13, 10, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 32
-    distinct_repos: 2
-    active_days: 9
-    repos_not_owned: 2
+    pushes: 31
+    distinct_repos: 1
+    active_days: 8
+    repos_not_owned: 1
     not_owned_basenames: 1
-    not_owned_owners: 2
+    not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.5556
-  repo_per_active_day: 0.2222
+  push_per_day: 3.8750
+  repo_per_active_day: 0.1250
   not_owned_ratio: 1.0000
   basename_concentration: 1.0000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 32
-    distinct_repos: 2
-    pushes_per_repo: 16.0000
-    active_days: 9
-    repos_not_owned: 2
+    pushes: 31
+    distinct_repos: 1
+    pushes_per_repo: 31.0000
+    active_days: 8
+    repos_not_owned: 1
     not_owned_basenames: 1
-    not_owned_owners: 2
+    not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 9 active days in 90d — pass"
+  - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Benjamin-eecs"
@@ -97,6 +97,6 @@ repos:
 
 # Benjamin-eecs
 
-32 pushes across 2 repositories on 9 active days in the last 90 days of public GitHub push activity.
+31 pushes across 1 repository on 8 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Benjamin-eecs

@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "0a8884baa5f55aa6"
   - "2a7f0fddd2dac162"
-pushes_per_week: [65, 164, 92, 113, 132, 82, 0, 7, 13, 14, 4, 10, 7]
+pushes_per_week: [85, 153, 76, 107, 190, 21, 0, 12, 17, 5, 5, 11, 5]
 windows:
   "7d":
     pushes: 7
@@ -32,22 +32,22 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 15
   "90d":
-    pushes: 703
-    distinct_repos: 37
-    active_days: 53
-    repos_not_owned: 36
+    pushes: 687
+    distinct_repos: 36
+    active_days: 51
+    repos_not_owned: 35
     not_owned_basenames: 5
-    not_owned_owners: 33
+    not_owned_owners: 32
 automation:
   state: "clear"
-  push_per_day: 13.2642
-  repo_per_active_day: 0.6981
-  not_owned_ratio: 0.9730
-  basename_concentration: 0.8919
+  push_per_day: 13.4706
+  repo_per_active_day: 0.7059
+  not_owned_ratio: 0.9722
+  basename_concentration: 0.8889
   shapes:
     - "fork_farm_third_party"
   shape_evidence:
-    - "basename concentration 0.8919 (33 of 37 repos share one basename), 36 not owned across 5 basenames — 5 of 5 sampled repos resolved; 5 fork somebody else's repo; upstreams: stablyai/orca"
+    - "basename concentration 0.8889 (32 of 36 repos share one basename), 35 not owned across 5 basenames — 5 of 5 sampled repos resolved; 5 fork somebody else's repo; upstreams: stablyai/orca"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance:
@@ -84,16 +84,16 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 15
   "90d":
-    pushes: 703
-    distinct_repos: 37
-    pushes_per_repo: 19.0000
-    active_days: 53
-    repos_not_owned: 36
+    pushes: 687
+    distinct_repos: 36
+    pushes_per_repo: 19.0833
+    active_days: 51
+    repos_not_owned: 35
     not_owned_basenames: 5
-    not_owned_owners: 33
+    not_owned_owners: 32
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 53 active days in 90d — pass"
+  - "activity: 51 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "orca-mirror"
@@ -148,6 +148,6 @@ repos:
 
 # nwparker
 
-703 pushes across 37 repositories on 53 active days in the last 90 days of public GitHub push activity.
+687 pushes across 36 repositories on 51 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nwparker

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [18, 28, 13, 9, 13, 5, 1, 0, 1, 1, 0, 0, 1]
+pushes_per_week: [16, 28, 18, 3, 17, 1, 1, 0, 2, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 90
-    distinct_repos: 14
-    active_days: 33
+    pushes: 87
+    distinct_repos: 13
+    active_days: 31
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.7273
-  repo_per_active_day: 0.4242
+  push_per_day: 2.8065
+  repo_per_active_day: 0.4194
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0714
+  basename_concentration: 0.0769
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 90
-    distinct_repos: 14
-    pushes_per_repo: 6.4286
-    active_days: 33
+    pushes: 87
+    distinct_repos: 13
+    pushes_per_repo: 6.6923
+    active_days: 31
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 33 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ai-memory-ui"
@@ -137,6 +137,6 @@ repos:
 
 # djalmajr
 
-90 pushes across 14 repositories on 33 active days in the last 90 days of public GitHub push activity.
+87 pushes across 13 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/djalmajr

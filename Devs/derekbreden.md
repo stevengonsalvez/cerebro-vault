@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [67, 41, 38, 18, 18, 29, 1, 3, 7, 8, 1, 0, 2]
+pushes_per_week: [43, 57, 23, 13, 40, 7, 2, 5, 7, 5, 1, 0, 2]
 windows:
   "7d":
     pushes: 2
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 233
+    pushes: 205
     distinct_repos: 2
-    active_days: 41
+    active_days: 40
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 5.6829
-  repo_per_active_day: 0.0488
+  push_per_day: 5.1250
+  repo_per_active_day: 0.0500
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 233
+    pushes: 205
     distinct_repos: 2
-    pushes_per_repo: 116.5000
-    active_days: 41
+    pushes_per_repo: 102.5000
+    active_days: 40
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "gametable"
@@ -129,6 +129,6 @@ repos:
 
 # derekbreden
 
-233 pushes across 2 repositories on 41 active days in the last 90 days of public GitHub push activity.
+205 pushes across 2 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/derekbreden

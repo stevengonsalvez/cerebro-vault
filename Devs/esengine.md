@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "b5590ec052a4f771"
-pushes_per_week: [78, 130, 56, 123, 41, 11, 2, 0, 3, 5, 3, 0, 0]
+pushes_per_week: [112, 108, 76, 86, 46, 4, 2, 2, 5, 1, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 452
+    pushes: 445
     distinct_repos: 8
-    active_days: 42
+    active_days: 41
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 10.7619
-  repo_per_active_day: 0.1905
+  push_per_day: 10.8537
+  repo_per_active_day: 0.1951
   not_owned_ratio: 0.5000
   basename_concentration: 0.6250
   shapes:
@@ -81,16 +81,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 452
+    pushes: 445
     distinct_repos: 8
-    pushes_per_repo: 56.5000
-    active_days: 42
+    pushes_per_repo: 55.6250
+    active_days: 41
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 42 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "estella"
@@ -163,6 +163,6 @@ repos:
 
 # esengine
 
-452 pushes across 8 repositories on 42 active days in the last 90 days of public GitHub push activity.
+445 pushes across 8 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/esengine

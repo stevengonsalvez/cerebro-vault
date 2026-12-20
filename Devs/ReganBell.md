@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-20T07:05:04.988532+00:00"
 provenance:
   - "872178780cb4ed91"
-pushes_per_week: [15, 27, 23, 31, 33, 29, 3, 0, 0, 0, 0, 1, 1]
+pushes_per_week: [13, 27, 23, 31, 34, 28, 3, 0, 0, 0, 0, 1, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 163
+    pushes: 161
     distinct_repos: 1
     active_days: 24
     repos_not_owned: 1
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.7917
+  push_per_day: 6.7083
   repo_per_active_day: 0.0417
   not_owned_ratio: 1.0000
   basename_concentration: 1.0000
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 163
+    pushes: 161
     distinct_repos: 1
-    pushes_per_repo: 163.0000
+    pushes_per_repo: 161.0000
     active_days: 24
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -129,6 +129,6 @@ repos:
 
 # ReganBell
 
-163 pushes across 1 repository on 24 active days in the last 90 days of public GitHub push activity.
+161 pushes across 1 repository on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ReganBell
