@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [10, 3, 11, 10, 6, 0, 0, 0, 5, 1, 0, 1, 0]
+pushes_per_week: [10, 10, 9, 6, 5, 0, 0, 0, 5, 1, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,9 +22,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 7
-    distinct_repos: 3
-    active_days: 3
+    pushes: 2
+    distinct_repos: 2
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -57,10 +57,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 7
-    distinct_repos: 3
-    pushes_per_repo: 2.3333
-    active_days: 3
+    pushes: 2
+    distinct_repos: 2
+    pushes_per_repo: 1.0000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -77,6 +77,30 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "mikage"
+    title: "mikage"
+    description: "A native control plane for coding agents"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "portage"
+    title: "portage"
+    description: "A shared history for all of your coding agents"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-19"
+  - name: "just-lsp"
+    title: "just-lsp"
+    description: "A language server for just"
+    language: "Rust"
+    topics: []
+    stars_fact: 368
+    first_seen: null
+    last_push: "2026-12-21"
   - name: "usernames"
     title: "usernames"
     description: "A collection of rare and inactive GitHub usernames"
@@ -87,22 +111,6 @@ repos:
     stars_fact: 135
     first_seen: null
     last_push: "2021-08-22"
-  - name: "just-lsp"
-    title: "just-lsp"
-    description: "A language server for just"
-    language: "Rust"
-    topics: []
-    stars_fact: 366
-    first_seen: null
-    last_push: "2026-12-11"
-  - name: "langue"
-    title: "langue"
-    description: "A language workbench that turns grammars into language servers"
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-08"
   - name: "proust"
     title: "proust"
     description: "A learning tool"
@@ -119,14 +127,6 @@ repos:
     stars_fact: 3
     first_seen: null
     last_push: "2026-02-22"
-  - name: "mikage"
-    title: "mikage"
-    description: "A native mobile client for remote terminal sessions"
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-05"
 ---
 
 # terror

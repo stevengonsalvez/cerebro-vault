@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [42, 32, 13, 2, 9, 0, 0, 0, 1, 0, 1, 0, 0]
+pushes_per_week: [53, 22, 13, 1, 8, 0, 0, 0, 1, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 100
+    pushes: 99
     distinct_repos: 15
     active_days: 25
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.0000
+  push_per_day: 3.9600
   repo_per_active_day: 0.6000
   not_owned_ratio: 0.0000
   basename_concentration: 0.0667
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 100
+    pushes: 99
     distinct_repos: 15
-    pushes_per_repo: 6.6667
+    pushes_per_repo: 6.6000
     active_days: 25
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -77,22 +77,55 @@ reasons:
   - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "department-of-death"
-    title: "department-of-death"
-    description: "Death is a team effort. A darkly comic incremental browser game about automating the afterlife."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
+  - name: "parllama"
+    title: "parllama"
+    description: "TUI for Ollama and other LLM providers"
+    language: "Python"
+    topics:
+      - "ai"
+      - "anthropic"
+      - "gemini"
+      - "ollama"
+      - "ollama-tui"
+      - "openai"
+      - "python"
+      - "terminal"
+      - "tui"
+    stars_fact: 502
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-10-16"
+  - name: "parvitar"
+    title: "parvitar"
+    description: null
+    language: "Swift"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-20"
   - name: "claude-office"
     title: "claude-office"
     description: "Real-time pixel art office simulation that visualizes Claude Code operations"
     language: "TypeScript"
     topics: []
-    stars_fact: 636
+    stars_fact: 642
     first_seen: null
     last_push: "2026-12-08"
+  - name: "par-game-saves"
+    title: "par-game-saves"
+    description: "Local-first browser game saves with Google login and revision checks for par-rt-db"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "department-of-death"
+    title: "department-of-death"
+    description: "Death is a team effort. A darkly comic incremental browser game about automating the afterlife."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-15"
   - name: "termflix"
     title: "termflix"
     description: "Terminal animation player with 43 procedurally generated animations, multiple render modes, and true color support"
@@ -100,38 +133,11 @@ repos:
     topics: []
     stars_fact: 95
     first_seen: null
-    last_push: "2026-09-30"
-  - name: "roku-fishtank"
-    title: "roku-fishtank"
-    description: null
-    language: "Brightscript"
-    topics: []
-    stars_fact: 15
-    first_seen: null
-    last_push: "2026-12-12"
-  - name: "pdf_ingest"
-    title: "pdf_ingest"
-    description: "AWS solution to perform AI vision OCR on PDFs uploaded to S3"
-    language: "Python"
-    topics: []
-    stars_fact: 10
-    first_seen: null
-    last_push: "2026-01-27"
-  - name: "auto_tool_agent"
-    title: "auto_tool_agent"
-    description: "AI agent that can create its own tools"
-    language: "Python"
-    topics:
-      - "agent"
-      - "ai"
-      - "python"
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-01-30"
+    last_push: "2026-12-18"
 ---
 
 # paulrobello
 
-100 pushes across 15 repositories on 25 active days in the last 90 days of public GitHub push activity.
+99 pushes across 15 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/paulrobello

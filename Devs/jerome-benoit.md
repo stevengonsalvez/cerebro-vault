@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [66, 45, 23, 10, 13, 2, 1, 2, 4, 2, 2, 2, 0]
+pushes_per_week: [73, 47, 18, 6, 13, 0, 1, 2, 5, 1, 2, 2, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 10
-    distinct_repos: 8
-    active_days: 8
+    pushes: 8
+    distinct_repos: 6
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 172
+    pushes: 170
     distinct_repos: 19
-    active_days: 39
+    active_days: 38
     repos_not_owned: 7
     not_owned_basenames: 6
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 4.4103
-  repo_per_active_day: 0.4872
+  push_per_day: 4.4737
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.3684
   basename_concentration: 0.1579
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 10
-    distinct_repos: 8
-    pushes_per_repo: 1.2500
-    active_days: 8
+    pushes: 8
+    distinct_repos: 6
+    pushes_per_repo: 1.3333
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 172
+    pushes: 170
     distinct_repos: 19
-    pushes_per_repo: 9.0526
-    active_days: 39
+    pushes_per_repo: 8.9474
+    active_days: 38
     repos_not_owned: 7
     not_owned_basenames: 6
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 39 active days in 90d — pass"
+  - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "freqai-strategies"
@@ -133,6 +133,6 @@ repos:
 
 # jerome-benoit
 
-172 pushes across 19 repositories on 39 active days in the last 90 days of public GitHub push activity.
+170 pushes across 19 repositories on 38 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jerome-benoit

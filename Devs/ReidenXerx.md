@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [59, 45, 9, 4, 2, 0, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [61, 44, 10, 1, 2, 0, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 120
+    pushes: 119
     distinct_repos: 15
-    active_days: 22
+    active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 5.4545
-  repo_per_active_day: 0.6818
+  push_per_day: 5.6667
+  repo_per_active_day: 0.7143
   not_owned_ratio: 0.0000
   basename_concentration: 0.0667
   shapes: []
@@ -65,26 +65,18 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 120
+    pushes: 119
     distinct_repos: 15
-    pushes_per_repo: 8.0000
-    active_days: 22
+    pushes_per_repo: 7.9333
+    active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "case-study-scraper-poc"
-    title: "case-study-scraper-poc"
-    description: "PoC: bulk-find case studies on company websites and extract client names at low LLM cost"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-11"
   - name: "herdr-editor"
     title: "herdr-editor"
     description: "Herdr mod: an editor pane with file tabs beside your agents. ⌘S never overwrites an agent's changes; word wrap, format, go to line, Markdown preview."
@@ -92,9 +84,25 @@ repos:
     topics:
       - "herdr"
       - "herdr-mod"
-    stars_fact: 5
+    stars_fact: 6
     first_seen: null
     last_push: "2026-11-16"
+  - name: "omarchy-omagram"
+    title: "omarchy-omagram"
+    description: "Omagram: an unofficial Telegram client that lives in your Omarchy desktop. Reply from the bar with voice, round video or stickers, know who wrote by a sound of their own, act on notifications. Built on TDLib; not affiliated with Telegram."
+    language: "Python"
+    topics:
+      - "hyprland"
+      - "messenger"
+      - "omarchy"
+      - "omarchy-plugin"
+      - "quickshell"
+      - "tdlib"
+      - "telegram-client"
+      - "wayland"
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "omarchy-emoji-picker"
     title: "omarchy-emoji-picker"
     description: "Emoji, symbols, kaomoji and GIFs for Omarchy — typed straight into the focused app. Searches English, Ukrainian and Russian at once."
@@ -107,9 +115,17 @@ repos:
       - "omarchy-plugin"
       - "quickshell"
       - "wayland"
-    stars_fact: 4
+    stars_fact: 5
     first_seen: null
     last_push: "2026-10-16"
+  - name: "case-study-scraper-poc"
+    title: "case-study-scraper-poc"
+    description: "PoC: bulk-find case studies on company websites and extract client names at low LLM cost"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "bearing"
     title: "bearing"
     description: "Your tests catch code that breaks; nothing catches an agent that has drifted about what the code means. A toolbelt for developers who already work with coding agents: north-stars that outrank stale docs, memory kept true, a task-core that survives compaction, ast-grep with its traps, review when you ask. No gates. Claude Code, Zed, Codex."
@@ -142,23 +158,10 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-16"
-  - name: "lowgear"
-    title: "lowgear"
-    description: "Menu bar app for Apple Silicon Macs: keep dev servers, indexers and other background work on the efficiency cores, by rules that persist."
-    language: "Swift"
-    topics:
-      - "apple-silicon"
-      - "efficiency-cores"
-      - "macos"
-      - "menu-bar"
-      - "swiftui"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-02"
 ---
 
 # ReidenXerx
 
-120 pushes across 15 repositories on 22 active days in the last 90 days of public GitHub push activity.
+119 pushes across 15 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ReidenXerx

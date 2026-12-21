@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "beef767476532531"
-pushes_per_week: [3, 6, 5, 3, 3, 0, 1, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 5, 5, 3, 2, 0, 1, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 22
+    pushes: 21
     distinct_repos: 1
-    active_days: 19
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.1579
-  repo_per_active_day: 0.0526
+  push_per_day: 1.1667
+  repo_per_active_day: 0.0556
   not_owned_ratio: 0.0000
   basename_concentration: 1.0000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 22
+    pushes: 21
     distinct_repos: 1
-    pushes_per_repo: 22.0000
-    active_days: 19
+    pushes_per_repo: 21.0000
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "claude-code-best-practice"
@@ -102,23 +102,9 @@ repos:
       - "pakistan"
       - "pakistani-developer"
       - "vibe-coding"
-    stars_fact: 69846
+    stars_fact: 74560
     first_seen: "2026-06-26T06:00:06.940898+00:00"
-    last_push: "2026-12-13"
-  - name: "claude-code-status-line"
-    title: "claude-code-status-line"
-    description: "A custom status line script for Claude Code that displays context window usage, git status, and model information."
-    language: "Shell"
-    topics:
-      - "agentic-development"
-      - "agents"
-      - "ai"
-      - "claude"
-      - "claude-code"
-      - "pakistan"
-    stars_fact: 65
-    first_seen: null
-    last_push: "2026-05-22"
+    last_push: "2026-12-21"
   - name: "codex-cli-best-practice"
     title: "codex-cli-best-practice"
     description: "from vibe coding to agentic engineering - practice makes codex perfect"
@@ -144,7 +130,7 @@ repos:
       - "pakistan"
       - "pakistani-developer"
       - "vibe-coding"
-    stars_fact: 1053
+    stars_fact: 1071
     first_seen: null
     last_push: "2026-11-23"
   - name: "claude-code-hooks"
@@ -172,37 +158,51 @@ repos:
       - "pakistan"
       - "pakistani-developer"
       - "vibe-coding"
-    stars_fact: 577
+    stars_fact: 581
     first_seen: null
     last_push: "2026-06-04"
-  - name: "claude-code-multi-agent-orchestrartion"
-    title: "claude-code-multi-agent-orchestrartion"
-    description: "multi agent orchestrartion using claude code cli"
+  - name: "ralph-wiggum-self-evolving-loop"
+    title: "ralph-wiggum-self-evolving-loop"
+    description: "a ralph wiggum self evolving loop that generates questions designed to break modern LLMs"
     language: "Python"
     topics: []
-    stars_fact: 11
+    stars_fact: 51
     first_seen: null
-    last_push: "2026-04-18"
-  - name: "draw-json-architecture-skill"
-    title: "draw-json-architecture-skill"
-    description: "A skill that explains any code architecture as an interactive viewer — Graph + JSON + HTML, 100% driven by JSON — and saves the self-contained `.html` to your repo's root `architecture/` folder."
-    language: "HTML"
+    last_push: "2026-05-02"
+  - name: "gemini-cli-hooks"
+    title: "gemini-cli-hooks"
+    description: "gemini cli hooks - adding voice on each hook"
+    language: "Python"
     topics:
+      - "agentic"
+      - "agentic-engineering"
+      - "agentic-workflows"
       - "ai"
-      - "ai-skills"
-      - "claude"
-      - "claude-code"
-      - "codex"
-      - "codex-cli"
+      - "gemini"
+      - "google"
       - "pakistan"
-      - "skilla"
+      - "vibe-coding"
     stars_fact: 14
     first_seen: null
-    last_push: "2026-06-01"
+    last_push: "2026-05-26"
+  - name: "gemini-cli-best-practice"
+    title: "gemini-cli-best-practice"
+    description: "from vibe coding to agentic engineering - practice makes gemini perfect"
+    language: "Python"
+    topics:
+      - "agentic-ai"
+      - "agentic-engineering"
+      - "agentic-workflows"
+      - "ai"
+      - "pakistan"
+      - "vibe-coding"
+    stars_fact: 91
+    first_seen: null
+    last_push: "2026-05-26"
 ---
 
 # shanraisshan
 
-22 pushes across 1 repository on 19 active days in the last 90 days of public GitHub push activity.
+21 pushes across 1 repository on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/shanraisshan

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "61a57c93de29a252"
 pushes_per_week: [21, 1, 21, 0, 3, 0, 0, 0, 0, 0, 0, 1, 0]
@@ -84,37 +84,27 @@ repos:
     topics:
       - "ai"
       - "mcp"
-    stars_fact: 99118
+    stars_fact: 99424
     first_seen: "2026-08-31T06:00:05.900744+00:00"
-    last_push: "2026-12-12"
+    last_push: "2026-12-16"
   - name: "awesome-remote-mcp-servers"
     title: "awesome-remote-mcp-servers"
     description: "A collection of remote MCP servers."
     language: null
     topics:
       - "mcp"
-    stars_fact: 5579
+    stars_fact: 6299
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2026-12-20"
   - name: "mcp-remote"
     title: "mcp-remote"
     description: "Connect an MCP Client that only supports local (stdio) servers to a Remote MCP Server."
     language: "TypeScript"
     topics:
       - "mcp"
-    stars_fact: 1702
+    stars_fact: 1711
     first_seen: null
-    last_push: "2026-12-11"
-  - name: "awesome-mcp-clients"
-    title: "awesome-mcp-clients"
-    description: "A collection of MCP clients."
-    language: null
-    topics:
-      - "clients"
-      - "mcp"
-    stars_fact: 6663
-    first_seen: null
-    last_push: "2026-06-07"
+    last_push: "2026-12-17"
   - name: "awesome-mcp-devtools"
     title: "awesome-mcp-devtools"
     description: "A curated list of developer tools, SDKs, libraries, and testing utilities for Model Context Protocol (MCP) server development."
@@ -122,17 +112,25 @@ repos:
     topics:
       - "devtools"
       - "mcp"
-    stars_fact: 492
+    stars_fact: 494
     first_seen: null
     last_push: "2026-08-04"
-  - name: "fastmcp"
-    title: "fastmcp"
-    description: "A TypeScript framework for building MCP servers."
-    language: "TypeScript"
+  - name: "awesome-mcp-clients"
+    title: "awesome-mcp-clients"
+    description: "A collection of MCP clients."
+    language: null
     topics:
+      - "clients"
       - "mcp"
-      - "sse"
-    stars_fact: 3293
+    stars_fact: 6670
+    first_seen: null
+    last_push: "2026-06-07"
+  - name: "mcp-proxy"
+    title: "mcp-proxy"
+    description: "A TypeScript streamable HTTP and SSE proxy for MCP servers that use stdio transport."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 300
     first_seen: null
     last_push: "2026-12-12"
 ---

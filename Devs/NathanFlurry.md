@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "335e94a0914635a1"
-pushes_per_week: [12, 8, 3, 13, 8, 0, 0, 0, 4, 0, 0, 0, 0]
+pushes_per_week: [9, 8, 6, 10, 8, 0, 0, 0, 4, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 48
+    pushes: 45
     distinct_repos: 10
-    active_days: 15
+    active_days: 14
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.2000
-  repo_per_active_day: 0.6667
+  push_per_day: 3.2143
+  repo_per_active_day: 0.7143
   not_owned_ratio: 1.0000
   basename_concentration: 0.1000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 48
+    pushes: 45
     distinct_repos: 10
-    pushes_per_repo: 4.8000
-    active_days: 15
+    pushes_per_repo: 4.5000
+    active_days: 14
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "VisualProgrammingLanguage"
@@ -137,6 +137,6 @@ repos:
 
 # NathanFlurry
 
-48 pushes across 10 repositories on 15 active days in the last 90 days of public GitHub push activity.
+45 pushes across 10 repositories on 14 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/NathanFlurry

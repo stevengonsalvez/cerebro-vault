@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [10, 22, 19, 3, 12, 0, 1, 0, 3, 1, 0, 1, 0]
+pushes_per_week: [12, 25, 14, 5, 10, 0, 1, 3, 0, 1, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,42 @@ reasons:
   - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ff2mpv"
+    title: "ff2mpv"
+    description: "A Firefox/Chrome add-on for playing URLs in mpv."
+    language: "PowerShell"
+    topics:
+      - "addon"
+      - "browser-extension"
+      - "chrome-extension"
+      - "firefox-extension"
+      - "hacktoberfest"
+      - "mpv"
+      - "webextension"
+    stars_fact: 657
+    first_seen: null
+    last_push: "2026-10-08"
+  - name: "tiller"
+    title: "tiller"
+    description: "Tiller Tills TILs"
+    language: "Rust"
+    topics:
+      - "static-site-generator"
+      - "til"
+      - "today-i-learned"
+    stars_fact: 15
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "dotfiles"
+    title: "dotfiles"
+    description: "Configuration files, with some information removed."
+    language: "Shell"
+    topics:
+      - "dotfiles"
+      - "shell"
+    stars_fact: 14
+    first_seen: null
+    last_push: "2025-06-30"
   - name: "steg86"
     title: "steg86"
     description: "Hiding messages in x86 programs using semantic duals"
@@ -103,22 +139,7 @@ repos:
       - "x25519"
     stars_fact: 97
     first_seen: null
-    last_push: "2026-11-02"
-  - name: "ff2mpv"
-    title: "ff2mpv"
-    description: "A Firefox/Chrome add-on for playing URLs in mpv."
-    language: "PowerShell"
-    topics:
-      - "addon"
-      - "browser-extension"
-      - "chrome-extension"
-      - "firefox-extension"
-      - "hacktoberfest"
-      - "mpv"
-      - "webextension"
-    stars_fact: 654
-    first_seen: null
-    last_push: "2026-10-08"
+    last_push: "2026-12-15"
   - name: "toml2json"
     title: "toml2json"
     description: "A very small CLI for converting TOML to JSON"
@@ -130,26 +151,7 @@ repos:
       - "toml"
     stars_fact: 103
     first_seen: null
-    last_push: "2026-12-11"
-  - name: "vulnbrocards.com"
-    title: "vulnbrocards.com"
-    description: "The content behind vulnbrocards.com"
-    language: null
-    topics:
-      - "security"
-    stars_fact: 11
-    first_seen: null
-    last_push: "2026-12-09"
-  - name: "ordered_enum"
-    title: "ordered_enum"
-    description: "Totally ordered enums for Python."
-    language: "Python"
-    topics:
-      - "enum"
-      - "python"
-    stars_fact: 32
-    first_seen: null
-    last_push: "2026-10-28"
+    last_push: "2026-12-18"
 ---
 
 # woodruffw

@@ -11,12 +11,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "6eb73169f84ce43f"
   - "98255810d4c42dd8"
   - "d17b0500bab017de"
-pushes_per_week: [11, 7, 1, 2, 9, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [12, 5, 1, 2, 9, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -33,18 +33,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 30
-    distinct_repos: 3
-    active_days: 13
-    repos_not_owned: 3
+    pushes: 29
+    distinct_repos: 2
+    active_days: 12
+    repos_not_owned: 2
     not_owned_basenames: 2
-    not_owned_owners: 3
+    not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.3077
-  repo_per_active_day: 0.2308
+  push_per_day: 2.4167
+  repo_per_active_day: 0.1667
   not_owned_ratio: 1.0000
-  basename_concentration: 0.6667
+  basename_concentration: 0.5000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -69,16 +69,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 30
-    distinct_repos: 3
-    pushes_per_repo: 10.0000
-    active_days: 13
-    repos_not_owned: 3
+    pushes: 29
+    distinct_repos: 2
+    pushes_per_repo: 14.5000
+    active_days: 12
+    repos_not_owned: 2
     not_owned_basenames: 2
-    not_owned_owners: 3
+    not_owned_owners: 2
 reasons:
   - "provenance: 3 vault signal(s) — pass"
-  - "activity: 13 active days in 90d — pass"
+  - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "literate-engine"
@@ -101,6 +101,6 @@ repos:
 
 # drew
 
-30 pushes across 3 repositories on 13 active days in the last 90 days of public GitHub push activity.
+29 pushes across 2 repositories on 12 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/drew

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [21, 18, 1, 3, 4, 1, 3, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [19, 18, 3, 1, 5, 0, 3, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 51
+    pushes: 49
     distinct_repos: 7
     active_days: 18
     repos_not_owned: 3
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.8333
+  push_per_day: 2.7222
   repo_per_active_day: 0.3889
   not_owned_ratio: 0.4286
   basename_concentration: 0.1429
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 51
+    pushes: 49
     distinct_repos: 7
-    pushes_per_repo: 7.2857
+    pushes_per_repo: 7.0000
     active_days: 18
     repos_not_owned: 3
     not_owned_basenames: 3
@@ -129,6 +129,6 @@ repos:
 
 # KRRT7
 
-51 pushes across 7 repositories on 18 active days in the last 90 days of public GitHub push activity.
+49 pushes across 7 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/KRRT7

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [1, 1, 3, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 2, 3, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,24 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "apple-neural-engine-field-guide"
+    title: "apple-neural-engine-field-guide"
+    description: "Reverse-engineering field guide for Apple Neural Engine (ANE) — hardware constraints, IOSurface layout, MIL programming, and undocumented behavior."
+    language: "C++"
+    topics:
+      - "ane"
+      - "apple-neural-engine"
+      - "apple-silicon"
+      - "coreml"
+      - "documentation"
+      - "ios"
+      - "machine-learning"
+      - "macos"
+      - "neural-engine"
+      - "reverse-engineering"
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-04-25"
   - name: "unifi-family"
     title: "unifi-family"
     description: "CLI over the official UniFi Network Integration API to allow/block websites per device or person, on custom schedules — built for family/parental controls."
@@ -108,7 +126,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-10-19"
+    last_push: "2026-12-19"
   - name: "pi-boss"
     title: "pi-boss"
     description: "Spawn and manage sub-agents in visible tmux panes — the orchestrator that makes multi-agent boss mode work for pi coding agent."
@@ -134,14 +152,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-09-20"
-  - name: "flyiverse"
-    title: "flyiverse"
-    description: null
-    language: "Astro"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-10"
 ---
 
 # skyfallsin

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "1f49d0119cedbc84"
-pushes_per_week: [0, 1, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 3, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,19 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "agent_harness_course"
+    title: "agent_harness_course"
+    description: "Technical companion to the O'Reilly Harness Engineering for AI Agents workshop"
+    language: "Jupyter Notebook"
+    topics:
+      - "agent-memory"
+      - "ai-agents"
+      - "harness-engineering"
+      - "langgraph"
+      - "python"
+    stars_fact: 53
+    first_seen: null
+    last_push: "2026-11-23"
   - name: "memorizz"
     title: "memorizz"
     description: "MemoRizz: A Python library serving as a memory layer for AI applications. Leverages popular databases and storage solutions to optimize memory usage. Provides utility classes and methods for efficient data management."
@@ -90,9 +103,9 @@ repos:
       - "oracle-database"
       - "python"
       - "semantic-search"
-    stars_fact: 804
+    stars_fact: 803
     first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-21"
   - name: "agent_memory_course"
     title: "agent_memory_course"
     description: null
@@ -109,19 +122,6 @@ repos:
     stars_fact: 8
     first_seen: null
     last_push: "2026-11-28"
-  - name: "agent_harness_course"
-    title: "agent_harness_course"
-    description: "Technical companion to the O'Reilly Harness Engineering for AI Agents workshop"
-    language: "Jupyter Notebook"
-    topics:
-      - "agent-memory"
-      - "ai-agents"
-      - "harness-engineering"
-      - "langgraph"
-      - "python"
-    stars_fact: 52
-    first_seen: null
-    last_push: "2026-11-23"
   - name: "continual_learning"
     title: "continual_learning"
     description: "Companion notebooks and data for the O'Reilly courses Build Self-Improving Agents with Memory, Traces, and Skills, and Continual Learning Beyond the Context Window"
@@ -137,7 +137,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-20"
 ---
 
 # RichmondAlake

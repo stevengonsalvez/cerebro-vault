@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [21, 4, 7, 15, 6, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [23, 5, 11, 10, 6, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,20 @@ reasons:
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "git-secret"
+    title: "git-secret"
+    description: ":busts_in_silhouette: A bash-tool to store your private data inside a git repository."
+    language: "Shell"
+    topics:
+      - "encryption"
+      - "git"
+      - "git-addons"
+      - "git-secret"
+      - "gpg"
+      - "secret-management"
+    stars_fact: 4065
+    first_seen: null
+    last_push: "2026-12-21"
   - name: "awesome-cryptography"
     title: "awesome-cryptography"
     description: "A curated list of cryptography resources and links."
@@ -88,7 +102,7 @@ repos:
       - "cryptography"
       - "encryption"
       - "list"
-    stars_fact: 7239
+    stars_fact: 7249
     first_seen: null
     last_push: "2026-07-15"
   - name: "dotfiles"
@@ -106,7 +120,7 @@ repos:
       - "python"
       - "vscode"
       - "zsh"
-    stars_fact: 994
+    stars_fact: 996
     first_seen: null
     last_push: "2026-10-31"
   - name: "ship-it-boardgame"
@@ -119,9 +133,9 @@ repos:
       - "print-and-play"
       - "tabletop"
       - "tabletop-simulator"
-    stars_fact: 234
+    stars_fact: 233
     first_seen: null
-    last_push: "2026-11-25"
+    last_push: "2026-12-21"
   - name: "the-best-python-course"
     title: "the-best-python-course"
     description: "Все необходимые материалы для \"Лучшего курса по Питону\""
@@ -136,20 +150,6 @@ repos:
     stars_fact: 324
     first_seen: null
     last_push: "2026-07-21"
-  - name: "git-secret"
-    title: "git-secret"
-    description: ":busts_in_silhouette: A bash-tool to store your private data inside a git repository."
-    language: "Shell"
-    topics:
-      - "encryption"
-      - "git"
-      - "git-addons"
-      - "git-secret"
-      - "gpg"
-      - "secret-management"
-    stars_fact: 4064
-    first_seen: null
-    last_push: "2026-09-28"
   - name: "sobole-zsh-theme"
     title: "sobole-zsh-theme"
     description: "Minimalistic zsh theme inspired by the old-fashioned hobbies."

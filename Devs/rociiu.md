@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "5c1db9239c15fa63"
-pushes_per_week: [0, 0, 3, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 4, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -91,9 +91,27 @@ repos:
       - "self-hosted"
       - "typescript"
       - "workers-ai"
-    stars_fact: 1502
+    stars_fact: 1505
     first_seen: "2026-10-11T06:01:22.164700+00:00"
-    last_push: "2026-12-09"
+    last_push: "2026-12-21"
+  - name: "ucp-ruby"
+    title: "ucp-ruby"
+    description: "A specification-driven Ruby SDK for the Universal Commerce Protocol (UCP), with generated models, schema validation, and idiomatic Ruby APIs for agentic commerce."
+    language: "Ruby"
+    topics:
+      - "agentic-commerce"
+      - "ai-agents"
+      - "ecommerce"
+      - "json-schema"
+      - "openapi"
+      - "ruby"
+      - "rubygem"
+      - "sdk"
+      - "ucp"
+      - "universal-commerce-protocol"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "homebrew-tap"
     title: "homebrew-tap"
     description: null
@@ -126,14 +144,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-08-31"
-  - name: "mcploom"
-    title: "mcploom"
-    description: null
-    language: "Go"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-08-28"
 ---
 
 # rociiu

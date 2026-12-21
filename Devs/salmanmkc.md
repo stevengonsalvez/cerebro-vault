@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "1f49d0119cedbc84"
-pushes_per_week: [12, 7, 3, 5, 10, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [11, 8, 4, 5, 8, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 37
+    pushes: 36
     distinct_repos: 6
-    active_days: 17
+    active_days: 16
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.1765
-  repo_per_active_day: 0.3529
+  push_per_day: 2.2500
+  repo_per_active_day: 0.3750
   not_owned_ratio: 0.3333
   basename_concentration: 0.1667
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 37
+    pushes: 36
     distinct_repos: 6
-    pushes_per_repo: 6.1667
-    active_days: 17
+    pushes_per_repo: 6.0000
+    active_days: 16
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 17 active days in 90d — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "salmanmkc"
@@ -82,9 +82,9 @@ repos:
     description: "+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++"
     language: null
     topics: []
-    stars_fact: 5
+    stars_fact: 6
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-21"
   - name: "multimodal-brain-computer-interface-inference"
     title: "multimodal-brain-computer-interface-inference"
     description: "🧠 Real-time multi-modal inference system fusing EEG, PPG & CV signals for neural state estimation | Made at MIT"
@@ -121,6 +121,6 @@ repos:
 
 # salmanmkc
 
-37 pushes across 6 repositories on 17 active days in the last 90 days of public GitHub push activity.
+36 pushes across 6 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/salmanmkc

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [3, 4, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [5, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -87,7 +87,7 @@ repos:
       - "pi-package"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-18"
   - name: "dotfiles"
     title: "dotfiles"
     description: "User-specific application configuration is traditionally stored in so called dotfiles, these are my own."
@@ -95,7 +95,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-18"
   - name: "pi-telemetry-opentelemetry"
     title: "pi-telemetry-opentelemetry"
     description: "OpenTelemetry adapter for pi-telemetry"

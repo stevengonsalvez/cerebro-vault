@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "7216827ad52eded1"
-pushes_per_week: [3, 6, 15, 10, 6, 0, 0, 0, 1, 1, 1, 0, 0]
+pushes_per_week: [2, 15, 9, 7, 6, 0, 0, 1, 0, 1, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 43
+    pushes: 42
     distinct_repos: 6
     active_days: 18
     repos_not_owned: 6
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.3889
+  push_per_day: 2.3333
   repo_per_active_day: 0.3333
   not_owned_ratio: 1.0000
   basename_concentration: 0.1667
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 43
+    pushes: 42
     distinct_repos: 6
-    pushes_per_repo: 7.1667
+    pushes_per_repo: 7.0000
     active_days: 18
     repos_not_owned: 6
     not_owned_basenames: 6
@@ -129,6 +129,6 @@ repos:
 
 # joshuajbouw
 
-43 pushes across 6 repositories on 18 active days in the last 90 days of public GitHub push activity.
+42 pushes across 6 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/joshuajbouw

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [103, 109, 97, 51, 3, 0, 0, 14, 4, 0, 1, 4, 0]
+pushes_per_week: [110, 140, 80, 28, 3, 0, 0, 16, 2, 0, 1, 4, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 386
+    pushes: 384
     distinct_repos: 11
     active_days: 35
     repos_not_owned: 3
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 11.0286
+  push_per_day: 10.9714
   repo_per_active_day: 0.3143
   not_owned_ratio: 0.2727
   basename_concentration: 0.1818
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 386
+    pushes: 384
     distinct_repos: 11
-    pushes_per_repo: 35.0909
+    pushes_per_repo: 34.9091
     active_days: 35
     repos_not_owned: 3
     not_owned_basenames: 3
@@ -93,7 +93,7 @@ repos:
       - "touchdesigner"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-21"
   - name: "agy-sota-convergence"
     title: "agy-sota-convergence"
     description: "Definitive Google Antigravity (AGY 2.0) SOTA Practice, Disjoint L0-L10 Ecosystem, Bounded MADR 4.0.0 ADRs & Cryptographically Sealed Compounding Manifest (v3.1.0)"
@@ -101,7 +101,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-20"
   - name: "noesis"
     title: "noesis"
     description: "Noesis — Tier-0 SOTA Upstream-Only Quantitative Research, Single-Engine NautilusTrader v2, and 4-Lane Compounding Harness"
@@ -109,11 +109,11 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-21"
 ---
 
 # seathatflowsinourveins
 
-386 pushes across 11 repositories on 35 active days in the last 90 days of public GitHub push activity.
+384 pushes across 11 repositories on 35 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/seathatflowsinourveins

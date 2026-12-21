@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [15, 1, 1, 2, 12, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [16, 0, 1, 2, 13, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -113,7 +113,7 @@ repos:
       - "terraform"
     stars_fact: 24
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-21"
   - name: "scriptorium"
     title: "scriptorium"
     description: "Open-source AI teammate for Slack, Jira, Confluence and GitHub that asks before it acts: cited answers, approval-gated writes, a hash-chained audit log."
@@ -128,7 +128,7 @@ repos:
       - "typescript"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-20"
   - name: "sloweyyy"
     title: "sloweyyy"
     description: null
@@ -136,7 +136,7 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-21"
   - name: "Trustify-Frontend"
     title: "Trustify-Frontend"
     description: "This repository contains the frontend code for Trustify, a platform for online notarization services that leverages blockchain and NFT for document storage. This frontend interacts with the provided backend to facilitate the user experience."
@@ -144,7 +144,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-01"
+    last_push: "2026-12-20"
   - name: "Trustify-Backend"
     title: "Trustify-Backend"
     description: "Trustify is a blockchain-integrated e-notarization platform built with AI & Web3. It enables secure, legal, and remote notarizations in Vietnam via Solana NFTs, AI doc verification, e-signatures, and real-time video sessions. Built for B2B SaaS."
@@ -152,7 +152,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-01"
+    last_push: "2026-12-20"
 ---
 
 # sloweyyy

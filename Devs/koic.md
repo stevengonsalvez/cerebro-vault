@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [6, 12, 13, 9, 2, 0, 0, 2, 2, 0, 1, 0, 0]
+pushes_per_week: [6, 13, 15, 5, 1, 0, 1, 1, 2, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 47
+    pushes: 45
     distinct_repos: 5
-    active_days: 21
+    active_days: 20
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.2381
-  repo_per_active_day: 0.2381
+  push_per_day: 2.2500
+  repo_per_active_day: 0.2500
   not_owned_ratio: 0.6000
   basename_concentration: 0.4000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 47
+    pushes: 45
     distinct_repos: 5
-    pushes_per_repo: 9.4000
-    active_days: 21
+    pushes_per_repo: 9.0000
+    active_days: 20
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "rpeft"
@@ -141,6 +141,6 @@ repos:
 
 # koic
 
-47 pushes across 5 repositories on 21 active days in the last 90 days of public GitHub push activity.
+45 pushes across 5 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/koic

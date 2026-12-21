@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [1, 7, 4, 12, 3, 0, 1, 3, 9, 2, 0, 0, 0]
+pushes_per_week: [1, 10, 10, 4, 2, 0, 1, 4, 10, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "juice-shop-aw-demo"
+    title: "juice-shop-aw-demo"
+    description: "Standalone copy of OWASP Juice Shop (MIT) as input for a security factory demo: alerts fixed by Copilot, merged through required checks."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-19"
+  - name: "nuget-gallery-aw-demo"
+    title: "nuget-gallery-aw-demo"
+    description: "Standalone NuGetGallery copy for a minimal GitHub Agentic Workflows modernization demo"
+    language: "C#"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-20"
   - name: "pycontainer-build"
     title: "pycontainer-build"
     description: "Build OCI images from Python projects without a Dockerfile or Docker daemon."
@@ -84,7 +100,7 @@ repos:
     topics: []
     stars_fact: 13
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-20"
   - name: "sensei"
     title: "sensei"
     description: "Skill for iteratively improving SKILL.md frontmatter compliance using the Ralph loop pattern"
@@ -98,7 +114,7 @@ repos:
       - "testing-tools"
     stars_fact: 61
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-19"
   - name: "PyContainer.Aspire.Hosting"
     title: "PyContainer.Aspire.Hosting"
     description: "Build and push Aspire Python app images with pycontainer-build, no Docker or Podman required"
@@ -106,7 +122,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-20"
   - name: "vapor-squad"
     title: "vapor-squad"
     description: "Copilot skill to set up bradygaster/squad in any Git repo without committing Squad files"
@@ -115,26 +131,6 @@ repos:
     stars_fact: 7
     first_seen: null
     last_push: "2026-03-09"
-  - name: "docker-why"
-    title: "docker-why"
-    description: "Quick example of using SQL Server and .NET Core on Linux, loading data using bash"
-    language: "C#"
-    topics:
-      - "docker"
-      - "dotnetcore"
-      - "linux"
-      - "sql-server"
-    stars_fact: 39
-    first_seen: null
-    last_push: "2019-02-22"
-  - name: "waza-site-mock-artifacts"
-    title: "waza-site-mock-artifacts"
-    description: "Static image artifacts for Waza site mock issue comments"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-13"
 ---
 
 # spboyer

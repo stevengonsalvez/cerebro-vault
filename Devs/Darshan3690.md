@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [3, 2, 0, 0, 2, 0, 0, 1, 2, 0, 0, 0, 0]
+pushes_per_week: [3, 2, 0, 1, 1, 0, 0, 1, 2, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,6 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "DataShadow_Flow"
-    title: "DataShadow_Flow"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-06"
   - name: "Vibe_CI"
     title: "Vibe_CI"
     description: "vibeci-The CI seatbelt for vibe coding and AI coding agents. Catch Windows-to-Linux casing traps, runtime drift, and lazy AI test-cheats locally in seconds—before your pull request breaks GitHub Actions"
@@ -100,9 +92,17 @@ repos:
       - "tailwindcss"
       - "typescript"
       - "web-development"
-    stars_fact: 36
+    stars_fact: 35
     first_seen: null
     last_push: "2026-12-07"
+  - name: "DataShadow_Flow"
+    title: "DataShadow_Flow"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-06"
   - name: "CCFD"
     title: "CCFD"
     description: null

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [6, 2, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1]
+pushes_per_week: [8, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 1
@@ -77,6 +77,14 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "cod-rulebook"
+    title: "cod-rulebook"
+    description: "Free COD fee and hide-rules for WooCommerce."
+    language: "PHP"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-19"
   - name: "priceanchor-shopify"
     title: "priceanchor-shopify"
     description: "PriceAnchor: EU Omnibus 30-day lowest-price + US 90-day former-price guard for Shopify"
@@ -84,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-15"
   - name: "polish"
     title: "polish"
     description: "Polish: a lightweight AI-first shell (Antidote+Starship, agent CLIs, token insights)"
@@ -116,15 +124,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-12"
-  - name: "sober-ai"
-    title: "sober-ai"
-    description: "Lighthouse reimagined for the AI-first world"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-13"
+    last_push: "2026-12-19"
 ---
 
 # nitishagar

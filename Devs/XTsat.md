@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [3, 0, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 0, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,33 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "astrbot_plugin_image_guard"
+    title: "astrbot_plugin_image_guard"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-20"
+  - name: "rapid-upload-userscript-doc"
+    title: "rapid-upload-userscript-doc"
+    description: "秒传链接提取脚本 - 文档&教程"
+    language: null
+    topics: []
+    stars_fact: 214
+    first_seen: null
+    last_push: "2024-10-28"
+  - name: "SteamTools-Guide"
+    title: "SteamTools-Guide"
+    description: "Watt Toolkit 指南 🛠️「Watt Toolkit」是一个开源跨平台的多功能 Steam 工具箱。"
+    language: null
+    topics:
+      - "guide"
+      - "steam"
+      - "steamtools"
+    stars_fact: 34
+    first_seen: null
+    last_push: "2026-07-03"
   - name: "Overwatch_Stats"
     title: "Overwatch_Stats"
     description: null
@@ -100,31 +127,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-12"
-  - name: "mslx-plugin-cron"
-    title: "mslx-plugin-cron"
-    description: null
-    language: "C#"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-17"
-  - name: "astrbot_plugin_model_status"
-    title: "astrbot_plugin_model_status"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-04"
-  - name: "astrbot_plugin_llm_balance"
-    title: "astrbot_plugin_llm_balance"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-20"
 ---
 
 # XTsat

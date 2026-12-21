@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "4f795faf4eede06c"
-pushes_per_week: [12, 25, 7, 0, 10, 6, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [16, 22, 6, 6, 10, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "lifesilo"
+    title: "lifesilo"
+    description: "An offline home emergency preparedness tool: the food, water and supplies you hold, how long they last, and what to buy next."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-18"
   - name: "axonometra"
     title: "axonometra"
     description: "Open-source 3D planning engine for land and marine plans. A maintained fork of NeonPlan 3D."

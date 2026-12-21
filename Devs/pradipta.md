@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-03T15:14:49.943487+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "b49973635ff55351"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -107,7 +107,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-03"
+    last_push: "2026-12-17"
   - name: "splitwise-machine-coding"
     title: "splitwise-machine-coding"
     description: "Backend system, OO design, for Splitwise. This is not the actual code used by Splitwise."

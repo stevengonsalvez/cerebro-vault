@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [8, 8, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [8, 5, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 19
-    distinct_repos: 15
-    active_days: 10
+    pushes: 15
+    distinct_repos: 12
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.9000
+  push_per_day: 1.8750
   repo_per_active_day: 1.5000
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0667
+  basename_concentration: 0.0833
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 19
-    distinct_repos: 15
-    pushes_per_repo: 1.2667
-    active_days: 10
+    pushes: 15
+    distinct_repos: 12
+    pushes_per_repo: 1.2500
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 10 active days in 90d — pass"
+  - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "shield-agentic-harness"
@@ -141,6 +141,6 @@ repos:
 
 # Linxiushen
 
-19 pushes across 15 repositories on 10 active days in the last 90 days of public GitHub push activity.
+15 pushes across 12 repositories on 8 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Linxiushen

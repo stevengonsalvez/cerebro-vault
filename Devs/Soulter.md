@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [15, 5, 6, 5, 4, 0, 0, 2, 0, 0, 0, 0, 1]
+pushes_per_week: [16, 4, 6, 7, 2, 0, 0, 2, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 1
@@ -78,6 +78,30 @@ reasons:
   - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "astrbot_plugin_bilibili"
+    title: "astrbot_plugin_bilibili"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 104
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "wav-spectrum-visualizer"
+    title: "wav-spectrum-visualizer"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2024-12-09"
+  - name: "helloworld"
+    title: "helloworld"
+    description: "AstrBot Plugin Template"
+    language: "Python"
+    topics: []
+    stars_fact: 194
+    first_seen: null
+    last_push: "2026-12-06"
   - name: "astrbot_plugin_github_cards"
     title: "astrbot_plugin_github_cards"
     description: "根据群聊中 GitHub 相关链接自动发送 GitHub OpenGraph 图片"
@@ -102,30 +126,6 @@ repos:
     stars_fact: 55
     first_seen: null
     last_push: "2026-01-19"
-  - name: "helloworld"
-    title: "helloworld"
-    description: "AstrBot Plugin Template"
-    language: "Python"
-    topics: []
-    stars_fact: 193
-    first_seen: null
-    last_push: "2026-12-06"
-  - name: "astrbot_plugin_rss"
-    title: "astrbot_plugin_rss"
-    description: "AstrBot 插件 | 群聊/私聊 RSS 订阅推送"
-    language: "Python"
-    topics: []
-    stars_fact: 29
-    first_seen: null
-    last_push: "2025-08-24"
-  - name: "astrbot_plugin_bilibili"
-    title: "astrbot_plugin_bilibili"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 102
-    first_seen: null
-    last_push: "2026-12-09"
 ---
 
 # Soulter

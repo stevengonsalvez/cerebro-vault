@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [29, 69, 21, 24, 4, 1, 0, 1, 3, 0, 0, 0, 0]
+pushes_per_week: [37, 64, 23, 17, 4, 0, 0, 2, 2, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 152
+    pushes: 149
     distinct_repos: 38
-    active_days: 31
+    active_days: 30
     repos_not_owned: 13
     not_owned_basenames: 9
     not_owned_owners: 10
 automation:
   state: "clear"
-  push_per_day: 4.9032
-  repo_per_active_day: 1.2258
+  push_per_day: 4.9667
+  repo_per_active_day: 1.2667
   not_owned_ratio: 0.3421
   basename_concentration: 0.1053
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 152
+    pushes: 149
     distinct_repos: 38
-    pushes_per_repo: 4.0000
-    active_days: 31
+    pushes_per_repo: 3.9211
+    active_days: 30
     repos_not_owned: 13
     not_owned_basenames: 9
     not_owned_owners: 10
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 31 active days in 90d — pass"
+  - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "vllm-vulkan"
@@ -129,6 +129,6 @@ repos:
 
 # ericcurtin
 
-152 pushes across 38 repositories on 31 active days in the last 90 days of public GitHub push activity.
+149 pushes across 38 repositories on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ericcurtin

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [18, 9, 25, 9, 14, 0, 0, 1, 4, 0, 1, 0, 0]
+pushes_per_week: [18, 10, 23, 15, 7, 0, 0, 1, 4, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
+    pushes: 4
     distinct_repos: 3
-    active_days: 4
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 81
+    pushes: 79
     distinct_repos: 9
-    active_days: 28
+    active_days: 27
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.8929
-  repo_per_active_day: 0.3214
+  push_per_day: 2.9259
+  repo_per_active_day: 0.3333
   not_owned_ratio: 0.3333
   basename_concentration: 0.2222
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
+    pushes: 4
     distinct_repos: 3
-    pushes_per_repo: 1.6667
-    active_days: 4
+    pushes_per_repo: 1.3333
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 81
+    pushes: 79
     distinct_repos: 9
-    pushes_per_repo: 9.0000
-    active_days: 28
+    pushes_per_repo: 8.7778
+    active_days: 27
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 28 active days in 90d — pass"
+  - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pi-action"
@@ -139,6 +139,6 @@ repos:
 
 # cv
 
-81 pushes across 9 repositories on 28 active days in the last 90 days of public GitHub push activity.
+79 pushes across 9 repositories on 27 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cv

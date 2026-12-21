@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
 pushes_per_week: [2, 6, 1, 0, 0, 0, 0, 1, 0, 0, 1, 1, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -85,9 +85,9 @@ repos:
       - "claude-code"
       - "claude-code-mod"
       - "claude-code-plugin"
-    stars_fact: 46
+    stars_fact: 107
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-16"
   - name: "herdr-jev"
     title: "herdr-jev"
     description: "Jev-driven multi-model triage and Triad orchestration plugin for Herdr and AI-Harness"
@@ -102,23 +102,9 @@ repos:
       - "multi-agent"
       - "orchestration"
       - "typescript"
-    stars_fact: 269
+    stars_fact: 287
     first_seen: null
-    last_push: "2026-12-13"
-  - name: "skillmine"
-    title: "skillmine"
-    description: "Mine your coding-agent sessions (Claude Code, Codex, Kimi, OpenCode, Antigravity) into skills, runbooks and agents. LLM decides, you undo."
-    language: "TypeScript"
-    topics:
-      - "ai-agents"
-      - "claude-code"
-      - "claude-code-plugin"
-      - "developer-tools"
-      - "skills"
-      - "typescript"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-18"
 ---
 
 # flaviomartil

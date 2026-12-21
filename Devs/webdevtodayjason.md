@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [7, 9, 1, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [6, 8, 6, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 23
+    pushes: 21
     distinct_repos: 13
-    active_days: 11
+    active_days: 10
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.0909
-  repo_per_active_day: 1.1818
+  push_per_day: 2.1000
+  repo_per_active_day: 1.3000
   not_owned_ratio: 0.4615
   basename_concentration: 0.0769
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 23
+    pushes: 21
     distinct_repos: 13
-    pushes_per_repo: 1.7692
-    active_days: 11
+    pushes_per_repo: 1.6154
+    active_days: 10
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "context-forge"
@@ -152,6 +152,6 @@ repos:
 
 # webdevtodayjason
 
-23 pushes across 13 repositories on 11 active days in the last 90 days of public GitHub push activity.
+21 pushes across 13 repositories on 10 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/webdevtodayjason

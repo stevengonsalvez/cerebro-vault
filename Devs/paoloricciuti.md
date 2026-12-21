@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [2, 2, 3, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 2, 3, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,22 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "hexwords"
+    title: "hexwords"
+    description: null
+    language: "Svelte"
+    topics: []
+    stars_fact: 102
+    first_seen: null
+    last_push: "2022-06-11"
   - name: "opentui-svelte"
     title: "opentui-svelte"
     description: "A svelte custom renderer for build TUI with opentui using svelte to define the views"
     language: "JavaScript"
     topics: []
-    stars_fact: 12
+    stars_fact: 35
     first_seen: null
-    last_push: "2026-11-28"
+    last_push: "2026-12-15"
   - name: "computer-build-me-an-app-v2026"
     title: "computer-build-me-an-app-v2026"
     description: "Slides for my talk \"Computer build me an app v2026\""
@@ -120,7 +128,7 @@ repos:
       - "sveltekit"
     stars_fact: 673
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-18"
   - name: "tmcp"
     title: "tmcp"
     description: "Typescript SDK to build MCP servers in an agnostic way"
@@ -128,15 +136,7 @@ repos:
     topics: []
     stars_fact: 207
     first_seen: null
-    last_push: "2026-12-11"
-  - name: "ricciuti.me"
-    title: "ricciuti.me"
-    description: "my personal website"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-18"
 ---
 
 # paoloricciuti

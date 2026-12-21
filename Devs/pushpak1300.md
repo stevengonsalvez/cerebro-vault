@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [8, 13, 8, 11, 5, 0, 1, 0, 1, 2, 0, 0, 0]
+pushes_per_week: [7, 15, 9, 9, 4, 1, 0, 0, 2, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 49
+    pushes: 48
     distinct_repos: 24
-    active_days: 24
+    active_days: 23
     repos_not_owned: 21
     not_owned_basenames: 18
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 2.0417
-  repo_per_active_day: 1.0000
+  push_per_day: 2.0870
+  repo_per_active_day: 1.0435
   not_owned_ratio: 0.8750
   basename_concentration: 0.1250
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 49
+    pushes: 48
     distinct_repos: 24
-    pushes_per_repo: 2.0417
-    active_days: 24
+    pushes_per_repo: 2.0000
+    active_days: 23
     repos_not_owned: 21
     not_owned_basenames: 18
     not_owned_owners: 7
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 24 active days in 90d — pass"
+  - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ai-chat"
@@ -82,7 +82,7 @@ repos:
     description: "A modern AI chat starter kit built with Laravel, featuring real-time streaming responses using Prism, Inertia.js, Vue.js, and TailwindCSS."
     language: "PHP"
     topics: []
-    stars_fact: 383
+    stars_fact: 382
     first_seen: null
     last_push: "2026-06-22"
   - name: "pushpak1300"
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2026-12-21"
   - name: "pushpak1300.me"
     title: "pushpak1300.me"
     description: "Personal Website built from scratch using Nuxt and Tailwind"
@@ -105,7 +105,7 @@ repos:
       - "vue"
     stars_fact: 14
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-21"
   - name: "cypress-mailpit"
     title: "cypress-mailpit"
     description: "Cypress Commands for Mailpit ✉️"
@@ -113,11 +113,11 @@ repos:
     topics: []
     stars_fact: 18
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-18"
 ---
 
 # pushpak1300
 
-49 pushes across 24 repositories on 24 active days in the last 90 days of public GitHub push activity.
+48 pushes across 24 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/pushpak1300

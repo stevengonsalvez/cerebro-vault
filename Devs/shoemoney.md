@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [23, 91, 4, 0, 1, 0, 0, 0, 1, 0, 5, 0, 0]
+pushes_per_week: [29, 85, 3, 0, 1, 0, 0, 0, 1, 0, 5, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,14 +22,14 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
-    distinct_repos: 2
-    active_days: 3
+    pushes: 5
+    distinct_repos: 1
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 125
+    pushes: 124
     distinct_repos: 22
     active_days: 17
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 7.3529
+  push_per_day: 7.2941
   repo_per_active_day: 1.2941
   not_owned_ratio: 0.0000
   basename_concentration: 0.0455
@@ -57,17 +57,17 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
-    distinct_repos: 2
-    pushes_per_repo: 3.0000
-    active_days: 3
+    pushes: 5
+    distinct_repos: 1
+    pushes_per_repo: 5.0000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 125
+    pushes: 124
     distinct_repos: 22
-    pushes_per_repo: 5.6818
+    pushes_per_repo: 5.6364
     active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -139,6 +139,6 @@ repos:
 
 # shoemoney
 
-125 pushes across 22 repositories on 17 active days in the last 90 days of public GitHub push activity.
+124 pushes across 22 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/shoemoney

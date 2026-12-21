@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [18, 15, 13, 17, 16, 2, 0, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [21, 12, 15, 14, 16, 0, 0, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 82
+    pushes: 79
     distinct_repos: 7
-    active_days: 25
+    active_days: 24
     repos_not_owned: 5
     not_owned_basenames: 1
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 3.2800
-  repo_per_active_day: 0.2800
+  push_per_day: 3.2917
+  repo_per_active_day: 0.2917
   not_owned_ratio: 0.7143
   basename_concentration: 0.8571
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 82
+    pushes: 79
     distinct_repos: 7
-    pushes_per_repo: 11.7143
-    active_days: 25
+    pushes_per_repo: 11.2857
+    active_days: 24
     repos_not_owned: 5
     not_owned_basenames: 1
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "awesome-agent-concurrency"
@@ -139,6 +139,6 @@ repos:
 
 # chengyongru
 
-82 pushes across 7 repositories on 25 active days in the last 90 days of public GitHub push activity.
+79 pushes across 7 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/chengyongru

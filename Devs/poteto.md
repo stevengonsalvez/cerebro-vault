@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "a50d216def4cada3"
-pushes_per_week: [2, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 0, 1, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 4 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "noodle"
+    title: "noodle"
+    description: "Orchestrate agents using skills"
+    language: "Go"
+    topics: []
+    stars_fact: 1052
+    first_seen: null
+    last_push: "2026-03-19"
   - name: "hiring-without-whiteboards"
     title: "hiring-without-whiteboards"
     description: "⭐️ Companies that don't have a broken hiring process"
@@ -89,49 +97,41 @@ repos:
       - "jobs"
       - "tech"
       - "whiteboard"
-    stars_fact: 54091
+    stars_fact: 54464
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-19"
+  - name: "-_-"
+    title: "-_-"
+    description: ":shit:"
+    language: null
+    topics: []
+    stars_fact: 30
+    first_seen: null
+    last_push: "2026-09-05"
   - name: "poteto"
     title: "poteto"
     description: null
     language: null
     topics: []
-    stars_fact: 108
+    stars_fact: 148
     first_seen: null
     last_push: "2020-08-06"
-  - name: "noodle"
-    title: "noodle"
-    description: "Orchestrate agents using skills"
-    language: "Go"
-    topics: []
-    stars_fact: 940
-    first_seen: null
-    last_push: "2026-03-19"
-  - name: "verification-skill-example"
-    title: "verification-skill-example"
-    description: "Example: project-local verification skill + large-app feature map (fictional Atlas / Harbor Labs)"
-    language: null
-    topics: []
-    stars_fact: 295
-    first_seen: null
-    last_push: "2026-07-30"
-  - name: "brainmaxxing"
-    title: "brainmaxxing"
-    description: "stupid simple persistent memory and skill improvement"
-    language: "Python"
-    topics: []
-    stars_fact: 490
-    first_seen: null
-    last_push: "2026-02-27"
   - name: "how"
     title: "how"
     description: "skill for explaining architecture"
     language: null
     topics: []
-    stars_fact: 1114
+    stars_fact: 1214
     first_seen: null
     last_push: "2026-04-14"
+  - name: "brainmaxxing"
+    title: "brainmaxxing"
+    description: "stupid simple persistent memory and skill improvement"
+    language: "Python"
+    topics: []
+    stars_fact: 549
+    first_seen: null
+    last_push: "2026-02-27"
 ---
 
 # poteto

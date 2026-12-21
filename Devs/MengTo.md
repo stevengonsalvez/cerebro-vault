@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-16T07:06:46.652023+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "1efa03e8f85a6a4f"
-pushes_per_week: [1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,58 +82,9 @@ repos:
     description: "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents"
     language: "HTML"
     topics: []
-    stars_fact: 10322
+    stars_fact: 11819
     first_seen: "2026-11-28T07:01:28.078926+00:00"
-    last_push: "2026-12-12"
-  - name: "threeui"
-    title: "threeui"
-    description: "Open-source ThreeUI Community catalog with live interactive components and complete Community source."
-    language: "HTML"
-    topics:
-      - "react"
-      - "shaders"
-      - "threejs"
-      - "ui-components"
-      - "webgl"
-    stars_fact: 7730
-    first_seen: null
-    last_push: "2026-11-17"
-  - name: "seijaku"
-    title: "seijaku"
-    description: "A continuous interactive walk through a Kyoto residence, with procedural Three.js architecture, gardens, seasons and responsive photography."
-    language: "HTML"
-    topics:
-      - "architecture"
-      - "creative-coding"
-      - "interactive"
-      - "landing-page"
-      - "threejs"
-      - "webgl"
-    stars_fact: 56
-    first_seen: null
-    last_push: "2026-09-16"
-  - name: "towers"
-    title: "towers"
-    description: "A tower builds itself from the ground up in four and a half seconds: a Japanese tenshu, a Chinese pagoda or a Thai prang, in one self-contained HTML file."
-    language: "HTML"
-    topics:
-      - "architecture"
-      - "generative"
-      - "procedural-generation"
-      - "single-file"
-      - "threejs"
-      - "webgl"
-    stars_fact: 148
-    first_seen: null
-    last_push: "2026-08-11"
-  - name: "Spring"
-    title: "Spring"
-    description: "A library to simplify iOS animations in Swift."
-    language: "Swift"
-    topics: []
-    stars_fact: 14061
-    first_seen: null
-    last_push: "2023-07-03"
+    last_push: "2026-12-20"
   - name: "sylva"
     title: "sylva"
     description: "An interactive Three.js landscape study with a procedural, pointer-responsive moss world."
@@ -145,9 +96,52 @@ repos:
       - "procedural-generation"
       - "threejs"
       - "webgl"
-    stars_fact: 368
+    stars_fact: 369
     first_seen: null
     last_push: "2026-08-18"
+  - name: "threeui"
+    title: "threeui"
+    description: "Open-source ThreeUI Community catalog with live interactive components and complete Community source."
+    language: "HTML"
+    topics:
+      - "react"
+      - "shaders"
+      - "threejs"
+      - "ui-components"
+      - "webgl"
+    stars_fact: 7857
+    first_seen: null
+    last_push: "2026-11-17"
+  - name: "Spring"
+    title: "Spring"
+    description: "A library to simplify iOS animations in Swift."
+    language: "Swift"
+    topics: []
+    stars_fact: 14064
+    first_seen: null
+    last_push: "2023-07-03"
+  - name: "kage"
+    title: "kage"
+    description: "An interactive five-chapter night walk through a Kyoto mountain temple, rendered live in Three.js."
+    language: "HTML"
+    topics:
+      - "creative-coding"
+      - "generative-art"
+      - "interactive-storytelling"
+      - "japanese-design"
+      - "threejs"
+      - "webgl"
+    stars_fact: 1828
+    first_seen: null
+    last_push: "2026-08-09"
+  - name: "codux-course"
+    title: "codux-course"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 12
+    first_seen: null
+    last_push: "2024-05-24"
 ---
 
 # MengTo

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "9e2ff10d772b1e71"
-pushes_per_week: [0, 4, 7, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 7, 5, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,45 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "watchest"
+    title: "watchest"
+    description: "Watchest – Auto Channel Points & Watch Streaks for Twitch. Website and issue tracker."
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-20"
+  - name: "emojikit"
+    title: "emojikit"
+    description: "Turn any character image into a high-quality animated emoji pack (Slack/Discord/Twitch) — 2D puppet engine, auto-rigging, web studio."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-06-22"
+  - name: "snowyukitty"
+    title: "snowyukitty"
+    description: "Snowy — code, games, and the days in between."
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-18"
+  - name: "scene-output-control"
+    title: "scene-output-control"
+    description: "A third-party plugin for OBS Studio with per-scene output presets and personal audio monitoring control."
+    language: "C++"
+    topics:
+      - "audio-monitoring"
+      - "obs-plugin"
+      - "obs-studio"
+      - "recording"
+      - "scene-management"
+      - "scene-presets"
+      - "streaming"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-06"
   - name: "mvp-snowy-style-atlas"
     title: "mvp-snowy-style-atlas"
     description: "Explore 13 website design patterns with CSS previews, reference sites, implementation notes and starter prompts."
@@ -91,7 +130,7 @@ repos:
       - "web-design"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2026-12-19"
   - name: "LumenDeck"
     title: "LumenDeck"
     description: "Control brightness, contrast and per-monitor colour temperature on every Windows display over DDC/CI. Luminance-matched presets, blue light filter per screen, laptop panels via WMI, tray app and CLI."
@@ -120,86 +159,6 @@ repos:
     stars_fact: 5
     first_seen: null
     last_push: "2026-10-17"
-  - name: "ramarket"
-    title: "ramarket"
-    description: "RAM market observatory for Japan — dated DDR5 price observations, illustrated (zh-Hant / ja / en)"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-01"
-  - name: "psycho-sleuth-subtitles"
-    title: "psycho-sleuth-subtitles"
-    description: "Browser Web Patcher & Windows x64 dual-subtitle tool for Steam's Psycho-Sleuth (病能探偵 / 異病偵探 / 异病侦探) — mix any 2 of EN, JA, 繁體, 简体 (12 orders), zero CMD, zero uploads, byte-exact restore."
-    language: null
-    topics:
-      - "bilingual"
-      - "bilingual-subtitles"
-      - "browser-tool"
-      - "byounou-tantei"
-      - "chinese"
-      - "dual-subtitles"
-      - "english"
-      - "github-pages"
-      - "japanese"
-      - "japanese-learning"
-      - "language-learning"
-      - "localization"
-      - "mystery-game"
-      - "psycho-sleuth"
-      - "steam"
-      - "subtitle-patcher"
-      - "unity"
-      - "visual-novel"
-      - "web-patcher"
-      - "windows"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "agent-orchestrator"
-    title: "agent-orchestrator"
-    description: "Multi-account desktop workflow orchestrator for local CLI AI agents, with routed profiles, PTY sessions, and signal-aware blocks."
-    language: "JavaScript"
-    topics:
-      - "agent-orchestration"
-      - "ai-agents"
-      - "conpty"
-      - "electron"
-      - "multi-account"
-      - "windows"
-      - "workflow-automation"
-      - "xtermjs"
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-11-22"
-  - name: "ai-iconflow"
-    title: "ai-iconflow"
-    description: "Reviewed, platform-ready icon families from one semantic SVG master — favicon, PWA, Tauri, Electron, tray. Distinctiveness = specificity, proven at 16px."
-    language: "HTML"
-    topics:
-      - "app-icon"
-      - "claude-code"
-      - "cli"
-      - "design-system"
-      - "developer-tools"
-      - "electron"
-      - "favicon"
-      - "favicon-generator"
-      - "icon"
-      - "icon-generator"
-      - "icons"
-      - "macos"
-      - "maskable-icons"
-      - "progressive-web-app"
-      - "pwa"
-      - "python"
-      - "svg"
-      - "svg-to-png"
-      - "tauri"
-      - "tray-icon"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-08"
 ---
 
 # snowyukitty

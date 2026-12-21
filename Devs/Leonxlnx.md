@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "291d5eb46511b79f"
   - "a6956d85716c0f69"
-pushes_per_week: [3, 9, 9, 20, 12, 4, 0, 0, 2, 0, 0, 0, 1]
+pushes_per_week: [2, 11, 23, 8, 12, 0, 0, 0, 2, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -31,7 +31,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 60
+    pushes: 59
     distinct_repos: 9
     active_days: 15
     repos_not_owned: 0
@@ -39,7 +39,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.0000
+  push_per_day: 3.9333
   repo_per_active_day: 0.6000
   not_owned_ratio: 0.0000
   basename_concentration: 0.1111
@@ -67,9 +67,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 60
+    pushes: 59
     distinct_repos: 9
-    pushes_per_repo: 6.6667
+    pushes_per_repo: 6.5556
     active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -165,6 +165,6 @@ repos:
 
 # Leonxlnx
 
-60 pushes across 9 repositories on 15 active days in the last 90 days of public GitHub push activity.
+59 pushes across 9 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Leonxlnx

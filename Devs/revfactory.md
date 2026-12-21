@@ -7,12 +7,12 @@ discovered_via_all:
 provenance_repos:
   - "revfactory/harness"
 admitted: true
-low_n: false
+low_n: true
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "7def51b1549aee4a"
-pushes_per_week: [2, 0, 1, 0, 0, 0, 0, 2, 0, 1, 0, 0, 0]
+pushes_per_week: [1, 0, 1, 0, 0, 0, 0, 2, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 6
-    distinct_repos: 4
-    active_days: 5
+    pushes: 5
+    distinct_repos: 3
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.2000
-  repo_per_active_day: 0.8000
+  push_per_day: 1.2500
+  repo_per_active_day: 0.7500
   not_owned_ratio: 0.0000
-  basename_concentration: 0.2500
+  basename_concentration: 0.3333
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,96 +65,74 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 6
-    distinct_repos: 4
-    pushes_per_repo: 1.5000
-    active_days: 5
+    pushes: 5
+    distinct_repos: 3
+    pushes_per_repo: 1.6667
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 5 active days in 90d — pass"
+  - "activity: 4 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
   - name: "harness"
     title: "harness"
     description: "A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates the skills they use."
-    language: null
+    language: "JavaScript"
     topics:
       - "claude-code"
       - "claude-code-plugin"
       - "harness"
       - "harness-engineering"
-    stars_fact: 9459
+    stars_fact: 9478
     first_seen: "2026-06-25T06:00:02.443471+00:00"
-    last_push: "2026-09-28"
-  - name: "webtoon-harness"
-    title: "webtoon-harness"
-    description: "트렌드 조사부터 세로 스크롤 뷰어 완성까지, 웹툰 한 회차를 27개 AI 에이전트 팀이 만들어내는 Claude Code 하네스"
-    language: "HTML"
+    last_push: "2026-12-15"
+  - name: "harness-lab"
+    title: "harness-lab"
+    description: "강의 「하네스 엔지니어링으로 AI 에이전트팀을 설계하고 운영하기」 실습 자료(가상 예시 데이터)"
+    language: null
     topics: []
-    stars_fact: 341
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-06-28"
-  - name: "wedding-letter"
-    title: "wedding-letter"
+    last_push: "2026-11-29"
+  - name: "harness-100"
+    title: "harness-100"
     description: null
-    language: "CSS"
+    language: null
     topics: []
-    stars_fact: 13
+    stars_fact: 1337
     first_seen: null
-    last_push: "2026-04-30"
-  - name: "harness-engineering-with-cc"
-    title: "harness-engineering-with-cc"
-    description: null
-    language: "HTML"
+    last_push: "2026-03-22"
+  - name: "loop-timing-knolo"
+    title: "loop-timing-knolo"
+    description: "Diagnose game music loop drift with seven worked examples, a timing calculator and reproducible Knolo receipts."
+    language: "JavaScript"
     topics: []
-    stars_fact: 130
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-05-26"
-  - name: "mdview"
-    title: "mdview"
-    description: "한글 친화 블록 기반 마크다운 에디터 — HWP/HWPX 임포트·내보내기 지원"
-    language: "TypeScript"
-    topics:
-      - "block-editor"
-      - "hwp"
-      - "hwpx"
-      - "indexeddb"
-      - "korean"
-      - "local-first"
-      - "markdown"
-      - "markdown-editor"
-      - "nextjs"
-      - "react"
-      - "tiptap"
-      - "wysiwyg"
-    stars_fact: 18
-    first_seen: null
-    last_push: "2026-12-13"
-  - name: "showreel"
-    title: "showreel"
-    description: "Claude Code skill that produces Korean motion-graphics videos end to end: brief, research, script, ElevenLabs narration, music, images, deterministic HTML render, mix and automated QA."
+    last_push: "2026-12-20"
+  - name: "codex-harness"
+    title: "codex-harness"
+    description: "Codex-native harness with reusable agents, persistent multi-agent orchestration, and communication logs."
     language: "Python"
-    topics:
-      - "agent-skills"
-      - "claude-code"
-      - "claude-skills"
-      - "elevenlabs"
-      - "ffmpeg"
-      - "korean"
-      - "motion-graphics"
-      - "playwright"
-      - "showreel"
-      - "video-generation"
-    stars_fact: 80
+    topics: []
+    stars_fact: 76
     first_seen: null
-    last_push: "2026-10-30"
+    last_push: "2026-09-24"
+  - name: "claude-code-mastering"
+    title: "claude-code-mastering"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 774
+    first_seen: null
+    last_push: "2026-01-22"
 ---
 
 # revfactory
 
-6 pushes across 4 repositories on 5 active days in the last 90 days of public GitHub push activity.
+5 pushes across 3 repositories on 4 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/revfactory

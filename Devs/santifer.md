@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "b68d90c0788819fd"
-pushes_per_week: [18, 17, 13, 11, 1, 1, 0, 0, 2, 0, 0, 0, 0]
+pushes_per_week: [25, 12, 12, 10, 2, 0, 0, 0, 2, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -93,6 +93,14 @@ reasons:
   - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "career-ops-plugin-template"
+    title: "career-ops-plugin-template"
+    description: "Template for a career-ops community plugin (career-ops-plugin-<name>)"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 14
+    first_seen: null
+    last_push: "2026-06-29"
   - name: "cv-santiago"
     title: "cv-santiago"
     description: "Interactive CV with AI chat integration. Built with React 19, TypeScript, Claude API. Chat with my AI avatar about my experience."
@@ -114,14 +122,21 @@ repos:
     stars_fact: 883
     first_seen: null
     last_push: "2026-11-12"
-  - name: "career-ops-plugin-template"
-    title: "career-ops-plugin-template"
-    description: "Template for a career-ops community plugin (career-ops-plugin-<name>)"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 12
+  - name: "claudeable"
+    title: "claudeable"
+    description: "Metaproyecto de Claude Code para crear webs profesionales"
+    language: "TypeScript"
+    topics:
+      - "claude-code"
+      - "mcp"
+      - "react"
+      - "shadcn-ui"
+      - "tailwindcss"
+      - "vite"
+      - "web-development"
+    stars_fact: 27
     first_seen: null
-    last_push: "2026-06-29"
+    last_push: "2026-01-29"
   - name: "santifer-irepair"
     title: "santifer-irepair"
     description: "Astro-based programmatic SEO website that generated 15,500+ unique pages from an Airtable ERP, reaching 2,000 monthly clicks in Google Spain. Full source code + Node.js image pipeline."
@@ -169,21 +184,7 @@ repos:
       - "telemetry"
     stars_fact: 22
     first_seen: null
-    last_push: "2026-12-13"
-  - name: "claude-pulse"
-    title: "claude-pulse"
-    description: "SwiftBar plugin for macOS. Real-time Claude API usage monitoring with rate limit predictions and smart alerts."
-    language: "Shell"
-    topics:
-      - "api-usage"
-      - "claude"
-      - "macos"
-      - "monitoring"
-      - "rate-limiting"
-      - "swiftbar"
-    stars_fact: 10
-    first_seen: null
-    last_push: "2026-01-26"
+    last_push: "2026-12-21"
 ---
 
 # santifer

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [10, 16, 3, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [12, 14, 3, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,25 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "fedora-base"
+    title: "fedora-base"
+    description: "Fedora 45 base image for Dev Containers, published to ghcr.io"
+    language: "Shell"
+    topics:
+      - "devcontainer"
+      - "docker"
+      - "fedora"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-19"
+  - name: "media-mcp"
+    title: "media-mcp"
+    description: "MCP tools to connect to OpenAI-ish REST APIs for audio/images/etc"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
   - name: "winwal"
     title: "winwal"
     description: "A PowerShell wrapper around the pywal tool"
@@ -102,7 +121,7 @@ repos:
     topics: []
     stars_fact: 5
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-19"
   - name: "base16-opencode"
     title: "base16-opencode"
     description: "themes for opencode using tinted theming base16/24"
@@ -114,22 +133,6 @@ repos:
     stars_fact: 8
     first_seen: null
     last_push: "2026-04-18"
-  - name: "copilot.pwsh"
-    title: "copilot.pwsh"
-    description: "copilot completions for powershell"
-    language: "PowerShell"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-02-19"
-  - name: "homebrew-formulae"
-    title: "homebrew-formulae"
-    description: "homebrew tap for personal projects/forks"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-12"
 ---
 
 # scaryrawr

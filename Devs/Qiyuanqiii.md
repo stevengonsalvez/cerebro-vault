@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [3, 6, 7, 6, 16, 0, 0, 5, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 8, 6, 8, 12, 0, 0, 5, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 43
+    pushes: 42
     distinct_repos: 4
-    active_days: 21
+    active_days: 20
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.0476
-  repo_per_active_day: 0.1905
+  push_per_day: 2.1000
+  repo_per_active_day: 0.2000
   not_owned_ratio: 0.5000
   basename_concentration: 0.2500
   shapes: []
@@ -65,26 +65,34 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 43
+    pushes: 42
     distinct_repos: 4
-    pushes_per_repo: 10.7500
-    active_days: 21
+    pushes_per_repo: 10.5000
+    active_days: 20
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "super-swarm"
+    title: "super-swarm"
+    description: "Coordinate native agents in Codex, Qoder and DeepSeek Harness with a local task board, direct handoffs and independent review."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-19"
   - name: "aah-studio"
     title: "aah-studio"
     description: "A native Android coding agent that edits code, runs tests, and builds APKs on-device."
     language: "Kotlin"
     topics: []
-    stars_fact: 0
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2026-12-21"
   - name: "Qiyuanqiii"
     title: "Qiyuanqiii"
     description: "Profile README · Go · AI Agents · Cybersecurity · Open Source"
@@ -92,7 +100,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-20"
   - name: "ocr-behavior-review"
     title: "ocr-behavior-review"
     description: "An opt-in behavior contract and counterexample review policy for OpenCodeReview."
@@ -117,18 +125,10 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-09-09"
-  - name: "codex-401-doctor"
-    title: "codex-401-doctor"
-    description: "Diagnose and repair common Codex 401 Unauthorized issues on Windows"
-    language: "PowerShell"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-08-29"
 ---
 
 # Qiyuanqiii
 
-43 pushes across 4 repositories on 21 active days in the last 90 days of public GitHub push activity.
+42 pushes across 4 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Qiyuanqiii

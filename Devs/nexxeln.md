@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [7, 12, 4, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [7, 14, 2, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,29 @@ reasons:
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "torrential"
+    title: "torrential"
+    description: "Find films and shows, and watch them on your computer, phone, or TV while they download."
+    language: "Rust"
+    topics:
+      - "ai-agents"
+      - "bittorrent"
+      - "cli"
+      - "libtorrent"
+      - "rust"
+      - "torrent"
+      - "tui"
+    stars_fact: 160
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "talktui"
+    title: "talktui"
+    description: "presentations on the terminal"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 156
+    first_seen: null
+    last_push: "2026-06-29"
   - name: "mini-git"
     title: "mini-git"
     description: "simplified version of git from scratch"
@@ -85,14 +108,6 @@ repos:
     stars_fact: 180
     first_seen: null
     last_push: "2025-11-10"
-  - name: "talktui"
-    title: "talktui"
-    description: "presentations on the terminal"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 157
-    first_seen: null
-    last_push: "2026-06-29"
   - name: "nexxel.dev"
     title: "nexxel.dev"
     description: "my personal website and blog"
@@ -117,21 +132,6 @@ repos:
     stars_fact: 213
     first_seen: null
     last_push: "2026-05-22"
-  - name: "torrential"
-    title: "torrential"
-    description: "Find films and shows, and watch them on your computer, phone, or TV while they download."
-    language: "Rust"
-    topics:
-      - "ai-agents"
-      - "bittorrent"
-      - "cli"
-      - "libtorrent"
-      - "rust"
-      - "torrent"
-      - "tui"
-    stars_fact: 159
-    first_seen: null
-    last_push: "2026-11-29"
   - name: "aoc-2026"
     title: "aoc-2026"
     description: null

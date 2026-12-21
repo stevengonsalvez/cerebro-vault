@@ -10,15 +10,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [51, 9, 27, 58, 42, 7, 3, 1, 12, 0, 0, 3, 0]
+pushes_per_week: [50, 10, 45, 58, 30, 0, 3, 2, 11, 0, 0, 3, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 213
+    pushes: 212
     distinct_repos: 8
-    active_days: 36
+    active_days: 35
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.9167
-  repo_per_active_day: 0.2222
+  push_per_day: 6.0571
+  repo_per_active_day: 0.2286
   not_owned_ratio: 0.1250
   basename_concentration: 0.2500
   shapes: []
@@ -50,10 +50,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 213
+    pushes: 212
     distinct_repos: 8
-    pushes_per_repo: 26.6250
-    active_days: 36
+    pushes_per_repo: 26.5000
+    active_days: 35
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 36 active days in 90d — pass"
+  - "activity: 35 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "jcode"
@@ -156,6 +156,6 @@ repos:
 
 # 1jehuang
 
-213 pushes across 8 repositories on 36 active days in the last 90 days of public GitHub push activity.
+212 pushes across 8 repositories on 35 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/1jehuang

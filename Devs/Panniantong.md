@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "b6bb9341088f0954"
-pushes_per_week: [2, 1, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -99,9 +99,17 @@ repos:
       - "web-scraper"
       - "xiaohongshu"
       - "youtube-transcript"
-    stars_fact: 119929
+    stars_fact: 122560
     first_seen: "2026-08-03T06:00:03.956190+00:00"
     last_push: "2026-12-12"
+  - name: "Panniantong"
+    title: "Panniantong"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 24
+    first_seen: null
+    last_push: "2026-12-21"
   - name: "agent-vault-backup"
     title: "agent-vault-backup"
     description: "🔐 Automated backup for OpenClaw agents. One sentence to set up, runs forever."
@@ -110,14 +118,6 @@ repos:
     stars_fact: 28
     first_seen: null
     last_push: "2026-03-10"
-  - name: "Panniantong"
-    title: "Panniantong"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 24
-    first_seen: null
-    last_push: "2026-12-12"
   - name: "WechatBot"
     title: "WechatBot"
     description: null

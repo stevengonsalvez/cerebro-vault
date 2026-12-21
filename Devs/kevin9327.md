@@ -13,14 +13,14 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "4138778ebbc75ba6"
   - "4f795faf4eede06c"
   - "b3a86eabb5b1d17b"
   - "c489e6fb5febf2ab"
   - "dae9f02535f7c22f"
-pushes_per_week: [7, 8, 0, 0, 10, 1, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [13, 2, 0, 0, 11, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -85,6 +85,26 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "opencheck-genrank"
+    title: "opencheck-genrank"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-20"
+  - name: "kevin9327"
+    title: "kevin9327"
+    description: "Profile README: Blender-rendered hero loop, self-hosted stats card, animated 3D contribution graph, snake and Pac-Man"
+    language: "Python"
+    topics:
+      - "blender"
+      - "github-profile"
+      - "profile-readme"
+      - "remotion"
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-11-17"
   - name: "coax-physical-ai-policy-db"
     title: "coax-physical-ai-policy-db"
     description: "CO.AX 건설 피지컬 AI 정책·규제 비교 DB 프로토타입 (petaflo)"
@@ -117,22 +137,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-07"
-  - name: "signal-1988"
-    title: "signal-1988"
-    description: "SIGNAL 1988: SEOUL NIGHT DISPATCH — Playable AI thriller web game for Runway AIF 2027"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-04"
-  - name: "solar-pleat-27"
-    title: "solar-pleat-27"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-03"
 ---
 
 # kevin9327

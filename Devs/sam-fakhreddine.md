@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [0, 13, 3, 7, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [0, 14, 9, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2026-12-20"
   - name: "cmdclass"
     title: "cmdclass"
     description: null
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2026-12-19"
   - name: "rotaflow"
     title: "rotaflow"
     description: null
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-18"
   - name: "family-matrix-server"
     title: "family-matrix-server"
     description: "Private family Matrix homeserver: E2EE chat, Element Call group video, WhatsApp bridge — closed-federation, one-command setup, docker compose"
@@ -116,7 +116,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-17"
   - name: "aws-containers"
     title: "aws-containers"
     description: null
@@ -124,7 +124,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2026-12-18"
 ---
 
 # sam-fakhreddine

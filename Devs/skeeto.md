@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "c6ad98147159ef5c"
-pushes_per_week: [2, 3, 3, 1, 2, 0, 0, 0, 1, 0, 1, 0, 0]
+pushes_per_week: [2, 5, 1, 1, 2, 0, 0, 0, 1, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,54 +77,54 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "w64devkit"
-    title: "w64devkit"
-    description: "Portable C and C++ Development Kit for x64 (and x86) Windows"
-    language: "C"
-    topics: []
-    stars_fact: 5071
-    first_seen: null
-    last_push: "2026-12-12"
-  - name: "endlessh"
-    title: "endlessh"
-    description: "SSH tarpit that slowly sends an endless banner"
-    language: "C"
-    topics: []
-    stars_fact: 8607
-    first_seen: null
-    last_push: "2024-06-03"
-  - name: "dcmake"
-    title: "dcmake"
-    description: "CMake debugger"
-    language: "C++"
-    topics: []
-    stars_fact: 102
-    first_seen: null
-    last_push: "2026-12-12"
-  - name: "quilt.cpp"
-    title: "quilt.cpp"
-    description: "Quilt implemented in C++"
-    language: "CMake"
-    topics: []
-    stars_fact: 18
-    first_seen: null
-    last_push: "2026-10-19"
-  - name: "Minicraft"
-    title: "Minicraft"
-    description: "Notch's Ludum Dare 22 entry."
-    language: "Java"
-    topics: []
-    stars_fact: 137
-    first_seen: null
-    last_push: "2017-11-28"
   - name: "prospero"
     title: "prospero"
     description: "Prospero coding harness"
     language: "C++"
     topics: []
-    stars_fact: 346
+    stars_fact: 354
     first_seen: "2026-11-28T07:01:17.604731+00:00"
-    last_push: "2026-12-12"
+    last_push: "2026-12-21"
+  - name: "swashm"
+    title: "swashm"
+    description: "Wasm 3.0 runtime library in stdlib-free C++ with C API"
+    language: "C++"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "w64devkit"
+    title: "w64devkit"
+    description: "Portable C and C++ Development Kit for x64 (and x86) Windows"
+    language: "C"
+    topics: []
+    stars_fact: 5081
+    first_seen: null
+    last_push: "2026-12-19"
+  - name: "scratch"
+    title: "scratch"
+    description: "Personal scratch code"
+    language: "C"
+    topics: []
+    stars_fact: 474
+    first_seen: null
+    last_push: "2026-12-10"
+  - name: "wasmdevkit"
+    title: "wasmdevkit"
+    description: "Like w64devkit but for WebAssembly"
+    language: "Dockerfile"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-19"
+  - name: "endlessh"
+    title: "endlessh"
+    description: "SSH tarpit that slowly sends an endless banner"
+    language: "C"
+    topics: []
+    stars_fact: 8614
+    first_seen: null
+    last_push: "2024-06-03"
 ---
 
 # skeeto

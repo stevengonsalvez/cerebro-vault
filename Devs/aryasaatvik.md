@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [12, 29, 7, 4, 7, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [13, 30, 4, 6, 6, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 61
+    pushes: 59
     distinct_repos: 15
-    active_days: 21
+    active_days: 20
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.9048
-  repo_per_active_day: 0.7143
+  push_per_day: 2.9500
+  repo_per_active_day: 0.7500
   not_owned_ratio: 0.3333
   basename_concentration: 0.0667
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 61
+    pushes: 59
     distinct_repos: 15
-    pushes_per_repo: 4.0667
-    active_days: 21
+    pushes_per_repo: 3.9333
+    active_days: 20
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "frankensearch"
@@ -168,6 +168,6 @@ repos:
 
 # aryasaatvik
 
-61 pushes across 15 repositories on 21 active days in the last 90 days of public GitHub push activity.
+59 pushes across 15 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/aryasaatvik

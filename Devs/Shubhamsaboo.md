@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "fae31da6c227cfde"
 pushes_per_week: [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -87,17 +87,25 @@ repos:
       - "llms"
       - "python"
       - "rag"
-    stars_fact: 147875
+    stars_fact: 148732
     first_seen: "2026-07-13T06:00:03.578926+00:00"
-    last_push: "2026-12-11"
+    last_push: "2026-12-21"
   - name: "google-memorybank-plugin"
     title: "google-memorybank-plugin"
     description: "Vertex AI Memory Bank Plugin for OpenClaw"
     language: "TypeScript"
     topics: []
-    stars_fact: 167
+    stars_fact: 168
     first_seen: null
     last_push: "2026-10-05"
+  - name: "Shubhamsaboo"
+    title: "Shubhamsaboo"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 114
+    first_seen: null
+    last_push: "2026-09-09"
   - name: "repotovideo"
     title: "repotovideo"
     description: "Turn any GitHub repository into a promo video in just one-click"
@@ -122,14 +130,6 @@ repos:
     stars_fact: 13
     first_seen: null
     last_push: "2026-07-25"
-  - name: "Shubhamsaboo"
-    title: "Shubhamsaboo"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 112
-    first_seen: null
-    last_push: "2026-09-09"
 ---
 
 # Shubhamsaboo

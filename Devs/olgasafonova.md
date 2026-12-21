@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [2, 1, 4, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 3, 3, 3, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -93,9 +93,9 @@ repos:
       - "starred"
       - "wiki"
       - "wikipedia"
-    stars_fact: 26
+    stars_fact: 27
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-18"
   - name: "SkillCheck-Free"
     title: "SkillCheck-Free"
     description: "Validate Claude Code skills against the agentskills specification (Free tier)"
@@ -109,7 +109,7 @@ repos:
       - "mcp"
       - "skill-validation"
       - "skillsmp"
-    stars_fact: 48
+    stars_fact: 47
     first_seen: null
     last_push: "2026-12-06"
   - name: "tilbudstrolden-mcp"
@@ -137,9 +137,9 @@ repos:
       - "sweden"
       - "tilbud"
       - "typescript"
-    stars_fact: 54
+    stars_fact: 55
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2026-12-16"
   - name: "linkedin-rs"
     title: "linkedin-rs"
     description: "LinkedIn in the terminal. Inbox, messages, feed, search, jobs, profile audit, network overlap; no browser needed. Fork of eisbaw/linkedin-rs."
@@ -151,7 +151,7 @@ repos:
       - "terminal"
     stars_fact: 9
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-17"
   - name: "miro-cli"
     title: "miro-cli"
     description: "Single-binary CLI that wraps the Miro REST API as shell commands, with a local SQLite mirror for offline search."
@@ -196,7 +196,7 @@ repos:
       - "tree-sitter"
     stars_fact: 8
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-17"
 ---
 
 # olgasafonova

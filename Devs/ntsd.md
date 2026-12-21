@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "ef17663e884139a8"
-pushes_per_week: [9, 17, 13, 7, 2, 0, 0, 0, 3, 0, 2, 0, 1]
+pushes_per_week: [11, 17, 15, 3, 2, 0, 0, 0, 3, 0, 2, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -82,9 +82,17 @@ repos:
     description: "An open-source, privacy-first AI health coach. Features offline mobile LLM inference, visual nutrition tracking, wearable sync, and adaptive lifestyle."
     language: "TypeScript"
     topics: []
-    stars_fact: 7
+    stars_fact: 8
     first_seen: null
     last_push: "2026-11-06"
+  - name: "freqtrade-configs"
+    title: "freqtrade-configs"
+    description: "My Freqtrade strategies and config"
+    language: "Python"
+    topics: []
+    stars_fact: 45
+    first_seen: null
+    last_push: "2022-04-03"
   - name: "zero-market-radar"
     title: "zero-market-radar"
     description: "Real-time stock news sentiment and alerter powered by a System One decision model (Jev) for ultra-fast."
@@ -139,15 +147,7 @@ repos:
       - "webrtc"
     stars_fact: 152
     first_seen: null
-    last_push: "2026-11-11"
-  - name: "threejs-merry-christmas"
-    title: "threejs-merry-christmas"
-    description: "3D Christmas Theme by Three.js"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2022-12-25"
+    last_push: "2026-12-14"
 ---
 
 # ntsd

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [0, 3, 1, 15, 7, 0, 2, 0, 14, 3, 1, 0, 0]
+pushes_per_week: [0, 3, 2, 14, 7, 0, 2, 0, 15, 2, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,7 +22,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 18
+    pushes: 17
     distinct_repos: 3
     active_days: 5
     repos_not_owned: 3
@@ -57,9 +57,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 18
+    pushes: 17
     distinct_repos: 3
-    pushes_per_repo: 6.0000
+    pushes_per_repo: 5.6667
     active_days: 5
     repos_not_owned: 3
     not_owned_basenames: 3
@@ -77,60 +77,65 @@ reasons:
   - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "splice"
-    title: "splice"
-    description: "A video editor for people and coding agents. Edit with a CLI, review on a shared timeline, and render with fframes."
+  - name: "superlocal"
+    title: "superlocal"
+    description: "An email client & provider gateway so you can build your best email experience."
     language: "TypeScript"
-    topics: []
-    stars_fact: 5
+    topics:
+      - "email"
+      - "fast"
+      - "local-first"
+    stars_fact: 235
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2026-09-08"
   - name: "dashsplat"
     title: "dashsplat"
     description: "Turn a car's dashcam footage into a 3D world you can drive through again: Gaussian splats, a 1 cm road atlas, tracked vehicles and a diffusion-repaired chase view."
     language: "Python"
     topics: []
-    stars_fact: 441
+    stars_fact: 460
     first_seen: null
     last_push: "2026-11-22"
-  - name: "pgrok"
-    title: "pgrok"
-    description: "Personal ngrok alternative. Expose local ports to the internet with automatic HTTPS via SSH tunnels + Caddy."
+  - name: "skills"
+    title: "skills"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 164
+    first_seen: null
+    last_push: "2026-11-01"
+  - name: "vibe-mode"
+    title: "vibe-mode"
+    description: "A better way to OpenCode"
     language: "TypeScript"
     topics: []
-    stars_fact: 1172
+    stars_fact: 17
     first_seen: null
-    last_push: "2026-02-11"
-  - name: "fast-blender"
-    title: "fast-blender"
-    description: "Faster Blender Cycles animation on Apple Silicon. A pinned engine patch, Metal temporal denoiser, CLI and persistent render daemon."
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-12"
-  - name: "amcli"
-    title: "amcli"
-    description: "Direct Bluetooth mesh control of amaran studio lights — no desktop app required (macOS CLI + agent skill)"
-    language: "Python"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-08-01"
-  - name: "glassx"
-    title: "glassx"
-    description: "A fully native X client for macOS 27, built with SwiftUI and Liquid Glass."
-    language: "Swift"
+    last_push: "2026-05-07"
+  - name: "opensend"
+    title: "opensend"
+    description: "self-hosted transactional & marketing email layer on top of aws ses"
+    language: "TypeScript"
     topics:
-      - "liquid-glass"
-      - "macos"
-      - "macos-app"
-      - "swiftui"
-      - "twitter"
-      - "x"
-    stars_fact: 39
+      - "email"
+      - "email-marketing"
+    stars_fact: 176
     first_seen: null
-    last_push: "2026-10-14"
+    last_push: "2026-11-12"
+  - name: "sidetone"
+    title: "sidetone"
+    description: "iPhone notifications, approvals, Live Activities, on-call paging and signed-in mini apps for developers and their agents."
+    language: "TypeScript"
+    topics:
+      - "ai-agents"
+      - "ios"
+      - "mcp"
+      - "notifications"
+      - "on-call"
+      - "webhooks"
+    stars_fact: 262
+    first_seen: null
+    last_push: "2026-12-17"
 ---
 
 # R44VC0RP

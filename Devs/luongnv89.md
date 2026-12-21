@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "98a99d0df7599b35"
-pushes_per_week: [36, 10, 24, 15, 14, 1, 2, 2, 7, 1, 1, 0, 1]
+pushes_per_week: [37, 11, 24, 14, 13, 0, 2, 3, 7, 1, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -22,14 +22,14 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 7
-    distinct_repos: 6
+    pushes: 6
+    distinct_repos: 5
     active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 114
+    pushes: 113
     distinct_repos: 34
     active_days: 35
     repos_not_owned: 7
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.2571
+  push_per_day: 3.2286
   repo_per_active_day: 0.9714
   not_owned_ratio: 0.2059
   basename_concentration: 0.0588
@@ -57,17 +57,17 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 7
-    distinct_repos: 6
-    pushes_per_repo: 1.1667
+    pushes: 6
+    distinct_repos: 5
+    pushes_per_repo: 1.2000
     active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 114
+    pushes: 113
     distinct_repos: 34
-    pushes_per_repo: 3.3529
+    pushes_per_repo: 3.3235
     active_days: 35
     repos_not_owned: 7
     not_owned_basenames: 7
@@ -145,6 +145,6 @@ repos:
 
 # luongnv89
 
-114 pushes across 34 repositories on 35 active days in the last 90 days of public GitHub push activity.
+113 pushes across 34 repositories on 35 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/luongnv89

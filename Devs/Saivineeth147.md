@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "8cd2b09735411bfb"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "kryptcode"
+    title: "kryptcode"
+    description: null
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-21"
   - name: "lora-speedrun"
     title: "lora-speedrun"
     description: "Speedrunning LoRA fine-tuning: frozen task, frozen hardware, public wall-clock leaderboard. modded-nanogpt for fine-tuning."
@@ -90,7 +98,7 @@ repos:
       - "peft"
       - "qlora"
       - "speedrun"
-    stars_fact: 152
+    stars_fact: 153
     first_seen: "2026-07-20T06:00:02.127739+00:00"
     last_push: "2026-09-12"
   - name: "cognivox-record"
@@ -153,14 +161,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-07-25"
-  - name: "portfolio-assistant"
-    title: "portfolio-assistant"
-    description: "RAG-powered document chatbot - Upload your resume, portfolio, or documents and chat with them. Built with React, FastAPI, FAISS, and Groq/HuggingFace LLMs."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2025-12-31"
 ---
 
 # Saivineeth147

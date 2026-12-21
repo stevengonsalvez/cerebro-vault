@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
 pushes_per_week: [3, 0, 0, 0, 16, 0, 0, 1, 4, 0, 0, 0, 0]
@@ -77,6 +77,22 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ai-systems-architecture-studio"
+    title: "ai-systems-architecture-studio"
+    description: "Study AI systems architecture offline with narrated lessons, interactive diagrams and experiments, or build your own learning studio."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 18
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "software-standards-bootstrap"
+    title: "software-standards-bootstrap"
+    description: "Software Standards Bootstrap (ssb) is a CLI tool and agent skill for developing repo rules, agent skills, and AGENTS.md inside greenfield repos, making it more agent ready."
+    language: "Go"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-11-23"
   - name: "GenAI-Dev-Onboarding-Starter-Kit"
     title: "GenAI-Dev-Onboarding-Starter-Kit"
     description: "A playbook and Colab-based demo for helping engineering teams adopt Generative AI. Includes a working RAG pipeline using LangChain + Chroma, OpenAI GPT-4o embeddings, prompt engineering best practices, and automated LLM evaluations with Ragas."
@@ -101,7 +117,7 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-14"
   - name: "agent-skills-opensandbox-release"
     title: "agent-skills-opensandbox-release"
     description: "Runnable tutorial: an Agent Skill helper gates a demo GitHub release through OpenSandbox."
@@ -118,32 +134,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-10"
-  - name: "pi-qodo-mini-dark-factory"
-    title: "pi-qodo-mini-dark-factory"
-    description: "Inspectable Pi multi-agent code-quality workflow with deterministic gates and Qodo review."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-15"
-  - name: "policyNIM"
-    title: "policyNIM"
-    description: "PolicyNIM is a policy-aware engineering preflight layer for AI coding agents."
-    language: "Python"
-    topics:
-      - "ai-agents"
-      - "cli"
-      - "code-quality"
-      - "mcp"
-      - "model-context-protocol"
-      - "nvidia-nim"
-      - "policy"
-      - "preflight"
-      - "python"
-      - "verification"
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-12-07"
 ---
 
 # nnennandukwe

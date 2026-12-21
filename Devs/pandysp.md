@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [9, 34, 15, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [9, 41, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,30 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "salon"
+    title: "salon"
+    description: "A self-hosted alternative to Claude Artifacts: pages your agent publishes, used live by several people, with comments that reach the agent"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "pi-user-bubble"
+    title: "pi-user-bubble"
+    description: "Your messages in pi as a right-aligned bubble with a rounded outline, like a chat app"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "pi-splash-omlx"
+    title: "pi-splash-omlx"
+    description: "Local Qwen4 Dealign and DFlash2 in Pi through oMLX-managed Splash on Apple Silicon"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "pi-hydra"
     title: "pi-hydra"
     description: "Extra heads for your pi coding agent: live oversight through prompt-cache replay"
@@ -91,14 +115,6 @@ repos:
     stars_fact: 14
     first_seen: null
     last_push: "2026-12-11"
-  - name: "salon"
-    title: "salon"
-    description: "A self-hosted alternative to Claude Artifacts: pages your agent publishes, used live by several people, with comments that reach the agent"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-25"
   - name: "pi-compaction-brief"
     title: "pi-compaction-brief"
     description: "A pi extension that preserves user requests and writes a handoff brief during compaction."
@@ -106,7 +122,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-15"
   - name: "issue-to-pr-demo"
     title: "issue-to-pr-demo"
     description: "A Flue workflow for GitHub Issues: low-risk changes go to a reviewable PR; risky requests go back to the issue for a decision."
@@ -115,22 +131,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-12-11"
-  - name: "openclaw-staging-workspace"
-    title: "openclaw-staging-workspace"
-    description: "Staging workspace for openclaw-infra phoenix test pipeline (main agent)"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-03"
-  - name: "openclaw-infra"
-    title: "openclaw-infra"
-    description: "Secure self-hosted OpenClaw deployment on Hetzner Cloud with Tailscale"
-    language: "Python"
-    topics: []
-    stars_fact: 22
-    first_seen: null
-    last_push: "2026-12-05"
 ---
 
 # pandysp

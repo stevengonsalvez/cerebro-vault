@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [69, 96, 41, 31, 86, 28, 3, 9, 7, 3, 3, 0, 0]
+pushes_per_week: [91, 86, 38, 25, 107, 1, 2, 10, 8, 1, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 11
+    pushes: 10
     distinct_repos: 3
     active_days: 6
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 376
+    pushes: 372
     distinct_repos: 8
-    active_days: 42
+    active_days: 41
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 8.9524
-  repo_per_active_day: 0.1905
+  push_per_day: 9.0732
+  repo_per_active_day: 0.1951
   not_owned_ratio: 0.8750
   basename_concentration: 0.1250
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 11
+    pushes: 10
     distinct_repos: 3
-    pushes_per_repo: 3.6667
+    pushes_per_repo: 3.3333
     active_days: 6
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 376
+    pushes: 372
     distinct_repos: 8
-    pushes_per_repo: 47.0000
-    active_days: 42
+    pushes_per_repo: 46.5000
+    active_days: 41
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 42 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "llm-interrogation"
@@ -121,6 +121,6 @@ repos:
 
 # joelteply
 
-376 pushes across 8 repositories on 42 active days in the last 90 days of public GitHub push activity.
+372 pushes across 8 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/joelteply

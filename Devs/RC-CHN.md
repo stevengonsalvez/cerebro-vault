@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [14, 3, 0, 1, 0, 2, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [16, 0, 0, 1, 2, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 21
-    distinct_repos: 9
+    pushes: 20
+    distinct_repos: 8
     active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.1000
-  repo_per_active_day: 0.9000
+  push_per_day: 2.0000
+  repo_per_active_day: 0.8000
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1111
+  basename_concentration: 0.1250
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 21
-    distinct_repos: 9
-    pushes_per_repo: 2.3333
+    pushes: 20
+    distinct_repos: 8
+    pushes_per_repo: 2.5000
     active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -85,50 +85,50 @@ repos:
     stars_fact: 13
     first_seen: null
     last_push: "2026-10-27"
-  - name: "astrbot_plugin_google_oauth"
-    title: "astrbot_plugin_google_oauth"
-    description: "AstrBot plugin for Google OAuth (PKCE + DPoP) Interactions chat provider"
+  - name: "astrbot_plugin_compact"
+    title: "astrbot_plugin_compact"
+    description: "Compact the active AstrBot conversation with the native compression settings."
     language: "Python"
     topics: []
-    stars_fact: 4
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-12-10"
-  - name: "Project-Herd"
-    title: "Project-Herd"
+    last_push: "2026-12-17"
+  - name: "dsp-nebula-game-server"
+    title: "dsp-nebula-game-server"
     description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "agy-acp-gateway"
+    title: "agy-acp-gateway"
+    description: "A Go gateway for the Agent Client Protocol with OpenAI-compatible Chat Completions and Responses, a dashboard, and an offline mock."
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "astrbot_dg_lab_plugin"
+    title: "astrbot_dg_lab_plugin"
+    description: "嗯，ai也需要一点情趣，你说是吧"
     language: "Python"
     topics: []
-    stars_fact: 1
+    stars_fact: 35
     first_seen: null
-    last_push: "2026-11-26"
-  - name: "StdoutCMS"
-    title: "StdoutCMS"
-    description: "Pipe your thoughts to standard output"
-    language: "Vue"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-11"
-  - name: "ReuleauxCoder"
-    title: "ReuleauxCoder"
-    description: "Reinventing the wheel, but only for those who prefer it non-circular."
+    last_push: "2025-05-30"
+  - name: "astrbot_plugin_minimax_media"
+    title: "astrbot_plugin_minimax_media"
+    description: "Agent-driven MiniMax H3 Image & Hailuo-03 (Video V2) plugin for AstrBot with bundled skill"
     language: "Python"
     topics: []
-    stars_fact: 21
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-11-19"
-  - name: "Cumulus-music"
-    title: "Cumulus-music"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-20"
+    last_push: "2026-12-14"
 ---
 
 # RC-CHN
 
-21 pushes across 9 repositories on 10 active days in the last 90 days of public GitHub push activity.
+20 pushes across 8 repositories on 10 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/RC-CHN

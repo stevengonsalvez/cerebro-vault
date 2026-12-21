@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
 pushes_per_week: [2, 2, 0, 5, 1, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -102,9 +102,33 @@ repos:
       - "prompt-engineering"
       - "skill-md"
       - "social-media-automation"
-    stars_fact: 6561
+    stars_fact: 6703
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-15"
+  - name: "tiktok-skills"
+    title: "tiktok-skills"
+    description: "TikTok marketing skills for Claude Code and Codex: 3-second video hooks, captions, trend mapping, and a weekly plan. Draft, humanize, and publish via Publora. MIT. Content engineering by Creative Content Crafts."
+    language: "Python"
+    topics:
+      - "agent-skill"
+      - "ai-agents"
+      - "ai-marketing"
+      - "claude-code"
+      - "claude-skills"
+      - "codex"
+      - "content-creation"
+      - "content-engineering"
+      - "marketing-automation"
+      - "openclaw-skill"
+      - "publora"
+      - "short-form-video"
+      - "social-media-marketing"
+      - "tiktok"
+      - "tiktok-marketing"
+      - "video-hooks"
+    stars_fact: 183
+    first_seen: null
+    last_push: "2026-12-16"
   - name: "instagram-skills"
     title: "instagram-skills"
     description: "Instagram marketing skills for Claude Code and Codex: captions, carousels, hooks, hashtag strategy, and a weekly plan. Draft, humanize, and publish via Publora. MIT. Content engineering by Creative Content Crafts."
@@ -127,81 +151,9 @@ repos:
       - "publora"
       - "reels"
       - "social-media-marketing"
-    stars_fact: 1039
+    stars_fact: 1067
     first_seen: null
-    last_push: "2026-12-09"
-  - name: "tiktok-skills"
-    title: "tiktok-skills"
-    description: "TikTok marketing skills for Claude Code and Codex: 3-second video hooks, captions, trend mapping, and a weekly plan. Draft, humanize, and publish via Publora. MIT. Content engineering by Creative Content Crafts."
-    language: "Python"
-    topics:
-      - "agent-skill"
-      - "ai-agents"
-      - "ai-marketing"
-      - "claude-code"
-      - "claude-skills"
-      - "codex"
-      - "content-creation"
-      - "content-engineering"
-      - "marketing-automation"
-      - "openclaw-skill"
-      - "publora"
-      - "short-form-video"
-      - "social-media-marketing"
-      - "tiktok"
-      - "tiktok-marketing"
-      - "video-hooks"
-    stars_fact: 173
-    first_seen: null
-    last_push: "2026-12-09"
-  - name: "facebook-skills"
-    title: "facebook-skills"
-    description: "Facebook Pages marketing skills for Claude Code and Codex: high-share posts, hooks, engagement replies, and a weekly plan. Publish via Publora. Open source, MIT. Content engineering by Creative Content Crafts."
-    language: "Python"
-    topics:
-      - "agent-skill"
-      - "ai-agents"
-      - "ai-marketing"
-      - "claude-code"
-      - "claude-skills"
-      - "codex"
-      - "content-creation"
-      - "content-engineering"
-      - "facebook"
-      - "facebook-marketing"
-      - "facebook-pages"
-      - "marketing-automation"
-      - "meta"
-      - "openclaw-skill"
-      - "publora"
-      - "social-media-marketing"
-    stars_fact: 173
-    first_seen: null
-    last_push: "2026-12-09"
-  - name: "x-skills"
-    title: "x-skills"
-    description: "X (Twitter) marketing skills for Claude Code and Codex: write tweets, threads, and replies in your voice, strip AI tells, and publish via Publora. Open source, MIT. Content engineering by Creative Content Crafts."
-    language: "Python"
-    topics:
-      - "agent-skill"
-      - "ai-agents"
-      - "ai-marketing"
-      - "claude-code"
-      - "claude-skills"
-      - "codex"
-      - "content-creation"
-      - "content-engineering"
-      - "marketing-automation"
-      - "openclaw-skill"
-      - "publora"
-      - "social-media-marketing"
-      - "tweets"
-      - "twitter"
-      - "twitter-marketing"
-      - "x-twitter"
-    stars_fact: 218
-    first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-16"
   - name: "youtube-skills"
     title: "youtube-skills"
     description: "YouTube and YouTube Shorts marketing skills for Claude Code and Codex: high-CTR titles, SEO descriptions, retention hooks, thumbnails, and a content plan. Publish via Publora. MIT. Content engineering by Creative Content Crafts."
@@ -224,9 +176,56 @@ repos:
       - "youtube"
       - "youtube-marketing"
       - "youtube-shorts"
-    stars_fact: 125
+    stars_fact: 134
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-16"
+  - name: "x-skills"
+    title: "x-skills"
+    description: "X (Twitter) marketing skills for Claude Code and Codex: write tweets, threads, and replies in your voice, strip AI tells, and publish via Publora. Open source, MIT. Content engineering by Creative Content Crafts."
+    language: "Python"
+    topics:
+      - "agent-skill"
+      - "ai-agents"
+      - "ai-marketing"
+      - "claude-code"
+      - "claude-skills"
+      - "codex"
+      - "content-creation"
+      - "content-engineering"
+      - "marketing-automation"
+      - "openclaw-skill"
+      - "publora"
+      - "social-media-marketing"
+      - "tweets"
+      - "twitter"
+      - "twitter-marketing"
+      - "x-twitter"
+    stars_fact: 225
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "threads-skills"
+    title: "threads-skills"
+    description: "Threads marketing skills for Claude Code and Codex: posts, multi-post threads, hooks, replies, and a weekly plan in your voice. Publish via Publora. Open source, MIT. Content engineering by Creative Content Crafts."
+    language: "Python"
+    topics:
+      - "agent-skill"
+      - "ai-agents"
+      - "ai-marketing"
+      - "claude-code"
+      - "claude-skills"
+      - "codex"
+      - "content-creation"
+      - "content-engineering"
+      - "marketing-automation"
+      - "meta"
+      - "openclaw-skill"
+      - "publora"
+      - "social-media-marketing"
+      - "threads"
+      - "threads-marketing"
+    stars_fact: 97
+    first_seen: null
+    last_push: "2026-12-16"
 ---
 
 # sergebulaev

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [11, 6, 5, 6, 4, 0, 1, 0, 0, 0, 0, 4, 0]
+pushes_per_week: [14, 3, 5, 6, 4, 0, 1, 0, 0, 0, 1, 3, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,14 @@ reasons:
   - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "astrbot_plugin_qq_official_v2extensions"
-    title: "astrbot_plugin_qq_official_v2extensions"
-    description: "QQ Official V2 adapter optional extensions for AstrBot"
+  - name: "astrbot_plugin_ctx"
+    title: "astrbot_plugin_ctx"
+    description: "在 AstrBot /stats 中显示当前上下文窗口占用"
     language: "Python"
     topics: []
-    stars_fact: 0
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-17"
   - name: "astrbot_plugin_gemini_image_generation"
     title: "astrbot_plugin_gemini_image_generation"
     description: "图像生成插件，支持生图和改图，可以自动获取头像作为参考等。"
@@ -98,9 +98,22 @@ repos:
       - "openai"
       - "vertex-ai"
       - "xai-api"
-    stars_fact: 55
+    stars_fact: 54
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2026-12-17"
+  - name: "astrbot_plugin_mmx_cli_tool"
+    title: "astrbot_plugin_mmx_cli_tool"
+    description: "把MiniMax变为AstrBot的多功能工具！"
+    language: "Python"
+    topics:
+      - "astrbot-plugin"
+      - "minimax"
+      - "minimax-agent"
+      - "minimax-code"
+      - "minimax-search"
+    stars_fact: 10
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "astrbot_plugin_tencent_channel_community"
     title: "astrbot_plugin_tencent_channel_community"
     description: "通过腾讯频道官方接口管理 QQ 频道。"
@@ -129,16 +142,6 @@ repos:
     stars_fact: 6
     first_seen: null
     last_push: "2026-12-10"
-  - name: "pi-auto-web-search"
-    title: "pi-auto-web-search"
-    description: "Multi-provider web search and page fetch extension for pi coding agent — failover, key pools, proxy support, and TUI settings"
-    language: "TypeScript"
-    topics:
-      - "pi-coding-agent"
-      - "pi-package"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-06"
 ---
 
 # piexian

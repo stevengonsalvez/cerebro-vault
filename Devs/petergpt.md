@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "fef1723d0079f86e"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -82,52 +82,52 @@ repos:
     description: "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene."
     language: "C++"
     topics: []
-    stars_fact: 716
+    stars_fact: 2507
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2026-12-20"
   - name: "3d-prompt-collection"
     title: "3d-prompt-collection"
     description: "A presentation-order collection of 3D prompts for copying and reuse."
     language: null
     topics: []
-    stars_fact: 512
+    stars_fact: 563
     first_seen: null
     last_push: "2026-07-02"
-  - name: "models-learning-chess"
-    title: "models-learning-chess"
-    description: "Language models learning chess: six runs, games, conversation and tool logs, workspace snapshots, and experiment structure."
-    language: "HTML"
+  - name: "salmon-run"
+    title: "salmon-run"
+    description: "You’re a salmon fillet. Swim a WebGPU river, dive under fallen trees and leap through the rapids. Made by GPT-6.3 Astra."
+    language: "JavaScript"
     topics:
-      - "ai-agents"
-      - "benchmark"
-      - "chess"
-      - "dataset"
-      - "language-models"
-    stars_fact: 2
+      - "browser-game"
+      - "javascript"
+      - "water-simulation"
+      - "webgpu"
+      - "wgsl"
+    stars_fact: 44
     first_seen: null
-    last_push: "2026-10-15"
-  - name: "big-paper-audit"
-    title: "big-paper-audit"
-    description: "Evidence, methods and reproducible findings from an audit of 1,000 research papers."
-    language: "HTML"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-12-03"
-  - name: "ancient-siege"
-    title: "ancient-siege"
-    description: "A 5v5 browser shooter with three lanes, hero abilities and destructible towers. Play solo against bots or host multiplayer matches with Node.js."
+    last_push: "2026-12-19"
+  - name: "Live-YT-Translator"
+    title: "Live-YT-Translator"
+    description: "A Chrome extension for live YouTube translation with OpenAI Realtime."
     language: "JavaScript"
     topics: []
-    stars_fact: 1
+    stars_fact: 64
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2026-05-07"
   - name: "bullshit-benchmark"
     title: "bullshit-benchmark"
     description: "BullshitBench measures whether AI models challenge nonsensical prompts instead of confidently answering them, created by Peter Gostev."
     language: "Python"
     topics: []
-    stars_fact: 1932
+    stars_fact: 1937
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "ancient-siege"
+    title: "ancient-siege"
+    description: "A 5v5 browser shooter with three lanes, hero abilities and destructible towers. Play solo against bots or host multiplayer matches with Node.js."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 3
     first_seen: null
     last_push: "2026-12-12"
 ---

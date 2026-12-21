@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [18, 29, 7, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [20, 27, 7, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -88,7 +88,7 @@ repos:
       - "scripts"
     stars_fact: 27
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-14"
   - name: "SigureMo.github.io"
     title: "SigureMo.github.io"
     description: ":lollipop: My lovely blog!"
@@ -99,7 +99,7 @@ repos:
       - "note"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-14"
   - name: "dotfiles"
     title: "dotfiles"
     description: "❣️ My personal dotfiles"

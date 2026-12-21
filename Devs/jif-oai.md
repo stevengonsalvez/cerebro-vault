@@ -17,7 +17,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "0388a4f55f4206c8"
   - "04567b42b2d69636"
@@ -57,6 +57,7 @@ provenance:
   - "9b9d615d7fb6df0b"
   - "9ba6f4189d8fbd6b"
   - "9d22a16041644b5e"
+  - "9dd70d401ee60c48"
   - "9f28e3e9d3a9b17b"
   - "a5a07b8cf380c156"
   - "a8d513fb104884f5"
@@ -145,7 +146,7 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
-  - "provenance: 65 vault signal(s) — pass"
+  - "provenance: 66 vault signal(s) — pass"
   - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos: []

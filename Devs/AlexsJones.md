@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [13, 12, 9, 1, 9, 7, 1, 0, 0, 2, 0, 0, 0]
+pushes_per_week: [12, 19, 3, 1, 15, 0, 1, 0, 2, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 54
+    pushes: 53
     distinct_repos: 17
-    active_days: 20
+    active_days: 19
     repos_not_owned: 13
     not_owned_basenames: 4
     not_owned_owners: 11
 automation:
   state: "clear"
-  push_per_day: 2.7000
-  repo_per_active_day: 0.8500
+  push_per_day: 2.7895
+  repo_per_active_day: 0.8947
   not_owned_ratio: 0.7647
   basename_concentration: 0.5882
   shapes: []
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 54
+    pushes: 53
     distinct_repos: 17
-    pushes_per_repo: 3.1765
-    active_days: 20
+    pushes_per_repo: 3.1176
+    active_days: 19
     repos_not_owned: 13
     not_owned_basenames: 4
     not_owned_owners: 11
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "llmfit"
@@ -136,6 +136,6 @@ repos:
 
 # AlexsJones
 
-54 pushes across 17 repositories on 20 active days in the last 90 days of public GitHub push activity.
+53 pushes across 17 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AlexsJones

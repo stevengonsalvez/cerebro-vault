@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [9, 15, 12, 16, 10, 0, 1, 0, 1, 0, 0, 1, 1]
+pushes_per_week: [9, 16, 20, 7, 8, 0, 1, 0, 1, 0, 0, 1, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 66
-    distinct_repos: 18
-    active_days: 26
-    repos_not_owned: 8
-    not_owned_basenames: 8
+    pushes: 64
+    distinct_repos: 17
+    active_days: 25
+    repos_not_owned: 7
+    not_owned_basenames: 7
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 2.5385
-  repo_per_active_day: 0.6923
-  not_owned_ratio: 0.4444
-  basename_concentration: 0.1111
+  push_per_day: 2.5600
+  repo_per_active_day: 0.6800
+  not_owned_ratio: 0.4118
+  basename_concentration: 0.1176
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,26 +65,58 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 66
-    distinct_repos: 18
-    pushes_per_repo: 3.6667
-    active_days: 26
-    repos_not_owned: 8
-    not_owned_basenames: 8
+    pushes: 64
+    distinct_repos: 17
+    pushes_per_repo: 3.7647
+    active_days: 25
+    repos_not_owned: 7
+    not_owned_basenames: 7
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Werkli-context"
+    title: "Werkli-context"
+    description: "Product context, acceptance criteria and delivery backlog for Werkli"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "script.trakt"
     title: "script.trakt"
     description: "Trakt.tv movie and TV show scrobbler for Kodi"
     language: "Python"
     topics: []
-    stars_fact: 363
+    stars_fact: 362
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2026-12-18"
+  - name: "Werkli"
+    title: "Werkli"
+    description: "A self-hosted workspace for product specs in Git, Penpot designs, application code and AI agents."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "encore-open-songs"
+    title: "encore-open-songs"
+    description: "Open Songs source plugin for Encore"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
+  - name: "encore-usdb"
+    title: "encore-usdb"
+    description: "Standalone USDB source plugin for Encore"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "aileron"
     title: "aileron"
     description: null
@@ -94,43 +126,11 @@ repos:
       - "linux"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-13"
-  - name: "skills"
-    title: "skills"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-03"
-  - name: "flatpak-rs"
-    title: "flatpak-rs"
-    description: "An experimental exploration of the Flatpak Next direction in Rust"
-    language: "Rust"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-27"
-  - name: "flathub-activitypub"
-    title: "flathub-activitypub"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-12"
-  - name: "flathub-health"
-    title: "flathub-health"
-    description: "https://razzeee.github.io/flathub-health/"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-20"
 ---
 
 # razzeee
 
-66 pushes across 18 repositories on 26 active days in the last 90 days of public GitHub push activity.
+64 pushes across 17 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/razzeee

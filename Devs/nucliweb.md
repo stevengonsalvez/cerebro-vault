@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [0, 11, 2, 5, 2, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 12, 0, 5, 3, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,68 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "image-optimization-workshop"
+    title: "image-optimization-workshop"
+    description: "Image Optimization Workshop"
+    language: "HTML"
+    topics: []
+    stars_fact: 19
+    first_seen: null
+    last_push: "2023-12-31"
+  - name: "extreme-web-performance"
+    title: "extreme-web-performance"
+    description: "Extreme web performance: deep trace analysis with Chrome DevTools and Perfetto, Core Web Vitals, and modern frontend standards with Modern Web Guidance. DevFest Menorca 2026 (CA/ES/EN)."
+    language: "JavaScript"
+    topics:
+      - "core-web-vitals"
+      - "devfest"
+      - "devfest-menorca"
+      - "slides"
+      - "web-development"
+      - "web-performance"
+      - "webperf"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-18"
+  - name: "perf-reviews-lab"
+    title: "perf-reviews-lab"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "AnimacionesCSS-EscuelaIT"
+    title: "AnimacionesCSS-EscuelaIT"
+    description: "Ejercicios del curso Animaciones CSS en Escuela IT"
+    language: "CSS"
+    topics: []
+    stars_fact: 8
+    first_seen: null
+    last_push: "2015-03-09"
+  - name: "webperf-snippets-action"
+    title: "webperf-snippets-action"
+    description: "Performance report on every pull request: Core Web Vitals and audits of the preview deploy compared with production, with regressions, budgets and a single comment. Powered by WebPerf Snippets."
+    language: "JavaScript"
+    topics:
+      - "ci"
+      - "cls"
+      - "core-web-vitals"
+      - "github-actions"
+      - "inp"
+      - "lcp"
+      - "lighthouse-alternative"
+      - "performance-budget"
+      - "performance-testing"
+      - "playwright"
+      - "preview-deployments"
+      - "pull-request"
+      - "regression-testing"
+      - "web-performance"
+      - "webperf"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "webperf-snippets"
     title: "webperf-snippets"
     description: "Tested JavaScript snippets that measure and debug web performance. Your AI agent runs them for you, or you run them yourself in DevTools: the same code every time."
@@ -101,96 +163,7 @@ repos:
       - "webvitals"
     stars_fact: 1463
     first_seen: null
-    last_push: "2026-12-12"
-  - name: "harness-engineering-biznagafest"
-    title: "harness-engineering-biznagafest"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 23
-    first_seen: null
-    last_push: "2026-11-07"
-  - name: "webperf-snippets-action"
-    title: "webperf-snippets-action"
-    description: "Performance report on every pull request: Core Web Vitals and audits of the preview deploy compared with production, with regressions, budgets and a single comment. Powered by WebPerf Snippets."
-    language: null
-    topics:
-      - "ci"
-      - "cls"
-      - "core-web-vitals"
-      - "github-actions"
-      - "inp"
-      - "lcp"
-      - "lighthouse-alternative"
-      - "performance-budget"
-      - "performance-testing"
-      - "playwright"
-      - "preview-deployments"
-      - "pull-request"
-      - "regression-testing"
-      - "web-performance"
-      - "webperf"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-13"
-  - name: "extreme-web-performance"
-    title: "extreme-web-performance"
-    description: "Extreme web performance: deep trace analysis with Chrome DevTools and Perfetto, Core Web Vitals, and modern frontend standards with Modern Web Guidance. DevFest Menorca 2026 (CA/ES/EN)."
-    language: null
-    topics:
-      - "core-web-vitals"
-      - "devfest"
-      - "devfest-menorca"
-      - "slides"
-      - "web-development"
-      - "web-performance"
-      - "webperf"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-01"
-  - name: "el-arbol-de-accesibilidad-fragil"
-    title: "el-arbol-de-accesibilidad-fragil"
-    description: "Slides, benchmark and data for \"The fragile accessibility tree\": why semantic HTML is key to web performance and to screen readers. A11y Conf 2026 talk, in English, Spanish and Catalan."
-    language: "TypeScript"
-    topics:
-      - "a11y"
-      - "accessibility"
-      - "accessibility-tree"
-      - "benchmark"
-      - "chrome-devtools"
-      - "conference-talk"
-      - "core-web-vitals"
-      - "inp"
-      - "mui"
-      - "react"
-      - "screen-reader"
-      - "semantic-html"
-      - "shadcn-ui"
-      - "slides"
-      - "voiceover"
-      - "web-performance"
-      - "webperf"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-28"
-  - name: "People-You-Should-Follow-on-CodePen"
-    title: "People-You-Should-Follow-on-CodePen"
-    description: "People You Should Follow on CodePen"
-    language: "JavaScript"
-    topics:
-      - "animation"
-      - "canvas"
-      - "codepen"
-      - "creative-coding"
-      - "css"
-      - "hacktoberfest"
-      - "interaction"
-      - "p5js"
-      - "svg"
-      - "webgl"
-    stars_fact: 714
-    first_seen: null
-    last_push: "2021-01-02"
+    last_push: "2026-12-21"
 ---
 
 # nucliweb

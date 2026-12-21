@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "8a80ff7a1f732ff5"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "budget-locker"
+    title: "budget-locker"
+    description: "Private personal finance tracker for iPhone, iPad and Mac. Your data stays on your devices."
+    language: "Swift"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "patchborn-example"
     title: "patchborn-example"
     description: "INTENTIONALLY VULNERABLE Express app: target for Patchborn's AI fix pull requests. Never deploy it."
@@ -112,7 +120,7 @@ repos:
       - "virtual-patching"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-19"
   - name: "failtrace"
     title: "failtrace"
     description: "Stop guessing why CI failed. Reproduce it locally."
@@ -157,14 +165,6 @@ repos:
     stars_fact: 8
     first_seen: null
     last_push: "2026-11-27"
-  - name: "gauntlet"
-    title: "gauntlet"
-    description: "A population of AI coding agents that bid, build, review and evolve on one shared codebase. Source-available, noncommercial (PolyForm Noncommercial 1.0.0)."
-    language: "Go"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-28"
 ---
 
 # Ri4dH

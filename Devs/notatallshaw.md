@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [1, 1, 1, 15, 24, 3, 0, 0, 1, 2, 0, 0, 0]
+pushes_per_week: [2, 0, 8, 12, 23, 0, 0, 0, 3, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -84,9 +84,9 @@ repos:
     topics:
       - "lockfile"
       - "python"
-    stars_fact: 33
+    stars_fact: 34
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-20"
   - name: "pip-timemachine"
     title: "pip-timemachine"
     description: "A tool for serving pip (or any Python package installer) a Simple Index (1.1+) at a particular point in time"

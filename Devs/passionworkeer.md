@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [2, 2, 0, 0, 4, 0, 0, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [2, 1, 0, 1, 3, 0, 0, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 9
-    distinct_repos: 9
-    active_days: 8
+    pushes: 8
+    distinct_repos: 8
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.1250
-  repo_per_active_day: 1.1250
+  push_per_day: 1.1429
+  repo_per_active_day: 1.1429
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1111
+  basename_concentration: 0.1250
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 9
-    distinct_repos: 9
+    pushes: 8
+    distinct_repos: 8
     pushes_per_repo: 1.0000
-    active_days: 8
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "passionworkeer"
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2026-12-21"
   - name: "LabMemory"
     title: "LabMemory"
     description: "[Archived] LabMemory 晶研智流：可信实验决策与记忆系统，比赛工程案例；演示使用模拟数据"
@@ -134,6 +134,6 @@ repos:
 
 # passionworkeer
 
-9 pushes across 9 repositories on 8 active days in the last 90 days of public GitHub push activity.
+8 pushes across 8 repositories on 7 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/passionworkeer

@@ -11,12 +11,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "0dadaefdea9260e5"
   - "23746973c38c4e68"
   - "401c6af5b51d16a5"
-pushes_per_week: [36, 34, 37, 37, 102, 9, 2, 1, 12, 6, 7, 7, 1]
+pushes_per_week: [46, 29, 46, 30, 103, 0, 2, 6, 9, 6, 6, 6, 1]
 windows:
   "7d":
     pushes: 1
@@ -33,16 +33,16 @@ windows:
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 291
+    pushes: 290
     distinct_repos: 9
-    active_days: 47
+    active_days: 46
     repos_not_owned: 9
     not_owned_basenames: 9
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.1915
-  repo_per_active_day: 0.1915
+  push_per_day: 6.3043
+  repo_per_active_day: 0.1957
   not_owned_ratio: 1.0000
   basename_concentration: 0.1111
   shapes: []
@@ -69,16 +69,16 @@ facets:
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 291
+    pushes: 290
     distinct_repos: 9
-    pushes_per_repo: 32.3333
-    active_days: 47
+    pushes_per_repo: 32.2222
+    active_days: 46
     repos_not_owned: 9
     not_owned_basenames: 9
     not_owned_owners: 1
 reasons:
   - "provenance: 3 vault signal(s) — pass"
-  - "activity: 47 active days in 90d — pass"
+  - "activity: 46 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "3d-model-generator"
@@ -142,6 +142,6 @@ repos:
 
 # ctate
 
-291 pushes across 9 repositories on 47 active days in the last 90 days of public GitHub push activity.
+290 pushes across 9 repositories on 46 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ctate

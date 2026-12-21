@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-13T07:06:31.952651+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "56ed6f5b1a23b5b5"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -82,9 +82,25 @@ repos:
     description: "Anti-AI-slop design skill for Claude Code, Cursor, and Codex."
     language: "CSS"
     topics: []
-    stars_fact: 69830
+    stars_fact: 71737
     first_seen: "2026-09-04T06:00:17.162493+00:00"
     last_push: "2026-11-11"
+  - name: "llamacoder"
+    title: "llamacoder"
+    description: "Open source Claude Artifacts – built with Llama 3.1 405B"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 7169
+    first_seen: null
+    last_push: "2026-10-22"
+  - name: "restorePhotos"
+    title: "restorePhotos"
+    description: "Restoring old and blurry face photos with AI."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 4439
+    first_seen: null
+    last_push: "2024-06-20"
   - name: "roomGPT"
     title: "roomGPT"
     description: "Upload a photo of your room to generate your dream room with AI."
@@ -93,38 +109,22 @@ repos:
     stars_fact: 10734
     first_seen: null
     last_push: "2024-04-20"
-  - name: "self.so"
-    title: "self.so"
-    description: "LinkedIn -> personal site generator"
+  - name: "pdftochat"
+    title: "pdftochat"
+    description: "Chat with your PDFs with AI"
     language: "TypeScript"
     topics: []
-    stars_fact: 3123
-    first_seen: null
-    last_push: "2026-10-26"
-  - name: "logocreator"
-    title: "logocreator"
-    description: "A free + OSS logo generator powered by Flux on Together AI"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 9025
+    stars_fact: 1446
     first_seen: null
     last_push: "2026-10-23"
-  - name: "inspo"
-    title: "inspo"
-    description: "Real websites for your coding agent to learn design from, searchable over MCP."
+  - name: "notesGPT"
+    title: "notesGPT"
+    description: "Record voice notes & transcribe, summarize, and get tasks"
     language: "TypeScript"
     topics: []
-    stars_fact: 1164
+    stars_fact: 2164
     first_seen: null
-    last_push: "2026-10-28"
-  - name: "bygga"
-    title: "bygga"
-    description: "IKEA assembly, step by step: animated, manual-style 3D guides. Scan any paper manual with Together AI."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 764
-    first_seen: null
-    last_push: "2026-10-29"
+    last_push: "2026-07-12"
 ---
 
 # Nutlope

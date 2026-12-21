@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "4930e4f9e24bb204"
-pushes_per_week: [5, 2, 0, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [5, 2, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,22 +77,18 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "untoken"
-    title: "untoken"
-    description: "Token compression for LLM prompts via a learned token selector."
+  - name: "autocap"
+    title: "autocap"
+    description: "Autocap - generate subtitles with a single python script"
     language: "Python"
-    topics: []
-    stars_fact: 15
+    topics:
+      - "ai"
+      - "python3"
+      - "subtitle-generator"
+      - "whisper"
+    stars_fact: 43
     first_seen: null
-    last_push: "2026-03-10"
-  - name: "gpui-flow"
-    title: "gpui-flow"
-    description: "visual node editor react flow for gpui"
-    language: "Rust"
-    topics: []
-    stars_fact: 58
-    first_seen: null
-    last_push: "2026-03-23"
+    last_push: "2023-08-18"
   - name: "cersei"
     title: "cersei"
     description: "The Rust SDK for building coding agents. Tools, streaming, graph, sub-agent orchestration, MCP — as composable functions"
@@ -106,7 +102,7 @@ repos:
       - "openai"
       - "opencode"
       - "rust"
-    stars_fact: 465
+    stars_fact: 464
     first_seen: null
     last_push: "2026-08-06"
   - name: "flutter_apps"
@@ -120,9 +116,25 @@ repos:
       - "flutter-ui"
       - "flutter-ui-challenges"
       - "ui"
-    stars_fact: 772
+    stars_fact: 771
     first_seen: null
     last_push: "2021-02-05"
+  - name: "gpui-flow"
+    title: "gpui-flow"
+    description: "visual node editor react flow for gpui"
+    language: "Rust"
+    topics: []
+    stars_fact: 59
+    first_seen: null
+    last_push: "2026-03-23"
+  - name: "untoken"
+    title: "untoken"
+    description: "Token compression for LLM prompts via a learned token selector."
+    language: "Python"
+    topics: []
+    stars_fact: 15
+    first_seen: null
+    last_push: "2026-03-10"
   - name: "ui"
     title: "ui"
     description: "The shadcn for agent UI. A framework-agnostic design language for dense, AMOLED-black, multi-surface interfaces"
@@ -131,14 +143,6 @@ repos:
     stars_fact: 154
     first_seen: null
     last_push: "2026-04-24"
-  - name: "usearch-zig"
-    title: "usearch-zig"
-    description: "USearch binding for zig"
-    language: "C++"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2025-10-28"
 ---
 
 # pacifio

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [8, 17, 3, 23, 17, 0, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [7, 14, 7, 26, 10, 0, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 69
+    pushes: 65
     distinct_repos: 6
-    active_days: 19
+    active_days: 18
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.6316
-  repo_per_active_day: 0.3158
+  push_per_day: 3.6111
+  repo_per_active_day: 0.3333
   not_owned_ratio: 0.3333
   basename_concentration: 0.1667
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 69
+    pushes: 65
     distinct_repos: 6
-    pushes_per_repo: 11.5000
-    active_days: 19
+    pushes_per_repo: 10.8333
+    active_days: 18
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "puccinialin"
@@ -130,6 +130,6 @@ repos:
 
 # konstin
 
-69 pushes across 6 repositories on 19 active days in the last 90 days of public GitHub push activity.
+65 pushes across 6 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/konstin

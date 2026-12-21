@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "dc9094c987231bcf"
-pushes_per_week: [2, 0, 4, 5, 6, 0, 0, 0, 2, 0, 0, 0, 0]
+pushes_per_week: [2, 0, 7, 7, 1, 0, 0, 0, 2, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,24 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "donor-shield-commons"
+    title: "donor-shield-commons"
+    description: "Active open-source security, PCI-DSS v4.0, AI-inbox & Euqda-bridge audit CLI for grassroots humanitarian NGOs (Apache-2.0)."
+    language: "Python"
+    topics:
+      - "ai-security"
+      - "arabic"
+      - "civil-society"
+      - "humanitarian"
+      - "nonprofit"
+      - "open-source"
+      - "pci-dss"
+      - "sarif"
+      - "security"
+      - "turkish"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "weekly-paper-replications"
     title: "weekly-paper-replications"
     description: "One published result each week, independently rerun with code, measurements and Arabic field notes."
@@ -112,7 +130,7 @@ repos:
       - "vllm"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2026-12-18"
 ---
 
 # mlubbad

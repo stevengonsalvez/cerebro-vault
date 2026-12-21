@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [27, 18, 10, 4, 3, 0, 1, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [29, 21, 5, 2, 3, 0, 1, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 64
+    pushes: 62
     distinct_repos: 10
     active_days: 25
     repos_not_owned: 7
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.5600
+  push_per_day: 2.4800
   repo_per_active_day: 0.4000
   not_owned_ratio: 0.7000
   basename_concentration: 0.1000
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 64
+    pushes: 62
     distinct_repos: 10
-    pushes_per_repo: 6.4000
+    pushes_per_repo: 6.2000
     active_days: 25
     repos_not_owned: 7
     not_owned_basenames: 7
@@ -132,6 +132,6 @@ repos:
 
 # BYK
 
-64 pushes across 10 repositories on 25 active days in the last 90 days of public GitHub push activity.
+62 pushes across 10 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/BYK

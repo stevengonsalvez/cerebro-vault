@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
 pushes_per_week: [1, 0, 0, 0, 5, 0, 1, 0, 2, 0, 0, 1, 0]
@@ -77,54 +77,62 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "ax-images"
-    title: "ax-images"
-    description: "A repository of prebuilt AX images"
-    language: "Go"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-02"
-  - name: "substrate-queue"
-    title: "substrate-queue"
-    description: null
-    language: "Go"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-13"
-  - name: "primes"
-    title: "primes"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-12"
   - name: "hey"
     title: "hey"
     description: "HTTP load generator, ApacheBench (ab) replacement"
     language: "Go"
     topics: []
-    stars_fact: 20838
+    stars_fact: 20844
     first_seen: null
     last_push: "2026-01-10"
-  - name: "agy-substrate"
-    title: "agy-substrate"
+  - name: "gotest"
+    title: "gotest"
+    description: "go test with colors"
+    language: "Go"
+    topics: []
+    stars_fact: 1394
+    first_seen: null
+    last_push: "2026-01-10"
+  - name: "statik"
+    title: "statik"
+    description: "Embed files into a Go executable"
+    language: "Go"
+    topics:
+      - "files"
+      - "go"
+      - "golang"
+      - "http"
+      - "http-server"
+      - "static"
+    stars_fact: 3828
+    first_seen: null
+    last_push: "2026-01-10"
+  - name: "wisp"
+    title: "wisp"
     description: null
     language: "Go"
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-11"
-  - name: "uniharness"
-    title: "uniharness"
-    description: null
-    language: "Go"
+    last_push: "2026-12-18"
+  - name: "sumerian-math"
+    title: "sumerian-math"
+    description: "Ancient Sexagesimal Mathematics Workshop (c. 3500–1600 BCE)"
+    language: "JavaScript"
     topics: []
-    stars_fact: 1
+    stars_fact: 5
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-08-22"
+  - name: "awesome-spanner"
+    title: "awesome-spanner"
+    description: "A curated list of awesome Google Cloud Spanner references, tools, libraries and more."
+    language: null
+    topics:
+      - "google-cloud"
+      - "google-cloud-spanner"
+    stars_fact: 93
+    first_seen: null
+    last_push: "2020-04-19"
 ---
 
 # rakyll

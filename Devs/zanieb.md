@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "30e283a9b3f70e35"
 pushes_per_week: [17, 4, 2, 5, 18, 0, 0, 0, 3, 0, 0, 0, 1]
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-20"
   - name: "musl-static-dlopen"
     title: "musl-static-dlopen"
     description: "A single-file Linux executable with an embedded musl loader for native Rust plugins."

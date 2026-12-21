@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "68551dc8cb2a5ed6"
-pushes_per_week: [17, 52, 51, 64, 69, 4, 2, 3, 5, 1, 2, 0, 0]
+pushes_per_week: [19, 61, 55, 67, 55, 1, 1, 4, 4, 1, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,12 +22,12 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
-    distinct_repos: 5
-    active_days: 5
-    repos_not_owned: 4
+    pushes: 4
+    distinct_repos: 4
+    active_days: 4
+    repos_not_owned: 3
     not_owned_basenames: 3
-    not_owned_owners: 2
+    not_owned_owners: 1
   "90d":
     pushes: 270
     distinct_repos: 29
@@ -57,13 +57,13 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
-    distinct_repos: 5
+    pushes: 4
+    distinct_repos: 4
     pushes_per_repo: 1.0000
-    active_days: 5
-    repos_not_owned: 4
+    active_days: 4
+    repos_not_owned: 3
     not_owned_basenames: 3
-    not_owned_owners: 2
+    not_owned_owners: 1
   "90d":
     pushes: 270
     distinct_repos: 29
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-21"
   - name: "codex-compact"
     title: "codex-compact"
     description: null

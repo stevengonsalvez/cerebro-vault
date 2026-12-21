@@ -11,28 +11,28 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "0a8884baa5f55aa6"
   - "2a7f0fddd2dac162"
-pushes_per_week: [85, 153, 76, 107, 190, 21, 0, 12, 17, 5, 5, 11, 5]
+pushes_per_week: [102, 167, 60, 121, 180, 0, 1, 12, 19, 2, 5, 11, 5]
 windows:
   "7d":
-    pushes: 7
+    pushes: 5
     distinct_repos: 1
-    active_days: 3
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 42
+    pushes: 40
     distinct_repos: 16
-    active_days: 15
+    active_days: 14
     repos_not_owned: 16
     not_owned_basenames: 3
     not_owned_owners: 15
   "90d":
-    pushes: 687
+    pushes: 685
     distinct_repos: 36
     active_days: 51
     repos_not_owned: 35
@@ -40,7 +40,7 @@ windows:
     not_owned_owners: 32
 automation:
   state: "clear"
-  push_per_day: 13.4706
+  push_per_day: 13.4314
   repo_per_active_day: 0.7059
   not_owned_ratio: 0.9722
   basename_concentration: 0.8889
@@ -68,25 +68,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 7
+    pushes: 5
     distinct_repos: 1
-    pushes_per_repo: 7.0000
-    active_days: 3
+    pushes_per_repo: 5.0000
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 42
+    pushes: 40
     distinct_repos: 16
-    pushes_per_repo: 2.6250
-    active_days: 15
+    pushes_per_repo: 2.5000
+    active_days: 14
     repos_not_owned: 16
     not_owned_basenames: 3
     not_owned_owners: 15
   "90d":
-    pushes: 687
+    pushes: 685
     distinct_repos: 36
-    pushes_per_repo: 19.0833
+    pushes_per_repo: 19.0278
     active_days: 51
     repos_not_owned: 35
     not_owned_basenames: 5
@@ -148,6 +148,6 @@ repos:
 
 # nwparker
 
-687 pushes across 36 repositories on 51 active days in the last 90 days of public GitHub push activity.
+685 pushes across 36 repositories on 51 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nwparker

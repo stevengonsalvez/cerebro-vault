@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [9, 10, 17, 3, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [10, 16, 10, 3, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,48 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "dbg-macro"
+    title: "dbg-macro"
+    description: "A dbg(…) macro for C++"
+    language: "C++"
+    topics:
+      - "cpp"
+      - "debugging"
+      - "macro"
+      - "pretty-printing"
+    stars_fact: 3243
+    first_seen: null
+    last_push: "2026-02-14"
+  - name: "hyperfine"
+    title: "hyperfine"
+    description: "A command-line benchmarking tool"
+    language: "Rust"
+    topics:
+      - "benchmark"
+      - "cli"
+      - "command-line"
+      - "rust"
+      - "terminal"
+      - "tool"
+    stars_fact: 29535
+    first_seen: null
+    last_push: "2026-11-01"
+  - name: "bat"
+    title: "bat"
+    description: "A cat(1) clone with wings."
+    language: "Rust"
+    topics:
+      - "cli"
+      - "command-line"
+      - "git"
+      - "hacktoberfest"
+      - "rust"
+      - "syntax-highlighting"
+      - "terminal"
+      - "tool"
+    stars_fact: 61909
+    first_seen: null
+    last_push: "2026-12-19"
   - name: "fd"
     title: "fd"
     description: "A simple, fast and user-friendly alternative to 'find'"
@@ -91,25 +133,9 @@ repos:
       - "search"
       - "terminal"
       - "tool"
-    stars_fact: 45440
+    stars_fact: 45482
     first_seen: null
     last_push: "2026-12-13"
-  - name: "bat"
-    title: "bat"
-    description: "A cat(1) clone with wings."
-    language: "Rust"
-    topics:
-      - "cli"
-      - "command-line"
-      - "git"
-      - "hacktoberfest"
-      - "rust"
-      - "syntax-highlighting"
-      - "terminal"
-      - "tool"
-    stars_fact: 61832
-    first_seen: null
-    last_push: "2026-12-12"
   - name: "pastel"
     title: "pastel"
     description: "A command-line tool to generate, analyze, convert and manipulate colors"
@@ -123,23 +149,9 @@ repos:
       - "rust"
       - "terminal"
       - "tool"
-    stars_fact: 6718
+    stars_fact: 6680
     first_seen: null
     last_push: "2026-05-01"
-  - name: "hyperfine"
-    title: "hyperfine"
-    description: "A command-line benchmarking tool"
-    language: "Rust"
-    topics:
-      - "benchmark"
-      - "cli"
-      - "command-line"
-      - "rust"
-      - "terminal"
-      - "tool"
-    stars_fact: 29561
-    first_seen: null
-    last_push: "2026-11-01"
   - name: "numbat"
     title: "numbat"
     description: "A statically typed programming language for scientific computations with first class support for physical dimensions and units"
@@ -152,22 +164,9 @@ repos:
       - "terminal-based"
       - "units"
       - "web-app"
-    stars_fact: 2875
+    stars_fact: 2881
     first_seen: null
     last_push: "2026-10-11"
-  - name: "hexyl"
-    title: "hexyl"
-    description: "A command-line hex viewer"
-    language: "Rust"
-    topics:
-      - "binary-data"
-      - "command-line"
-      - "hexadecimal"
-      - "rust"
-      - "tool"
-    stars_fact: 10465
-    first_seen: null
-    last_push: "2026-04-30"
 ---
 
 # sharkdp

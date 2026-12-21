@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-18T07:05:25.023064+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [1, 8, 0, 12, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 7, 0, 12, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "mcp-discovery-study"
+    title: "mcp-discovery-study"
+    description: "A reproducible 300-host study of MCP discovery, legacy initialization, and OAuth metadata."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "mcp-call-outcome"
+    title: "mcp-call-outcome"
+    description: "Independent MCP client handoff fixture: atomic claims, crash recovery, budget reservations and continuation authority"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-19"
   - name: "nimble-proof-agent"
     title: "nimble-proof-agent"
     description: "Job research agent using Nimble to find openings, check supporting evidence, and suggest resume additions for review."
@@ -109,22 +125,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-30"
-  - name: "nofx-render-template"
-    title: "nofx-render-template"
-    description: "Personal copy of render-examples/nofx-render-template"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-27"
-  - name: "litellm-render-template"
-    title: "litellm-render-template"
-    description: "Personal copy of render-examples/litellm-render-template"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-27"
 ---
 
 # ojusave

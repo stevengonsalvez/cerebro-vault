@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [0, 0, 2, 5, 16, 9, 2, 3, 1, 0, 4, 0, 0]
+pushes_per_week: [0, 0, 2, 6, 24, 0, 2, 4, 0, 1, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,14 @@ reasons:
   - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "dotfiles"
-    title: "dotfiles"
-    description: "Manually managed dotfiles"
-    language: "TypeScript"
+  - name: "strategy-engine"
+    title: "strategy-engine"
+    description: "A Rust colony survival and strategy game engine with a headless placement and pathfinding sandbox."
+    language: "Rust"
     topics: []
-    stars_fact: 1
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2026-12-21"
   - name: "opencode-tokenscope"
     title: "opencode-tokenscope"
     description: "Comprehensive token usage analysis and cost tracking for opencode sessions"
@@ -95,9 +95,17 @@ repos:
       - "developer-tools"
       - "opencode"
       - "opencode-plugins"
-    stars_fact: 290
+    stars_fact: 292
     first_seen: null
     last_push: "2026-11-10"
+  - name: "dotfiles"
+    title: "dotfiles"
+    description: "Manually managed dotfiles"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-19"
   - name: "agy-plugins"
     title: "agy-plugins"
     description: "Antigravity CLI plugins monorepo"
@@ -105,15 +113,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-06"
-  - name: "survive-n-conquest"
-    title: "survive-n-conquest"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-13"
   - name: "herdr-stuff"
     title: "herdr-stuff"
     description: "Mods for the Herdr app"
@@ -121,15 +121,15 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-11"
-  - name: "first-game"
-    title: "first-game"
+    last_push: "2026-12-13"
+  - name: "nexus"
+    title: "nexus"
     description: null
     language: "TypeScript"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-18"
 ---
 
 # ramtinJ95

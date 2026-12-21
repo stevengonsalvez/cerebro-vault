@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [1, 3, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 4, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -88,9 +88,9 @@ repos:
       - "opencode"
       - "opencode-plugin"
       - "triage"
-    stars_fact: 26
+    stars_fact: 27
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2026-12-14"
   - name: "opencode-github-browser"
     title: "opencode-github-browser"
     description: "Read GitHub issues and pull requests inside the OpenCode TUI"

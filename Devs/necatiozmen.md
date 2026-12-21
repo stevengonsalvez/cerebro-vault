@@ -7,14 +7,16 @@ discovered_via_all:
 provenance_repos:
   - "VoltAgent/awesome-agent-skills"
   - "VoltAgent/awesome-design-md"
+  - "VoltAgent/claude-code-skills"
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
+  - "4f797926632832c9"
   - "ccc01d626405ebd7"
   - "f9df08c201fdc4c7"
-pushes_per_week: [2, 3, 7, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 3, 6, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -75,7 +77,7 @@ facets:
     not_owned_basenames: 7
     not_owned_owners: 6
 reasons:
-  - "provenance: 2 vault signal(s) — pass"
+  - "provenance: 3 vault signal(s) — pass"
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-21T07:05:19.149898+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [19, 15, 3, 3, 6, 1, 0, 0, 8, 1, 2, 2, 0]
+pushes_per_week: [27, 6, 4, 5, 4, 0, 0, 0, 8, 1, 2, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 60
-    distinct_repos: 7
-    active_days: 26
-    repos_not_owned: 6
-    not_owned_basenames: 6
+    pushes: 59
+    distinct_repos: 6
+    active_days: 25
+    repos_not_owned: 5
+    not_owned_basenames: 5
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.3077
-  repo_per_active_day: 0.2692
-  not_owned_ratio: 0.8571
-  basename_concentration: 0.1429
+  push_per_day: 2.3600
+  repo_per_active_day: 0.2400
+  not_owned_ratio: 0.8333
+  basename_concentration: 0.1667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 60
-    distinct_repos: 7
-    pushes_per_repo: 8.5714
-    active_days: 26
-    repos_not_owned: 6
-    not_owned_basenames: 6
+    pushes: 59
+    distinct_repos: 6
+    pushes_per_repo: 9.8333
+    active_days: 25
+    repos_not_owned: 5
+    not_owned_basenames: 5
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "free-one-api"
@@ -98,9 +98,17 @@ repos:
       - "revchatgpt"
       - "reverse-engineering"
       - "tongyiqianwen"
-    stars_fact: 967
+    stars_fact: 972
     first_seen: null
     last_push: "2026-11-21"
+  - name: "RockChinQ"
+    title: "RockChinQ"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 19
+    first_seen: null
+    last_push: "2026-10-22"
   - name: "WebwlkrPlugin"
     title: "WebwlkrPlugin"
     description: "LangBot 项目的WebPilot插件，为其提供联网支持 | 让 ChatGPT 联网"
@@ -112,14 +120,6 @@ repos:
     stars_fact: 44
     first_seen: null
     last_push: "2023-08-11"
-  - name: "RockChinQ"
-    title: "RockChinQ"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 18
-    first_seen: null
-    last_push: "2026-10-22"
   - name: "revLibs"
     title: "revLibs"
     description: "【已弃用】ChatGPT、Claude QQ 机器人，以插件形式为 QChatGPT 项目接入ChatGPT、Claude、Bard、gpt4free等接口的逆向工程库"
@@ -158,6 +158,6 @@ repos:
 
 # RockChinQ
 
-60 pushes across 7 repositories on 26 active days in the last 90 days of public GitHub push activity.
+59 pushes across 6 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/RockChinQ
