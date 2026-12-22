@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [1, 27, 8, 28, 105, 0, 1, 1, 4, 1, 0, 2, 0]
+pushes_per_week: [0, 31, 13, 41, 83, 0, 1, 1, 4, 1, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
+    pushes: 5
     distinct_repos: 3
-    active_days: 5
+    active_days: 4
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 178
+    pushes: 177
     distinct_repos: 18
-    active_days: 27
+    active_days: 26
     repos_not_owned: 13
     not_owned_basenames: 12
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 6.5926
-  repo_per_active_day: 0.6667
+  push_per_day: 6.8077
+  repo_per_active_day: 0.6923
   not_owned_ratio: 0.7222
   basename_concentration: 0.1667
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
+    pushes: 5
     distinct_repos: 3
-    pushes_per_repo: 2.0000
-    active_days: 5
+    pushes_per_repo: 1.6667
+    active_days: 4
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 178
+    pushes: 177
     distinct_repos: 18
-    pushes_per_repo: 9.8889
-    active_days: 27
+    pushes_per_repo: 9.8333
+    active_days: 26
     repos_not_owned: 13
     not_owned_basenames: 12
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 27 active days in 90d — pass"
+  - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "psychopomp"
@@ -138,6 +138,6 @@ repos:
 
 # kitlangton
 
-178 pushes across 18 repositories on 27 active days in the last 90 days of public GitHub push activity.
+177 pushes across 18 repositories on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kitlangton

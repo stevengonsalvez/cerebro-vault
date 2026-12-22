@@ -10,12 +10,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "234088bc43763aa2"
   - "edb3a626875732de"
-pushes_per_week: [12, 28, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [11, 28, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -32,18 +32,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 41
-    distinct_repos: 27
+    pushes: 40
+    distinct_repos: 26
     active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.4167
-  repo_per_active_day: 2.2500
+  push_per_day: 3.3333
+  repo_per_active_day: 2.1667
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0370
+  basename_concentration: 0.0385
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -68,9 +68,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 41
-    distinct_repos: 27
-    pushes_per_repo: 1.5185
+    pushes: 40
+    distinct_repos: 26
+    pushes_per_repo: 1.5385
     active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -126,6 +126,6 @@ repos:
 
 # SulimanAbdulrazzaq
 
-41 pushes across 27 repositories on 12 active days in the last 90 days of public GitHub push activity.
+40 pushes across 26 repositories on 12 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/SulimanAbdulrazzaq

@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "0a8884baa5f55aa6"
   - "2a7f0fddd2dac162"
-pushes_per_week: [102, 167, 60, 121, 180, 0, 1, 12, 19, 2, 5, 11, 5]
+pushes_per_week: [105, 179, 65, 114, 161, 0, 1, 12, 19, 2, 5, 12, 4]
 windows:
   "7d":
     pushes: 5
@@ -25,23 +25,23 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 40
-    distinct_repos: 16
-    active_days: 14
-    repos_not_owned: 16
+    pushes: 31
+    distinct_repos: 12
+    active_days: 13
+    repos_not_owned: 12
     not_owned_basenames: 3
-    not_owned_owners: 15
+    not_owned_owners: 11
   "90d":
-    pushes: 685
+    pushes: 679
     distinct_repos: 36
-    active_days: 51
+    active_days: 50
     repos_not_owned: 35
     not_owned_basenames: 5
     not_owned_owners: 32
 automation:
   state: "clear"
-  push_per_day: 13.4314
-  repo_per_active_day: 0.7059
+  push_per_day: 13.5800
+  repo_per_active_day: 0.7200
   not_owned_ratio: 0.9722
   basename_concentration: 0.8889
   shapes:
@@ -76,24 +76,24 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 40
-    distinct_repos: 16
-    pushes_per_repo: 2.5000
-    active_days: 14
-    repos_not_owned: 16
+    pushes: 31
+    distinct_repos: 12
+    pushes_per_repo: 2.5833
+    active_days: 13
+    repos_not_owned: 12
     not_owned_basenames: 3
-    not_owned_owners: 15
+    not_owned_owners: 11
   "90d":
-    pushes: 685
+    pushes: 679
     distinct_repos: 36
-    pushes_per_repo: 19.0278
-    active_days: 51
+    pushes_per_repo: 18.8611
+    active_days: 50
     repos_not_owned: 35
     not_owned_basenames: 5
     not_owned_owners: 32
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 51 active days in 90d — pass"
+  - "activity: 50 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "orca-mirror"
@@ -148,6 +148,6 @@ repos:
 
 # nwparker
 
-685 pushes across 36 repositories on 51 active days in the last 90 days of public GitHub push activity.
+679 pushes across 36 repositories on 50 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nwparker

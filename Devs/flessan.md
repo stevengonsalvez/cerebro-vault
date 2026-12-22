@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [43, 11, 5, 2, 48, 0, 0, 0, 2, 0, 0, 0, 0]
+pushes_per_week: [44, 9, 6, 1, 48, 0, 0, 0, 2, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 111
+    pushes: 110
     distinct_repos: 17
     active_days: 23
     repos_not_owned: 5
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.8261
+  push_per_day: 4.7826
   repo_per_active_day: 0.7391
   not_owned_ratio: 0.2941
   basename_concentration: 0.0588
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 111
+    pushes: 110
     distinct_repos: 17
-    pushes_per_repo: 6.5294
+    pushes_per_repo: 6.4706
     active_days: 23
     repos_not_owned: 5
     not_owned_basenames: 5
@@ -137,6 +137,6 @@ repos:
 
 # flessan
 
-111 pushes across 17 repositories on 23 active days in the last 90 days of public GitHub push activity.
+110 pushes across 17 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/flessan

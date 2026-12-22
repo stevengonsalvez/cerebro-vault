@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [44, 80, 44, 22, 15, 2, 7, 12, 22, 0, 7, 0, 0]
+pushes_per_week: [55, 93, 32, 13, 11, 3, 6, 12, 22, 1, 6, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -23,23 +23,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 27
+    pushes: 18
     distinct_repos: 7
-    active_days: 6
+    active_days: 5
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
   "90d":
-    pushes: 255
+    pushes: 254
     distinct_repos: 32
-    active_days: 42
+    active_days: 41
     repos_not_owned: 31
     not_owned_basenames: 28
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 6.0714
-  repo_per_active_day: 0.7619
+  push_per_day: 6.1951
+  repo_per_active_day: 0.7805
   not_owned_ratio: 0.9688
   basename_concentration: 0.0938
   shapes: []
@@ -58,24 +58,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 27
+    pushes: 18
     distinct_repos: 7
-    pushes_per_repo: 3.8571
-    active_days: 6
+    pushes_per_repo: 2.5714
+    active_days: 5
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
   "90d":
-    pushes: 255
+    pushes: 254
     distinct_repos: 32
-    pushes_per_repo: 7.9688
-    active_days: 42
+    pushes_per_repo: 7.9375
+    active_days: 41
     repos_not_owned: 31
     not_owned_basenames: 28
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 42 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "script"
@@ -130,6 +130,6 @@ repos:
 
 # charliermarsh
 
-255 pushes across 32 repositories on 42 active days in the last 90 days of public GitHub push activity.
+254 pushes across 32 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/charliermarsh

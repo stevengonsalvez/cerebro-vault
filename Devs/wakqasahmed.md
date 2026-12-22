@@ -11,12 +11,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
   - "46f3c1d6124190bd"
   - "c489e6fb5febf2ab"
-pushes_per_week: [5, 7, 2, 0, 1, 0, 0, 0, 2, 0, 3, 0, 0]
+pushes_per_week: [2, 8, 1, 0, 1, 0, 0, 0, 2, 0, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -33,18 +33,18 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 20
-    distinct_repos: 14
-    active_days: 12
+    pushes: 17
+    distinct_repos: 11
+    active_days: 11
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.6667
-  repo_per_active_day: 1.1667
-  not_owned_ratio: 0.1429
-  basename_concentration: 0.0714
+  push_per_day: 1.5455
+  repo_per_active_day: 1.0000
+  not_owned_ratio: 0.1818
+  basename_concentration: 0.0909
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -69,16 +69,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 20
-    distinct_repos: 14
-    pushes_per_repo: 1.4286
-    active_days: 12
+    pushes: 17
+    distinct_repos: 11
+    pushes_per_repo: 1.5455
+    active_days: 11
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 3 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "php-laravel-filament-skills"
@@ -133,6 +133,6 @@ repos:
 
 # wakqasahmed
 
-20 pushes across 14 repositories on 12 active days in the last 90 days of public GitHub push activity.
+17 pushes across 11 repositories on 11 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/wakqasahmed

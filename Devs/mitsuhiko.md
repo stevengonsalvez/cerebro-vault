@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [32, 27, 4, 3, 9, 0, 0, 0, 2, 0, 0, 1, 0]
+pushes_per_week: [36, 23, 6, 3, 6, 0, 0, 0, 2, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
-    distinct_repos: 3
-    active_days: 3
+    pushes: 2
+    distinct_repos: 2
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 78
+    pushes: 77
     distinct_repos: 11
-    active_days: 24
+    active_days: 23
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.2500
-  repo_per_active_day: 0.4583
+  push_per_day: 3.3478
+  repo_per_active_day: 0.4783
   not_owned_ratio: 0.4545
   basename_concentration: 0.1818
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
-    distinct_repos: 3
+    pushes: 2
+    distinct_repos: 2
     pushes_per_repo: 1.0000
-    active_days: 3
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 78
+    pushes: 77
     distinct_repos: 11
-    pushes_per_repo: 7.0909
-    active_days: 24
+    pushes_per_repo: 7.0000
+    active_days: 23
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 24 active days in 90d — pass"
+  - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "agent-stuff"
@@ -136,6 +136,6 @@ repos:
 
 # mitsuhiko
 
-78 pushes across 11 repositories on 24 active days in the last 90 days of public GitHub push activity.
+77 pushes across 11 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mitsuhiko

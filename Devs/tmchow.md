@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "47dca59f5e85d3b9"
-pushes_per_week: [11, 12, 7, 4, 7, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [12, 14, 3, 5, 5, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 42
+    pushes: 40
     distinct_repos: 10
-    active_days: 19
+    active_days: 18
     repos_not_owned: 7
     not_owned_basenames: 4
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 2.2105
-  repo_per_active_day: 0.5263
+  push_per_day: 2.2222
+  repo_per_active_day: 0.5556
   not_owned_ratio: 0.7000
   basename_concentration: 0.3000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 42
+    pushes: 40
     distinct_repos: 10
-    pushes_per_repo: 4.2000
-    active_days: 19
+    pushes_per_repo: 4.0000
+    active_days: 18
     repos_not_owned: 7
     not_owned_basenames: 4
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "hermes-kids-profile-blueprint"
@@ -144,6 +144,6 @@ repos:
 
 # tmchow
 
-42 pushes across 10 repositories on 19 active days in the last 90 days of public GitHub push activity.
+40 pushes across 10 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tmchow

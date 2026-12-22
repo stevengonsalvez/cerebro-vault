@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "57ecd5833b895331"
-pushes_per_week: [29, 53, 23, 3, 2, 0, 1, 1, 2, 2, 2, 0, 0]
+pushes_per_week: [25, 58, 15, 3, 0, 0, 1, 1, 2, 2, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 118
+    pushes: 109
     distinct_repos: 14
-    active_days: 28
+    active_days: 27
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.2143
-  repo_per_active_day: 0.5000
+  push_per_day: 4.0370
+  repo_per_active_day: 0.5185
   not_owned_ratio: 0.1429
   basename_concentration: 0.2143
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 118
+    pushes: 109
     distinct_repos: 14
-    pushes_per_repo: 8.4286
-    active_days: 28
+    pushes_per_repo: 7.7857
+    active_days: 27
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 28 active days in 90d — pass"
+  - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pstack-claude"
@@ -180,6 +180,6 @@ repos:
 
 # michael-denyer
 
-118 pushes across 14 repositories on 28 active days in the last 90 days of public GitHub push activity.
+109 pushes across 14 repositories on 27 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/michael-denyer

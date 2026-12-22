@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [3, 1, 1, 3, 5, 0, 0, 0, 5, 1, 8, 0, 0]
+pushes_per_week: [3, 1, 1, 3, 5, 0, 0, 0, 5, 4, 5, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,9 +22,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 14
-    distinct_repos: 8
-    active_days: 6
+    pushes: 9
+    distinct_repos: 4
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -57,10 +57,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 14
-    distinct_repos: 8
-    pushes_per_repo: 1.7500
-    active_days: 6
+    pushes: 9
+    distinct_repos: 4
+    pushes_per_repo: 2.2500
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -77,14 +77,24 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "rtsp-backchannel-harness"
-    title: "rtsp-backchannel-harness"
-    description: "Tests ONVIF RTSP two-way audio on a doorbell or camera by listening on its own microphone"
-    language: "Python"
-    topics: []
+  - name: "ssoxy"
+    title: "ssoxy"
+    description: "Run any local tool (MCP servers first) with your browser's logged-in session, via a loopback reverse proxy"
+    language: "Rust"
+    topics:
+      - "ai-agents"
+      - "browser-session"
+      - "claude-code"
+      - "cli"
+      - "mcp"
+      - "model-context-protocol"
+      - "reverse-proxy"
+      - "rust"
+      - "single-sign-on"
+      - "sso"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-21"
   - name: "dotfiles"
     title: "dotfiles"
     description: "Bootstrap your Ubuntu in a single command!"
@@ -99,44 +109,71 @@ repos:
       - "ubuntu"
       - "wsl"
       - "zsh"
-    stars_fact: 398
+    stars_fact: 397
     first_seen: null
     last_push: "2026-12-08"
-  - name: "dahua-vto-on-home-assistant"
-    title: "dahua-vto-on-home-assistant"
-    description: "My personal Dahua VTO doorbell setup in Home Assistant, with no VTH or cloud dependency."
-    language: "Shell"
+  - name: "ha-nepviewer"
+    title: "ha-nepviewer"
+    description: "NEPViewer solar microinverter integration for Home Assistant"
+    language: "Python"
     topics:
-      - "dahua"
-      - "doorbell"
+      - "hacs"
+      - "hacs-integration"
       - "home-assistant"
-    stars_fact: 123
-    first_seen: null
-    last_push: "2026-12-09"
-  - name: "agent-plugins"
-    title: "agent-plugins"
-    description: "Plugins for coding agents, installed from Git. First: ssoxy."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-13"
-  - name: "agent-linkify"
-    title: "agent-linkify"
-    description: "Turns bare Jira keys and repo#N references in Claude Code replies into links"
-    language: "TypeScript"
-    topics: []
+      - "home-assistant-integration"
+      - "nepviewer"
+      - "solar"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-08"
-  - name: "tap"
-    title: "tap"
-    description: "Homebrew tap for ssoxy and mmate"
-    language: "Ruby"
-    topics: []
+    last_push: "2026-12-19"
+  - name: "mmate"
+    title: "mmate"
+    description: "One local router that lets Claude Code, Codex, GitHub Copilot CLI and VS Code use any model: opencode's, your ChatGPT or Claude login, API keys, or any compatible endpoint"
+    language: "Rust"
+    topics:
+      - "claude-code"
+      - "codex"
+      - "github-copilot"
+      - "llm-router"
+      - "opencode"
+      - "vscode"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-21"
+  - name: "volume-locker"
+    title: "volume-locker"
+    description: "A tray icon app that keeps the volume of your audio devices locked and manages your default audio devices based on a priority list"
+    language: "Rust"
+    topics:
+      - "hacktoberfest"
+      - "mic"
+      - "rust"
+      - "volume"
+      - "volume-lock"
+      - "windows"
+    stars_fact: 113
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "docker-images"
+    title: "docker-images"
+    description: "A collection of docker images useful for development environments and CI/CD pipelines."
+    language: "Shell"
+    topics:
+      - "agent"
+      - "codespaces"
+      - "devcontainer"
+      - "devcontainers"
+      - "dind"
+      - "docker"
+      - "docker-image"
+      - "docker-images"
+      - "docker-in-docker"
+      - "docker-on-docker"
+      - "jenkins"
+      - "jenkins-agent"
+    stars_fact: 43
+    first_seen: null
+    last_push: "2026-12-21"
 ---
 
 # felipecrs

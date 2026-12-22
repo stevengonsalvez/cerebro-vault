@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "98a99d0df7599b35"
-pushes_per_week: [37, 11, 24, 14, 13, 0, 2, 3, 7, 1, 0, 0, 1]
+pushes_per_week: [33, 20, 21, 15, 5, 2, 0, 4, 6, 1, 0, 1, 0]
 windows:
   "7d":
     pushes: 1
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
-    distinct_repos: 5
-    active_days: 5
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 5
+    distinct_repos: 4
+    active_days: 4
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 113
+    pushes: 108
     distinct_repos: 34
-    active_days: 35
+    active_days: 34
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.2286
-  repo_per_active_day: 0.9714
+  push_per_day: 3.1765
+  repo_per_active_day: 1.0000
   not_owned_ratio: 0.2059
   basename_concentration: 0.0588
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
-    distinct_repos: 5
-    pushes_per_repo: 1.2000
-    active_days: 5
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 5
+    distinct_repos: 4
+    pushes_per_repo: 1.2500
+    active_days: 4
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 113
+    pushes: 108
     distinct_repos: 34
-    pushes_per_repo: 3.3235
-    active_days: 35
+    pushes_per_repo: 3.1765
+    active_days: 34
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 35 active days in 90d — pass"
+  - "activity: 34 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "claude-howto"
@@ -145,6 +145,6 @@ repos:
 
 # luongnv89
 
-113 pushes across 34 repositories on 35 active days in the last 90 days of public GitHub push activity.
+108 pushes across 34 repositories on 34 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/luongnv89

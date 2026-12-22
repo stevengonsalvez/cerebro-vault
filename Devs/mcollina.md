@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [15, 7, 12, 14, 2, 0, 0, 0, 1, 0, 3, 0, 0]
+pushes_per_week: [14, 10, 12, 11, 1, 0, 0, 0, 1, 0, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 54
-    distinct_repos: 22
-    active_days: 21
+    pushes: 52
+    distinct_repos: 21
+    active_days: 20
     repos_not_owned: 17
     not_owned_basenames: 16
     not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 2.5714
-  repo_per_active_day: 1.0476
-  not_owned_ratio: 0.7727
-  basename_concentration: 0.0909
+  push_per_day: 2.6000
+  repo_per_active_day: 1.0500
+  not_owned_ratio: 0.8095
+  basename_concentration: 0.0952
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 54
-    distinct_repos: 22
-    pushes_per_repo: 2.4545
-    active_days: 21
+    pushes: 52
+    distinct_repos: 21
+    pushes_per_repo: 2.4762
+    active_days: 20
     repos_not_owned: 17
     not_owned_basenames: 16
     not_owned_owners: 8
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "autocannon"
@@ -129,6 +129,6 @@ repos:
 
 # mcollina
 
-54 pushes across 22 repositories on 21 active days in the last 90 days of public GitHub push activity.
+52 pushes across 21 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mcollina

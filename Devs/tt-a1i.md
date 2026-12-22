@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "26de699d3e5c651e"
   - "4d1450729e6ff44d"
-pushes_per_week: [16, 24, 10, 13, 14, 0, 0, 1, 3, 0, 2, 0, 0]
+pushes_per_week: [12, 25, 11, 11, 14, 0, 0, 1, 3, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -25,25 +25,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
+    pushes: 4
     distinct_repos: 1
     active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 83
-    distinct_repos: 14
-    active_days: 24
-    repos_not_owned: 11
+    pushes: 79
+    distinct_repos: 12
+    active_days: 23
+    repos_not_owned: 10
     not_owned_basenames: 2
     not_owned_owners: 10
 automation:
   state: "clear"
-  push_per_day: 3.4583
-  repo_per_active_day: 0.5833
-  not_owned_ratio: 0.7857
-  basename_concentration: 0.4286
+  push_per_day: 3.4348
+  repo_per_active_day: 0.5217
+  not_owned_ratio: 0.8333
+  basename_concentration: 0.5000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -60,24 +60,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
+    pushes: 4
     distinct_repos: 1
-    pushes_per_repo: 5.0000
+    pushes_per_repo: 4.0000
     active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 83
-    distinct_repos: 14
-    pushes_per_repo: 5.9286
-    active_days: 24
-    repos_not_owned: 11
+    pushes: 79
+    distinct_repos: 12
+    pushes_per_repo: 6.5833
+    active_days: 23
+    repos_not_owned: 10
     not_owned_basenames: 2
     not_owned_owners: 10
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 24 active days in 90d — pass"
+  - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "archify"
@@ -178,6 +178,6 @@ repos:
 
 # tt-a1i
 
-83 pushes across 14 repositories on 24 active days in the last 90 days of public GitHub push activity.
+79 pushes across 12 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tt-a1i

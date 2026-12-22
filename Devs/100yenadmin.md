@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [44, 67, 30, 47, 43, 1, 1, 7, 6, 0, 1, 0, 0]
+pushes_per_week: [40, 74, 41, 41, 30, 1, 1, 7, 6, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 247
+    pushes: 242
     distinct_repos: 22
-    active_days: 38
+    active_days: 37
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.5000
-  repo_per_active_day: 0.5789
+  push_per_day: 6.5405
+  repo_per_active_day: 0.5946
   not_owned_ratio: 0.4545
   basename_concentration: 0.0455
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 247
+    pushes: 242
     distinct_repos: 22
-    pushes_per_repo: 11.2273
-    active_days: 38
+    pushes_per_repo: 11.0000
+    active_days: 37
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 38 active days in 90d — pass"
+  - "activity: 37 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "glasses-platform"
@@ -167,6 +167,6 @@ repos:
 
 # 100yenadmin
 
-247 pushes across 22 repositories on 38 active days in the last 90 days of public GitHub push activity.
+242 pushes across 22 repositories on 37 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/100yenadmin

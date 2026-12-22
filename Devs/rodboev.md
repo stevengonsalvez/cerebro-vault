@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "68551dc8cb2a5ed6"
-pushes_per_week: [19, 61, 55, 67, 55, 1, 1, 4, 4, 1, 2, 0, 0]
+pushes_per_week: [16, 66, 78, 56, 35, 1, 1, 5, 3, 1, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 4
-    distinct_repos: 4
-    active_days: 4
+    pushes: 3
+    distinct_repos: 3
+    active_days: 3
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 270
-    distinct_repos: 29
-    active_days: 41
+    pushes: 264
+    distinct_repos: 27
+    active_days: 40
     repos_not_owned: 21
     not_owned_basenames: 8
     not_owned_owners: 11
 automation:
   state: "clear"
-  push_per_day: 6.5854
-  repo_per_active_day: 0.7073
-  not_owned_ratio: 0.7241
-  basename_concentration: 0.3103
+  push_per_day: 6.6000
+  repo_per_active_day: 0.6750
+  not_owned_ratio: 0.7778
+  basename_concentration: 0.3333
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 4
-    distinct_repos: 4
+    pushes: 3
+    distinct_repos: 3
     pushes_per_repo: 1.0000
-    active_days: 4
+    active_days: 3
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 270
-    distinct_repos: 29
-    pushes_per_repo: 9.3103
-    active_days: 41
+    pushes: 264
+    distinct_repos: 27
+    pushes_per_repo: 9.7778
+    active_days: 40
     repos_not_owned: 21
     not_owned_basenames: 8
     not_owned_owners: 11
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "basedin.nyc"
@@ -129,6 +129,6 @@ repos:
 
 # rodboev
 
-270 pushes across 29 repositories on 41 active days in the last 90 days of public GitHub push activity.
+264 pushes across 27 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rodboev

@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "d2a13eb5e04b724b"
-pushes_per_week: [171, 125, 159, 47, 118, 0, 1, 8, 16, 2, 1, 5, 0]
+pushes_per_week: [158, 135, 168, 51, 85, 0, 1, 8, 16, 3, 0, 5, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 24
+    pushes: 21
     distinct_repos: 5
-    active_days: 10
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 653
+    pushes: 630
     distinct_repos: 12
-    active_days: 44
+    active_days: 43
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 14.8409
-  repo_per_active_day: 0.2727
+  push_per_day: 14.6512
+  repo_per_active_day: 0.2791
   not_owned_ratio: 0.3333
   basename_concentration: 0.1667
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 24
+    pushes: 21
     distinct_repos: 5
-    pushes_per_repo: 4.8000
-    active_days: 10
+    pushes_per_repo: 4.2000
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 653
+    pushes: 630
     distinct_repos: 12
-    pushes_per_repo: 54.4167
-    active_days: 44
+    pushes_per_repo: 52.5000
+    active_days: 43
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 44 active days in 90d — pass"
+  - "activity: 43 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "worktrunk"
@@ -144,6 +144,6 @@ repos:
 
 # max-sixty
 
-653 pushes across 12 repositories on 44 active days in the last 90 days of public GitHub push activity.
+630 pushes across 12 repositories on 43 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/max-sixty

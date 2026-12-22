@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [7, 1, 3, 4, 1, 0, 0, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [6, 3, 2, 3, 1, 0, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 17
+    pushes: 16
     distinct_repos: 2
     active_days: 11
     repos_not_owned: 2
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.5455
+  push_per_day: 1.4545
   repo_per_active_day: 0.1818
   not_owned_ratio: 1.0000
   basename_concentration: 0.5000
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 17
+    pushes: 16
     distinct_repos: 2
-    pushes_per_repo: 8.5000
+    pushes_per_repo: 8.0000
     active_days: 11
     repos_not_owned: 2
     not_owned_basenames: 2
@@ -129,6 +129,6 @@ repos:
 
 # MrMushrooooom
 
-17 pushes across 2 repositories on 11 active days in the last 90 days of public GitHub push activity.
+16 pushes across 2 repositories on 11 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/MrMushrooooom

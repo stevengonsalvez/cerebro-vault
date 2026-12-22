@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "006c7eeb54ff362f"
-pushes_per_week: [7, 5, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [7, 4, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
+    pushes: 13
     distinct_repos: 2
     active_days: 10
     repos_not_owned: 2
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.4000
+  push_per_day: 1.3000
   repo_per_active_day: 0.2000
   not_owned_ratio: 1.0000
   basename_concentration: 0.5000
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
+    pushes: 13
     distinct_repos: 2
-    pushes_per_repo: 7.0000
+    pushes_per_repo: 6.5000
     active_days: 10
     repos_not_owned: 2
     not_owned_basenames: 2
@@ -136,6 +136,6 @@ repos:
 
 # hetaoBackend
 
-14 pushes across 2 repositories on 10 active days in the last 90 days of public GitHub push activity.
+13 pushes across 2 repositories on 10 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/hetaoBackend

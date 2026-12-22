@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "0eec722f11509f67"
   - "3cb7ff1cdcf97c6b"
@@ -19,7 +19,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [34, 24, 0, 0, 4, 0, 0, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [50, 7, 0, 4, 0, 0, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -36,7 +36,7 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 63
+    pushes: 62
     distinct_repos: 28
     active_days: 12
     repos_not_owned: 17
@@ -44,7 +44,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.2500
+  push_per_day: 5.1667
   repo_per_active_day: 2.3333
   not_owned_ratio: 0.6071
   basename_concentration: 0.0714
@@ -72,9 +72,9 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 63
+    pushes: 62
     distinct_repos: 28
-    pushes_per_repo: 2.2500
+    pushes_per_repo: 2.2143
     active_days: 12
     repos_not_owned: 17
     not_owned_basenames: 17
@@ -144,6 +144,6 @@ repos:
 
 # roli-lpci
 
-63 pushes across 28 repositories on 12 active days in the last 90 days of public GitHub push activity.
+62 pushes across 28 repositories on 12 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/roli-lpci

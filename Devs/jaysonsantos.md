@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [23, 7, 5, 5, 10, 0, 0, 0, 0, 2, 2, 0, 0]
+pushes_per_week: [27, 1, 7, 6, 7, 0, 0, 0, 0, 3, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 54
+    pushes: 52
     distinct_repos: 7
-    active_days: 18
+    active_days: 17
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.0000
-  repo_per_active_day: 0.3889
+  push_per_day: 3.0588
+  repo_per_active_day: 0.4118
   not_owned_ratio: 0.1429
   basename_concentration: 0.2857
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 54
+    pushes: 52
     distinct_repos: 7
-    pushes_per_repo: 7.7143
-    active_days: 18
+    pushes_per_repo: 7.4286
+    active_days: 17
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 18 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "thinwire"
@@ -129,6 +129,6 @@ repos:
 
 # jaysonsantos
 
-54 pushes across 7 repositories on 18 active days in the last 90 days of public GitHub push activity.
+52 pushes across 7 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jaysonsantos

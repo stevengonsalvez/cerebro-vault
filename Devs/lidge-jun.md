@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "c47cbc7eb3e22410"
-pushes_per_week: [175, 88, 58, 26, 143, 0, 1, 13, 20, 1, 14, 14, 0]
+pushes_per_week: [152, 84, 62, 27, 129, 0, 1, 14, 19, 3, 13, 13, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 43
+    pushes: 37
     distinct_repos: 4
-    active_days: 12
+    active_days: 11
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 553
-    distinct_repos: 28
-    active_days: 47
+    pushes: 517
+    distinct_repos: 26
+    active_days: 46
     repos_not_owned: 21
     not_owned_basenames: 11
     not_owned_owners: 13
 automation:
   state: "clear"
-  push_per_day: 11.7660
-  repo_per_active_day: 0.5957
-  not_owned_ratio: 0.7500
-  basename_concentration: 0.4286
+  push_per_day: 11.2391
+  repo_per_active_day: 0.5652
+  not_owned_ratio: 0.8077
+  basename_concentration: 0.4615
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 43
+    pushes: 37
     distinct_repos: 4
-    pushes_per_repo: 10.7500
-    active_days: 12
+    pushes_per_repo: 9.2500
+    active_days: 11
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 553
-    distinct_repos: 28
-    pushes_per_repo: 19.7500
-    active_days: 47
+    pushes: 517
+    distinct_repos: 26
+    pushes_per_repo: 19.8846
+    active_days: 46
     repos_not_owned: 21
     not_owned_basenames: 11
     not_owned_owners: 13
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 47 active days in 90d — pass"
+  - "activity: 46 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "opencodex"
@@ -197,6 +197,6 @@ repos:
 
 # lidge-jun
 
-553 pushes across 28 repositories on 47 active days in the last 90 days of public GitHub push activity.
+517 pushes across 26 repositories on 46 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/lidge-jun

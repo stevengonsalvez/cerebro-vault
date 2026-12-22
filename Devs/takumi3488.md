@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [29, 39, 21, 19, 62, 0, 2, 3, 6, 2, 0, 2, 0]
+pushes_per_week: [30, 42, 19, 33, 43, 0, 2, 3, 6, 2, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 10
-    distinct_repos: 9
-    active_days: 5
-    repos_not_owned: 5
-    not_owned_basenames: 5
+    pushes: 8
+    distinct_repos: 7
+    active_days: 4
+    repos_not_owned: 4
+    not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 185
+    pushes: 182
     distinct_repos: 54
-    active_days: 38
+    active_days: 37
     repos_not_owned: 18
     not_owned_basenames: 18
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.8684
-  repo_per_active_day: 1.4211
+  push_per_day: 4.9189
+  repo_per_active_day: 1.4595
   not_owned_ratio: 0.3333
   basename_concentration: 0.0185
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 10
-    distinct_repos: 9
-    pushes_per_repo: 1.1111
-    active_days: 5
-    repos_not_owned: 5
-    not_owned_basenames: 5
+    pushes: 8
+    distinct_repos: 7
+    pushes_per_repo: 1.1429
+    active_days: 4
+    repos_not_owned: 4
+    not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 185
+    pushes: 182
     distinct_repos: 54
-    pushes_per_repo: 3.4259
-    active_days: 38
+    pushes_per_repo: 3.3704
+    active_days: 37
     repos_not_owned: 18
     not_owned_basenames: 18
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 38 active days in 90d — pass"
+  - "activity: 37 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "kawaraban"
@@ -129,6 +129,6 @@ repos:
 
 # takumi3488
 
-185 pushes across 54 repositories on 38 active days in the last 90 days of public GitHub push activity.
+182 pushes across 54 repositories on 37 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/takumi3488

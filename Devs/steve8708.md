@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "745308b2b7085095"
-pushes_per_week: [612, 147, 115, 48, 76, 0, 1, 4, 4, 2, 0, 0, 0]
+pushes_per_week: [565, 102, 128, 49, 47, 0, 1, 4, 4, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,29 +22,29 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
+    pushes: 4
     distinct_repos: 1
-    active_days: 5
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 1009
+    pushes: 902
     distinct_repos: 5
-    active_days: 38
+    active_days: 37
     repos_not_owned: 5
     not_owned_basenames: 1
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 26.5526
-  repo_per_active_day: 0.1316
+  push_per_day: 24.3784
+  repo_per_active_day: 0.1351
   not_owned_ratio: 1.0000
   basename_concentration: 1.0000
   shapes:
     - "high_push_rate"
   shape_evidence:
-    - "26.55 pushes per active day over 90d (1009 pushes / 38 active days), above the 15 review line"
+    - "24.38 pushes per active day over 90d (902 pushes / 37 active days), above the 15 review line"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance: null
@@ -59,24 +59,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
+    pushes: 4
     distinct_repos: 1
-    pushes_per_repo: 6.0000
-    active_days: 5
+    pushes_per_repo: 4.0000
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 1009
+    pushes: 902
     distinct_repos: 5
-    pushes_per_repo: 201.8000
-    active_days: 38
+    pushes_per_repo: 180.4000
+    active_days: 37
     repos_not_owned: 5
     not_owned_basenames: 1
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 38 active days in 90d — pass"
+  - "activity: 37 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "jev-browser-benchmark"
@@ -131,6 +131,6 @@ repos:
 
 # steve8708
 
-1009 pushes across 5 repositories on 38 active days in the last 90 days of public GitHub push activity.
+902 pushes across 5 repositories on 37 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/steve8708

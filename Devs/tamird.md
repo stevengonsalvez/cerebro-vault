@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "0388a4f55f4206c8"
   - "04567b42b2d69636"
@@ -70,7 +70,7 @@ provenance:
   - "f810fa430d585988"
   - "f8edf485bd740dbb"
   - "fdbc306787800d20"
-pushes_per_week: [33, 78, 61, 41, 97, 0, 3, 0, 12, 0, 3, 4, 2]
+pushes_per_week: [33, 92, 57, 45, 81, 1, 2, 0, 12, 0, 3, 4, 2]
 windows:
   "7d":
     pushes: 2
@@ -80,23 +80,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 19
+    pushes: 11
     distinct_repos: 4
-    active_days: 7
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 334
+    pushes: 332
     distinct_repos: 26
-    active_days: 41
+    active_days: 40
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 8.1463
-  repo_per_active_day: 0.6341
+  push_per_day: 8.3000
+  repo_per_active_day: 0.6500
   not_owned_ratio: 0.0769
   basename_concentration: 0.0769
   shapes: []
@@ -115,24 +115,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 19
+    pushes: 11
     distinct_repos: 4
-    pushes_per_repo: 4.7500
-    active_days: 7
+    pushes_per_repo: 2.7500
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 334
+    pushes: 332
     distinct_repos: 26
-    pushes_per_repo: 12.8462
-    active_days: 41
+    pushes_per_repo: 12.7692
+    active_days: 40
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 59 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "public-inbox"
@@ -155,6 +155,6 @@ repos:
 
 # tamird
 
-334 pushes across 26 repositories on 41 active days in the last 90 days of public GitHub push activity.
+332 pushes across 26 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tamird

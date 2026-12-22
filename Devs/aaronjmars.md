@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [51, 47, 15, 17, 11, 0, 1, 0, 1, 0, 0, 0, 2]
+pushes_per_week: [50, 45, 23, 9, 9, 0, 1, 0, 1, 0, 0, 2, 0]
 windows:
   "7d":
     pushes: 2
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 3
-    distinct_repos: 2
-    active_days: 2
+    pushes: 2
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 145
+    pushes: 140
     distinct_repos: 20
-    active_days: 29
+    active_days: 28
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
 automation:
   state: "clear"
   push_per_day: 5.0000
-  repo_per_active_day: 0.6897
+  repo_per_active_day: 0.7143
   not_owned_ratio: 0.3000
   basename_concentration: 0.1000
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 3
-    distinct_repos: 2
-    pushes_per_repo: 1.5000
-    active_days: 2
+    pushes: 2
+    distinct_repos: 1
+    pushes_per_repo: 2.0000
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 145
+    pushes: 140
     distinct_repos: 20
-    pushes_per_repo: 7.2500
-    active_days: 29
+    pushes_per_repo: 7.0000
+    active_days: 28
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 29 active days in 90d — pass"
+  - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "tweazy"
@@ -193,6 +193,6 @@ repos:
 
 # aaronjmars
 
-145 pushes across 20 repositories on 29 active days in the last 90 days of public GitHub push activity.
+140 pushes across 20 repositories on 28 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/aaronjmars

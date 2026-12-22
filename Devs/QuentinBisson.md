@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [28, 42, 16, 10, 26, 0, 2, 0, 2, 1, 1, 2, 0]
+pushes_per_week: [33, 40, 15, 13, 18, 0, 2, 0, 2, 1, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
-    distinct_repos: 5
+    pushes: 5
+    distinct_repos: 4
     active_days: 4
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 130
-    distinct_repos: 27
-    active_days: 26
-    repos_not_owned: 22
-    not_owned_basenames: 22
+    pushes: 127
+    distinct_repos: 26
+    active_days: 25
+    repos_not_owned: 21
+    not_owned_basenames: 21
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 5.0000
-  repo_per_active_day: 1.0385
-  not_owned_ratio: 0.8148
-  basename_concentration: 0.0741
+  push_per_day: 5.0800
+  repo_per_active_day: 1.0400
+  not_owned_ratio: 0.8077
+  basename_concentration: 0.0769
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
-    distinct_repos: 5
-    pushes_per_repo: 1.2000
+    pushes: 5
+    distinct_repos: 4
+    pushes_per_repo: 1.2500
     active_days: 4
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 130
-    distinct_repos: 27
-    pushes_per_repo: 4.8148
-    active_days: 26
-    repos_not_owned: 22
-    not_owned_basenames: 22
+    pushes: 127
+    distinct_repos: 26
+    pushes_per_repo: 4.8846
+    active_days: 25
+    repos_not_owned: 21
+    not_owned_basenames: 21
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "grafana-orgswitch-repro"
@@ -129,6 +129,6 @@ repos:
 
 # QuentinBisson
 
-130 pushes across 27 repositories on 26 active days in the last 90 days of public GitHub push activity.
+127 pushes across 26 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/QuentinBisson

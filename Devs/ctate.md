@@ -11,12 +11,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "0dadaefdea9260e5"
   - "23746973c38c4e68"
   - "401c6af5b51d16a5"
-pushes_per_week: [46, 29, 46, 30, 103, 0, 2, 6, 9, 6, 6, 6, 1]
+pushes_per_week: [42, 27, 51, 51, 76, 0, 2, 6, 9, 6, 6, 6, 1]
 windows:
   "7d":
     pushes: 1
@@ -26,14 +26,14 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 27
+    pushes: 23
     distinct_repos: 5
-    active_days: 12
+    active_days: 11
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 290
+    pushes: 283
     distinct_repos: 9
     active_days: 46
     repos_not_owned: 9
@@ -41,7 +41,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.3043
+  push_per_day: 6.1522
   repo_per_active_day: 0.1957
   not_owned_ratio: 1.0000
   basename_concentration: 0.1111
@@ -61,17 +61,17 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 27
+    pushes: 23
     distinct_repos: 5
-    pushes_per_repo: 5.4000
-    active_days: 12
+    pushes_per_repo: 4.6000
+    active_days: 11
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 290
+    pushes: 283
     distinct_repos: 9
-    pushes_per_repo: 32.2222
+    pushes_per_repo: 31.4444
     active_days: 46
     repos_not_owned: 9
     not_owned_basenames: 9
@@ -142,6 +142,6 @@ repos:
 
 # ctate
 
-290 pushes across 9 repositories on 46 active days in the last 90 days of public GitHub push activity.
+283 pushes across 9 repositories on 46 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ctate

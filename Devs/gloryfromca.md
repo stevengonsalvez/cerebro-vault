@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "c1958731fdb78e2d"
-pushes_per_week: [17, 0, 1, 2, 2, 0, 0, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [10, 0, 3, 2, 0, 0, 0, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 23
+    pushes: 16
     distinct_repos: 2
-    active_days: 8
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.8750
-  repo_per_active_day: 0.2500
+  push_per_day: 2.2857
+  repo_per_active_day: 0.2857
   not_owned_ratio: 1.0000
   basename_concentration: 0.5000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 23
+    pushes: 16
     distinct_repos: 2
-    pushes_per_repo: 11.5000
-    active_days: 8
+    pushes_per_repo: 8.0000
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "EverMemOS-v1"
@@ -129,6 +129,6 @@ repos:
 
 # gloryfromca
 
-23 pushes across 2 repositories on 8 active days in the last 90 days of public GitHub push activity.
+16 pushes across 2 repositories on 7 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/gloryfromca

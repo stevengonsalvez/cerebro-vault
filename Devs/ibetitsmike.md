@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [25, 21, 22, 20, 29, 0, 1, 4, 1, 1, 0, 2, 1]
+pushes_per_week: [21, 23, 32, 8, 28, 0, 1, 4, 1, 1, 0, 2, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 127
+    pushes: 122
     distinct_repos: 5
-    active_days: 35
+    active_days: 34
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.6286
-  repo_per_active_day: 0.1429
+  push_per_day: 3.5882
+  repo_per_active_day: 0.1471
   not_owned_ratio: 0.6000
   basename_concentration: 0.4000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 127
+    pushes: 122
     distinct_repos: 5
-    pushes_per_repo: 25.4000
-    active_days: 35
+    pushes_per_repo: 24.4000
+    active_days: 34
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 35 active days in 90d — pass"
+  - "activity: 34 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "mike-dotfiles"
@@ -89,6 +89,6 @@ repos:
 
 # ibetitsmike
 
-127 pushes across 5 repositories on 35 active days in the last 90 days of public GitHub push activity.
+122 pushes across 5 repositories on 34 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ibetitsmike

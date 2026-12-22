@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [23, 19, 18, 7, 2, 0, 0, 0, 5, 0, 1, 0, 0]
+pushes_per_week: [21, 19, 22, 2, 2, 0, 0, 0, 5, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 75
+    pushes: 72
     distinct_repos: 11
-    active_days: 23
+    active_days: 22
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.2609
-  repo_per_active_day: 0.4783
+  push_per_day: 3.2727
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.0909
   basename_concentration: 0.0909
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 75
+    pushes: 72
     distinct_repos: 11
-    pushes_per_repo: 6.8182
-    active_days: 23
+    pushes_per_repo: 6.5455
+    active_days: 22
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "shvia-desktop"
@@ -129,6 +129,6 @@ repos:
 
 # samirhvbr
 
-75 pushes across 11 repositories on 23 active days in the last 90 days of public GitHub push activity.
+72 pushes across 11 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/samirhvbr

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [322, 67, 101, 16, 32, 0, 2, 9, 27, 1, 7, 6, 0]
+pushes_per_week: [282, 68, 95, 11, 31, 0, 2, 9, 27, 1, 7, 6, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 37
-    distinct_repos: 21
-    active_days: 9
+    pushes: 23
+    distinct_repos: 16
+    active_days: 8
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
   "90d":
-    pushes: 590
-    distinct_repos: 56
-    active_days: 46
-    repos_not_owned: 22
+    pushes: 539
+    distinct_repos: 55
+    active_days: 45
+    repos_not_owned: 21
     not_owned_basenames: 20
-    not_owned_owners: 5
+    not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 12.8261
-  repo_per_active_day: 1.2174
-  not_owned_ratio: 0.3929
-  basename_concentration: 0.0536
+  push_per_day: 11.9778
+  repo_per_active_day: 1.2222
+  not_owned_ratio: 0.3818
+  basename_concentration: 0.0364
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 37
-    distinct_repos: 21
-    pushes_per_repo: 1.7619
-    active_days: 9
+    pushes: 23
+    distinct_repos: 16
+    pushes_per_repo: 1.4375
+    active_days: 8
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
   "90d":
-    pushes: 590
-    distinct_repos: 56
-    pushes_per_repo: 10.5357
-    active_days: 46
-    repos_not_owned: 22
+    pushes: 539
+    distinct_repos: 55
+    pushes_per_repo: 9.8000
+    active_days: 45
+    repos_not_owned: 21
     not_owned_basenames: 20
-    not_owned_owners: 5
+    not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 46 active days in 90d — pass"
+  - "activity: 45 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "water.cpp"
@@ -157,6 +157,6 @@ repos:
 
 # LIghtJUNction
 
-590 pushes across 56 repositories on 46 active days in the last 90 days of public GitHub push activity.
+539 pushes across 55 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/LIghtJUNction

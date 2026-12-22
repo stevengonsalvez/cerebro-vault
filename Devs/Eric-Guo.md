@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [36, 27, 18, 4, 21, 0, 1, 2, 6, 0, 0, 0, 0]
+pushes_per_week: [32, 32, 14, 4, 18, 0, 1, 2, 6, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
-    distinct_repos: 5
+    pushes: 4
+    distinct_repos: 3
     active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 115
+    pushes: 109
     distinct_repos: 17
-    active_days: 30
+    active_days: 29
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.8333
-  repo_per_active_day: 0.5667
+  push_per_day: 3.7586
+  repo_per_active_day: 0.5862
   not_owned_ratio: 0.2353
   basename_concentration: 0.0588
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
-    distinct_repos: 5
-    pushes_per_repo: 1.2000
+    pushes: 4
+    distinct_repos: 3
+    pushes_per_repo: 1.3333
     active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 115
+    pushes: 109
     distinct_repos: 17
-    pushes_per_repo: 6.7647
-    active_days: 30
+    pushes_per_repo: 6.4118
+    active_days: 29
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 30 active days in 90d — pass"
+  - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "weui-rails"
@@ -140,6 +140,6 @@ repos:
 
 # Eric-Guo
 
-115 pushes across 17 repositories on 30 active days in the last 90 days of public GitHub push activity.
+109 pushes across 17 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Eric-Guo

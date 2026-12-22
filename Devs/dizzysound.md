@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [10, 9, 1, 0, 5, 0, 0, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [16, 2, 1, 0, 5, 0, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 26
+    pushes: 25
     distinct_repos: 6
     active_days: 12
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.1667
+  push_per_day: 2.0833
   repo_per_active_day: 0.5000
   not_owned_ratio: 0.0000
   basename_concentration: 0.1667
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 26
+    pushes: 25
     distinct_repos: 6
-    pushes_per_repo: 4.3333
+    pushes_per_repo: 4.1667
     active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -137,6 +137,6 @@ repos:
 
 # dizzysound
 
-26 pushes across 6 repositories on 12 active days in the last 90 days of public GitHub push activity.
+25 pushes across 6 repositories on 12 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/dizzysound

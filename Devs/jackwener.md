@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "3113b966f9473d7b"
   - "4d1450729e6ff44d"
-pushes_per_week: [10, 0, 0, 1, 2, 0, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [8, 0, 1, 0, 2, 0, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -32,16 +32,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
+    pushes: 12
     distinct_repos: 6
-    active_days: 10
+    active_days: 9
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.4000
-  repo_per_active_day: 0.6000
+  push_per_day: 1.3333
+  repo_per_active_day: 0.6667
   not_owned_ratio: 0.3333
   basename_concentration: 0.3333
   shapes: []
@@ -68,16 +68,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
+    pushes: 12
     distinct_repos: 6
-    pushes_per_repo: 2.3333
-    active_days: 10
+    pushes_per_repo: 2.0000
+    active_days: 9
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 10 active days in 90d — pass"
+  - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "OpenCLI"
@@ -174,6 +174,6 @@ repos:
 
 # jackwener
 
-14 pushes across 6 repositories on 10 active days in the last 90 days of public GitHub push activity.
+12 pushes across 6 repositories on 9 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jackwener

@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "022c4327710cbfe7"
   - "b599dd2f1ad43e10"
-pushes_per_week: [3, 4, 8, 4, 10, 0, 0, 0, 0, 0, 0, 0, 1]
+pushes_per_week: [4, 2, 9, 5, 8, 0, 0, 0, 0, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -31,7 +31,7 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 30
+    pushes: 29
     distinct_repos: 7
     active_days: 17
     repos_not_owned: 5
@@ -39,7 +39,7 @@ windows:
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 1.7647
+  push_per_day: 1.7059
   repo_per_active_day: 0.4118
   not_owned_ratio: 0.7143
   basename_concentration: 0.4286
@@ -67,9 +67,9 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 30
+    pushes: 29
     distinct_repos: 7
-    pushes_per_repo: 4.2857
+    pushes_per_repo: 4.1429
     active_days: 17
     repos_not_owned: 5
     not_owned_basenames: 2
@@ -131,6 +131,6 @@ repos:
 
 # fslongjin
 
-30 pushes across 7 repositories on 17 active days in the last 90 days of public GitHub push activity.
+29 pushes across 7 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/fslongjin

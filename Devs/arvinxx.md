@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "51d6155061d60774"
-pushes_per_week: [101, 56, 80, 20, 22, 0, 0, 5, 7, 0, 1, 1, 0]
+pushes_per_week: [102, 66, 69, 21, 18, 0, 0, 5, 7, 0, 1, 1, 0]
 windows:
   "7d":
-    pushes: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
+  "30d":
+    pushes: 6
     distinct_repos: 1
-    active_days: 1
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
-  "30d":
-    pushes: 9
-    distinct_repos: 2
-    active_days: 4
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 1
   "90d":
-    pushes: 293
+    pushes: 290
     distinct_repos: 4
-    active_days: 37
+    active_days: 36
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 7.9189
-  repo_per_active_day: 0.1081
+  push_per_day: 8.0556
+  repo_per_active_day: 0.1111
   not_owned_ratio: 1.0000
   basename_concentration: 0.2500
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
+  "30d":
+    pushes: 6
     distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes_per_repo: 6.0000
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
-  "30d":
-    pushes: 9
-    distinct_repos: 2
-    pushes_per_repo: 4.5000
-    active_days: 4
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 1
   "90d":
-    pushes: 293
+    pushes: 290
     distinct_repos: 4
-    pushes_per_repo: 73.2500
-    active_days: 37
+    pushes_per_repo: 72.5000
+    active_days: 36
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 37 active days in 90d — pass"
+  - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "umi-chrome-extensions-template"
@@ -144,6 +144,6 @@ repos:
 
 # arvinxx
 
-293 pushes across 4 repositories on 37 active days in the last 90 days of public GitHub push activity.
+290 pushes across 4 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/arvinxx

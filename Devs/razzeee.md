@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [9, 16, 20, 7, 8, 0, 1, 0, 1, 0, 0, 1, 1]
+pushes_per_week: [7, 16, 22, 9, 4, 0, 1, 0, 1, 0, 0, 2, 0]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 64
+    pushes: 62
     distinct_repos: 17
-    active_days: 25
+    active_days: 23
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 2.5600
-  repo_per_active_day: 0.6800
+  push_per_day: 2.6957
+  repo_per_active_day: 0.7391
   not_owned_ratio: 0.4118
   basename_concentration: 0.1176
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 64
+    pushes: 62
     distinct_repos: 17
-    pushes_per_repo: 3.7647
-    active_days: 25
+    pushes_per_repo: 3.6471
+    active_days: 23
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Werkli-context"
@@ -131,6 +131,6 @@ repos:
 
 # razzeee
 
-64 pushes across 17 repositories on 25 active days in the last 90 days of public GitHub push activity.
+62 pushes across 17 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/razzeee

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [2, 4, 4, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 4, 4, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 12
-    distinct_repos: 10
-    active_days: 8
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    pushes: 11
+    distinct_repos: 9
+    active_days: 7
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.5000
-  repo_per_active_day: 1.2500
-  not_owned_ratio: 0.3000
-  basename_concentration: 0.1000
+  push_per_day: 1.5714
+  repo_per_active_day: 1.2857
+  not_owned_ratio: 0.2222
+  basename_concentration: 0.1111
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,22 +65,22 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 12
-    distinct_repos: 10
-    pushes_per_repo: 1.2000
-    active_days: 8
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    pushes: 11
+    distinct_repos: 9
+    pushes_per_repo: 1.2222
+    active_days: 7
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos: []
 ---
 
 # Felixkw12
 
-12 pushes across 10 repositories on 8 active days in the last 90 days of public GitHub push activity.
+11 pushes across 9 repositories on 7 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Felixkw12

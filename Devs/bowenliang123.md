@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [10, 2, 8, 7, 7, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [10, 2, 13, 1, 7, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,17 +29,17 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 34
-    distinct_repos: 2
-    active_days: 18
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 33
+    distinct_repos: 1
+    active_days: 17
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.8889
-  repo_per_active_day: 0.1111
-  not_owned_ratio: 0.5000
+  push_per_day: 1.9412
+  repo_per_active_day: 0.0588
+  not_owned_ratio: 0.0000
   basename_concentration: 1.0000
   shapes: []
   shape_evidence: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 34
-    distinct_repos: 2
-    pushes_per_repo: 17.0000
-    active_days: 18
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 33
+    distinct_repos: 1
+    pushes_per_repo: 33.0000
+    active_days: 17
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 18 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dsh-context"
@@ -142,6 +142,6 @@ repos:
 
 # bowenliang123
 
-34 pushes across 2 repositories on 18 active days in the last 90 days of public GitHub push activity.
+33 pushes across 1 repository on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/bowenliang123

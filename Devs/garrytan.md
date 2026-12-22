@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "31b3468471cae2ac"
   - "b321d228efd2bc14"
-pushes_per_week: [29, 178, 116, 52, 117, 0, 4, 4, 57, 1, 3, 5, 1]
+pushes_per_week: [31, 202, 119, 26, 108, 2, 2, 4, 57, 2, 2, 6, 0]
 windows:
   "7d":
     pushes: 1
@@ -24,23 +24,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 61
-    distinct_repos: 7
-    active_days: 11
+    pushes: 36
+    distinct_repos: 5
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 567
+    pushes: 561
     distinct_repos: 11
-    active_days: 50
+    active_days: 49
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 11.3400
-  repo_per_active_day: 0.2200
+  push_per_day: 11.4490
+  repo_per_active_day: 0.2245
   not_owned_ratio: 0.0909
   basename_concentration: 0.0909
   shapes: []
@@ -59,24 +59,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 61
-    distinct_repos: 7
-    pushes_per_repo: 8.7143
-    active_days: 11
+    pushes: 36
+    distinct_repos: 5
+    pushes_per_repo: 7.2000
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 567
+    pushes: 561
     distinct_repos: 11
-    pushes_per_repo: 51.5455
-    active_days: 50
+    pushes_per_repo: 51.0000
+    active_days: 49
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 50 active days in 90d — pass"
+  - "activity: 49 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "gstack"
@@ -136,6 +136,6 @@ repos:
 
 # garrytan
 
-567 pushes across 11 repositories on 50 active days in the last 90 days of public GitHub push activity.
+561 pushes across 11 repositories on 49 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/garrytan

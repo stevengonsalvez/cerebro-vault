@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [46, 186, 135, 10, 35, 0, 0, 0, 2, 0, 1, 0, 1]
+pushes_per_week: [45, 241, 81, 37, 6, 0, 0, 0, 2, 0, 1, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -23,25 +23,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 4
-    distinct_repos: 2
-    active_days: 4
+    pushes: 2
+    distinct_repos: 1
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 416
-    distinct_repos: 10
-    active_days: 29
+    pushes: 414
+    distinct_repos: 8
+    active_days: 28
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 14.3448
-  repo_per_active_day: 0.3448
+  push_per_day: 14.7857
+  repo_per_active_day: 0.2857
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1000
+  basename_concentration: 0.1250
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -58,24 +58,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 4
-    distinct_repos: 2
+    pushes: 2
+    distinct_repos: 1
     pushes_per_repo: 2.0000
-    active_days: 4
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 416
-    distinct_repos: 10
-    pushes_per_repo: 41.6000
-    active_days: 29
+    pushes: 414
+    distinct_repos: 8
+    pushes_per_repo: 51.7500
+    active_days: 28
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 29 active days in 90d — pass"
+  - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "MediaMatch"
@@ -149,6 +149,6 @@ repos:
 
 # swigerb
 
-416 pushes across 10 repositories on 29 active days in the last 90 days of public GitHub push activity.
+414 pushes across 8 repositories on 28 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/swigerb

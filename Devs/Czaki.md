@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-22T07:06:34.670340+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [8, 0, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [7, 0, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
-    distinct_repos: 9
-    active_days: 7
-    repos_not_owned: 7
-    not_owned_basenames: 7
+    pushes: 13
+    distinct_repos: 8
+    active_days: 6
+    repos_not_owned: 6
+    not_owned_basenames: 6
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 2.0000
-  repo_per_active_day: 1.2857
-  not_owned_ratio: 0.7778
-  basename_concentration: 0.2222
+  push_per_day: 2.1667
+  repo_per_active_day: 1.3333
+  not_owned_ratio: 0.7500
+  basename_concentration: 0.2500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
-    distinct_repos: 9
-    pushes_per_repo: 1.5556
-    active_days: 7
-    repos_not_owned: 7
-    not_owned_basenames: 7
+    pushes: 13
+    distinct_repos: 8
+    pushes_per_repo: 1.6250
+    active_days: 6
+    repos_not_owned: 6
+    not_owned_basenames: 6
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 7 active days in 90d — pass"
+  - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "tox-min-req"
@@ -129,6 +129,6 @@ repos:
 
 # Czaki
 
-14 pushes across 9 repositories on 7 active days in the last 90 days of public GitHub push activity.
+13 pushes across 8 repositories on 6 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Czaki
