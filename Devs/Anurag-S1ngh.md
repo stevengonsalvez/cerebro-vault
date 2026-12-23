@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-23T07:06:35.705985+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [0, 2, 1, 0, 3, 0, 0, 0, 0, 0, 2, 2, 0]
+pushes_per_week: [0, 2, 1, 1, 2, 0, 0, 0, 0, 0, 2, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,54 +78,54 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "orca"
-    title: "orca"
-    description: "Market research with receipts: checks whether customers already pay for your idea, with every quote verified on its source page."
+  - name: "nyx"
+    title: "nyx"
+    description: "Nyx: virtual try-on you can hear, for blind and low-vision shoppers (HackTheFashion Global'26)"
     language: "TypeScript"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-14"
-  - name: "vita"
-    title: "vita"
-    description: "Discharge instructions your family understands — any language, checked by teach-back. SLAY HACKS 2026."
+    last_push: "2026-12-20"
+  - name: "nit"
+    title: "nit"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-19"
+  - name: "swirl"
+    title: "swirl"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-19"
+  - name: "netgross"
+    title: "netgross"
+    description: "NetGross — TDS reconciliation for Indian B2B merchants (Razorpay AI Buildathon Track 04)"
     language: "TypeScript"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-14"
-  - name: "scorch"
-    title: "scorch"
-    description: "Heat-safe practices for Texas high school teams: WBGT readings, UIL heat rules, break timer and automatic practice logs."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-14"
-  - name: "devowl"
-    title: "devowl"
-    description: "What's eating your disk this week? A free, open-source macOS menu bar app that tracks and safely cleans developer junk."
+    last_push: "2026-12-18"
+  - name: "hertz"
+    title: "hertz"
+    description: "Local, private dictation for macOS: hold a key, talk, and the text appears where you're typing. whisper.cpp or Apple SpeechAnalyzer."
     language: "Swift"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-14"
-  - name: "whale"
-    title: "whale"
-    description: "Whale: bake to demand, not to habit. Demand-range forecasting and newsvendor bake planning that halves bakery waste in replay."
-    language: "TypeScript"
+    last_push: "2026-12-17"
+  - name: "perch"
+    title: "perch"
+    description: "A Dynamic Island for your Mac, with or without a notch: music, focus timer, calendar, shelf, clipboard history, downloads, dev status and Ask AI. Native Swift + SwiftUI."
+    language: "Swift"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-11"
-  - name: "igris"
-    title: "igris"
-    description: "Autonomous exit agent for Solana tokens: sells in tranches sized from CoinGecko onchain data, checked by live Jupiter quotes, with a rug guard. Dashboard, CLI and MCP server."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-17"
 ---
 
 # Anurag-S1ngh

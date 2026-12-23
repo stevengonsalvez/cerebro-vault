@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-23T07:06:35.705985+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [11, 7, 5, 2, 2, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [9, 6, 6, 1, 2, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 28
-    distinct_repos: 11
-    active_days: 21
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 3
+    pushes: 25
+    distinct_repos: 10
+    active_days: 20
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.3333
-  repo_per_active_day: 0.5238
-  not_owned_ratio: 0.2727
-  basename_concentration: 0.0909
+  push_per_day: 1.2500
+  repo_per_active_day: 0.5000
+  not_owned_ratio: 0.2000
+  basename_concentration: 0.1000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 28
-    distinct_repos: 11
-    pushes_per_repo: 2.5455
-    active_days: 21
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 3
+    pushes: 25
+    distinct_repos: 10
+    pushes_per_repo: 2.5000
+    active_days: 20
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "storybook-test-errors-filter-repro"
@@ -154,6 +154,6 @@ repos:
 
 # TheSeydiCharyyev
 
-28 pushes across 11 repositories on 21 active days in the last 90 days of public GitHub push activity.
+25 pushes across 10 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/TheSeydiCharyyev

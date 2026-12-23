@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-23T07:06:35.705985+00:00"
 provenance:
   - "9612918e3494c974"
-pushes_per_week: [4, 5, 5, 0, 1, 0, 1, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [5, 3, 5, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 17
-    distinct_repos: 9
-    active_days: 12
+    pushes: 16
+    distinct_repos: 8
+    active_days: 11
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.4167
-  repo_per_active_day: 0.7500
-  not_owned_ratio: 0.2222
-  basename_concentration: 0.1111
+  push_per_day: 1.4545
+  repo_per_active_day: 0.7273
+  not_owned_ratio: 0.2500
+  basename_concentration: 0.1250
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 17
-    distinct_repos: 9
-    pushes_per_repo: 1.8889
-    active_days: 12
+    pushes: 16
+    distinct_repos: 8
+    pushes_per_repo: 2.0000
+    active_days: 11
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "payme"
@@ -129,6 +129,6 @@ repos:
 
 # cachebag
 
-17 pushes across 9 repositories on 12 active days in the last 90 days of public GitHub push activity.
+16 pushes across 8 repositories on 11 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cachebag

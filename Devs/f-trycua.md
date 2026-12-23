@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-23T07:06:35.705985+00:00"
 provenance:
   - "feacb1c4ff8cc40f"
-pushes_per_week: [62, 24, 19, 21, 7, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [61, 24, 24, 17, 6, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 134
+    pushes: 133
     distinct_repos: 11
     active_days: 26
     repos_not_owned: 11
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 10
 automation:
   state: "clear"
-  push_per_day: 5.1538
+  push_per_day: 5.1154
   repo_per_active_day: 0.4231
   not_owned_ratio: 1.0000
   basename_concentration: 0.8182
@@ -81,9 +81,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 134
+    pushes: 133
     distinct_repos: 11
-    pushes_per_repo: 12.1818
+    pushes_per_repo: 12.0909
     active_days: 26
     repos_not_owned: 11
     not_owned_basenames: 3
@@ -105,6 +105,6 @@ repos:
 
 # f-trycua
 
-134 pushes across 11 repositories on 26 active days in the last 90 days of public GitHub push activity.
+133 pushes across 11 repositories on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/f-trycua

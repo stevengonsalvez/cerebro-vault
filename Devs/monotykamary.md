@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-23T07:06:35.705985+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [12, 21, 19, 9, 11, 0, 0, 1, 2, 0, 0, 0, 0]
+pushes_per_week: [13, 19, 21, 9, 9, 0, 0, 1, 2, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 2
-    distinct_repos: 2
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 75
-    distinct_repos: 42
-    active_days: 27
+    pushes: 74
+    distinct_repos: 41
+    active_days: 26
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.7778
-  repo_per_active_day: 1.5556
-  not_owned_ratio: 0.0714
-  basename_concentration: 0.0476
+  push_per_day: 2.8462
+  repo_per_active_day: 1.5769
+  not_owned_ratio: 0.0732
+  basename_concentration: 0.0488
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 2
-    distinct_repos: 2
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 75
-    distinct_repos: 42
-    pushes_per_repo: 1.7857
-    active_days: 27
+    pushes: 74
+    distinct_repos: 41
+    pushes_per_repo: 1.8049
+    active_days: 26
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 27 active days in 90d — pass"
+  - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pi-neuralwatt-provider"
@@ -142,6 +142,6 @@ repos:
 
 # monotykamary
 
-75 pushes across 42 repositories on 27 active days in the last 90 days of public GitHub push activity.
+74 pushes across 41 repositories on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/monotykamary

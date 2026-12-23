@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-23T07:06:35.705985+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [4, 8, 3, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 8, 3, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 18
-    distinct_repos: 9
-    active_days: 12
+    pushes: 17
+    distinct_repos: 8
+    active_days: 11
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.5000
-  repo_per_active_day: 0.7500
-  not_owned_ratio: 0.3333
-  basename_concentration: 0.1111
+  push_per_day: 1.5455
+  repo_per_active_day: 0.7273
+  not_owned_ratio: 0.3750
+  basename_concentration: 0.1250
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 18
-    distinct_repos: 9
-    pushes_per_repo: 2.0000
-    active_days: 12
+    pushes: 17
+    distinct_repos: 8
+    pushes_per_repo: 2.1250
+    active_days: 11
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "swiss-design-skill"
@@ -129,6 +129,6 @@ repos:
 
 # zeke
 
-18 pushes across 9 repositories on 12 active days in the last 90 days of public GitHub push activity.
+17 pushes across 8 repositories on 11 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/zeke

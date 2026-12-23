@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-23T07:06:35.705985+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [1, 0, 40, 5, 8, 0, 0, 0, 0, 2, 3, 1, 0]
+pushes_per_week: [0, 0, 42, 3, 8, 0, 0, 0, 0, 3, 2, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 60
+    pushes: 59
     distinct_repos: 6
-    active_days: 14
+    active_days: 13
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.2857
-  repo_per_active_day: 0.4286
+  push_per_day: 4.5385
+  repo_per_active_day: 0.4615
   not_owned_ratio: 1.0000
   basename_concentration: 0.1667
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 60
+    pushes: 59
     distinct_repos: 6
-    pushes_per_repo: 10.0000
-    active_days: 14
+    pushes_per_repo: 9.8333
+    active_days: 13
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 14 active days in 90d — pass"
+  - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "OpenVTOLPlane"
@@ -129,6 +129,6 @@ repos:
 
 # viniciusmiguel
 
-60 pushes across 6 repositories on 14 active days in the last 90 days of public GitHub push activity.
+59 pushes across 6 repositories on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/viniciusmiguel

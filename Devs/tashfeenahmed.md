@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-23T07:06:35.705985+00:00"
 provenance:
   - "f9d54d6e051498a6"
-pushes_per_week: [21, 9, 5, 1, 8, 0, 0, 0, 3, 1, 0, 0, 1]
+pushes_per_week: [17, 7, 5, 5, 4, 0, 0, 0, 4, 0, 0, 1, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 49
-    distinct_repos: 12
-    active_days: 22
-    repos_not_owned: 4
-    not_owned_basenames: 3
-    not_owned_owners: 4
+    pushes: 43
+    distinct_repos: 11
+    active_days: 21
+    repos_not_owned: 3
+    not_owned_basenames: 2
+    not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.2273
-  repo_per_active_day: 0.5455
-  not_owned_ratio: 0.3333
-  basename_concentration: 0.2500
+  push_per_day: 2.0476
+  repo_per_active_day: 0.5238
+  not_owned_ratio: 0.2727
+  basename_concentration: 0.2727
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 49
-    distinct_repos: 12
-    pushes_per_repo: 4.0833
-    active_days: 22
-    repos_not_owned: 4
-    not_owned_basenames: 3
-    not_owned_owners: 4
+    pushes: 43
+    distinct_repos: 11
+    pushes_per_repo: 3.9091
+    active_days: 21
+    repos_not_owned: 3
+    not_owned_basenames: 2
+    not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "freellmapi"
@@ -136,6 +136,6 @@ repos:
 
 # tashfeenahmed
 
-49 pushes across 12 repositories on 22 active days in the last 90 days of public GitHub push activity.
+43 pushes across 11 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tashfeenahmed

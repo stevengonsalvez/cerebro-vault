@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-23T07:06:35.705985+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [11, 17, 6, 4, 21, 0, 1, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [9, 17, 6, 8, 17, 0, 1, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 61
+    pushes: 59
     distinct_repos: 12
-    active_days: 17
+    active_days: 16
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.5882
-  repo_per_active_day: 0.7059
+  push_per_day: 3.6875
+  repo_per_active_day: 0.7500
   not_owned_ratio: 0.5833
   basename_concentration: 0.0833
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 61
+    pushes: 59
     distinct_repos: 12
-    pushes_per_repo: 5.0833
-    active_days: 17
+    pushes_per_repo: 4.9167
+    active_days: 16
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 17 active days in 90d — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "wormhole"
@@ -132,6 +132,6 @@ repos:
 
 # CahidArda
 
-61 pushes across 12 repositories on 17 active days in the last 90 days of public GitHub push activity.
+59 pushes across 12 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/CahidArda

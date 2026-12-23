@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-23T07:06:35.705985+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [6, 6, 4, 1, 1, 0, 0, 0, 2, 0, 2, 0, 0]
+pushes_per_week: [6, 5, 5, 0, 1, 0, 0, 0, 2, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
+    pushes: 2
     distinct_repos: 2
-    active_days: 2
+    active_days: 1
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 22
+    pushes: 21
     distinct_repos: 5
-    active_days: 17
+    active_days: 16
     repos_not_owned: 5
     not_owned_basenames: 3
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 1.2941
-  repo_per_active_day: 0.2941
+  push_per_day: 1.3125
+  repo_per_active_day: 0.3125
   not_owned_ratio: 1.0000
   basename_concentration: 0.6000
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
+    pushes: 2
     distinct_repos: 2
-    pushes_per_repo: 1.5000
-    active_days: 2
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 22
+    pushes: 21
     distinct_repos: 5
-    pushes_per_repo: 4.4000
-    active_days: 17
+    pushes_per_repo: 4.2000
+    active_days: 16
     repos_not_owned: 5
     not_owned_basenames: 3
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 17 active days in 90d — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "temp_release"
@@ -89,6 +89,6 @@ repos:
 
 # bl-ue
 
-22 pushes across 5 repositories on 17 active days in the last 90 days of public GitHub push activity.
+21 pushes across 5 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/bl-ue

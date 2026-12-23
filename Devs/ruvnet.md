@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-23T07:06:35.705985+00:00"
 provenance:
   - "c60b77ce50fb8910"
-pushes_per_week: [60, 54, 66, 16, 28, 0, 2, 2, 1, 0, 0, 2, 0]
+pushes_per_week: [63, 48, 75, 16, 19, 0, 3, 1, 1, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 231
+    pushes: 228
     distinct_repos: 25
-    active_days: 32
+    active_days: 30
     repos_not_owned: 7
     not_owned_basenames: 3
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 7.2188
-  repo_per_active_day: 0.7812
+  push_per_day: 7.6000
+  repo_per_active_day: 0.8333
   not_owned_ratio: 0.2800
   basename_concentration: 0.2400
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 231
+    pushes: 228
     distinct_repos: 25
-    pushes_per_repo: 9.2400
-    active_days: 32
+    pushes_per_repo: 9.1200
+    active_days: 30
     repos_not_owned: 7
     not_owned_basenames: 3
     not_owned_owners: 7
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 32 active days in 90d — pass"
+  - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "RuView"
@@ -196,6 +196,6 @@ repos:
 
 # ruvnet
 
-231 pushes across 25 repositories on 32 active days in the last 90 days of public GitHub push activity.
+228 pushes across 25 repositories on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ruvnet

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-23T07:06:35.705985+00:00"
 provenance:
   - "b68d90c0788819fd"
-pushes_per_week: [20, 8, 17, 6, 1, 0, 0, 0, 2, 0, 0, 0, 0]
+pushes_per_week: [20, 7, 22, 1, 1, 0, 0, 0, 2, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 2
-    distinct_repos: 2
-    active_days: 1
-    repos_not_owned: 2
-    not_owned_basenames: 1
-    not_owned_owners: 2
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 54
+    pushes: 53
     distinct_repos: 17
-    active_days: 21
+    active_days: 20
     repos_not_owned: 15
     not_owned_basenames: 3
     not_owned_owners: 12
 automation:
   state: "clear"
-  push_per_day: 2.5714
-  repo_per_active_day: 0.8095
+  push_per_day: 2.6500
+  repo_per_active_day: 0.8500
   not_owned_ratio: 0.8824
   basename_concentration: 0.5882
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 2
-    distinct_repos: 2
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 2
-    not_owned_basenames: 1
-    not_owned_owners: 2
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 54
+    pushes: 53
     distinct_repos: 17
-    pushes_per_repo: 3.1765
-    active_days: 21
+    pushes_per_repo: 3.1176
+    active_days: 20
     repos_not_owned: 15
     not_owned_basenames: 3
     not_owned_owners: 12
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "career-ops-plugin-template"
@@ -173,6 +173,6 @@ repos:
 
 # santifer
 
-54 pushes across 17 repositories on 21 active days in the last 90 days of public GitHub push activity.
+53 pushes across 17 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/santifer

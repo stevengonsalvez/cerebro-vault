@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-23T07:06:35.705985+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [108, 142, 84, 11, 1, 0, 0, 16, 2, 0, 2, 3, 0]
+pushes_per_week: [101, 131, 93, 3, 0, 0, 1, 16, 1, 0, 3, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
-    distinct_repos: 3
-    active_days: 5
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 5
+    distinct_repos: 2
+    active_days: 4
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 369
+    pushes: 351
     distinct_repos: 11
-    active_days: 34
+    active_days: 33
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 10.8529
-  repo_per_active_day: 0.3235
+  push_per_day: 10.6364
+  repo_per_active_day: 0.3333
   not_owned_ratio: 0.2727
   basename_concentration: 0.1818
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
-    distinct_repos: 3
-    pushes_per_repo: 2.0000
-    active_days: 5
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 5
+    distinct_repos: 2
+    pushes_per_repo: 2.5000
+    active_days: 4
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 369
+    pushes: 351
     distinct_repos: 11
-    pushes_per_repo: 33.5455
-    active_days: 34
+    pushes_per_repo: 31.9091
+    active_days: 33
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 34 active days in 90d — pass"
+  - "activity: 33 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "mac-sota-ecosystem"
@@ -114,6 +114,6 @@ repos:
 
 # seathatflowsinourveins
 
-369 pushes across 11 repositories on 34 active days in the last 90 days of public GitHub push activity.
+351 pushes across 11 repositories on 33 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/seathatflowsinourveins

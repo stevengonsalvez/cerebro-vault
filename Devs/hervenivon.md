@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-23T07:06:35.705985+00:00"
 provenance:
   - "4c4e9e4faa27af44"
-pushes_per_week: [58, 33, 59, 5, 10, 0, 0, 0, 3, 0, 1, 0, 0]
+pushes_per_week: [50, 33, 61, 5, 8, 0, 0, 0, 3, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 4
+    pushes: 1
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 169
+    pushes: 161
     distinct_repos: 3
-    active_days: 23
+    active_days: 22
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 7.3478
-  repo_per_active_day: 0.1304
+  push_per_day: 7.3182
+  repo_per_active_day: 0.1364
   not_owned_ratio: 1.0000
   basename_concentration: 0.3333
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 4
+    pushes: 1
     distinct_repos: 1
-    pushes_per_repo: 4.0000
-    active_days: 2
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 169
+    pushes: 161
     distinct_repos: 3
-    pushes_per_repo: 56.3333
-    active_days: 23
+    pushes_per_repo: 53.6667
+    active_days: 22
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "skills"
@@ -157,6 +157,6 @@ repos:
 
 # hervenivon
 
-169 pushes across 3 repositories on 23 active days in the last 90 days of public GitHub push activity.
+161 pushes across 3 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/hervenivon

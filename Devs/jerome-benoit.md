@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-23T07:06:35.705985+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [76, 40, 20, 7, 10, 0, 1, 2, 5, 1, 3, 1, 0]
+pushes_per_week: [76, 36, 21, 7, 9, 0, 1, 2, 6, 0, 3, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 7
-    distinct_repos: 5
-    active_days: 7
+    pushes: 6
+    distinct_repos: 4
+    active_days: 6
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 166
+    pushes: 162
     distinct_repos: 19
-    active_days: 37
+    active_days: 36
     repos_not_owned: 7
     not_owned_basenames: 6
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 4.4865
-  repo_per_active_day: 0.5135
+  push_per_day: 4.5000
+  repo_per_active_day: 0.5278
   not_owned_ratio: 0.3684
   basename_concentration: 0.1579
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 7
-    distinct_repos: 5
-    pushes_per_repo: 1.4000
-    active_days: 7
+    pushes: 6
+    distinct_repos: 4
+    pushes_per_repo: 1.5000
+    active_days: 6
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 166
+    pushes: 162
     distinct_repos: 19
-    pushes_per_repo: 8.7368
-    active_days: 37
+    pushes_per_repo: 8.5263
+    active_days: 36
     repos_not_owned: 7
     not_owned_basenames: 6
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 37 active days in 90d — pass"
+  - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "freqai-strategies"
@@ -133,6 +133,6 @@ repos:
 
 # jerome-benoit
 
-166 pushes across 19 repositories on 37 active days in the last 90 days of public GitHub push activity.
+162 pushes across 19 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jerome-benoit

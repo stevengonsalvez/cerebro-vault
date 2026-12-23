@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-23T07:06:35.705985+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [34, 32, 16, 8, 13, 0, 0, 6, 0, 0, 0, 0, 0]
+pushes_per_week: [30, 26, 21, 6, 10, 0, 0, 6, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -34,18 +34,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 109
-    distinct_repos: 4
-    active_days: 25
+    pushes: 99
+    distinct_repos: 3
+    active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.3600
-  repo_per_active_day: 0.1600
+  push_per_day: 4.1250
+  repo_per_active_day: 0.1250
   not_owned_ratio: 0.0000
-  basename_concentration: 0.2500
+  basename_concentration: 0.3333
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -70,16 +70,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 109
-    distinct_repos: 4
-    pushes_per_repo: 27.2500
-    active_days: 25
+    pushes: 99
+    distinct_repos: 3
+    pushes_per_repo: 33.0000
+    active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 6 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "cdk-likec4"
@@ -134,6 +134,6 @@ repos:
 
 # watany-dev
 
-109 pushes across 4 repositories on 25 active days in the last 90 days of public GitHub push activity.
+99 pushes across 3 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/watany-dev

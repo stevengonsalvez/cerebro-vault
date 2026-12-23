@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-23T07:06:35.705985+00:00"
 provenance:
   - "0388a4f55f4206c8"
   - "04567b42b2d69636"
@@ -38,6 +38,7 @@ provenance:
   - "72798cc835b81e26"
   - "785d6f65b1beb1f0"
   - "898a71525a97f0dc"
+  - "8b68d78a2e1131b3"
   - "8c3dc2a0187cafcc"
   - "953735a2eaa91525"
   - "97091dd244ea12f9"
@@ -70,7 +71,7 @@ provenance:
   - "f810fa430d585988"
   - "f8edf485bd740dbb"
   - "fdbc306787800d20"
-pushes_per_week: [21, 3, 3, 1, 4, 0, 0, 0, 2, 0, 0, 1, 0]
+pushes_per_week: [13, 2, 3, 4, 1, 0, 0, 0, 2, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -80,23 +81,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 2
+    pushes: 1
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 35
+    pushes: 26
     distinct_repos: 3
-    active_days: 17
+    active_days: 16
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.0588
-  repo_per_active_day: 0.1765
+  push_per_day: 1.6250
+  repo_per_active_day: 0.1875
   not_owned_ratio: 0.6667
   basename_concentration: 0.6667
   shapes: []
@@ -115,30 +116,30 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 2
+    pushes: 1
     distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 2
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 35
+    pushes: 26
     distinct_repos: 3
-    pushes_per_repo: 11.6667
-    active_days: 17
+    pushes_per_repo: 8.6667
+    active_days: 16
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
-  - "provenance: 59 vault signal(s) — pass"
-  - "activity: 17 active days in 90d — pass"
+  - "provenance: 60 vault signal(s) — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos: []
 ---
 
 # stevenlee-oai
 
-35 pushes across 3 repositories on 17 active days in the last 90 days of public GitHub push activity.
+26 pushes across 3 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/stevenlee-oai

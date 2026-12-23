@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-23T07:06:35.705985+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [9, 15, 6, 0, 0, 0, 1, 0, 1, 3, 0, 5, 2]
+pushes_per_week: [12, 11, 6, 0, 0, 0, 1, 0, 1, 3, 0, 7, 0]
 windows:
   "7d":
     pushes: 2
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 11
-    distinct_repos: 11
-    active_days: 5
+    pushes: 10
+    distinct_repos: 10
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 42
+    pushes: 41
     distinct_repos: 27
-    active_days: 17
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.4706
-  repo_per_active_day: 1.5882
+  push_per_day: 2.5625
+  repo_per_active_day: 1.6875
   not_owned_ratio: 0.0000
   basename_concentration: 0.0370
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 11
-    distinct_repos: 11
+    pushes: 10
+    distinct_repos: 10
     pushes_per_repo: 1.0000
-    active_days: 5
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 42
+    pushes: 41
     distinct_repos: 27
-    pushes_per_repo: 1.5556
-    active_days: 17
+    pushes_per_repo: 1.5185
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 17 active days in 90d — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "mcp-toolscore"
@@ -186,6 +186,6 @@ repos:
 
 # vjymisal0
 
-42 pushes across 27 repositories on 17 active days in the last 90 days of public GitHub push activity.
+41 pushes across 27 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/vjymisal0

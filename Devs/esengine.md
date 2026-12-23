@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-23T07:06:35.705985+00:00"
 provenance:
   - "b5590ec052a4f771"
-pushes_per_week: [135, 94, 116, 44, 32, 0, 2, 2, 5, 1, 3, 0, 0]
+pushes_per_week: [133, 85, 140, 28, 24, 0, 2, 2, 5, 2, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 8
+    pushes: 4
     distinct_repos: 2
-    active_days: 5
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 434
+    pushes: 423
     distinct_repos: 8
-    active_days: 39
+    active_days: 38
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 11.1282
-  repo_per_active_day: 0.2051
+  push_per_day: 11.1316
+  repo_per_active_day: 0.2105
   not_owned_ratio: 0.5000
   basename_concentration: 0.6250
   shapes:
@@ -73,24 +73,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 8
+    pushes: 4
     distinct_repos: 2
-    pushes_per_repo: 4.0000
-    active_days: 5
+    pushes_per_repo: 2.0000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 434
+    pushes: 423
     distinct_repos: 8
-    pushes_per_repo: 54.2500
-    active_days: 39
+    pushes_per_repo: 52.8750
+    active_days: 38
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 39 active days in 90d — pass"
+  - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "estella"
@@ -163,6 +163,6 @@ repos:
 
 # esengine
 
-434 pushes across 8 repositories on 39 active days in the last 90 days of public GitHub push activity.
+423 pushes across 8 repositories on 38 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/esengine

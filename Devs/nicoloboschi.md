@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-23T07:06:35.705985+00:00"
 provenance:
   - "29dc868a13d9ac7a"
   - "ef1d62b18b98cdd0"
-pushes_per_week: [32, 40, 20, 9, 7, 0, 0, 1, 2, 0, 1, 1, 0]
+pushes_per_week: [21, 37, 21, 10, 5, 0, 0, 1, 2, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -31,18 +31,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 113
-    distinct_repos: 17
-    active_days: 27
-    repos_not_owned: 11
+    pushes: 99
+    distinct_repos: 16
+    active_days: 26
+    repos_not_owned: 10
     not_owned_basenames: 4
-    not_owned_owners: 8
+    not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 4.1852
-  repo_per_active_day: 0.6296
-  not_owned_ratio: 0.6471
-  basename_concentration: 0.4706
+  push_per_day: 3.8077
+  repo_per_active_day: 0.6154
+  not_owned_ratio: 0.6250
+  basename_concentration: 0.4375
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 113
-    distinct_repos: 17
-    pushes_per_repo: 6.6471
-    active_days: 27
-    repos_not_owned: 11
+    pushes: 99
+    distinct_repos: 16
+    pushes_per_repo: 6.1875
+    active_days: 26
+    repos_not_owned: 10
     not_owned_basenames: 4
-    not_owned_owners: 8
+    not_owned_owners: 7
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 27 active days in 90d — pass"
+  - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dockerpyze"
@@ -134,6 +134,6 @@ repos:
 
 # nicoloboschi
 
-113 pushes across 17 repositories on 27 active days in the last 90 days of public GitHub push activity.
+99 pushes across 16 repositories on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nicoloboschi

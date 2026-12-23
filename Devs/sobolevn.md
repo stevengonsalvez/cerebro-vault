@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-23T07:06:35.705985+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [23, 7, 11, 8, 6, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [23, 5, 17, 2, 6, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 55
-    distinct_repos: 20
-    active_days: 16
-    repos_not_owned: 19
-    not_owned_basenames: 16
+    pushes: 53
+    distinct_repos: 19
+    active_days: 15
+    repos_not_owned: 18
+    not_owned_basenames: 15
     not_owned_owners: 10
 automation:
   state: "clear"
-  push_per_day: 3.4375
-  repo_per_active_day: 1.2500
-  not_owned_ratio: 0.9500
-  basename_concentration: 0.2000
+  push_per_day: 3.5333
+  repo_per_active_day: 1.2667
+  not_owned_ratio: 0.9474
+  basename_concentration: 0.2105
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 55
-    distinct_repos: 20
-    pushes_per_repo: 2.7500
-    active_days: 16
-    repos_not_owned: 19
-    not_owned_basenames: 16
+    pushes: 53
+    distinct_repos: 19
+    pushes_per_repo: 2.7895
+    active_days: 15
+    repos_not_owned: 18
+    not_owned_basenames: 15
     not_owned_owners: 10
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "git-secret"
@@ -167,6 +167,6 @@ repos:
 
 # sobolevn
 
-55 pushes across 20 repositories on 16 active days in the last 90 days of public GitHub push activity.
+53 pushes across 19 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/sobolevn

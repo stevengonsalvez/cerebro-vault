@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-23T07:06:35.705985+00:00"
 provenance:
   - "4138778ebbc75ba6"
   - "7b553354eb544407"
-pushes_per_week: [17, 21, 10, 5, 11, 0, 0, 1, 1, 0, 1, 1, 0]
+pushes_per_week: [16, 19, 10, 10, 6, 0, 0, 1, 1, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -32,7 +32,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 68
+    pushes: 65
     distinct_repos: 8
     active_days: 24
     repos_not_owned: 2
@@ -40,7 +40,7 @@ windows:
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.8333
+  push_per_day: 2.7083
   repo_per_active_day: 0.3333
   not_owned_ratio: 0.2500
   basename_concentration: 0.2500
@@ -68,9 +68,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 68
+    pushes: 65
     distinct_repos: 8
-    pushes_per_repo: 8.5000
+    pushes_per_repo: 8.1250
     active_days: 24
     repos_not_owned: 2
     not_owned_basenames: 2
@@ -197,6 +197,6 @@ repos:
 
 # rohitg00
 
-68 pushes across 8 repositories on 24 active days in the last 90 days of public GitHub push activity.
+65 pushes across 8 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rohitg00

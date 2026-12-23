@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-23T07:06:35.705985+00:00"
 provenance:
   - "dc9094c987231bcf"
-pushes_per_week: [116, 144, 134, 65, 113, 0, 3, 3, 8, 4, 3, 0, 1]
+pushes_per_week: [113, 131, 148, 73, 91, 0, 3, 3, 9, 3, 3, 1, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 11
+    pushes: 8
     distinct_repos: 1
-    active_days: 9
+    active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 594
+    pushes: 578
     distinct_repos: 4
-    active_days: 43
+    active_days: 42
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 13.8140
-  repo_per_active_day: 0.0930
+  push_per_day: 13.7619
+  repo_per_active_day: 0.0952
   not_owned_ratio: 0.5000
   basename_concentration: 0.5000
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 11
+    pushes: 8
     distinct_repos: 1
-    pushes_per_repo: 11.0000
-    active_days: 9
+    pushes_per_repo: 8.0000
+    active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 594
+    pushes: 578
     distinct_repos: 4
-    pushes_per_repo: 148.5000
-    active_days: 43
+    pushes_per_repo: 144.5000
+    active_days: 42
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "nvidia-steam-shader-cache"
@@ -89,6 +89,6 @@ repos:
 
 # yotamleo
 
-594 pushes across 4 repositories on 43 active days in the last 90 days of public GitHub push activity.
+578 pushes across 4 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/yotamleo

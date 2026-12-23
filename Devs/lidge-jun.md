@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-23T07:06:35.705985+00:00"
 provenance:
   - "c47cbc7eb3e22410"
-pushes_per_week: [152, 84, 62, 27, 129, 0, 1, 14, 19, 3, 13, 13, 0]
+pushes_per_week: [148, 79, 62, 47, 109, 0, 1, 14, 19, 3, 15, 11, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 37
-    distinct_repos: 4
-    active_days: 11
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 2
+    pushes: 35
+    distinct_repos: 3
+    active_days: 10
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
   "90d":
-    pushes: 517
+    pushes: 508
     distinct_repos: 26
-    active_days: 46
+    active_days: 45
     repos_not_owned: 21
     not_owned_basenames: 11
     not_owned_owners: 13
 automation:
   state: "clear"
-  push_per_day: 11.2391
-  repo_per_active_day: 0.5652
+  push_per_day: 11.2889
+  repo_per_active_day: 0.5778
   not_owned_ratio: 0.8077
   basename_concentration: 0.4615
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 37
-    distinct_repos: 4
-    pushes_per_repo: 9.2500
-    active_days: 11
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 2
+    pushes: 35
+    distinct_repos: 3
+    pushes_per_repo: 11.6667
+    active_days: 10
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
   "90d":
-    pushes: 517
+    pushes: 508
     distinct_repos: 26
-    pushes_per_repo: 19.8846
-    active_days: 46
+    pushes_per_repo: 19.5385
+    active_days: 45
     repos_not_owned: 21
     not_owned_basenames: 11
     not_owned_owners: 13
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 46 active days in 90d — pass"
+  - "activity: 45 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "opencodex"
@@ -197,6 +197,6 @@ repos:
 
 # lidge-jun
 
-517 pushes across 26 repositories on 46 active days in the last 90 days of public GitHub push activity.
+508 pushes across 26 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/lidge-jun
