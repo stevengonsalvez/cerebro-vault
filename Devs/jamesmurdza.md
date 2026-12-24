@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [24, 1, 4, 8, 10, 0, 0, 0, 2, 0, 0, 0, 0]
+pushes_per_week: [24, 1, 4, 9, 9, 0, 0, 0, 2, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,30 +77,6 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "awesome-ai-sandboxes"
-    title: "awesome-ai-sandboxes"
-    description: "Curated list of sandboxes for running AI agents."
-    language: null
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-17"
-  - name: "sagemath-notebook-setup"
-    title: "sagemath-notebook-setup"
-    description: null
-    language: "Jupyter Notebook"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-16"
-  - name: "awesome-ai-devtools"
-    title: "awesome-ai-devtools"
-    description: "Curated list of AI-powered developer tools."
-    language: null
-    topics: []
-    stars_fact: 4007
-    first_seen: null
-    last_push: "2026-12-16"
   - name: "background-agents"
     title: "background-agents"
     description: "Run AI coding agents in isolated sandboxes connected to your GitHub repositories"
@@ -110,9 +86,42 @@ repos:
       - "claude-code"
       - "codex"
       - "opencode"
-    stars_fact: 94
+    stars_fact: 101
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-23"
+  - name: "awesome-ai-devtools"
+    title: "awesome-ai-devtools"
+    description: "Curated list of AI-powered developer tools."
+    language: null
+    topics: []
+    stars_fact: 4009
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "awesome-ai-sandboxes"
+    title: "awesome-ai-sandboxes"
+    description: "Curated list of sandboxes for running AI agents."
+    language: null
+    topics:
+      - "agent-infrastructure"
+      - "ai-agents"
+      - "awesome"
+      - "awesome-list"
+      - "code-execution"
+      - "computer-use"
+      - "llm"
+      - "mcp"
+      - "sandbox"
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-12-19"
+  - name: "sagemath-notebook-setup"
+    title: "sagemath-notebook-setup"
+    description: null
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
   - name: "jamesmurdza"
     title: "jamesmurdza"
     description: null
@@ -120,7 +129,7 @@ repos:
     topics: []
     stars_fact: 4
     first_seen: null
-    last_push: "2026-09-03"
+    last_push: "2026-12-18"
   - name: "applied-math-study-guides"
     title: "applied-math-study-guides"
     description: null

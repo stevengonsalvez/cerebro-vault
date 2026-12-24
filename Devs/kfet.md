@@ -9,14 +9,14 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "1be978947e68d1f2"
   - "98a2deac3e2f9725"
   - "9a8fde6cfa9ab68c"
   - "b949a65ff91f9791"
   - "e9879ff70aa53e1e"
-pushes_per_week: [5, 11, 7, 4, 8, 0, 0, 1, 1, 0, 0, 0, 0]
+pushes_per_week: [10, 7, 6, 5, 7, 0, 0, 1, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -112,7 +112,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-24"
   - name: "slack-acp"
     title: "slack-acp"
     description: "Standalone Slack bot relaying threads to ACP-speaking agents (fir, claude-code, etc.)"

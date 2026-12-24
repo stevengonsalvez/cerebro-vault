@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "4733826595ed972b"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
@@ -95,7 +95,7 @@ repos:
       - "openrouter"
       - "pixel-art"
       - "tauri"
-    stars_fact: 2086
+    stars_fact: 2124
     first_seen: "2026-09-26T06:01:15.987126+00:00"
     last_push: "2026-12-09"
   - name: "starnet-releases"

@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [8, 6, 9, 5, 4, 0, 0, 0, 0, 0, 1, 1, 0]
+pushes_per_week: [11, 3, 9, 5, 4, 0, 0, 0, 0, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -85,7 +85,7 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
   - name: "seatbelt"
     title: "seatbelt"
     description: "Zero-config security scanning for vibe coders. Claude Code plugin bundling gitleaks, checkov, trivy, and zizmor as pre-commit hooks."

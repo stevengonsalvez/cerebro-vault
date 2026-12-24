@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [12, 34, 23, 10, 17, 0, 1, 1, 1, 0, 0, 1, 0]
+pushes_per_week: [14, 32, 18, 12, 15, 0, 1, 1, 1, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 100
+    pushes: 95
     distinct_repos: 6
-    active_days: 26
+    active_days: 25
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.8462
-  repo_per_active_day: 0.2308
+  push_per_day: 3.8000
+  repo_per_active_day: 0.2400
   not_owned_ratio: 0.8333
   basename_concentration: 0.1667
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 100
+    pushes: 95
     distinct_repos: 6
-    pushes_per_repo: 16.6667
-    active_days: 26
+    pushes_per_repo: 15.8333
+    active_days: 25
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "typescript-express-starter"
@@ -127,11 +127,11 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-10-01"
+    last_push: "2026-12-23"
 ---
 
 # blove
 
-100 pushes across 6 repositories on 26 active days in the last 90 days of public GitHub push activity.
+95 pushes across 6 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/blove

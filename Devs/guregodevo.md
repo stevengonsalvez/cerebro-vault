@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "6725a773cbcfd0fd"
-pushes_per_week: [0, 6, 7, 5, 2, 1, 0, 0, 1, 0, 1, 1, 0]
+pushes_per_week: [1, 5, 7, 5, 2, 1, 0, 0, 1, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,7 +79,7 @@ reasons:
 repos:
   - name: "memdoor"
     title: "memdoor"
-    description: "Open Coding agent. Frontier results at the cost of small models"
+    description: "Open Coding agent. Frontier results"
     language: "Go"
     topics:
       - "agentic-workflows"
@@ -92,9 +92,9 @@ repos:
       - "terminal"
       - "tui"
       - "workflow"
-    stars_fact: 459
+    stars_fact: 460
     first_seen: "2026-11-01T07:00:46.615373+00:00"
-    last_push: "2026-12-15"
+    last_push: "2026-12-24"
   - name: "swe-bench"
     title: "swe-bench"
     description: "swe-bench"
@@ -120,7 +120,7 @@ repos:
       - "qwen"
     stars_fact: 6
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-23"
   - name: "mario"
     title: "mario"
     description: "Task Orchestration Engine"

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "a50b0e08dbaee74a"
-pushes_per_week: [3, 0, 23, 25, 64, 0, 6, 11, 55, 2, 0, 0, 0]
+pushes_per_week: [3, 3, 20, 26, 63, 4, 5, 9, 54, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,9 +22,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
-    distinct_repos: 3
-    active_days: 3
+    pushes: 4
+    distinct_repos: 2
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -57,10 +57,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
-    distinct_repos: 3
+    pushes: 4
+    distinct_repos: 2
     pushes_per_repo: 2.0000
-    active_days: 3
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -82,9 +82,9 @@ repos:
     description: "Asagiri (朝霧): a fast Docker-compatible engine for macOS, Linux and Windows. An independent, Apache-2.0 fork of Kiri."
     language: "Rust"
     topics: []
-    stars_fact: 6
+    stars_fact: 7
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-24"
   - name: "acp-traces"
     title: "acp-traces"
     description: "Proof of concept: a Rust proxy adding OpenTelemetry traces and metrics to Agent Client Protocol traffic."
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2026-12-19"
   - name: "homebrew-asagiri"
     title: "homebrew-asagiri"
     description: "Homebrew cask for Asagiri, updated automatically from verified GitHub releases."
@@ -116,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-23"
   - name: "AndreKurait"
     title: "AndreKurait"
     description: "AWS emulation, distributed systems, and developer tooling — Andre Kurait"

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "25bff0b4a0ece6bc"
-pushes_per_week: [7, 7, 7, 5, 4, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [7, 6, 7, 6, 3, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 30
+    pushes: 29
     distinct_repos: 3
-    active_days: 21
+    active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.4286
-  repo_per_active_day: 0.1429
+  push_per_day: 1.4500
+  repo_per_active_day: 0.1500
   not_owned_ratio: 0.0000
   basename_concentration: 0.3333
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 30
+    pushes: 29
     distinct_repos: 3
-    pushes_per_repo: 10.0000
-    active_days: 21
+    pushes_per_repo: 9.6667
+    active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "claude-code-templates"
@@ -92,48 +92,39 @@ repos:
       - "cli"
       - "mcp"
       - "registry"
-    stars_fact: 35072
+    stars_fact: 35202
     first_seen: "2026-07-11T06:00:03.582945+00:00"
-    last_push: "2026-12-17"
-  - name: "chaos-monkey-coding-agents"
-    title: "chaos-monkey-coding-agents"
-    description: "Chaos Monkey Benchmark for Coding Agents"
-    language: "Python"
-    topics:
-      - "ai-agents"
-      - "benchmark"
-      - "claude-code"
-      - "coding-agent"
-      - "fault-injection"
-      - "llm-evaluation"
-      - "mcp"
-      - "robustness"
-    stars_fact: 10
+    last_push: "2026-12-24"
+  - name: "gemini-cli-templates"
+    title: "gemini-cli-templates"
+    description: "Gemini CLI Local Dashboard"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 42
     first_seen: null
-    last_push: "2026-12-12"
-  - name: "claude-managed-agents-cookbook"
-    title: "claude-managed-agents-cookbook"
-    description: "Runnable recipes for Claude Managed Agents with the Python SDK, the ant CLI, Terraform and OpenTofu: from a hello-world agent to subagents and dynamic workflows."
+    last_push: "2025-08-04"
+  - name: "model_context_protocol_associate_exam_prep"
+    title: "model_context_protocol_associate_exam_prep"
+    description: "MCPA Exam Prep - Linux Foundation Global Certification"
+    language: "MDX"
+    topics: []
+    stars_fact: 27
+    first_seen: null
+    last_push: "2026-08-01"
+  - name: "Ingenier-a-de-Soluciones-con-Inteligencia-Artificial"
+    title: "Ingenier-a-de-Soluciones-con-Inteligencia-Artificial"
+    description: "Ingeniería de Soluciones con Inteligencia Artificial"
     language: "Jupyter Notebook"
-    topics:
-      - "ai-agents"
-      - "anthropic"
-      - "claude"
-      - "claude-managed-agents"
-      - "cookbook"
-      - "jupyter-notebook"
-      - "opentofu"
-      - "python"
-      - "terraform"
-    stars_fact: 64
+    topics: []
+    stars_fact: 70
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2025-09-11"
   - name: "mcp-courses"
     title: "mcp-courses"
     description: "MCP: Build Rich-Context AI Apps with Anthropic"
     language: "Python"
     topics: []
-    stars_fact: 71
+    stars_fact: 72
     first_seen: null
     last_push: "2025-06-25"
   - name: "davila7"
@@ -143,27 +134,11 @@ repos:
     topics: []
     stars_fact: 38
     first_seen: null
-    last_push: "2026-12-17"
-  - name: "agent-code-academy"
-    title: "agent-code-academy"
-    description: "An open catalog of technical learning paths for AI coding agents."
-    language: "TypeScript"
-    topics:
-      - "ai-coding"
-      - "claude-code"
-      - "codex"
-      - "coding-agents"
-      - "cursor"
-      - "github-copilot"
-      - "learning-resources"
-      - "open-source"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-13"
+    last_push: "2026-12-24"
 ---
 
 # davila7
 
-30 pushes across 3 repositories on 21 active days in the last 90 days of public GitHub push activity.
+29 pushes across 3 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/davila7

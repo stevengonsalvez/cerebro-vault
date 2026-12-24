@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "0388a4f55f4206c8"
   - "04567b42b2d69636"
@@ -71,7 +71,7 @@ provenance:
   - "f810fa430d585988"
   - "f8edf485bd740dbb"
   - "fdbc306787800d20"
-pushes_per_week: [8, 0, 4, 2, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [8, 0, 4, 2, 0, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -136,22 +136,14 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "tsql"
-    title: "tsql"
-    description: "🐘 tsql — A modern PostgreSQL and MongoDB manager TUI"
-    language: "Rust"
-    topics: []
-    stars_fact: 470
-    first_seen: null
-    last_push: "2026-11-03"
-  - name: "silkwake"
-    title: "silkwake"
-    description: null
-    language: "Rust"
+  - name: "red-blood-libs"
+    title: "red-blood-libs"
+    description: "Blood libraries for a port of the terminal editor red, and its Vim engine vimlet"
+    language: "C"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2026-12-24"
   - name: "oxide"
     title: "oxide"
     description: ":floppy_disk: Teach your PostgreSQL database how to speak MongoDB Wire Protocol"
@@ -162,33 +154,41 @@ repos:
       - "postgres"
       - "postgresql"
       - "rust"
-    stars_fact: 287
+    stars_fact: 288
     first_seen: null
     last_push: "2026-11-03"
-  - name: "duo"
-    title: "duo"
+  - name: "red-k1-pilot"
+    title: "red-k1-pilot"
     description: null
-    language: "Swift"
+    language: "Python"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-10"
-  - name: "huskog"
-    title: "huskog"
-    description: ":deciduous_tree: Script Language Inspired by Rust"
+    last_push: "2026-12-24"
+  - name: "red-k1"
+    title: "red-k1"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-22"
+  - name: "local-llm-benchmarks"
+    title: "local-llm-benchmarks"
+    description: "Local coding models on Apple silicon • MSX1 emulator experiments, transcripts and independent checks"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "tsql"
+    title: "tsql"
+    description: "🐘 tsql — A modern PostgreSQL and MongoDB manager TUI"
     language: "Rust"
     topics: []
-    stars_fact: 13
+    stars_fact: 470
     first_seen: null
-    last_push: "2025-12-06"
-  - name: "knuckles"
-    title: "knuckles"
-    description: "An open-source, wireless column-staggered ergonomic keyboard."
-    language: "HTML"
-    topics: []
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-11-03"
 ---
 
 # fcoury

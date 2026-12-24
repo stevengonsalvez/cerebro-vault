@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [16, 84, 8, 3, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [15, 85, 7, 3, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -34,18 +34,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 112
-    distinct_repos: 14
-    active_days: 17
+    pushes: 111
+    distinct_repos: 13
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.5882
-  repo_per_active_day: 0.8235
+  push_per_day: 6.9375
+  repo_per_active_day: 0.8125
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0714
+  basename_concentration: 0.0769
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -70,16 +70,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 112
-    distinct_repos: 14
-    pushes_per_repo: 8.0000
-    active_days: 17
+    pushes: 111
+    distinct_repos: 13
+    pushes_per_repo: 8.5385
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 6 vault signal(s) — pass"
-  - "activity: 17 active days in 90d — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "sieveplate"
@@ -105,9 +105,56 @@ repos:
       - "sel4"
       - "unikernel"
       - "wasm"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "loggy3-recorder-re"
+    title: "loggy3-recorder-re"
+    description: "Loggy3 (com.loggy3.recorder) full static RE: idle/anti-cheat/activity detection, kernel hooks+RawInput+DXGI, LOGCRYPT session format. Built on Mausam5055 stager RE."
+    language: "Assembly"
+    topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-18"
+  - name: "character-swap"
+    title: "character-swap"
+    description: "Merged character-swap experiments (sema, mr-bean-motion-swap, no-gpu-character-swap, jackie-chan)"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-18"
+  - name: "nano-context"
+    title: "nano-context"
+    description: "⚡ A single-file, zero-dependency local code context engine for LLM CLI tools. Python stdlib + SQLite FTS5. No pip install."
+    language: "Python"
+    topics:
+      - "bm25"
+      - "cli"
+      - "code-search"
+      - "context-engine"
+      - "developer-tools"
+      - "llama-cpp"
+      - "llm"
+      - "local-ai"
+      - "local-llm"
+      - "ollama"
+      - "python"
+      - "rag"
+      - "single-file"
+      - "sqlite"
+      - "zero-dependency"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-09-07"
+  - name: "reverend-insanity"
+    title: "reverend-insanity"
+    description: "Reverend Insanity fan sanctuary — Gu Yue Fang Yuan & the Legends of Ren Zu. Dark demonic-ink experience built with Next.js 16 + anime.js v4."
+    language: "HTML"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-09-07"
   - name: "Go-Hybrid"
     title: "Go-Hybrid"
     description: "Hybrid — just add a .hy file. It's still Go. Compiler proves .hy files race-free, one file at a time. (Rescued 2026-12-14 from limitlessprojects archive)"
@@ -116,42 +163,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-14"
-  - name: "grade10-kit"
-    title: "grade10-kit"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-12"
-  - name: "helb-tefa-checker-ke"
-    title: "helb-tefa-checker-ke"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-12"
-  - name: "runner-verify-openreview"
-    title: "runner-verify-openreview"
-    description: "Temporary verification repo for openreview self-hosted runner support"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-08"
-  - name: "kimbatch"
-    title: "kimbatch"
-    description: "kimbatch: typed batch verification wrapper for AI-generated Lean 4 proofs over Kimina (v1.0.0)"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-08"
 ---
 
 # ssmurfgg04-gif
 
-112 pushes across 14 repositories on 17 active days in the last 90 days of public GitHub push activity.
+111 pushes across 13 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ssmurfgg04-gif

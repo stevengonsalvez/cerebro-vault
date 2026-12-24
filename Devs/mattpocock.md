@@ -13,13 +13,13 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "00b3deb7a8bc08be"
   - "25a420d2612019d0"
   - "637c99109af31ed2"
   - "b22ecd25e4a0f368"
-pushes_per_week: [13, 12, 53, 2, 0, 0, 1, 1, 3, 2, 1, 1, 0]
+pushes_per_week: [13, 16, 48, 2, 0, 1, 0, 1, 3, 2, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,23 +29,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
+    pushes: 4
     distinct_repos: 2
-    active_days: 4
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 89
+    pushes: 88
     distinct_repos: 5
-    active_days: 23
+    active_days: 22
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.8696
-  repo_per_active_day: 0.2174
+  push_per_day: 4.0000
+  repo_per_active_day: 0.2273
   not_owned_ratio: 0.2000
   basename_concentration: 0.2000
   shapes: []
@@ -64,24 +64,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
+    pushes: 4
     distinct_repos: 2
-    pushes_per_repo: 3.0000
-    active_days: 4
+    pushes_per_repo: 2.0000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 89
+    pushes: 88
     distinct_repos: 5
-    pushes_per_repo: 17.8000
-    active_days: 23
+    pushes_per_repo: 17.6000
+    active_days: 22
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 4 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "skills"
@@ -89,53 +89,55 @@ repos:
     description: "Skills for Real Engineers. Straight from my .agents directory."
     language: "Shell"
     topics: []
-    stars_fact: 349991
+    stars_fact: 356454
     first_seen: "2026-07-31T06:00:08.910931+00:00"
-    last_push: "2026-12-16"
-  - name: "mattpocock"
-    title: "mattpocock"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 849
-    first_seen: null
-    last_push: "2026-06-22"
-  - name: "dictionary-of-ai-coding"
-    title: "dictionary-of-ai-coding"
-    description: "AI coding jargon, explained in plain English."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 5950
-    first_seen: null
-    last_push: "2026-11-12"
-  - name: "cookout"
-    title: "cookout"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 488
-    first_seen: null
-    last_push: "2026-12-15"
-  - name: "sandcastle"
-    title: "sandcastle"
-    description: "Orchestrate sandboxed coding agents in TypeScript with sandcastle.run()"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 9562
-    first_seen: "2026-10-03T06:01:20.490195+00:00"
-    last_push: "2026-12-17"
+    last_push: "2026-12-23"
   - name: "course-video-manager"
     title: "course-video-manager"
     description: null
     language: "TypeScript"
     topics: []
-    stars_fact: 992
+    stars_fact: 999
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-17"
+  - name: "dictionary-of-ai-coding"
+    title: "dictionary-of-ai-coding"
+    description: "AI coding jargon, explained in plain English."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 6017
+    first_seen: null
+    last_push: "2026-11-12"
+  - name: "sandcastle"
+    title: "sandcastle"
+    description: "Orchestrate sandboxed coding agents in TypeScript with sandcastle.run()"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 9638
+    first_seen: "2026-10-03T06:01:20.490195+00:00"
+    last_push: "2026-12-23"
+  - name: "ts-reset"
+    title: "ts-reset"
+    description: "A 'CSS reset' for TypeScript, improving types for common JavaScript API's"
+    language: "TypeScript"
+    topics:
+      - "reset"
+      - "typescript"
+    stars_fact: 8661
+    first_seen: null
+    last_push: "2026-04-01"
+  - name: "cookout"
+    title: "cookout"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 537
+    first_seen: null
+    last_push: "2026-12-21"
 ---
 
 # mattpocock
 
-89 pushes across 5 repositories on 23 active days in the last 90 days of public GitHub push activity.
+88 pushes across 5 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mattpocock

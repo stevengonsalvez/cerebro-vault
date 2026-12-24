@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "ca6e9330cc1b2a53"
-pushes_per_week: [16, 0, 0, 2, 0, 0, 0, 3, 5, 0, 0, 0, 0]
+pushes_per_week: [12, 0, 0, 2, 0, 0, 0, 3, 5, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 26
+    pushes: 22
     distinct_repos: 1
-    active_days: 9
+    active_days: 8
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.8889
-  repo_per_active_day: 0.1111
+  push_per_day: 2.7500
+  repo_per_active_day: 0.1250
   not_owned_ratio: 1.0000
   basename_concentration: 1.0000
   shapes: []
@@ -57,34 +57,57 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 26
+    pushes: 22
     distinct_repos: 1
-    pushes_per_repo: 26.0000
-    active_days: 9
+    pushes_per_repo: 22.0000
+    active_days: 8
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 9 active days in 90d — pass"
+  - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "beanmic"
+    title: "beanmic"
+    description: "Use Anker soundcore Work (D3200 / Feishu AI Recording Bean) as a real-time 48 kHz macOS external microphone via BlackHole 2ch"
+    language: "Swift"
+    topics:
+      - "anker"
+      - "blackhole"
+      - "d3200"
+      - "macos"
+      - "soundcore"
+      - "swift"
+      - "virtual-microphone"
+    stars_fact: 83
+    first_seen: null
+    last_push: "2026-12-21"
   - name: "gptlang"
     title: "gptlang"
     description: "A new programming language implemented by GPT-4."
     language: "Python"
     topics: []
-    stars_fact: 345
+    stars_fact: 346
     first_seen: null
     last_push: "2023-03-15"
+  - name: "roam-vim-mode"
+    title: "roam-vim-mode"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-08-27"
   - name: "practical-python-programming-cn"
     title: "practical-python-programming-cn"
     description: "翻译 Practical Python Programming https://dabeaz-course.github.io/practical-python/"
@@ -109,26 +132,10 @@ repos:
     stars_fact: 71
     first_seen: null
     last_push: "2026-06-10"
-  - name: "roam-enhancement"
-    title: "roam-enhancement"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2025-07-29"
-  - name: "roam-todo-analysis"
-    title: "roam-todo-analysis"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2025-08-09"
 ---
 
 # forrestchang
 
-26 pushes across 1 repository on 9 active days in the last 90 days of public GitHub push activity.
+22 pushes across 1 repository on 8 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/forrestchang

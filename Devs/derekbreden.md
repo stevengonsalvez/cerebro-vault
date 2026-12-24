@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [17, 61, 23, 10, 37, 0, 3, 4, 7, 6, 0, 2, 0]
+pushes_per_week: [26, 53, 21, 16, 31, 0, 4, 3, 7, 6, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 170
+    pushes: 169
     distinct_repos: 2
     active_days: 36
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.7222
+  push_per_day: 4.6944
   repo_per_active_day: 0.0556
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 170
+    pushes: 169
     distinct_repos: 2
-    pushes_per_repo: 85.0000
+    pushes_per_repo: 84.5000
     active_days: 36
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -77,6 +77,30 @@ reasons:
   - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "familycardhouse"
+    title: "familycardhouse"
+    description: "Family Card House · Play cards at your house. A desktop host for family games, with guests joining by link."
+    language: "Swift"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "browser-tools"
+    title: "browser-tools"
+    description: "Local-first browser tools for pictures and spreadsheets"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-20"
+  - name: "howmuchshouldichargefor.com"
+    title: "howmuchshouldichargefor.com"
+    description: "Job-specific pricing calculators and the research behind each question"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-22"
   - name: "gametable"
     title: "gametable"
     description: "An heirloom digital gaming table: walnut and bronze, a shared screen under the center, a private screen at every seat."
@@ -84,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-19"
   - name: "derekbreden.com"
     title: "derekbreden.com"
     description: "derekbreden.com: a gallery of books, apps and products, and door, the Rust server that answers for it, records every request in full, and serves a private analysis site over those records."
@@ -92,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-23"
   - name: "repo-replay"
     title: "repo-replay"
     description: "Zero-copy time-travel evaluation harness to A/B test coding agents, models, AGENTS.md rules, and MCP tools on your own real repo."
@@ -101,34 +125,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-11"
-  - name: "nobody-home"
-    title: "nobody-home"
-    description: "Nobody Home — a wordless mid-century cartoon about a man, a talking box, and the mountain ahead."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-11"
-  - name: "calipers"
-    title: "calipers"
-    description: "Geometry instruments for coding agents: measure, look at, point into and check any CAD export."
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-11"
-  - name: "bomcad"
-    title: "bomcad"
-    description: "Local-first macOS desktop app and pure-Rust toolkit for 3D CAD, sliced print playback, fit checks, BOM/cost/stock planning, changes, guides, and local MCP agent tools"
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-17"
 ---
 
 # derekbreden
 
-170 pushes across 2 repositories on 36 active days in the last 90 days of public GitHub push activity.
+169 pushes across 2 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/derekbreden

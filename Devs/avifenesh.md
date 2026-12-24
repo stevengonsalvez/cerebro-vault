@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [194, 85, 122, 34, 35, 0, 6, 3, 7, 2, 2, 0, 0]
+pushes_per_week: [195, 81, 107, 47, 22, 4, 2, 4, 6, 2, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
-    distinct_repos: 5
-    active_days: 5
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 4
+    distinct_repos: 4
+    active_days: 4
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 490
+    pushes: 472
     distinct_repos: 57
-    active_days: 42
+    active_days: 41
     repos_not_owned: 29
     not_owned_basenames: 29
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 11.6667
-  repo_per_active_day: 1.3571
+  push_per_day: 11.5122
+  repo_per_active_day: 1.3902
   not_owned_ratio: 0.5088
   basename_concentration: 0.0175
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
-    distinct_repos: 5
+    pushes: 4
+    distinct_repos: 4
     pushes_per_repo: 1.0000
-    active_days: 5
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    active_days: 4
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 490
+    pushes: 472
     distinct_repos: 57
-    pushes_per_repo: 8.5965
-    active_days: 42
+    pushes_per_repo: 8.2807
+    active_days: 41
     repos_not_owned: 29
     not_owned_basenames: 29
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 42 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "myron"
@@ -84,29 +84,44 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-17"
-  - name: "lion-watch"
-    title: "lion-watch"
-    description: "Leo is an always-on-top macOS lion that follows up on Codex and tmux sessions, answers routine questions and shows GPU activity and reservations across machines."
+    last_push: "2026-12-23"
+  - name: "mistral5-flash-spark-recipe"
+    title: "mistral5-flash-spark-recipe"
+    description: "Mistral 5 Flash on two NVIDIA DGX Sparks. Hyperflare TP2 recipe, MXFP4 checkpoint verification and single-stream measurements."
     language: "Python"
     topics:
-      - "codex"
-      - "developer-tools"
-      - "gpu-monitoring"
-      - "macos"
-      - "swiftui"
-      - "tmux"
+      - "dgx-spark"
+      - "gb10"
+      - "hyperflare"
+      - "mistral-5-flash"
+      - "mxfp4"
+      - "tensor-parallelism"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-15"
-  - name: "drinkme"
-    title: "drinkme"
-    description: "Constraint-driven recursive LLM quantization solver and 2D-Staircase Schur-Kronecker EXL3 encoder"
-    language: "Python"
-    topics: []
-    stars_fact: 1
+    last_push: "2026-12-23"
+  - name: "glide-mq"
+    title: "glide-mq"
+    description: "High-performance message queue for Node.js — Valkey/Redis Streams with Rust-native NAPI bindings"
+    language: "TypeScript"
+    topics:
+      - "agents"
+      - "ai"
+      - "background-jobs"
+      - "job-queue"
+      - "llm"
+      - "message-queue"
+      - "mq"
+      - "nodejs"
+      - "performance"
+      - "queue"
+      - "redis"
+      - "streams"
+      - "typescript"
+      - "valkey"
+      - "worker"
+    stars_fact: 98
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-23"
   - name: "memra"
     title: "memra"
     description: "Memra is a Rust + CUDA LLM inference engine with hand-written kernels, NVFP4 and mixed-precision execution, and correctness gates scoped to each model and GPU"
@@ -132,29 +147,29 @@ repos:
       - "rtx-pro-6000"
       - "rust"
       - "speculative-decoding"
-    stars_fact: 10
+    stars_fact: 11
     first_seen: null
-    last_push: "2026-12-17"
-  - name: "GFit"
-    title: "GFit"
-    description: "GFit - Personal Trainer Website for Gad Panesh"
-    language: "HTML"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-12"
-  - name: "qwen4-flare-recipe"
-    title: "qwen4-flare-recipe"
-    description: "Qwen4-35B-A3B on a 24 GB laptop GPU with Flare: build, export, serve, quantization, harness, results"
+    last_push: "2026-12-22"
+  - name: "glimmer15-mac-recipe"
+    title: "glimmer15-mac-recipe"
+    description: "Muse Glimmer 1.5 30B on a Mac: pinned oMLX build, install, serve, measured results"
     language: "Python"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-20"
+  - name: "hermes-android-app"
+    title: "hermes-android-app"
+    description: "Native Android client for a self-hosted Hermes Agent gateway"
+    language: "Kotlin"
+    topics: []
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-12-15"
 ---
 
 # avifenesh
 
-490 pushes across 57 repositories on 42 active days in the last 90 days of public GitHub push activity.
+472 pushes across 57 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/avifenesh

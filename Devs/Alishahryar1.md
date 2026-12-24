@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [14, 9, 6, 0, 2, 0, 0, 1, 3, 1, 0, 0, 0]
+pushes_per_week: [15, 8, 6, 0, 2, 0, 0, 1, 3, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -99,9 +99,9 @@ repos:
     description: "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
     language: "Python"
     topics: []
-    stars_fact: 80719
+    stars_fact: 81795
     first_seen: "2026-08-04T06:00:05.827253+00:00"
-    last_push: "2026-12-16"
+    last_push: "2026-12-23"
   - name: "avazu-ctr"
     title: "avazu-ctr"
     description: null

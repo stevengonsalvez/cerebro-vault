@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "dc9094c987231bcf"
-pushes_per_week: [113, 131, 148, 73, 91, 0, 3, 3, 9, 3, 3, 1, 0]
+pushes_per_week: [122, 129, 133, 91, 73, 2, 1, 3, 9, 3, 3, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 578
+    pushes: 570
     distinct_repos: 4
-    active_days: 42
+    active_days: 41
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 13.7619
-  repo_per_active_day: 0.0952
+  push_per_day: 13.9024
+  repo_per_active_day: 0.0976
   not_owned_ratio: 0.5000
   basename_concentration: 0.5000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 578
+    pushes: 570
     distinct_repos: 4
-    pushes_per_repo: 144.5000
-    active_days: 42
+    pushes_per_repo: 142.5000
+    active_days: 41
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 42 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "nvidia-steam-shader-cache"
@@ -89,6 +89,6 @@ repos:
 
 # yotamleo
 
-578 pushes across 4 repositories on 42 active days in the last 90 days of public GitHub push activity.
+570 pushes across 4 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/yotamleo

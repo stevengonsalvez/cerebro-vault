@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
 pushes_per_week: [2, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "rocketmq-rust-proof"
+    title: "rocketmq-rust-proof"
+    description: "CI proof runs for rocketmq-rust PRs (not a fork)"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-18"
   - name: "oyunkuru-veri"
     title: "oyunkuru-veri"
     description: "Türkiye oyun parası, e-pin ve hediye kartı günlük fiyat arşivi (CC BY 4.0) - oyunkuru.com"

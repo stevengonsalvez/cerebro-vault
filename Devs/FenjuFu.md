@@ -11,13 +11,13 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "46f3c1d6124190bd"
   - "c489e6fb5febf2ab"
   - "edb3a626875732de"
-pushes_per_week: [4, 3, 12, 2, 1, 0, 0, 0, 1, 0, 1, 0, 0]
+pushes_per_week: [7, 0, 12, 3, 0, 0, 0, 0, 1, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -90,7 +90,7 @@ repos:
       - "agent"
     stars_fact: 18
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
   - name: "cileme"
     title: "cileme"
     description: "辞了么 · 打工人的职场嘴替、上班模拟器和离职账单。Spark-X2.6-4B 在线体验与 Android 离线推理。"
@@ -128,7 +128,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-22"
   - name: "astron-images"
     title: "astron-images"
     description: null
@@ -136,7 +136,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-22"
 ---
 
 # FenjuFu

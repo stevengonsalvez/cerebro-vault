@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [19, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [12, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -34,18 +34,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 21
-    distinct_repos: 11
+    pushes: 14
+    distinct_repos: 5
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.5000
-  repo_per_active_day: 1.8333
+  push_per_day: 2.3333
+  repo_per_active_day: 0.8333
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0909
+  basename_concentration: 0.2000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -70,9 +70,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 21
-    distinct_repos: 11
-    pushes_per_repo: 1.9091
+    pushes: 14
+    distinct_repos: 5
+    pushes_per_repo: 2.8000
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -105,9 +105,28 @@ repos:
       - "svg"
       - "threejs"
       - "webgl"
-    stars_fact: 221
+    stars_fact: 222
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2026-12-23"
+  - name: "NavigatorsLab-PDF-Studio"
+    title: "NavigatorsLab-PDF-Studio"
+    description: "PDF Studio by NavigatorsLab — the free, open-source PDF editor that edits the text inside your PDF, fills forms, OCRs scans, signs, redacts, diffs revisions, and runs an on-device AI. 100% in-browser. No uploads, no accounts, no watermarks, no page caps."
+    language: "TypeScript"
+    topics:
+      - "hacktoberfest"
+      - "ocr"
+      - "offline-first"
+      - "open-source"
+      - "pdf"
+      - "pdf-editor"
+      - "pdf-tools"
+      - "privacy"
+      - "react"
+      - "typescript"
+      - "wasm"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-22"
   - name: "NavigatorsLab-Join-Cardinality-Debugger"
     title: "NavigatorsLab-Join-Cardinality-Debugger"
     description: "Air-gapped CSV, TSV & JSONL relational join debugger — maps exact 1:1/1:N/N:1/M:N fan-out multipliers, orphan drop rates, NULL/whitespace/leading-zero traps & generates pre-join deduplication SQL (+4 merged) + SARIF 2.1.0."
@@ -172,26 +191,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-13"
-  - name: "NavigatorsLab-Log-Redactor"
-    title: "NavigatorsLab-Log-Redactor"
-    description: "Pre-LLM air-gapped scrubber for .log, .jsonl, Chrome .har, .env & .zip support bundles using correlated pseudonyms (<JWT_01>, <IPV4_01>, Luhn <CARD_01>) + SARIF 2.1.0."
-    language: "JavaScript"
-    topics:
-      - "devsecops"
-      - "har"
-      - "local-first"
-      - "log-redaction"
-      - "pii"
-      - "privacy"
-      - "sarif"
-      - "zero-upload"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-13"
 ---
 
 # Kayforkind
 
-21 pushes across 11 repositories on 6 active days in the last 90 days of public GitHub push activity.
+14 pushes across 5 repositories on 6 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Kayforkind

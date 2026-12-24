@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "10a12acb9645adcc"
   - "4138778ebbc75ba6"
-pushes_per_week: [1, 0, 5, 2, 2, 0, 1, 1, 1, 0, 0, 0, 0]
+pushes_per_week: [1, 1, 4, 2, 2, 1, 0, 1, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,7 +78,37 @@ reasons:
   - "provenance: 2 vault signal(s) — pass"
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "SUNDOWNER"
+    title: "SUNDOWNER"
+    description: "Open-source private media library and image-bed, independently rebuilt from CloudFlare-ImgBed with D1/KV, Telegram, R2/S3, recovery tools, and Cloudflare Pages."
+    language: "JavaScript"
+    topics:
+      - "cloudflare-d1"
+      - "cloudflare-kv"
+      - "cloudflare-pages"
+      - "cloudflare-r2"
+      - "cloudflare-workers"
+      - "image-bed"
+      - "javascript"
+      - "media-library"
+      - "nodejs"
+      - "open-source"
+      - "private-media"
+      - "s3"
+      - "telegram-bot"
+      - "webdav"
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "aurora-cli-statusline"
+    title: "aurora-cli-statusline"
+    description: "Unified 3-CLI Aurora statusline + ScienceLabBar vector sticker font, /bar live switcher, and Sticker Studio"
+    language: "Python"
+    topics: []
+    stars_fact: 30
+    first_seen: null
+    last_push: "2026-12-20"
 ---
 
 # Aschenbath

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -82,6 +82,14 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "feedyour.email"
+    title: "feedyour.email"
+    description: "(rss) feed your emails"
+    language: "Ruby"
+    topics: []
+    stars_fact: 50
+    first_seen: null
+    last_push: "2026-12-24"
   - name: "growlnotify"
     title: "growlnotify"
     description: "I am lazy and don't want to download a DMG to install growlnotify"
@@ -97,7 +105,7 @@ repos:
     topics: []
     stars_fact: 1521
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-24"
   - name: "dotfiles"
     title: "dotfiles"
     description: null
@@ -106,7 +114,7 @@ repos:
       - "dotfiles"
     stars_fact: 24
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-24"
   - name: "bsky-backup"
     title: "bsky-backup"
     description: "@indirect.io"
@@ -114,15 +122,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-16"
-  - name: "feedyour.email"
-    title: "feedyour.email"
-    description: "(rss) feed your emails"
-    language: "Ruby"
-    topics: []
-    stars_fact: 49
-    first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-23"
   - name: "andre.arko.net"
     title: "andre.arko.net"
     description: "blog"

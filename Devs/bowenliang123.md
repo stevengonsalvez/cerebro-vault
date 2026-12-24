@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [9, 2, 14, 2, 5, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [9, 5, 11, 3, 4, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -88,9 +88,17 @@ repos:
       - "dsh-external"
       - "dsh-plugin"
       - "dsh-plugins"
-    stars_fact: 5653
+    stars_fact: 5739
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
+  - name: "dsh-plugin-starter"
+    title: "dsh-plugin-starter"
+    description: "Starter template for a DSH plugin"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-18"
   - name: "markdown-exporter"
     title: "markdown-exporter"
     description: "An Agent Skill and Dify plugin to transform Markdown to files of DOCX, PPTX, XLSX, PNG, PDF, HTML, MD, CSV, JSON, XML."
@@ -130,14 +138,6 @@ repos:
     stars_fact: 32
     first_seen: null
     last_push: "2025-10-20"
-  - name: "dsh-tokener"
-    title: "dsh-tokener"
-    description: "Tokener.ai gateway LLM provider plugin for DeepSeek Harness"
-    language: null
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-09-03"
 ---
 
 # bowenliang123

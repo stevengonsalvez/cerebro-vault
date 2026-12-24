@@ -10,22 +10,22 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [2, 21, 13, 11, 8, 0, 7, 3, 15, 2, 5, 26, 0]
+pushes_per_week: [5, 18, 13, 11, 8, 6, 1, 3, 15, 2, 17, 14, 0]
 windows:
   "7d":
-    pushes: 7
-    distinct_repos: 2
-    active_days: 1
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 37
+    pushes: 34
     distinct_repos: 3
-    active_days: 12
+    active_days: 11
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
@@ -50,18 +50,18 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 7
-    distinct_repos: 2
-    pushes_per_repo: 3.5000
-    active_days: 1
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 37
+    pushes: 34
     distinct_repos: 3
-    pushes_per_repo: 12.3333
-    active_days: 12
+    pushes_per_repo: 11.3333
+    active_days: 11
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
@@ -78,6 +78,14 @@ reasons:
   - "activity: 34 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "opencode-desktop-extensions"
+    title: "opencode-desktop-extensions"
+    description: "Mod loader for OpenCode Desktop"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 22
+    first_seen: null
+    last_push: "2026-09-08"
   - name: "opencode-ralph"
     title: "opencode-ralph"
     description: "Ralph Driven Development using OpenCode SDK and OpenTUI"
@@ -102,14 +110,6 @@ repos:
     stars_fact: 4
     first_seen: null
     last_push: "2024-11-24"
-  - name: "opencode-desktop-extensions"
-    title: "opencode-desktop-extensions"
-    description: "Mod loader for OpenCode Desktop"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 21
-    first_seen: null
-    last_push: "2026-09-08"
   - name: "dotnet-opencode"
     title: "dotnet-opencode"
     description: "A 1:1 OpenCode V2 port in C# and .NET 11, currently in development."

@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [1, 2, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 2, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -100,7 +100,7 @@ repos:
       - "x402-protocol"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-21"
   - name: "anchor-x402-safe-pay"
     title: "anchor-x402-safe-pay"
     description: "Screen a recipient before your agent sends funds — anchor-x402 risk pre-flight (allow/review/block) as a one-line wrapper around any send."

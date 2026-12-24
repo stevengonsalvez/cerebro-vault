@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [6, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [7, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,20 +77,6 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "analytics"
-    title: "analytics"
-    description: "Lightweight analytics abstraction layer for tracking page views, custom events, & identifying visitors"
-    language: "JavaScript"
-    topics:
-      - "analytics"
-      - "analytics-utils"
-      - "gdpr-compliant"
-      - "metrics"
-      - "telemetry"
-      - "wired"
-    stars_fact: 2676
-    first_seen: null
-    last_push: "2026-06-27"
   - name: "markdown-magic"
     title: "markdown-magic"
     description: "💫 Automatically format markdown files via comment blocks using source code, external data & custom transforms."
@@ -105,6 +91,20 @@ repos:
     stars_fact: 871
     first_seen: null
     last_push: "2026-11-23"
+  - name: "analytics"
+    title: "analytics"
+    description: "Lightweight analytics abstraction layer for tracking page views, custom events, & identifying visitors"
+    language: "JavaScript"
+    topics:
+      - "analytics"
+      - "analytics-utils"
+      - "gdpr-compliant"
+      - "metrics"
+      - "telemetry"
+      - "wired"
+    stars_fact: 2677
+    first_seen: null
+    last_push: "2026-12-24"
   - name: "stars"
     title: "stars"
     description: "Automatically indexed GitHub stars"
@@ -112,7 +112,7 @@ repos:
     topics: []
     stars_fact: 37
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-20"
   - name: "isomorphic-react-example"
     title: "isomorphic-react-example"
     description: "Deprecated! ReactJS + NodeJS ( express ) demo tutorial with video. Universal/Isomorphic JS = Shared JavaScript that runs on both the client & server."

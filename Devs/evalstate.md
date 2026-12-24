@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [7, 2, 11, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [9, 1, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,6 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "mcp-webcam"
-    title: "mcp-webcam"
-    description: "Capture live images from your webcam with a tool or resource request"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 125
-    first_seen: null
-    last_push: "2026-12-01"
   - name: "fast-agent"
     title: "fast-agent"
     description: "Code, Build and Evaluate agents - excellent Model and Skills/MCP/ACP/A2A Support"
@@ -102,9 +94,17 @@ repos:
       - "python"
       - "skills"
       - "tui"
-    stars_fact: 4003
+    stars_fact: 4012
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-23"
+  - name: "mcp-webcam"
+    title: "mcp-webcam"
+    description: "Capture live images from your webcam with a tool or resource request"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 125
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "mcp-hfspace"
     title: "mcp-hfspace"
     description: "MCP Server to Use HuggingFace spaces, easy configuration and Claude Desktop mode."

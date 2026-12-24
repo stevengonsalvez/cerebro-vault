@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "e5d5ae888a47e4c2"
-pushes_per_week: [1, 5, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 10, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,53 +77,45 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "expo-apple-targets"
-    title: "expo-apple-targets"
-    description: "Config Plugin to setup Apple targets"
-    language: "JavaScript"
+  - name: "serve-sim"
+    title: "serve-sim"
+    description: "The `npx serve` of Apple Simulators."
+    language: "TypeScript"
     topics:
-      - "app-clip"
-      - "app-extension"
-      - "apple-watch"
-      - "expo"
-      - "keyboard-extension"
-      - "live-activity"
-      - "network-extension"
-      - "safari-extension"
-      - "screen-time"
-      - "siri"
-      - "swiftui"
-      - "watchos"
-      - "widget"
-      - "widgetkit"
-    stars_fact: 1416
+      - "agent"
+      - "headless"
+      - "ios"
+    stars_fact: 3024
     first_seen: null
-    last_push: "2026-11-08"
-  - name: "Lego-Expo"
-    title: "Lego-Expo"
-    description: "Play with Lego bricks anywhere using Expo"
-    language: "JavaScript"
-    topics:
-      - "demo"
-      - "expo"
-      - "lego"
-      - "react"
-      - "react-native"
-      - "react-native-web"
-      - "react-navigation"
-      - "threejs"
-      - "unicorn"
-    stars_fact: 86
-    first_seen: null
-    last_push: "2021-08-14"
-  - name: "react-bluetooth"
-    title: "react-bluetooth"
-    description: "Web Bluetooth API in React"
+    last_push: "2026-12-22"
+  - name: "geist-mono-highlight-expo"
+    title: "geist-mono-highlight-expo"
+    description: "Native Expo / React Native demo for Shu Ding's Geist Mono Highlight OpenType color font, powered by embedded HarfBuzz + CoreGraphics."
     language: "TypeScript"
     topics: []
-    stars_fact: 34
+    stars_fact: 2
     first_seen: null
-    last_push: "2019-01-17"
+    last_push: "2026-12-24"
+  - name: "expo-quick-actions"
+    title: "expo-quick-actions"
+    description: "Add home screen quick actions / shortcuts and custom icons to your Expo app"
+    language: "TypeScript"
+    topics:
+      - "expo"
+      - "kotlin"
+      - "react-native"
+      - "swift"
+    stars_fact: 669
+    first_seen: null
+    last_push: "2026-09-25"
+  - name: "create-xcode"
+    title: "create-xcode"
+    description: "Create Xcode projects from the command line"
+    language: "Swift"
+    topics: []
+    stars_fact: 18
+    first_seen: null
+    last_push: "2026-04-14"
   - name: "Expo-Crossy-Road"
     title: "Expo-Crossy-Road"
     description: "🐥🚙 Crossy Road game clone made in Expo (iOS, Android, web), THREE.js, Tween, React Native. 🐔"
@@ -147,30 +139,25 @@ repos:
     stars_fact: 1168
     first_seen: null
     last_push: "2026-03-26"
-  - name: "App-Store-Connect-OpenAPI-Spec"
-    title: "App-Store-Connect-OpenAPI-Spec"
-    description: "Automatically tracks every copy of the App Store Connect OpenAPI JSON Spec"
-    language: "TypeScript"
+  - name: "AWESOME-REACT-NATIVE-WEB"
+    title: "AWESOME-REACT-NATIVE-WEB"
+    description: "💙 React Native Web patterns, techniques, tips, and tricks ✨"
+    language: null
     topics:
-      - "apple"
-      - "appstore"
-      - "appstore-api"
-      - "appstoreconnect"
-      - "appstoreconnectapi"
-    stars_fact: 90
+      - "awesome"
+      - "awesome-list"
+      - "documentation"
+      - "expo"
+      - "expo-web"
+      - "gitbook"
+      - "react"
+      - "react-native"
+      - "react-native-web"
+      - "tutorial"
+      - "unicorn"
+    stars_fact: 257
     first_seen: null
-    last_push: "2026-11-19"
-  - name: "serve-sim"
-    title: "serve-sim"
-    description: "The `npx serve` of Apple Simulators."
-    language: "TypeScript"
-    topics:
-      - "agent"
-      - "headless"
-      - "ios"
-    stars_fact: 3015
-    first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2020-12-08"
 ---
 
 # EvanBacon

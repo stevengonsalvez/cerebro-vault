@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [30, 2, 6, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [21, 2, 6, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 39
-    distinct_repos: 4
-    active_days: 11
+    pushes: 30
+    distinct_repos: 3
+    active_days: 10
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.5455
-  repo_per_active_day: 0.3636
-  not_owned_ratio: 0.2500
-  basename_concentration: 0.5000
+  push_per_day: 3.0000
+  repo_per_active_day: 0.3000
+  not_owned_ratio: 0.3333
+  basename_concentration: 0.6667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 39
-    distinct_repos: 4
-    pushes_per_repo: 9.7500
-    active_days: 11
+    pushes: 30
+    distinct_repos: 3
+    pushes_per_repo: 10.0000
+    active_days: 10
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "karpathy-llm-wiki"
@@ -95,9 +95,22 @@ repos:
       - "personal-knowledge-base"
       - "productivity"
       - "rag-alternative"
-    stars_fact: 2937
+    stars_fact: 2971
     first_seen: null
     last_push: "2026-07-23"
+  - name: "quantclass-sync"
+    title: "quantclass-sync"
+    description: "QuantClass（邢不行量化课）数据增量同步工具，macOS，CLI + GUI"
+    language: "Python"
+    topics:
+      - "cli"
+      - "data-sync"
+      - "macos"
+      - "python"
+      - "quantitative-finance"
+    stars_fact: 18
+    first_seen: null
+    last_push: "2026-11-20"
   - name: "pawwork"
     title: "pawwork"
     description: "PawWork — free, open-source desktop AI agent for macOS and Windows, built on DeepSeek Harness (DSH). Free models included, no API key or terminal. Office files, web search, and scheduled automations out of the box. An open alternative to Codex App and Claude Cowork."
@@ -123,7 +136,7 @@ repos:
       - "opencode"
       - "productivity"
       - "windows"
-    stars_fact: 235
+    stars_fact: 236
     first_seen: null
     last_push: "2026-10-31"
   - name: "claude-pace"
@@ -148,7 +161,7 @@ repos:
       - "usage-tracking"
     stars_fact: 249
     first_seen: null
-    last_push: "2026-11-10"
+    last_push: "2026-12-23"
   - name: "skills"
     title: "skills"
     description: "Personal agent skills for careful reasoning, evidence-driven coding, and clean session closeout."
@@ -165,18 +178,10 @@ repos:
     stars_fact: 8
     first_seen: null
     last_push: "2026-09-20"
-  - name: "jev-harness"
-    title: "jev-harness"
-    description: "A coding agent that filters every tool result through Jev before the model sees it, with an A/B harness measuring pass@1 and cost against the unfiltered control"
-    language: "Python"
-    topics: []
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-09-22"
 ---
 
 # Astro-Han
 
-39 pushes across 4 repositories on 11 active days in the last 90 days of public GitHub push activity.
+30 pushes across 3 repositories on 10 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Astro-Han

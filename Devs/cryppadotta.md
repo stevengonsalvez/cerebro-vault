@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "a5e43b1572bfaf36"
-pushes_per_week: [67, 70, 146, 58, 18, 2, 10, 6, 1, 0, 0, 2, 0]
+pushes_per_week: [74, 77, 129, 60, 16, 9, 3, 6, 1, 0, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 380
+    pushes: 377
     distinct_repos: 3
-    active_days: 37
+    active_days: 36
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 10.2703
-  repo_per_active_day: 0.0811
+  push_per_day: 10.4722
+  repo_per_active_day: 0.0833
   not_owned_ratio: 0.6667
   basename_concentration: 0.3333
   shapes: []
@@ -65,18 +65,26 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 380
+    pushes: 377
     distinct_repos: 3
-    pushes_per_repo: 126.6667
-    active_days: 37
+    pushes_per_repo: 125.6667
+    active_days: 36
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 37 active days in 90d — pass"
+  - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "dotta-license"
+    title: "dotta-license"
+    description: "ERC721-based Software Licensing Framework"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 516
+    first_seen: null
+    last_push: "2023-10-24"
   - name: "scryfall-mcp"
     title: "scryfall-mcp"
     description: "A mcp server for interacting with the Scryfall Magic The Gathering API"
@@ -85,14 +93,6 @@ repos:
     stars_fact: 39
     first_seen: null
     last_push: "2025-02-12"
-  - name: "dotta-license"
-    title: "dotta-license"
-    description: "ERC721-based Software Licensing Framework"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 517
-    first_seen: null
-    last_push: "2023-10-24"
   - name: "anachronist-wiki"
     title: "anachronist-wiki"
     description: null
@@ -129,6 +129,6 @@ repos:
 
 # cryppadotta
 
-380 pushes across 3 repositories on 37 active days in the last 90 days of public GitHub push activity.
+377 pushes across 3 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cryppadotta

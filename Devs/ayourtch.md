@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "3eacb4655aba2497"
 pushes_per_week: [3, 2, 1, 2, 0, 0, 0, 0, 0, 1, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "textfsm-rs"
+    title: "textfsm-rs"
+    description: "An experiment in implementing TextFSM in Rust"
+    language: "Rust"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2025-01-19"
   - name: "bsky-play"
     title: "bsky-play"
     description: "Playing with BlueSky/ATProto"
@@ -117,14 +125,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-28"
-  - name: "bot-or-not"
-    title: "bot-or-not"
-    description: "An experiment in assessing the LLM-ness of a text"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-27"
 ---
 
 # ayourtch

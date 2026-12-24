@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "46f3c1d6124190bd"
 pushes_per_week: [0, 18, 9, 1, 16, 0, 0, 0, 0, 0, 0, 1, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "anu-dl-hc3-ai-text-detection"
+    title: "anu-dl-hc3-ai-text-detection"
+    description: "Deep Learning Final Project (Alexandria National University) — Reproducible AI-generated text detection on HC3 comparing RNN, LSTM, BERT, and RoBERTa."
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-19"
   - name: "ajr_layanqate3"
     title: "ajr_layanqate3"
     description: "أجر لا ينقطع - Endless Reward: Arabic-first community platform for dhikr, dua, ayah, and hadith"
@@ -84,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-23"
   - name: "nlp-en-de-seq2seq-attention"
     title: "nlp-en-de-seq2seq-attention"
     description: null
@@ -117,14 +125,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-25"
-  - name: "Tathabbut"
-    title: "Tathabbut"
-    description: "Verify before you believe or share."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-16"
 ---
 
 # FekyBaz

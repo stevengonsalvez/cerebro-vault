@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [18, 11, 24, 15, 0, 0, 0, 1, 4, 0, 1, 0, 0]
+pushes_per_week: [18, 14, 21, 15, 0, 0, 0, 1, 4, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,21 @@ reasons:
   - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "pit"
+    title: "pit"
+    description: "Give Pi one typed tool instead of a toolbox."
+    language: "TypeScript"
+    topics:
+      - "ai-agent"
+      - "coding-agent"
+      - "developer-tools"
+      - "pi"
+      - "pi-package"
+      - "sandbox"
+      - "typescript"
+    stars_fact: 24
+    first_seen: null
+    last_push: "2026-12-23"
   - name: "pi-action"
     title: "pi-action"
     description: "GitHub Action to invoke the PI coding agent on issues and PRs via comment triggers"
@@ -93,21 +108,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-11"
-  - name: "pit"
-    title: "pit"
-    description: "Give Pi one typed tool instead of a toolbox."
-    language: "TypeScript"
-    topics:
-      - "ai-agent"
-      - "coding-agent"
-      - "developer-tools"
-      - "pi"
-      - "pi-package"
-      - "sandbox"
-      - "typescript"
-    stars_fact: 23
-    first_seen: null
-    last_push: "2026-12-14"
   - name: "kotatsu"
     title: "kotatsu"
     description: "Glue-free, hardware-free kotatsu (Japanese heated table) CNC-cut from 18 mm birch plywood: parametric Python generator, DXFs, web viewer"

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [0, 2, 1, 20, 6, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 2, 1, 25, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "CPyMO-Ports"
+    title: "CPyMO-Ports"
+    description: "CPyMO 视觉小说引擎的开源移植项目，支持 Windows、macOS、Symbian S60v3 和初代 RG35XX（GarlicOS）。"
+    language: "C"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-19"
   - name: "quote0-design-gallery"
     title: "quote0-design-gallery"
     description: "Quote/0 黑白墨水屏设计合集 · 296 × 152"
@@ -84,15 +92,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-16"
-  - name: "CPyMO-Ports"
-    title: "CPyMO-Ports"
-    description: "CPyMO 视觉小说引擎的开源移植项目，支持 Windows、macOS、Symbian S60v3 和初代 RG35XX（GarlicOS）。"
-    language: "C"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-19"
   - name: "NetNewsWire-zh-Hans"
     title: "NetNewsWire-zh-Hans"
     description: "Community Simplified Chinese (zh-Hans) localization resources for NetNewsWire 7.3.1 on macOS, with a tested local build helper"

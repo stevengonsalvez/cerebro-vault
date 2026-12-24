@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "b5590ec052a4f771"
-pushes_per_week: [133, 85, 140, 28, 24, 0, 2, 2, 5, 2, 2, 0, 0]
+pushes_per_week: [137, 78, 135, 35, 17, 1, 1, 2, 5, 3, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 423
+    pushes: 415
     distinct_repos: 8
-    active_days: 38
+    active_days: 37
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 11.1316
-  repo_per_active_day: 0.2105
+  push_per_day: 11.2162
+  repo_per_active_day: 0.2162
   not_owned_ratio: 0.5000
   basename_concentration: 0.6250
   shapes:
@@ -81,16 +81,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 423
+    pushes: 415
     distinct_repos: 8
-    pushes_per_repo: 52.8750
-    active_days: 38
+    pushes_per_repo: 51.8750
+    active_days: 37
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 38 active days in 90d — pass"
+  - "activity: 37 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "estella"
@@ -113,17 +113,17 @@ repos:
       - "webgl"
       - "webgpu"
       - "wechat-minigame"
-    stars_fact: 1358
+    stars_fact: 1366
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
   - name: "estella-compiler"
     title: "estella-compiler"
     description: "Estella's AOT compiler: a typed TypeScript subset to C, through EIR and a reference interpreter. Engine-agnostic: an engine installs its facts."
     language: "TypeScript"
     topics: []
-    stars_fact: 0
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-22"
   - name: "estella-mcp-server"
     title: "estella-mcp-server"
     description: "MCP server for AI-assisted editing in the Estella game engine editor"
@@ -163,6 +163,6 @@ repos:
 
 # esengine
 
-423 pushes across 8 repositories on 38 active days in the last 90 days of public GitHub push activity.
+415 pushes across 8 repositories on 37 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/esengine

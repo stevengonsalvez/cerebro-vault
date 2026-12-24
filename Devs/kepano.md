@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "83e0e833f0504fcd"
-pushes_per_week: [6, 1, 3, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [7, 0, 3, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,43 +77,6 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "defuddle"
-    title: "defuddle"
-    description: "Get the main content of any page as Markdown."
-    language: "TypeScript"
-    topics:
-      - "cli"
-      - "defuddle"
-      - "html"
-      - "markdown"
-      - "md"
-      - "obsidian"
-      - "readability"
-    stars_fact: 10397
-    first_seen: null
-    last_push: "2026-11-21"
-  - name: "kepano-obsidian"
-    title: "kepano-obsidian"
-    description: "My personal Obsidian vault template. A bottom-up approach to note-taking and organizing things I am interested in."
-    language: null
-    topics:
-      - "markdown"
-      - "obsidian"
-      - "obsidian-md"
-      - "obsidian-vault"
-    stars_fact: 7186
-    first_seen: null
-    last_push: "2026-01-09"
-  - name: "clipper-templates"
-    title: "clipper-templates"
-    description: "Obsidian Web Clipper templates for various sites."
-    language: null
-    topics:
-      - "markdown"
-      - "obsidian"
-    stars_fact: 1623
-    first_seen: null
-    last_push: "2026-03-13"
   - name: "obsidian-minimal"
     title: "obsidian-minimal"
     description: "A distraction-free and highly customizable theme for Obsidian."
@@ -126,30 +89,83 @@ repos:
       - "obsidian-md"
       - "obsidian-theme"
       - "theme"
-    stars_fact: 5956
+    stars_fact: 5992
     first_seen: null
     last_push: "2026-11-12"
+  - name: "defuddle"
+    title: "defuddle"
+    description: "Get the main content of any page as Markdown."
+    language: "TypeScript"
+    topics:
+      - "cli"
+      - "defuddle"
+      - "html"
+      - "markdown"
+      - "md"
+      - "obsidian"
+      - "readability"
+    stars_fact: 10544
+    first_seen: null
+    last_push: "2026-12-22"
+  - name: "kepano-obsidian"
+    title: "kepano-obsidian"
+    description: "My personal Obsidian vault template. A bottom-up approach to note-taking and organizing things I am interested in."
+    language: null
+    topics:
+      - "markdown"
+      - "obsidian"
+      - "obsidian-md"
+      - "obsidian-vault"
+    stars_fact: 7413
+    first_seen: null
+    last_push: "2026-01-09"
+  - name: "flexoki"
+    title: "flexoki"
+    description: "An inky color scheme for prose and code."
+    language: "CSS"
+    topics:
+      - "alacritty"
+      - "color"
+      - "color-scheme"
+      - "colors"
+      - "ghostty"
+      - "intellij"
+      - "iterm2"
+      - "kitty"
+      - "neovim"
+      - "neovim-colorscheme"
+      - "obsidian"
+      - "sublime-text"
+      - "tailwind"
+      - "terminal-colors"
+      - "theme"
+      - "vscode"
+      - "vscode-theme"
+      - "wezterm"
+      - "xresources"
+    stars_fact: 3968
+    first_seen: null
+    last_push: "2026-03-07"
+  - name: "flexoki-obsidian"
+    title: "flexoki-obsidian"
+    description: "An inky color scheme for Obsidian"
+    language: "CSS"
+    topics:
+      - "obsdian"
+      - "obsidian-md"
+      - "obsidian-md-theme"
+      - "obsidian-theme"
+    stars_fact: 290
+    first_seen: null
+    last_push: "2024-08-17"
   - name: "40-questions"
     title: "40-questions"
     description: "Questions that I ask myself at the end of each year and each decade."
     language: null
     topics: []
-    stars_fact: 2022
+    stars_fact: 2039
     first_seen: null
     last_push: "2026-12-13"
-  - name: "interoperable"
-    title: "interoperable"
-    description: "Interoperable Context: Interoperability requires no permission."
-    language: "JavaScript"
-    topics:
-      - "atproto"
-      - "git"
-      - "json"
-      - "markdown"
-      - "yaml"
-    stars_fact: 173
-    first_seen: null
-    last_push: "2026-12-16"
 ---
 
 # kepano

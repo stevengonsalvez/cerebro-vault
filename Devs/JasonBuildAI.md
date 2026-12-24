@@ -11,12 +11,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "4d1450729e6ff44d"
   - "541318303a272608"
   - "c489e6fb5febf2ab"
-pushes_per_week: [4, 2, 34, 3, 4, 0, 1, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [4, 2, 34, 6, 1, 0, 1, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -81,6 +81,22 @@ reasons:
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "GoldMind"
+    title: "GoldMind"
+    description: "AI-powered gold market analysis platform."
+    language: "Python"
+    topics: []
+    stars_fact: 76
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "hearth-maintainer"
+    title: "hearth-maintainer"
+    description: "Hearth-native worker plugin for evidence-driven repository maintenance"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-22"
   - name: "cairn-notes"
     title: "cairn-notes"
     description: "我学习 AI Agent 时整理的 Pi、OpenSandbox 与 AI 工程笔记。"
@@ -96,15 +112,7 @@ repos:
       - "starlight"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-16"
-  - name: "GoldMind"
-    title: "GoldMind"
-    description: "AI-powered gold market analysis platform."
-    language: "Python"
-    topics: []
-    stars_fact: 75
-    first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-17"
   - name: "dshlearning"
     title: "dshlearning"
     description: null
@@ -131,15 +139,7 @@ repos:
       - "profile"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-12-17"
-  - name: "pilearning"
-    title: "pilearning"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-24"
 ---
 
 # JasonBuildAI

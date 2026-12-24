@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [3, 14, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 16, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,54 +77,54 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "grok-build-switch"
-    title: "grok-build-switch"
-    description: "Grok Build Model Switcher – a lightweight tool to easily switch between model vendors."
-    language: "Go"
+  - name: "jiewu"
+    title: "jiewu"
+    description: null
+    language: "HTML"
     topics: []
-    stars_fact: 204
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-12-05"
-  - name: "name-christmas-tree"
-    title: "name-christmas-tree"
+    last_push: "2026-12-22"
+  - name: "nfsq_html"
+    title: "nfsq_html"
     description: null
     language: "JavaScript"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-12"
-  - name: "little-atlas"
-    title: "little-atlas"
-    description: "小小星图 · 读一张他未来的星图"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-28"
-  - name: "stardust-gacha"
-    title: "stardust-gacha"
-    description: "Stardust gacha prototype - GitHub Pages demo"
+    last_push: "2026-12-22"
+  - name: "smart-farm-twin"
+    title: "smart-farm-twin"
+    description: "智慧农业·数字孪生大屏 (Vue3 + Three.js)"
     language: "JavaScript"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-26"
-  - name: "Learn-Pi"
-    title: "Learn-Pi"
-    description: "Learn Pi: a progressive harness tutorial for understanding and adapting the Pi coding agent."
+    last_push: "2026-12-23"
+  - name: "chengyu"
+    title: "chengyu"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "KFC_HTML"
+    title: "KFC_HTML"
+    description: null
     language: "JavaScript"
     topics: []
-    stars_fact: 33
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-07-28"
-  - name: "dsh_beeGames"
-    title: "dsh_beeGames"
-    description: "将 15w+ 款免费网页游戏搬进你的 Deepseek harness."
-    language: "JavaScript"
+    last_push: "2026-12-21"
+  - name: "attendance-system-guide"
+    title: "attendance-system-guide"
+    description: "基于 Spring Boot 的中小企业员工考勤管理系统 · 零基础图解讲解站（Notion 风格静态页面）"
+    language: "HTML"
     topics: []
-    stars_fact: 14
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-18"
 ---
 
 # 1parado

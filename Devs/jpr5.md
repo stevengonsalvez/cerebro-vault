@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [1, 2, 19, 9, 4, 0, 0, 0, 0, 1, 0, 2, 0]
+pushes_per_week: [1, 7, 14, 10, 3, 0, 0, 0, 0, 1, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -84,9 +84,17 @@ repos:
     topics:
       - "grepping"
       - "sniffer"
-    stars_fact: 1030
+    stars_fact: 1029
     first_seen: null
     last_push: "2026-02-08"
+  - name: "ambit"
+    title: "ambit"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-24"
   - name: "webcaltides"
     title: "webcaltides"
     description: "webcal server for NOAA + DFO-CHS tides, currents, solar and lunar events."
@@ -94,7 +102,7 @@ repos:
     topics: []
     stars_fact: 16
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-21"
   - name: "slack-multi"
     title: "slack-multi"
     description: "Local read-only MCP server that searches and reads all your Slack workspaces at once"
@@ -119,14 +127,6 @@ repos:
     stars_fact: 8
     first_seen: null
     last_push: "2026-10-13"
-  - name: "tcd"
-    title: "tcd"
-    description: "Ruby implementation for reading Tide Constituent Databases (libtcd)"
-    language: "Ruby"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-10-12"
 ---
 
 # jpr5

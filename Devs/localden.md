@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "02eab667df448997"
   - "2d6ba8fc0269fd52"
-pushes_per_week: [2, 3, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 2, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,12 +79,20 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "agntcon-mcpcon-2026-decks"
+    title: "agntcon-mcpcon-2026-decks"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-10"
   - name: "localden"
     title: "localden"
     description: null
     language: null
     topics: []
-    stars_fact: 1
+    stars_fact: 2
     first_seen: null
     last_push: "2026-11-30"
   - name: "mcp-repo-data-tracker"
@@ -92,25 +100,17 @@ repos:
     description: "Tracker that gives visibility into the issues/PRs that are currently open in the MCP repo."
     language: "HTML"
     topics: []
-    stars_fact: 10
+    stars_fact: 12
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
   - name: "ant-repo-data-tracker"
     title: "ant-repo-data-tracker"
     description: "Tracking the issues and PRs in open-source Anthropic SDK repositories."
     language: "TypeScript"
     topics: []
-    stars_fact: 0
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-12-17"
-  - name: "agntcon-mcpcon-2026-decks"
-    title: "agntcon-mcpcon-2026-decks"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-10"
+    last_push: "2026-12-24"
 ---
 
 # localden

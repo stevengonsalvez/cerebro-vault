@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [33, 9, 33, 11, 7, 0, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [27, 11, 28, 18, 0, 0, 0, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 94
-    distinct_repos: 15
-    active_days: 21
-    repos_not_owned: 13
+    pushes: 85
+    distinct_repos: 11
+    active_days: 20
+    repos_not_owned: 9
     not_owned_basenames: 7
-    not_owned_owners: 11
+    not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 4.4762
-  repo_per_active_day: 0.7143
-  not_owned_ratio: 0.8667
-  basename_concentration: 0.5333
+  push_per_day: 4.2500
+  repo_per_active_day: 0.5500
+  not_owned_ratio: 0.8182
+  basename_concentration: 0.3636
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 94
-    distinct_repos: 15
-    pushes_per_repo: 6.2667
-    active_days: 21
-    repos_not_owned: 13
+    pushes: 85
+    distinct_repos: 11
+    pushes_per_repo: 7.7273
+    active_days: 20
+    repos_not_owned: 9
     not_owned_basenames: 7
-    not_owned_owners: 11
+    not_owned_owners: 7
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "skills"
@@ -97,7 +97,7 @@ repos:
       - "presentations"
       - "skills"
       - "slidev"
-    stars_fact: 46
+    stars_fact: 47
     first_seen: null
     last_push: "2026-12-15"
   - name: "kiira"
@@ -155,6 +155,6 @@ repos:
 
 # AlemTuzlak
 
-94 pushes across 15 repositories on 21 active days in the last 90 days of public GitHub push activity.
+85 pushes across 11 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AlemTuzlak

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "fda2072231b00dde"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -82,9 +82,20 @@ repos:
     description: "Everything I know about running LLMs locally"
     language: "Shell"
     topics: []
-    stars_fact: 1910
+    stars_fact: 1906
     first_seen: "2026-07-04T06:00:03.825011+00:00"
     last_push: "2026-07-10"
+  - name: "discourse-archive"
+    title: "discourse-archive"
+    description: "Provides a simple archive of Discourse content"
+    language: "Python"
+    topics:
+      - "archive"
+      - "backup"
+      - "discourse"
+    stars_fact: 7
+    first_seen: null
+    last_push: "2023-10-18"
   - name: "bashwords"
     title: "bashwords"
     description: "BASH integrated vocabulary training."
@@ -123,14 +134,6 @@ repos:
     stars_fact: 6
     first_seen: null
     last_push: "2026-08-13"
-  - name: "simple-ctv-vault"
-    title: "simple-ctv-vault"
-    description: "A simple vault structure using OP_CTV"
-    language: "Python"
-    topics: []
-    stars_fact: 49
-    first_seen: null
-    last_push: "2022-04-27"
 ---
 
 # jamesob

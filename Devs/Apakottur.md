@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "e1f0381c8cfc61e3"
-pushes_per_week: [0, 0, 23, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 4, 19, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,6 +78,19 @@ reasons:
   - "activity: 4 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "unref-vscode"
+    title: "unref-vscode"
+    description: "A Visual Studio Code extension for unref, an extremely fast Python dead code finder."
+    language: "TypeScript"
+    topics:
+      - "dead-code"
+      - "python"
+      - "unused-code"
+      - "vscode"
+      - "vscode-extension"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-23"
   - name: "unref"
     title: "unref"
     description: "An extremely fast Python dead code finder, written in Rust."
@@ -90,9 +103,9 @@ repos:
       - "ruff"
       - "static-analysis"
       - "unused-code"
-    stars_fact: 203
+    stars_fact: 205
     first_seen: "2026-11-18T07:00:33.085223+00:00"
-    last_push: "2026-12-16"
+    last_push: "2026-12-23"
   - name: "unref-pre-commit"
     title: "unref-pre-commit"
     description: "A pre-commit hook for unref, installed from the prebuilt wheels on PyPI."
@@ -105,7 +118,7 @@ repos:
       - "unused-code"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-23"
   - name: "pgmig"
     title: "pgmig"
     description: "Generate migrations between Postgres databases"
@@ -121,7 +134,7 @@ repos:
       - "schema-diff"
     stars_fact: 13
     first_seen: null
-    last_push: "2026-12-02"
+    last_push: "2026-12-23"
   - name: "shpyx"
     title: "shpyx"
     description: "Run shell commands in Python"
@@ -144,15 +157,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-21"
-  - name: "hrusha"
-    title: "hrusha"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-05-22"
+    last_push: "2026-12-23"
 ---
 
 # Apakottur

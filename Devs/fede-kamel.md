@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [3, 8, 4, 0, 1, 0, 0, 1, 3, 0, 0, 0, 0]
+pushes_per_week: [3, 8, 4, 1, 0, 0, 0, 1, 3, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,6 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "lemonade-locus-oci-demo"
-    title: "lemonade-locus-oci-demo"
-    description: "Locus agent on a local model and OCI Generative AI through one Lemonade server"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-14"
   - name: "oci-litellm-routing"
     title: "oci-litellm-routing"
     description: "LiteLLM routing on OCI Generative AI: one gateway, twenty models, a router trained on judged outcomes; Codex as a routed client and as the agent that builds it"
@@ -125,6 +117,14 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-21"
+  - name: "llama-index-postprocessor-oci-genai-rerank"
+    title: "llama-index-postprocessor-oci-genai-rerank"
+    description: "OCIGenAIRerank: LlamaIndex node postprocessor backed by OCI Generative AI rerank models"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-18"
 ---
 
 # fede-kamel

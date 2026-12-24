@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [45, 41, 24, 9, 8, 0, 1, 0, 1, 0, 0, 2, 0]
+pushes_per_week: [52, 33, 21, 12, 5, 1, 0, 0, 1, 0, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 131
-    distinct_repos: 20
-    active_days: 27
+    pushes: 127
+    distinct_repos: 19
+    active_days: 26
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.8519
-  repo_per_active_day: 0.7407
-  not_owned_ratio: 0.3000
-  basename_concentration: 0.1000
+  push_per_day: 4.8846
+  repo_per_active_day: 0.7308
+  not_owned_ratio: 0.3158
+  basename_concentration: 0.1053
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,18 +65,68 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 131
-    distinct_repos: 20
-    pushes_per_repo: 6.5500
-    active_days: 27
+    pushes: 127
+    distinct_repos: 19
+    pushes_per_repo: 6.6842
+    active_days: 26
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 27 active days in 90d — pass"
+  - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "proven-tokens"
+    title: "proven-tokens"
+    description: "Math proofs, checked by a computer, that 15 top Ethereum tokens (WBTC, LINK, DAI, UNI, SHIB, PEPE...) do what they promise. Proved in Lean 4 on the exact deployed bytecode, for every input and caller."
+    language: "Lean"
+    topics:
+      - "bytecode"
+      - "erc20"
+      - "ethereum"
+      - "evm"
+      - "formal-verification"
+      - "lean4"
+      - "smart-contract-security"
+      - "theorem-proving"
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-11-13"
+  - name: "magi"
+    title: "magi"
+    description: "Meme search engine for Farcaster: Next.js search UI over a Typesense meme index, with Frames and a composer action."
+    language: "JavaScript"
+    topics:
+      - "ai"
+      - "farcaster"
+      - "farcaster-frames"
+      - "image-classification"
+      - "llava"
+      - "memes"
+      - "nextjs"
+      - "replicate"
+      - "search-engine"
+      - "typesense"
+    stars_fact: 12
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "openroutercli"
+    title: "openroutercli"
+    description: "Unofficial CLI for every OpenRouter API endpoint, with OAuth login and --json output for humans and LLM agents."
+    language: "JavaScript"
+    topics:
+      - "ai-agents"
+      - "cli"
+      - "llm"
+      - "nodejs"
+      - "oauth"
+      - "openrouter"
+      - "openrouter-api"
+      - "openrouter-integration"
+    stars_fact: 16
+    first_seen: null
+    last_push: "2026-12-21"
   - name: "tweazy"
     title: "tweazy"
     description: "Pay-per-query AI chat app: users pay 0.01 USDC on Base per question with a Smart Wallet or any wallet. Tambo AI + MCP"
@@ -137,62 +187,10 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-11-30"
-  - name: "web3-research-mcp"
-    title: "web3-research-mcp"
-    description: "Local MCP server for deep crypto token research across CoinGecko, DeFiLlama and web search. Free, no API key."
-    language: "TypeScript"
-    topics:
-      - "claude"
-      - "coingecko"
-      - "crypto"
-      - "defillama"
-      - "mcp"
-      - "mcp-crypto"
-      - "mcp-server"
-      - "model-context-protocol"
-      - "typescript"
-      - "web3"
-    stars_fact: 174
-    first_seen: null
-    last_push: "2026-12-03"
-  - name: "decloudflared"
-    title: "decloudflared"
-    description: "A migration guide for 76 Cloudflare products, with five alternatives per product scored out of 10, linked sources, and trade-offs."
-    language: "Python"
-    topics:
-      - "awesome-list"
-      - "cdn"
-      - "cloud-infrastructure"
-      - "cloud-migration"
-      - "cloudflare"
-      - "cloudflare-alternatives"
-      - "dns"
-      - "edge-computing"
-      - "serverless"
-      - "zero-trust"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-09"
-  - name: "proven-tokens"
-    title: "proven-tokens"
-    description: "Math proofs, checked by a computer, that 15 top Ethereum tokens (WBTC, LINK, DAI, UNI, SHIB, PEPE...) do what they promise. Proved in Lean 4 on the exact deployed bytecode, for every input and caller."
-    language: "Lean"
-    topics:
-      - "bytecode"
-      - "erc20"
-      - "ethereum"
-      - "evm"
-      - "formal-verification"
-      - "lean4"
-      - "smart-contract-security"
-      - "theorem-proving"
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-11-13"
 ---
 
 # aaronjmars
 
-131 pushes across 20 repositories on 27 active days in the last 90 days of public GitHub push activity.
+127 pushes across 19 repositories on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/aaronjmars

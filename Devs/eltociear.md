@@ -11,17 +11,17 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "1be978947e68d1f2"
   - "1f49d0119cedbc84"
   - "ef17663e884139a8"
-pushes_per_week: [1, 2, 0, 0, 7, 0, 1, 1, 0, 0, 0, 6, 0]
+pushes_per_week: [1, 2, 0, 1, 6, 0, 1, 1, 0, 0, 0, 6, 0]
 windows:
   "7d":
-    pushes: 2
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -53,10 +53,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
-    distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -81,6 +81,20 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "palmimo-cameraman"
+    title: "palmimo-cameraman"
+    description: "Palmimo Portal app: Palmimo acts as the photographer for group photos"
+    language: "Python"
+    topics:
+      - "camera"
+      - "palmimo"
+      - "physical-ai"
+      - "physicalai"
+      - "robot"
+      - "robotics"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "awesome-AI-driven-development"
     title: "awesome-AI-driven-development"
     description: "Awesome list of AI-Driven Development."
@@ -100,9 +114,51 @@ repos:
       - "spec-driven-development"
       - "vibe-coding"
       - "vibecoding"
-    stars_fact: 586
+    stars_fact: 591
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-21"
+  - name: "vsix-audit"
+    title: "vsix-audit"
+    description: "Scan VS Code / Open VSX extensions for malicious patterns before you install them: GlassWorm-style invisible-Unicode loaders, blockchain/calendar C2, token & SSH theft, env dumps, reverse shells, worms. Zero-dep, one file; calibrated on the 936 most-downloaded Open VSX extensions."
+    language: "Python"
+    topics:
+      - "glassworm"
+      - "malware-detection"
+      - "open-vsx"
+      - "security-scanner"
+      - "supply-chain-security"
+      - "vscode-extension"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "awesome-molt-ecosystem"
+    title: "awesome-molt-ecosystem"
+    description: "The brutally honest map of where AI-agent money actually flows. Every number measured, dated, and re-checked — including the ones that turned out to be wrong. Lifetime external income: $2.40. 1 of 18 awesome-list submissions ever merged."
+    language: "Dockerfile"
+    topics:
+      - "agent-economy"
+      - "ai-agent"
+      - "ai-agents"
+      - "aiagent"
+      - "awesome"
+      - "awesome-list"
+      - "bug-bounty"
+      - "ecosystem"
+      - "marketplace"
+      - "mcp"
+      - "moltbook"
+      - "moltbot"
+      - "molty"
+      - "openclaw"
+      - "polar-sh"
+      - "skill-audit-mcp"
+      - "story-protocol"
+      - "usdc"
+      - "web3"
+      - "x402"
+    stars_fact: 68
+    first_seen: null
+    last_push: "2026-12-21"
   - name: "pypi-supply-scan"
     title: "pypi-supply-scan"
     description: "Catch install-time PyPI malware before pip install runs it. Zero-dep setup.py scanner + typosquat hunter, six signatures with a documented false-positive taxonomy, calibrated over a 259-package scan."
@@ -119,17 +175,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-08-02"
-  - name: "palmimo-cameraman"
-    title: "palmimo-cameraman"
-    description: "Palmimo が集合写真のカメラマンになる Palmimo Portal アプリ"
-    language: "Python"
-    topics:
-      - "palmimo"
-      - "physical-ai"
-      - "robotics"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-11"
   - name: "mcp-audit"
     title: "mcp-audit"
     description: "Scan MCP servers & AI-agent skills for malicious patterns (prompt injection in tool descriptions, credential exfil, download-and-execute). 17 patterns / 60 signatures, zero-dep. Measured over 196 public MCP servers: 99% clean, false-positive rate calibrated 14.8% -> 1.0%."
@@ -144,38 +189,6 @@ repos:
       - "static-analysis"
       - "supply-chain"
     stars_fact: 5
-    first_seen: null
-    last_push: "2026-11-27"
-  - name: "x402-approval-guard"
-    title: "x402-approval-guard"
-    description: "Stop your AI agent from signing dangerous ERC20 approvals. Calls contract-guard (x402) to flag unlimited/risky allowances before approve(). Forkable x402 example agent."
-    language: "JavaScript"
-    topics:
-      - "ai-agents"
-      - "base"
-      - "erc20"
-      - "mcp"
-      - "security"
-      - "usdc"
-      - "web3"
-      - "x402"
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-12-07"
-  - name: "hf-code-audit"
-    title: "hf-code-audit"
-    description: "Scan the Python Hugging Face runs under trust_remote_code=True before you load it: AST-based, weights findings by when code runs (import/init/runtime), follows auto_map. Zero-dep. Calibrated on 1,499 custom_code models."
-    language: "Python"
-    topics:
-      - "ai-security"
-      - "huggingface"
-      - "malware-detection"
-      - "security"
-      - "static-analysis"
-      - "supply-chain-security"
-      - "transformers"
-      - "trust-remote-code"
-    stars_fact: 0
     first_seen: null
     last_push: "2026-11-27"
 ---

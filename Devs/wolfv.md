@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [25, 15, 17, 2, 5, 0, 1, 1, 1, 0, 0, 1, 0]
+pushes_per_week: [33, 6, 17, 5, 2, 1, 0, 1, 1, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 2
-    distinct_repos: 2
-    active_days: 2
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 68
+    pushes: 67
     distinct_repos: 28
-    active_days: 20
+    active_days: 19
     repos_not_owned: 22
     not_owned_basenames: 18
     not_owned_owners: 11
 automation:
   state: "clear"
-  push_per_day: 3.4000
-  repo_per_active_day: 1.4000
+  push_per_day: 3.5263
+  repo_per_active_day: 1.4737
   not_owned_ratio: 0.7857
   basename_concentration: 0.2143
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 2
-    distinct_repos: 2
+    pushes: 1
+    distinct_repos: 1
     pushes_per_repo: 1.0000
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 68
+    pushes: 67
     distinct_repos: 28
-    pushes_per_repo: 2.4286
-    active_days: 20
+    pushes_per_repo: 2.3929
+    active_days: 19
     repos_not_owned: 22
     not_owned_basenames: 18
     not_owned_owners: 11
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pixi-wasm"
@@ -129,6 +129,6 @@ repos:
 
 # wolfv
 
-68 pushes across 28 repositories on 20 active days in the last 90 days of public GitHub push activity.
+67 pushes across 28 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/wolfv

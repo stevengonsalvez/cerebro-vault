@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "4138778ebbc75ba6"
   - "7b553354eb544407"
-pushes_per_week: [16, 19, 10, 10, 6, 0, 0, 1, 1, 0, 1, 1, 0]
+pushes_per_week: [22, 13, 9, 16, 0, 0, 0, 1, 1, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -25,23 +25,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
-    distinct_repos: 3
-    active_days: 3
+    pushes: 2
+    distinct_repos: 2
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 65
+    pushes: 64
     distinct_repos: 8
-    active_days: 24
+    active_days: 23
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.7083
-  repo_per_active_day: 0.3333
+  push_per_day: 2.7826
+  repo_per_active_day: 0.3478
   not_owned_ratio: 0.2500
   basename_concentration: 0.2500
   shapes: []
@@ -60,24 +60,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
-    distinct_repos: 3
+    pushes: 2
+    distinct_repos: 2
     pushes_per_repo: 1.0000
-    active_days: 3
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 65
+    pushes: 64
     distinct_repos: 8
-    pushes_per_repo: 8.1250
-    active_days: 24
+    pushes_per_repo: 8.0000
+    active_days: 23
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 24 active days in 90d — pass"
+  - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "agentmemory"
@@ -101,15 +101,18 @@ repos:
       - "omp"
       - "openclaw"
       - "opencode"
+      - "orca-plugin"
       - "pi"
-    stars_fact: 30963
+      - "rex-plugin"
+    stars_fact: 31080
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-23"
   - name: "ai-engineering-from-scratch"
     title: "ai-engineering-from-scratch"
     description: "Learn AI Engineering! Learn it. Build it. Ship it for others."
     language: "Python"
     topics:
+      - "agent-swarm"
       - "agents"
       - "ai"
       - "ai-agents"
@@ -119,7 +122,7 @@ repos:
       - "deep-learning"
       - "dsh"
       - "from-scratch"
-      - "generative-ai"
+      - "genai"
       - "llm"
       - "machine-learning"
       - "mcp"
@@ -127,41 +130,66 @@ repos:
       - "rea"
       - "reinforcement-learning"
       - "rust"
-      - "transformers"
       - "tutorial"
       - "typescript"
-    stars_fact: 83430
+    stars_fact: 84024
     first_seen: "2026-07-21T06:00:01.973180+00:00"
-    last_push: "2026-12-16"
-  - name: "devops-interview-questions"
-    title: "devops-interview-questions"
-    description: "Creating this repository as a central hub for all DevOps interview questions to help you land your next job."
-    language: null
-    topics:
-      - "devops"
-      - "helper"
-      - "interview"
-      - "interview-questions"
-      - "jobs"
-      - "jobsearch"
-      - "questions"
-    stars_fact: 2113
-    first_seen: null
-    last_push: "2026-10-16"
+    last_push: "2026-12-23"
   - name: "awesome-claude-code-toolkit"
     title: "awesome-claude-code-toolkit"
-    description: "The most comprehensive toolkit for Claude Code -- 135 agents, 35 curated skills, 42 commands, 176+ plugins, 20 hooks, 15 rules, 7 templates, 14 MCP configs, 26 companion apps, 52 ecosystem entries, and more."
+    description: "A toolkit and curated directory for Claude Code: 317 plugins, 136 agents, 42 curated + 156 community skills, 42 commands, 20 hooks, 15 rules, 7 templates, 17 MCP configs, 122 companion apps, and 166 ecosystem tools."
     language: "JavaScript"
     topics:
+      - "ai-agents"
+      - "awesome-list"
       - "claude"
       - "claude-code"
+      - "claude-code-hooks"
+      - "claude-code-plugin"
+      - "claude-code-skills"
       - "claudecode"
       - "claudecode-hooks"
+      - "developer-tools"
+      - "mcp"
+      - "model-context-protocol"
       - "plugins"
       - "skills"
-    stars_fact: 2912
+    stars_fact: 2934
     first_seen: null
-    last_push: "2026-05-12"
+    last_push: "2026-12-21"
+  - name: "kubectl-mcp-server"
+    title: "kubectl-mcp-server"
+    description: "Published in CNCF Landscape: A MCP server for Kubernetes."
+    language: "Python"
+    topics:
+      - "ai"
+      - "deployment"
+      - "devops"
+      - "genai"
+      - "kubernetes"
+      - "kubernetes-cluster"
+      - "kubernetes-tools"
+      - "llms"
+      - "mcp"
+      - "mcp-server"
+      - "npm"
+      - "pypi"
+    stars_fact: 979
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "CreateMVP"
+    title: "CreateMVP"
+    description: "Create MVPs with AI in seconds"
+    language: "TypeScript"
+    topics:
+      - "ai"
+      - "genai"
+      - "idea-to-code"
+      - "llms"
+      - "mvp"
+    stars_fact: 652
+    first_seen: null
+    last_push: "2025-06-09"
   - name: "awesome-claude-design"
     title: "awesome-claude-design"
     description: "Claude Design DESIGN.md prompts by aesthetic family, remix recipes, skills, video teardowns, X signal, honest community takes."
@@ -176,27 +204,13 @@ repos:
       - "claude-skills"
       - "design-md"
       - "design-system"
-    stars_fact: 1291
+    stars_fact: 1299
     first_seen: null
     last_push: "2026-04-23"
-  - name: "awesome-devops-mcp-servers"
-    title: "awesome-devops-mcp-servers"
-    description: "A curated list of awesome MCP servers focused on DevOps tools and capabilities."
-    language: null
-    topics:
-      - "ai"
-      - "cloudnative"
-      - "devops"
-      - "genai"
-      - "llm"
-      - "mcp"
-    stars_fact: 1033
-    first_seen: null
-    last_push: "2026-05-12"
 ---
 
 # rohitg00
 
-65 pushes across 8 repositories on 24 active days in the last 90 days of public GitHub push activity.
+64 pushes across 8 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rohitg00

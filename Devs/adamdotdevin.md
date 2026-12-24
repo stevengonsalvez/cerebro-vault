@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [1, 0, 1, 0, 3, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 0, 1, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "good-repo"
+    title: "good-repo"
+    description: "Preeeeetty, pretty good"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1267
+    first_seen: null
+    last_push: "2023-02-06"
   - name: "dotfiles"
     title: "dotfiles"
     description: "My dotfiles, heyyyy"
@@ -88,14 +96,6 @@ repos:
     stars_fact: 50
     first_seen: null
     last_push: "2026-07-03"
-  - name: "good-repo"
-    title: "good-repo"
-    description: "Preeeeetty, pretty good"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 1268
-    first_seen: null
-    last_push: "2023-02-06"
   - name: "opencode-peers"
     title: "opencode-peers"
     description: "Lets OpenCode sessions find each other and talk"

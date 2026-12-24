@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
@@ -78,6 +78,14 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "sponsor-the-long-wait"
+    title: "sponsor-the-long-wait"
+    description: "Sponsor a rescued pet's wait by the month: a static app with an in-browser adoption-wait model"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-21"
   - name: "cli-faq-shortcuts"
     title: "cli-faq-shortcuts"
     description: "Turn repeated Claude Code, Codex, and Cursor prompts into reusable slash commands. Local Python history extractor + Agent Skill."
@@ -106,14 +114,6 @@ repos:
     stars_fact: 135
     first_seen: null
     last_push: "2026-12-09"
-  - name: "ams560-fake-plays"
-    title: "ams560-fake-plays"
-    description: "AMS 560 Group 16: Fake Plays, Real Losses (royalty-fraud benchmark and detectors)"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-10"
   - name: "nightaudit"
     title: "nightaudit"
     description: "Your AI works the night shift — read-only reviews of your projects while you're busy, one digest every morning."
@@ -157,7 +157,7 @@ repos:
       - "nlp"
     stars_fact: 10
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-18"
   - name: "thinkdiff"
     title: "thinkdiff"
     description: "Comparative visualization of LLM reasoning traces — see how Claude, DeepSeek, and GPT think about the same problem"
@@ -174,7 +174,7 @@ repos:
       - "visualization"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
   - name: "song2sheet"
     title: "song2sheet"
     description: "Any song → readable sheet music, MIDI and playable guitar tab. Built on open models."

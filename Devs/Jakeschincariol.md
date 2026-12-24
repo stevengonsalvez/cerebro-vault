@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "370b40429763f446"
-pushes_per_week: [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,28 @@ reasons:
   - "activity: 1 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "founder-skill"
+    title: "founder-skill"
+    description: "Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer panel of 100 buyer agents. Free, MIT."
+    language: "Python"
+    topics:
+      - "business-plan"
+      - "claude-code"
+      - "claude-skills"
+      - "startup"
+      - "subagents"
+      - "unit-economics"
+    stars_fact: 7044
+    first_seen: null
+    last_push: "2026-10-07"
+  - name: "instagram-agent-skill"
+    title: "instagram-agent-skill"
+    description: "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT."
+    language: "Python"
+    topics: []
+    stars_fact: 14216
+    first_seen: null
+    last_push: "2026-09-13"
   - name: "day-trader-skill"
     title: "day-trader-skill"
     description: "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar."
@@ -87,69 +109,48 @@ repos:
       - "claude-skills"
       - "day-trading"
       - "stock-market"
-    stars_fact: 12334
+    stars_fact: 13165
     first_seen: null
     last_push: "2026-10-20"
-  - name: "seed-skill"
-    title: "seed-skill"
-    description: "11 Claude skills that take your startup from idea to funded: competitor research, investor matching, a business plan, a pitch deck and a closer that books your investor calls."
-    language: "Python"
-    topics:
-      - "claude"
-      - "claude-skills"
-      - "fundraising"
-      - "pitch-deck"
-      - "startups"
-      - "venture-capital"
-    stars_fact: 442
-    first_seen: null
-    last_push: "2026-11-01"
-  - name: "linkedin-agent-skill"
-    title: "linkedin-agent-skill"
-    description: "Eleven free Claude skills that run a LinkedIn account: posts off 21 hook formulas, comments, replies, profile score, weekly plan, and a humanizer that strips the AI fingerprint and scores the draft before it goes out."
-    language: "Python"
-    topics:
-      - "agent-skills"
-      - "ai-humanizer"
-      - "claude"
-      - "claude-code"
-      - "claude-skills"
-      - "content-marketing"
-      - "linkedin"
-    stars_fact: 4595
-    first_seen: "2026-10-01T06:00:48.478308+00:00"
-    last_push: "2026-09-17"
   - name: "youtube-agent-skill"
     title: "youtube-agent-skill"
     description: "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT."
     language: "Python"
     topics: []
-    stars_fact: 10367
+    stars_fact: 11275
     first_seen: null
     last_push: "2026-09-16"
-  - name: "instagram-agent-skill"
-    title: "instagram-agent-skill"
-    description: "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT."
-    language: "Python"
-    topics: []
-    stars_fact: 13550
-    first_seen: null
-    last_push: "2026-09-13"
-  - name: "arena-skill"
-    title: "arena-skill"
-    description: "When Claude keeps giving you bad answers, make 100 versions of it fight to the death. Same task, 100 different strategies, a bracket, one answer left. Free Claude Code skill."
+  - name: "closer-skill"
+    title: "closer-skill"
+    description: "11 Claude skills that run your whole sales team: find leads, cold outreach, follow-ups, call coaching and contracts. Free."
     language: "Python"
     topics:
-      - "arena"
+      - "claude"
+      - "claude-skills"
+      - "cold-email"
+      - "crm"
+      - "sales"
+      - "sales-coaching"
+    stars_fact: 193
+    first_seen: null
+    last_push: "2026-11-01"
+  - name: "replica-skill"
+    title: "replica-skill"
+    description: "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT."
+    language: "Python"
+    topics:
+      - "agent"
+      - "agent-skills"
+      - "app-clone"
+      - "claude"
       - "claude-code"
       - "claude-skills"
-      - "multi-agent"
-      - "prompting"
-      - "subagents"
-      - "tournament"
-    stars_fact: 1774
+      - "indie-hacker"
+      - "reverse-engineering"
+      - "saas"
+    stars_fact: 12854
     first_seen: null
-    last_push: "2026-09-27"
+    last_push: "2026-10-03"
 ---
 
 # Jakeschincariol

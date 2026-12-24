@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "d148e3d2c2843c2b"
 pushes_per_week: [2, 1, 2, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0]
@@ -77,14 +77,22 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "oh-fow"
-    title: "oh-fow"
-    description: "Fog of World alternative"
-    language: "ArkTS"
+  - name: "riviera-zh"
+    title: "riviera-zh"
+    description: "Riviera ～约束之地～ 简体中文补丁"
+    language: "JavaScript"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-23"
+  - name: "oh-fow"
+    title: "oh-fow"
+    description: "Fog of World alternative"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-24"
   - name: "icons"
     title: "icons"
     description: null
@@ -118,15 +126,7 @@ repos:
       - "releasetool"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-23"
-  - name: "oxlint-config"
-    title: "oxlint-config"
-    description: "Opinionated Oxlint presets and an Oxc initializer."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-24"
 ---
 
 # jikkai

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "f8a707d9ac993687"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -102,7 +102,7 @@ repos:
       - "video-analysis"
       - "video-understanding"
       - "whisper"
-    stars_fact: 2445
+    stars_fact: 2467
     first_seen: "2026-07-03T06:00:07.569198+00:00"
     last_push: "2026-12-15"
   - name: "solar-atlas-gesture"

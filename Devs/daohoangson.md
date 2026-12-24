@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "10a12acb9645adcc"
 pushes_per_week: [3, 1, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,16 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "flutter_widget_from_html"
+    title: "flutter_widget_from_html"
+    description: "Flutter package to render html as widgets that supports hyperlink, image, audio, video, iframe and many other tags."
+    language: "Dart"
+    topics:
+      - "flutter"
+      - "html"
+    stars_fact: 780
+    first_seen: null
+    last_push: "2026-12-19"
   - name: "dvhcvn"
     title: "dvhcvn"
     description: "Bộ dữ liệu các đơn vị hành chính Việt Nam (3 cấp)"
@@ -91,17 +101,7 @@ repos:
       - "wards"
     stars_fact: 340
     first_seen: null
-    last_push: "2026-12-14"
-  - name: "flutter_widget_from_html"
-    title: "flutter_widget_from_html"
-    description: "Flutter package to render html as widgets that supports hyperlink, image, audio, video, iframe and many other tags."
-    language: "Dart"
-    topics:
-      - "flutter"
-      - "html"
-    stars_fact: 781
-    first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-22"
   - name: "bigbaddomains"
     title: "bigbaddomains"
     description: "Big Bad Domains"
@@ -135,7 +135,7 @@ repos:
       - "markdown"
     stars_fact: 5
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-23"
   - name: "flutter-progressive_jpeg"
     title: "flutter-progressive_jpeg"
     description: "This is a PoC to show how to download and display a progressive JPEG image in Flutter."

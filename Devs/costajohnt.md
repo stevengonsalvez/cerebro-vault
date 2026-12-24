@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "2a7f0fddd2dac162"
   - "4138778ebbc75ba6"
-pushes_per_week: [2, 4, 10, 1, 10, 0, 0, 1, 2, 0, 0, 0, 0]
+pushes_per_week: [2, 5, 9, 1, 10, 0, 0, 1, 2, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,20 +79,28 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "rbcop"
-    title: "rbcop"
-    description: "RuboCop rewritten in Rust: identical output, about 14x faster in CI"
-    language: "Rust"
+  - name: "oss-scout"
+    title: "oss-scout"
+    description: "Find open source issues personalized to your contribution history. Three-strategy search, deep vetting, and viability scoring."
+    language: "TypeScript"
     topics:
-      - "linter"
-      - "prism"
-      - "rubocop"
-      - "ruby"
-      - "rust"
-      - "static-analysis"
-    stars_fact: 15
+      - "claude-code-plugin"
+      - "cli"
+      - "contribution-finder"
+      - "contributions"
+      - "github"
+      - "github-api"
+      - "issue-discovery"
+      - "issue-vetting"
+      - "mcp"
+      - "npx"
+      - "open-source"
+      - "personalized"
+      - "typescript"
+      - "vetting"
+    stars_fact: 4
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-23"
   - name: "oss-autopilot"
     title: "oss-autopilot"
     description: "Claude Code plugin: AI-powered autopilot for managing open source contributions. Track PRs, respond to maintainers, discover issues, maintain velocity."
@@ -114,68 +122,68 @@ repos:
       - "open-source"
       - "pr-management"
       - "typescript"
-    stars_fact: 35
+    stars_fact: 36
     first_seen: null
-    last_push: "2026-12-16"
-  - name: "groovyfmt"
-    title: "groovyfmt"
-    description: "Fast formatter for Groovy, Gradle build scripts, and Jenkinsfiles (Rust, tree-sitter)"
+    last_push: "2026-12-23"
+  - name: "rbcop"
+    title: "rbcop"
+    description: "RuboCop rewritten in Rust: identical output, about 14x faster in CI"
     language: "Rust"
     topics:
-      - "formatter"
-      - "gradle"
-      - "groovy"
-      - "jenkinsfile"
       - "linter"
+      - "prism"
+      - "rubocop"
+      - "ruby"
       - "rust"
-      - "spock"
-      - "tree-sitter"
-    stars_fact: 4
+      - "static-analysis"
+    stars_fact: 17
     first_seen: null
-    last_push: "2026-11-23"
-  - name: "oss-scout"
-    title: "oss-scout"
-    description: "Find open source issues personalized to your contribution history. Three-strategy search, deep vetting, and viability scoring."
+    last_push: "2026-12-24"
+  - name: "mermaid-to-pdf-vscode"
+    title: "mermaid-to-pdf-vscode"
+    description: "CLI and MCP tool to convert Markdown files with Mermaid diagrams to PDF"
     language: "TypeScript"
     topics:
-      - "claude-code-plugin"
       - "cli"
-      - "contribution-finder"
-      - "contributions"
-      - "github"
-      - "github-api"
-      - "issue-discovery"
-      - "issue-vetting"
+      - "markdown"
       - "mcp"
-      - "npx"
-      - "open-source"
-      - "personalized"
-      - "typescript"
-      - "vetting"
-    stars_fact: 3
+      - "mermaid"
+      - "pdf"
+    stars_fact: 2
     first_seen: null
-    last_push: "2026-12-17"
-  - name: "costajohnt"
-    title: "costajohnt"
-    description: "Profile README"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-16"
-  - name: "ha-halo-bassinest"
-    title: "ha-halo-bassinest"
-    description: "Unofficial Home Assistant integration for the HALO BassiNest Smart Swivel Sleeper (lights, sound, status)"
-    language: "Python"
+    last_push: "2026-12-23"
+  - name: "SoundCompass"
+    title: "SoundCompass"
+    description: "iOS app that helps people with single-sided deafness localize sound using the iPhone's multi-microphone array. GCC-PHAT direction estimation, CROS passthrough, Apple Watch companion."
+    language: "Swift"
     topics:
-      - "hacs"
-      - "hacs-integration"
-      - "halo-bassinest"
-      - "home-assistant"
-      - "homeassistant-custom-component"
+      - "accessibility"
+      - "dsp"
+      - "gcc-phat"
+      - "hearing"
+      - "ios"
+      - "single-sided-deafness"
+      - "sound-localization"
+      - "swift"
+      - "swiftui"
+      - "watchos"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "prlore"
+    title: "prlore"
+    description: "Mine a repo's PR-review history and current code into a portable AGENTS.md conventions file"
+    language: "TypeScript"
+    topics:
+      - "agents-md"
+      - "cli"
+      - "code-review"
+      - "conventions"
+      - "llm"
+      - "mcp"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-17"
+    last_push: "2026-12-23"
 ---
 
 # costajohnt

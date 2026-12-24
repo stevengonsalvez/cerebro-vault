@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
 pushes_per_week: [0, 1, 3, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ai"
+    title: "ai"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2022-11-12"
   - name: "GBAD2Neo4J"
     title: "GBAD2Neo4J"
     description: "Convert GBAD formatted graph files into Neo4J graphs using neo4j-shell/cypher-shell."

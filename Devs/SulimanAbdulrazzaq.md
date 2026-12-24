@@ -10,12 +10,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "234088bc43763aa2"
   - "edb3a626875732de"
-pushes_per_week: [10, 28, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [11, 26, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -32,18 +32,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 39
-    distinct_repos: 26
-    active_days: 11
+    pushes: 38
+    distinct_repos: 25
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.5455
-  repo_per_active_day: 2.3636
+  push_per_day: 3.8000
+  repo_per_active_day: 2.5000
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0385
+  basename_concentration: 0.0400
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -68,18 +68,26 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 39
-    distinct_repos: 26
-    pushes_per_repo: 1.5000
-    active_days: 11
+    pushes: 38
+    distinct_repos: 25
+    pushes_per_repo: 1.5200
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 3 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: ".github"
+    title: ".github"
+    description: "Default community and sponsorship configuration"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-22"
   - name: "dbsc-toolkit"
     title: "dbsc-toolkit"
     description: "Device Bound Session Credentials (DBSC) for Node.js — middleware that binds session cookies to a hardware TPM key to stop cookie theft, with a Web Crypto polyfill for Firefox & Safari."
@@ -105,7 +113,7 @@ repos:
       - "webauthn"
     stars_fact: 14
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2026-12-23"
   - name: "solos"
     title: "solos"
     description: "SOLOS:"
@@ -126,6 +134,6 @@ repos:
 
 # SulimanAbdulrazzaq
 
-39 pushes across 26 repositories on 11 active days in the last 90 days of public GitHub push activity.
+38 pushes across 25 repositories on 10 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/SulimanAbdulrazzaq

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "3c90af76cbde0363"
 pushes_per_week: [0, 0, 5, 1, 3, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-24"
   - name: "busybar-mcp"
     title: "busybar-mcp"
     description: "MCP server for building BUSY Bar apps — draw, preview, upload assets, and inspect the device from an AI coding agent."
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-20"
   - name: "jreakin"
     title: "jreakin"
     description: null

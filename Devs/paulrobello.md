@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [54, 24, 3, 4, 5, 0, 0, 0, 1, 0, 1, 0, 0]
+pushes_per_week: [53, 18, 3, 5, 4, 0, 0, 0, 1, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 92
+    pushes: 85
     distinct_repos: 15
-    active_days: 23
+    active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.0000
-  repo_per_active_day: 0.6522
+  push_per_day: 3.8636
+  repo_per_active_day: 0.6818
   not_owned_ratio: 0.0000
   basename_concentration: 0.0667
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 92
+    pushes: 85
     distinct_repos: 15
-    pushes_per_repo: 6.1333
-    active_days: 23
+    pushes_per_repo: 5.6667
+    active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "parllama"
@@ -138,6 +138,6 @@ repos:
 
 # paulrobello
 
-92 pushes across 15 repositories on 23 active days in the last 90 days of public GitHub push activity.
+85 pushes across 15 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/paulrobello

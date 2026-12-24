@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "c489e6fb5febf2ab"
 pushes_per_week: [3, 3, 3, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,37 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "dsh-linux"
+    title: "dsh-linux"
+    description: "Unofficial Linux desktop client for DeepSeek Harness (dsh)"
+    language: "JavaScript"
+    topics:
+      - "ai-agent"
+      - "deb"
+      - "deepseek"
+      - "deepseek-harness"
+      - "desktop-app"
+      - "dsh"
+      - "electron"
+      - "linux"
+      - "openrouter"
+      - "ubuntu"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-22"
+  - name: "dsh-noca"
+    title: "dsh-noca"
+    description: "Optional NVIDIA NOCA Lite computer-use adapter for DeepSeek Harness"
+    language: "JavaScript"
+    topics:
+      - "computer-use"
+      - "dsh"
+      - "dsh-plugin"
+      - "noca"
+      - "nvidia"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-23"
   - name: "g5a"
     title: "g5a"
     description: "Read-only Grafana dashboard TUI with responsive grids, variables, transformations, and live queries"
@@ -95,7 +126,7 @@ repos:
       - "tui"
     stars_fact: 29
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-23"
   - name: "dsh-agent-router"
     title: "dsh-agent-router"
     description: "Deterministic, inspectable delegation-time model routing for DeepSeek Harness (dsh) subagents"
@@ -131,28 +162,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-15"
-  - name: "stackline"
-    title: "stackline"
-    description: "Independent open-source Linux desktop shell for Substack"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-15"
-  - name: "dsh-session-nav"
-    title: "dsh-session-nav"
-    description: "DeepSeek Harness plugin: Alt+Up/Down for sessions, Alt+Shift+Up/Down for workspaces"
-    language: "JavaScript"
-    topics:
-      - "deepseek-harness"
-      - "dsh"
-      - "dsh-plugin"
-      - "keyboard-navigation"
-      - "keyboard-shortcuts"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-17"
 ---
 
 # gengwg

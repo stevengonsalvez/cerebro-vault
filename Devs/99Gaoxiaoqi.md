@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [18, 16, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [19, 16, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,6 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "aster"
-    title: "aster"
-    description: "A local-first Electron browser with an embedded agent panel — clean-room implementation"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-16"
   - name: "wecom-alert-suite"
     title: "wecom-alert-suite"
     description: "WeCom (企业微信) local chat history read-only decrypt & query toolkit for Windows — agent skill included. For personal backup & security research only."
@@ -97,9 +89,17 @@ repos:
       - "wecom"
       - "wxsqlite3"
       - "wxwork"
-    stars_fact: 5
+    stars_fact: 8
     first_seen: null
-    last_push: "2026-10-16"
+    last_push: "2026-12-18"
+  - name: "aster"
+    title: "aster"
+    description: "A local-first Electron browser with an embedded agent panel — clean-room implementation"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-21"
   - name: "tabmcp"
     title: "tabmcp"
     description: "Behavior-aligned, independently written browser MCP core"

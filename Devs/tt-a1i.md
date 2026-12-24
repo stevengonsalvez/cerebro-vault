@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "26de699d3e5c651e"
   - "4d1450729e6ff44d"
-pushes_per_week: [10, 24, 21, 1, 14, 0, 0, 1, 3, 0, 2, 0, 0]
+pushes_per_week: [10, 26, 18, 1, 14, 0, 0, 1, 3, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -32,16 +32,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 76
+    pushes: 75
     distinct_repos: 12
-    active_days: 21
+    active_days: 20
     repos_not_owned: 10
     not_owned_basenames: 2
     not_owned_owners: 10
 automation:
   state: "clear"
-  push_per_day: 3.6190
-  repo_per_active_day: 0.5714
+  push_per_day: 3.7500
+  repo_per_active_day: 0.6000
   not_owned_ratio: 0.8333
   basename_concentration: 0.5000
   shapes: []
@@ -68,16 +68,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 76
+    pushes: 75
     distinct_repos: 12
-    pushes_per_repo: 6.3333
-    active_days: 21
+    pushes_per_repo: 6.2500
+    active_days: 20
     repos_not_owned: 10
     not_owned_basenames: 2
     not_owned_owners: 10
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "archify"
@@ -105,24 +105,17 @@ repos:
       - "software-architecture"
       - "system-design"
       - "visualization"
-    stars_fact: 111597
+    stars_fact: 113770
     first_seen: "2026-08-15T06:00:05.480092+00:00"
-    last_push: "2026-12-17"
-  - name: "simplify-codebase"
-    title: "simplify-codebase"
-    description: "Prove and remove accidental codebase complexity without breaking behavior."
-    language: "HTML"
-    topics:
-      - "agent-skills"
-      - "ai-agents"
-      - "code-quality"
-      - "codebase"
-      - "codex"
-      - "developer-tools"
-      - "refactoring"
-    stars_fact: 533
+    last_push: "2026-12-23"
+  - name: "html-canvas"
+    title: "html-canvas"
+    description: "Compare interactive HTML prototypes on a local canvas and share pinned feedback with your coding agent."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 295
     first_seen: null
-    last_push: "2026-09-04"
+    last_push: "2026-12-19"
   - name: "matt-skills-with-to-goal"
     title: "matt-skills-with-to-goal"
     description: "Planning → verifiable goals → fresh-session implementation for AI coding agents. Based on mattpocock/skills v1.1."
@@ -138,46 +131,53 @@ repos:
     stars_fact: 201
     first_seen: null
     last_push: "2026-10-30"
-  - name: "ascii-card-studio"
-    title: "ascii-card-studio"
-    description: "Turn your name, slogan, or logo into a living 3D ASCII card — donut.c in the browser"
-    language: "HTML"
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-09-04"
-  - name: "agent-worker"
-    title: "agent-worker"
-    description: "An Agent Skill to orchestrate local Codex, Claude Code, Qoder, Kimi, and Devin CLIs as background coding workers and cross-model reviewers with live progress and zero context bloat."
-    language: "Python"
+  - name: "hive"
+    title: "hive"
+    description: "Browser-native hive-mind for CLI coding agents — Claude Code, Codex, Gemini, and OpenCode collaborate as real PTY processes via a team protocol."
+    language: "TypeScript"
     topics:
-      - "agent-skills"
+      - "agent-orchestration"
+      - "ai-agents"
       - "claude-code"
+      - "cli"
       - "codex"
-      - "coding-agents"
-      - "devin"
-      - "kimi"
-      - "qoder"
-    stars_fact: 21
+      - "coding-agent"
+      - "developer-tools"
+      - "local-first"
+      - "multi-agent"
+      - "nodejs"
+      - "pty"
+      - "typescript"
+    stars_fact: 623
     first_seen: null
-    last_push: "2026-12-15"
-  - name: "awesome-skills"
-    title: "awesome-skills"
-    description: "Index of Agent Skills published under the awesome-skills GitHub organization."
-    language: null
+    last_push: "2026-12-20"
+  - name: "simplify-codebase"
+    title: "simplify-codebase"
+    description: "Prove and remove accidental codebase complexity without breaking behavior."
+    language: "HTML"
     topics:
       - "agent-skills"
       - "ai-agents"
-      - "claude-code"
+      - "code-quality"
+      - "codebase"
       - "codex"
-      - "skill-index"
+      - "developer-tools"
+      - "refactoring"
+    stars_fact: 535
+    first_seen: null
+    last_push: "2026-09-04"
+  - name: "pickup"
+    title: "pickup"
+    description: "Find and read local AI agent sessions across Codex, Claude Code, Antigravity, Qoder, Pi, Kimi Code, and Devin CLI."
+    language: "Python"
+    topics: []
     stars_fact: 5
     first_seen: null
-    last_push: "2026-10-03"
+    last_push: "2026-12-06"
 ---
 
 # tt-a1i
 
-76 pushes across 12 repositories on 21 active days in the last 90 days of public GitHub push activity.
+75 pushes across 12 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tt-a1i

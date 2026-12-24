@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "9e2ff10d772b1e71"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0]
@@ -100,7 +100,7 @@ repos:
       - "security-tools"
       - "static-analysis"
       - "supply-chain-security"
-    stars_fact: 875
+    stars_fact: 879
     first_seen: "2026-08-06T06:00:05.901982+00:00"
     last_push: "2026-12-04"
   - name: "airfreight-tms"
@@ -130,7 +130,7 @@ repos:
       - "svg-animation"
     stars_fact: 19
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
   - name: "awesome-gitskins"
     title: "awesome-gitskins"
     description: "A curated list of the best GitHub profile READMEs and portfolios made with GitSkins."

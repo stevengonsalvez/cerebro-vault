@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "576c6507cbdd1cf3"
   - "c87b77df69f1bb71"
-pushes_per_week: [7, 5, 4, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [6, 6, 3, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -31,16 +31,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 17
+    pushes: 16
     distinct_repos: 4
-    active_days: 11
+    active_days: 10
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.5455
-  repo_per_active_day: 0.3636
+  push_per_day: 1.6000
+  repo_per_active_day: 0.4000
   not_owned_ratio: 0.7500
   basename_concentration: 0.2500
   shapes: []
@@ -67,24 +67,39 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 17
+    pushes: 16
     distinct_repos: 4
-    pushes_per_repo: 4.2500
-    active_days: 11
+    pushes_per_repo: 4.0000
+    active_days: 10
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "herdr-browser"
+    title: "herdr-browser"
+    description: "Render a real Chromium view inside a Herdr pane and drive it over CDP."
+    language: "TypeScript"
+    topics:
+      - "browser"
+      - "browser-automation"
+      - "cdp"
+      - "chromium"
+      - "herdr-plugin"
+      - "kitty-graphics"
+      - "terminal"
+    stars_fact: 369
+    first_seen: null
+    last_push: "2026-08-22"
   - name: "pi-extensions"
     title: "pi-extensions"
     description: "Extensions for pi, the terminal-based coding agent"
     language: "TypeScript"
     topics: []
-    stars_fact: 589
+    stars_fact: 588
     first_seen: null
     last_push: "2026-12-12"
   - name: "unity-bridge"
@@ -103,21 +118,6 @@ repos:
     stars_fact: 85
     first_seen: null
     last_push: "2026-10-23"
-  - name: "herdr-browser"
-    title: "herdr-browser"
-    description: "Render a real Chromium view inside a Herdr pane and drive it over CDP."
-    language: "TypeScript"
-    topics:
-      - "browser"
-      - "browser-automation"
-      - "cdp"
-      - "chromium"
-      - "herdr-plugin"
-      - "kitty-graphics"
-      - "terminal"
-    stars_fact: 367
-    first_seen: null
-    last_push: "2026-08-22"
   - name: "claudify"
     title: "claudify"
     description: "AI-powered Spotify playlist generator using Claude API. Create personalized playlists from text prompts or transform your liked songs into curated collections. Seamlessly blends AI creativity with music discovery."
@@ -145,6 +145,6 @@ repos:
 
 # ogulcancelik
 
-17 pushes across 4 repositories on 11 active days in the last 90 days of public GitHub push activity.
+16 pushes across 4 repositories on 10 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ogulcancelik

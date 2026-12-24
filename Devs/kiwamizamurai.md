@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [4, 4, 6, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 5, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,79 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "dstv"
+    title: "dstv"
+    description: "Unofficial standalone viewer for the Nintendo DS TV one-seg tuner cartridge (NTR-016) on a modded DSi: live video, audio, program guide and captions. DS homebrew built with BlocksDS."
+    language: "C"
+    topics:
+      - "arib"
+      - "arm9"
+      - "blocksds"
+      - "c"
+      - "digital-tv"
+      - "dsi"
+      - "dsi-homebrew"
+      - "embedded"
+      - "homebrew"
+      - "isdb-t"
+      - "libnds"
+      - "nds"
+      - "nds-homebrew"
+      - "nintendo-ds"
+      - "nintendo-dsi"
+      - "one-seg"
+      - "reverse-engineering"
+      - "tv-tuner"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "tsumugi"
+    title: "tsumugi"
+    description: "Lightweight, type-safe workflow engine for Rust. Embed branching, retryable pipelines in your application without a database or server."
+    language: "Rust"
+    topics:
+      - "async"
+      - "dag"
+      - "elt"
+      - "embeddable"
+      - "etl"
+      - "orchestration"
+      - "pipeline"
+      - "rust"
+      - "state-machine"
+      - "tokio"
+      - "workflow"
+      - "workflow-engine"
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-09-24"
+  - name: "uvcctl"
+    title: "uvcctl"
+    description: "macOS CLI for UVC cameras: PTZ, zoom and exposure control, live preview with object detection, OCR and VLM overlays, and an MCP server"
+    language: "Swift"
+    topics:
+      - "avfoundation"
+      - "camera-control"
+      - "cli"
+      - "homebrew"
+      - "iokit"
+      - "macos"
+      - "mcp"
+      - "mcp-server"
+      - "model-context-protocol"
+      - "object-detection"
+      - "ocr"
+      - "ptz"
+      - "swift"
+      - "usb-camera"
+      - "uvc"
+      - "vision-framework"
+      - "vlm"
+      - "webcam"
+      - "yolo"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-21"
   - name: "boki-algebra-book"
     title: "boki-algebra-book"
     description: "A textbook that teaches university mathematics through double-entry bookkeeping, with the main theorems formalized in Lean 4."
@@ -145,53 +218,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-03"
-  - name: "llm-sakura"
-    title: "llm-sakura"
-    description: "LLM plugin for chat and embedding models hosted by Sakura Internet's Sakura AI Engine (さくらのAI Engine): GLM, DeepSeek, gpt-oss, Qwen, Kimi"
-    language: "Python"
-    topics:
-      - "cli"
-      - "datasette-llm"
-      - "deepseek"
-      - "embeddings"
-      - "generative-ai"
-      - "glm"
-      - "gpt-oss"
-      - "japanese"
-      - "kimi"
-      - "llm"
-      - "llm-cli"
-      - "llm-plugin"
-      - "openai-compatible"
-      - "python"
-      - "qwen"
-      - "sakura"
-      - "sakura-ai-engine"
-      - "sakura-internet"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "kiwamizamurai"
-    title: "kiwamizamurai"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "cctf"
-    title: "cctf"
-    description: "CTF (Capture The Flag) learning workspace with writeups and solution scripts"
-    language: "Python"
-    topics:
-      - "capture-the-flag"
-      - "ctf"
-      - "ctf-writeups"
-      - "cybersecurity"
-      - "security"
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-11-03"
 ---
 
 # kiwamizamurai

@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "4a45ac7a449df20e"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -87,9 +87,9 @@ repos:
       - "code-review"
       - "rust"
       - "tui"
-    stars_fact: 3796
+    stars_fact: 3829
     first_seen: "2026-07-31T06:00:07.664216+00:00"
-    last_push: "2026-12-16"
+    last_push: "2026-12-21"
   - name: "compression-golf"
     title: "compression-golf"
     description: "🏌️ a fun challenge to compress 1M rows to the smallest possible size"

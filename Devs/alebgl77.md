@@ -5,14 +5,16 @@ discovered_via: "fanout"
 discovered_via_all:
   - "fanout"
 provenance_repos:
+  - "addyosmani/agent-skills"
   - "AgriciDaniel/claude-seo"
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "4f795faf4eede06c"
-pushes_per_week: [4, 9, 7, 1, 4, 0, 0, 1, 1, 0, 0, 0, 0]
+  - "dae9f02535f7c22f"
+pushes_per_week: [6, 7, 7, 4, 1, 0, 0, 1, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -73,10 +75,36 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
-  - "provenance: 1 vault signal(s) — pass"
+  - "provenance: 2 vault signal(s) — pass"
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "verifyloop-study"
+    title: "verifyloop-study"
+    description: "What Does a Second Test Suite Catch? Paper, replication scripts and per-input results for 24 fault types and 26 historical fixes."
+    language: "TeX"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-19"
+  - name: "awesome-ai-architect"
+    title: "awesome-ai-architect"
+    description: "A self-updating, auto-classified map of the GenAI engineering stack: agents, MCP, memory, RAG, evals, LLMOps, AI security"
+    language: "Python"
+    topics:
+      - "ai-agents"
+      - "ai-engineering"
+      - "awesome"
+      - "awesome-list"
+      - "claude-code"
+      - "generative-ai"
+      - "github-actions"
+      - "llmops"
+      - "mcp"
+      - "rag"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-23"
   - name: "tierdecay"
     title: "tierdecay"
     description: "Use past coding results in each repository to identify tasks that a less expensive model can handle. Works with existing model routers."
@@ -101,7 +129,7 @@ repos:
       - "openai-codex"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-08"
+    last_push: "2026-12-20"
   - name: "open-shadow-ai"
     title: "open-shadow-ai"
     description: "Self-hosted discovery of AI tools across networks and devices. See which tools are installed and where there is evidence of actual use."
@@ -125,7 +153,7 @@ repos:
       - "shadow-ai"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-20"
   - name: "VerifyLoop"
     title: "VerifyLoop"
     description: "Run project checks after an AI coding agent edits files. Flag weakened test thresholds and request corrections when checks fail."
@@ -146,7 +174,7 @@ repos:
       - "verification"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-23"
   - name: "grafana-llmops-forge"
     title: "grafana-llmops-forge"
     description: "Generate Grafana dashboards and alerts from existing telemetry to investigate LLM costs, token usage and model quality."
@@ -174,50 +202,7 @@ repos:
       - "vllm"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-16"
-  - name: "claude-inc"
-    title: "claude-inc"
-    description: "Reusable workflows for Claude Code and other coding agents. Plan a release, review a design or resolve conflicting business data."
-    language: "Python"
-    topics:
-      - "agentic-ai"
-      - "agentic-workflow"
-      - "ai-agents"
-      - "ai-orchestration"
-      - "automation"
-      - "claude"
-      - "claude-code"
-      - "claude-code-plugin"
-      - "claude-skills"
-      - "developer-tools"
-      - "generative-ai"
-      - "llm"
-      - "multi-agent"
-      - "multi-agent-systems"
-      - "productivity"
-    stars_fact: 23
-    first_seen: null
-    last_push: "2026-12-15"
-  - name: "ai-factory"
-    title: "ai-factory"
-    description: "Review AI agent actions, inspect the evidence behind each decision and track model usage and token costs in one workspace."
-    language: "Python"
-    topics:
-      - "agent-orchestration"
-      - "ai-agents"
-      - "ai-governance"
-      - "digital-twin"
-      - "enterprise-ai"
-      - "fastapi"
-      - "human-in-the-loop"
-      - "kubernetes"
-      - "llmops"
-      - "model-context-protocol"
-      - "observability"
-      - "threejs"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-20"
 ---
 
 # alebgl77

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
@@ -81,17 +81,17 @@ repos:
   - name: "Kairos-IDE"
     title: "Kairos-IDE"
     description: "A context engine for coding agents. Kairos saves the decisions, rules and preferences you give one agent, then briefs the next with what matters for its task. Local-first workbench for Claude Code, Codex, Copilot, Gemini, Antigravity and Kimi. Alpha."
-    language: "JavaScript"
+    language: "TypeScript"
     topics: []
-    stars_fact: 28
+    stars_fact: 84
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-23"
   - name: "FocusQueue"
     title: "FocusQueue"
     description: "Focus Queue for managed agent workflows"
     language: "Swift"
     topics: []
-    stars_fact: 48
+    stars_fact: 50
     first_seen: null
     last_push: "2026-12-03"
   - name: "Mandarin-to-English-Transformer"

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [2, 4, 14, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 4, 14, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 20
-    distinct_repos: 5
-    active_days: 8
+    pushes: 19
+    distinct_repos: 4
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.5000
-  repo_per_active_day: 0.6250
+  push_per_day: 2.7143
+  repo_per_active_day: 0.5714
   not_owned_ratio: 0.0000
-  basename_concentration: 0.4000
+  basename_concentration: 0.5000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,18 +65,34 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 20
-    distinct_repos: 5
-    pushes_per_repo: 4.0000
-    active_days: 8
+    pushes: 19
+    distinct_repos: 4
+    pushes_per_repo: 4.7500
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "nailong-share"
+    title: "nailong-share"
+    description: "https://nailong-share.vercel.app/"
+    language: "Python"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "0-start-skill"
+    title: "0-start-skill"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-06-25"
   - name: "Naiwa-Gatekeeper"
     title: "Naiwa-Gatekeeper"
     description: "极简防摸鱼 Windows 桌面小组件：专注期间摸鱼超时，巨型奶蛙入场捧腹大笑提醒回归专注（Tauri v2 + Rust）"
@@ -85,14 +101,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-12"
-  - name: "nailong-share"
-    title: "nailong-share"
-    description: "https://nailong-share.vercel.app/"
-    language: "Astro"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-11"
   - name: "nailong-vault"
     title: "nailong-vault"
     description: "Curated local-first knowledge vault on Cloudflare D1 + Workers + Remote MCP"
@@ -117,18 +125,10 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-01"
-  - name: "harness-workers"
-    title: "harness-workers"
-    description: "External Coding Agent (Codex) orchestration & Git worktree isolation plugin for Akashic with background async job wakeup, thread resume, detached process-group cleanup & native sidebar UI"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-28"
 ---
 
 # CxHsin
 
-20 pushes across 5 repositories on 8 active days in the last 90 days of public GitHub push activity.
+19 pushes across 4 repositories on 7 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/CxHsin

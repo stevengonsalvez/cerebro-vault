@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [1, 3, 5, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 3, 5, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 16
+    pushes: 15
     distinct_repos: 7
-    active_days: 9
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.7778
-  repo_per_active_day: 0.7778
+  push_per_day: 1.8750
+  repo_per_active_day: 0.8750
   not_owned_ratio: 0.0000
   basename_concentration: 0.1429
   shapes: []
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 16
+    pushes: 15
     distinct_repos: 7
-    pushes_per_repo: 2.2857
-    active_days: 9
+    pushes_per_repo: 2.1429
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 9 active days in 90d — pass"
+  - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "kandle"
@@ -103,12 +103,12 @@ repos:
       - "trading"
       - "trading-tools"
       - "tradingview-alternative"
-    stars_fact: 79
+    stars_fact: 84
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-23"
   - name: "mudroom"
     title: "mudroom"
-    description: "Run Claude Code, Codex and other coding agents in a local VM on a clone of your project, then review their changes like a pull request. Mac app, CLI for Linux and Windows."
+    description: "Run Claude Code, Codex and other coding agents on a clone of your project, then review their changes like a pull request. The Mac app uses a Linux micro-VM; the Linux and Windows CLI uses Docker or Podman."
     language: "Swift"
     topics:
       - "ai-agents"
@@ -131,9 +131,9 @@ repos:
       - "swift"
       - "swiftui"
       - "virtualization"
-    stars_fact: 24
+    stars_fact: 25
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-24"
   - name: "boost"
     title: "boost"
     description: "Free, open source Mac menu bar app for memory and disk. See what uses your RAM, keep a week of history, pause idle apps, find large files, and uninstall cleanly. No network access."
@@ -159,12 +159,12 @@ repos:
       - "swiftui"
       - "system-monitor"
       - "uninstaller"
-    stars_fact: 32
+    stars_fact: 35
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-18"
   - name: "vesper"
     title: "vesper"
-    description: "All-in-one AI coding agent for your terminal and desktop. Plans, edits, checks its work, undoes, reviews diffs. MCP, skills, 17 providers or offline with Ollama."
+    description: "All-in-one AI coding agent for your terminal and desktop. Plans, edits, checks its work, undoes, reviews diffs. MCP, skills, 17 providers or local models through Ollama."
     language: "Python"
     topics:
       - "agent-harness"
@@ -189,47 +189,19 @@ repos:
       - "terminal"
     stars_fact: 6
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-23"
   - name: "SMUhub"
     title: "SMUhub"
-    description: "The private home of SMU students"
+    description: "Web platform for South Mediterranean University students: shared notes and past exams, Q&A, Campus Voice, events, rentals and XP. CS324 Group 5."
     language: "TypeScript"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-16"
-  - name: "narrata"
-    title: "narrata"
-    description: "Free, open-source alternative to Speechify. Reads PDFs, EPUBs and web pages aloud with word highlighting; the voice runs in your browser. Web app and Chrome extension."
-    language: "TypeScript"
-    topics:
-      - "accessibility"
-      - "chrome-extension"
-      - "dyslexia"
-      - "ebook-reader"
-      - "epub"
-      - "kokoro"
-      - "kokoro-tts"
-      - "local-first"
-      - "offline"
-      - "onnx"
-      - "pdf-reader"
-      - "piper-tts"
-      - "privacy"
-      - "pwa"
-      - "read-aloud"
-      - "speechify"
-      - "speechify-alternative"
-      - "text-to-speech"
-      - "tts"
-      - "webgpu"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-17"
 ---
 
 # Kernel-Hunter
 
-16 pushes across 7 repositories on 9 active days in the last 90 days of public GitHub push activity.
+15 pushes across 7 repositories on 8 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Kernel-Hunter

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [4, 8, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 9, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 19
+    pushes: 18
     distinct_repos: 2
-    active_days: 10
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.9000
-  repo_per_active_day: 0.2000
+  push_per_day: 2.0000
+  repo_per_active_day: 0.2222
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 19
+    pushes: 18
     distinct_repos: 2
-    pushes_per_repo: 9.5000
-    active_days: 10
+    pushes_per_repo: 9.0000
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 10 active days in 90d — pass"
+  - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "xcross"
@@ -100,9 +100,40 @@ repos:
       - "testflight"
       - "windows"
       - "xcode"
-    stars_fact: 245
+    stars_fact: 285
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-23"
+  - name: "evidence"
+    title: "evidence"
+    description: "Reactive facts, scoped effects and opt-in provenance for Dart."
+    language: "Dart"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "agy-openai"
+    title: "agy-openai"
+    description: "Use your ChatGPT plan in Antigravity CLI with native tool calls, streaming and OAuth. No binary patching."
+    language: "JavaScript"
+    topics:
+      - "antigravity"
+      - "antigravity-cli"
+      - "chatgpt"
+      - "cli"
+      - "oauth"
+      - "openai"
+      - "tool-calling"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-20"
+  - name: "xcross_gen_snapshot"
+    title: "xcross_gen_snapshot"
+    description: "Prebuilt iOS AOT gen_snapshot compilers for Linux and Windows hosts, used by xcross"
+    language: "Dart"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-12"
   - name: "typhon"
     title: "typhon"
     description: "Ahead-of-time compiler for a statically typed Python dialect. Python syntax, native binaries, built with Rust and LLVM."
@@ -123,14 +154,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-07"
-  - name: "xcross_gen_snapshot"
-    title: "xcross_gen_snapshot"
-    description: "Prebuilt iOS AOT gen_snapshot compilers for Linux and Windows hosts, used by xcross"
-    language: "Dart"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-12"
   - name: "jcode-maki-migrator"
     title: "jcode-maki-migrator"
     description: "Move local session history between Maki and Jcode with a Rust CLI"
@@ -144,42 +167,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-01"
-  - name: "cloudpayments_sdk"
-    title: "cloudpayments_sdk"
-    description: "CloudPayments for Flutter: card validation, cryptogram generation through the official native iOS and Android SDKs, the Payment API, and 3-D Secure in a native WebView."
-    language: "Dart"
-    topics:
-      - "acquiring"
-      - "cloudpayments"
-      - "cloudpayments-sdk"
-      - "dart"
-      - "dartlang"
-      - "flutter"
-      - "pay"
-      - "payments"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-07-26"
-  - name: "arxdeus_lints"
-    title: "arxdeus_lints"
-    description: "A strict, opinionated set of Dart and Flutter analysis options, adopted with one include line."
-    language: "Dart"
-    topics:
-      - "analysis-options"
-      - "analyzer"
-      - "dart"
-      - "dart-package"
-      - "flutter"
-      - "linter"
-      - "lints"
-      - "static-analysis"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-09-21"
 ---
 
 # arxdeus
 
-19 pushes across 2 repositories on 10 active days in the last 90 days of public GitHub push activity.
+18 pushes across 2 repositories on 9 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/arxdeus

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [18, 5, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [13, 5, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 26
-    distinct_repos: 8
-    active_days: 12
+    pushes: 21
+    distinct_repos: 7
+    active_days: 11
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.1667
-  repo_per_active_day: 0.6667
-  not_owned_ratio: 0.1250
-  basename_concentration: 0.1250
+  push_per_day: 1.9091
+  repo_per_active_day: 0.6364
+  not_owned_ratio: 0.1429
+  basename_concentration: 0.1429
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 26
-    distinct_repos: 8
-    pushes_per_repo: 3.2500
-    active_days: 12
+    pushes: 21
+    distinct_repos: 7
+    pushes_per_repo: 3.0000
+    active_days: 11
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "a2ui-compose"
@@ -179,6 +179,6 @@ repos:
 
 # uny
 
-26 pushes across 8 repositories on 12 active days in the last 90 days of public GitHub push activity.
+21 pushes across 7 repositories on 11 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/uny

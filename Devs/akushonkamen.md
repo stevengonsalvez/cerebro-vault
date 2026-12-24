@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [2, 2, 7, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 0, 7, 5, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "guoqi-jobs"
+    title: "guoqi-jobs"
+    description: "央国企招聘观察 · 公开岗位检索与统计"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
   - name: "QuotaRouter"
     title: "QuotaRouter"
     description: "Priority-ordered failover proxy for Anthropic-compatible Claude API backends. Auto-switches when rate-limited, respects user-set priority, with dashboard."

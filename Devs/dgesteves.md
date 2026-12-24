@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [0, 0, 41, 2, 17, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 4, 37, 10, 9, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -126,7 +126,7 @@ repos:
       - "typescript"
     stars_fact: 18
     first_seen: null
-    last_push: "2026-12-15"
+    last_push: "2026-12-23"
   - name: "ondocs"
     title: "ondocs"
     description: "Open-source Ask AI for your docs, with an MCP server for agents: cited answers on your own model key, from one static index built with your site. No vendor, no vector database. Starlight, Docusaurus and VitePress plugins, Next.js, or one script tag."
@@ -154,7 +154,7 @@ repos:
       - "withastro"
     stars_fact: 13
     first_seen: null
-    last_push: "2026-12-15"
+    last_push: "2026-12-22"
   - name: "sigil"
     title: "sigil"
     description: "The open proving ground for AI agent capabilities. Measure whether a skill, rule, hook or MCP server actually helps, scan it, seal it, and install it into Claude Code, Codex, Cursor, Copilot, Gemini CLI and OpenCode."
@@ -174,7 +174,7 @@ repos:
       - "skills"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-20"
   - name: ".github"
     title: ".github"
     description: "Default community files for @dgesteves's public repositories"
@@ -190,7 +190,7 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
 ---
 
 # dgesteves

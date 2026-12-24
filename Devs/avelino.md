@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "4138778ebbc75ba6"
 pushes_per_week: [0, 4, 12, 7, 0, 0, 1, 1, 1, 1, 0, 0, 0]
@@ -88,59 +88,9 @@ repos:
       - "golang"
       - "golang-library"
       - "hacktoberfest"
-    stars_fact: 200001
+    stars_fact: 201467
     first_seen: null
-    last_push: "2026-12-16"
-  - name: "mcp"
-    title: "mcp"
-    description: "CLI that turns MCP servers into terminal commands, single binary"
-    language: "Rust"
-    topics:
-      - "cli"
-      - "mcp"
-      - "mcp-server"
-    stars_fact: 87
-    first_seen: null
-    last_push: "2026-12-14"
-  - name: "avelino-outl"
-    title: "avelino-outl"
-    description: "Avelino's outl workspace structure and templates"
-    language: null
-    topics:
-      - "notes"
-      - "outl"
-      - "outliner"
-      - "templates"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-14"
-  - name: "mads"
-    title: "mads"
-    description: "Run your Google Ads account from a text file. Open source, built for real accounts that spend real money"
-    language: "Rust"
-    topics:
-      - "ad-management"
-      - "ad-manager"
-      - "ads"
-      - "campaign-management"
-      - "google-ads"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-12-16"
-  - name: "jbundle"
-    title: "jbundle"
-    description: "Package JVM applications (Clojure, Java) into self-contained binaries. No JVM installation required to run the output."
-    language: "Rust"
-    topics:
-      - "clojure"
-      - "graalvm"
-      - "graalvm-native-image"
-      - "jlink"
-      - "jvm"
-      - "rust"
-    stars_fact: 189
-    first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-23"
   - name: "awesome-racket"
     title: "awesome-racket"
     description: "A curated list of awesome Racket frameworks, libraries and software, maintained by Community"
@@ -152,9 +102,56 @@ repos:
       - "racket-lang"
       - "racket-language"
       - "racket-library"
-    stars_fact: 506
+    stars_fact: 507
     first_seen: null
     last_push: "2023-06-24"
+  - name: "outl-plugin-todoist"
+    title: "outl-plugin-todoist"
+    description: "Two-way sync between outl pages and Todoist projects"
+    language: "TypeScript"
+    topics:
+      - "outl"
+      - "outl-plugin"
+      - "outl-sync"
+      - "todoist"
+      - "todoist-sync"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "avelino"
+    title: "avelino"
+    description: "Hey, I'm Avelino! 👋"
+    language: null
+    topics:
+      - "avelino"
+      - "readme"
+      - "readme-profile"
+    stars_fact: 24
+    first_seen: null
+    last_push: "2026-04-01"
+  - name: "avelino-outl"
+    title: "avelino-outl"
+    description: "Avelino's outl workspace structure and templates"
+    language: null
+    topics:
+      - "notes"
+      - "outl"
+      - "outliner"
+      - "templates"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "mcp"
+    title: "mcp"
+    description: "CLI that turns MCP servers into terminal commands, single binary"
+    language: "Rust"
+    topics:
+      - "cli"
+      - "mcp"
+      - "mcp-server"
+    stars_fact: 87
+    first_seen: null
+    last_push: "2026-12-21"
 ---
 
 # avelino

@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "c954be1eb1223fa4"
   - "eb166180687b6629"
-pushes_per_week: [26, 16, 16, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [26, 14, 16, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -31,16 +31,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 64
+    pushes: 62
     distinct_repos: 17
-    active_days: 21
+    active_days: 20
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.0476
-  repo_per_active_day: 0.8095
+  push_per_day: 3.1000
+  repo_per_active_day: 0.8500
   not_owned_ratio: 0.0588
   basename_concentration: 0.0588
   shapes: []
@@ -67,18 +67,42 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 64
+    pushes: 62
     distinct_repos: 17
-    pushes_per_repo: 3.7647
-    active_days: 21
+    pushes_per_repo: 3.6471
+    active_days: 20
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "omarchy-plugin-grokbot-desktop"
+    title: "omarchy-plugin-grokbot-desktop"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 32
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "omarchy-theme-tokyo-liftoff"
+    title: "omarchy-theme-tokyo-liftoff"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 34
+    first_seen: null
+    last_push: "2026-12-05"
+  - name: "omarchy-iPhone-launcher"
+    title: "omarchy-iPhone-launcher"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-10-24"
   - name: "omarchy-noop"
     title: "omarchy-noop"
     description: "Native Rust + QML Omarchy shell plugin for WHOOP 4.0 over direct BLE — no subscription or cloud required"
@@ -103,34 +127,10 @@ repos:
     stars_fact: 3
     first_seen: null
     last_push: "2026-06-02"
-  - name: "omarchy-theme-cosmos"
-    title: "omarchy-theme-cosmos"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-12-08"
-  - name: "omarchy-tv-remote"
-    title: "omarchy-tv-remote"
-    description: "One Omarchy shell plugin for controlling an Omarchy TV from a Linux phone, tablet, laptop or desktop."
-    language: "C++"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-15"
-  - name: "omarchy-plugin-familiar-desktop"
-    title: "omarchy-plugin-familiar-desktop"
-    description: "Retiring Familiar Desktop for Omarchy. Feature development has ended; source and releases remain available. Read the EOL and migration guide before changing an existing installation. Core replacement availability depends on your Omarchy version/channel."
-    language: "QML"
-    topics: []
-    stars_fact: 90
-    first_seen: null
-    last_push: "2026-11-06"
 ---
 
 # tcballard
 
-64 pushes across 17 repositories on 21 active days in the last 90 days of public GitHub push activity.
+62 pushes across 17 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tcballard

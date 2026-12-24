@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "635453fe3b6ecc12"
 pushes_per_week: [0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -78,24 +78,6 @@ reasons:
   - "activity: 2 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
-  - name: "awesome-hermes-agent"
-    title: "awesome-hermes-agent"
-    description: "Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent."
-    language: null
-    topics:
-      - "agent-skills"
-      - "ai-agents"
-      - "ai-tools"
-      - "awesome"
-      - "awesome-list"
-      - "hermes-agent"
-      - "mcp"
-      - "memory"
-      - "nous-research"
-      - "skills"
-    stars_fact: 6165
-    first_seen: null
-    last_push: "2026-12-07"
   - name: "council-of-high-intelligence"
     title: "council-of-high-intelligence"
     description: "Structured multi-perspective deliberation for hard decisions. Run full councils, focused triads, or duo debates across Claude Code, Codex, Gemini CLI, and OpenCode."
@@ -115,55 +97,73 @@ repos:
       - "opencode"
       - "prompt-engineering"
       - "structured-debate"
-    stars_fact: 5044
+    stars_fact: 5096
     first_seen: "2026-06-30T06:00:04.278254+00:00"
-    last_push: "2026-12-14"
-  - name: "unmachined"
-    title: "unmachined"
-    description: "Anti-AI-slop agent skill: makes text read written and UI look made, not generated. Deterministic scanners + severity-tiered tell catalogs."
-    language: "Python"
-    topics:
-      - "ai-writing"
-      - "anti-slop"
-      - "claude-code"
-      - "llm"
-      - "skill"
-    stars_fact: 15
-    first_seen: null
-    last_push: "2026-12-03"
-  - name: "awesome-agent-cortex"
-    title: "awesome-agent-cortex"
-    description: "Curated map of AI agent frameworks, protocols, runtimes, skills, memory, identity, security, evaluation, and commerce."
-    language: "JavaScript"
-    topics:
-      - "agent-memory"
-      - "agent-security"
-      - "agentic-ai"
-      - "ai-agents"
-      - "awesome"
-      - "awesome-list"
-      - "knowledge-graphs"
-      - "mcp"
-      - "solana"
-    stars_fact: 242
-    first_seen: null
-    last_push: "2026-12-10"
-  - name: "openclaw-to-hermes"
-    title: "openclaw-to-hermes"
-    description: "Migrate from OpenClaw to Hermes Agent — complete, battle-tested migration tool"
-    language: "Python"
-    topics: []
-    stars_fact: 41
-    first_seen: null
-    last_push: "2026-12-01"
-  - name: "llmquota"
-    title: "llmquota"
-    description: "Fun terminal roster for Claude / Codex / Cursor / Grok rate limits"
+    last_push: "2026-12-21"
+  - name: "solana-pq-readiness"
+    title: "solana-pq-readiness"
+    description: "Post-quantum readiness index for 116 Solana repositories: validators, wallets, SDKs and programs"
     language: "TypeScript"
     topics: []
-    stars_fact: 55
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-24"
+  - name: "agent-security"
+    title: "agent-security"
+    description: "Scan repos for hidden malware, leaked secrets, and supply-chain worms like PolinRider before you install or publish. Safety gates for AI coding agents."
+    language: "Shell"
+    topics:
+      - "agent-security"
+      - "github-cli"
+      - "prompt-injection"
+      - "secret-scanning"
+      - "supply-chain-security"
+    stars_fact: 11
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "solana-txv2"
+    title: "solana-txv2"
+    description: "Read and write Solana V2 transactions (SIMD-0759) with ML-DSA-44 signers in TypeScript. No dependencies."
+    language: "JavaScript"
+    topics:
+      - "ml-dsa"
+      - "post-quantum"
+      - "solana"
+      - "typescript"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "awesome-hermes-agent"
+    title: "awesome-hermes-agent"
+    description: "Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent."
+    language: null
+    topics:
+      - "agent-skills"
+      - "ai-agents"
+      - "ai-tools"
+      - "awesome"
+      - "awesome-list"
+      - "hermes-agent"
+      - "mcp"
+      - "memory"
+      - "nous-research"
+      - "skills"
+    stars_fact: 6190
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "hermes-bot-starter"
+    title: "hermes-bot-starter"
+    description: "Starter templates for Hermes Agent Bot Mode. Not a runtime."
+    language: "Shell"
+    topics:
+      - "ai-agents"
+      - "bot-mode"
+      - "hermes-agent"
+      - "nous-research"
+      - "starter"
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-08-31"
 ---
 
 # 0xNyk

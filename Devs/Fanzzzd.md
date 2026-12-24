@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [0, 2, 28, 5, 13, 0, 1, 2, 2, 0, 3, 2, 0]
+pushes_per_week: [0, 2, 28, 5, 13, 1, 0, 2, 2, 0, 3, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -102,13 +102,13 @@ repos:
       - "model-context-protocol"
       - "rust"
       - "virtual-display"
-    stars_fact: 30
+    stars_fact: 41
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
   - name: "repo-wizard"
     title: "repo-wizard"
     description: "A professional tool to safely and efficiently apply LLM-suggested code changes to your local codebase in a controllable, reviewable way."
-    language: "TypeScript"
+    language: "Rust"
     topics:
       - "code-generator"
       - "desktop-app"
@@ -120,7 +120,32 @@ repos:
       - "vite"
     stars_fact: 339
     first_seen: null
-    last_push: "2026-03-03"
+    last_push: "2026-12-24"
+  - name: "erainfra"
+    title: "erainfra"
+    description: "EraInfra: a self-hosted CI fleet for GitHub Actions"
+    language: "Go"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "alchemy-aliyun"
+    title: "alchemy-aliyun"
+    description: "Alibaba Cloud (Aliyun) provider for Alchemy v2 and Effect v4: OSS, VPC, RDS Serverless PostgreSQL, Function Compute 3.0, AliDNS, and encrypted OSS state."
+    language: "TypeScript"
+    topics:
+      - "alchemy"
+      - "alibaba-cloud"
+      - "alidns"
+      - "aliyun"
+      - "effect"
+      - "function-compute"
+      - "iac"
+      - "oss"
+      - "rds"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
   - name: "eramesh-releases"
     title: "eramesh-releases"
     description: "Signed public releases and auto-update feed for EraMesh"
@@ -137,22 +162,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-02"
-  - name: "convex-localfirst"
-    title: "convex-localfirst"
-    description: "DX-first local-first framework for Convex — optimistic, offline-capable React hooks with Convex as the source of truth."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-07-23"
-  - name: "skills"
-    title: "skills"
-    description: "Agent skills for running AI judge gates over real projects"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-21"
 ---
 
 # Fanzzzd

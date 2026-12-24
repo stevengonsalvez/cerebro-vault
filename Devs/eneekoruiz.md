@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [11, 7, 6, 4, 3, 0, 1, 0, 3, 0, 0, 0, 0]
+pushes_per_week: [11, 8, 5, 5, 2, 1, 0, 0, 3, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -86,7 +86,7 @@ repos:
       - "webaudio"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-24"
   - name: "gallery-organizer"
     title: "gallery-organizer"
     description: "Visor y organizador local de fotos y vídeos con FastAPI, OpenCV, extracción EXIF y agrupación facial."
@@ -104,7 +104,7 @@ repos:
       - "nextjs"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-23"
   - name: "revista"
     title: "revista"
     description: "Revista y plataforma digital para la marca de eventos RAK$ desarrollada con Next.js, React Three Fiber (3D) y Sanity CMS."
@@ -113,7 +113,7 @@ repos:
       - "nextjs"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-22"
   - name: "regla"
     title: "regla"
     description: "PWA y app móvil con Capacitor para registro del ciclo y bienestar con almacenamiento local privado."
@@ -122,7 +122,7 @@ repos:
       - "pwa"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-22"
   - name: "recordatorios"
     title: "recordatorios"
     description: "PWA de gestión de tareas y recordatorios offline-first con React, TypeScript, IndexedDB y backend Express."
@@ -131,7 +131,7 @@ repos:
       - "offline-first"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-05"
+    last_push: "2026-12-23"
 ---
 
 # eneekoruiz

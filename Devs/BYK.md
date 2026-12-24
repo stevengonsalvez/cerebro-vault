@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [24, 19, 6, 2, 1, 0, 1, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [25, 17, 5, 2, 1, 1, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 54
+    pushes: 52
     distinct_repos: 10
-    active_days: 23
+    active_days: 22
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.3478
-  repo_per_active_day: 0.4348
+  push_per_day: 2.3636
+  repo_per_active_day: 0.4545
   not_owned_ratio: 0.7000
   basename_concentration: 0.1000
   shapes: []
@@ -65,26 +65,18 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 54
+    pushes: 52
     distinct_repos: 10
-    pushes_per_repo: 5.4000
-    active_days: 23
+    pushes_per_repo: 5.2000
+    active_days: 22
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "readwise-full-content"
-    title: "readwise-full-content"
-    description: "Firefox extension that enriches Readwise Reader with full article content from paywalled sites"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-12-04"
   - name: "loreai"
     title: "loreai"
     description: "Your AI never starts over. Lore keeps sessions coherent for days and millions of tokens — no lossy summary that wipes your file paths and decisions — and turns every session into compounding memory across tools, providers, and (soon) your team. No context files. No workflow changes."
@@ -93,9 +85,17 @@ repos:
       - "ai-agents"
       - "context-management"
       - "memory"
-    stars_fact: 138
+    stars_fact: 139
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
+  - name: "readwise-full-content"
+    title: "readwise-full-content"
+    description: "Firefox extension that enriches Readwise Reader with full article content from paywalled sites"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-04"
   - name: "jev-mcp"
     title: "jev-mcp"
     description: "An eval-first MCP server for TypeSafe's Jev, a System One model that returns typed judgments (noul, choice, score) with probabilities instead of generated text."
@@ -132,6 +132,6 @@ repos:
 
 # BYK
 
-54 pushes across 10 repositories on 23 active days in the last 90 days of public GitHub push activity.
+52 pushes across 10 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/BYK

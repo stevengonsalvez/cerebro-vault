@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [1, 0, 3, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 2, 1, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,29 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "heartrate"
+    title: "heartrate"
+    description: "Simple real time visualisation of the execution of a Python program."
+    language: "Python"
+    topics:
+      - "debugger"
+      - "python"
+      - "visualization"
+    stars_fact: 1839
+    first_seen: null
+    last_push: "2021-11-13"
+  - name: "futurecoder"
+    title: "futurecoder"
+    description: "100% free and interactive Python course for beginners"
+    language: "Python"
+    topics:
+      - "education"
+      - "learning"
+      - "learning-by-doing"
+      - "python"
+    stars_fact: 1573
+    first_seen: null
+    last_push: "2026-05-09"
   - name: "snoop"
     title: "snoop"
     description: "A powerful set of Python debugging tools, based on PySnooper"
@@ -90,29 +113,6 @@ repos:
     stars_fact: 1463
     first_seen: null
     last_push: "2026-12-10"
-  - name: "futurecoder"
-    title: "futurecoder"
-    description: "100% free and interactive Python course for beginners"
-    language: "Python"
-    topics:
-      - "education"
-      - "learning"
-      - "learning-by-doing"
-      - "python"
-    stars_fact: 1571
-    first_seen: null
-    last_push: "2026-05-09"
-  - name: "heartrate"
-    title: "heartrate"
-    description: "Simple real time visualisation of the execution of a Python program."
-    language: "Python"
-    topics:
-      - "debugger"
-      - "python"
-      - "visualization"
-    stars_fact: 1840
-    first_seen: null
-    last_push: "2021-11-13"
   - name: "birdseye"
     title: "birdseye"
     description: "Graphical Python debugger which lets you easily view the values of all evaluated expressions"

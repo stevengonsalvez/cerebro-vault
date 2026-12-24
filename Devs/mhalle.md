@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [12, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [12, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,12 +82,20 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "spl-knee-atlas"
+    title: "spl-knee-atlas"
+    description: "SPL Knee Atlas"
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2016-12-23"
   - name: "spl-brain-atlas"
     title: "spl-brain-atlas"
     description: "Draft of the SPL Multi-modal brain atlas"
     language: null
     topics: []
-    stars_fact: 23
+    stars_fact: 24
     first_seen: null
     last_push: "2017-12-12"
   - name: "haversack"
@@ -97,7 +105,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-22"
   - name: "oabrowser"
     title: "oabrowser"
     description: "WebGL-based anatomy atlas browser"
@@ -121,15 +129,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-13"
-  - name: "qtilab"
-    title: "qtilab"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-07"
+    last_push: "2026-12-20"
 ---
 
 # mhalle

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "0388a4f55f4206c8"
   - "04567b42b2d69636"
@@ -71,7 +71,7 @@ provenance:
   - "f810fa430d585988"
   - "f8edf485bd740dbb"
   - "fdbc306787800d20"
-pushes_per_week: [35, 86, 62, 61, 60, 1, 2, 1, 11, 0, 3, 6, 0]
+pushes_per_week: [47, 80, 55, 78, 43, 3, 0, 1, 11, 0, 3, 6, 0]
 windows:
   "7d":
     pushes: 0
@@ -88,16 +88,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 328
+    pushes: 327
     distinct_repos: 25
-    active_days: 39
+    active_days: 38
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 8.4103
-  repo_per_active_day: 0.6410
+  push_per_day: 8.6053
+  repo_per_active_day: 0.6579
   not_owned_ratio: 0.0800
   basename_concentration: 0.0800
   shapes: []
@@ -124,18 +124,26 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 328
+    pushes: 327
     distinct_repos: 25
-    pushes_per_repo: 13.1200
-    active_days: 39
+    pushes_per_repo: 13.0800
+    active_days: 38
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 60 vault signal(s) — pass"
-  - "activity: 39 active days in 90d — pass"
+  - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "rbe-image"
+    title: "rbe-image"
+    description: "Minimal container image for Bazel remote execution, built with Bazel"
+    language: "Starlark"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
   - name: "public-inbox"
     title: "public-inbox"
     description: null
@@ -156,6 +164,6 @@ repos:
 
 # tamird
 
-328 pushes across 25 repositories on 39 active days in the last 90 days of public GitHub push activity.
+327 pushes across 25 repositories on 38 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tamird

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "6d3bd03b49986330"
 pushes_per_week: [0, 1, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -102,7 +102,7 @@ repos:
       - "text-to-video"
       - "video-generation"
       - "video-production"
-    stars_fact: 287
+    stars_fact: 294
     first_seen: null
     last_push: "2026-07-14"
   - name: "Crucix"
@@ -113,28 +113,32 @@ repos:
       - "ai"
       - "intelligence"
       - "osint"
-    stars_fact: 12283
+    stars_fact: 12301
     first_seen: null
     last_push: "2026-05-20"
-  - name: "Resonant"
-    title: "Resonant"
-    description: "Free, local AI music studio for Windows—generate songs, play instruments, arrange, mix, export WAV, and connect Codex or Claude through MCP."
-    language: "TypeScript"
+  - name: "OpenFusion"
+    title: "OpenFusion"
+    description: "Multi-model routing for any AI coding agent: send each task to the cheapest model that can do it well. Works with Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, Antigravity, OpenCode."
+    language: "Python"
     topics:
-      - "ace-step"
-      - "ai-music"
-      - "digital-audio-workstation"
-      - "electron"
-      - "generative-music"
-      - "mcp"
-      - "model-context-protocol"
-      - "music-production"
-      - "open-source"
-      - "typescript"
-      - "windows"
-    stars_fact: 188
+      - "agent-orchestration"
+      - "ai-agents"
+      - "antigravity"
+      - "claude-code"
+      - "codex"
+      - "coding-agent"
+      - "cursor"
+      - "gemini-cli"
+      - "github-copilot"
+      - "llm"
+      - "model-routing"
+      - "multi-model"
+      - "opencode"
+      - "python"
+      - "subagents"
+    stars_fact: 23
     first_seen: null
-    last_push: "2026-08-07"
+    last_push: "2026-10-29"
   - name: "PhantomReach"
     title: "PhantomReach"
     description: "Free, open-source local business intelligence audits for marketers and agencies. Run on your machine with real public data, and agentic workflow"
@@ -157,17 +161,28 @@ repos:
       - "seo"
       - "sqlite"
       - "typescript"
-    stars_fact: 76
+    stars_fact: 77
     first_seen: null
     last_push: "2026-06-27"
-  - name: "BreakoutAnalysis"
-    title: "BreakoutAnalysis"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 289
+  - name: "Resonant"
+    title: "Resonant"
+    description: "Free, local AI music studio for Windows—generate songs, play instruments, arrange, mix, export WAV, and connect Codex or Claude through MCP."
+    language: "TypeScript"
+    topics:
+      - "ace-step"
+      - "ai-music"
+      - "digital-audio-workstation"
+      - "electron"
+      - "generative-music"
+      - "mcp"
+      - "model-context-protocol"
+      - "music-production"
+      - "open-source"
+      - "typescript"
+      - "windows"
+    stars_fact: 189
     first_seen: null
-    last_push: "2026-02-23"
+    last_push: "2026-08-07"
   - name: "OptionsCanvas"
     title: "OptionsCanvas"
     description: "Stop getting your stops hunted. SL/TP never touch your broker - only fires when the underlying actually breaches your level. And skip the options chain: drag your levels on the chart, we auto-pick the strike + DTE + contracts. The first open-source platform that does both."
@@ -189,7 +204,7 @@ repos:
       - "self-hosted"
       - "trading-platform"
       - "vanilla-js"
-    stars_fact: 73
+    stars_fact: 74
     first_seen: null
     last_push: "2026-05-28"
 ---

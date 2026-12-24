@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
   - "b3a86eabb5b1d17b"
@@ -78,7 +78,15 @@ reasons:
   - "provenance: 2 vault signal(s) — pass"
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "bob-rattle-bootstrap"
+    title: "bob-rattle-bootstrap"
+    description: "Reproducible build of the public Rattle compiler used to verify Bob."
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-20"
 ---
 
 # GamerDubz

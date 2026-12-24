@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [24, 1, 21, 14, 4, 0, 0, 0, 3, 0, 0, 0, 0]
+pushes_per_week: [22, 9, 13, 18, 0, 0, 0, 0, 3, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 67
+    pushes: 65
     distinct_repos: 4
-    active_days: 16
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.1875
-  repo_per_active_day: 0.2500
+  push_per_day: 4.3333
+  repo_per_active_day: 0.2667
   not_owned_ratio: 0.0000
   basename_concentration: 0.2500
   shapes: []
@@ -65,18 +65,58 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 67
+    pushes: 65
     distinct_repos: 4
-    pushes_per_repo: 16.7500
-    active_days: 16
+    pushes_per_repo: 16.2500
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "sqlite-mcp"
+    title: "sqlite-mcp"
+    description: "Read-only MCP server for SQLite databases kept by local apps"
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "mcpx"
+    title: "mcpx"
+    description: "Call MCP server tools from the shell, with flags generated from their schemas"
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "jeopardy"
+    title: "jeopardy"
+    description: "Wrap any shell command to play the Jeopardy theme while it runs"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 15
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "fast-luhn"
+    title: "fast-luhn"
+    description: "A fast Luhn algorithm for validating credit cards"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 78
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "snakecase-keys"
+    title: "snakecase-keys"
+    description: "Convert an object's keys to snake case"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 197
+    first_seen: null
+    last_push: "2026-12-23"
   - name: "postgres-interval"
     title: "postgres-interval"
     description: "Parse Postgres interval columns"
@@ -86,51 +126,11 @@ repos:
       - "postgresql"
     stars_fact: 40
     first_seen: null
-    last_push: "2026-12-05"
-  - name: "postgres-date"
-    title: "postgres-date"
-    description: "Postgres date column parser"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 19
-    first_seen: null
-    last_push: "2026-02-08"
-  - name: "postgres-bytea"
-    title: "postgres-bytea"
-    description: "Postgres bytea parser"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 14
-    first_seen: null
-    last_push: "2025-12-17"
-  - name: "postgres-array"
-    title: "postgres-array"
-    description: "Parse postgres array columns"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 24
-    first_seen: null
-    last_push: "2025-03-06"
-  - name: "oxlint-config"
-    title: "oxlint-config"
-    description: "Shared oxlint configuration"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-14"
-  - name: "renovate-config"
-    title: "renovate-config"
-    description: "Shared Renovate presets"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-23"
 ---
 
 # bendrucker
 
-67 pushes across 4 repositories on 16 active days in the last 90 days of public GitHub push activity.
+65 pushes across 4 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/bendrucker

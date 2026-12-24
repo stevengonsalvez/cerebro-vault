@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "f135712f91f710c6"
 pushes_per_week: [2, 0, 0, 0, 0, 0, 0, 2, 2, 0, 1, 0, 0]
@@ -78,14 +78,33 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "tmux-restore"
+    title: "tmux-restore"
+    description: "Reboot-proof tmux: every session, layout and scrollback comes back, and Claude Code, Codex, Gemini CLI, opencode and pi reopen the conversations they were in."
+    language: "Shell"
+    topics:
+      - "claude-code"
+      - "codex"
+      - "coding-agents"
+      - "gemini-cli"
+      - "linux"
+      - "opencode"
+      - "systemd"
+      - "tmux"
+      - "tmux-plugin"
+      - "tmux-plugins"
+      - "tmux-resurrect"
+    stars_fact: 86
+    first_seen: "2026-11-07T07:01:18.877927+00:00"
+    last_push: "2026-11-24"
   - name: "markovinoff"
     title: "markovinoff"
     description: "Video textures for sound: a performance video, rerouted along a Markov chain of moments that sound alike."
-    language: "Python"
+    language: "JavaScript"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-18"
   - name: "chess-robot"
     title: "chess-robot"
     description: "CS180/280A final project website: a long-arm SO-101 that plays real chess"
@@ -93,7 +112,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-18"
   - name: "acute-therapeutic-gap-dashboard"
     title: "acute-therapeutic-gap-dashboard"
     description: "Acute Therapeutic Gap Dashboard — frontier-vs-generic standard of care for acute conditions, on real cross-verified FDA + literature data."
@@ -126,26 +145,7 @@ repos:
       - "slurm"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-17"
-  - name: "tmux-restore"
-    title: "tmux-restore"
-    description: "Reboot-proof tmux: every session, layout and scrollback comes back, and Claude Code, Codex, Gemini CLI, opencode and pi reopen the conversations they were in."
-    language: "Shell"
-    topics:
-      - "claude-code"
-      - "codex"
-      - "coding-agents"
-      - "gemini-cli"
-      - "linux"
-      - "opencode"
-      - "systemd"
-      - "tmux"
-      - "tmux-plugin"
-      - "tmux-plugins"
-      - "tmux-resurrect"
-    stars_fact: 84
-    first_seen: "2026-11-07T07:01:18.877927+00:00"
-    last_push: "2026-11-24"
+    last_push: "2026-12-23"
   - name: "raw-materials-atlas"
     title: "raw-materials-atlas"
     description: "Raw Materials Atlas — local Tauri desktop app for first-principles hardware design"

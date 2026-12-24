@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [39, 71, 56, 43, 13, 1, 3, 6, 5, 0, 1, 0, 0]
+pushes_per_week: [49, 53, 55, 48, 8, 2, 2, 6, 5, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
-    distinct_repos: 2
-    active_days: 2
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 238
+    pushes: 229
     distinct_repos: 22
-    active_days: 36
+    active_days: 35
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.6111
-  repo_per_active_day: 0.6111
+  push_per_day: 6.5429
+  repo_per_active_day: 0.6286
   not_owned_ratio: 0.4545
   basename_concentration: 0.0455
   shapes: []
@@ -57,43 +57,26 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
-    distinct_repos: 2
-    pushes_per_repo: 1.5000
-    active_days: 2
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 238
+    pushes: 229
     distinct_repos: 22
-    pushes_per_repo: 10.8182
-    active_days: 36
+    pushes_per_repo: 10.4091
+    active_days: 35
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 36 active days in 90d — pass"
+  - "activity: 35 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "glasses-platform"
-    title: "glasses-platform"
-    description: "Your own Hermes agent on smart glasses and voice devices: it sees what you see, answers by voice, and reminds you."
-    language: "Python"
-    topics:
-      - "ai-agent"
-      - "ai-glasses"
-      - "hermes"
-      - "hermes-agent"
-      - "hermes-plugin"
-      - "ray-ban-meta"
-      - "smart-glasses"
-      - "voice-assistant"
-      - "wearables"
-    stars_fact: 10
-    first_seen: null
-    last_push: "2026-11-21"
   - name: "hermes-plan-mode"
     title: "hermes-plan-mode"
     description: "Plan mode for Hermes Agent: it explores read-only and writes a plan, and its edit tools stay blocked until you approve."
@@ -105,9 +88,9 @@ repos:
       - "hermes-agent"
       - "hermes-plugin"
       - "plan-mode"
-    stars_fact: 1290
+    stars_fact: 1281
     first_seen: null
-    last_push: "2026-11-28"
+    last_push: "2026-12-23"
   - name: "hermes-personal-assistant"
     title: "hermes-personal-assistant"
     description: "Your Hermes agent runs errands on the real sites, fills every field, and stops at the last button until you say yes."
@@ -119,9 +102,9 @@ repos:
       - "hermes-plugin"
       - "personal-assistant"
       - "travel"
-    stars_fact: 408
+    stars_fact: 405
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-24"
   - name: "hermes-teammates"
     title: "hermes-teammates"
     description: "Give your Hermes agent a fixed team: named teammates with roles, follow-ups that keep context, and a Kanban review lane."
@@ -135,9 +118,42 @@ repos:
       - "kanban"
       - "multi-agent"
       - "subagents"
-    stars_fact: 216
+    stars_fact: 219
     first_seen: null
     last_push: "2026-12-01"
+  - name: "boardstate-hermes-plugin"
+    title: "boardstate-hermes-plugin"
+    description: "From one ask, your Hermes agent builds a live board of KPIs, tables and charts, and keeps it current as plans change."
+    language: "JavaScript"
+    topics:
+      - "agent"
+      - "ai-agent"
+      - "dashboard"
+      - "hermes"
+      - "hermes-agent"
+      - "hermes-plugin"
+      - "mcp"
+      - "widgets"
+    stars_fact: 17
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "ai-emotion-chip"
+    title: "ai-emotion-chip"
+    description: "Your Hermes agent decides how to say it: the sighs, whispers and pauses it writes, voiced by ElevenLabs or Fish Audio."
+    language: "Python"
+    topics:
+      - "ai-agent"
+      - "elevenlabs"
+      - "emotion"
+      - "fish-audio"
+      - "hermes"
+      - "hermes-agent"
+      - "hermes-plugin"
+      - "tts"
+      - "voice"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-24"
   - name: "boardstate"
     title: "boardstate"
     description: "Your dashboard is data. Any AI can build it; any human can edit it. A protocol + runtime for agent-composable dashboards — layout-as-data, one guarded control plane, sandboxed agent-authored widgets, MCP server included."
@@ -152,21 +168,13 @@ repos:
       - "sandbox"
       - "typescript"
       - "web-components"
-    stars_fact: 73
+    stars_fact: 75
     first_seen: null
     last_push: "2026-11-14"
-  - name: "hermes-plugin-first-words"
-    title: "hermes-plugin-first-words"
-    description: "Hermes Agent plugin: reminds the model to briefly announce tool work before making tool calls."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-12"
 ---
 
 # 100yenadmin
 
-238 pushes across 22 repositories on 36 active days in the last 90 days of public GitHub push activity.
+229 pushes across 22 repositories on 35 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/100yenadmin

@@ -11,19 +11,19 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "0a8884baa5f55aa6"
   - "2a7f0fddd2dac162"
-pushes_per_week: [99, 175, 126, 85, 129, 0, 2, 11, 19, 2, 7, 14, 0]
+pushes_per_week: [103, 173, 122, 116, 98, 0, 2, 11, 19, 3, 10, 10, 0]
 windows:
   "7d":
-    pushes: 3
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 23
     distinct_repos: 10
@@ -32,7 +32,7 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 10
   "90d":
-    pushes: 669
+    pushes: 667
     distinct_repos: 36
     active_days: 48
     repos_not_owned: 35
@@ -40,7 +40,7 @@ windows:
     not_owned_owners: 32
 automation:
   state: "clear"
-  push_per_day: 13.9375
+  push_per_day: 13.8958
   repo_per_active_day: 0.7500
   not_owned_ratio: 0.9722
   basename_concentration: 0.8889
@@ -61,20 +61,20 @@ automation:
       - "abena07/orca"
       - "alksv1/orca"
       - "AmoabaKelvin/orca"
-      - "anajuliabit/orca"
       - "apple-ouyang/orca"
+      - "audichuang/orca"
     upstreams:
       - "stablyai/orca"
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
-    distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 23
     distinct_repos: 10
@@ -84,9 +84,9 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 10
   "90d":
-    pushes: 669
+    pushes: 667
     distinct_repos: 36
-    pushes_per_repo: 18.5833
+    pushes_per_repo: 18.5278
     active_days: 48
     repos_not_owned: 35
     not_owned_basenames: 5
@@ -148,6 +148,6 @@ repos:
 
 # nwparker
 
-669 pushes across 36 repositories on 48 active days in the last 90 days of public GitHub push activity.
+667 pushes across 36 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nwparker

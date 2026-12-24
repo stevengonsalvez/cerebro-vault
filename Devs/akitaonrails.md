@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "4138778ebbc75ba6"
   - "f135712f91f710c6"
-pushes_per_week: [29, 11, 44, 14, 26, 0, 0, 0, 2, 0, 0, 0, 0]
+pushes_per_week: [31, 9, 42, 17, 23, 0, 0, 0, 2, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -32,16 +32,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 126
+    pushes: 124
     distinct_repos: 33
-    active_days: 27
+    active_days: 26
     repos_not_owned: 9
     not_owned_basenames: 2
     not_owned_owners: 9
 automation:
   state: "clear"
-  push_per_day: 4.6667
-  repo_per_active_day: 1.2222
+  push_per_day: 4.7692
+  repo_per_active_day: 1.2692
   not_owned_ratio: 0.2727
   basename_concentration: 0.2727
   shapes: []
@@ -68,16 +68,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 126
+    pushes: 124
     distinct_repos: 33
-    pushes_per_repo: 3.8182
-    active_days: 27
+    pushes_per_repo: 3.7576
+    active_days: 26
     repos_not_owned: 9
     not_owned_basenames: 2
     not_owned_owners: 9
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 27 active days in 90d — pass"
+  - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ai-memory"
@@ -85,9 +85,33 @@ repos:
     description: "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors"
     language: "Rust"
     topics: []
-    stars_fact: 17068
+    stars_fact: 17287
     first_seen: "2026-08-18T06:00:11.655353+00:00"
-    last_push: "2026-12-17"
+    last_push: "2026-12-23"
+  - name: "my-skills"
+    title: "my-skills"
+    description: "akitaonrails' personal skills (not tailored for general usage)"
+    language: "Python"
+    topics: []
+    stars_fact: 378
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "infinite-pc"
+    title: "infinite-pc"
+    description: "Inspired by Infinite Mac, but for vintage PC and old OS's like MS-DOS, Windows 3.1, OS/2, Solaris"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "ai-jail"
+    title: "ai-jail"
+    description: "Multi-OS sandbox to run AI agents with better constraints (it is not 100% secure, but enough)"
+    language: "Rust"
+    topics: []
+    stars_fact: 1600
+    first_seen: null
+    last_push: "2026-12-22"
   - name: "frank_investigator"
     title: "frank_investigator"
     description: "An attempt at a news audit system to analyze biased or even fake journalism"
@@ -95,43 +119,19 @@ repos:
     topics: []
     stars_fact: 327
     first_seen: null
-    last_push: "2026-12-16"
-  - name: "ai-usagebar"
-    title: "ai-usagebar"
-    description: "Rust-based waybar widget to monitor status of Claude, GPT, GLM, OpenRouter plans/credits - inspired by claudebar/codexbar"
-    language: "Rust"
+    last_push: "2026-12-23"
+  - name: "ai-toolkit-web"
+    title: "ai-toolkit-web"
+    description: "personal landing page for my AI projects"
+    language: "Astro"
     topics: []
-    stars_fact: 837
+    stars_fact: 70
     first_seen: null
-    last_push: "2026-12-16"
-  - name: "api-benchmark-go-vs-node"
-    title: "api-benchmark-go-vs-node"
-    description: "repo to benchmark API with single POST endpoint connecting to Postgres in different languages"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 10
-    first_seen: null
-    last_push: "2023-12-02"
-  - name: "my-skills"
-    title: "my-skills"
-    description: "akitaonrails' personal skills (not tailored for general usage)"
-    language: "Python"
-    topics: []
-    stars_fact: 357
-    first_seen: null
-    last_push: "2026-12-15"
-  - name: "TinyClone"
-    title: "TinyClone"
-    description: "Rails 3 version of the original Sinatra-based TinyClone"
-    language: "Ruby"
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2014-08-06"
+    last_push: "2026-12-20"
 ---
 
 # akitaonrails
 
-126 pushes across 33 repositories on 27 active days in the last 90 days of public GitHub push activity.
+124 pushes across 33 repositories on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/akitaonrails

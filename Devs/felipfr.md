@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "3f220f3536f87a11"
 pushes_per_week: [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -86,7 +86,7 @@ repos:
       - "mcp-server"
       - "model-context-protocol"
       - "typescript"
-    stars_fact: 107
+    stars_fact: 109
     first_seen: null
     last_push: "2025-03-28"
   - name: "awesome-n8n-workflows"
@@ -99,7 +99,7 @@ repos:
       - "n8n"
       - "productivity"
       - "workflow"
-    stars_fact: 416
+    stars_fact: 417
     first_seen: null
     last_push: "2025-08-08"
   - name: "tanstack-router-query-auth0-template"

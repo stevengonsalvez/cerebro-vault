@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "4f795faf4eede06c"
-pushes_per_week: [0, 3, 2, 20, 25, 0, 0, 1, 1, 0, 0, 0, 0]
+pushes_per_week: [2, 1, 2, 27, 18, 0, 0, 1, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,29 @@ reasons:
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "poteto-wish-coding"
+    title: "poteto-wish-coding"
+    description: "Poteto Wish Coding · Native DS Bot team template with PTC, configurable model roles, optional pstack skills and project-scoped memory."
+    language: "JavaScript"
+    topics:
+      - "ai-agents"
+      - "ds-bot"
+      - "multi-agent"
+      - "pstack"
+      - "ptc"
+      - "wish-driven-development"
+      - "workflow-template"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "Hivebot"
+    title: "Hivebot"
+    description: "Desktop multi-bot personal agent on dsh + dsh-superagent, aiming for 1:1 Grok Bot parity"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "softparent-cfm"
     title: "softparent-cfm"
     description: "Code and trained weights for: Probabilistic Bathymetric Fusion Under Nonuniform Survey Coverage and Coarse-Product Mismatch (SoftParent-CFM)"
@@ -89,7 +112,7 @@ repos:
       - "seafloor"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-21"
   - name: "HarnessRSI-Daily"
     title: "HarnessRSI-Daily"
     description: "Daily radar for harness-level recursive self-improvement (RSI): self-evolving / self-improving LLM agent papers scored with quote-backed evidence, research-pattern cards, and paper posters. arXiv daily · awesome list · 递归自我改进"
@@ -117,21 +140,7 @@ repos:
       - "skill-library"
     stars_fact: 5
     first_seen: null
-    last_push: "2026-12-16"
-  - name: "poteto-wish-coding"
-    title: "poteto-wish-coding"
-    description: "Poteto Wish Coding · An independent wish-driven development template for native DSH PTC, with asynchronous advisors, visual polish and evidence-based review."
-    language: "JavaScript"
-    topics:
-      - "ai-agents"
-      - "dsh"
-      - "multi-agent"
-      - "visual-polish"
-      - "wish-driven-development"
-      - "workflow-template"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-15"
+    last_push: "2026-12-23"
   - name: "Embodied-Harness-Daily"
     title: "Embodied-Harness-Daily"
     description: "Embodied agent harness research radar: evidence-grounded discovery, pattern cards, and local review"
@@ -151,7 +160,7 @@ repos:
       - "vla"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-23"
   - name: "open-scientist"
     title: "open-scientist"
     description: "Open Scientist 0.4: ResearchStudio idea_spark backbone + research-taste selection layers (innovation lens, gap-code filter, problem selection) for Claude Code"
@@ -160,24 +169,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-13"
-  - name: "ugra-rgbd-robust"
-    title: "ugra-rgbd-robust"
-    description: "Missing Is Not Zero: well-posed modality removal for RGB-D segmentation robustness. A removal-equivalence criterion with an inference-time test, plus 293 SHA-256-verified result artifacts the paper's headline table recomputes from."
-    language: "Python"
-    topics:
-      - "computer-vision"
-      - "dformer"
-      - "missing-modality"
-      - "multimodal"
-      - "nyu-depth-v2"
-      - "pytorch"
-      - "reproducible-research"
-      - "rgbd-segmentation"
-      - "robustness"
-      - "semantic-segmentation"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-16"
 ---
 
 # CrepuscularIRIS

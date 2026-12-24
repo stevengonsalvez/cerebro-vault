@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [29, 9, 81, 35, 15, 0, 3, 3, 10, 0, 1, 2, 0]
+pushes_per_week: [30, 10, 77, 38, 12, 1, 2, 3, 10, 0, 2, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -30,7 +30,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 188
+    pushes: 186
     distinct_repos: 6
     active_days: 34
     repos_not_owned: 0
@@ -38,7 +38,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 5.5294
+  push_per_day: 5.4706
   repo_per_active_day: 0.1765
   not_owned_ratio: 0.0000
   basename_concentration: 0.1667
@@ -66,9 +66,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 188
+    pushes: 186
     distinct_repos: 6
-    pushes_per_repo: 31.3333
+    pushes_per_repo: 31.0000
     active_days: 34
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -95,9 +95,9 @@ repos:
       - "rust"
       - "terminal"
       - "tui"
-    stars_fact: 22661
+    stars_fact: 23981
     first_seen: "2026-07-25T06:00:06.342169+00:00"
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
   - name: "mermaid-rs-renderer"
     title: "mermaid-rs-renderer"
     description: "A fast native Rust Mermaid diagram renderer. No browser required. 500-1000x faster than mermaid-cli."
@@ -109,53 +109,45 @@ repos:
       - "mermaid"
       - "rust"
       - "svg"
-    stars_fact: 1847
+    stars_fact: 1853
     first_seen: null
     last_push: "2026-10-04"
-  - name: "justrust"
-    title: "justrust"
-    description: "Fast hosted Rust compile for coding agents"
-    language: "Rust"
-    topics: []
-    stars_fact: 37
-    first_seen: null
-    last_push: "2026-12-17"
-  - name: "jcode-desktop"
-    title: "jcode-desktop"
-    description: "Native spatial desktop client for Jcode"
-    language: "Rust"
-    topics: []
-    stars_fact: 45
-    first_seen: null
-    last_push: "2026-12-15"
-  - name: "framekernel"
-    title: "framekernel"
-    description: "Formally verified Rust kernel for bare-metal cloud. Multi-tenant isolation without VMs or Linux's C attack surface."
-    language: "Rust"
-    topics:
-      - "bare-metal"
-      - "formal-verification"
-      - "framekernel"
-      - "kernel"
-      - "linux-abi"
-      - "osdev"
-      - "rust"
-      - "sandbox"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-14"
   - name: "agentgrep"
     title: "agentgrep"
     description: "CLI-first code search and retrieval for agents"
     language: "Rust"
     topics: []
-    stars_fact: 56
+    stars_fact: 58
     first_seen: null
-    last_push: "2026-11-17"
+    last_push: "2026-12-24"
+  - name: "jcode-desktop"
+    title: "jcode-desktop"
+    description: "Native spatial desktop client for Jcode"
+    language: "Rust"
+    topics: []
+    stars_fact: 48
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "jcode-mobile"
+    title: "jcode-mobile"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-12-20"
+  - name: "justrust"
+    title: "justrust"
+    description: "Fast hosted Rust compile for coding agents"
+    language: "Rust"
+    topics: []
+    stars_fact: 38
+    first_seen: null
+    last_push: "2026-12-23"
 ---
 
 # 1jehuang
 
-188 pushes across 6 repositories on 34 active days in the last 90 days of public GitHub push activity.
+186 pushes across 6 repositories on 34 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/1jehuang

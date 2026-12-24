@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [236, 62, 97, 15, 25, 0, 2, 10, 26, 2, 6, 6, 0]
+pushes_per_week: [223, 54, 89, 20, 20, 0, 3, 9, 26, 2, 8, 4, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 487
+    pushes: 458
     distinct_repos: 54
-    active_days: 44
+    active_days: 43
     repos_not_owned: 20
     not_owned_basenames: 19
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 11.0682
-  repo_per_active_day: 1.2273
+  push_per_day: 10.6512
+  repo_per_active_day: 1.2558
   not_owned_ratio: 0.3704
   basename_concentration: 0.0370
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 487
+    pushes: 458
     distinct_repos: 54
-    pushes_per_repo: 9.0185
-    active_days: 44
+    pushes_per_repo: 8.4815
+    active_days: 43
     repos_not_owned: 20
     not_owned_basenames: 19
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 44 active days in 90d — pass"
+  - "activity: 43 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "water.cpp"
@@ -157,6 +157,6 @@ repos:
 
 # LIghtJUNction
 
-487 pushes across 54 repositories on 44 active days in the last 90 days of public GitHub push activity.
+458 pushes across 54 repositories on 43 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/LIghtJUNction

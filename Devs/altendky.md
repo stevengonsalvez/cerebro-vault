@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [2, 3, 20, 5, 1, 0, 0, 0, 1, 0, 1, 1, 0]
+pushes_per_week: [2, 4, 19, 5, 1, 0, 0, 0, 1, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,63 +77,21 @@ reasons:
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "onshape-mcp"
-    title: "onshape-mcp"
-    description: "AI-assisted access to your Onshape CAD documents"
-    language: "Rust"
-    topics:
-      - "cad"
-      - "mcp"
-      - "onshape"
-      - "rust"
-    stars_fact: 24
-    first_seen: null
-    last_push: "2026-12-17"
-  - name: "scansor"
-    title: "scansor"
-    description: "Research toward constrained parametric geometric model fitting with explicit topology and correspondence"
+  - name: "hamster-mcp"
+    title: "hamster-mcp"
+    description: "Full AI debugging and maintenance access to your Home Assistant via MCP"
     language: "Python"
     topics:
-      - "cad"
-      - "geometry"
-      - "nonlinear-least-squares"
-      - "optimization"
-      - "point-cloud"
-      - "python"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-17"
-  - name: "motley"
-    title: "motley"
-    description: "Configurable ESP32-C6 Matter-over-Thread firmware and hardware"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-17"
-  - name: "openapi-mcp"
-    title: "openapi-mcp"
-    description: "Reusable Rust libraries and a standalone MCP server for OpenAPI specifications"
-    language: "Rust"
-    topics:
+      - "debugging"
+      - "hacs"
+      - "home-automation"
+      - "homeassistant"
+      - "maintenance"
       - "mcp"
-      - "openapi"
-      - "rust"
-    stars_fact: 0
+      - "model-context-protocol"
+    stars_fact: 7
     first_seen: null
-    last_push: "2026-12-17"
-  - name: "stoat"
-    title: "stoat"
-    description: "Streaming OAuth Transformer — a config-driven local reverse proxy for OAuth token lifecycle management"
-    language: "Rust"
-    topics:
-      - "oauth"
-      - "proxy"
-      - "reverse-proxy"
-      - "rust"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-24"
   - name: "mujou"
     title: "mujou"
     description: "Convert raster images to vector paths for sand tables, pen plotters, and CNC devices"
@@ -146,9 +104,52 @@ repos:
       - "sand-table"
       - "vector-graphics"
       - "wasm"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "stoat"
+    title: "stoat"
+    description: "Streaming OAuth Transformer — a config-driven local reverse proxy for OAuth token lifecycle management"
+    language: "Rust"
+    topics:
+      - "oauth"
+      - "proxy"
+      - "reverse-proxy"
+      - "rust"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "openapi-mcp"
+    title: "openapi-mcp"
+    description: "Reusable Rust libraries and a standalone MCP server for OpenAPI specifications"
+    language: "Rust"
+    topics:
+      - "mcp"
+      - "openapi"
+      - "rust"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "tachiai"
+    title: "tachiai"
+    description: "Multi-stream presentation and manual alignment for provider-hosted video"
+    language: "Kotlin"
+    topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
+  - name: "onshape-mcp"
+    title: "onshape-mcp"
+    description: "AI-assisted access to your Onshape CAD documents"
+    language: "Rust"
+    topics:
+      - "cad"
+      - "mcp"
+      - "onshape"
+      - "rust"
+    stars_fact: 24
+    first_seen: null
+    last_push: "2026-12-24"
 ---
 
 # altendky

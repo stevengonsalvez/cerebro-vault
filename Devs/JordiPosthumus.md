@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "3eacb4655aba2497"
 pushes_per_week: [20, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -79,12 +79,26 @@ reasons:
 repos:
   - name: "ExamReflex"
     title: "ExamReflex"
-    description: "Un-Training the Exam Reflex: 17.39M single-pass L30-37 LoRA, two-sided Goldilocks datasets, and pre-registered GPQA Transferable vs. Arcane scorer for DeepSeek-V4.1-Flash"
+    description: "TinyERC1 (deepseek-v4.1-flash-ultra): 17.10M single-pass L30-37 LoRA, 1,091-task 24-rollout database, and 1-command reproduction kit for DeepSeek-V4.1-Flash-1214"
     language: "Python"
     topics: []
-    stars_fact: 1
+    stars_fact: 2
     first_seen: null
-    last_push: "2026-12-15"
+    last_push: "2026-12-22"
+  - name: "hourglass"
+    title: "hourglass"
+    description: "Hourglass: contamination-free 60-minute agentic coding, repo-discovery & multimodal benchmark for local LLMs (frozen Pi harness, OS sandbox isolation)"
+    language: "Python"
+    topics:
+      - "benchmark"
+      - "coding-agents"
+      - "evaluation"
+      - "llm"
+      - "local-llm"
+      - "multimodal"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-19"
   - name: "spark-ds41f-loop-data"
     title: "spark-ds41f-loop-data"
     description: "Stage 1 on-policy datasets & receipts for DeepSeek-V4.1-Flash — continued in JordiPosthumus/ExamReflex"
@@ -92,7 +106,7 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-22"
   - name: "dsv41-loop-train"
     title: "dsv41-loop-train"
     description: "Stage 1 recurrent-loop SFT & DPO exploration on DeepSeek-V4.1-Flash — continued in JordiPosthumus/ExamReflex"
@@ -100,7 +114,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-22"
   - name: "drama3-mac"
     title: "drama3-mac"
     description: "Fish Audio Drama 3 (35B MoE TTS) ported to Apple Silicon — MLX backbone + audio tower, PyTorch DAC codec, fully local. First open Mac/MLX port."
@@ -134,18 +148,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-29"
-  - name: "quiet-tools"
-    title: "quiet-tools"
-    description: "Quiet, scannable tool rows for Pi."
-    language: "TypeScript"
-    topics:
-      - "developer-tools"
-      - "pi-extension"
-      - "pi-package"
-      - "terminal-ui"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-02"
 ---
 
 # JordiPosthumus

@@ -11,12 +11,12 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "4ff4c21b5a15c319"
   - "6a454934fcba31af"
   - "de0577c71825884c"
-pushes_per_week: [0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -86,7 +86,7 @@ repos:
     description: null
     language: "Swift"
     topics: []
-    stars_fact: 0
+    stars_fact: 1
     first_seen: null
     last_push: "2026-12-17"
   - name: "slopfiles"

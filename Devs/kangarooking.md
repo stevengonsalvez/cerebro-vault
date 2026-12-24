@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "9b860e389365bd38"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,26 +77,12 @@ reasons:
   - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
-  - name: "director-skills"
-    title: "director-skills"
-    description: "导演Skill：面向 AI 视频创作的开源 Agent Skills | Director Skills: Open-source Agent Skills for AI video creation."
-    language: "Python"
-    topics:
-      - "agent-skills"
-      - "ai-video"
-      - "claude-code"
-      - "codex"
-      - "filmmaking"
-      - "video-generation"
-    stars_fact: 385
-    first_seen: null
-    last_push: "2026-10-20"
   - name: "kangarooking-skills"
     title: "kangarooking-skills"
     description: "My custom AI Agent skills"
     language: "Python"
     topics: []
-    stars_fact: 796
+    stars_fact: 798
     first_seen: null
     last_push: "2026-11-17"
   - name: "cangjie-skill"
@@ -112,39 +98,57 @@ repos:
       - "prompt-engineering"
       - "skill-generator"
       - "templates"
-    stars_fact: 13812
+    stars_fact: 13923
     first_seen: "2026-07-17T06:00:07.124682+00:00"
-    last_push: "2026-10-02"
-  - name: "X-growth-skills"
-    title: "X-growth-skills"
-    description: "15 practical Agent skills for launching, growing, and monetizing an X account."
+    last_push: "2026-12-20"
+  - name: "buffett-letters-skill"
+    title: "buffett-letters-skill"
+    description: "An AI skill pack for value investing, capital allocation, and behavioral discipline, distilled from Warren Buffett's 60+ years of shareholder letters."
     language: null
-    topics: []
-    stars_fact: 80
-    first_seen: null
-    last_push: "2026-07-14"
-  - name: "promo-creator-skills"
-    title: "promo-creator-skills"
-    description: "产品宣传视频创作 Skills：从产品判断、分镜、素材、HyperFrames 剪辑到 BGM 设计的完整 Agent 工作流"
-    language: "Python"
     topics:
-      - "agent-skills"
-      - "bgm"
-      - "codex"
-      - "hyperframes"
-      - "product-video"
-      - "promo-video"
-    stars_fact: 132
+      - "agent-workflows"
+      - "ai-skills"
+      - "berkshire-hathaway"
+      - "book-to-skill"
+      - "capital-allocation"
+      - "decision-making"
+      - "value-investing"
+      - "warren-buffett"
+    stars_fact: 126
     first_seen: null
-    last_push: "2026-05-12"
-  - name: "x-skills"
-    title: "x-skills"
-    description: "自动收集素材，确认选题，并创作x推文，最后并发布到草稿箱的Claude Skills"
-    language: "Python"
+    last_push: "2026-04-17"
+  - name: "poor-charlies-almanack-skill"
+    title: "poor-charlies-almanack-skill"
+    description: "An AI skill pack for decision-making, investing, and better judgment, distilled into reusable reasoning modules."
+    language: null
+    topics:
+      - "agent-workflows"
+      - "ai-skills"
+      - "book-to-skill"
+      - "charlie-munger"
+      - "cognitive-bias"
+      - "decision-making"
+      - "investing"
+      - "mental-models"
+    stars_fact: 55
+    first_seen: null
+    last_push: "2026-04-17"
+  - name: "mobileclaw"
+    title: "mobileclaw"
+    description: "🦞 MobileClaw — 带眼睛的龙虾对讲机 | Multimodal voice+vision walkie-talkie for OpenClaw AI agents. iOS & Android."
+    language: "TypeScript"
     topics: []
-    stars_fact: 372
+    stars_fact: 108
     first_seen: null
-    last_push: "2026-02-21"
+    last_push: "2026-04-06"
+  - name: "lookout"
+    title: "lookout"
+    description: "用语音给 Mac 上的 AI 助手派活、追问进度、听取结果。A voice companion for Codex, Claude Code, Antigravity, OpenCode, Cursor, Muse and Grok Bot on macOS."
+    language: "Swift"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
 ---
 
 # kangarooking

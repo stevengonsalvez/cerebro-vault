@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "05a74004d0aa7653"
-pushes_per_week: [17, 26, 8, 0, 5, 0, 1, 0, 4, 1, 1, 0, 0]
+pushes_per_week: [22, 26, 3, 3, 2, 0, 1, 0, 5, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -91,17 +91,34 @@ repos:
       - "stl"
       - "stp"
       - "text-to-cad"
-    stars_fact: 28928
+    stars_fact: 29300
     first_seen: "2026-10-05T06:00:40.753623+00:00"
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
   - name: "swingverse"
     title: "swingverse"
     description: "Swing between towers through a painted city at sunset. A free browser game in Three.js: explore, or race the clock."
     language: "JavaScript"
     topics: []
-    stars_fact: 295
+    stars_fact: 382
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-22"
+  - name: "step.parts"
+    title: "step.parts"
+    description: "12,000+ open source STEP parts for your next CAD project"
+    language: "TypeScript"
+    topics:
+      - "agent"
+      - "agent-skills"
+      - "cad"
+      - "electrical-engineering"
+      - "hardware"
+      - "mechanical-engineering"
+      - "open-source"
+      - "skills"
+      - "step"
+    stars_fact: 489
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "mcp-for-blender"
     title: "mcp-for-blender"
     description: "Working copy of MCP for Blender for the RenderBoy integration"
@@ -118,23 +135,6 @@ repos:
     stars_fact: 6
     first_seen: null
     last_push: "2026-11-28"
-  - name: "step.parts"
-    title: "step.parts"
-    description: "12,000+ open source STEP parts for your next CAD project"
-    language: "TypeScript"
-    topics:
-      - "agent"
-      - "agent-skills"
-      - "cad"
-      - "electrical-engineering"
-      - "hardware"
-      - "mechanical-engineering"
-      - "open-source"
-      - "skills"
-      - "step"
-    stars_fact: 484
-    first_seen: null
-    last_push: "2026-12-11"
   - name: "aether"
     title: "aether"
     description: null

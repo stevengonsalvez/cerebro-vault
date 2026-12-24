@@ -9,14 +9,16 @@ discovered_via_all:
 provenance_repos:
   - "b-nnett/codex-plusplus"
   - "b-nnett/codex-subscription-router"
+  - "b-nnett/cyberbench"
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "47417b643909abb5"
+  - "545e32b30faa5cd1"
   - "afe9ef77456d9360"
-pushes_per_week: [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,26 +79,50 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
-  - "provenance: 2 vault signal(s) — pass"
+  - "provenance: 3 vault signal(s) — pass"
   - "activity: 1 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
-  - name: "codex-plusplus-ios-simulator"
-    title: "codex-plusplus-ios-simulator"
-    description: "iOS Simulator tweak for Codex++ — embeds a headless, mirrored simulator in Codex's right panel."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 571
-    first_seen: null
-    last_push: "2026-05-07"
   - name: "codex-plusplus"
     title: "codex-plusplus"
     description: "Codex++ tweak system for the Codex desktop app"
     language: "JavaScript"
     topics: []
-    stars_fact: 3770
+    stars_fact: 3769
     first_seen: "2026-10-16T08:25:05.455247+00:00"
     last_push: "2026-10-15"
+  - name: "codex-plusplus-ios-simulator"
+    title: "codex-plusplus-ios-simulator"
+    description: "iOS Simulator tweak for Codex++ — embeds a headless, mirrored simulator in Codex's right panel."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 569
+    first_seen: null
+    last_push: "2026-05-07"
+  - name: "meta-display-codex"
+    title: "meta-display-codex"
+    description: "Codex Ray-Ban iOS app and Meta wearable display tooling"
+    language: "Swift"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-06-05"
+  - name: "cyberbench"
+    title: "cyberbench"
+    description: "A defensive security benchmark for AI agents. Investigate 16 incidents, cite the records and score every finding."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: "2026-12-24T07:04:37.390794+00:00"
+    last_push: "2026-12-22"
+  - name: "codex-subscription-router"
+    title: "codex-subscription-router"
+    description: null
+    language: "Go"
+    topics: []
+    stars_fact: 410
+    first_seen: "2026-09-04T06:00:06.750937+00:00"
+    last_push: "2026-10-11"
   - name: "codex-apple-watch"
     title: "codex-apple-watch"
     description: null
@@ -105,30 +131,6 @@ repos:
     stars_fact: 111
     first_seen: null
     last_push: "2026-05-24"
-  - name: "codex-subscription-router"
-    title: "codex-subscription-router"
-    description: null
-    language: "Go"
-    topics: []
-    stars_fact: 409
-    first_seen: "2026-09-04T06:00:06.750937+00:00"
-    last_push: "2026-10-11"
-  - name: "codexplusplus-horizontal-tabs"
-    title: "codexplusplus-horizontal-tabs"
-    description: "Codex++ tweak that adds a stable horizontal chat tab bar."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-05-08"
-  - name: "codex-plusplus-better-browser"
-    title: "codex-plusplus-better-browser"
-    description: "Better Browser Codex++ tweak"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-05-02"
 ---
 
 # b-nnett

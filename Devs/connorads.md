@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [1, 0, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 0, 1, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,6 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "chinup-ppo-kl"
-    title: "chinup-ppo-kl"
-    description: "570k-parameter PPO-KL agent beating all 318 floors of Chin Up live in browser JS"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-16"
   - name: "remobi"
     title: "remobi"
     description: "📱 Your terminal. Everywhere."
@@ -98,9 +90,17 @@ repos:
       - "touch"
       - "ttyd"
       - "typescript"
-    stars_fact: 60
+    stars_fact: 59
     first_seen: null
     last_push: "2026-09-21"
+  - name: "chinup-ppo-kl"
+    title: "chinup-ppo-kl"
+    description: "570k-parameter PPO-KL agent beating all 318 floors of Chin Up live in browser JS"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
   - name: "dotfiles"
     title: "dotfiles"
     description: "@connorads dotfiles 🟢"
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 20
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-23"
   - name: "t3code-patched"
     title: "t3code-patched"
     description: "T3 Code nightly built with Nix, plus local patches"

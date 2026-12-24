@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [53, 69, 61, 31, 8, 4, 3, 10, 28, 2, 1, 5, 0]
+pushes_per_week: [62, 62, 58, 36, 3, 6, 2, 9, 28, 2, 4, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 11
+    pushes: 9
     distinct_repos: 2
-    active_days: 6
+    active_days: 5
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 275
+    pushes: 274
     distinct_repos: 24
-    active_days: 44
+    active_days: 43
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 6.2500
-  repo_per_active_day: 0.5455
+  push_per_day: 6.3721
+  repo_per_active_day: 0.5581
   not_owned_ratio: 0.4167
   basename_concentration: 0.0833
   shapes: []
@@ -57,26 +57,42 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 11
+    pushes: 9
     distinct_repos: 2
-    pushes_per_repo: 5.5000
-    active_days: 6
+    pushes_per_repo: 4.5000
+    active_days: 5
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 275
+    pushes: 274
     distinct_repos: 24
-    pushes_per_repo: 11.4583
-    active_days: 44
+    pushes_per_repo: 11.4167
+    active_days: 43
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 44 active days in 90d — pass"
+  - "activity: 43 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "lg510s-firmware-lab"
+    title: "lg510s-firmware-lab"
+    description: "Private firmware research and tools for LG510S-4T2XS switches."
+    language: "Python"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "DATROMTool"
+    title: "DATROMTool"
+    description: "DAT ROM Tool is a fully cross-platform tool for managing your ROMs using DAT files"
+    language: "Java"
+    topics: []
+    stars_fact: 63
+    first_seen: null
+    last_push: "2026-12-22"
   - name: "1g1r-romset-generator"
     title: "1g1r-romset-generator"
     description: "A small utility that uses No-Intro DATs to generate 1G1R ROM sets"
@@ -104,14 +120,6 @@ repos:
     stars_fact: 7
     first_seen: null
     last_push: "2026-10-24"
-  - name: "lg510s-firmware-lab"
-    title: "lg510s-firmware-lab"
-    description: "Private firmware research and tools for LG510S-4T2XS switches."
-    language: "Python"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-09"
   - name: "pfsense-unifi-agent"
     title: "pfsense-unifi-agent"
     description: "Inform-only UniFi UXG gateway agent for pfSense/FreeBSD"
@@ -120,14 +128,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-22"
-  - name: "DATROMTool"
-    title: "DATROMTool"
-    description: "DAT ROM Tool is a fully cross-platform tool for managing your ROMs using DAT files"
-    language: "Java"
-    topics: []
-    stars_fact: 62
-    first_seen: null
-    last_push: "2026-12-09"
   - name: "unraid-usb-sleep"
     title: "unraid-usb-sleep"
     description: "Unraid plugin: let USB-SATA bridged drives spin down"
@@ -140,6 +140,6 @@ repos:
 
 # andrebrait
 
-275 pushes across 24 repositories on 44 active days in the last 90 days of public GitHub push activity.
+274 pushes across 24 repositories on 43 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/andrebrait

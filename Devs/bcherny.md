@@ -11,7 +11,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "01cd6a498d377caf"
   - "02eab667df448997"
@@ -102,6 +102,7 @@ provenance:
   - "c2db1cf2bc94be3c"
   - "cc2a7fed69a6e4ac"
   - "cdf0d63217ad659b"
+  - "cf480c31f40ebb28"
   - "d1a8a8c302ae6a4a"
   - "d320458473217aca"
   - "d46568f6f6a488d8"
@@ -184,10 +185,18 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
-  - "provenance: 110 vault signal(s) — pass"
+  - "provenance: 111 vault signal(s) — pass"
   - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "universe-of-programs-over-time"
+    title: "universe-of-programs-over-time"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 69
+    first_seen: null
+    last_push: "2026-12-21"
   - name: "json-schema-to-typescript"
     title: "json-schema-to-typescript"
     description: "Compile JSON Schema to TypeScript type declarations"
@@ -195,9 +204,21 @@ repos:
     topics:
       - "json-schema"
       - "typescript"
-    stars_fact: 3361
+    stars_fact: 3362
     first_seen: null
     last_push: "2026-09-07"
+  - name: "frontend-interview-questions"
+    title: "frontend-interview-questions"
+    description: "Answers for https://borischerny.com/javascript/%22functional/programming%22/2017/06/09/Frontend-Interview-Questions.html"
+    language: "JavaScript"
+    topics:
+      - "frontend"
+      - "interview-practice"
+      - "interview-questions"
+      - "javascript"
+    stars_fact: 1151
+    first_seen: null
+    last_push: "2023-01-21"
   - name: "undux"
     title: "undux"
     description: "⚡️ Dead simple state for React. Now with Hooks support."
@@ -208,57 +229,25 @@ repos:
       - "redux"
       - "typesafe"
       - "typescript"
-    stars_fact: 1563
+    stars_fact: 1564
     first_seen: null
     last_push: "2025-05-08"
-  - name: "frontend-interview-questions"
-    title: "frontend-interview-questions"
-    description: "Answers for https://borischerny.com/javascript/%22functional/programming%22/2017/06/09/Frontend-Interview-Questions.html"
-    language: "JavaScript"
-    topics:
-      - "frontend"
-      - "interview-practice"
-      - "interview-questions"
-      - "javascript"
-    stars_fact: 1150
-    first_seen: null
-    last_push: "2023-01-21"
   - name: "bcherny.github.io"
     title: "bcherny.github.io"
     description: "My blog"
     language: "SCSS"
     topics: []
-    stars_fact: 22
+    stars_fact: 24
     first_seen: null
-    last_push: "2026-09-20"
-  - name: "flow-to-typescript"
-    title: "flow-to-typescript"
-    description: "Convert Flow-annotated files to TypeScript"
+    last_push: "2026-12-22"
+  - name: "undux.org"
+    title: "undux.org"
+    description: "Documentation for Undux"
     language: "TypeScript"
-    topics:
-      - "compiler"
-      - "flow"
-      - "flowtype"
-      - "javascript"
-      - "typescript"
-    stars_fact: 440
+    topics: []
+    stars_fact: 7
     first_seen: null
-    last_push: "2022-12-06"
-  - name: "typed-rx-emitter"
-    title: "typed-rx-emitter"
-    description: "Typesafe RxJS-based EventEmitter"
-    language: "TypeScript"
-    topics:
-      - "emitter"
-      - "event"
-      - "eventemitter"
-      - "javascript"
-      - "rx"
-      - "rxjs"
-      - "typescript"
-    stars_fact: 32
-    first_seen: null
-    last_push: "2018-11-14"
+    last_push: "2022-12-09"
 ---
 
 # bcherny

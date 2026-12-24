@@ -8,13 +8,13 @@ provenance_repos:
   - "browser-use/browser-use"
   - "browser-use/video-use"
 admitted: true
-low_n: false
+low_n: true
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "c1af6b58492f9bf4"
   - "ddd7486148a91958"
-pushes_per_week: [3, 5, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 5, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -31,18 +31,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
-    distinct_repos: 9
-    active_days: 5
-    repos_not_owned: 7
-    not_owned_basenames: 4
+    pushes: 12
+    distinct_repos: 7
+    active_days: 3
+    repos_not_owned: 6
+    not_owned_basenames: 3
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 2.8000
-  repo_per_active_day: 1.8000
-  not_owned_ratio: 0.7778
-  basename_concentration: 0.4444
+  push_per_day: 4.0000
+  repo_per_active_day: 2.3333
+  not_owned_ratio: 0.8571
+  basename_concentration: 0.5714
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
-    distinct_repos: 9
-    pushes_per_repo: 1.5556
-    active_days: 5
-    repos_not_owned: 7
-    not_owned_basenames: 4
+    pushes: 12
+    distinct_repos: 7
+    pushes_per_repo: 1.7143
+    active_days: 3
+    repos_not_owned: 6
+    not_owned_basenames: 3
     not_owned_owners: 4
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 5 active days in 90d — pass"
+  - "activity: 3 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
   - name: "sensor-calibration"
@@ -131,6 +131,6 @@ repos:
 
 # MagMueller
 
-14 pushes across 9 repositories on 5 active days in the last 90 days of public GitHub push activity.
+12 pushes across 7 repositories on 3 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/MagMueller

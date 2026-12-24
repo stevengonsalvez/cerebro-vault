@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "3113b966f9473d7b"
   - "4d1450729e6ff44d"
-pushes_per_week: [6, 0, 1, 0, 2, 0, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [5, 0, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -32,16 +32,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 10
+    pushes: 9
     distinct_repos: 6
-    active_days: 8
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.2500
-  repo_per_active_day: 0.7500
+  push_per_day: 1.2857
+  repo_per_active_day: 0.8571
   not_owned_ratio: 0.3333
   basename_concentration: 0.3333
   shapes: []
@@ -68,16 +68,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 10
+    pushes: 9
     distinct_repos: 6
-    pushes_per_repo: 1.6667
-    active_days: 8
+    pushes_per_repo: 1.5000
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "OpenCLI"
@@ -101,60 +101,29 @@ repos:
       - "opencli"
       - "playwright"
       - "web-automation"
-    stars_fact: 33560
+    stars_fact: 33763
     first_seen: "2026-12-08T07:00:52.353020+00:00"
-    last_push: "2026-12-16"
-  - name: "xiaohongshu-cli"
-    title: "xiaohongshu-cli"
-    description: "A CLI for Xiaohongshu (小红书) — search, read, interact via reverse-engineered API"
+    last_push: "2026-12-23"
+  - name: "bilibili-cli"
+    title: "bilibili-cli"
+    description: "A CLI for Bilibili — browse videos, users, search, and feeds from the terminal"
     language: "Python"
     topics:
       - "ai-agent"
       - "automation"
+      - "bilibili"
+      - "bilibili-cli"
       - "claude-code"
       - "cli"
       - "developer-tools"
       - "mcp"
       - "python"
-      - "rednote"
+      - "subtitles"
       - "terminal"
-      - "xhs"
-      - "xiaohongshu"
-      - "xiaohongshu-cli"
-    stars_fact: 2794
+      - "video"
+    stars_fact: 1218
     first_seen: null
-    last_push: "2026-12-08"
-  - name: "wx-cli-again"
-    title: "wx-cli-again"
-    description: "WeChat local data CLI (query/decrypt/export) — fresh start from wx-cli"
-    language: "Rust"
-    topics: []
-    stars_fact: 1262
-    first_seen: null
-    last_push: "2026-12-11"
-  - name: "DSH-Android"
-    title: "DSH-Android"
-    description: "免 ROOT 免 Termux，一个 APK 在安卓手机上跑 DeepSeek Harness。引擎内嵌 App 进程 · 读屏操作 App · 改系统设置 · 定时/条件自动化 · 可选 Shizuku"
-    language: "Kotlin"
-    topics:
-      - "ai-agent"
-      - "android"
-      - "deepseek"
-      - "deepseek-harness"
-      - "llm"
-      - "phone-agent"
-      - "shizuku"
-    stars_fact: 1216
-    first_seen: null
-    last_push: "2026-12-17"
-  - name: "BrowserMCP"
-    title: "BrowserMCP"
-    description: "Connect MCP agents to your logged-in Chrome. Persistent JavaScript workspace, browser automation, and reusable site adapters."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 185
-    first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-19"
   - name: "Kaze"
     title: "Kaze"
     description: "A calm, quick browser for macOS, with an agent that works in your tabs."
@@ -167,13 +136,49 @@ repos:
       - "macos"
       - "productivity"
       - "web-browser"
-    stars_fact: 337
+    stars_fact: 441
     first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-22"
+  - name: "rdt-cli"
+    title: "rdt-cli"
+    description: "Reddit in your terminal 📖 — Browse feeds, read posts, search, upvote, save, subscribe"
+    language: "Python"
+    topics: []
+    stars_fact: 549
+    first_seen: null
+    last_push: "2026-03-21"
+  - name: "wx-cli-again"
+    title: "wx-cli-again"
+    description: "WeChat local data CLI (query/decrypt/export) — fresh start from wx-cli"
+    language: "Rust"
+    topics: []
+    stars_fact: 1346
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "twitter-cli"
+    title: "twitter-cli"
+    description: "A CLI for Twitter/X — feed, bookmarks, and user timeline in terminal"
+    language: "Python"
+    topics:
+      - "ai-agent"
+      - "automation"
+      - "claude-code"
+      - "cli"
+      - "developer-tools"
+      - "mcp"
+      - "python"
+      - "scraping"
+      - "terminal"
+      - "twitter"
+      - "twitter-cli"
+      - "x"
+    stars_fact: 3118
+    first_seen: null
+    last_push: "2026-12-20"
 ---
 
 # jackwener
 
-10 pushes across 6 repositories on 8 active days in the last 90 days of public GitHub push activity.
+9 pushes across 6 repositories on 7 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jackwener

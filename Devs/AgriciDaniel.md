@@ -11,7 +11,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "4f795faf4eede06c"
   - "dc9094c987231bcf"
@@ -80,35 +80,6 @@ reasons:
   - "activity: 3 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
-  - name: "claude-seo"
-    title: "claude-seo"
-    description: "Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 8 optional extensions for live SEO data."
-    language: "Python"
-    topics:
-      - "ai"
-      - "ai-seo"
-      - "claude-code"
-      - "claude-code-skill"
-      - "marketing-automation"
-      - "open-source"
-      - "seo"
-    stars_fact: 36076
-    first_seen: "2026-10-26T07:00:48.569334+00:00"
-    last_push: "2026-12-16"
-  - name: "claude-youtube"
-    title: "claude-youtube"
-    description: "Claude Code skill for YouTube creators — channel audits, video SEO, retention scripts, thumbnails, content strategy, Shorts optimization, analytics, monetization, and more."
-    language: "Python"
-    topics:
-      - "ai"
-      - "ai-content"
-      - "claude-code"
-      - "claude-code-skill"
-      - "content-creation"
-      - "open-source"
-    stars_fact: 1043
-    first_seen: null
-    last_push: "2026-12-15"
   - name: "claude-obsidian"
     title: "claude-obsidian"
     description: "Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge management (PKM), and an open-source Notion alternative. Based on Karpathy's LLM Wiki pattern."
@@ -134,9 +105,80 @@ repos:
       - "personal-knowledge-management"
       - "pkm"
       - "second-brain"
-    stars_fact: 17185
+    stars_fact: 17300
     first_seen: "2026-08-25T06:00:03.138196+00:00"
-    last_push: "2026-12-13"
+    last_push: "2026-12-23"
+  - name: "claude-youtube"
+    title: "claude-youtube"
+    description: "Claude Code skill for YouTube creators — channel audits, video SEO, retention scripts, thumbnails, content strategy, Shorts optimization, analytics, monetization, and more."
+    language: "Python"
+    topics:
+      - "ai"
+      - "ai-content"
+      - "claude-code"
+      - "claude-code-skill"
+      - "content-creation"
+      - "open-source"
+    stars_fact: 1141
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "claude-seo"
+    title: "claude-seo"
+    description: "Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 8 optional extensions for live SEO data."
+    language: "Python"
+    topics:
+      - "ai"
+      - "ai-seo"
+      - "claude-code"
+      - "claude-code-skill"
+      - "marketing-automation"
+      - "open-source"
+      - "seo"
+    stars_fact: 36724
+    first_seen: "2026-10-26T07:00:48.569334+00:00"
+    last_push: "2026-12-23"
+  - name: "claude-blog"
+    title: "claude-blog"
+    description: "Free, open source blog writer for Claude Code. Researches current sources, writes answer-first posts for Google and AI answers, has an independent reviewer score each one out of 100 and ships only after five delivery gates. 32 skills, 30 /blog commands, 5 agents. Active development at AI-Marketing-Hub/claude-blog; public releases ship here."
+    language: "Python"
+    topics:
+      - "agent-skills"
+      - "ai"
+      - "ai-citations"
+      - "ai-content"
+      - "ai-marketing"
+      - "ai-marketing-hub"
+      - "blog"
+      - "blog-writing"
+      - "claude-code"
+      - "claude-code-skill"
+      - "claude-plugin"
+      - "claude-skill"
+      - "content-creation"
+      - "content-optimization"
+      - "content-strategy"
+      - "eeat"
+      - "geo"
+      - "multilingual"
+      - "open-source"
+      - "seo"
+    stars_fact: 3207
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "claude-shorts"
+    title: "claude-shorts"
+    description: "Interactive longform-to-shortform video creator — Claude Code skill with Remotion-rendered animated captions, AI segment scoring, cursor tracking, and audio-aware boundary snapping"
+    language: "Python"
+    topics:
+      - "ai"
+      - "ai-content"
+      - "claude-code"
+      - "claude-code-skill"
+      - "content-creation"
+      - "open-source"
+    stars_fact: 958
+    first_seen: null
+    last_push: "2026-12-23"
   - name: "claude-ads"
     title: "claude-ads"
     description: "Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, X): source-grounded audits, deterministic findings and evidence coverage, versioned JSON reports, and capability-gated account changes."
@@ -153,51 +195,9 @@ repos:
       - "open-source"
       - "paid-advertising"
       - "ppc"
-    stars_fact: 11842
+    stars_fact: 11993
     first_seen: null
     last_push: "2026-12-13"
-  - name: "claude-shorts"
-    title: "claude-shorts"
-    description: "Interactive longform-to-shortform video creator — Claude Code skill with Remotion-rendered animated captions, AI segment scoring, cursor tracking, and audio-aware boundary snapping"
-    language: "Python"
-    topics:
-      - "ai"
-      - "ai-content"
-      - "claude-code"
-      - "claude-code-skill"
-      - "content-creation"
-      - "open-source"
-    stars_fact: 868
-    first_seen: null
-    last_push: "2026-07-11"
-  - name: "prompting-master-brain"
-    title: "prompting-master-brain"
-    description: "Free prompt engineering brain for Claude, Gemini & ChatGPT/Codex. Source-cited playbooks, prompt templates, migration checklists, debugging fixes & eval rubric. Obsidian vault + AI agent skills for Claude Code, Codex & Gemini CLI."
-    language: "Python"
-    topics:
-      - "agent-skills"
-      - "ai-agents"
-      - "anthropic"
-      - "chatgpt"
-      - "claude"
-      - "claude-code"
-      - "claude-code-skill"
-      - "codex"
-      - "gemini"
-      - "gemini-cli"
-      - "llm-evaluation"
-      - "obsidian"
-      - "obsidian-vault"
-      - "openai"
-      - "prompt-engineering"
-      - "prompt-templates"
-      - "prompts"
-      - "second-brain"
-      - "structured-outputs"
-      - "system-prompts"
-    stars_fact: 136
-    first_seen: null
-    last_push: "2026-12-10"
 ---
 
 # AgriciDaniel

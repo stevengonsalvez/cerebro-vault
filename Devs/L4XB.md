@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [6, 9, 0, 1, 2, 0, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [5, 8, 0, 1, 2, 0, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -30,18 +30,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 19
-    distinct_repos: 13
+    pushes: 17
+    distinct_repos: 12
     active_days: 10
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.9000
-  repo_per_active_day: 1.3000
-  not_owned_ratio: 0.1538
-  basename_concentration: 0.1538
+  push_per_day: 1.7000
+  repo_per_active_day: 1.2000
+  not_owned_ratio: 0.1667
+  basename_concentration: 0.1667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -66,9 +66,9 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 19
-    distinct_repos: 13
-    pushes_per_repo: 1.4615
+    pushes: 17
+    distinct_repos: 12
+    pushes_per_repo: 1.4167
     active_days: 10
     repos_not_owned: 2
     not_owned_basenames: 1
@@ -110,6 +110,6 @@ repos:
 
 # L4XB
 
-19 pushes across 13 repositories on 10 active days in the last 90 days of public GitHub push activity.
+17 pushes across 12 repositories on 10 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/L4XB

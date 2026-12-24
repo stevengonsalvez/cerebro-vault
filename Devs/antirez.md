@@ -11,7 +11,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "3eacb4655aba2497"
   - "f0fa1fe670d03028"
@@ -80,54 +80,54 @@ reasons:
   - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "sds"
+    title: "sds"
+    description: "Simple Dynamic Strings library for C"
+    language: "C"
+    topics: []
+    stars_fact: 5615
+    first_seen: null
+    last_push: "2025-04-18"
   - name: "ds4"
     title: "ds4"
     description: "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm"
     language: "C"
     topics: []
-    stars_fact: 24625
+    stars_fact: 25268
     first_seen: "2026-08-04T06:00:05.826189+00:00"
-    last_push: "2026-12-16"
-  - name: "protoview"
-    title: "protoview"
-    description: "Flipper Zero app to display known and unknown signals"
+    last_push: "2026-12-19"
+  - name: "cohere-asr.c"
+    title: "cohere-asr.c"
+    description: "Cohere Transcribe 2 and Nano on OpenBLAS, CUDA, ROCm and Metal"
     language: "C"
     topics: []
-    stars_fact: 606
+    stars_fact: 116
     first_seen: null
-    last_push: "2025-05-05"
-  - name: "macchinazero"
-    title: "macchinazero"
-    description: "Social news code used in macchinazero.com"
-    language: "Go"
-    topics: []
-    stars_fact: 146
-    first_seen: null
-    last_push: "2026-12-16"
-  - name: "h3.c"
-    title: "h3.c"
-    description: "MiniMax H3 inference engine for Mac computers"
-    language: "C"
-    topics: []
-    stars_fact: 3135
-    first_seen: "2026-08-11T06:00:08.519332+00:00"
-    last_push: "2026-08-11"
+    last_push: "2026-12-10"
   - name: "kilo"
     title: "kilo"
     description: "A text editor in less than 1000 LOC with syntax highlight and search."
     language: "C"
     topics: []
-    stars_fact: 9300
+    stars_fact: 9311
     first_seen: null
     last_push: "2025-01-04"
-  - name: "YouRecApp"
-    title: "YouRecApp"
-    description: "Camera and video editor for the iPhone designed for creators"
-    language: "Swift"
+  - name: "h3.c"
+    title: "h3.c"
+    description: "MiniMax H3 inference engine for Mac computers"
+    language: "C"
     topics: []
-    stars_fact: 73
+    stars_fact: 3150
+    first_seen: "2026-08-11T06:00:08.519332+00:00"
+    last_push: "2026-08-11"
+  - name: "iris.c"
+    title: "iris.c"
+    description: "Flux 2 image generation model pure C inference"
+    language: "C"
+    topics: []
+    stars_fact: 2087
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-17"
 ---
 
 # antirez

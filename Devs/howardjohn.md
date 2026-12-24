@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [3, 12, 13, 6, 2, 2, 0, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [10, 8, 10, 7, 1, 2, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,7 +82,7 @@ repos:
     description: "Gateway API Benchmarks provides a common set of tests to evaluate a Gateway API implementation."
     language: "Go"
     topics: []
-    stars_fact: 881
+    stars_fact: 883
     first_seen: null
     last_push: "2026-11-09"
   - name: "pprof-alloc"

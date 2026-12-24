@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "0b22ca37fd3884c9"
   - "c489e6fb5febf2ab"
-pushes_per_week: [5, 25, 7, 11, 14, 0, 0, 0, 6, 0, 0, 0, 0]
+pushes_per_week: [8, 21, 7, 23, 2, 0, 0, 0, 6, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -31,18 +31,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 68
-    distinct_repos: 15
-    active_days: 19
-    repos_not_owned: 14
-    not_owned_basenames: 13
+    pushes: 67
+    distinct_repos: 14
+    active_days: 18
+    repos_not_owned: 13
+    not_owned_basenames: 12
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 3.5789
-  repo_per_active_day: 0.7895
-  not_owned_ratio: 0.9333
-  basename_concentration: 0.1333
+  push_per_day: 3.7222
+  repo_per_active_day: 0.7778
+  not_owned_ratio: 0.9286
+  basename_concentration: 0.1429
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 68
-    distinct_repos: 15
-    pushes_per_repo: 4.5333
-    active_days: 19
-    repos_not_owned: 14
-    not_owned_basenames: 13
+    pushes: 67
+    distinct_repos: 14
+    pushes_per_repo: 4.7857
+    active_days: 18
+    repos_not_owned: 13
+    not_owned_basenames: 12
     not_owned_owners: 4
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "yoonmoon"
@@ -90,9 +90,9 @@ repos:
       - "humanize"
       - "korean"
       - "llm-detection"
-    stars_fact: 31
+    stars_fact: 33
     first_seen: null
-    last_push: "2026-09-11"
+    last_push: "2026-12-23"
   - name: "vercel-action"
     title: "vercel-action"
     description: "This action make a deployment with github actions instead of Vercel builder."
@@ -111,7 +111,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-23"
   - name: "dns_client"
     title: "dns_client"
     description: null
@@ -140,6 +140,6 @@ repos:
 
 # amondnet
 
-68 pushes across 15 repositories on 19 active days in the last 90 days of public GitHub push activity.
+67 pushes across 14 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/amondnet

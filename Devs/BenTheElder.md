@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [1, 1, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,15 +78,6 @@ reasons:
   - "activity: 4 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
-  - name: "dotfiles"
-    title: "dotfiles"
-    description: "my dotfiles and setup scripts"
-    language: "Shell"
-    topics:
-      - "dotfiles"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-01"
   - name: "olivaw"
     title: "olivaw"
     description: "My bot, a work in progress."
@@ -127,6 +118,14 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2015-01-02"
+  - name: "mission-ctrl"
+    title: "mission-ctrl"
+    description: "Simple resource monitoring service project [Abandoned]"
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2014-11-09"
 ---
 
 # BenTheElder

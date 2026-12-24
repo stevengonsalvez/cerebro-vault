@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "3eacb4655aba2497"
 pushes_per_week: [4, 2, 2, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,29 +77,6 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "ai-agent-evals"
-    title: "ai-agent-evals"
-    description: "A research-driven engineering knowledge base and practical evaluation laboratory for reliable, secure and controllable enterprise AI agents."
-    language: "Python"
-    topics:
-      - "agentic-ai"
-      - "ai-agents"
-      - "ai-evaluation"
-      - "ai-safety"
-      - "ai-security"
-      - "authorization"
-      - "enterprise-ai"
-      - "governance"
-      - "llm"
-      - "llm-evaluation"
-      - "llmops"
-      - "prompt-injection"
-      - "pytest"
-      - "rag"
-      - "tool-calling"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-15"
   - name: "argo"
     title: "argo"
     description: "LLM-native static vulnerability detection: point it at a repo and get a reviewable vuln report, the way a human auditor would."
@@ -125,9 +102,32 @@ repos:
       - "security-tools"
       - "static-analysis"
       - "vulnerability-detection"
-    stars_fact: 72
+    stars_fact: 74
     first_seen: null
-    last_push: "2026-12-15"
+    last_push: "2026-12-20"
+  - name: "ai-agent-evals"
+    title: "ai-agent-evals"
+    description: "A research-driven engineering knowledge base and practical evaluation laboratory for reliable, secure and controllable enterprise AI agents."
+    language: "Python"
+    topics:
+      - "agentic-ai"
+      - "ai-agents"
+      - "ai-evaluation"
+      - "ai-safety"
+      - "ai-security"
+      - "authorization"
+      - "enterprise-ai"
+      - "governance"
+      - "llm"
+      - "llm-evaluation"
+      - "llmops"
+      - "prompt-injection"
+      - "pytest"
+      - "rag"
+      - "tool-calling"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-19"
   - name: "phpcsfixer-parallel-worker-poc"
     title: "phpcsfixer-parallel-worker-poc"
     description: "Repro for PHP-CS-Fixer#9854: a parallel worker killed by a non-exception fatal silently drops its file chunk while the run still exits 0"

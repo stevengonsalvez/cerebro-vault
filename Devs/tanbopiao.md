@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [0, 0, 5, 0, 5, 0, 1, 0, 4, 11, 3, 8, 0]
+pushes_per_week: [0, 0, 5, 0, 5, 1, 0, 0, 4, 11, 11, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,73 +77,63 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "yuanji-operator-suite"
-    title: "yuanji-operator-suite"
-    description: "元极恒一算子谱：核心原则的算子规范（YAML）+ 参考实现（Python）+ 测试。IEE operator suite: append-only persistence, same-source verification, convergence, steady-state check, bidirectional sync. | 火斗云智AIOS"
+  - name: "sched-registry"
+    title: "sched-registry"
+    description: "调度归一与统一配置注册中心算子包：四层配置建模、三级风险门、cron 判定、漂移检测与变更五步锁档 (pure stdlib)"
     language: "Python"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-17"
-  - name: "miaosuan"
-    title: "miaosuan"
-    description: "miaosuan 庙算: single-file stdlib project estimation lens (PERT / COCOMO II / Sprint / CPM / Monte Carlo)"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-16"
-  - name: "gangmu"
-    title: "gangmu"
-    description: "gangmu 纲目: single-file stdlib code structure lens (CLI + MCP)"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-15"
-  - name: "wenhui-memgate"
-    title: "wenhui-memgate"
-    description: "问讳·记忆控制指令闸门：不入存/遗忘/搁置三类用户指令在写入存储侧强制执行，未识指令fail-closed、只讳不毁、逐令留痕，纯标准库"
+    last_push: "2026-12-24"
+  - name: "yingzao"
+    title: "yingzao"
+    description: "营造 — community preservation fork of webglstudio.js (legacy-compatibility maintenance)"
     language: "Python"
     topics:
-      - "agent"
-      - "agent-safety"
-      - "fail-closed"
-      - "forget"
-      - "incognito"
-      - "mcp"
-      - "mcp-server"
-      - "memory"
-      - "memory-control"
-      - "withhold"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-15"
-  - name: "jieyu"
-    title: "jieyu"
-    description: "火斗云智AIOS · 解语 Jieyu — community revival of jieba, the most popular Chinese text segmentation library for Python"
-    language: "Python"
-    topics:
-      - "chinese-nlp"
-      - "community"
+      - "3d"
+      - "editor"
+      - "graphics"
       - "huodouai"
-      - "jieba"
-      - "mit-license"
-      - "nlp"
-      - "python"
-      - "revival"
-      - "word-segmentation"
-    stars_fact: 1
+      - "javascript"
+      - "preservation-fork"
+      - "scene-editor"
+      - "threejs"
+      - "webgl"
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-12-12"
-  - name: "guiju"
-    title: "guiju"
-    description: "规矩 guiju：单文件纯标准库图表结构透镜——Mermaid 生成、draw.io 转换与确定性结构校验（MCP/CLI/库）"
+    last_push: "2026-12-24"
+  - name: "danshu"
+    title: "danshu"
+    description: "Reserved name placeholder"
     language: "Python"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
+  - name: "yudie"
+    title: "yudie"
+    description: "Reserved name placeholder"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "jingzhe"
+    title: "jingzhe"
+    description: "Reserved name placeholder"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "fuzi"
+    title: "fuzi"
+    description: "Reserved name placeholder"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-24"
 ---
 
 # tanbopiao

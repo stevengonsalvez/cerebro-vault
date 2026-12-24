@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "3c90af76cbde0363"
 pushes_per_week: [5, 11, 6, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,12 +77,26 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "kokoro-say"
+    title: "kokoro-say"
+    description: "Speak or save text with the Kokoro-82M voices from the command line, like macOS say"
+    language: "Python"
+    topics:
+      - "cli"
+      - "kokoro"
+      - "onnx"
+      - "say"
+      - "text-to-speech"
+      - "tts"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-10-11"
   - name: "next-wiki"
     title: "next-wiki"
     description: "An AI native personal knowledge management & sharing platform"
     language: "TypeScript"
     topics: []
-    stars_fact: 5
+    stars_fact: 6
     first_seen: null
     last_push: "2026-11-15"
   - name: "orbit"
@@ -100,21 +114,7 @@ repos:
       - "webgl"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-13"
-  - name: "kokoro-say"
-    title: "kokoro-say"
-    description: "Speak or save text with the Kokoro-82M voices from the command line, like macOS say"
-    language: "Python"
-    topics:
-      - "cli"
-      - "kokoro"
-      - "onnx"
-      - "say"
-      - "text-to-speech"
-      - "tts"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-10-11"
+    last_push: "2026-12-24"
   - name: "herbert"
     title: "herbert"
     description: "Native SwiftUI H puzzles and Herbert Benchmark for iPhone, iPad and Mac. 30 original MIT lessons, 1,769 community puzzles, parallel AI evaluation with native judging, offline play, and English/中文/日本語."

@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [12, 11, 6, 0, 0, 0, 1, 0, 1, 3, 0, 7, 0]
+pushes_per_week: [12, 15, 2, 0, 0, 0, 1, 0, 1, 3, 0, 7, 0]
 windows:
   "7d":
-    pushes: 2
-    distinct_repos: 2
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
-    distinct_repos: 2
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -77,26 +77,85 @@ reasons:
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "mcp-toolscore"
-    title: "mcp-toolscore"
-    description: "Lighthouse for MCP servers: measure tool-definition token cost, lint tool quality, score 0-100, and fail CI past a budget."
+  - name: "upi-validator"
+    title: "upi-validator"
+    description: "Zero-dependency, ultra-fast Indian UPI ID (VPA) validator, bank handle recognizer, and NPCI upi://pay deep link intent URL builder and parser."
     language: "TypeScript"
     topics:
-      - "ai-agents"
-      - "cli"
-      - "github-action"
-      - "linter"
-      - "llm"
-      - "mcp"
-      - "mcp-server"
-      - "model-context-protocol"
-      - "tokens"
+      - "bhim"
+      - "fintech"
+      - "fintech-india"
+      - "gpay"
+      - "india"
+      - "india-payments"
+      - "npci"
+      - "npm"
+      - "npm-package"
+      - "paytm"
+      - "phonepe"
+      - "typescript"
+      - "upi"
+      - "vpa"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-15"
+    last_push: "2026-12-17"
+  - name: "ai-off-switch"
+    title: "ai-off-switch"
+    description: "Chrome extension: hide Google AI Overview, turn off AI Mode, hide YouTube Shorts. No tracking, no network calls, open source."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "india-bank-holidays"
+    title: "india-bank-holidays"
+    description: "Indian bank holidays per RBI regional office (2nd/4th Saturdays, NI Act holidays) with bank working-day math. Zero dependencies, offline data from RBI."
+    language: "JavaScript"
+    topics:
+      - "bank-holidays"
+      - "business-days"
+      - "emi"
+      - "fintech"
+      - "holidays"
+      - "india"
+      - "neft"
+      - "negotiable-instruments-act"
+      - "npm-package"
+      - "payroll"
+      - "rbi"
+      - "second-saturday"
+      - "working-days"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "ocr-ready"
+    title: "ocr-ready"
+    description: "One-call pre-OCR quality gate for document and ID photos: checks blur, exposure, contrast, glare, shadow and skew, then returns pass/fail with reasons and retake hints."
+    language: "TypeScript"
+    topics:
+      - "blur-score"
+      - "contrast-score"
+      - "document-scanning"
+      - "exposure-score"
+      - "glare-score"
+      - "id-verification"
+      - "image-quality"
+      - "kyc"
+      - "npm-package"
+      - "ocr"
+      - "ocr-preprocessing"
+      - "quality-gate"
+      - "receipt"
+      - "shadow-score"
+      - "sharp"
+      - "skew-score"
+      - "typescript"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
   - name: "indian-vehicle-number"
     title: "indian-vehicle-number"
-    description: "Validate, parse and format Indian vehicle registration numbers (including BH series). Zero dependencies."
+    description: "Validate, parse and format Indian vehicle registration numbers (including BH series) with zero runtime dependencies."
     language: "JavaScript"
     topics:
       - "bh-series"
@@ -112,76 +171,30 @@ repos:
       - "vehicle-registration"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-11"
-  - name: "glare-score"
-    title: "glare-score"
-    description: "Detect specularity, over-saturated hotspots, and glare reflections in document photos for KYC and camera QA"
+    last_push: "2026-12-17"
+  - name: "inkwire"
+    title: "inkwire"
+    description: "Hand-drawn text annotations, animated circuit/system maps, tilt cards and step players for React."
     language: "TypeScript"
     topics:
-      - "computer-vision"
-      - "document-scanning"
-      - "flash-reflection"
-      - "glare"
-      - "glare-detection"
-      - "glare-score"
-      - "hotspot-detection"
-      - "id-verification"
-      - "image-processing"
-      - "image-quality"
-      - "kyc"
-      - "npm"
+      - "animation"
+      - "annotation"
+      - "annotations"
+      - "circuit"
+      - "components"
+      - "framer-motion"
+      - "monitoring"
       - "npm-package"
-      - "ocr"
-      - "photo-quality"
-      - "sharp"
-      - "specular-reflection"
-      - "typescript"
+      - "react"
+      - "rough"
+      - "shadcn"
+      - "tilt"
+      - "ui"
+      - "ui-library"
+      - "underline"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-11"
-  - name: "rowglance"
-    title: "rowglance"
-    description: "Compare two CSV or TSV exports by ID, spot added, removed and edited rows, and review each changed cell in a searchable offline HTML report."
-    language: "JavaScript"
-    topics:
-      - "cli"
-      - "csv"
-      - "csv-diff"
-      - "data-comparison"
-      - "nodejs"
-      - "offline"
-      - "spreadsheet"
-      - "tsv"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-13"
-  - name: "proofstack"
-    title: "proofstack"
-    description: "Turn merged pull requests into shareable case studies and source-linked résumés. Built for AWS Amplify Your Ideas."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-13"
-  - name: "ocrpreflight"
-    title: "ocrpreflight"
-    description: "Check scans for blur, faint text, blank pages and speckles before OCR. Offline Go library and CLI with JSON output and retake tips."
-    language: "Go"
-    topics:
-      - "blur-detection"
-      - "cli"
-      - "document-processing"
-      - "document-scanner"
-      - "go"
-      - "golang"
-      - "image-processing"
-      - "image-quality"
-      - "ocr"
-      - "ocr-preprocessing"
-      - "receipt-scanner"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-17"
 ---
 
 # vjymisal0

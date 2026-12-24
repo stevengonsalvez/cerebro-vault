@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "3c90af76cbde0363"
 pushes_per_week: [0, 3, 3, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,23 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Enterprise-Financial-Knowledge-RAG-System"
+    title: "Enterprise-Financial-Knowledge-RAG-System"
+    description: "Financial research API for SEC 10-Ks with BM25 and BGE hybrid search, inline XBRL calculations, direct source citations and a local review dashboard."
+    language: "Python"
+    topics:
+      - "bm25"
+      - "docker"
+      - "fastapi"
+      - "generative-ai"
+      - "hybrid-search"
+      - "nlp"
+      - "qdrant"
+      - "rag"
+      - "redis"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-22"
   - name: "vavetek-navigation-agent"
     title: "vavetek-navigation-agent"
     description: "Simulated 3D navigation agent with model-selected planning tools, continuous path validation, session replanning and offline tests."
@@ -129,14 +146,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-26"
-  - name: "viscan-dental-assistant"
-    title: "viscan-dental-assistant"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-16"
 ---
 
 # surendra902

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [14, 27, 6, 5, 5, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [14, 29, 4, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "glimmer"
+    title: "glimmer"
+    description: "Run Muse Glimmer 1.5 on Apple Silicon with Bun and Muse Inference."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-20"
   - name: "frankensearch"
     title: "frankensearch"
     description: "Personal frankensearch source fork for cass integration"
@@ -128,7 +136,7 @@ repos:
       - "vite-plugin"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-24"
   - name: "cloud-code-ai-provider"
     title: "cloud-code-ai-provider"
     description: "AI SDK provider for Google's Gemini models with built-in OAuth authentication. Access Gemini 2.5 Pro/Flash for free using the same auth flow as the official Gemini CLI."
@@ -155,15 +163,7 @@ repos:
       - "worktree"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-12"
-  - name: "pi-extensions"
-    title: "pi-extensions"
-    description: "Pi extension for running Executor tools inside Pi"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-10-27"
+    last_push: "2026-12-22"
 ---
 
 # aryasaatvik

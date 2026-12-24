@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "4138778ebbc75ba6"
 pushes_per_week: [9, 10, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -82,9 +82,9 @@ repos:
     description: "Treino diário de programação competitiva com desafios, equipes, sequências e estatísticas."
     language: "JavaScript"
     topics: []
-    stars_fact: 2
+    stars_fact: 3
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-22"
   - name: "lstm-energia-pjme"
     title: "lstm-energia-pjme"
     description: "LSTM para prever o consumo horário de energia (PJM East) — comparação de janelas de 24h e 168h. Trabalho de ML/CC6NA."
@@ -116,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
   - name: "de-la-do-para"
     title: "de-la-do-para"
     description: "De Lá do Pará — loja de produtos paraenses (Spring Boot + Angular, checkout confiável com Kafka). Portfólio local, demonstração."

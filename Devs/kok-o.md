@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "24e1aea537d2f659"
-pushes_per_week: [9, 9, 8, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [10, 9, 7, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -123,7 +123,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
   - name: "ml-research-kit"
     title: "ml-research-kit"
     description: "Two standalone Agent Skills: research for evidence-based decisions and ml-research for ML experiments and benchmark evaluation."

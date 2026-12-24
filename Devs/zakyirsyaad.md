@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
@@ -78,6 +78,14 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "cypherbounty"
+    title: "cypherbounty"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-20"
   - name: "reviewer-agent-public"
     title: "reviewer-agent-public"
     description: "Deep-reviewer agent core and benchmark: sanitized public snapshot"
@@ -101,7 +109,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-23"
   - name: "sealflare"
     title: "sealflare"
     description: null
@@ -109,7 +117,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-23"
   - name: "zorvo"
     title: "zorvo"
     description: "A free, open-source Mac app for Claude Code, Codex, Qwen Code and every ACP agent. Compare agents on one prompt and review their diffs."
@@ -127,15 +135,7 @@ repos:
       - "tauri"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-16"
-  - name: "homebrew-tap"
-    title: "homebrew-tap"
-    description: "Homebrew tap for Zorvo, a Mac app for Claude Code, Codex, Qwen Code and other ACP agents"
-    language: "Ruby"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-22"
 ---
 
 # zakyirsyaad

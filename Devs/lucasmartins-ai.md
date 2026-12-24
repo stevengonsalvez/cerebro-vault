@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
 pushes_per_week: [0, 3, 4, 4, 1, 0, 0, 0, 1, 0, 0, 0, 0]
@@ -77,6 +77,22 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "theONEBOT"
+    title: "theONEBOT"
+    description: "One dashboard for all your coding agents: Claude Code, Codex, Antigravity and Grok, on your own computer."
+    language: "Rust"
+    topics:
+      - "ai-agents"
+      - "claude-code"
+      - "codex"
+      - "coding-agents"
+      - "dashboard"
+      - "desktop-app"
+      - "local-first"
+      - "rust"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
   - name: "LookAPQC"
     title: "LookAPQC"
     description: "Local-first Rust CLI and MCP guardrail for Post-Quantum Cryptography (PQC) migrations"
@@ -122,7 +138,7 @@ repos:
       - "whatsapp-api"
     stars_fact: 6
     first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-22"
   - name: "lcc"
     title: "lcc"
     description: "Compact coding-agent context without summarizing it away. Verbatim, offline, with a receipt and recall for every cut. CLI, MCP server, Claude Code plugin. MIT."
@@ -183,19 +199,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-03"
-  - name: "quote-to-cash-agent"
-    title: "quote-to-cash-agent"
-    description: "A chat agent that turns a customer conversation into a PayPal invoice and a confirmed payment, with the owner approving every price. Claude + PayPal Agent Toolkit."
-    language: "TypeScript"
-    topics:
-      - "agentic-commerce"
-      - "ai-agent"
-      - "claude"
-      - "invoicing"
-      - "paypal"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-29"
 ---
 
 # lucasmartins-ai

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "3876228ad226052b"
-pushes_per_week: [6, 3, 35, 8, 16, 0, 1, 2, 16, 2, 1, 1, 0]
+pushes_per_week: [6, 8, 30, 9, 15, 1, 1, 1, 18, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,17 @@ reasons:
   - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "reset-button-relocator"
+    title: "reset-button-relocator"
+    description: "Factorio Mod - Moves the Mod settings reset button to the left to reduce miss clicks"
+    language: "TypeScript"
+    topics:
+      - "factorio"
+      - "factorio-mod"
+      - "factorio-modding"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
   - name: "SchallPickupTowerContinued"
     title: "SchallPickupTowerContinued"
     description: "Schall Pickup Tower Continued for Factorio 2.1. Collect loose items across Space Age planets with a shared per-tick budget."
@@ -99,7 +110,7 @@ repos:
       - "yuoki"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-23"
   - name: "YIR-Yuoki-Industries-Railroads-2.0"
     title: "YIR-Yuoki-Industries-Railroads-2.0"
     description: "adds Cargo-Wagons and Locomotives Yuoki-Railroads Themed"
@@ -111,7 +122,7 @@ repos:
       - "yuoki"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-23"
   - name: "MagicKites"
     title: "MagicKites"
     description: "Self-hosted Buildkite agents on Bunny Magic Containers"
@@ -119,7 +130,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-21"
   - name: "JiStats"
     title: "JiStats"
     description: "Windows desktop app for tracking AI usage and quotas"
@@ -127,15 +138,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-14"
-  - name: "jatmn"
-    title: "jatmn"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-20"
 ---
 
 # jatmn

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "78a5846a75cc0fbb"
 pushes_per_week: [2, 0, 1, 0, 0, 0, 0, 0, 2, 0, 1, 0, 0]
@@ -22,9 +22,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 2
+    pushes: 1
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -57,10 +57,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 2
+    pushes: 1
     distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 2
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -77,6 +77,30 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "rhythm_battle"
+    title: "rhythm_battle"
+    description: "ZenlessZoneZero-OneDragon plugin: auto-play for the 满格音浪大作战 rhythm mini-game"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "astrbot_plugin_angel_memory"
+    title: "astrbot_plugin_angel_memory"
+    description: "为AstrBot赋予真正的记忆能力：让AI不仅能记住，还能主动思考、自主进化"
+    language: "Python"
+    topics: []
+    stars_fact: 217
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "astrbot_plugin_angel_heart"
+    title: "astrbot_plugin_angel_heart"
+    description: "告别“人工智障”式群聊！本插件用【4状态机】教会AI观察时机、判断气氛，实现真人般社交直觉；再以【轻重双AI核】分离思考与决策，保证回复质量的同时大幅降低API成本。"
+    language: "Python"
+    topics: []
+    stars_fact: 157
+    first_seen: null
+    last_push: "2026-12-21"
   - name: "P-ai"
     title: "P-ai"
     description: "A ready-to-use self-growing desktop AI assistant for long-running tasks, memory, agents, tool reviews, MCP, and high-concurrency workspace automation. / 开箱即用的自我成长型桌面 AI 助理，面向长期任务、记忆、部门协作、工具审查、MCP 与高并发工作区自动化。"
@@ -97,23 +121,7 @@ repos:
       - "windows"
     stars_fact: 112
     first_seen: null
-    last_push: "2026-12-17"
-  - name: "astrbot_plugin_angel_memory"
-    title: "astrbot_plugin_angel_memory"
-    description: "为AstrBot赋予真正的记忆能力：让AI不仅能记住，还能主动思考、自主进化"
-    language: "Python"
-    topics: []
-    stars_fact: 218
-    first_seen: null
-    last_push: "2026-12-15"
-  - name: "astrbot_plugin_angel_heart"
-    title: "astrbot_plugin_angel_heart"
-    description: "告别“人工智障”式群聊！本插件用【4状态机】教会AI观察时机、判断气氛，实现真人般社交直觉；再以【轻重双AI核】分离思考与决策，保证回复质量的同时大幅降低API成本。"
-    language: "Python"
-    topics: []
-    stars_fact: 155
-    first_seen: null
-    last_push: "2026-12-15"
+    last_push: "2026-12-21"
   - name: "p-memory"
     title: "p-memory"
     description: "Embedded memory, knowledge graph, and note storage for Rust and Python"
@@ -130,14 +138,6 @@ repos:
     stars_fact: 16
     first_seen: null
     last_push: "2026-12-10"
-  - name: "astrbot_plugin_angel_eye"
-    title: "astrbot_plugin_angel_eye"
-    description: "允许大语言模型（LLM）直接查询当前群聊的聊天记录。"
-    language: "Python"
-    topics: []
-    stars_fact: 27
-    first_seen: null
-    last_push: "2026-12-06"
 ---
 
 # kawayiYokami

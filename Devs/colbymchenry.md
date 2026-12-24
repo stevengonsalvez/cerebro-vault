@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "5ae8aede20b52732"
-pushes_per_week: [27, 16, 6, 16, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [31, 12, 6, 19, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,9 +82,9 @@ repos:
     description: "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local"
     language: "TypeScript"
     topics: []
-    stars_fact: 80336
+    stars_fact: 80999
     first_seen: "2026-10-01T06:00:50.112518+00:00"
-    last_push: "2026-12-13"
+    last_push: "2026-12-23"
   - name: "shopify-graphql-admin-mcp"
     title: "shopify-graphql-admin-mcp"
     description: "Connect Claude to your Shopify store, and unlock the full power of Claude for your store."

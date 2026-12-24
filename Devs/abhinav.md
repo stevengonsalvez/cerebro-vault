@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "4a45ac7a449df20e"
 pushes_per_week: [1, 1, 4, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,24 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "dotfiles"
+    title: "dotfiles"
+    description: null
+    language: "Nix"
+    topics: []
+    stars_fact: 14
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "git-spice"
+    title: "git-spice"
+    description: "Manage stacked Git branches"
+    language: "Go"
+    topics:
+      - "developer-tools"
+      - "git"
+    stars_fact: 792
+    first_seen: null
+    last_push: "2026-12-21"
   - name: "doc2go"
     title: "doc2go"
     description: "Your Go project's documentation, to-go."
@@ -86,17 +104,7 @@ repos:
       - "golang"
     stars_fact: 121
     first_seen: null
-    last_push: "2026-12-14"
-  - name: "git-spice"
-    title: "git-spice"
-    description: "Manage stacked Git branches"
-    language: "Go"
-    topics:
-      - "developer-tools"
-      - "git"
-    stars_fact: 790
-    first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-21"
   - name: "requiredfield"
     title: "requiredfield"
     description: "Go linter that checks for required fields in structs."
@@ -117,7 +125,7 @@ repos:
       - "mermaidjs"
     stars_fact: 63
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-23"
   - name: "cardamom"
     title: "cardamom"
     description: "Work tracker for agents with visibility for humans."
@@ -126,16 +134,6 @@ repos:
     stars_fact: 8
     first_seen: null
     last_push: "2026-12-16"
-  - name: "stitchmd-action"
-    title: "stitchmd-action"
-    description: "Stitch together Markdown files with stitchmd."
-    language: "TypeScript"
-    topics:
-      - "github-actions"
-      - "markdown"
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-12-07"
 ---
 
 # abhinav

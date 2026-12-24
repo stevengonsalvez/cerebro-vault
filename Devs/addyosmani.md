@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "dae9f02535f7c22f"
 pushes_per_week: [0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -89,22 +89,32 @@ repos:
       - "codex"
       - "cursor"
       - "skills"
-    stars_fact: 125353
+    stars_fact: 126537
     first_seen: "2026-06-19T17:17:12.671343+00:00"
-    last_push: "2026-12-03"
-  - name: "clarity"
-    title: "clarity"
-    description: "Clarity - an Agent skill for clearer writing"
-    language: "JavaScript"
+    last_push: "2026-12-23"
+  - name: "agent-engineer"
+    title: "agent-engineer"
+    description: "Agent Engineer - a practical course for software engineers"
+    language: null
     topics:
-      - "ai-writing"
-      - "ai-writing-assistant"
-      - "writing"
-      - "writing-assistant"
-      - "writing-tools"
-    stars_fact: 469
+      - "agentic-framework"
+      - "ai-agents"
+      - "generative-ai"
+    stars_fact: 612
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-07-16"
+  - name: "factory"
+    title: "factory"
+    description: "A reference software factory for Claude Code and Codex"
+    language: "Shell"
+    topics:
+      - "agentic-engineering"
+      - "claude-code"
+      - "codex"
+      - "software-factory"
+    stars_fact: 471
+    first_seen: null
+    last_push: "2026-08-21"
   - name: "web-quality-skills"
     title: "web-quality-skills"
     description: "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals."
@@ -118,47 +128,31 @@ repos:
       - "skills"
       - "testing"
       - "web-performance"
-    stars_fact: 3320
+    stars_fact: 3359
     first_seen: null
     last_push: "2026-08-24"
-  - name: "factory"
-    title: "factory"
-    description: "A reference software factory for Claude Code and Codex"
-    language: "Shell"
+  - name: "clarity"
+    title: "clarity"
+    description: "Clarity - an Agent skill for clearer writing"
+    language: "JavaScript"
     topics:
-      - "agentic-engineering"
-      - "claude-code"
-      - "codex"
-      - "software-factory"
-    stars_fact: 463
+      - "ai-writing"
+      - "ai-writing-assistant"
+      - "writing"
+      - "writing-assistant"
+      - "writing-tools"
+    stars_fact: 477
     first_seen: null
-    last_push: "2026-08-21"
-  - name: "enhance"
-    title: "enhance"
-    description: "Enhance and upscale your images using AI - right in your browser"
+    last_push: "2026-11-24"
+  - name: "tunnel-bear-login"
+    title: "tunnel-bear-login"
+    description: "Repro of \"The Tunnel Bear\" login page"
     language: "TypeScript"
     topics:
-      - "enhancement"
-      - "image-processing"
-      - "images"
-      - "upscale"
-      - "upscaler"
-      - "upscalerimage"
-    stars_fact: 145
+      - "login"
+    stars_fact: 406
     first_seen: null
-    last_push: "2025-01-03"
-  - name: "bg-remove"
-    title: "bg-remove"
-    description: "Free image background removal - private, client-side and powered by Transformers.js"
-    language: "TypeScript"
-    topics:
-      - "background-image"
-      - "background-image-remover"
-      - "background-remover"
-      - "images"
-    stars_fact: 1043
-    first_seen: null
-    last_push: "2025-01-05"
+    last_push: "2025-02-16"
 ---
 
 # addyosmani

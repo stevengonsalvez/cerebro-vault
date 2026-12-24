@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "c489e6fb5febf2ab"
 pushes_per_week: [0, 4, 14, 9, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "gcode"
+    title: "gcode"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-24"
   - name: "agy-switch"
     title: "agy-switch"
     description: "多个 Google AI Ultra 账号的 Antigravity 额度看板和账号切换工具（macOS）。从官方网页读取额度，不使用 OAuth。"
@@ -92,7 +100,7 @@ repos:
       - "swiftui"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-23"
   - name: "personal-site"
     title: "personal-site"
     description: "Personal website and blog of Pablo — built with Next.js, TypeScript and Tailwind CSS"
@@ -134,14 +142,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-06-20"
-  - name: "queries"
-    title: "queries"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-04-21"
 ---
 
 # jimpablo

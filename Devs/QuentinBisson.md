@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [30, 40, 16, 12, 18, 0, 2, 0, 2, 1, 3, 0, 0]
+pushes_per_week: [36, 35, 8, 28, 2, 1, 1, 0, 2, 1, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 124
+    pushes: 117
     distinct_repos: 25
-    active_days: 24
+    active_days: 23
     repos_not_owned: 20
     not_owned_basenames: 20
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 5.1667
-  repo_per_active_day: 1.0417
+  push_per_day: 5.0870
+  repo_per_active_day: 1.0870
   not_owned_ratio: 0.8000
   basename_concentration: 0.0800
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 124
+    pushes: 117
     distinct_repos: 25
-    pushes_per_repo: 4.9600
-    active_days: 24
+    pushes_per_repo: 4.6800
+    active_days: 23
     repos_not_owned: 20
     not_owned_basenames: 20
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 24 active days in 90d — pass"
+  - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "grafana-orgswitch-repro"
@@ -129,6 +129,6 @@ repos:
 
 # QuentinBisson
 
-124 pushes across 25 repositories on 24 active days in the last 90 days of public GitHub push activity.
+117 pushes across 25 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/QuentinBisson

@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [0, 7, 19, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 10, 16, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -83,9 +83,17 @@ repos:
     description: "Apple Music 风格的洛雪音乐客户端 · Rust + Tauri 2 · macOS / Windows / Linux"
     language: "Rust"
     topics: []
-    stars_fact: 35
+    stars_fact: 42
     first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-19"
+  - name: "ple-thin-harness"
+    title: "ple-thin-harness"
+    description: "Thin Pi agent harness for Kaggle's Physical Engineering's Last Exam, with a writeup on why agent self-checks fail"
+    language: "PLpgSQL"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-18"
   - name: "cs224-mario-e3b"
     title: "cs224-mario-e3b"
     description: "CS224 Super Mario Bros RL Project: Exploration via Elliptical Episodic Bonuses (E3B, NeurIPS 2022) + DDQN baseline, ablations, and design variations"
@@ -118,14 +126,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-09-18"
-  - name: "pelosi-index"
-    title: "pelosi-index"
-    description: "PI// 佩洛西指数 — interactive public financial disclosure graph. Source-backed House PTR, SEC Form 4 and 13F data; contributions welcome."
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-04"
 ---
 
 # xiehuanyi

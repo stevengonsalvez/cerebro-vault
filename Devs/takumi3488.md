@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [31, 39, 20, 47, 28, 0, 2, 3, 6, 2, 0, 2, 0]
+pushes_per_week: [43, 26, 17, 57, 18, 1, 1, 3, 7, 1, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
+    pushes: 4
     distinct_repos: 4
-    active_days: 4
+    active_days: 3
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 180
+    pushes: 176
     distinct_repos: 54
-    active_days: 36
+    active_days: 35
     repos_not_owned: 18
     not_owned_basenames: 18
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.0000
-  repo_per_active_day: 1.5000
+  push_per_day: 5.0286
+  repo_per_active_day: 1.5429
   not_owned_ratio: 0.3333
   basename_concentration: 0.0185
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
+    pushes: 4
     distinct_repos: 4
-    pushes_per_repo: 1.2500
-    active_days: 4
+    pushes_per_repo: 1.0000
+    active_days: 3
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 180
+    pushes: 176
     distinct_repos: 54
-    pushes_per_repo: 3.3333
-    active_days: 36
+    pushes_per_repo: 3.2593
+    active_days: 35
     repos_not_owned: 18
     not_owned_basenames: 18
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 36 active days in 90d — pass"
+  - "activity: 35 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "kawaraban"
@@ -129,6 +129,6 @@ repos:
 
 # takumi3488
 
-180 pushes across 54 repositories on 36 active days in the last 90 days of public GitHub push activity.
+176 pushes across 54 repositories on 35 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/takumi3488

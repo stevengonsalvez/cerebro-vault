@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [31, 3, 19, 15, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [32, 3, 18, 15, 0, 0, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,22 +77,22 @@ reasons:
   - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "cxc"
-    title: "cxc"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-12-14"
   - name: "openshell-driver-substrate"
     title: "openshell-driver-substrate"
     description: "OpenShell ComputeDriver targeting Agent Substrate (gVisor + checkpoint/restore via runsc) plus the substrate-aware supervisor wrapper binary"
     language: "Rust"
     topics: []
-    stars_fact: 1
+    stars_fact: 3
     first_seen: null
     last_push: "2026-12-16"
+  - name: "cxc"
+    title: "cxc"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "notepad"
     title: "notepad"
     description: "Classic Windows Notepad in a Chrome tab. One folder, no build step, no dependencies, no network."

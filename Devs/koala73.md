@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "5fce3c914fe93bcc"
-pushes_per_week: [34, 40, 27, 26, 12, 2, 1, 6, 2, 0, 0, 3, 0]
+pushes_per_week: [33, 43, 21, 27, 11, 3, 2, 4, 2, 0, 1, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 153
+    pushes: 149
     distinct_repos: 2
-    active_days: 38
+    active_days: 37
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.0263
-  repo_per_active_day: 0.0526
+  push_per_day: 4.0270
+  repo_per_active_day: 0.0541
   not_owned_ratio: 0.5000
   basename_concentration: 1.0000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 153
+    pushes: 149
     distinct_repos: 2
-    pushes_per_repo: 76.5000
-    active_days: 38
+    pushes_per_repo: 74.5000
+    active_days: 37
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 38 active days in 90d — pass"
+  - "activity: 37 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "worldmonitor"
@@ -142,6 +142,6 @@ repos:
 
 # koala73
 
-153 pushes across 2 repositories on 38 active days in the last 90 days of public GitHub push activity.
+149 pushes across 2 repositories on 37 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/koala73

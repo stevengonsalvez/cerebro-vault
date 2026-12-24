@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "bac657e60ae022eb"
-pushes_per_week: [6, 8, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [7, 7, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -92,9 +92,38 @@ repos:
       - "prompt-engineering"
       - "skill"
       - "tokens"
-    stars_fact: 127134
+    stars_fact: 128506
     first_seen: "2026-07-03T06:00:07.803484+00:00"
-    last_push: "2026-12-16"
+    last_push: "2026-12-23"
+  - name: "cavekit"
+    title: "cavekit"
+    description: "Frozen — compressed spec-driven development plugin for Claude Code. Still works; active development moved to JuliusBrussee/caveman."
+    language: null
+    topics:
+      - "claude-code"
+      - "parallel-agents"
+      - "skills"
+      - "spec-driven-development"
+      - "test-driven-development"
+    stars_fact: 1176
+    first_seen: null
+    last_push: "2026-11-17"
+  - name: "cavemem"
+    title: "cavemem"
+    description: "Frozen — cross-agent persistent memory for coding assistants. Still works; the compressed-memory core now ships inside JuliusBrussee/caveman."
+    language: "TypeScript"
+    topics:
+      - "ai"
+      - "caveman"
+      - "claude"
+      - "claude-code"
+      - "compress"
+      - "memory"
+      - "rag"
+      - "rag-chatbot"
+    stars_fact: 681
+    first_seen: null
+    last_push: "2026-11-17"
   - name: "logo-designer"
     title: "logo-designer"
     description: "A pixel-grid logo editor that draws on a grid and outputs clean, smooth SVG/PNG — no illustrator required. Paint on a configurable grid, dial in the curve smoothing, then export production-ready vector art in light mode, dark mode, or both at once"
@@ -103,31 +132,15 @@ repos:
       - "designer"
       - "logo"
       - "svg"
-    stars_fact: 50
+    stars_fact: 51
     first_seen: null
     last_push: "2026-04-04"
-  - name: "cavegemma"
-    title: "cavegemma"
-    description: "LoRA fine-tune Gemma 4 31B to speak caveman-mode natively. Style: github.com/JuliusBrussee/caveman"
-    language: "Python"
-    topics:
-      - "caveman"
-      - "fine-tuning"
-      - "gemma"
-      - "llm"
-      - "lora"
-      - "qlora"
-      - "style-transfer"
-      - "unsloth"
-    stars_fact: 127
-    first_seen: null
-    last_push: "2026-11-17"
   - name: "skills"
     title: "skills"
     description: null
     language: "JavaScript"
     topics: []
-    stars_fact: 184
+    stars_fact: 186
     first_seen: null
     last_push: "2026-11-17"
   - name: "revu-swift"
@@ -141,18 +154,6 @@ repos:
     stars_fact: 393
     first_seen: null
     last_push: "2026-04-12"
-  - name: "the-prompt-library"
-    title: "the-prompt-library"
-    description: "A curated collection of production‑ready AI prompts with MCP integration, organised for humans and machines alike."
-    language: "Python"
-    topics:
-      - "claude"
-      - "gemini"
-      - "mcp"
-      - "prompts"
-    stars_fact: 80
-    first_seen: null
-    last_push: "2025-08-04"
 ---
 
 # JuliusBrussee

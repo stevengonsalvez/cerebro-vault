@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [3, 2, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 4, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-23"
   - name: "hyperpwn"
     title: "hyperpwn"
     description: "A hyper plugin to provide a flexible GDB GUI frontend with the help of GEF, pwndbg or peda"

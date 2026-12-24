@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "234088bc43763aa2"
 pushes_per_week: [1, 2, 7, 1, 4, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,47 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "webhook-relay"
+    title: "webhook-relay"
+    description: "Webhook delivery in Go: a Postgres queue, retries, dead letters, circuit breakers, and a drill that kills things to prove nothing is lost"
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "context-review"
+    title: "context-review"
+    description: "Code review for pull requests that reads the surrounding repository, not just the diff."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "agent-autopsy"
+    title: "agent-autopsy"
+    description: "Failure attribution for LLM multi-agent systems: which agent, which step, and why."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "revolu-idea"
+    title: "revolu-idea"
+    description: "A research CLI that turns a question into cause-and-effect claims and makes agents argue each one."
+    language: "Python"
+    topics:
+      - "ai-agents"
+      - "cli"
+      - "fact-checking"
+      - "langchain"
+      - "langgraph"
+      - "llm"
+      - "multi-agent"
+      - "python"
+      - "research"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "fifa-soccer-ds"
     title: "fifa-soccer-ds"
     description: "Tracks soccer players in video and builds graphs of their movement, for sports analytics developers."
@@ -94,7 +135,7 @@ repos:
       - "yolov8"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2026-12-19"
   - name: "webcrawler"
     title: "webcrawler"
     description: "Watch the websites you pick, keep every version of every page, and search the whole history."
@@ -112,76 +153,6 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-12-14"
-  - name: "rigseal"
-    title: "rigseal"
-    description: "A lockfile for your AI agent setup: skills, plugins, hooks and MCP servers"
-    language: "Python"
-    topics:
-      - "ai-agents"
-      - "claude-code"
-      - "cli"
-      - "cursor"
-      - "lockfile"
-      - "mcp"
-      - "model-context-protocol"
-      - "python"
-      - "security"
-      - "supply-chain-security"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-14"
-  - name: "travel-booking-platform"
-    title: "travel-booking-platform"
-    description: "Flight, hotel and car booking site built as Node and Python microservices that talk over Kafka."
-    language: "TypeScript"
-    topics:
-      - "docker-compose"
-      - "kafka"
-      - "kubernetes"
-      - "microservices"
-      - "mongodb"
-      - "mysql"
-      - "react"
-      - "travel-booking"
-      - "typescript"
-      - "vite"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-06"
-  - name: "jod-skills"
-    title: "jod-skills"
-    description: "Four Claude Code skills: audit a codebase, digest Hacker News and GitHub trending, track open PRs."
-    language: "Python"
-    topics:
-      - "claude-code"
-      - "claude-code-plugin"
-      - "claude-skills"
-      - "code-audit"
-      - "developer-tools"
-      - "github-trending"
-      - "hacker-news"
-      - "python"
-      - "static-analysis"
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-11-06"
-  - name: "soccer-vision-research"
-    title: "soccer-vision-research"
-    description: "Soccer video experiments: keyframes for a vision model, plus a draft player recognition package."
-    language: "Python"
-    topics:
-      - "computer-vision"
-      - "opencv"
-      - "python"
-      - "pytorch"
-      - "qwen2-vl"
-      - "soccer"
-      - "sports-analytics"
-      - "video-analysis"
-      - "vision-language-model"
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-12-09"
 ---
 
 # jayhemnani9910

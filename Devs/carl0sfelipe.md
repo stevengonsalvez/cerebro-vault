@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [2, 2, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [2, 3, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,31 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "partiu"
+    title: "partiu"
+    description: "Partiu: app do passageiro com agente para o ônibus do Rio (Builders Day Rio 2026)"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "repository.best"
+    title: "repository.best"
+    description: "Open source alternatives to commercial software, searched by what you need: MATCH, FUSION or GAP."
+    language: "Python"
+    topics:
+      - "alternatives"
+      - "awesome-list"
+      - "directory"
+      - "fastapi"
+      - "mcp"
+      - "open-source"
+      - "python"
+      - "saas-alternatives"
+      - "self-hosted"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
   - name: "llms.surf"
     title: "llms.surf"
     description: null
@@ -84,7 +109,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
   - name: "bonsai25-m6"
     title: "bonsai25-m6"
     description: "Ternary Bonsai 2.5 27B with MTP on a 24 GB Mac mini M6: patches and measurements"
@@ -101,14 +126,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-30"
-  - name: "partiu"
-    title: "partiu"
-    description: "Partiu: app do passageiro com agente para o ônibus do Rio (Builders Day Rio 2026)"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-30"
   - name: "inkling2-m6"
     title: "inkling2-m6"
     description: "Inkling 2 Mini on a 24 GB Mac mini M6: llama.cpp Metal patches and measurements"
@@ -117,14 +134,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-25"
-  - name: "tinymap"
-    title: "tinymap"
-    description: "Mapa isométrico pixel art da Tríplice Fronteira (maquete OSM/Overture + satélite, Qwen na Modal, oficina de edição)"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-10"
 ---
 
 # carl0sfelipe

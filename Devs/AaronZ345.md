@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [7, 1, 2, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [8, 0, 2, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,17 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "douban-cli"
+    title: "douban-cli"
+    description: "豆瓣命令行工具：书影查询、豆列、评分与短评管理；提供供 Dots 使用的本地技能和 MCP 接口"
+    language: "TypeScript"
+    topics:
+      - "cli"
+      - "douban"
+      - "mcp"
+    stars_fact: 67
+    first_seen: null
+    last_push: "2026-10-22"
   - name: "TCSinger"
     title: "TCSinger"
     description: "PyTorch Implementation of TCSinger(EMNLP 2024): Zero-Shot Singing Voice Synthesis with Style Transfer and Multi-Level Style Control"
@@ -89,7 +100,7 @@ repos:
       - "style-control"
       - "style-transfer"
       - "zero-shot"
-    stars_fact: 388
+    stars_fact: 389
     first_seen: null
     last_push: "2026-11-09"
   - name: "GTSinger"
@@ -109,17 +120,6 @@ repos:
     stars_fact: 542
     first_seen: null
     last_push: "2026-11-09"
-  - name: "douban-cli"
-    title: "douban-cli"
-    description: "豆瓣命令行工具：书影查询、豆列、评分与短评管理；提供供 Dots 使用的本地技能和 MCP 接口"
-    language: "TypeScript"
-    topics:
-      - "cli"
-      - "douban"
-      - "mcp"
-    stars_fact: 65
-    first_seen: null
-    last_push: "2026-10-22"
   - name: "StyleSinger"
     title: "StyleSinger"
     description: "PyTorch Implementation of StyleSinger(AAAI 2024): Style Transfer for Out-of-Domain Singing Voice Synthesis"

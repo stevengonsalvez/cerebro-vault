@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [16, 25, 10, 9, 3, 1, 0, 3, 1, 0, 0, 1, 0]
+pushes_per_week: [20, 25, 5, 10, 2, 1, 0, 3, 1, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 69
+    pushes: 68
     distinct_repos: 22
-    active_days: 22
+    active_days: 21
     repos_not_owned: 15
     not_owned_basenames: 15
     not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 3.1364
-  repo_per_active_day: 1.0000
+  push_per_day: 3.2381
+  repo_per_active_day: 1.0476
   not_owned_ratio: 0.6818
   basename_concentration: 0.0455
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 69
+    pushes: 68
     distinct_repos: 22
-    pushes_per_repo: 3.1364
-    active_days: 22
+    pushes_per_repo: 3.0909
+    active_days: 21
     repos_not_owned: 15
     not_owned_basenames: 15
     not_owned_owners: 8
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ff2mpv"
@@ -156,6 +156,6 @@ repos:
 
 # woodruffw
 
-69 pushes across 22 repositories on 22 active days in the last 90 days of public GitHub push activity.
+68 pushes across 22 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/woodruffw

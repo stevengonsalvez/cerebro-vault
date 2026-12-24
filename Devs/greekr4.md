@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "46f3c1d6124190bd"
-pushes_per_week: [0, 1, 2, 2, 0, 0, 1, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [1, 0, 2, 2, 0, 1, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,20 +77,6 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "playwright-bot-bypass"
-    title: "playwright-bot-bypass"
-    description: "Claude Code skill to bypass bot detection (Google CAPTCHA, etc.)"
-    language: "JavaScript"
-    topics:
-      - "automation"
-      - "bot-detection"
-      - "claude-code-skill"
-      - "playwright"
-      - "stealth"
-      - "web-scraping"
-    stars_fact: 225
-    first_seen: null
-    last_push: "2026-11-30"
   - name: "rever-browser"
     title: "rever-browser"
     description: "AI agent browser for web reverse engineering"
@@ -108,9 +94,9 @@ repos:
       - "mcp"
       - "reverse-engineering"
       - "web-scraping"
-    stars_fact: 81
+    stars_fact: 87
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
   - name: "viruagent-cli"
     title: "viruagent-cli"
     description: "AI agent-powered CLI for blog publishing, Naver Cafe, Instagram, X (Twitter) & Reddit automation"
@@ -135,9 +121,31 @@ repos:
       - "tistory"
       - "twitter"
       - "x-twitter"
-    stars_fact: 47
+    stars_fact: 48
     first_seen: null
     last_push: "2026-09-15"
+  - name: "Viruagent"
+    title: "Viruagent"
+    description: "AI-powered Tistory blog automation from the CLI: an AI Agent handles the entire process from writing and editing to publishing."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 18
+    first_seen: null
+    last_push: "2026-02-20"
+  - name: "playwright-bot-bypass"
+    title: "playwright-bot-bypass"
+    description: "Claude Code skill to bypass bot detection (Google CAPTCHA, etc.)"
+    language: "JavaScript"
+    topics:
+      - "automation"
+      - "bot-detection"
+      - "claude-code-skill"
+      - "playwright"
+      - "stealth"
+      - "web-scraping"
+    stars_fact: 225
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "amped-web"
     title: "amped-web"
     description: "싱글 겟앰프드(GetAmped 1.0.12)를 CheerpJ+WebGL로 브라우저에서 돌리는 포팅"
@@ -146,14 +154,6 @@ repos:
     stars_fact: 4
     first_seen: null
     last_push: "2026-10-14"
-  - name: "Viruagent"
-    title: "Viruagent"
-    description: "AI-powered Tistory blog automation from the CLI: an AI Agent handles the entire process from writing and editing to publishing."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 17
-    first_seen: null
-    last_push: "2026-02-20"
   - name: "canvas-ui"
     title: "canvas-ui"
     description: "HTML-in-Canvas API (drawElementImage) demos & Claude skill"

@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -103,69 +103,9 @@ repos:
       - "openclaw-plugins"
       - "openclaw-skills"
       - "prompt-engineering"
-    stars_fact: 31360
+    stars_fact: 31593
     first_seen: "2026-08-10T06:00:04.550142+00:00"
     last_push: "2026-12-05"
-  - name: "claude-code-skill-factory"
-    title: "claude-code-skill-factory"
-    description: "Claude Code Skill Factory — A powerful open-source toolkit for building and deploying production-ready Claude Skills, Code Agents, custom Slash Commands, and LLM Prompts at scale. Easily generate structured skill templates, automate workflow integration, and accelerate AI agent development with a clean, developer-friendly setup."
-    language: "Python"
-    topics:
-      - "ai-agents"
-      - "ai-tools"
-      - "claude-ai"
-      - "claude-code"
-      - "claude-skills"
-      - "claude-skills-creator"
-    stars_fact: 926
-    first_seen: null
-    last_push: "2025-11-12"
-  - name: "claude-code-tresor"
-    title: "claude-code-tresor"
-    description: "A world-class collection of Claude Code utilities: autonomous skills, expert agents, slash commands, and prompts that supercharge your development workflow"
-    language: "Shell"
-    topics:
-      - "agent-development-kit"
-      - "agentic-ai"
-      - "agentic-coding"
-      - "agentic-workflow"
-      - "agents"
-      - "anthropic-claude"
-      - "claude-code"
-    stars_fact: 791
-    first_seen: null
-    last_push: "2026-11-10"
-  - name: "claude-code-aso-skill"
-    title: "claude-code-aso-skill"
-    description: "AEO Automation Framework for Claude Code One-click, beginner friendly automation for GitHub. Includes a dedicated fleet of AEO sub-agents handling planning, execution, reports, actionable items, and executive summaries. Trigger work instantly with AEO slash-commands. Fully integrated as a Claude Code Skill and usable across Claude AI App"
-    language: "Python"
-    topics:
-      - "aeo"
-      - "agentic-framework"
-      - "android"
-      - "app-store-optimization"
-      - "appstore"
-      - "claude-ai"
-      - "claude-code"
-      - "claude-skill"
-      - "ios"
-      - "playstore"
-    stars_fact: 481
-    first_seen: null
-    last_push: "2026-05-25"
-  - name: "ClaudeForge"
-    title: "ClaudeForge"
-    description: "A CLAUDE.md Generator and Maintenance tool for for Claude Code to create high-quality CLAUDE.md instruction files — aligned with Anthropic’s best practices for Claude Code."
-    language: "Python"
-    topics:
-      - "agentic-ai"
-      - "agentic-workflow"
-      - "claude-code"
-      - "claude-skill"
-      - "claude-subagents"
-    stars_fact: 438
-    first_seen: null
-    last_push: "2026-05-19"
   - name: "gaios"
     title: "gaios"
     description: "Open-source AI Operating System (AIOS) blueprint for Claude Code & Codex — turn any agent into your personal second brain + Chief of Staff: skills, self-verifying workflows, a second-brain wiki, and deterministic tools. Fork it for any role or domain."
@@ -191,9 +131,69 @@ repos:
       - "personal-assistant"
       - "productivity"
       - "second-brain"
-    stars_fact: 52
+    stars_fact: 54
     first_seen: null
     last_push: "2026-11-10"
+  - name: "claude-code-aso-skill"
+    title: "claude-code-aso-skill"
+    description: "AEO Automation Framework for Claude Code One-click, beginner friendly automation for GitHub. Includes a dedicated fleet of AEO sub-agents handling planning, execution, reports, actionable items, and executive summaries. Trigger work instantly with AEO slash-commands. Fully integrated as a Claude Code Skill and usable across Claude AI App"
+    language: "Python"
+    topics:
+      - "aeo"
+      - "agentic-framework"
+      - "android"
+      - "app-store-optimization"
+      - "appstore"
+      - "claude-ai"
+      - "claude-code"
+      - "claude-skill"
+      - "ios"
+      - "playstore"
+    stars_fact: 481
+    first_seen: null
+    last_push: "2026-05-25"
+  - name: "claude-code-skill-factory"
+    title: "claude-code-skill-factory"
+    description: "Claude Code Skill Factory — A powerful open-source toolkit for building and deploying production-ready Claude Skills, Code Agents, custom Slash Commands, and LLM Prompts at scale. Easily generate structured skill templates, automate workflow integration, and accelerate AI agent development with a clean, developer-friendly setup."
+    language: "Python"
+    topics:
+      - "ai-agents"
+      - "ai-tools"
+      - "claude-ai"
+      - "claude-code"
+      - "claude-skills"
+      - "claude-skills-creator"
+    stars_fact: 931
+    first_seen: null
+    last_push: "2025-11-12"
+  - name: "claude-code-tresor"
+    title: "claude-code-tresor"
+    description: "A world-class collection of Claude Code utilities: autonomous skills, expert agents, slash commands, and prompts that supercharge your development workflow"
+    language: "Shell"
+    topics:
+      - "agent-development-kit"
+      - "agentic-ai"
+      - "agentic-coding"
+      - "agentic-workflow"
+      - "agents"
+      - "anthropic-claude"
+      - "claude-code"
+    stars_fact: 793
+    first_seen: null
+    last_push: "2026-11-10"
+  - name: "ClaudeForge"
+    title: "ClaudeForge"
+    description: "A CLAUDE.md Generator and Maintenance tool for for Claude Code to create high-quality CLAUDE.md instruction files — aligned with Anthropic’s best practices for Claude Code."
+    language: "Python"
+    topics:
+      - "agentic-ai"
+      - "agentic-workflow"
+      - "claude-code"
+      - "claude-skill"
+      - "claude-subagents"
+    stars_fact: 439
+    first_seen: null
+    last_push: "2026-05-19"
 ---
 
 # alirezarezvani

@@ -27,7 +27,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "0726bc457d4dcf89"
   - "0eec722f11509f67"
@@ -54,7 +54,7 @@ provenance:
   - "e9879ff70aa53e1e"
   - "f37003b32e1952f4"
   - "f5034dade94eb802"
-pushes_per_week: [2, 4, 13, 3, 1, 0, 0, 0, 6, 0, 0, 0, 0]
+pushes_per_week: [2, 4, 12, 3, 1, 0, 0, 0, 6, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -71,18 +71,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 29
-    distinct_repos: 19
-    active_days: 16
+    pushes: 28
+    distinct_repos: 18
+    active_days: 15
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.8125
-  repo_per_active_day: 1.1875
-  not_owned_ratio: 0.0526
-  basename_concentration: 0.0526
+  push_per_day: 1.8667
+  repo_per_active_day: 1.2000
+  not_owned_ratio: 0.0556
+  basename_concentration: 0.0556
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -107,34 +107,26 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 29
-    distinct_repos: 19
-    pushes_per_repo: 1.5263
-    active_days: 16
+    pushes: 28
+    distinct_repos: 18
+    pushes_per_repo: 1.5556
+    active_days: 15
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 25 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "re2-pyodide"
-    title: "re2-pyodide"
-    description: "google-re2 compiled to WebAssembly for Pyodide"
-    language: "Python"
+  - name: "speech-analyzer-cli"
+    title: "speech-analyzer-cli"
+    description: "CLI tool for macOS SpeechAnalyzer"
+    language: "Swift"
     topics: []
-    stars_fact: 0
+    stars_fact: 25
     first_seen: null
-    last_push: "2026-12-17"
-  - name: "cohere-transcribe-ui"
-    title: "cohere-transcribe-ui"
-    description: "A web UI for running the Cohere Transcribe 2 models on a Mac"
-    language: "Zig"
-    topics: []
-    stars_fact: 102
-    first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-07-14"
   - name: "llm"
     title: "llm"
     description: "Access large language models from the command-line"
@@ -143,25 +135,36 @@ repos:
       - "ai"
       - "llms"
       - "openai"
-    stars_fact: 12959
+    stars_fact: 12985
     first_seen: "2026-07-31T06:00:06.780986+00:00"
     last_push: "2026-12-14"
-  - name: "files-to-prompt"
-    title: "files-to-prompt"
-    description: "Concatenate a directory full of files into a single prompt for use with LLMs"
-    language: "Python"
+  - name: "crabbage"
+    title: "crabbage"
+    description: null
+    language: "JavaScript"
     topics: []
-    stars_fact: 2812
+    stars_fact: 0
     first_seen: null
-    last_push: "2025-02-19"
+    last_push: "2026-12-23"
   - name: "tools"
     title: "tools"
     description: "Assorted useful tools, almost entirely generated using LLMs"
     language: "HTML"
     topics: []
-    stars_fact: 1956
+    stars_fact: 1959
     first_seen: "2026-11-14T07:00:49.186545+00:00"
-    last_push: "2026-12-13"
+    last_push: "2026-12-17"
+  - name: "simonwillisonblog"
+    title: "simonwillisonblog"
+    description: "The source code behind my blog"
+    language: "Python"
+    topics:
+      - "blogging"
+      - "django"
+      - "python"
+    stars_fact: 435
+    first_seen: null
+    last_push: "2026-12-11"
   - name: "datasette"
     title: "datasette"
     description: "An open source multi-tool for exploring and publishing data"
@@ -178,13 +181,13 @@ repos:
       - "python"
       - "sql"
       - "sqlite"
-    stars_fact: 11823
+    stars_fact: 11851
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-24"
 ---
 
 # simonw
 
-29 pushes across 19 repositories on 16 active days in the last 90 days of public GitHub push activity.
+28 pushes across 18 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/simonw

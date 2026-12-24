@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [1, 30, 18, 64, 55, 1, 0, 1, 4, 1, 1, 1, 0]
+pushes_per_week: [1, 30, 18, 74, 45, 1, 0, 1, 5, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,42 +77,31 @@ reasons:
   - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "psychopomp"
-    title: "psychopomp"
-    description: null
+  - name: "scrawl"
+    title: "scrawl"
+    description: "Show an agent a problem: mark up, record, send"
     language: "Rust"
-    topics: []
-    stars_fact: 460
-    first_seen: null
-    last_push: "2026-11-06"
-  - name: "homebrew-tap"
-    title: "homebrew-tap"
-    description: "Homebrew tap for Kit Langton's projects"
-    language: "Ruby"
-    topics: []
-    stars_fact: 1
+    topics:
+      - "ai-agents"
+      - "claude-code"
+      - "coding-agents"
+      - "developer-tools"
+      - "gpui"
+      - "macos"
+      - "opencode"
+      - "rust"
+      - "screen-recording"
+    stars_fact: 1069
     first_seen: null
     last_push: "2026-12-12"
-  - name: "neotype"
-    title: "neotype"
-    description: "A friendly newtype library for Scala 3"
-    language: "Scala"
-    topics: []
-    stars_fact: 266
-    first_seen: null
-    last_push: "2026-09-02"
-  - name: "visual-effect"
-    title: "visual-effect"
-    description: "Interactive Effect Visualizations"
+  - name: "opencode-bloom"
+    title: "opencode-bloom"
+    description: "Generate animated videos of your local OpenCode V2 sessions."
     language: "TypeScript"
-    topics:
-      - "effect"
-      - "examples"
-      - "tutorial"
-      - "typescript"
-    stars_fact: 1183
+    topics: []
+    stars_fact: 6
     first_seen: null
-    last_push: "2026-07-06"
+    last_push: "2026-10-06"
   - name: "2password"
     title: "2password"
     description: "1Password for coding agents: find, use, and save secrets without exposing them"
@@ -123,17 +112,37 @@ repos:
       - "ai-agents"
       - "cli"
       - "secrets"
-    stars_fact: 353
+    stars_fact: 359
     first_seen: null
     last_push: "2026-10-04"
-  - name: "ghui"
-    title: "ghui"
-    description: "A GitHub TUI"
-    language: "TypeScript"
+  - name: "psychopomp"
+    title: "psychopomp"
+    description: null
+    language: "Rust"
     topics: []
-    stars_fact: 1172
+    stars_fact: 464
     first_seen: null
-    last_push: "2026-10-25"
+    last_push: "2026-11-06"
+  - name: "visual-effect"
+    title: "visual-effect"
+    description: "Interactive Effect Visualizations"
+    language: "TypeScript"
+    topics:
+      - "effect"
+      - "examples"
+      - "tutorial"
+      - "typescript"
+    stars_fact: 1186
+    first_seen: null
+    last_push: "2026-07-06"
+  - name: "navi.nvim"
+    title: "navi.nvim"
+    description: "Guided source tours for Neovim"
+    language: "Lua"
+    topics: []
+    stars_fact: 23
+    first_seen: null
+    last_push: "2026-07-19"
 ---
 
 # kitlangton

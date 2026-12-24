@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "ffccace0ba14fd15"
 pushes_per_week: [13, 22, 15, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "cv"
+    title: "cv"
+    description: "annt's Curriculum Vitae"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-24"
   - name: "agents"
     title: "agents"
     description: "Shared configuration and a sync tool for AI coding agents on macOS and Linux."
@@ -84,7 +92,7 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
   - name: "raydian-releases"
     title: "raydian-releases"
     description: null
@@ -92,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-19"
   - name: "nurpkgs"
     title: "nurpkgs"
     description: "annt's personal NUR (nixpkgs) repository"
@@ -100,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-18"
   - name: "_nixrice"
     title: "_nixrice"
     description: "@anntnzrb's *nix environment; managed by the Nix ecosystem"
@@ -110,7 +118,7 @@ repos:
       - "nix"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-15"
+    last_push: "2026-12-23"
   - name: "xi"
     title: "xi"
     description: "Deterministic EA SPORTS FC 27 lineup picker: CLI and static site"
@@ -119,23 +127,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-03"
-  - name: "fmike"
-    title: "fmike"
-    description: "Windows tray toggle for a deliberately bad \"funny mic\" via Voicemeeter Banana, plus one-click speaker/headset switching."
-    language: "Python"
-    topics:
-      - "audio"
-      - "discord"
-      - "microphone"
-      - "python"
-      - "tray"
-      - "uv"
-      - "voicemeeter"
-      - "voicemeeter-banana"
-      - "windows"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-31"
 ---
 
 # anntnzrb

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [10, 5, 12, 4, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [9, 5, 12, 4, 3, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 34
+    pushes: 33
     distinct_repos: 14
     active_days: 17
     repos_not_owned: 12
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.0000
+  push_per_day: 1.9412
   repo_per_active_day: 0.8235
   not_owned_ratio: 0.8571
   basename_concentration: 0.1429
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 34
+    pushes: 33
     distinct_repos: 14
-    pushes_per_repo: 2.4286
+    pushes_per_repo: 2.3571
     active_days: 17
     repos_not_owned: 12
     not_owned_basenames: 11
@@ -85,7 +85,7 @@ repos:
       - "agent-skills"
       - "humanizer"
       - "korean"
-    stars_fact: 321
+    stars_fact: 327
     first_seen: null
     last_push: "2026-05-05"
   - name: "mcpmap"
@@ -95,7 +95,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-15"
+    last_push: "2026-12-21"
   - name: "AlgoDale"
     title: "AlgoDale"
     description: "🔮 알고달레"
@@ -132,6 +132,6 @@ repos:
 
 # DaleSeo
 
-34 pushes across 14 repositories on 17 active days in the last 90 days of public GitHub push activity.
+33 pushes across 14 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/DaleSeo

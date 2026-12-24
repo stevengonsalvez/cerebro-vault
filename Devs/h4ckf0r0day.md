@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "f467fac388ed8e8c"
 pushes_per_week: [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -91,9 +91,9 @@ repos:
       - "playwright"
       - "puppeteer"
       - "rust"
-    stars_fact: 41633
+    stars_fact: 43046
     first_seen: "2026-08-09T06:00:06.171858+00:00"
-    last_push: "2026-12-17"
+    last_push: "2026-12-23"
   - name: "awesome-ai-web-scraping"
     title: "awesome-ai-web-scraping"
     description: "A curated list of AI-powered web scraping tools, LLM-friendly crawlers, MCP servers, and infrastructure for turning the web into data."
@@ -105,9 +105,17 @@ repos:
       - "llm"
       - "scraping"
       - "web-scraping"
-    stars_fact: 144
+    stars_fact: 148
     first_seen: null
     last_push: "2026-05-18"
+  - name: "obscura-benchmark"
+    title: "obscura-benchmark"
+    description: "Obscura browser benchmark"
+    language: "Python"
+    topics: []
+    stars_fact: 15
+    first_seen: null
+    last_push: "2026-10-04"
   - name: "reCaptchaV3-Invisible-Solver"
     title: "reCaptchaV3-Invisible-Solver"
     description: "reCaptcha V3 Invisible Solver"
@@ -127,14 +135,6 @@ repos:
     stars_fact: 7
     first_seen: null
     last_push: "2026-05-16"
-  - name: "obscura-benchmark"
-    title: "obscura-benchmark"
-    description: "Obscura browser benchmark"
-    language: "Python"
-    topics: []
-    stars_fact: 14
-    first_seen: null
-    last_push: "2026-10-04"
 ---
 
 # h4ckf0r0day

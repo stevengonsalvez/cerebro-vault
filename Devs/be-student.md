@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "9e2ff10d772b1e71"
 pushes_per_week: [1, 0, 2, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0]
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-11"
+    last_push: "2026-12-20"
   - name: "titan"
     title: "titan"
     description: "Experimental Rust game engine for agent-driven development: inspect, control, replay, and verify games."

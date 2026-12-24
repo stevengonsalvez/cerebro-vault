@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "0b22ca37fd3884c9"
 pushes_per_week: [0, 3, 0, 1, 1, 0, 0, 0, 1, 0, 0, 3, 0]
@@ -77,14 +77,6 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "homebrew-tap"
-    title: "homebrew-tap"
-    description: "Homebrew tap for EurFelux's apps — Lyrisland, Marginalia"
-    language: "Ruby"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-29"
   - name: "marginalia"
     title: "marginalia"
     description: "Talk to AI in the margins of your ebooks — local‑first, bilingual ePub/PDF reader with contextual assistants."
@@ -98,9 +90,17 @@ repos:
       - "local-first"
       - "react"
       - "typescript"
-    stars_fact: 10
+    stars_fact: 11
     first_seen: null
     last_push: "2026-11-08"
+  - name: "homebrew-tap"
+    title: "homebrew-tap"
+    description: "Homebrew tap for EurFelux's apps — Lyrisland, Marginalia"
+    language: "Ruby"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-21"
   - name: "Lyrisland"
     title: "Lyrisland"
     description: "A macOS Dynamic Island-style floating widget that displays real-time synced lyrics for Spotify. No login required."
@@ -113,7 +113,7 @@ repos:
       - "spotify"
     stars_fact: 15
     first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-21"
   - name: "github-drafts"
     title: "github-drafts"
     description: "Product and design drafts attached to GitHub pull requests and issues"

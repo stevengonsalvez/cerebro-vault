@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "90688bf127241ceb"
-pushes_per_week: [1, 2, 5, 0, 1, 0, 0, 0, 2, 0, 1, 0, 0]
+pushes_per_week: [1, 3, 4, 0, 1, 0, 0, 0, 2, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,9 +82,9 @@ repos:
     description: "An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex和其他 AI Agent变得更好用更舒服"
     language: "Rust"
     topics: []
-    stars_fact: 33753
+    stars_fact: 33912
     first_seen: "2026-06-27T06:00:03.973664+00:00"
-    last_push: "2026-12-16"
+    last_push: "2026-12-24"
   - name: "ClaudeMom"
     title: "ClaudeMom"
     description: "不用 Claude 账号！把 API Key 变成登录模式，Claude 桌面版全功能解锁（汉化 / 语音 / 电脑控制）"
@@ -94,9 +94,9 @@ repos:
       - "claude-code"
       - "claude-desktop"
       - "tauri"
-    stars_fact: 744
+    stars_fact: 758
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-23"
   - name: "CodexPlusPlusScriptMarket"
     title: "CodexPlusPlusScriptMarket"
     description: null
@@ -104,7 +104,7 @@ repos:
     topics: []
     stars_fact: 54
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
   - name: "claude-mom-extensions"
     title: "claude-mom-extensions"
     description: "ClaudeMom 的页面扩展：官方审核的扩展和扩展市场目录"
@@ -112,7 +112,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-20"
   - name: "codexpp-request-toasts"
     title: "codexpp-request-toasts"
     description: "每完成一次模型请求，就在 Codex 右下角弹出一条提示（模型、耗时、供应商、token、成败），新的从下面顶上来，旧的逐渐变淡消失。"
@@ -129,7 +129,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-19"
 ---
 
 # BigPizzaV3

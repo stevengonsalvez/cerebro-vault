@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [24, 11, 22, 1, 0, 0, 0, 0, 1, 0, 0, 2, 0]
+pushes_per_week: [26, 10, 21, 1, 0, 0, 0, 0, 1, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,22 +77,6 @@ reasons:
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "rust-uov"
-    title: "rust-uov"
-    description: "UOV (Unbalanced Oil and Vinegar) post-quantum signatures for Rust."
-    language: "Rust"
-    topics:
-      - "multivariate"
-      - "post-quantum"
-      - "pqc"
-      - "pqc-migration"
-      - "pqc-readiness"
-      - "pqcrypto"
-      - "signature"
-      - "uov"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-17"
   - name: "minisign"
     title: "minisign"
     description: "A dead simple tool to sign files and verify digital signatures."
@@ -105,9 +89,9 @@ repos:
       - "pgp"
       - "signatures"
       - "zig-package"
-    stars_fact: 2991
+    stars_fact: 2996
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-22"
   - name: "libsodium"
     title: "libsodium"
     description: "A modern, portable, easy to use crypto library."
@@ -117,23 +101,55 @@ repos:
       - "crypto"
       - "cryptography"
       - "zig-package"
-    stars_fact: 14123
+    stars_fact: 14137
+    first_seen: null
+    last_push: "2026-12-22"
+  - name: "turbocrypt"
+    title: "turbocrypt"
+    description: "A fast, easy-to-use, and secure command-line tool for encrypting and decrypting files , git repositories and directory trees."
+    language: "Zig"
+    topics:
+      - "crypt"
+      - "encryption"
+      - "file"
+      - "file-encryption"
+      - "git"
+      - "repositories"
+      - "turbo"
+      - "turbocrypt"
+      - "zig-package"
+      - "ziglang"
+    stars_fact: 175
     first_seen: null
     last_push: "2026-12-16"
-  - name: "rust-sieve-cache"
-    title: "rust-sieve-cache"
-    description: "SIEVE cache replacement policy for Rust."
+  - name: "libhydrogen"
+    title: "libhydrogen"
+    description: "A lightweight, secure, easy-to-use crypto library suitable for constrained environments."
+    language: "C"
+    topics:
+      - "arduino"
+      - "atmega328p"
+      - "avr"
+      - "c"
+      - "crypto"
+      - "cryptography"
+      - "embedded"
+      - "embedded-systems"
+      - "gimli"
+    stars_fact: 807
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "rust-minisign"
+    title: "rust-minisign"
+    description: "A pure Rust implementation of the Minisign signature tool."
     language: "Rust"
     topics:
-      - "cache"
-      - "caching"
-      - "lru"
-      - "policy"
-      - "replacement"
+      - "cryptography"
+      - "ed25519"
+      - "minisign"
       - "rust"
-      - "sieve"
-      - "sieve-cache"
-    stars_fact: 33
+      - "signatures"
+    stars_fact: 116
     first_seen: null
     last_push: "2026-12-10"
   - name: "libsodium.js"
@@ -146,17 +162,9 @@ repos:
       - "javascript"
       - "libsodium"
       - "webassembly"
-    stars_fact: 1170
+    stars_fact: 1167
     first_seen: null
-    last_push: "2026-12-13"
-  - name: "zig-faest"
-    title: "zig-faest"
-    description: "FAEST implementation in Zig."
-    language: "Zig"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-22"
 ---
 
 # jedisct1

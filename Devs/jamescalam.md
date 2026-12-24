@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "1f49d0119cedbc84"
-pushes_per_week: [1, 0, 1, 8, 10, 0, 0, 0, 2, 1, 0, 0, 0]
+pushes_per_week: [1, 1, 0, 12, 6, 0, 0, 0, 2, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,26 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "skill-real-time-lighting"
+    title: "skill-real-time-lighting"
+    description: "Agent skill: light and debug real-time 3D scenes (lightmaps, probes, reflections, bake checks)"
+    language: "JavaScript"
+    topics:
+      - "agent-skills"
+      - "spacesheep-skill"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "skill-web-game-runtime"
+    title: "skill-web-game-runtime"
+    description: "Agent skill: diagnose a browser game's loading, input, WebGL2/WebGPU fallback and frame pacing"
+    language: null
+    topics:
+      - "agent-skills"
+      - "spacesheep-skill"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
   - name: "transformers"
     title: "transformers"
     description: null
@@ -92,7 +112,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-12"
+    last_push: "2026-12-23"
   - name: "pr-review"
     title: "pr-review"
     description: "An agent skill for reviewing GitHub pull requests: labelled line comments plus a decision page."
@@ -100,7 +120,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-23"
   - name: "pysqlplus"
     title: "pysqlplus"
     description: null
@@ -109,22 +129,6 @@ repos:
     stars_fact: 30
     first_seen: null
     last_push: "2020-07-01"
-  - name: "skill-projects"
-    title: "skill-projects"
-    description: "Projects skill: how an agent runs a project on Spacesheep (task shape, boards)"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-14"
-  - name: "ecommerce-agent"
-    title: "ecommerce-agent"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-01-31"
 ---
 
 # jamescalam

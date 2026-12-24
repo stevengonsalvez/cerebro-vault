@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [1, 2, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 2, 5, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "MaiBot-Telegram-Adapter"
+    title: "MaiBot-Telegram-Adapter"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-07-22"
   - name: "komari-agent-rs-1install"
     title: "komari-agent-rs-1install"
     description: "Komari Agent RS (v2 JSON-RPC) 一键交互式安装/更新/卸载脚本，支持 systemd 与 Alpine OpenRC"
@@ -101,14 +109,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-12-12"
-  - name: "MaiBot-Telegram-Adapter"
-    title: "MaiBot-Telegram-Adapter"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 9
-    first_seen: null
-    last_push: "2026-07-22"
   - name: "astrbot_plugin_gemini_image"
     title: "astrbot_plugin_gemini_image"
     description: null

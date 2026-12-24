@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [18, 11, 17, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [15, 14, 14, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 48
-    distinct_repos: 7
-    active_days: 14
-    repos_not_owned: 6
+    pushes: 45
+    distinct_repos: 5
+    active_days: 13
+    repos_not_owned: 4
     not_owned_basenames: 2
-    not_owned_owners: 6
+    not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 3.4286
-  repo_per_active_day: 0.5000
-  not_owned_ratio: 0.8571
-  basename_concentration: 0.8571
+  push_per_day: 3.4615
+  repo_per_active_day: 0.3846
+  not_owned_ratio: 0.8000
+  basename_concentration: 0.8000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 48
-    distinct_repos: 7
-    pushes_per_repo: 6.8571
-    active_days: 14
-    repos_not_owned: 6
+    pushes: 45
+    distinct_repos: 5
+    pushes_per_repo: 9.0000
+    active_days: 13
+    repos_not_owned: 4
     not_owned_basenames: 2
-    not_owned_owners: 6
+    not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 14 active days in 90d — pass"
+  - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "eyrie-router"
@@ -129,6 +129,6 @@ repos:
 
 # Audacity88
 
-48 pushes across 7 repositories on 14 active days in the last 90 days of public GitHub push activity.
+45 pushes across 5 repositories on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Audacity88

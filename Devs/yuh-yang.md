@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-07T07:03:52.090401+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "1b56cc9447a6475c"
   - "5dd922e14c0ccf9b"
@@ -84,7 +84,7 @@ repos:
     description: "[SIGIR'22] Knowledge Graph Contrastive Learning for Recommendation"
     language: "Python"
     topics: []
-    stars_fact: 129
+    stars_fact: 130
     first_seen: null
     last_push: "2023-08-18"
   - name: "MBHT-KDD22"

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [25, 1, 10, 7, 3, 0, 0, 0, 1, 2, 1, 0, 0]
+pushes_per_week: [18, 3, 8, 9, 1, 0, 0, 0, 1, 2, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 50
+    pushes: 43
     distinct_repos: 7
-    active_days: 16
+    active_days: 15
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.1250
-  repo_per_active_day: 0.4375
+  push_per_day: 2.8667
+  repo_per_active_day: 0.4667
   not_owned_ratio: 0.1429
   basename_concentration: 0.2857
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 50
+    pushes: 43
     distinct_repos: 7
-    pushes_per_repo: 7.1429
-    active_days: 16
+    pushes_per_repo: 6.1429
+    active_days: 15
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "thinwire"
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
   - name: "bunderwar"
     title: "bunderwar"
     description: "My up-to date docker images with renovate and arm64/amd64 support"
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
   - name: "watchkeep"
     title: "watchkeep"
     description: "Self-hosted watch tracker for movies and TV shows with Plex webhook scrobbling and a TMDB catalog in PostgreSQL"
@@ -116,7 +116,7 @@ repos:
     topics: []
     stars_fact: 167
     first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-23"
   - name: "beno-arena"
     title: "beno-arena"
     description: "Multiplayer snake game written in beni, with Cloudflare Workers and Durable Objects."
@@ -129,6 +129,6 @@ repos:
 
 # jaysonsantos
 
-50 pushes across 7 repositories on 16 active days in the last 90 days of public GitHub push activity.
+43 pushes across 7 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jaysonsantos

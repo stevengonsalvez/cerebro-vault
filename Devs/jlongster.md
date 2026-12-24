@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [2, 3, 2, 6, 3, 0, 0, 0, 1, 0, 1, 0, 0]
+pushes_per_week: [4, 2, 1, 8, 1, 0, 0, 0, 1, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "opencode-boxes"
+    title: "opencode-boxes"
+    description: "OpenCode plugin: lease a fleet of worker boxes to agents (pick/claim/release, load, worktree GC, checkouts) with a Rune desktop panel"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-22"
+  - name: "opencode-github-bot"
+    title: "opencode-github-bot"
+    description: "GitHub App bot that answers pull-request and issue comments with durable OpenCode conversations"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-23"
   - name: "css-animations.js"
     title: "css-animations.js"
     description: "A library to work with CSS3 keyframe animations from javascript"
@@ -93,14 +109,6 @@ repos:
     stars_fact: 46
     first_seen: null
     last_push: "2013-11-06"
-  - name: "opencode-boxes"
-    title: "opencode-boxes"
-    description: "OpenCode plugin: lease a fleet of worker boxes to agents (pick/claim/release, load, worktree GC, checkouts) with a Rune desktop panel"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-12-14"
   - name: "tigma"
     title: "tigma"
     description: null
@@ -117,14 +125,6 @@ repos:
     stars_fact: 4315
     first_seen: null
     last_push: "2023-08-06"
-  - name: "five-cleanroom"
-    title: "five-cleanroom"
-    description: "Five: a clean-room, black-box-measured Prophet-style polysynth in Rust (Rune UI, MCP server)"
-    language: "Rust"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-08"
 ---
 
 # jlongster

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-17T07:04:55.574215+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "cc2152070c02e2ab"
-pushes_per_week: [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.0000
-  repo_per_active_day: 1.0000
+  push_per_day: 0.0000
+  repo_per_active_day: 0.0000
   not_owned_ratio: 0.0000
-  basename_concentration: 1.0000
+  basename_concentration: 0.0000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 1 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
+  - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
   - name: "claude-video"
@@ -82,9 +82,25 @@ repos:
     description: "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude."
     language: "Python"
     topics: []
-    stars_fact: 23798
+    stars_fact: 24266
     first_seen: "2026-07-29T08:03:12.868339+00:00"
     last_push: "2026-09-25"
+  - name: "head-of-content"
+    title: "head-of-content"
+    description: "Social media content research and marketing skills for Claude Code and Cowork"
+    language: "Python"
+    topics: []
+    stars_fact: 352
+    first_seen: null
+    last_push: "2026-01-23"
+  - name: "focus-group"
+    title: "focus-group"
+    description: "Clone your customers from real sales-call transcripts and run them as a standing focus group — /focus-group Agent Skill for Claude Code, Codex, Cursor, and more"
+    language: "Python"
+    topics: []
+    stars_fact: 38
+    first_seen: null
+    last_push: "2026-07-09"
   - name: "content-ideas"
     title: "content-ideas"
     description: "Track competitors across X, Instagram, TikTok, and YouTube, see what they post, what performs, and get content ideas backed by real engagement data. Cross-host plugin for Claude Code & Codex."
@@ -103,7 +119,7 @@ repos:
       - "tiktok"
       - "trends"
       - "youtube"
-    stars_fact: 287
+    stars_fact: 288
     first_seen: null
     last_push: "2026-05-30"
   - name: "company-skills-marketplace-template"
@@ -111,25 +127,9 @@ repos:
     description: "Fork-and-go template for a private team skills marketplace usable from Claude Code and Codex CLI"
     language: null
     topics: []
-    stars_fact: 92
+    stars_fact: 93
     first_seen: null
     last_push: "2026-05-10"
-  - name: "head-of-content"
-    title: "head-of-content"
-    description: "Social media content research and marketing skills for Claude Code and Cowork"
-    language: "Python"
-    topics: []
-    stars_fact: 347
-    first_seen: null
-    last_push: "2026-01-23"
-  - name: "focus-group"
-    title: "focus-group"
-    description: "Clone your customers from real sales-call transcripts and run them as a standing focus group — /focus-group Agent Skill for Claude Code, Codex, Cursor, and more"
-    language: "Python"
-    topics: []
-    stars_fact: 37
-    first_seen: null
-    last_push: "2026-07-09"
   - name: "second-brain"
     title: "second-brain"
     description: null
@@ -142,6 +142,6 @@ repos:
 
 # bradautomates
 
-1 push across 1 repository on 1 active day in the last 90 days of public GitHub push activity.
+no pushes attributed in the last 90 days of public GitHub push activity.
 
 https://github.com/bradautomates

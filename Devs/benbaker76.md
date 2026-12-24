@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-22T07:06:34.670340+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [2, 1, 0, 0, 4, 0, 2, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 1, 0, 1, 3, 1, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 9
-    distinct_repos: 5
-    active_days: 9
+    pushes: 8
+    distinct_repos: 4
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
   push_per_day: 1.0000
-  repo_per_active_day: 0.5556
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.0000
-  basename_concentration: 0.2000
+  basename_concentration: 0.2500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 9
-    distinct_repos: 5
-    pushes_per_repo: 1.8000
-    active_days: 9
+    pushes: 8
+    distinct_repos: 4
+    pushes_per_repo: 2.0000
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 9 active days in 90d — pass"
+  - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Hackintool"
@@ -82,53 +82,53 @@ repos:
     description: "The Swiss army knife of vanilla Hackintoshing"
     language: "Swift"
     topics: []
-    stars_fact: 3581
+    stars_fact: 3583
     first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-20"
   - name: "OpenSWOS"
     title: "OpenSWOS"
     description: "An open-source C port of Sensible World of Soccer (Amiga), for Windows, macOS, Linux, Amiga and the web, with online multiplayer."
     language: "C"
     topics: []
-    stars_fact: 103
+    stars_fact: 108
     first_seen: null
-    last_push: "2026-12-15"
-  - name: "SimpleHIDWrite"
-    title: "SimpleHIDWrite"
-    description: "SimpleHIDWrite is a tool to aid in the development of HID devices or exploring unknown HID devices"
-    language: "Pascal"
+    last_push: "2026-12-23"
+  - name: "VortexTracker"
+    title: "VortexTracker"
+    description: "Music tracker for AY/YM chips"
+    language: "C"
     topics: []
-    stars_fact: 29
+    stars_fact: 0
     first_seen: null
-    last_push: "2023-08-12"
-  - name: "Pigtail"
-    title: "Pigtail"
-    description: "Anti-stalker and surveillance detection software"
-    language: "C++"
+    last_push: "2026-12-23"
+  - name: "SWOS-RE"
+    title: "SWOS-RE"
+    description: "Reverse engineering of Sensible World of Soccer (Amiga): IDA/Ghidra scripts, annotated disassembly and docs."
+    language: "Assembly"
     topics: []
-    stars_fact: 61
+    stars_fact: 4
     first_seen: null
-    last_push: "2026-05-14"
-  - name: "BitwiseCalc-CSharp"
-    title: "BitwiseCalc-CSharp"
-    description: "Bitwise Calculator is a Windows binary, hex and decimal converter with logical bitwise operations."
+    last_push: "2026-10-20"
+  - name: "PicoSharp"
+    title: "PicoSharp"
+    description: "PICO-8 emulator written in C#"
     language: "C#"
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-05-27"
+  - name: "USB-KVM"
+    title: "USB-KVM"
+    description: "Cross-platform control software for ActionStar-chip USB KVM switches."
+    language: "Objective-C"
     topics: []
     stars_fact: 8
     first_seen: null
-    last_push: "2025-06-28"
-  - name: "VortexTracker-CSharp"
-    title: "VortexTracker-CSharp"
-    description: "Music tracker for AY/YM chips"
-    language: "C#"
-    topics: []
-    stars_fact: 47
-    first_seen: null
-    last_push: "2026-07-06"
+    last_push: "2026-07-31"
 ---
 
 # benbaker76
 
-9 pushes across 5 repositories on 9 active days in the last 90 days of public GitHub push activity.
+8 pushes across 4 repositories on 8 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/benbaker76

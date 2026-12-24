@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [4, 6, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [8, 2, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,6 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "loom"
-    title: "loom"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-14"
   - name: "animesubs"
     title: "animesubs"
     description: "Desktop app to extract, translate and embed subtitles into videos."
@@ -97,9 +89,25 @@ repos:
       - "python"
       - "subtitles"
       - "translation"
-    stars_fact: 10
+    stars_fact: 11
     first_seen: null
     last_push: "2026-11-09"
+  - name: "rustquty"
+    title: "rustquty"
+    description: "Local-first quality scanner for Rust projects."
+    language: "Rust"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "loom"
+    title: "loom"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "rustquty-coexist-test"
     title: "rustquty-coexist-test"
     description: null
@@ -130,24 +138,7 @@ repos:
       - "terminal"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-17"
-  - name: "accela"
-    title: "accela"
-    description: "A fast, GPU-rendered terminal for Linux with its own VT core: kitty keyboard and graphics, sixel, tabs and splits, 0 wakeups when idle."
-    language: "Rust"
-    topics:
-      - "gpu"
-      - "gpui"
-      - "kitty-graphics"
-      - "linux"
-      - "rust"
-      - "sixel"
-      - "terminal"
-      - "terminal-emulator"
-      - "wayland"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-09"
+    last_push: "2026-12-23"
 ---
 
 # enrell

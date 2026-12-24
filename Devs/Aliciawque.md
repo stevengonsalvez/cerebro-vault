@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "1a4e40e8e8763b4b"
   - "dae9f02535f7c22f"
@@ -79,6 +79,30 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "blender-shapekey-delta-audit"
+    title: "blender-shapekey-delta-audit"
+    description: "Read-only Blender shape key preflight: flag raw vertex displacements outside an approved group."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "xmp-capture-time-audit"
+    title: "xmp-capture-time-audit"
+    description: "Read-only audit of XMP capture timestamps against an approved instant."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-20"
+  - name: "motion-text-gate"
+    title: "motion-text-gate"
+    description: "Preflight authored motion-text groups without changing copy or splitting Unicode graphemes."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-19"
   - name: "blender-image-role-audit"
     title: "blender-image-role-audit"
     description: "Read-only Blender material audit for images shared between color and raw data inputs."
@@ -103,30 +127,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-11"
-  - name: "udim-delivery-check"
-    title: "udim-delivery-check"
-    description: "Verify every required UDIM texture file before handing off an asset."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-09"
-  - name: "obj-udim-set-check"
-    title: "obj-udim-set-check"
-    description: "Check that a triangulated OBJ assigns the approved UDIM tiles to each material."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-09"
-  - name: "glb-meshopt-footprint"
-    title: "glb-meshopt-footprint"
-    description: "Offline GLB audit for embedded Meshopt data, stored fallback bytes, and logical fallback placeholders."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-09"
 ---
 
 # Aliciawque

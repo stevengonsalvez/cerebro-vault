@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "46f3c1d6124190bd"
 pushes_per_week: [1, 16, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -77,6 +77,30 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "midcreek-hero"
+    title: "midcreek-hero"
+    description: "Midcreek Hero - The classic side scroller"
+    language: "GDScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "midcreek-hero-3"
+    title: "midcreek-hero-3"
+    description: "Holiday game"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-20"
+  - name: "mockitup"
+    title: "mockitup"
+    description: "a design framework to use threejs to visualize an archtecture in the style of a narrative story of a system"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-18"
   - name: "midcreek-hero-2"
     title: "midcreek-hero-2"
     description: "The hero evolved"
@@ -85,14 +109,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-15"
-  - name: "mockitup"
-    title: "mockitup"
-    description: "a design framework to use threejs to visualize an archtecture in the style of a narrative story of a system"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-13"
   - name: "hammer"
     title: "hammer"
     description: "Minimal Freehand-style agent harness and AgentOpt runtime built natively on the GitHub Copilot SDK"
@@ -109,22 +125,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-17"
-  - name: "day-tripper"
-    title: "day-tripper"
-    description: "Trading daily, auto-research style."
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-17"
-  - name: "crawler-3js"
-    title: "crawler-3js"
-    description: "The Ashen Reliquary — a zero-asset Three.js dungeon-crawl proof of concept. Every texture, mesh and sound is generated in code."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-17"
 ---
 
 # ridermw

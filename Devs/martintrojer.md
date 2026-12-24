@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [43, 13, 16, 4, 5, 2, 0, 0, 1, 0, 1, 0, 0]
+pushes_per_week: [37, 14, 11, 8, 1, 2, 0, 0, 1, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 2
-    distinct_repos: 2
-    active_days: 2
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 85
+    pushes: 75
     distinct_repos: 18
-    active_days: 26
+    active_days: 25
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.2692
-  repo_per_active_day: 0.6923
+  push_per_day: 3.0000
+  repo_per_active_day: 0.7200
   not_owned_ratio: 0.5556
   basename_concentration: 0.1111
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 2
-    distinct_repos: 2
+    pushes: 1
+    distinct_repos: 1
     pushes_per_repo: 1.0000
-    active_days: 2
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 85
+    pushes: 75
     distinct_repos: 18
-    pushes_per_repo: 4.7222
-    active_days: 26
+    pushes_per_repo: 4.1667
+    active_days: 25
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "vtmux"
@@ -129,6 +129,6 @@ repos:
 
 # martintrojer
 
-85 pushes across 18 repositories on 26 active days in the last 90 days of public GitHub push activity.
+75 pushes across 18 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/martintrojer

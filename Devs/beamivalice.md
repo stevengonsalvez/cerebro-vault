@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [12, 16, 7, 0, 4, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [13, 16, 6, 1, 3, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,9 +82,33 @@ repos:
     description: "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression."
     language: "Zig"
     topics: []
-    stars_fact: 695
+    stars_fact: 762
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
+  - name: "poly-graphic-bench"
+    title: "poly-graphic-bench"
+    description: "9-paradigm x 4-world (36 original worlds, 3x3 Lite square) multi-renderer graphics benchmark for coding & reasoning LLMs"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "PonyExl3"
+    title: "PonyExl3"
+    description: "Convert and Run Exl3 format LLM quant on Apple Silicon."
+    language: "Python"
+    topics: []
+    stars_fact: 61
+    first_seen: null
+    last_push: "2026-08-24"
+  - name: "m5gpu"
+    title: "m5gpu"
+    description: null
+    language: "Objective-C"
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-10-03"
   - name: "homebrew-tap"
     title: "homebrew-tap"
     description: "Homebrew tap for sushi"
@@ -92,7 +116,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-21"
   - name: "diskglance"
     title: "diskglance"
     description: "macOS menubar app and CLI that shows where disk space went and frees selected items"
@@ -101,30 +125,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-30"
-  - name: "PonyExl3"
-    title: "PonyExl3"
-    description: "Convert and Run Exl3 format LLM quant on Apple Silicon."
-    language: "Python"
-    topics: []
-    stars_fact: 60
-    first_seen: null
-    last_push: "2026-08-24"
-  - name: "espresso"
-    title: "espresso"
-    description: "Espresso is a menu-bar app for running DX11-12 Windows Steam library on Apple Silicon using GPTK 4.0+ and Wine."
-    language: "Swift"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-21"
-  - name: "m5gpu"
-    title: "m5gpu"
-    description: null
-    language: "Objective-C"
-    topics: []
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-10-03"
 ---
 
 # beamivalice

@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "234088bc43763aa2"
   - "4d1450729e6ff44d"
-pushes_per_week: [6, 7, 8, 3, 5, 0, 0, 0, 2, 0, 1, 0, 0]
+pushes_per_week: [9, 6, 6, 3, 5, 0, 0, 0, 2, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,6 +79,20 @@ reasons:
   - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "npm-supply-chain-incident-response"
+    title: "npm-supply-chain-incident-response"
+    description: "Investigate and contain malicious npm package releases with version-scoped triage, tarball forensics, credential analysis, and safe deprecation."
+    language: "Shell"
+    topics:
+      - "agent-skil"
+      - "devsecops"
+      - "incident-response"
+      - "npm-security"
+      - "security-automation"
+      - "supply-chain-security"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-08-06"
   - name: "socketIOChat"
     title: "socketIOChat"
     description: "use socket.io build a chatRoom"
@@ -86,7 +100,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-19"
   - name: "learnNodejs"
     title: "learnNodejs"
     description: "learn nodejs"
@@ -95,7 +109,7 @@ repos:
       - "learn"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-21"
   - name: "tryexpress"
     title: "tryexpress"
     description: null
@@ -120,14 +134,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-14"
-  - name: "ctxgo"
-    title: "ctxgo"
-    description: "A lightweight, local-first context runtime for AI coding agents, built in Go."
-    language: "Go"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-09"
 ---
 
 # luojiyin1987

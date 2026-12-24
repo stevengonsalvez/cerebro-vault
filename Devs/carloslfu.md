@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "fb0827c68cc0b5d0"
-pushes_per_week: [5, 22, 1, 2, 8, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [6, 20, 1, 2, 8, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 38
+    pushes: 37
     distinct_repos: 3
-    active_days: 12
+    active_days: 11
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.1667
-  repo_per_active_day: 0.2500
+  push_per_day: 3.3636
+  repo_per_active_day: 0.2727
   not_owned_ratio: 0.3333
   basename_concentration: 0.3333
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 38
+    pushes: 37
     distinct_repos: 3
-    pushes_per_repo: 12.6667
-    active_days: 12
+    pushes_per_repo: 12.3333
+    active_days: 11
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "slotstream"
@@ -100,9 +100,41 @@ repos:
       - "qwen"
       - "qwen3"
       - "swift"
-    stars_fact: 683
+    stars_fact: 691
     first_seen: "2026-09-02T06:00:06.666008+00:00"
-    last_push: "2026-12-14"
+    last_push: "2026-12-21"
+  - name: "schemy"
+    title: "schemy"
+    description: "Schemy is a set of tools for developing fullstack apps and backoffices with React, Next.js and PostgreSQL."
+    language: null
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2019-05-14"
+  - name: "sevra-lang"
+    title: "sevra-lang"
+    description: "Sevra is a Rust-native programming language and reactive world model for AI agents."
+    language: "Rust"
+    topics:
+      - "ai-agents"
+      - "incremental-computation"
+      - "model-context-protocol"
+      - "programming-language"
+      - "rust"
+      - "sqlite"
+      - "webassembly"
+      - "world-model"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-20"
+  - name: "first-mouth"
+    title: "first-mouth"
+    description: "Can GPT-6.3 Astra learn to speak with a simulated mouth? A Pi and VocalTractLab experiment with all 15 takes, a cold start and an offline listening test."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-19"
   - name: "trump-dial"
     title: "trump-dial"
     description: "I gave Qwen4 a volume knob for Donald Trump. Code, all 936 main answers, controls and a native Splash replication."
@@ -127,39 +159,10 @@ repos:
     stars_fact: 5
     first_seen: null
     last_push: "2018-09-15"
-  - name: "xstate-react-router"
-    title: "xstate-react-router"
-    description: "XState connector to React Router."
-    language: "TypeScript"
-    topics:
-      - "react"
-      - "react-router"
-      - "state-machine"
-      - "statecharts"
-      - "xstate"
-    stars_fact: 23
-    first_seen: null
-    last_push: "2021-09-25"
-  - name: "android_device_nothing_metroid"
-    title: "android_device_nothing_metroid"
-    description: "LineageOS device tree for Nothing Phone (3) (metroid)"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-07"
-  - name: "sevra-app"
-    title: "sevra-app"
-    description: "Sevra: native local-AI workbooks with documents, tables, traceable records and conversation. Swift, SQLite and on-device Splash/Metal inference."
-    language: "Swift"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-02"
 ---
 
 # carloslfu
 
-38 pushes across 3 repositories on 12 active days in the last 90 days of public GitHub push activity.
+37 pushes across 3 repositories on 11 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/carloslfu

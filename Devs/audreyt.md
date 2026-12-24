@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [10, 11, 5, 0, 0, 0, 0, 0, 2, 0, 0, 1, 0]
+pushes_per_week: [13, 8, 4, 0, 0, 0, 0, 0, 2, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 29
-    distinct_repos: 13
-    active_days: 15
+    pushes: 28
+    distinct_repos: 12
+    active_days: 14
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.9333
-  repo_per_active_day: 0.8667
-  not_owned_ratio: 0.0769
-  basename_concentration: 0.0769
+  push_per_day: 2.0000
+  repo_per_active_day: 0.8571
+  not_owned_ratio: 0.0833
+  basename_concentration: 0.0833
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,18 +65,58 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 29
-    distinct_repos: 13
-    pushes_per_repo: 2.2308
-    active_days: 15
+    pushes: 28
+    distinct_repos: 12
+    pushes_per_repo: 2.3333
+    active_days: 14
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "uncommon-ground"
+    title: "uncommon-ground"
+    description: "Broad listening with a receipt: an audience question pool becomes one talk arc, a written reply for every questioner, and a self-contained bilingual page. Demo: audreyt.org/dd"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "bend2rattle"
+    title: "bend2rattle"
+    description: "Translate the full Bend 2 language into Rattle code and AnTT specifications, with proofs. Self-hosting core, tested against Bend's own runtime."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "kami-press"
+    title: "kami-press"
+    description: "Portable, zero-PII periodical press kit backed by a Bend-verified shipping-decision kernel"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-20"
+  - name: "tandem"
+    title: "tandem"
+    description: "Supervised workspace layer for coding agents on an Omarchy/Hyprland desktop"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-20"
+  - name: "omo-mnemon"
+    title: "omo-mnemon"
+    description: "Mnemon long-term memory for omo and other senpi/pi coding agents: recall, remember and link tools plus quiet high-confidence auto-recall."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-17"
   - name: "ethercalc"
     title: "ethercalc"
     description: "Web spreadsheet — no sign-up, no install."
@@ -84,61 +124,11 @@ repos:
     topics: []
     stars_fact: 3071
     first_seen: null
-    last_push: "2026-11-29"
-  - name: "rm-music"
-    title: "rm-music"
-    description: "Bluetooth headphones (A2DP, AAC/SBC) and an iPod-style music player for the reMarkable Paper Pro family, in the stock UI."
-    language: "QML"
-    topics:
-      - "a2dp"
-      - "airpods"
-      - "bluealsa"
-      - "bluetooth"
-      - "e-ink"
-      - "music-player"
-      - "qml"
-      - "remarkable"
-      - "remarkable-paper-pro"
-      - "xovi"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-13"
-  - name: "civic.ai"
-    title: "civic.ai"
-    description: "A governance framework by Audrey Tang and Dr Caroline Emmer De Albuquerque Green that translates Joan Tronto's care ethics into six machine-codeable design primitives for Civic AI — bounded, place-specific AI stewards engineered for relational health, not unbounded optimisation."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 28
-    first_seen: null
-    last_push: "2026-12-14"
-  - name: "node-webworker-threads"
-    title: "node-webworker-threads"
-    description: "Lightweight Web Worker API implementation with native threads"
-    language: "C++"
-    topics: []
-    stars_fact: 2272
-    first_seen: null
-    last_push: "2021-09-14"
-  - name: "anthropic-sidecar-proxy"
-    title: "anthropic-sidecar-proxy"
-    description: "Small Docker-friendly Anthropic compatibility sidecar for LM Studio, Claude Code, and OpenClaw."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-03-27"
-  - name: "kami-press"
-    title: "kami-press"
-    description: "Portable, zero-PII periodical press kit backed by a Bend-verified shipping-decision kernel"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-18"
 ---
 
 # audreyt
 
-29 pushes across 13 repositories on 15 active days in the last 90 days of public GitHub push activity.
+28 pushes across 12 repositories on 14 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/audreyt

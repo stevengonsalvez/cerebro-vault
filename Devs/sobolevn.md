@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [23, 5, 17, 2, 6, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [21, 5, 17, 2, 6, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 53
+    pushes: 51
     distinct_repos: 19
     active_days: 15
     repos_not_owned: 18
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 10
 automation:
   state: "clear"
-  push_per_day: 3.5333
+  push_per_day: 3.4000
   repo_per_active_day: 1.2667
   not_owned_ratio: 0.9474
   basename_concentration: 0.2105
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 53
+    pushes: 51
     distinct_repos: 19
-    pushes_per_repo: 2.7895
+    pushes_per_repo: 2.6842
     active_days: 15
     repos_not_owned: 18
     not_owned_basenames: 15
@@ -167,6 +167,6 @@ repos:
 
 # sobolevn
 
-53 pushes across 19 repositories on 15 active days in the last 90 days of public GitHub push activity.
+51 pushes across 19 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/sobolevn

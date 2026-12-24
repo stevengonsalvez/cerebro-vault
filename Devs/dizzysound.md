@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [13, 2, 1, 3, 2, 0, 0, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [12, 2, 1, 3, 2, 0, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 22
+    pushes: 21
     distinct_repos: 6
-    active_days: 11
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.0000
-  repo_per_active_day: 0.5455
+  push_per_day: 2.1000
+  repo_per_active_day: 0.6000
   not_owned_ratio: 0.0000
   basename_concentration: 0.1667
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 22
+    pushes: 21
     distinct_repos: 6
-    pushes_per_repo: 3.6667
-    active_days: 11
+    pushes_per_repo: 3.5000
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Nativerate"
@@ -91,9 +91,41 @@ repos:
       - "menu-bar-app"
       - "sample-rate"
       - "swift"
-    stars_fact: 15
+    stars_fact: 17
     first_seen: null
-    last_push: "2026-12-09"
+    last_push: "2026-12-23"
+  - name: "glasshouse-signal-overlay"
+    title: "glasshouse-signal-overlay"
+    description: "Glasshouse add-on: signal info, scopes and markers overlay"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-19"
+  - name: "ev-bt-control"
+    title: "ev-bt-control"
+    description: "Cross-platform control for EV Bluetooth speakers: web API, web UI, Stream Deck and Companion"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-19"
+  - name: ".github"
+    title: ".github"
+    description: "Default community health files for dizzysound repositories"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-19"
+  - name: "homebrew-tap"
+    title: "homebrew-tap"
+    description: "Homebrew tap for Nativerate"
+    language: "Ruby"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-19"
   - name: "overflow"
     title: "overflow"
     description: "OBS Studio plugin that sends program video and audio to Apple TVs and Roku TVs in other rooms over AirPlay. For overflow rooms, lobbies and multi-room church AV."
@@ -114,29 +146,13 @@ repos:
       - "screen-mirroring"
       - "video-streaming"
       - "windows"
-    stars_fact: 2
+    stars_fact: 3
     first_seen: null
-    last_push: "2026-12-16"
-  - name: "projection-mirror"
-    title: "projection-mirror"
-    description: "Mirror a Mac display to Panasonic PT-F300-family network projectors over LAN — independent, unofficial interoperability tool"
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-05"
-  - name: "nativerate.app"
-    title: "nativerate.app"
-    description: "Redirect for nativerate.app"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-05"
+    last_push: "2026-12-23"
 ---
 
 # dizzysound
 
-22 pushes across 6 repositories on 11 active days in the last 90 days of public GitHub push activity.
+21 pushes across 6 repositories on 10 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/dizzysound

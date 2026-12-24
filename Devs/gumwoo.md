@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [33, 11, 17, 4, 4, 0, 0, 0, 2, 0, 0, 0, 0]
+pushes_per_week: [33, 11, 17, 5, 3, 0, 0, 0, 2, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,6 +78,14 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "DefenseLoop"
+    title: "DefenseLoop"
+    description: "클라우드 환경의 보안 위협을 탐지하고, 로컬 LLM을 활용해 대응 정책을 분석·검증·적용하는 보안 자동화 플랫폼"
+    language: "Java"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-24"
   - name: "zero-to-serve"
     title: "zero-to-serve"
     description: "Kubernetes 기반 서버리스 LLM 추론 플랫폼 구축 및 운영 실험 (KServe, llm-d, KEDA, Kueue)"
@@ -109,7 +117,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-05"
+    last_push: "2026-12-24"
   - name: "ai_interview"
     title: "ai_interview"
     description: "매일 정해진 시간에 AI가 전화를 걸어 기술 면접을 진행하는 개인 맞춤형 AI 학습 서비스"
@@ -118,14 +126,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-29"
-  - name: "internal-ai-chatbot"
-    title: "internal-ai-chatbot"
-    description: "사내 문서 기반으로 답변을 생성하는 RAG 기반 AI 챗봇 서비스"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-24"
 ---
 
 # gumwoo

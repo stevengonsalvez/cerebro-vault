@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "24e1aea537d2f659"
-pushes_per_week: [3, 0, 10, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 2, 8, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 17
+    pushes: 15
     distinct_repos: 2
-    active_days: 10
+    active_days: 9
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.7000
-  repo_per_active_day: 0.2000
+  push_per_day: 1.6667
+  repo_per_active_day: 0.2222
   not_owned_ratio: 0.5000
   basename_concentration: 1.0000
   shapes: []
@@ -66,18 +66,26 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 17
+    pushes: 15
     distinct_repos: 2
-    pushes_per_repo: 8.5000
-    active_days: 10
+    pushes_per_repo: 7.5000
+    active_days: 9
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 10 active days in 90d — pass"
+  - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "lip-check"
+    title: "lip-check"
+    description: "Lip Check by Oki: accent check that reads your lips (test assignment MVP)"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
   - name: "Stroq"
     title: "Stroq"
     description: "Find known secrets in your AI coding agent sessions (Claude Code, Codex, Cursor), then guard the next one with local hooks that trace risky commands to the content that dictated them. Open source, no telemetry."
@@ -100,7 +108,7 @@ repos:
       - "typescript"
     stars_fact: 264
     first_seen: "2026-11-06T07:00:54.836294+00:00"
-    last_push: "2026-12-16"
+    last_push: "2026-12-23"
   - name: "stroq-action"
     title: "stroq-action"
     description: "Fails a pull request that adds hooks, MCP servers, editor tasks or settings that an AI coding agent or editor runs by itself."
@@ -124,7 +132,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
   - name: "halyk-covenant"
     title: "halyk-covenant"
     description: "Covenant compliance pipeline for the Halyk AI Challenge — reads messy financial documents and decides breach / actual / evidence per covenant. 35/36 on the public set."
@@ -133,18 +141,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-08-30"
-  - name: "notchka"
-    title: "notchka"
-    description: "An interactive notch panel for macOS: music, clipboard, notes, and pinned snippets"
-    language: "Swift"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-08-15"
 ---
 
 # AGGIB
 
-17 pushes across 2 repositories on 10 active days in the last 90 days of public GitHub push activity.
+15 pushes across 2 repositories on 9 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AGGIB

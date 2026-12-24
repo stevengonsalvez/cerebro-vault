@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [29, 29, 14, 7, 15, 0, 1, 2, 6, 0, 0, 0, 0]
+pushes_per_week: [30, 26, 12, 9, 13, 1, 0, 2, 6, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 103
-    distinct_repos: 17
-    active_days: 28
+    pushes: 99
+    distinct_repos: 16
+    active_days: 27
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.6786
-  repo_per_active_day: 0.6071
-  not_owned_ratio: 0.2353
-  basename_concentration: 0.0588
+  push_per_day: 3.6667
+  repo_per_active_day: 0.5926
+  not_owned_ratio: 0.2500
+  basename_concentration: 0.0625
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,26 +57,46 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 103
-    distinct_repos: 17
-    pushes_per_repo: 6.0588
-    active_days: 28
+    pushes: 99
+    distinct_repos: 16
+    pushes_per_repo: 6.1875
+    active_days: 27
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 28 active days in 90d — pass"
+  - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "wechat"
+    title: "wechat"
+    description: "API, command and message handling for WeChat in Rails"
+    language: "Ruby"
+    topics:
+      - "wechat"
+      - "wechat-framework"
+      - "wechat-oauth"
+      - "wechat-sdk"
+    stars_fact: 1349
+    first_seen: null
+    last_push: "2026-11-10"
+  - name: "git-absorb-commit-skill"
+    title: "git-absorb-commit-skill"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-19"
   - name: "weui-rails"
     title: "weui-rails"
     description: "An UI library for WeChat, includes widgets/modules in mobile web app."
@@ -88,18 +108,6 @@ repos:
     stars_fact: 140
     first_seen: null
     last_push: "2021-06-28"
-  - name: "wechat"
-    title: "wechat"
-    description: "API, command and message handling for WeChat in Rails"
-    language: "Ruby"
-    topics:
-      - "wechat"
-      - "wechat-framework"
-      - "wechat-oauth"
-      - "wechat-sdk"
-    stars_fact: 1350
-    first_seen: null
-    last_push: "2026-11-10"
   - name: "opencode-electron-desktop-debug"
     title: "opencode-electron-desktop-debug"
     description: null
@@ -115,7 +123,7 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-23"
   - name: "opencode-db-viewer"
     title: "opencode-db-viewer"
     description: ".local/share/opencode/opencode.db Viewer in Rails 7.2"
@@ -125,21 +133,10 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-27"
-  - name: "coreui4-rails-starter"
-    title: "coreui4-rails-starter"
-    description: "The CoreUI 5 Rails starter"
-    language: "Ruby"
-    topics:
-      - "coreui"
-      - "rails"
-      - "template"
-    stars_fact: 13
-    first_seen: null
-    last_push: "2026-12-15"
 ---
 
 # Eric-Guo
 
-103 pushes across 17 repositories on 28 active days in the last 90 days of public GitHub push activity.
+99 pushes across 16 repositories on 27 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Eric-Guo

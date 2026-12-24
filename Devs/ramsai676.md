@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
-pushes_per_week: [0, 3, 0, 4, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 0, 0, 4, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,69 +77,84 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "munim"
-    title: "munim"
-    description: "Accounts-payable agent team for Indian small businesses: the AI proposes, rules decide, people approve. GST checks, 3-way match, invoice-fraud and prompt-injection defence."
+  - name: "ai-business-toolkit"
+    title: "ai-business-toolkit"
+    description: "Four small AI tools for businesses: FAQ chatbot with citations, WhatsApp bot, phishing detector and website security scanner"
+    language: "JavaScript"
+    topics:
+      - "chatbot"
+      - "phishing-detection"
+      - "rag"
+      - "security-scanner"
+      - "small-business"
+      - "whatsapp-bot"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-22"
+  - name: "anchor-mobile"
+    title: "anchor-mobile"
+    description: "Android app that reads a contract and cites every finding to the clause it came from"
+    language: "Kotlin"
+    topics:
+      - "android"
+      - "contracts"
+      - "jetpack-compose"
+      - "kotlin"
+      - "legal-tech"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-01"
+  - name: "hum-acoustic-monitor"
+    title: "hum-acoustic-monitor"
+    description: "Machines tell you before they break. Unsupervised acoustic predictive maintenance running entirely in a browser tab."
     language: "Python"
-    topics: []
+    topics:
+      - "anomaly-detection"
+      - "dsp"
+      - "edge-computing"
+      - "iot"
+      - "predictive-maintenance"
+      - "privacy"
+      - "signal-processing"
+      - "web-audio-api"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-10"
-  - name: "prakritivihara"
-    title: "prakritivihara"
-    description: "prakritivihara.com: Prakriti Vihara, a cow-based natural farm at Kamyavanam, Sadasivpet"
-    language: "CSS"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-13"
-  - name: "ramsai676"
-    title: "ramsai676"
-    description: "Profile README"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-02"
-  - name: "whatslens"
-    title: "whatslens"
-    description: "Your WhatsApp already knows your best customers. Local-first customer intelligence from chat exports — dormant VIPs, hot leads, life events. Unnoticed series 1/5."
+    last_push: "2026-12-22"
+  - name: "HumanityAI"
+    title: "HumanityAI"
+    description: null
     language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-01"
-  - name: "tessera"
-    title: "tessera"
-    description: "Join tabular data to administrative boundaries and render SVG choropleths. Three-tier name matching with an honest unmatched report. Standard library only."
-    language: "Python"
     topics:
-      - "choropleth"
-      - "data-engineering"
-      - "fuzzy-matching"
-      - "geojson"
-      - "geospatial"
-      - "python"
-      - "svg"
-      - "zero-dependency"
+      - "ai"
+      - "student-project"
+      - "typescript"
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-01"
-  - name: "switchboard-agent"
-    title: "switchboard-agent"
-    description: "An agent that pages humans, then replaces them. Routes a question to whoever actually knows, reaches them on their own channel, then learns the answer so nobody is asked twice."
-    language: "Python"
+  - name: "digitalbrings-notesecure"
+    title: "digitalbrings-notesecure"
+    description: "Download page for Digital Brings SecureNote"
+    language: "HTML"
     topics:
-      - "ai-agents"
-      - "automation"
-      - "knowledge-management"
-      - "multi-channel"
-      - "python"
-      - "slack-bot"
-      - "telegram-bot"
+      - "local-first"
+      - "password-manager"
+      - "privacy"
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-01"
+  - name: "signalpost-agent"
+    title: "signalpost-agent"
+    description: "Resolves a Norwegian organisasjonsnummer into a sourced company profile. Every fact carries a source link and a date."
+    language: "JavaScript"
+    topics:
+      - "ai-agent"
+      - "citations"
+      - "company-data"
+      - "javascript"
+      - "norway"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-29"
 ---
 
 # ramsai676

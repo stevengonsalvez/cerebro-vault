@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-24T07:12:12.144403+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [2, 0, 13, 9, 9, 0, 0, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [1, 0, 13, 9, 9, 0, 0, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 34
+    pushes: 33
     distinct_repos: 3
-    active_days: 13
+    active_days: 12
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.6154
-  repo_per_active_day: 0.2308
+  push_per_day: 2.7500
+  repo_per_active_day: 0.2500
   not_owned_ratio: 0.3333
   basename_concentration: 0.3333
   shapes: []
@@ -65,18 +65,33 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 34
+    pushes: 33
     distinct_repos: 3
-    pushes_per_repo: 11.3333
-    active_days: 13
+    pushes_per_repo: 11.0000
+    active_days: 12
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 13 active days in 90d — pass"
+  - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Cedarflake-Kaze"
+    title: "Cedarflake-Kaze"
+    description: "Transfer files, folders, and text between your phone and computer over a local network. No account or internet connection required."
+    language: "Dart"
+    topics:
+      - "cross-platform"
+      - "file-sharing"
+      - "file-transfer"
+      - "flutter"
+      - "local-network"
+      - "offline"
+      - "rust"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-24"
   - name: "Cedarflake-Shizuku"
     title: "Cedarflake-Shizuku"
     description: "A local-first Windows music player built with Flutter."
@@ -84,7 +99,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-22"
   - name: "Cedarflake-Ame"
     title: "Cedarflake-Ame"
     description: "A local-first Windows photo library for everyday browsing, intelligent search, automatic classification, and duplicate cleanup."
@@ -100,7 +115,7 @@ repos:
       - "windows"
     stars_fact: 12
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-23"
   - name: "Cedarflake-Nami"
     title: "Cedarflake-Nami"
     description: "Personal edge redirect playground with a database-backed control plane, WebUI, optional analytics, and compile-time adapters for Cloudflare, Vercel, and Netlify."
@@ -120,7 +135,7 @@ repos:
       - "webui"
     stars_fact: 12
     first_seen: null
-    last_push: "2026-11-29"
+    last_push: "2026-12-21"
   - name: "Cedarflake-Lab"
     title: "Cedarflake-Lab"
     description: "Personal monorepo for experiments, apps, packages, and local workbench projects."
@@ -132,7 +147,7 @@ repos:
       - "typescript"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-15"
+    last_push: "2026-12-21"
   - name: "Cedarflake"
     title: "Cedarflake"
     description: null
@@ -140,35 +155,11 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-16"
-  - name: "InFalsusTouch"
-    title: "InFalsusTouch"
-    description: "把 Android 手机或平板变成 In Falsus 触控手台：通过 USB 连接电脑，在手机上看谱、滑动 Field、点按或长按六键，支持多设备分工合作游玩。"
-    language: "Kotlin"
-    topics:
-      - "adb"
-      - "android"
-      - "co-op"
-      - "cpp"
-      - "flutter"
-      - "game-controller"
-      - "in-falsus"
-      - "infalsus"
-      - "kotlin"
-      - "material-design-3"
-      - "multiplayer"
-      - "rhythm-game"
-      - "touch-controller"
-      - "touchscreen"
-      - "usb"
-      - "windows"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-09-29"
+    last_push: "2026-12-21"
 ---
 
 # Cedarflake
 
-34 pushes across 3 repositories on 13 active days in the last 90 days of public GitHub push activity.
+33 pushes across 3 repositories on 12 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Cedarflake
