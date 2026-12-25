@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [6, 11, 6, 12, 1, 0, 0, 0, 1, 1, 0, 0, 0]
+pushes_per_week: [3, 10, 6, 12, 1, 0, 0, 0, 1, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 38
-    distinct_repos: 12
-    active_days: 16
-    repos_not_owned: 11
-    not_owned_basenames: 11
-    not_owned_owners: 4
+    pushes: 34
+    distinct_repos: 11
+    active_days: 15
+    repos_not_owned: 10
+    not_owned_basenames: 10
+    not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.3750
-  repo_per_active_day: 0.7500
-  not_owned_ratio: 0.9167
-  basename_concentration: 0.1667
+  push_per_day: 2.2667
+  repo_per_active_day: 0.7333
+  not_owned_ratio: 0.9091
+  basename_concentration: 0.1818
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 38
-    distinct_repos: 12
-    pushes_per_repo: 3.1667
-    active_days: 16
-    repos_not_owned: 11
-    not_owned_basenames: 11
-    not_owned_owners: 4
+    pushes: 34
+    distinct_repos: 11
+    pushes_per_repo: 3.0909
+    active_days: 15
+    repos_not_owned: 10
+    not_owned_basenames: 10
+    not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "aoc2026"
@@ -133,6 +133,6 @@ repos:
 
 # AlexWaygood
 
-38 pushes across 12 repositories on 16 active days in the last 90 days of public GitHub push activity.
+34 pushes across 11 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AlexWaygood

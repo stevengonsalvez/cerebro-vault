@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "ef17663e884139a8"
-pushes_per_week: [14, 11, 18, 1, 1, 0, 0, 0, 3, 0, 2, 1, 0]
+pushes_per_week: [15, 8, 18, 1, 1, 0, 0, 0, 3, 0, 2, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 51
-    distinct_repos: 11
-    active_days: 21
+    pushes: 49
+    distinct_repos: 10
+    active_days: 20
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.4286
-  repo_per_active_day: 0.5238
-  not_owned_ratio: 0.2727
-  basename_concentration: 0.0909
+  push_per_day: 2.4500
+  repo_per_active_day: 0.5000
+  not_owned_ratio: 0.3000
+  basename_concentration: 0.1000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 51
-    distinct_repos: 11
-    pushes_per_repo: 4.6364
-    active_days: 21
+    pushes: 49
+    distinct_repos: 10
+    pushes_per_repo: 4.9000
+    active_days: 20
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "zerocoach"
@@ -152,6 +152,6 @@ repos:
 
 # ntsd
 
-51 pushes across 11 repositories on 21 active days in the last 90 days of public GitHub push activity.
+49 pushes across 10 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ntsd

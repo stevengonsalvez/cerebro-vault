@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [33, 6, 17, 5, 2, 1, 0, 1, 1, 0, 0, 1, 0]
+pushes_per_week: [28, 6, 17, 5, 2, 1, 0, 1, 1, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 67
+    pushes: 62
     distinct_repos: 28
-    active_days: 19
+    active_days: 18
     repos_not_owned: 22
     not_owned_basenames: 18
     not_owned_owners: 11
 automation:
   state: "clear"
-  push_per_day: 3.5263
-  repo_per_active_day: 1.4737
+  push_per_day: 3.4444
+  repo_per_active_day: 1.5556
   not_owned_ratio: 0.7857
   basename_concentration: 0.2143
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 67
+    pushes: 62
     distinct_repos: 28
-    pushes_per_repo: 2.3929
-    active_days: 19
+    pushes_per_repo: 2.2143
+    active_days: 18
     repos_not_owned: 22
     not_owned_basenames: 18
     not_owned_owners: 11
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pixi-wasm"
@@ -129,6 +129,6 @@ repos:
 
 # wolfv
 
-67 pushes across 28 repositories on 19 active days in the last 90 days of public GitHub push activity.
+62 pushes across 28 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/wolfv

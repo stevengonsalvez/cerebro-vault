@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "c47cbc7eb3e22410"
-pushes_per_week: [143, 76, 54, 51, 105, 0, 2, 13, 19, 3, 24, 2, 0]
+pushes_per_week: [127, 77, 40, 51, 105, 0, 2, 15, 17, 6, 21, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 492
+    pushes: 463
     distinct_repos: 23
-    active_days: 44
+    active_days: 43
     repos_not_owned: 20
     not_owned_basenames: 11
     not_owned_owners: 12
 automation:
   state: "clear"
-  push_per_day: 11.1818
-  repo_per_active_day: 0.5227
+  push_per_day: 10.7674
+  repo_per_active_day: 0.5349
   not_owned_ratio: 0.8696
   basename_concentration: 0.4783
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 492
+    pushes: 463
     distinct_repos: 23
-    pushes_per_repo: 21.3913
-    active_days: 44
+    pushes_per_repo: 20.1304
+    active_days: 43
     repos_not_owned: 20
     not_owned_basenames: 11
     not_owned_owners: 12
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 44 active days in 90d — pass"
+  - "activity: 43 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "opencodex"
@@ -197,6 +197,6 @@ repos:
 
 # lidge-jun
 
-492 pushes across 23 repositories on 44 active days in the last 90 days of public GitHub push activity.
+463 pushes across 23 repositories on 43 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/lidge-jun

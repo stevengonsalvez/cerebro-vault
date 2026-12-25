@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "c60b77ce50fb8910"
-pushes_per_week: [69, 44, 73, 18, 17, 2, 2, 1, 0, 0, 2, 0, 0]
+pushes_per_week: [72, 43, 66, 18, 17, 2, 2, 1, 0, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 228
+    pushes: 223
     distinct_repos: 25
     active_days: 30
     repos_not_owned: 7
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 7.6000
+  push_per_day: 7.4333
   repo_per_active_day: 0.8333
   not_owned_ratio: 0.2800
   basename_concentration: 0.2400
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 228
+    pushes: 223
     distinct_repos: 25
-    pushes_per_repo: 9.1200
+    pushes_per_repo: 8.9200
     active_days: 30
     repos_not_owned: 7
     not_owned_basenames: 3
@@ -196,6 +196,6 @@ repos:
 
 # ruvnet
 
-228 pushes across 25 repositories on 30 active days in the last 90 days of public GitHub push activity.
+223 pushes across 25 repositories on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ruvnet

@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "10a12acb9645adcc"
   - "78a5846a75cc0fbb"
-pushes_per_week: [9, 19, 15, 4, 1, 1, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [12, 16, 13, 4, 1, 1, 0, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -31,16 +31,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 50
+    pushes: 48
     distinct_repos: 21
-    active_days: 21
+    active_days: 20
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.3810
-  repo_per_active_day: 1.0000
+  push_per_day: 2.4000
+  repo_per_active_day: 1.0500
   not_owned_ratio: 0.0476
   basename_concentration: 0.0952
   shapes: []
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 50
+    pushes: 48
     distinct_repos: 21
-    pushes_per_repo: 2.3810
-    active_days: 21
+    pushes_per_repo: 2.2857
+    active_days: 20
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "CoreCoder"
@@ -177,6 +177,6 @@ repos:
 
 # he-yufeng
 
-50 pushes across 21 repositories on 21 active days in the last 90 days of public GitHub push activity.
+48 pushes across 21 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/he-yufeng

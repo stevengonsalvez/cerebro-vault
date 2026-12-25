@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [43, 26, 17, 57, 18, 1, 1, 3, 7, 1, 2, 0, 0]
+pushes_per_week: [39, 25, 13, 57, 18, 1, 1, 3, 8, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 176
-    distinct_repos: 54
-    active_days: 35
+    pushes: 167
+    distinct_repos: 51
+    active_days: 34
     repos_not_owned: 18
     not_owned_basenames: 18
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.0286
-  repo_per_active_day: 1.5429
-  not_owned_ratio: 0.3333
-  basename_concentration: 0.0185
+  push_per_day: 4.9118
+  repo_per_active_day: 1.5000
+  not_owned_ratio: 0.3529
+  basename_concentration: 0.0196
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 176
-    distinct_repos: 54
-    pushes_per_repo: 3.2593
-    active_days: 35
+    pushes: 167
+    distinct_repos: 51
+    pushes_per_repo: 3.2745
+    active_days: 34
     repos_not_owned: 18
     not_owned_basenames: 18
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 35 active days in 90d — pass"
+  - "activity: 34 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "kawaraban"
@@ -129,6 +129,6 @@ repos:
 
 # takumi3488
 
-176 pushes across 54 repositories on 35 active days in the last 90 days of public GitHub push activity.
+167 pushes across 51 repositories on 34 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/takumi3488

@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
   - "ec2b8bd43eefd65f"
-pushes_per_week: [97, 128, 70, 31, 71, 4, 5, 3, 20, 5, 2, 4, 0]
+pushes_per_week: [117, 111, 65, 34, 68, 7, 2, 5, 18, 6, 1, 4, 0]
 windows:
   "7d":
     pushes: 0
@@ -25,29 +25,29 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 13
+    pushes: 12
     distinct_repos: 2
-    active_days: 7
+    active_days: 6
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 440
-    distinct_repos: 75
-    active_days: 41
-    repos_not_owned: 74
+    pushes: 438
+    distinct_repos: 73
+    active_days: 40
+    repos_not_owned: 72
     not_owned_basenames: 11
-    not_owned_owners: 67
+    not_owned_owners: 65
 automation:
   state: "clear"
-  push_per_day: 10.7317
-  repo_per_active_day: 1.8293
-  not_owned_ratio: 0.9867
-  basename_concentration: 0.7600
+  push_per_day: 10.9500
+  repo_per_active_day: 1.8250
+  not_owned_ratio: 0.9863
+  basename_concentration: 0.7534
   shapes:
     - "fork_farm_third_party"
   shape_evidence:
-    - "basename concentration 0.7600 (57 of 75 repos share one basename), 74 not owned across 11 basenames — 5 of 5 sampled repos resolved; 5 fork somebody else's repo; upstreams: NousResearch/hermes-agent"
+    - "basename concentration 0.7534 (55 of 73 repos share one basename), 72 not owned across 11 basenames — 5 of 5 sampled repos resolved; 5 fork somebody else's repo; upstreams: NousResearch/hermes-agent"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance:
@@ -58,11 +58,11 @@ automation:
     unresolved: 0
     truncated: false
     sampled:
+      - "0x7s0lt1/hermes-agent"
       - "1nc0gn30/hermes-agent"
       - "aadilghani1/hermes-agent"
       - "Adolanium/hermes-agent"
-      - "aidatatools-dev/hermes-agent"
-      - "basilnas/hermes-agent"
+      - "aean0x/hermes-agent"
     upstreams:
       - "NousResearch/hermes-agent"
   prefilter: "rest_verified"
@@ -76,24 +76,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 13
+    pushes: 12
     distinct_repos: 2
-    pushes_per_repo: 6.5000
-    active_days: 7
+    pushes_per_repo: 6.0000
+    active_days: 6
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 440
-    distinct_repos: 75
-    pushes_per_repo: 5.8667
-    active_days: 41
-    repos_not_owned: 74
+    pushes: 438
+    distinct_repos: 73
+    pushes_per_repo: 6.0000
+    active_days: 40
+    repos_not_owned: 72
     not_owned_basenames: 11
-    not_owned_owners: 67
+    not_owned_owners: 65
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "hermes-star-trek-profiles"
@@ -153,6 +153,6 @@ repos:
 
 # teknium1
 
-440 pushes across 75 repositories on 41 active days in the last 90 days of public GitHub push activity.
+438 pushes across 73 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/teknium1

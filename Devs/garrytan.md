@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "31b3468471cae2ac"
   - "b321d228efd2bc14"
-pushes_per_week: [41, 209, 99, 62, 65, 4, 1, 4, 57, 1, 3, 5, 0]
+pushes_per_week: [42, 209, 93, 63, 64, 4, 2, 7, 53, 1, 4, 4, 0]
 windows:
   "7d":
     pushes: 0
@@ -31,16 +31,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 551
+    pushes: 546
     distinct_repos: 11
-    active_days: 47
+    active_days: 46
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 11.7234
-  repo_per_active_day: 0.2340
+  push_per_day: 11.8696
+  repo_per_active_day: 0.2391
   not_owned_ratio: 0.0909
   basename_concentration: 0.0909
   shapes: []
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 551
+    pushes: 546
     distinct_repos: 11
-    pushes_per_repo: 50.0909
-    active_days: 47
+    pushes_per_repo: 49.6364
+    active_days: 46
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 47 active days in 90d — pass"
+  - "activity: 46 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "gstack"
@@ -136,6 +136,6 @@ repos:
 
 # garrytan
 
-551 pushes across 11 repositories on 47 active days in the last 90 days of public GitHub push activity.
+546 pushes across 11 repositories on 46 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/garrytan

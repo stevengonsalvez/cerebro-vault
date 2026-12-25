@@ -15,11 +15,12 @@ provenance_repos:
   - "anthropics/claude-plugins-official"
   - "anthropics/financial-services"
   - "anthropics/knowledge-work-plugins"
+  - "anthropics/sandbox-runtime"
   - "anthropics/skills"
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "01cd6a498d377caf"
   - "02eab667df448997"
@@ -126,6 +127,7 @@ provenance:
   - "dc8a856f8c6596f8"
   - "dca7cce8dcd1782c"
   - "ddf42b69c8e05c7b"
+  - "deec1081721e2a55"
   - "e2ea6ef4c9fbfceb"
   - "e58a3ce1f17ad846"
   - "e75aaf1e12900808"
@@ -201,7 +203,7 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
-  - "provenance: 119 vault signal(s) — pass"
+  - "provenance: 120 vault signal(s) — pass"
   - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos: []

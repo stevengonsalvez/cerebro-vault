@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "0388a4f55f4206c8"
   - "04567b42b2d69636"
@@ -71,7 +71,7 @@ provenance:
   - "f810fa430d585988"
   - "f8edf485bd740dbb"
   - "fdbc306787800d20"
-pushes_per_week: [47, 80, 55, 78, 43, 3, 0, 1, 11, 0, 3, 6, 0]
+pushes_per_week: [60, 65, 50, 79, 42, 3, 0, 2, 10, 0, 3, 6, 0]
 windows:
   "7d":
     pushes: 0
@@ -88,18 +88,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 327
-    distinct_repos: 25
-    active_days: 38
+    pushes: 320
+    distinct_repos: 23
+    active_days: 37
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 8.6053
-  repo_per_active_day: 0.6579
-  not_owned_ratio: 0.0800
-  basename_concentration: 0.0800
+  push_per_day: 8.6486
+  repo_per_active_day: 0.6216
+  not_owned_ratio: 0.0870
+  basename_concentration: 0.0870
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -124,16 +124,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 327
-    distinct_repos: 25
-    pushes_per_repo: 13.0800
-    active_days: 38
+    pushes: 320
+    distinct_repos: 23
+    pushes_per_repo: 13.9130
+    active_days: 37
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 60 vault signal(s) — pass"
-  - "activity: 38 active days in 90d — pass"
+  - "activity: 37 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "rbe-image"
@@ -164,6 +164,6 @@ repos:
 
 # tamird
 
-327 pushes across 25 repositories on 38 active days in the last 90 days of public GitHub push activity.
+320 pushes across 23 repositories on 37 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tamird

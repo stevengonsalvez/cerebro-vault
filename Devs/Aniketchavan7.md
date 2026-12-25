@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "9d67ce648f6a8919"
 pushes_per_week: [1, 0, 3, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0]
@@ -77,6 +77,18 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "claim-decision-engine"
+    title: "claim-decision-engine"
+    description: "Four specialised LLM agents adjudicate health-insurance claims with clause-grounded audit trails."
+    language: "HTML"
+    topics:
+      - "ai-agents"
+      - "chromadb"
+      - "fastapi"
+      - "langgraph"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-23"
   - name: "promptcraft"
     title: "promptcraft"
     description: null
@@ -132,29 +144,7 @@ repos:
       - "react-native"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-17"
-  - name: "system-design-illustrated"
-    title: "system-design-illustrated"
-    description: "Learn system design by changing the numbers and watching what breaks: 45 plain-English modules, interactive labs, and runnable Python demos."
-    language: "Python"
-    topics:
-      - "architecture"
-      - "caching"
-      - "consistent-hashing"
-      - "distributed-systems"
-      - "education"
-      - "interactive-learning"
-      - "interview-preparation"
-      - "learning-resources"
-      - "load-balancing"
-      - "microservices"
-      - "scalability"
-      - "software-engineering"
-      - "system-design"
-      - "system-design-interview"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-22"
 ---
 
 # Aniketchavan7

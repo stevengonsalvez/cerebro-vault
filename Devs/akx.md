@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [7, 4, 6, 0, 2, 0, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [5, 5, 5, 0, 2, 0, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 20
+    pushes: 18
     distinct_repos: 9
-    active_days: 12
+    active_days: 11
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 1.6667
-  repo_per_active_day: 0.7500
+  push_per_day: 1.6364
+  repo_per_active_day: 0.8182
   not_owned_ratio: 0.3333
   basename_concentration: 0.1111
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 20
+    pushes: 18
     distinct_repos: 9
-    pushes_per_repo: 2.2222
-    active_days: 12
+    pushes_per_repo: 2.0000
+    active_days: 11
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ollama-dl"
@@ -141,6 +141,6 @@ repos:
 
 # akx
 
-20 pushes across 9 repositories on 12 active days in the last 90 days of public GitHub push activity.
+18 pushes across 9 repositories on 11 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/akx

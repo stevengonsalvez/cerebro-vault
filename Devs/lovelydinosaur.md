@@ -6,12 +6,14 @@ discovered_via_all:
   - "vault"
 provenance_repos:
   - "pydantic/httpx2"
+  - "pydantic/monty"
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "1be978947e68d1f2"
+  - "1fd729751fd7a243"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
@@ -73,7 +75,7 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
-  - "provenance: 1 vault signal(s) — pass"
+  - "provenance: 2 vault signal(s) — pass"
   - "activity: 1 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:

@@ -1,18 +1,18 @@
 ---
-login: "Totara-thib"
+login: "ronleizrowice-ant"
 name: null
 discovered_via: "fanout"
 discovered_via_all:
   - "fanout"
 provenance_repos:
-  - "AlexsJones/llmfit"
+  - "anthropics/sandbox-runtime"
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
-  - "234088bc43763aa2"
-pushes_per_week: [1, 11, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - "deec1081721e2a55"
+pushes_per_week: [8, 0, 2, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 15
-    distinct_repos: 14
-    active_days: 5
-    repos_not_owned: 10
-    not_owned_basenames: 10
+    pushes: 13
+    distinct_repos: 1
+    active_days: 6
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.0000
-  repo_per_active_day: 2.8000
-  not_owned_ratio: 0.7143
-  basename_concentration: 0.0714
+  push_per_day: 2.1667
+  repo_per_active_day: 0.1667
+  not_owned_ratio: 1.0000
+  basename_concentration: 1.0000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,22 +65,22 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 15
-    distinct_repos: 14
-    pushes_per_repo: 1.0714
-    active_days: 5
-    repos_not_owned: 10
-    not_owned_basenames: 10
+    pushes: 13
+    distinct_repos: 1
+    pushes_per_repo: 13.0000
+    active_days: 6
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 5 active days in 90d — pass"
+  - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos: []
 ---
 
-# Totara-thib
+# ronleizrowice-ant
 
-15 pushes across 14 repositories on 5 active days in the last 90 days of public GitHub push activity.
+13 pushes across 1 repository on 6 active days in the last 90 days of public GitHub push activity.
 
-https://github.com/Totara-thib
+https://github.com/ronleizrowice-ant

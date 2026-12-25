@@ -18,7 +18,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "234088bc43763aa2"
@@ -30,7 +30,7 @@ provenance:
   - "d1946b21c02e5fa5"
   - "dae9f02535f7c22f"
   - "edb3a626875732de"
-pushes_per_week: [70, 54, 258, 7, 11, 0, 1, 5, 11, 2, 3, 0, 0]
+pushes_per_week: [71, 181, 117, 7, 11, 0, 1, 5, 12, 2, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -47,22 +47,22 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 422
-    distinct_repos: 94
-    active_days: 36
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 409
+    distinct_repos: 86
+    active_days: 35
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 11.7222
-  repo_per_active_day: 2.6111
-  not_owned_ratio: 0.0106
-  basename_concentration: 0.0213
+  push_per_day: 11.6857
+  repo_per_active_day: 2.4571
+  not_owned_ratio: 0.0000
+  basename_concentration: 0.0116
   shapes:
     - "mass_self_repo"
   shape_evidence:
-    - "94 distinct repos, 1 not owned (ratio 0.0106), 11.72 pushes per active day"
+    - "86 distinct repos, 0 not owned (ratio 0.0000), 11.69 pushes per active day"
   cleared_by: "e01-fixer"
   cleared_on: "2026-08-26"
   fork_provenance: null
@@ -85,16 +85,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 422
-    distinct_repos: 94
-    pushes_per_repo: 4.4894
-    active_days: 36
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 409
+    distinct_repos: 86
+    pushes_per_repo: 4.7558
+    active_days: 35
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
 reasons:
   - "provenance: 10 vault signal(s) — pass"
-  - "activity: 36 active days in 90d — pass"
+  - "activity: 35 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "last30days-skill"
@@ -196,6 +196,6 @@ repos:
 
 # mvanhorn
 
-422 pushes across 94 repositories on 36 active days in the last 90 days of public GitHub push activity.
+409 pushes across 86 repositories on 35 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mvanhorn

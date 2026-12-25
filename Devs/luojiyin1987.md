@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "234088bc43763aa2"
   - "4d1450729e6ff44d"
-pushes_per_week: [9, 6, 6, 3, 5, 0, 0, 0, 2, 0, 1, 0, 0]
+pushes_per_week: [9, 6, 5, 3, 5, 0, 0, 0, 2, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -31,16 +31,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 32
+    pushes: 31
     distinct_repos: 15
-    active_days: 20
+    active_days: 19
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.6000
-  repo_per_active_day: 0.7500
+  push_per_day: 1.6316
+  repo_per_active_day: 0.7895
   not_owned_ratio: 0.2667
   basename_concentration: 0.1333
   shapes: []
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 32
+    pushes: 31
     distinct_repos: 15
-    pushes_per_repo: 2.1333
-    active_days: 20
+    pushes_per_repo: 2.0667
+    active_days: 19
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "npm-supply-chain-incident-response"
@@ -138,6 +138,6 @@ repos:
 
 # luojiyin1987
 
-32 pushes across 15 repositories on 20 active days in the last 90 days of public GitHub push activity.
+31 pushes across 15 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/luojiyin1987

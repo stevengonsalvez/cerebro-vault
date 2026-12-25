@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [14, 29, 4, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [13, 28, 4, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 57
-    distinct_repos: 14
-    active_days: 19
+    pushes: 55
+    distinct_repos: 13
+    active_days: 18
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.0000
-  repo_per_active_day: 0.7368
-  not_owned_ratio: 0.3571
-  basename_concentration: 0.0714
+  push_per_day: 3.0556
+  repo_per_active_day: 0.7222
+  not_owned_ratio: 0.3846
+  basename_concentration: 0.0769
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 57
-    distinct_repos: 14
-    pushes_per_repo: 4.0714
-    active_days: 19
+    pushes: 55
+    distinct_repos: 13
+    pushes_per_repo: 4.2308
+    active_days: 18
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "glimmer"
@@ -168,6 +168,6 @@ repos:
 
 # aryasaatvik
 
-57 pushes across 14 repositories on 19 active days in the last 90 days of public GitHub push activity.
+55 pushes across 13 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/aryasaatvik

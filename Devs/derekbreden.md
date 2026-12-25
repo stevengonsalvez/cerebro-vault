@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [26, 53, 21, 16, 31, 0, 4, 3, 7, 6, 0, 2, 0]
+pushes_per_week: [31, 48, 18, 16, 31, 1, 3, 3, 12, 1, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 169
+    pushes: 166
     distinct_repos: 2
-    active_days: 36
+    active_days: 34
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.6944
-  repo_per_active_day: 0.0556
+  push_per_day: 4.8824
+  repo_per_active_day: 0.0588
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 169
+    pushes: 166
     distinct_repos: 2
-    pushes_per_repo: 84.5000
-    active_days: 36
+    pushes_per_repo: 83.0000
+    active_days: 34
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 36 active days in 90d — pass"
+  - "activity: 34 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "familycardhouse"
@@ -129,6 +129,6 @@ repos:
 
 # derekbreden
 
-169 pushes across 2 repositories on 36 active days in the last 90 days of public GitHub push activity.
+166 pushes across 2 repositories on 34 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/derekbreden

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "8ed2cce02536b2fa"
-pushes_per_week: [150, 94, 320, 185, 34, 0, 0, 2, 7, 0, 0, 1, 0]
+pushes_per_week: [154, 93, 298, 186, 33, 0, 1, 1, 7, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,22 +29,22 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 793
-    distinct_repos: 85
-    active_days: 33
+    pushes: 774
+    distinct_repos: 83
+    active_days: 32
     repos_not_owned: 52
     not_owned_basenames: 41
     not_owned_owners: 12
 automation:
   state: "clear"
-  push_per_day: 24.0303
-  repo_per_active_day: 2.5758
-  not_owned_ratio: 0.6118
-  basename_concentration: 0.0824
+  push_per_day: 24.1875
+  repo_per_active_day: 2.5938
+  not_owned_ratio: 0.6265
+  basename_concentration: 0.0843
   shapes:
     - "high_push_rate"
   shape_evidence:
-    - "24.03 pushes per active day over 90d (793 pushes / 33 active days), above the 15 review line"
+    - "24.19 pushes per active day over 90d (774 pushes / 32 active days), above the 15 review line"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance: null
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 793
-    distinct_repos: 85
-    pushes_per_repo: 9.3294
-    active_days: 33
+    pushes: 774
+    distinct_repos: 83
+    pushes_per_repo: 9.3253
+    active_days: 32
     repos_not_owned: 52
     not_owned_basenames: 41
     not_owned_owners: 12
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 33 active days in 90d — pass"
+  - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "key-problems"
@@ -131,6 +131,6 @@ repos:
 
 # senamakel
 
-793 pushes across 85 repositories on 33 active days in the last 90 days of public GitHub push activity.
+774 pushes across 83 repositories on 32 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/senamakel

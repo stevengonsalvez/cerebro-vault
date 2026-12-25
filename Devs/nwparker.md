@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "0a8884baa5f55aa6"
   - "2a7f0fddd2dac162"
-pushes_per_week: [103, 173, 122, 116, 98, 0, 2, 11, 19, 3, 10, 10, 0]
+pushes_per_week: [137, 130, 119, 117, 97, 0, 2, 13, 19, 2, 12, 7, 0]
 windows:
   "7d":
     pushes: 0
@@ -32,16 +32,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 10
   "90d":
-    pushes: 667
+    pushes: 655
     distinct_repos: 36
-    active_days: 48
+    active_days: 47
     repos_not_owned: 35
     not_owned_basenames: 5
     not_owned_owners: 32
 automation:
   state: "clear"
-  push_per_day: 13.8958
-  repo_per_active_day: 0.7500
+  push_per_day: 13.9362
+  repo_per_active_day: 0.7660
   not_owned_ratio: 0.9722
   basename_concentration: 0.8889
   shapes:
@@ -61,8 +61,8 @@ automation:
       - "abena07/orca"
       - "alksv1/orca"
       - "AmoabaKelvin/orca"
+      - "anajuliabit/orca"
       - "apple-ouyang/orca"
-      - "audichuang/orca"
     upstreams:
       - "stablyai/orca"
   prefilter: "rest_verified"
@@ -84,16 +84,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 10
   "90d":
-    pushes: 667
+    pushes: 655
     distinct_repos: 36
-    pushes_per_repo: 18.5278
-    active_days: 48
+    pushes_per_repo: 18.1944
+    active_days: 47
     repos_not_owned: 35
     not_owned_basenames: 5
     not_owned_owners: 32
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 48 active days in 90d — pass"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "orca-mirror"
@@ -148,6 +148,6 @@ repos:
 
 # nwparker
 
-667 pushes across 36 repositories on 48 active days in the last 90 days of public GitHub push activity.
+655 pushes across 36 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nwparker

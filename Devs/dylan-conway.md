@@ -6,13 +6,15 @@ discovered_via_all:
   - "fanout"
 provenance_repos:
   - "anthropics/claude-code-action"
+  - "anthropics/sandbox-runtime"
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [24, 12, 18, 29, 6, 1, 3, 3, 5, 0, 0, 1, 0]
+  - "deec1081721e2a55"
+pushes_per_week: [24, 10, 17, 29, 6, 3, 1, 3, 5, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +31,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 102
+    pushes: 99
     distinct_repos: 3
-    active_days: 29
+    active_days: 28
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.5172
-  repo_per_active_day: 0.1034
+  push_per_day: 3.5357
+  repo_per_active_day: 0.1071
   not_owned_ratio: 1.0000
   basename_concentration: 0.3333
   shapes: []
@@ -65,16 +67,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 102
+    pushes: 99
     distinct_repos: 3
-    pushes_per_repo: 34.0000
-    active_days: 29
+    pushes_per_repo: 33.0000
+    active_days: 28
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
-  - "provenance: 1 vault signal(s) — pass"
-  - "activity: 29 active days in 90d — pass"
+  - "provenance: 2 vault signal(s) — pass"
+  - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "3dca"
@@ -137,6 +139,6 @@ repos:
 
 # dylan-conway
 
-102 pushes across 3 repositories on 29 active days in the last 90 days of public GitHub push activity.
+99 pushes across 3 repositories on 28 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/dylan-conway

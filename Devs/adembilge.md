@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [0, 0, 0, 0, 0, 2, 0, 0, 17, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 0, 0, 2, 0, 2, 15, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,35 +78,6 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "PracticaMIA"
-    title: "PracticaMIA"
-    description: "Ask about Italian bureaucracy in English or Italian and get answers cited from official sources. RAG with LangGraph, FastAPI, React and Supabase pgvector."
-    language: "Python"
-    topics:
-      - "ai-assistant"
-      - "bureaucracy"
-      - "chatbot"
-      - "govtech"
-      - "hybrid-search"
-      - "immigration"
-      - "italy"
-      - "langchain"
-      - "langgraph"
-      - "llm"
-      - "pgvector"
-      - "rag"
-      - "retrieval-augmented-generation"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-17"
-  - name: "adembilge"
-    title: "adembilge"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-17"
   - name: "herdr-adam"
     title: "herdr-adam"
     description: "ADAM: 22 mods and a layout that turn the Herdr desktop app into a workspace for coding agents. Agent sidebar, Git/GitHub panel, notes, Pomodoro, Spotify, Lichess, a Claude Code and Cursor status bar, and one settings window for all of it."
@@ -132,7 +103,7 @@ repos:
       - "terminal"
       - "themes"
       - "windows"
-    stars_fact: 1
+    stars_fact: 2
     first_seen: null
     last_push: "2026-12-07"
   - name: "claude-themes"
@@ -148,9 +119,38 @@ repos:
       - "color-schemes"
       - "terminal"
       - "theme"
-    stars_fact: 4
+    stars_fact: 5
     first_seen: null
     last_push: "2026-11-21"
+  - name: "PracticaMIA"
+    title: "PracticaMIA"
+    description: "Ask about Italian bureaucracy in English or Italian and get answers cited from official sources. RAG with LangGraph, FastAPI, React and Supabase pgvector."
+    language: "Python"
+    topics:
+      - "ai-assistant"
+      - "bureaucracy"
+      - "chatbot"
+      - "govtech"
+      - "hybrid-search"
+      - "immigration"
+      - "italy"
+      - "langchain"
+      - "langgraph"
+      - "llm"
+      - "pgvector"
+      - "rag"
+      - "retrieval-augmented-generation"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "adembilge"
+    title: "adembilge"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-24"
   - name: "portfolio"
     title: "portfolio"
     description: "Adem Bilge Personal Website"

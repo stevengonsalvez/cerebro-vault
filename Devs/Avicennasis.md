@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [11, 13, 18, 1, 2, 0, 0, 2, 3, 0, 0, 0, 0]
+pushes_per_week: [13, 10, 18, 1, 2, 0, 2, 0, 3, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 50
+    pushes: 49
     distinct_repos: 22
     active_days: 18
     repos_not_owned: 5
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.7778
+  push_per_day: 2.7222
   repo_per_active_day: 1.2222
   not_owned_ratio: 0.2273
   basename_concentration: 0.0455
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 50
+    pushes: 49
     distinct_repos: 22
-    pushes_per_repo: 2.2727
+    pushes_per_repo: 2.2273
     active_days: 18
     repos_not_owned: 5
     not_owned_basenames: 5
@@ -129,6 +129,6 @@ repos:
 
 # Avicennasis
 
-50 pushes across 22 repositories on 18 active days in the last 90 days of public GitHub push activity.
+49 pushes across 22 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Avicennasis

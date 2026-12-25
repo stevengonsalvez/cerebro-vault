@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [49, 53, 55, 48, 8, 2, 2, 6, 5, 0, 1, 0, 0]
+pushes_per_week: [50, 48, 55, 48, 8, 2, 2, 6, 5, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 229
-    distinct_repos: 22
-    active_days: 35
+    pushes: 225
+    distinct_repos: 20
+    active_days: 34
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.5429
-  repo_per_active_day: 0.6286
-  not_owned_ratio: 0.4545
-  basename_concentration: 0.0455
+  push_per_day: 6.6176
+  repo_per_active_day: 0.5882
+  not_owned_ratio: 0.5000
+  basename_concentration: 0.0500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 229
-    distinct_repos: 22
-    pushes_per_repo: 10.4091
-    active_days: 35
+    pushes: 225
+    distinct_repos: 20
+    pushes_per_repo: 11.2500
+    active_days: 34
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 35 active days in 90d — pass"
+  - "activity: 34 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "hermes-plan-mode"
@@ -175,6 +175,6 @@ repos:
 
 # 100yenadmin
 
-229 pushes across 22 repositories on 35 active days in the last 90 days of public GitHub push activity.
+225 pushes across 20 repositories on 34 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/100yenadmin

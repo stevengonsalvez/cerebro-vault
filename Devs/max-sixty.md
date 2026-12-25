@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "d2a13eb5e04b724b"
-pushes_per_week: [127, 116, 179, 53, 68, 1, 0, 8, 16, 3, 2, 3, 0]
+pushes_per_week: [135, 102, 172, 53, 68, 1, 1, 7, 17, 2, 4, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 576
+    pushes: 563
     distinct_repos: 10
-    active_days: 41
+    active_days: 40
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 14.0488
-  repo_per_active_day: 0.2439
+  push_per_day: 14.0750
+  repo_per_active_day: 0.2500
   not_owned_ratio: 0.3000
   basename_concentration: 0.1000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 576
+    pushes: 563
     distinct_repos: 10
-    pushes_per_repo: 57.6000
-    active_days: 41
+    pushes_per_repo: 56.3000
+    active_days: 40
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "worktrunk"
@@ -144,6 +144,6 @@ repos:
 
 # max-sixty
 
-576 pushes across 10 repositories on 41 active days in the last 90 days of public GitHub push activity.
+563 pushes across 10 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/max-sixty

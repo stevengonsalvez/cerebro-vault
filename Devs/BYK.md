@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [25, 17, 5, 2, 1, 1, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [27, 12, 5, 2, 1, 1, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 52
+    pushes: 49
     distinct_repos: 10
-    active_days: 22
+    active_days: 21
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.3636
-  repo_per_active_day: 0.4545
+  push_per_day: 2.3333
+  repo_per_active_day: 0.4762
   not_owned_ratio: 0.7000
   basename_concentration: 0.1000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 52
+    pushes: 49
     distinct_repos: 10
-    pushes_per_repo: 5.2000
-    active_days: 22
+    pushes_per_repo: 4.9000
+    active_days: 21
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "loreai"
@@ -132,6 +132,6 @@ repos:
 
 # BYK
 
-52 pushes across 10 repositories on 22 active days in the last 90 days of public GitHub push activity.
+49 pushes across 10 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/BYK

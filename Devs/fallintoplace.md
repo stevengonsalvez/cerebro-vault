@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [88, 70, 33, 75, 124, 3, 5, 6, 0, 0, 0, 0, 0]
+pushes_per_week: [72, 64, 33, 75, 124, 5, 7, 2, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 404
+    pushes: 382
     distinct_repos: 29
-    active_days: 33
+    active_days: 32
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 12.2424
-  repo_per_active_day: 0.8788
+  push_per_day: 11.9375
+  repo_per_active_day: 0.9062
   not_owned_ratio: 0.0000
   basename_concentration: 0.0690
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 404
+    pushes: 382
     distinct_repos: 29
-    pushes_per_repo: 13.9310
-    active_days: 33
+    pushes_per_repo: 13.1724
+    active_days: 32
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 33 active days in 90d — pass"
+  - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ClickHouse-Playground"
@@ -140,6 +140,6 @@ repos:
 
 # fallintoplace
 
-404 pushes across 29 repositories on 33 active days in the last 90 days of public GitHub push activity.
+382 pushes across 29 repositories on 32 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/fallintoplace

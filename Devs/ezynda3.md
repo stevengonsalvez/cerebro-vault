@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-25T07:12:32.917918+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [2, 10, 24, 10, 3, 0, 0, 0, 0, 0, 2, 0, 0]
+pushes_per_week: [3, 9, 23, 10, 3, 0, 0, 0, 0, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 51
+    pushes: 50
     distinct_repos: 6
-    active_days: 19
+    active_days: 18
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.6842
-  repo_per_active_day: 0.3158
+  push_per_day: 2.7778
+  repo_per_active_day: 0.3333
   not_owned_ratio: 1.0000
   basename_concentration: 0.1667
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 51
+    pushes: 50
     distinct_repos: 6
-    pushes_per_repo: 8.5000
-    active_days: 19
+    pushes_per_repo: 8.3333
+    active_days: 18
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "go-chat"
@@ -129,6 +129,6 @@ repos:
 
 # ezynda3
 
-51 pushes across 6 repositories on 19 active days in the last 90 days of public GitHub push activity.
+50 pushes across 6 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ezynda3
