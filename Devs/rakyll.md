@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [0, 0, 0, 1, 4, 1, 0, 0, 2, 0, 1, 0, 0]
+pushes_per_week: [0, 0, 0, 5, 0, 1, 0, 2, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,17 +82,46 @@ repos:
     description: "HTTP load generator, ApacheBench (ab) replacement"
     language: "Go"
     topics: []
-    stars_fact: 20844
+    stars_fact: 20849
     first_seen: null
     last_push: "2026-01-10"
-  - name: "gotest"
-    title: "gotest"
-    description: "go test with colors"
+  - name: "doze"
+    title: "doze"
+    description: null
     language: "Go"
     topics: []
-    stars_fact: 1394
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-01-10"
+    last_push: "2026-12-27"
+  - name: "go-hardware"
+    title: "go-hardware"
+    description: "A directory of hardware related libs, tools, and tutorials for Go"
+    language: "Go"
+    topics:
+      - "cgo"
+      - "embedded"
+      - "go"
+      - "hardware"
+      - "tutorials"
+    stars_fact: 1386
+    first_seen: null
+    last_push: "2019-07-31"
+  - name: "wisp"
+    title: "wisp"
+    description: null
+    language: "Go"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-18"
+  - name: "magicmime"
+    title: "magicmime"
+    description: "Go bindings for libmagic to detect MIME types"
+    language: "Go"
+    topics: []
+    stars_fact: 231
+    first_seen: null
+    last_push: "2024-03-29"
   - name: "statik"
     title: "statik"
     description: "Embed files into a Go executable"
@@ -104,35 +133,9 @@ repos:
       - "http"
       - "http-server"
       - "static"
-    stars_fact: 3828
+    stars_fact: 3826
     first_seen: null
     last_push: "2026-01-10"
-  - name: "wisp"
-    title: "wisp"
-    description: null
-    language: "Go"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-18"
-  - name: "sumerian-math"
-    title: "sumerian-math"
-    description: "Ancient Sexagesimal Mathematics Workshop (c. 3500–1600 BCE)"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-08-22"
-  - name: "awesome-spanner"
-    title: "awesome-spanner"
-    description: "A curated list of awesome Google Cloud Spanner references, tools, libraries and more."
-    language: null
-    topics:
-      - "google-cloud"
-      - "google-cloud-spanner"
-    stars_fact: 93
-    first_seen: null
-    last_push: "2020-04-19"
 ---
 
 # rakyll

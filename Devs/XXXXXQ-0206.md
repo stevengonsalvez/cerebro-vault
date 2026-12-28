@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [1, 2, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -103,7 +103,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-15"
+    last_push: "2026-12-20"
   - name: "focus-agent"
     title: "focus-agent"
     description: "基于 Autumn-27/ARTEX 的 AGPL-3.0 自主安全测试平台：planner/worker、多图态势、范围审批、会话与内网编排；仅供源码学习和本地隔离验证。两套前端：类 Codex 风格客户端（开发中，默认嵌进单体）与 ARTEX 原生 Web（兜底）；本仓库不区分 main/dev。"
@@ -111,7 +111,7 @@ repos:
     topics: []
     stars_fact: 41
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-20"
   - name: "qq-agent"
     title: "qq-agent"
     description: "Zero-dependency CLI, MCP server, and Agent Skill for a live QQ account through a local OneBot 11 / NapCat endpoint."
@@ -150,7 +150,7 @@ repos:
       - "vite"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-15"
+    last_push: "2026-12-20"
 ---
 
 # XXXXXQ-0206

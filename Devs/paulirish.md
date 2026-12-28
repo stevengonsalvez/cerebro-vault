@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "301f2d14985e5303"
   - "a4978faa7e166cdb"
-pushes_per_week: [3, 2, 7, 8, 0, 2, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 3, 7, 6, 0, 2, 0, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,58 +79,59 @@ reasons:
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "chromatype"
+    title: "chromatype"
+    description: "syntax highlighting baked directly into a font, thx to OpenType amazingness"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 67
+    first_seen: null
+    last_push: "2026-12-22"
   - name: "chrome-capture"
     title: "chrome-capture"
     description: "60-120fps / 2160p tab video/audio capture from Chrome"
     language: "TypeScript"
     topics: []
-    stars_fact: 594
+    stars_fact: 601
     first_seen: null
     last_push: "2026-11-17"
-  - name: "speedline"
-    title: "speedline"
-    description: "Calculate the speed index from devtools performance trace"
+  - name: "ThousandType"
+    title: "ThousandType"
+    description: "Make long numbers readable: fonts that visually group digits (1234567 → 1_234_567) without changing the text."
     language: "JavaScript"
     topics: []
-    stars_fact: 813
+    stars_fact: 6
     first_seen: null
-    last_push: "2026-12-13"
-  - name: "dotfiles"
-    title: "dotfiles"
-    description: "paul's fish, bash, git, etc config files. good stuff."
+    last_push: "2026-12-22"
+  - name: "jQuery-miniplugins"
+    title: "jQuery-miniplugins"
+    description: "assorted snippets and plugins"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 48
+    first_seen: null
+    last_push: "2011-02-20"
+  - name: "git-open"
+    title: "git-open"
+    description: "Type `git open` to open the GitHub page or website for a repository in your browser."
     language: "Shell"
     topics:
-      - "dotfiles"
-      - "fish"
-      - "homebrew"
-      - "yay"
-    stars_fact: 4366
+      - "bitbucket"
+      - "git"
+      - "github"
+      - "gitlab"
+      - "shell"
+    stars_fact: 3463
     first_seen: null
-    last_push: "2026-11-15"
-  - name: "headless-cat-n-mouse"
-    title: "headless-cat-n-mouse"
-    description: "Is headless chrome currently detectable? Let's pit the detections and detection evasions against eachother."
-    language: "JavaScript"
+    last_push: "2026-05-25"
+  - name: "skills"
+    title: "skills"
+    description: "Personal agent skills and CLIs"
+    language: "TypeScript"
     topics: []
-    stars_fact: 653
+    stars_fact: 2
     first_seen: null
-    last_push: "2021-06-05"
-  - name: "google-hangouts-grid-view"
-    title: "google-hangouts-grid-view"
-    description: "chrome extension to get a basic grid view in Google Hangouts"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 45
-    first_seen: null
-    last_push: "2020-04-11"
-  - name: "lite-youtube-embed"
-    title: "lite-youtube-embed"
-    description: "A faster youtube embed."
-    language: "HTML"
-    topics: []
-    stars_fact: 6358
-    first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-16"
 ---
 
 # paulirish

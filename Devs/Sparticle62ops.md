@@ -7,12 +7,12 @@ discovered_via_all:
 provenance_repos:
   - "Sparticle62ops/pssa"
 admitted: true
-low_n: false
+low_n: true
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "cf64edd36b9e7709"
-pushes_per_week: [9, 0, 0, 3, 0, 0, 0, 0, 9, 0, 0, 0, 0]
+pushes_per_week: [1, 0, 0, 3, 0, 0, 0, 9, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 21
-    distinct_repos: 7
-    active_days: 7
+    pushes: 13
+    distinct_repos: 6
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.0000
-  repo_per_active_day: 1.0000
+  push_per_day: 3.2500
+  repo_per_active_day: 1.5000
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1429
+  basename_concentration: 0.1667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,18 +65,26 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 21
-    distinct_repos: 7
-    pushes_per_repo: 3.0000
-    active_days: 7
+    pushes: 13
+    distinct_repos: 6
+    pushes_per_repo: 2.1667
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 7 active days in 90d — pass"
+  - "activity: 4 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "fob-nettest"
+    title: "fob-nettest"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-24"
   - name: "pssa"
     title: "pssa"
     description: "PSSA: a non-transformer language model written from scratch in Rust. Recurrent state-space layer, episodic memory, self-modifying weights, CUDA training, and a full terminal dashboard."
@@ -88,9 +96,9 @@ repos:
       - "rust"
       - "state-space-model"
       - "tui"
-    stars_fact: 123
+    stars_fact: 124
     first_seen: "2026-09-30T06:02:10.916657+00:00"
-    last_push: "2026-12-03"
+    last_push: "2026-12-23"
   - name: "israce-probe"
     title: "israce-probe"
     description: "iOS 27.0.1 IOSurfaceRoot kernel UAF on-device repro probe (CVE-2026-112477)"
@@ -123,18 +131,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-21"
-  - name: "horizon-blur-plus"
-    title: "horizon-blur-plus"
-    description: "Blur+ (Motschen/Blur v6.3.1) ported to Horizon as a native Rust mod (slice 1)"
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-21"
 ---
 
 # Sparticle62ops
 
-21 pushes across 7 repositories on 7 active days in the last 90 days of public GitHub push activity.
+13 pushes across 6 repositories on 4 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Sparticle62ops

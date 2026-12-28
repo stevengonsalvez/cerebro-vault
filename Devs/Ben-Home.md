@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 3, 1, 1, 0, 1, 0]
+pushes_per_week: [0, 0, 0, 0, 0, 0, 2, 2, 0, 1, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -85,22 +85,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-07-14"
-  - name: "hermes-knowledge-repo"
-    title: "hermes-knowledge-repo"
-    description: "The definitive Hermes Agent resource — setup, orchestration, skills, MCP, governance, and production operations. Powered by CorpusIQ."
-    language: null
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-06-16"
-  - name: "cross-source-roas"
-    title: "cross-source-roas"
-    description: "Reconcile Meta Ads spend with Shopify revenue in 3 lines of Python. Cross-source attribution without the CSV ritual."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-06-13"
 ---
 
 # Ben-Home

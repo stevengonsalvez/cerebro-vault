@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [4, 15, 13, 5, 0, 1, 0, 0, 3, 0, 0, 0, 0]
+pushes_per_week: [14, 9, 9, 4, 1, 0, 0, 2, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 41
+    pushes: 40
     distinct_repos: 22
-    active_days: 20
+    active_days: 19
     repos_not_owned: 20
     not_owned_basenames: 18
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 2.0500
-  repo_per_active_day: 1.1000
+  push_per_day: 2.1053
+  repo_per_active_day: 1.1579
   not_owned_ratio: 0.9091
   basename_concentration: 0.1364
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 41
+    pushes: 40
     distinct_repos: 22
-    pushes_per_repo: 1.8636
-    active_days: 20
+    pushes_per_repo: 1.8182
+    active_days: 19
     repos_not_owned: 20
     not_owned_basenames: 18
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ai-chat"
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-21"
+    last_push: "2026-12-28"
   - name: "pushpak1300.me"
     title: "pushpak1300.me"
     description: "Personal Website built from scratch using Nuxt and Tailwind"
@@ -105,7 +105,7 @@ repos:
       - "vue"
     stars_fact: 14
     first_seen: null
-    last_push: "2026-12-21"
+    last_push: "2026-12-28"
   - name: "cypress-mailpit"
     title: "cypress-mailpit"
     description: "Cypress Commands for Mailpit ✉️"
@@ -118,6 +118,6 @@ repos:
 
 # pushpak1300
 
-41 pushes across 22 repositories on 20 active days in the last 90 days of public GitHub push activity.
+40 pushes across 22 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/pushpak1300

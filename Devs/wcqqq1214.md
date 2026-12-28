@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [6, 4, 10, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [7, 6, 6, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 22
-    distinct_repos: 6
-    active_days: 14
+    pushes: 20
+    distinct_repos: 5
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.5714
-  repo_per_active_day: 0.4286
+  push_per_day: 1.5385
+  repo_per_active_day: 0.3846
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1667
+  basename_concentration: 0.2000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,18 +65,33 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 22
-    distinct_repos: 6
-    pushes_per_repo: 3.6667
-    active_days: 14
+    pushes: 20
+    distinct_repos: 5
+    pushes_per_repo: 4.0000
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 14 active days in 90d — pass"
+  - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "gxu-campus-3d"
+    title: "gxu-campus-3d"
+    description: "广西大学三维校园地图 An interactive 3D campus map of Guangxi University."
+    language: "Python"
+    topics:
+      - "3d-campus"
+      - "blender"
+      - "guangxi-university"
+      - "gxu"
+      - "openstreetmap"
+      - "threejs"
+      - "virtual-tour"
+    stars_fact: 34
+    first_seen: null
+    last_push: "2026-12-17"
   - name: "astrbot_plugin_computer_use"
     title: "astrbot_plugin_computer_use"
     description: "在 WebChat 用自然语言操控本机桌面的 AstrBot 插件。 | Control your local desktop from AstrBot WebChat via natural language."
@@ -90,7 +105,7 @@ repos:
       - "mcp"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-15"
+    last_push: "2026-12-23"
   - name: "astrbot_plugin_better_slack"
     title: "astrbot_plugin_better_slack"
     description: "AstrBot 的 Slack 增强插件：线程对话、流式回复、任务进度卡片与原生表格图表。 | Better Slack for AstrBot: threaded streaming replies, task progress cards, native tables and charts."
@@ -102,22 +117,7 @@ repos:
       - "streaming"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-15"
-  - name: "gxu-campus-3d"
-    title: "gxu-campus-3d"
-    description: "广西大学三维校园地图 An interactive 3D campus map of Guangxi University."
-    language: "Python"
-    topics:
-      - "3d-campus"
-      - "blender"
-      - "guangxi-university"
-      - "gxu"
-      - "openstreetmap"
-      - "threejs"
-      - "virtual-tour"
-    stars_fact: 31
-    first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-23"
   - name: "nanning-city-atlas"
     title: "nanning-city-atlas"
     description: "南宁三维地图，可以查看城市地标、旋转缩放和切换光照。使用 Three.js 和 Blender 制作。"
@@ -147,7 +147,7 @@ repos:
       - "qoder"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-18"
+    last_push: "2026-12-25"
   - name: "balatro"
     title: "balatro"
     description: null
@@ -160,6 +160,6 @@ repos:
 
 # wcqqq1214
 
-22 pushes across 6 repositories on 14 active days in the last 90 days of public GitHub push activity.
+20 pushes across 5 repositories on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/wcqqq1214

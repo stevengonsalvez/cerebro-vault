@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [23, 10, 19, 11, 7, 0, 0, 1, 2, 0, 0, 0, 0]
+pushes_per_week: [23, 20, 6, 15, 0, 0, 1, 2, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 73
-    distinct_repos: 40
-    active_days: 25
+    pushes: 67
+    distinct_repos: 36
+    active_days: 23
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.9200
-  repo_per_active_day: 1.6000
-  not_owned_ratio: 0.0750
-  basename_concentration: 0.0500
+  push_per_day: 2.9130
+  repo_per_active_day: 1.5652
+  not_owned_ratio: 0.0833
+  basename_concentration: 0.0556
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 73
-    distinct_repos: 40
-    pushes_per_repo: 1.8250
-    active_days: 25
+    pushes: 67
+    distinct_repos: 36
+    pushes_per_repo: 1.8611
+    active_days: 23
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pi-neuralwatt-provider"
@@ -142,6 +142,6 @@ repos:
 
 # monotykamary
 
-73 pushes across 40 repositories on 25 active days in the last 90 days of public GitHub push activity.
+67 pushes across 36 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/monotykamary

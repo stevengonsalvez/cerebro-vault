@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "47dca59f5e85d3b9"
-pushes_per_week: [12, 13, 3, 7, 2, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [12, 7, 4, 7, 0, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 38
+    pushes: 31
     distinct_repos: 9
-    active_days: 16
+    active_days: 15
     repos_not_owned: 7
     not_owned_basenames: 4
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 2.3750
-  repo_per_active_day: 0.5625
+  push_per_day: 2.0667
+  repo_per_active_day: 0.6000
   not_owned_ratio: 0.7778
   basename_concentration: 0.3333
   shapes: []
@@ -65,18 +65,31 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 38
+    pushes: 31
     distinct_repos: 9
-    pushes_per_repo: 4.2222
-    active_days: 16
+    pushes_per_repo: 3.4444
+    active_days: 15
     repos_not_owned: 7
     not_owned_basenames: 4
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "illo-skill"
+    title: "illo-skill"
+    description: "illo skill — an AI agent skill that turns ideas and articles into original print-style editorial illustrations, starring a recurring mascot. 30+ characters packs, with ability to create your own."
+    language: "Python"
+    topics:
+      - "agent-skills"
+      - "claude-code"
+      - "illustration"
+      - "image-generation"
+      - "skill"
+    stars_fact: 456
+    first_seen: null
+    last_push: "2026-10-28"
   - name: "hermes-kids-profile-blueprint"
     title: "hermes-kids-profile-blueprint"
     description: "Parent-operated starter kit for designing a private, child-facing Hermes Agent profile"
@@ -91,19 +104,6 @@ repos:
     stars_fact: 35
     first_seen: null
     last_push: "2026-09-11"
-  - name: "illo-skill"
-    title: "illo-skill"
-    description: "illo skill — an AI agent skill that turns ideas and articles into original print-style editorial illustrations, starring a recurring mascot. 30+ characters packs, with ability to create your own."
-    language: "Python"
-    topics:
-      - "agent-skills"
-      - "claude-code"
-      - "illustration"
-      - "image-generation"
-      - "skill"
-    stars_fact: 456
-    first_seen: null
-    last_push: "2026-10-28"
   - name: "illo-characters"
     title: "illo-characters"
     description: "Community character packs for the illo editorial-illustration agent skill"
@@ -144,6 +144,6 @@ repos:
 
 # tmchow
 
-38 pushes across 9 repositories on 16 active days in the last 90 days of public GitHub push activity.
+31 pushes across 9 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tmchow

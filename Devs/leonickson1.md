@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-26T07:13:44.463535+00:00"
 provenance:
   - "2c81603e7aea49b9"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -87,9 +87,17 @@ repos:
       - "on-device-ai"
       - "qwen"
       - "swift"
-    stars_fact: 680
+    stars_fact: 700
     first_seen: "2026-08-04T06:00:07.487421+00:00"
-    last_push: "2026-12-18"
+    last_push: "2026-12-25"
+  - name: "chatcn"
+    title: "chatcn"
+    description: "Beautiful, open-source chat UI components for React. Messages, threads, reactions, file upload, 4 themes. Built on shadcn/ui + Tailwind CSS."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 108
+    first_seen: null
+    last_push: "2026-04-03"
   - name: "localLLM"
     title: "localLLM"
     description: "Privacy-first iOS app with on-device LLM inference via llama.cpp. Chat with local models, get AI health insights from HealthKit, and track finances from PDF statements."
@@ -98,14 +106,6 @@ repos:
     stars_fact: 35
     first_seen: null
     last_push: "2026-08-03"
-  - name: "chatcn"
-    title: "chatcn"
-    description: "Beautiful, open-source chat UI components for React. Messages, threads, reactions, file upload, 4 themes. Built on shadcn/ui + Tailwind CSS."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 107
-    first_seen: null
-    last_push: "2026-04-03"
   - name: "demoreel"
     title: "demoreel"
     description: null

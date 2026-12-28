@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [5, 9, 1, 14, 9, 0, 0, 1, 7, 2, 0, 0, 0]
+pushes_per_week: [10, 3, 4, 20, 0, 0, 0, 8, 0, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 48
-    distinct_repos: 18
-    active_days: 19
+    pushes: 47
+    distinct_repos: 17
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.5263
-  repo_per_active_day: 0.9474
+  push_per_day: 2.6111
+  repo_per_active_day: 0.9444
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0556
+  basename_concentration: 0.0588
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,71 +65,18 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 48
-    distinct_repos: 18
-    pushes_per_repo: 2.6667
-    active_days: 19
+    pushes: 47
+    distinct_repos: 17
+    pushes_per_repo: 2.7647
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "enshittification"
-    title: "enshittification"
-    description: "💩 Tracking every price rise, new ad format, paywall and API lockdown that big services imposes upon us"
-    language: "TypeScript"
-    topics:
-      - "big-tech"
-      - "consumer-rights"
-      - "enshittification"
-      - "open-data"
-      - "price-history"
-      - "subscription-prices"
-    stars_fact: 29
-    first_seen: null
-    last_push: "2026-12-19"
-  - name: "fineprint"
-    title: "fineprint"
-    description: "🔍 The unsponsored VPN comparison. Logging, jurisdiction, audits and payment, side by side, with a source for every claim"
-    language: "TypeScript"
-    topics:
-      - "open-data"
-      - "privacy"
-      - "privacy-guide"
-      - "privacy-tools"
-      - "security"
-      - "vpn-comparison"
-      - "vpn-providers"
-      - "wireguard"
-    stars_fact: 40
-    first_seen: null
-    last_push: "2026-12-19"
-  - name: "token-usage-dashboard"
-    title: "token-usage-dashboard"
-    description: "📊 Beautiful dashboard for historical token usage for Claude, Codex and OpenCode"
-    language: "TypeScript"
-    topics:
-      - "ai-tools"
-      - "analytics"
-      - "anthropic"
-      - "claude-code"
-      - "codex"
-      - "cost-tracking"
-      - "developer-tools"
-      - "llm"
-      - "openai"
-      - "self-hosted"
-      - "sqlite"
-      - "svelte"
-      - "sveltekit"
-      - "token-usage"
-      - "usage-dashboard"
-    stars_fact: 16
-    first_seen: null
-    last_push: "2026-12-18"
   - name: "android-rom-compat"
     title: "android-rom-compat"
     description: "📱 Which Android ROMs run on your phone, feature availability and boot-loader unlock status"
@@ -154,48 +101,92 @@ repos:
       - "yaml"
     stars_fact: 14
     first_seen: null
-    last_push: "2026-12-18"
-  - name: "tubespotting"
-    title: "tubespotting"
-    description: "🚇 Real-time London Underground train map"
+    last_push: "2026-12-25"
+  - name: "git-star-ranking"
+    title: "git-star-ranking"
+    description: ":octocat: GitHub star ranking for users, organizations and repositories"
     language: "TypeScript"
     topics:
-      - "canvas"
-      - "cloudflare-workers"
-      - "live-map"
-      - "london"
-      - "london-underground"
+      - "github-ranking"
+      - "github-stars"
+      - "github-statistics"
+      - "leaderboard"
+      - "readme-badges"
+      - "readme-stats"
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-12-25"
+  - name: "enshittification"
+    title: "enshittification"
+    description: "💩 Tracking every price rise, new ad format, paywall and API lockdown that big services imposes upon us"
+    language: "TypeScript"
+    topics:
+      - "big-tech"
+      - "consumer-rights"
+      - "enshittification"
       - "open-data"
-      - "public-transport"
-      - "realtime"
+      - "price-history"
+      - "subscription-prices"
+    stars_fact: 54
+    first_seen: null
+    last_push: "2026-12-25"
+  - name: "selfhosted-templates"
+    title: "selfhosted-templates"
+    description: "🐋 Ready-to-run self-hosted apps for Portainer, Coolify, Dokploy, Umbrel, CasaOS and more"
+    language: "Python"
+    topics:
+      - "docker"
+      - "docker-compose"
+      - "homelab"
+      - "portainer"
+      - "portainer-templates"
+      - "self-hosted"
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "token-usage-dashboard"
+    title: "token-usage-dashboard"
+    description: "📊 Beautiful dashboard for historical token usage for Claude, Codex and OpenCode"
+    language: "TypeScript"
+    topics:
+      - "ai-tools"
+      - "analytics"
+      - "anthropic"
+      - "claude-code"
+      - "codex"
+      - "cost-tracking"
+      - "developer-tools"
+      - "llm"
+      - "openai"
+      - "self-hosted"
+      - "sqlite"
       - "svelte"
       - "sveltekit"
-      - "tfl"
-      - "tfl-api"
-      - "trains"
-      - "transit"
-      - "tube-map"
-    stars_fact: 11
+      - "token-usage"
+      - "usage-dashboard"
+    stars_fact: 17
     first_seen: null
-    last_push: "2026-12-17"
-  - name: "exitformat"
-    title: "exitformat"
-    description: "🚪 How to get your data out of online services, what formats you get, what's missing, and where you can take it"
+    last_push: "2026-12-25"
+  - name: "fineprint"
+    title: "fineprint"
+    description: "🔍 The unsponsored VPN comparison. Logging, jurisdiction, audits and payment, side by side, with a source for every claim"
     language: "TypeScript"
     topics:
-      - "data-export"
-      - "data-migration"
-      - "data-portability"
-      - "file-formats"
       - "open-data"
       - "privacy"
-    stars_fact: 4
+      - "privacy-guide"
+      - "privacy-tools"
+      - "security"
+      - "vpn-comparison"
+      - "vpn-providers"
+      - "wireguard"
+    stars_fact: 40
     first_seen: null
-    last_push: "2026-12-18"
+    last_push: "2026-12-26"
 ---
 
 # NotAFlightRisk
 
-48 pushes across 18 repositories on 19 active days in the last 90 days of public GitHub push activity.
+47 pushes across 17 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/NotAFlightRisk

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "1a4e40e8e8763b4b"
-pushes_per_week: [1, 3, 2, 3, 4, 0, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [3, 3, 2, 5, 0, 0, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,14 +77,68 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "Subterra-SAR"
-    title: "Subterra-SAR"
+  - name: "Aegis-SAR"
+    title: "Aegis-SAR"
+    description: "AEGIS-SAR — dual-band (NISAR L + ISRO S) FOPEN tip-and-cue workstation: bit-exact deterministic physics kernel, 5-gate confounder control, persisted runs, AI Agent Handoff Packs. Civilian dual-use benchmark."
+    language: "Python"
+    topics:
+      - "change-detection"
+      - "fopen"
+      - "nextjs"
+      - "nisar"
+      - "prisma"
+      - "remote-sensing"
+      - "sar"
+      - "tip-and-cue"
+      - "typescript"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-25"
+  - name: "nihan-mass-lab"
+    title: "nihan-mass-lab"
     description: null
-    language: "Jupyter Notebook"
+    language: "Python"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-25"
+  - name: "Subterra-SAR"
+    title: "Subterra-SAR"
+    description: "SubTerra-SAR (v3.0.0 · EarthArXiv DOI 10.31223/X5KV6K): Pure-physics multi-mission L/S-band NISAR & 11-yr ALOS-2 buried paleochannel discovery (22 reaches, 73.814 km), official HDF5 NESZ scaling (Mode 0005 NASV), post-cyclone hydro-radar dynamics, 164-proof gallery & 5-gate falsification."
+    language: "Jupyter Notebook"
+    topics:
+      - "earth-observation"
+      - "earth-science"
+      - "isro"
+      - "isro-bhoonidhi"
+      - "isro-bhuvan"
+      - "nasa-api"
+      - "nasa-data"
+      - "nisar"
+      - "nisar-lband"
+      - "paleochannel"
+      - "paleohydrology"
+      - "sar"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-22"
+  - name: "whisperflow"
+    title: "whisperflow"
+    description: "WhisperFlow — open-source, local-first AI voice dictation. Your voice, your models, your machine. (whisper.cpp + llama.cpp + HuggingFace)"
+    language: "TypeScript"
+    topics:
+      - "asr"
+      - "dictation"
+      - "huggin"
+      - "huggingface-models"
+      - "llama-cpp"
+      - "local-first"
+      - "speech-to-text"
+      - "transcription"
+      - "voice-to-text"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-25"
   - name: "atelier"
     title: "atelier"
     description: "Studio-grade explorable STEM labs — any AI agent, any harness. npx skills add namandhakad712/atelier"
@@ -112,75 +166,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-19"
-  - name: "Tuya-OS"
-    title: "Tuya-OS"
-    description: "Tuya OS (Web UI) for Tuya T5AI Development Board"
-    language: "C"
-    topics:
-      - "ai-enabled"
-      - "cloud-native"
-      - "dashboard"
-      - "development-board"
-      - "docker-compose"
-      - "firmware"
-      - "hardware"
-      - "microcontroller"
-      - "rendering-engine"
-      - "stream-processing"
-      - "tuya-api"
-      - "tuya-iot"
-      - "tuya-t5"
-      - "web-based-visualization"
-      - "web-ui-based"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-10"
-  - name: "Chaukas"
-    title: "Chaukas"
-    description: "Offline-first scam shield for India — INT4 on-device neural model (Qwen3-0.6B, 393MB) + rule engine + optional OpenAI-compatible online second opinion. 9 Indian languages. Digital-arrest, UPI-trap, KYC-fraud detection for budget Android phones."
-    language: "Kotlin"
-    topics:
-      - "android"
-      - "cybersecurity"
-      - "digital-arrest"
-      - "edge-ai"
-      - "fraud-detection"
-      - "fraud-prevention"
-      - "frugal-ai"
-      - "india"
-      - "instant"
-      - "jetpack-compose"
-      - "kotlin"
-      - "material3"
-      - "multilingual"
-      - "on-device-ai"
-      - "onnx"
-      - "openai-compatible"
-      - "quantization"
-      - "scam-prevention"
-      - "upi-fraud"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-05"
-  - name: "Mirage"
-    title: "Mirage"
-    description: "Open-source tripwires and decoys against AI attack agents: see who scouts your site, waste their time, never break your traffic. Fail-open by design."
-    language: "Go"
-    topics:
-      - "ai-agents"
-      - "cloudflare-workers"
-      - "crowdsec"
-      - "deception"
-      - "go"
-      - "honeypot"
-      - "nginx"
-      - "security"
-      - "typescript"
-      - "waf"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-07"
+    last_push: "2026-12-24"
 ---
 
 # namandhakad712

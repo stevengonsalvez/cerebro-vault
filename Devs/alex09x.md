@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [47, 32, 14, 5, 8, 2, 0, 0, 5, 0, 2, 0, 0]
+pushes_per_week: [41, 19, 2, 13, 0, 2, 0, 5, 0, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 115
-    distinct_repos: 9
-    active_days: 26
+    pushes: 84
+    distinct_repos: 8
+    active_days: 23
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.4231
-  repo_per_active_day: 0.3462
+  push_per_day: 3.6522
+  repo_per_active_day: 0.3478
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1111
+  basename_concentration: 0.1250
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,18 +65,61 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 115
-    distinct_repos: 9
-    pushes_per_repo: 12.7778
-    active_days: 26
+    pushes: 84
+    distinct_repos: 8
+    pushes_per_repo: 10.5000
+    active_days: 23
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "prod-code"
+    title: "prod-code"
+    description: "Remote code intelligence and build server for AI coding agents via MCP: semantic navigation, safe refactoring, builds and tests on remote nodes."
+    language: "Rust"
+    topics:
+      - "ai-agents"
+      - "clangd"
+      - "claude-code"
+      - "code-intelligence"
+      - "coding-agents"
+      - "developer-tools"
+      - "go"
+      - "gopls"
+      - "language-server"
+      - "lsp"
+      - "mcp"
+      - "mcp-server"
+      - "model-context-protocol"
+      - "pyright"
+      - "refactoring"
+      - "remote-development"
+      - "rust"
+      - "rust-analyzer"
+      - "semantic-search"
+      - "typescript"
+    stars_fact: 200
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "rust-intelligence"
+    title: "rust-intelligence"
+    description: "A Rust language server at a tenth of rust-analyzer's memory: answers from what rustc already worked out, read from an on-disk index."
+    language: "Rust"
+    topics:
+      - "code-intelligence"
+      - "developer-tools"
+      - "language-server"
+      - "lsp"
+      - "rust"
+      - "rust-analyzer"
+      - "zed"
+    stars_fact: 187
+    first_seen: null
+    last_push: "2026-12-26"
   - name: "mitts"
     title: "mitts"
     description: "Fast Rust build system with a shared build cache. Reuse compiled dependencies across projects on the same machine."
@@ -100,9 +143,32 @@ repos:
       - "monorepo"
       - "rust"
       - "rustc"
-    stars_fact: 24
+    stars_fact: 198
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2026-12-25"
+  - name: "tako"
+    title: "tako"
+    description: "GPU-accelerated terminal emulator for macOS with a session sidebar, split panes and remote sessions over SSH. Built with Rust and Metal."
+    language: "Swift"
+    topics:
+      - "gpu-acceleration"
+      - "macos"
+      - "metal"
+      - "rust"
+      - "swift"
+      - "terminal"
+      - "terminal-emulator"
+    stars_fact: 10
+    first_seen: null
+    last_push: "2026-12-25"
+  - name: "tiny"
+    title: "tiny"
+    description: "A small coding agent that reads code, drafts patches and tests them in a temporary Git worktree. The model has no shell."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-26"
   - name: "kyb"
     title: "kyb"
     description: "Persistent memory for AI agents. Search a Git-backed knowledge base, track tasks and incidents, and see who changed what. CLI, HTTP API, and MCP."
@@ -122,70 +188,11 @@ repos:
       - "search-engine"
     stars_fact: 60
     first_seen: null
-    last_push: "2026-12-19"
-  - name: "tako-core"
-    title: "tako-core"
-    description: "Tako's terminal engine: a Rust VT core with kitty keyboard and graphics, a Metal renderer for Swift, and the persistent session helper"
-    language: "Rust"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-16"
-  - name: "xref"
-    title: "xref"
-    description: "Ultra Blazing Fast reverse engineering tool for ELF, Mach-O and PE binaries (x86-64, arm64, i386), .NET assemblies and Unity IL2CPP games. Cross-references, call graphs, structured pseudo-C and pseudo-C#, JSON/MCP for agents. CPU, off-CPU and allocation profiling and live process inspection on Linux x86-64; CPU profiling on Apple Silicon macOS."
-    language: "Rust"
-    topics:
-      - "ai-agents"
-      - "arm64"
-      - "binary-analysis"
-      - "binary-diffing"
-      - "control-flow-graph"
-      - "decompiler"
-      - "disassembler"
-      - "dotnet"
-      - "elf"
-      - "linux"
-      - "mach-o"
-      - "macos"
-      - "mcp"
-      - "profiling"
-      - "program-slicing"
-      - "reverse-engineering"
-      - "rust"
-      - "static-analysis"
-      - "tracing"
-      - "x86-64"
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-12-16"
-  - name: "quota-pilot"
-    title: "quota-pilot"
-    description: null
-    language: "Go"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-19"
-  - name: "rust-intelligence"
-    title: "rust-intelligence"
-    description: "A Rust language server at a tenth of rust-analyzer's memory: answers from what rustc already worked out, read from an on-disk index."
-    language: "Rust"
-    topics:
-      - "code-intelligence"
-      - "developer-tools"
-      - "language-server"
-      - "lsp"
-      - "rust"
-      - "rust-analyzer"
-      - "zed"
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-25"
 ---
 
 # alex09x
 
-115 pushes across 9 repositories on 26 active days in the last 90 days of public GitHub push activity.
+84 pushes across 8 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/alex09x

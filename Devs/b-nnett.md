@@ -3,7 +3,6 @@ login: "b-nnett"
 name: "bennett"
 discovered_via: "vault"
 discovered_via_all:
-  - "fanout"
   - "roster"
   - "vault"
 provenance_repos:
@@ -13,7 +12,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-26T07:13:44.463535+00:00"
 provenance:
   - "47417b643909abb5"
   - "545e32b30faa5cd1"

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [10, 6, 0, 4, 1, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [5, 4, 3, 2, 0, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 22
+    pushes: 15
     distinct_repos: 7
-    active_days: 13
+    active_days: 11
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.6923
-  repo_per_active_day: 0.5385
+  push_per_day: 1.3636
+  repo_per_active_day: 0.6364
   not_owned_ratio: 0.4286
   basename_concentration: 0.1429
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 22
+    pushes: 15
     distinct_repos: 7
-    pushes_per_repo: 3.1429
-    active_days: 13
+    pushes_per_repo: 2.1429
+    active_days: 11
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 13 active days in 90d — pass"
+  - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "promptscript"
@@ -98,9 +98,9 @@ repos:
       - "promptops"
       - "promptscript"
       - "typescript"
-    stars_fact: 326
+    stars_fact: 327
     first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-26"
   - name: "claude-lock-in"
     title: "claude-lock-in"
     description: "Keeps Claude Code and you on one goal: blockers get fixed, detours get parked, and the work ends with proof."
@@ -133,7 +133,7 @@ repos:
       - "tududi"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-18"
+    last_push: "2026-12-24"
   - name: "logstrip"
     title: "logstrip"
     description: "Library that compresses massive CI/system logs into dense, AI-ready error context, reducing LLM input tokens and filtering noise with streaming-safe parsing."
@@ -154,7 +154,7 @@ repos:
       - "zero-dependency"
     stars_fact: 8
     first_seen: null
-    last_push: "2026-12-18"
+    last_push: "2026-12-24"
   - name: "factory-droid-openai"
     title: "factory-droid-openai"
     description: "Unofficial OpenAI-compatible bridge for Factory Droid"
@@ -189,11 +189,11 @@ repos:
       - "xiaomi"
     stars_fact: 12
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2026-12-25"
 ---
 
 # mrwogu
 
-22 pushes across 7 repositories on 13 active days in the last 90 days of public GitHub push activity.
+15 pushes across 7 repositories on 11 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mrwogu

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-20T07:05:04.988532+00:00"
+generated_at: "2026-12-27T07:12:21.940219+00:00"
 provenance:
   - "4733c40b13667822"
-pushes_per_week: [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,22 +77,6 @@ reasons:
   - "activity: 1 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
-  - name: "neuroarxiv"
-    title: "neuroarxiv"
-    description: "A skill to kill from-scratch coding — Claude checks real arXiv prior art before it designs a new architecture."
-    language: "TypeScript"
-    topics:
-      - "arxiv"
-      - "arxiv-api"
-      - "llm"
-      - "planning"
-      - "reasoning"
-      - "reasoning-language-models"
-      - "reasoning-models"
-      - "workflow"
-    stars_fact: 445
-    first_seen: null
-    last_push: "2026-09-17"
   - name: "adhd"
     title: "adhd"
     description: "ADHD — a skill for coding agents. Tree-of-thought with pruning, built on the Claude & Codex Agent SDK. Fans out parallel divergent thoughts under different cognitive frames, scores, prunes traps, deepens the survivors. The no-brainer skill for creative and interdisciplinary work."
@@ -116,9 +100,33 @@ repos:
       - "prompt-engineering"
       - "tree-of-thought"
       - "typescript"
-    stars_fact: 4716
+    stars_fact: 4734
     first_seen: "2026-07-29T08:03:14.562931+00:00"
     last_push: "2026-12-05"
+  - name: "uditakhouri.com"
+    title: "uditakhouri.com"
+    description: "uditakhouri.com"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "neuroarxiv"
+    title: "neuroarxiv"
+    description: "A skill to kill from-scratch coding — Claude checks real arXiv prior art before it designs a new architecture."
+    language: "TypeScript"
+    topics:
+      - "arxiv"
+      - "arxiv-api"
+      - "llm"
+      - "planning"
+      - "reasoning"
+      - "reasoning-language-models"
+      - "reasoning-models"
+      - "workflow"
+    stars_fact: 447
+    first_seen: null
+    last_push: "2026-09-17"
   - name: "quicksilver"
     title: "quicksilver"
     description: "Claude Code skill: hand bulk judgment calls to Jev. 86% fewer Claude tokens on a 12-task benchmark, up to 20x faster. One-line npx install."
@@ -133,7 +141,7 @@ repos:
       - "skill"
       - "tokens"
       - "typesafe"
-    stars_fact: 145
+    stars_fact: 144
     first_seen: null
     last_push: "2026-09-25"
   - name: "cdaf"
@@ -169,19 +177,6 @@ repos:
     stars_fact: 4
     first_seen: null
     last_push: "2026-10-27"
-  - name: "brane-code"
-    title: "brane-code"
-    description: "Claude Code but Better"
-    language: "TypeScript"
-    topics:
-      - "ai"
-      - "claude"
-      - "claude-code"
-      - "claudecode"
-      - "coding"
-    stars_fact: 99
-    first_seen: null
-    last_push: "2026-03-31"
 ---
 
 # UditAkhourii

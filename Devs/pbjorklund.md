@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [1, 1, 2, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 0, 4, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,22 +77,6 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "astro-wysiwyg"
-    title: "astro-wysiwyg"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-12-02"
-  - name: "pi-zellij-tab-status"
-    title: "pi-zellij-tab-status"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-06"
   - name: "pi-web-annotator"
     title: "pi-web-annotator"
     description: "Annotate webpage elements or text, send targeted change requests to Pi, or copy them as Markdown."
@@ -103,9 +87,33 @@ repos:
       - "markdown"
       - "pi-package"
       - "web-annotation"
-    stars_fact: 1
+    stars_fact: 2
     first_seen: null
     last_push: "2026-12-02"
+  - name: "liner"
+    title: "liner"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-27"
+  - name: "astro-wysiwyg"
+    title: "astro-wysiwyg"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "pi-zellij-tab-status"
+    title: "pi-zellij-tab-status"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-06"
   - name: "pi-ollama-decision"
     title: "pi-ollama-decision"
     description: null
@@ -118,14 +126,6 @@ repos:
     title: "zellij-tabbar"
     description: null
     language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-07"
-  - name: "omaip"
-    title: "omaip"
-    description: "Omarchy shell plugin for externally observed exit-IP whitelist and blacklist checks"
-    language: "Python"
     topics: []
     stars_fact: 0
     first_seen: null

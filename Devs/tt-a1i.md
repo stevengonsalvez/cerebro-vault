@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "26de699d3e5c651e"
   - "4d1450729e6ff44d"
-pushes_per_week: [12, 26, 16, 1, 14, 0, 0, 1, 3, 0, 2, 0, 0]
+pushes_per_week: [24, 10, 13, 14, 0, 0, 1, 3, 0, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -32,17 +32,17 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 75
-    distinct_repos: 12
-    active_days: 20
-    repos_not_owned: 10
+    pushes: 67
+    distinct_repos: 10
+    active_days: 17
+    repos_not_owned: 8
     not_owned_basenames: 2
-    not_owned_owners: 10
+    not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 3.7500
-  repo_per_active_day: 0.6000
-  not_owned_ratio: 0.8333
+  push_per_day: 3.9412
+  repo_per_active_day: 0.5882
+  not_owned_ratio: 0.8000
   basename_concentration: 0.5000
   shapes: []
   shape_evidence: []
@@ -68,16 +68,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 75
-    distinct_repos: 12
-    pushes_per_repo: 6.2500
-    active_days: 20
-    repos_not_owned: 10
+    pushes: 67
+    distinct_repos: 10
+    pushes_per_repo: 6.7000
+    active_days: 17
+    repos_not_owned: 8
     not_owned_basenames: 2
-    not_owned_owners: 10
+    not_owned_owners: 8
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "archify"
@@ -178,6 +178,6 @@ repos:
 
 # tt-a1i
 
-75 pushes across 12 repositories on 20 active days in the last 90 days of public GitHub push activity.
+67 pushes across 10 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tt-a1i

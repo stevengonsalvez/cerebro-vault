@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [7, 6, 8, 1, 4, 0, 0, 0, 3, 0, 0, 0, 0]
+pushes_per_week: [10, 7, 4, 5, 0, 0, 0, 3, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "savepoint-check"
+    title: "savepoint-check"
+    description: "You changed a Flink SQL query. Will the old state in the savepoint still fit, or give silently wrong results? For Apache Flink SQL."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
   - name: "streamcase"
     title: "streamcase"
     description: "Deterministic testing for Apache Spark Structured Streaming pipelines"
@@ -100,7 +108,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-21"
+    last_push: "2026-12-28"
   - name: "Hackathon-Radar"
     title: "Hackathon-Radar"
     description: null
@@ -108,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2026-12-27"
   - name: "twolang-lab"
     title: "twolang-lab"
     description: null
@@ -117,14 +125,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-19"
-  - name: "til-everything"
-    title: "til-everything"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-04"
 ---
 
 # SEPURI-SAI-KRISHNA

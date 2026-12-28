@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [7, 17, 2, 2, 4, 0, 0, 0, 2, 0, 0, 0, 0]
+pushes_per_week: [16, 4, 1, 5, 0, 0, 0, 2, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 34
-    distinct_repos: 17
-    active_days: 11
+    pushes: 28
+    distinct_repos: 15
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.0909
-  repo_per_active_day: 1.5455
+  push_per_day: 3.1111
+  repo_per_active_day: 1.6667
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0588
+  basename_concentration: 0.0667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,46 +65,26 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 34
-    distinct_repos: 17
-    pushes_per_repo: 2.0000
-    active_days: 11
+    pushes: 28
+    distinct_repos: 15
+    pushes_per_repo: 1.8667
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "dsh-xiaoai-bridge"
-    title: "dsh-xiaoai-bridge"
-    description: "DSH 插件：把小爱音箱接进 DeepSeek Harness，唤醒词触发、语音采集与音箱播报。"
+  - name: "dsh-gpt-adapter"
+    title: "dsh-gpt-adapter"
+    description: "GPT 模型适配器：为 DSH 提供按提供商独立授权的原生音视频输入。"
     language: "JavaScript"
-    topics:
-      - "deepseek-harness"
-      - "dsh"
-      - "dsh-plugin"
-      - "tts"
-      - "xiaoai"
-      - "xiaomi"
-    stars_fact: 8
+    topics: []
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-12-13"
-  - name: "dsh-git-forge"
-    title: "dsh-git-forge"
-    description: "DSH 插件：Git 凭据与推送权限管理，按项目授权账号、限定可推送的 host，token 只留在宿主侧。"
-    language: "JavaScript"
-    topics:
-      - "credentials"
-      - "deepseek-harness"
-      - "dsh"
-      - "dsh-plugin"
-      - "git"
-      - "security"
-    stars_fact: 9
-    first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-22"
   - name: "dsh-ppt-maker"
     title: "dsh-ppt-maker"
     description: "DSH PPT 创客：DeepSeek Harness 的 PPT / PowerPoint 幻灯片插件。十二个 ppt_* 工具创建、改稿、质检并导出可编辑 .pptx / PDF，可导入已有 PPT，内置 30 套设计系统与右侧栏可视化工作台"
@@ -123,9 +103,22 @@ repos:
       - "skill"
       - "slide-deck"
       - "slides"
-    stars_fact: 37
+    stars_fact: 38
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-22"
+  - name: "MaiBot-Flandora-Adapter"
+    title: "MaiBot-Flandora-Adapter"
+    description: "MaiBot 插件：微信个人号适配器，配合 Flandora 客户端使用。"
+    language: "Python"
+    topics:
+      - "adapter"
+      - "maibot"
+      - "maibot-plugin"
+      - "onebot"
+      - "wechat"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-23"
   - name: "Flandora"
     title: "Flandora"
     description: "Flandora：把微信个人号接成 OneBot v11 服务端。"
@@ -137,42 +130,41 @@ repos:
       - "wechat"
       - "wechat-bot"
       - "windows"
-    stars_fact: 11
+    stars_fact: 13
     first_seen: null
-    last_push: "2026-12-16"
-  - name: "astrbot_plugin_flandora"
-    title: "astrbot_plugin_flandora"
-    description: "AstrBot 微信个人号适配器插件，配合 Flandora 桥接器（面向微信 PC 客户端的 Windows 桥接程序）"
-    language: "Python"
-    topics:
-      - "astrbot"
-      - "astrbot-plugin"
-      - "flandora"
-      - "onebot"
-      - "wechat"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-14"
-  - name: "dsh-fishpai"
-    title: "dsh-fishpai"
-    description: "鱼排：DSH 公众号排版与改稿工具，支持专业画布、交互组件、协同改稿和一键复制到微信。"
+    last_push: "2026-12-23"
+  - name: "dsh-xiaoai-bridge"
+    title: "dsh-xiaoai-bridge"
+    description: "DSH 插件：把小爱音箱接进 DeepSeek Harness，唤醒词触发、语音采集与音箱播报。"
     language: "JavaScript"
     topics:
       - "deepseek-harness"
       - "dsh"
       - "dsh-plugin"
-      - "markdown"
-      - "markdown-editor"
-      - "typesetting"
-      - "wechat"
-      - "wechat-official-account"
-    stars_fact: 7
+      - "tts"
+      - "xiaoai"
+      - "xiaomi"
+    stars_fact: 8
     first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-23"
+  - name: "dsh-git-forge"
+    title: "dsh-git-forge"
+    description: "DSH 插件：Git 凭据与推送权限管理，按项目授权账号、限定可推送的 host，token 只留在宿主侧。"
+    language: "JavaScript"
+    topics:
+      - "credentials"
+      - "deepseek-harness"
+      - "dsh"
+      - "dsh-plugin"
+      - "git"
+      - "security"
+    stars_fact: 9
+    first_seen: null
+    last_push: "2026-12-22"
 ---
 
 # OMSociety
 
-34 pushes across 17 repositories on 11 active days in the last 90 days of public GitHub push activity.
+28 pushes across 15 repositories on 9 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/OMSociety

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-27T07:12:21.940219+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [6, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 3, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 11
-    distinct_repos: 9
-    active_days: 7
-    repos_not_owned: 5
-    not_owned_basenames: 5
-    not_owned_owners: 2
+    pushes: 5
+    distinct_repos: 5
+    active_days: 5
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.5714
-  repo_per_active_day: 1.2857
-  not_owned_ratio: 0.5556
-  basename_concentration: 0.1111
+  push_per_day: 1.0000
+  repo_per_active_day: 1.0000
+  not_owned_ratio: 0.4000
+  basename_concentration: 0.2000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,18 +65,28 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 11
-    distinct_repos: 9
-    pushes_per_repo: 1.2222
-    active_days: 7
-    repos_not_owned: 5
-    not_owned_basenames: 5
-    not_owned_owners: 2
+    pushes: 5
+    distinct_repos: 5
+    pushes_per_repo: 1.0000
+    active_days: 5
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 7 active days in 90d — pass"
+  - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "toilet-pi"
+    title: "toilet-pi"
+    description: "Control agent sessions across machines with your browser (or mobile PWA)."
+    language: "JavaScript"
+    topics:
+      - "pi"
+      - "pi-extension"
+    stars_fact: 44
+    first_seen: null
+    last_push: "2026-12-20"
   - name: "ida-pro-mcp"
     title: "ida-pro-mcp"
     description: "AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP."
@@ -91,9 +101,17 @@ repos:
       - "mcp-server"
       - "modelcontextprotocol"
       - "reverse-engineering"
-    stars_fact: 13803
+    stars_fact: 13880
     first_seen: null
     last_push: "2026-12-02"
+  - name: "disposable-macos-runners"
+    title: "disposable-macos-runners"
+    description: "[Slop] Disposable macOS VMs as GitHub Actions runners on a Mac, behind a SOCKS5 gateway"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-25"
   - name: "TitanHide"
     title: "TitanHide"
     description: "Hiding kernel-driver for x86/x64."
@@ -104,80 +122,29 @@ repos:
       - "hacktoberfest"
       - "rootkit"
       - "windows"
-    stars_fact: 2994
+    stars_fact: 3002
     first_seen: null
     last_push: "2026-12-09"
-  - name: "toilet-pi"
-    title: "toilet-pi"
-    description: "Control agent sessions across machines with your browser (or mobile PWA)."
-    language: "JavaScript"
-    topics:
-      - "pi"
-      - "pi-extension"
-    stars_fact: 44
+  - name: "python64"
+    title: "python64"
+    description: "Hack to have both python and python64 in your PATH environment variable."
+    language: "C++"
+    topics: []
+    stars_fact: 3
     first_seen: null
-    last_push: "2026-12-06"
-  - name: "dumpulator"
-    title: "dumpulator"
-    description: "An easy-to-use library for emulating memory dumps. Useful for malware analysis (config extraction, unpacking) and dynamic analysis in general (sandboxing)."
-    language: "C"
-    topics:
-      - "cross-platform"
-      - "debugging-tools"
-      - "easy-to-use"
-      - "emulator"
-      - "hacktoberfest"
-      - "malware"
-      - "malware-analysis"
-      - "malware-analyzer"
-      - "malware-research"
-      - "minidump"
-      - "python"
-      - "python3"
-      - "reverse-engineering"
-      - "sandbox"
-      - "unicorn"
-      - "unpacking"
-      - "windows"
-      - "windows-internals"
-      - "x64"
-    stars_fact: 901
+    last_push: "2017-08-19"
+  - name: "GleeBugMembpTest"
+    title: "GleeBugMembpTest"
+    description: "Memory breakpoint testing application for GleeBug"
+    language: "C++"
+    topics: []
+    stars_fact: 3
     first_seen: null
-    last_push: "2024-02-02"
-  - name: "perfect-dll-proxy"
-    title: "perfect-dll-proxy"
-    description: "Perfect DLL Proxying using forwards with absolute paths."
-    language: "Python"
-    topics:
-      - "dll-hijacking"
-      - "redteam-tools"
-      - "reverse-engineering"
-      - "security"
-      - "windows"
-    stars_fact: 383
-    first_seen: null
-    last_push: "2025-11-03"
-  - name: "phnt-single-header"
-    title: "phnt-single-header"
-    description: "Single header version of System Informer's phnt library."
-    language: "CMake"
-    topics:
-      - "debugger"
-      - "native"
-      - "processhacker"
-      - "sdk"
-      - "security"
-      - "systeminformer"
-      - "wdk"
-      - "windows"
-      - "windows-internals"
-    stars_fact: 253
-    first_seen: null
-    last_push: "2026-03-27"
+    last_push: "2017-01-04"
 ---
 
 # mrexodia
 
-11 pushes across 9 repositories on 7 active days in the last 90 days of public GitHub push activity.
+5 pushes across 5 repositories on 5 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mrexodia

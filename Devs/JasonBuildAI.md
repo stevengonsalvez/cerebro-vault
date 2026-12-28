@@ -11,12 +11,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "4d1450729e6ff44d"
   - "541318303a272608"
   - "c489e6fb5febf2ab"
-pushes_per_week: [4, 3, 33, 6, 1, 0, 1, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [4, 24, 12, 5, 0, 1, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -33,18 +33,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 49
-    distinct_repos: 13
-    active_days: 16
+    pushes: 47
+    distinct_repos: 12
+    active_days: 15
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.0625
-  repo_per_active_day: 0.8125
-  not_owned_ratio: 0.0769
-  basename_concentration: 0.0769
+  push_per_day: 3.1333
+  repo_per_active_day: 0.8000
+  not_owned_ratio: 0.0833
+  basename_concentration: 0.0833
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -69,16 +69,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 49
-    distinct_repos: 13
-    pushes_per_repo: 3.7692
-    active_days: 16
+    pushes: 47
+    distinct_repos: 12
+    pushes_per_repo: 3.9167
+    active_days: 15
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 3 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "GoldMind"
@@ -144,6 +144,6 @@ repos:
 
 # JasonBuildAI
 
-49 pushes across 13 repositories on 16 active days in the last 90 days of public GitHub push activity.
+47 pushes across 12 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/JasonBuildAI

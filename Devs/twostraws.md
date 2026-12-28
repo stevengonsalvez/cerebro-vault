@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "1ee39ec6496bfca4"
-pushes_per_week: [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,49 +82,60 @@ repos:
     description: "SwiftUI agent skill for Claude Code, Codex, and other AI tools."
     language: null
     topics: []
-    stars_fact: 6792
+    stars_fact: 6824
     first_seen: "2026-10-10T06:01:25.363111+00:00"
     last_push: "2026-10-26"
-  - name: "Swift-Agent-Skills"
-    title: "Swift-Agent-Skills"
-    description: "A curated directory of open-source AI agent skills for Swift and Apple platform development."
-    language: null
-    topics: []
-    stars_fact: 3154
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "SwiftData-Agent-Skill"
-    title: "SwiftData-Agent-Skill"
-    description: "SwiftData agent skill for Claude Code, Codex, and other AI tools."
-    language: null
-    topics: []
-    stars_fact: 480
-    first_seen: null
-    last_push: "2026-10-19"
   - name: "HackingWithSwift"
     title: "HackingWithSwift"
     description: "The project source code for Hacking with iOS."
     language: "Swift"
     topics: []
-    stars_fact: 6405
+    stars_fact: 6404
     first_seen: null
     last_push: "2025-06-22"
-  - name: "Inferno"
-    title: "Inferno"
-    description: "Metal shaders for SwiftUI."
-    language: "Metal"
-    topics: []
-    stars_fact: 2948
-    first_seen: null
-    last_push: "2026-05-17"
-  - name: "SwiftAgents"
-    title: "SwiftAgents"
-    description: "An AGENTS.md file for Swift and SwiftUI projects."
+  - name: "Swift-Agent-Skills"
+    title: "Swift-Agent-Skills"
+    description: "A curated directory of open-source AI agent skills for Swift and Apple platform development."
     language: null
     topics: []
-    stars_fact: 1495
+    stars_fact: 3169
     first_seen: null
-    last_push: "2026-03-05"
+    last_push: "2026-11-25"
+  - name: "ControlRoom"
+    title: "ControlRoom"
+    description: "A macOS app to control the Xcode Simulator."
+    language: "Swift"
+    topics:
+      - "macos"
+      - "simctl"
+      - "simulator"
+      - "swift"
+      - "swiftui"
+      - "xcode"
+    stars_fact: 6124
+    first_seen: null
+    last_push: "2026-11-20"
+  - name: "Unwrap"
+    title: "Unwrap"
+    description: "Learn Swift interactively on your iPhone."
+    language: "Swift"
+    topics:
+      - "ios"
+      - "ipad"
+      - "iphone"
+      - "swift"
+      - "xcode"
+    stars_fact: 2355
+    first_seen: null
+    last_push: "2026-12-22"
+  - name: "SwiftGD"
+    title: "SwiftGD"
+    description: "A simple Swift wrapper for libgd"
+    language: "Swift"
+    topics: []
+    stars_fact: 478
+    first_seen: null
+    last_push: "2026-04-10"
 ---
 
 # twostraws

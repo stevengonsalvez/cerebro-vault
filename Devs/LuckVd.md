@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [0, 0, 3, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "DeepVuln"
+    title: "DeepVuln"
+    description: "AI 驱动的多层智能漏洞挖掘系统 · 情报层 + 分析层 + 扫描流水线 + Web 管理平台"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-29"
   - name: "deepseek-1214-boundary"
     title: "deepseek-1214-boundary"
     description: "DeepSeek V4.1 Flash 1214 中文 Skill，控制过度探索、擅自修改和未经授权的推送"
@@ -101,14 +109,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-18"
-  - name: "LuckVd"
-    title: "LuckVd"
-    description: "GitHub profile · 贡献可视化"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-18"
   - name: "LuckVd.github.io"
     title: "LuckVd.github.io"
     description: "个人博客 · Hexo"

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "4c4e9e4faa27af44"
-pushes_per_week: [19, 39, 55, 6, 7, 0, 0, 0, 3, 0, 1, 0, 0]
+pushes_per_week: [25, 53, 16, 13, 0, 0, 0, 3, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 130
+    pushes: 111
     distinct_repos: 3
-    active_days: 20
+    active_days: 17
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.5000
-  repo_per_active_day: 0.1500
+  push_per_day: 6.5294
+  repo_per_active_day: 0.1765
   not_owned_ratio: 1.0000
   basename_concentration: 0.3333
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 130
+    pushes: 111
     distinct_repos: 3
-    pushes_per_repo: 43.3333
-    active_days: 20
+    pushes_per_repo: 37.0000
+    active_days: 17
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "skills"
@@ -157,6 +157,6 @@ repos:
 
 # hervenivon
 
-130 pushes across 3 repositories on 20 active days in the last 90 days of public GitHub push activity.
+111 pushes across 3 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/hervenivon

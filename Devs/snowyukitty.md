@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "9e2ff10d772b1e71"
-pushes_per_week: [2, 9, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [7, 5, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,63 +77,23 @@ reasons:
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "watchest"
-    title: "watchest"
-    description: "Watchest – Auto Channel Points & Watch Streaks for Twitch. Website and issue tracker."
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-20"
-  - name: "emojikit"
-    title: "emojikit"
-    description: "Turn any character image into a high-quality animated emoji pack (Slack/Discord/Twitch) — 2D puppet engine, auto-rigging, web studio."
+  - name: "progress-bard"
+    title: "progress-bard"
+    description: "Chapter progress bars burned into a film: skins, colours and pixel riders, with a measured progress contract. Runs locally."
     language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-06-22"
-  - name: "snowyukitty"
-    title: "snowyukitty"
-    description: "Snowy — code, games, and the days in between."
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-18"
-  - name: "scene-output-control"
-    title: "scene-output-control"
-    description: "A third-party plugin for OBS Studio with per-scene output presets and personal audio monitoring control."
-    language: "C++"
     topics:
-      - "audio-monitoring"
-      - "obs-plugin"
-      - "obs-studio"
-      - "recording"
-      - "scene-management"
-      - "scene-presets"
-      - "streaming"
+      - "chapters"
+      - "ffmpeg"
+      - "progress-bar"
+      - "python"
+      - "video-editing"
+      - "video-overlay"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-10-06"
-  - name: "mvp-snowy-style-atlas"
-    title: "mvp-snowy-style-atlas"
-    description: "Explore 13 website design patterns with CSS previews, reference sites, implementation notes and starter prompts."
-    language: "TypeScript"
-    topics:
-      - "cloudflare-pages"
-      - "css"
-      - "design-patterns"
-      - "nextjs"
-      - "tailwindcss"
-      - "typescript"
-      - "web-design"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2026-12-26"
   - name: "LumenDeck"
     title: "LumenDeck"
-    description: "Control brightness, contrast and per-monitor colour temperature on every Windows display over DDC/CI. Luminance-matched presets, blue light filter per screen, laptop panels via WMI, tray app and CLI."
+    description: "Bring every screen on your desk to about the same light, then dim and warm them together. A free Windows app, with moths."
     language: "C#"
     topics:
       - "blue-light-filter"
@@ -158,7 +118,69 @@ repos:
       - "winforms"
     stars_fact: 5
     first_seen: null
-    last_push: "2026-10-17"
+    last_push: "2026-12-26"
+  - name: "morflo"
+    title: "morflo"
+    description: "Hang a photo on the washing line and see how small it gets, and what it loses, before you save it. A local Windows app for lighter pictures and videos."
+    language: "Rust"
+    topics:
+      - "batch-conversion"
+      - "desktop-app"
+      - "ffmpeg"
+      - "image-compression"
+      - "image-conversion"
+      - "image-converter"
+      - "image-resizer"
+      - "local-first"
+      - "privacy"
+      - "rust"
+      - "tauri"
+      - "video-conversion"
+      - "webp"
+      - "windows"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "agent-orchestrator"
+    title: "agent-orchestrator"
+    description: "Ask several terminal AI agents at once. The bus waits until every one is back, then hands all the answers to one of them. A Windows app."
+    language: "JavaScript"
+    topics:
+      - "agent-orchestration"
+      - "ai-agents"
+      - "claude-code"
+      - "conpty"
+      - "electron"
+      - "multi-account"
+      - "windows"
+      - "workflow"
+      - "workflow-automation"
+      - "xtermjs"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "deskdeck-app"
+    title: "deskdeck-app"
+    description: "Tie a set of apps and files into a cloth bundle, leave yourself a note, and untie it tomorrow. A Windows desktop app, first public preview."
+    language: "C#"
+    topics:
+      - "desktop"
+      - "desktop-organizer"
+      - "dotnet"
+      - "productivity"
+      - "windows"
+      - "wpf"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "nfcraft"
+    title: "nfcraft"
+    description: "Local-first card workshop: guarded NFC provisioning and recipient web profiles"
+    language: "Java"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-26"
 ---
 
 # snowyukitty

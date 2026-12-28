@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [1, 3, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -88,7 +88,7 @@ repos:
       - "zsh"
     stars_fact: 7
     first_seen: null
-    last_push: "2026-12-18"
+    last_push: "2026-12-22"
   - name: "makersleague.de"
     title: "makersleague.de"
     description: "Website for Makers League e.V."
@@ -100,7 +100,7 @@ repos:
       - "typescript"
     stars_fact: 6
     first_seen: null
-    last_push: "2026-12-15"
+    last_push: "2026-12-21"
   - name: "agents-dashboard"
     title: "agents-dashboard"
     description: "A TUI/CLI tool for monitoring AI coding agents (Claude, Codex, OpenCode) running across tmux sessions."

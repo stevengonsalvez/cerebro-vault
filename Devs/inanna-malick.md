@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [4, 2, 5, 18, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 6, 8, 11, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 30
+    pushes: 28
     distinct_repos: 4
-    active_days: 14
+    active_days: 12
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.1429
-  repo_per_active_day: 0.2857
+  push_per_day: 2.3333
+  repo_per_active_day: 0.3333
   not_owned_ratio: 0.7500
   basename_concentration: 0.2500
   shapes: []
@@ -65,34 +65,50 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 30
+    pushes: 28
     distinct_repos: 4
-    pushes_per_repo: 7.5000
-    active_days: 14
+    pushes_per_repo: 7.0000
+    active_days: 12
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 14 active days in 90d — pass"
+  - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "agent-skills"
-    title: "agent-skills"
-    description: "Personal skills for capable agents and agent swarms"
-    language: null
-    topics: []
-    stars_fact: 49
-    first_seen: null
-    last_push: "2026-11-30"
   - name: "metacog"
     title: "metacog"
     description: "mcp tools for llm metacogntition"
     language: "TypeScript"
     topics: []
-    stars_fact: 103
+    stars_fact: 106
     first_seen: null
     last_push: "2026-09-11"
+  - name: "statusphere-serverless"
+    title: "statusphere-serverless"
+    description: "public-facing repo for my serverless implementation of the statusphere app using cloudflare workers and durable objects"
+    language: "Rust"
+    topics: []
+    stars_fact: 26
+    first_seen: null
+    last_push: "2025-07-24"
+  - name: "jev-dsl"
+    title: "jev-dsl"
+    description: "Agent-first Haskell DSL for TypeSafe's Jev judgment model: typed packets, inferred types, answers under the same labels"
+    language: "Haskell"
+    topics: []
+    stars_fact: 9
+    first_seen: null
+    last_push: "2026-10-12"
+  - name: "agent-skills"
+    title: "agent-skills"
+    description: "Personal skills for capable agents and agent swarms"
+    language: null
+    topics: []
+    stars_fact: 51
+    first_seen: null
+    last_push: "2026-11-30"
   - name: "safeword-mcp"
     title: "safeword-mcp"
     description: "We don't know if LLMs are conscious, but If you're going to get weird with one then you should give it a safeword. This minimal MCP server does exactly that."
@@ -109,26 +125,10 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-12-12"
-  - name: "detect"
-    title: "detect"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 59
-    first_seen: null
-    last_push: "2025-11-10"
-  - name: "recursion"
-    title: "recursion"
-    description: "Stack safe and expressive recursion in Rust"
-    language: "Rust"
-    topics: []
-    stars_fact: 112
-    first_seen: null
-    last_push: "2025-06-09"
 ---
 
 # inanna-malick
 
-30 pushes across 4 repositories on 14 active days in the last 90 days of public GitHub push activity.
+28 pushes across 4 repositories on 12 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/inanna-malick

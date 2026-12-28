@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "6e18aa23e1f0d144"
-pushes_per_week: [237, 84, 14, 19, 34, 3, 0, 2, 13, 4, 0, 0, 0]
+pushes_per_week: [162, 22, 8, 49, 0, 3, 2, 13, 1, 3, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 410
+    pushes: 263
     distinct_repos: 7
-    active_days: 36
+    active_days: 33
     repos_not_owned: 7
     not_owned_basenames: 2
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 11.3889
-  repo_per_active_day: 0.1944
+  push_per_day: 7.9697
+  repo_per_active_day: 0.2121
   not_owned_ratio: 1.0000
   basename_concentration: 0.8571
   shapes: []
@@ -65,22 +65,22 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 410
+    pushes: 263
     distinct_repos: 7
-    pushes_per_repo: 58.5714
-    active_days: 36
+    pushes_per_repo: 37.5714
+    active_days: 33
     repos_not_owned: 7
     not_owned_basenames: 2
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 36 active days in 90d — pass"
+  - "activity: 33 active days in 90d — pass"
   - "automation: clear — pass"
 repos: []
 ---
 
 # miguel-heygen
 
-410 pushes across 7 repositories on 36 active days in the last 90 days of public GitHub push activity.
+263 pushes across 7 repositories on 33 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/miguel-heygen

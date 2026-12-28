@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [16, 1, 2, 1, 12, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 2, 13, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 32
-    distinct_repos: 9
-    active_days: 9
+    pushes: 16
+    distinct_repos: 5
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.5556
-  repo_per_active_day: 1.0000
+  push_per_day: 2.2857
+  repo_per_active_day: 0.7143
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1111
+  basename_concentration: 0.2000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,18 +65,34 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 32
-    distinct_repos: 9
-    pushes_per_repo: 3.5556
-    active_days: 9
+    pushes: 16
+    distinct_repos: 5
+    pushes_per_repo: 3.2000
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 9 active days in 90d — pass"
+  - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Facial-expression-recognition-through-Portrait-Images"
+    title: "Facial-expression-recognition-through-Portrait-Images"
+    description: null
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-05-16"
+  - name: "rule-placement-study"
+    title: "rule-placement-study"
+    description: "Controlled experiment: where should a rule for an AI coding agent live (prompt, hook or deny list)?"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-25"
   - name: "orca-codex-import-cleanup"
     title: "orca-codex-import-cleanup"
     description: "Orca plugin: archive Codex chats imported from Claude Code when Orca removes a worktree"
@@ -113,7 +129,7 @@ repos:
       - "terraform"
     stars_fact: 24
     first_seen: null
-    last_push: "2026-12-21"
+    last_push: "2026-12-28"
   - name: "scriptorium"
     title: "scriptorium"
     description: "Open-source AI teammate for Slack, Jira, Confluence and GitHub that asks before it acts: cited answers, approval-gated writes, a hash-chained audit log."
@@ -128,7 +144,7 @@ repos:
       - "typescript"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-20"
+    last_push: "2026-12-27"
   - name: "sloweyyy"
     title: "sloweyyy"
     description: null
@@ -136,27 +152,11 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-21"
-  - name: "Trustify-Frontend"
-    title: "Trustify-Frontend"
-    description: "This repository contains the frontend code for Trustify, a platform for online notarization services that leverages blockchain and NFT for document storage. This frontend interacts with the provided backend to facilitate the user experience."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-20"
-  - name: "Trustify-Backend"
-    title: "Trustify-Backend"
-    description: "Trustify is a blockchain-integrated e-notarization platform built with AI & Web3. It enables secure, legal, and remote notarizations in Vietnam via Solana NFTs, AI doc verification, e-signatures, and real-time video sessions. Built for B2B SaaS."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-20"
+    last_push: "2026-12-28"
 ---
 
 # sloweyyy
 
-32 pushes across 9 repositories on 9 active days in the last 90 days of public GitHub push activity.
+16 pushes across 5 repositories on 7 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/sloweyyy

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "438a9b54b319a0a7"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -99,7 +99,7 @@ repos:
       - "qwen"
       - "qwen-coder"
       - "skills"
-    stars_fact: 1933
+    stars_fact: 1941
     first_seen: null
     last_push: "2026-07-14"
   - name: "free-cluely"
@@ -115,7 +115,7 @@ repos:
       - "interview-coder"
       - "leetcode"
       - "notetaker"
-    stars_fact: 1735
+    stars_fact: 1738
     first_seen: null
     last_push: "2026-04-07"
   - name: "phone-use"

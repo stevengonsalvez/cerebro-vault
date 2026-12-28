@@ -7,17 +7,15 @@ discovered_via_all:
 provenance_repos:
   - "affaan-m/ECC"
   - "alibaba/open-code-review"
-  - "ayghri/i-have-adhd"
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "1df6ea1f1256059e"
-  - "46f3c1d6124190bd"
   - "c489e6fb5febf2ab"
   - "edb3a626875732de"
-pushes_per_week: [7, 0, 12, 3, 0, 0, 0, 0, 1, 0, 1, 0, 0]
+pushes_per_week: [4, 4, 10, 1, 0, 0, 0, 1, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -34,18 +32,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 24
-    distinct_repos: 16
-    active_days: 11
+    pushes: 21
+    distinct_repos: 15
+    active_days: 9
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.1818
-  repo_per_active_day: 1.4545
-  not_owned_ratio: 0.1875
-  basename_concentration: 0.1250
+  push_per_day: 2.3333
+  repo_per_active_day: 1.6667
+  not_owned_ratio: 0.2000
+  basename_concentration: 0.1333
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -70,16 +68,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 24
-    distinct_repos: 16
-    pushes_per_repo: 1.5000
-    active_days: 11
+    pushes: 21
+    distinct_repos: 15
+    pushes_per_repo: 1.4000
+    active_days: 9
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
-  - "provenance: 4 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "provenance: 3 vault signal(s) — pass"
+  - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Awesome-Astron-Workflow"
@@ -141,6 +139,6 @@ repos:
 
 # FenjuFu
 
-24 pushes across 16 repositories on 11 active days in the last 90 days of public GitHub push activity.
+21 pushes across 15 repositories on 9 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/FenjuFu

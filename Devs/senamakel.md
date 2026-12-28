@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "8ed2cce02536b2fa"
-pushes_per_week: [154, 93, 298, 186, 33, 0, 1, 1, 7, 0, 1, 0, 0]
+pushes_per_week: [164, 252, 119, 177, 0, 0, 2, 7, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,22 +29,22 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 774
-    distinct_repos: 83
-    active_days: 32
-    repos_not_owned: 52
-    not_owned_basenames: 41
-    not_owned_owners: 12
+    pushes: 722
+    distinct_repos: 78
+    active_days: 29
+    repos_not_owned: 49
+    not_owned_basenames: 40
+    not_owned_owners: 11
 automation:
   state: "clear"
-  push_per_day: 24.1875
-  repo_per_active_day: 2.5938
-  not_owned_ratio: 0.6265
-  basename_concentration: 0.0843
+  push_per_day: 24.8966
+  repo_per_active_day: 2.6897
+  not_owned_ratio: 0.6282
+  basename_concentration: 0.0769
   shapes:
     - "high_push_rate"
   shape_evidence:
-    - "24.19 pushes per active day over 90d (774 pushes / 32 active days), above the 15 review line"
+    - "24.90 pushes per active day over 90d (722 pushes / 29 active days), above the 15 review line"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance: null
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 774
-    distinct_repos: 83
-    pushes_per_repo: 9.3253
-    active_days: 32
-    repos_not_owned: 52
-    not_owned_basenames: 41
-    not_owned_owners: 12
+    pushes: 722
+    distinct_repos: 78
+    pushes_per_repo: 9.2564
+    active_days: 29
+    repos_not_owned: 49
+    not_owned_basenames: 40
+    not_owned_owners: 11
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 32 active days in 90d — pass"
+  - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "key-problems"
@@ -87,14 +87,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-20"
-  - name: "sophron"
-    title: "sophron"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-19"
   - name: "three-body-problem"
     title: "three-body-problem"
     description: "A solution to the three body problem. Sorry Netflix"
@@ -127,10 +119,18 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-25"
+  - name: "erdos-233"
+    title: "erdos-233"
+    description: "Lean 4: the sum of squared prime gaps under RH (Erdős problem 233, upper bound). Work in progress."
+    language: "Lean"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-25"
 ---
 
 # senamakel
 
-774 pushes across 83 repositories on 32 active days in the last 90 days of public GitHub push activity.
+722 pushes across 78 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/senamakel

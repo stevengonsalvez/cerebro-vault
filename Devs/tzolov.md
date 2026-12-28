@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [3, 2, 4, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 1, 3, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 11
-    distinct_repos: 7
-    active_days: 8
-    repos_not_owned: 5
-    not_owned_basenames: 5
+    pushes: 9
+    distinct_repos: 6
+    active_days: 6
+    repos_not_owned: 4
+    not_owned_basenames: 4
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 1.3750
-  repo_per_active_day: 0.8750
-  not_owned_ratio: 0.7143
-  basename_concentration: 0.2857
+  push_per_day: 1.5000
+  repo_per_active_day: 1.0000
+  not_owned_ratio: 0.6667
+  basename_concentration: 0.3333
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,18 +65,45 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 11
-    distinct_repos: 7
-    pushes_per_repo: 1.5714
-    active_days: 8
-    repos_not_owned: 5
-    not_owned_basenames: 5
+    pushes: 9
+    distinct_repos: 6
+    pushes_per_repo: 1.5000
+    active_days: 6
+    repos_not_owned: 4
+    not_owned_basenames: 4
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "spring-ai-chat-memory-to-session-demo"
+    title: "spring-ai-chat-memory-to-session-demo"
+    description: "Spring AI 2.1: the same conversation with ChatMemory and with session memory"
+    language: "Java"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-26"
+  - name: "tzolov.net"
+    title: "tzolov.net"
+    description: "Personal Website, Blog and publications"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-20"
+  - name: "playground-flight-booking"
+    title: "playground-flight-booking"
+    description: "Spring AI powered expert system demo"
+    language: "Java"
+    topics:
+      - "artificial-intelligence"
+      - "expert-system"
+      - "generative-ai"
+    stars_fact: 378
+    first_seen: null
+    last_push: "2026-02-14"
   - name: "voxxeddays2026-demo"
     title: "voxxeddays2026-demo"
     description: null
@@ -84,7 +111,7 @@ repos:
     topics: []
     stars_fact: 54
     first_seen: null
-    last_push: "2026-12-03"
+    last_push: "2026-12-23"
   - name: "cdc-fraud-detection-demo"
     title: "cdc-fraud-detection-demo"
     description: "Realtime Credit Card fraud detection, using CDC (Change Data Capture) data source and TensorFlow model from a Kaggle competition."
@@ -105,37 +132,10 @@ repos:
     stars_fact: 4
     first_seen: null
     last_push: "2024-08-20"
-  - name: "spring-ai-mcp-blogpost"
-    title: "spring-ai-mcp-blogpost"
-    description: "Companion example for the Spring AI MCP Intro blog post"
-    language: "Java"
-    topics: []
-    stars_fact: 33
-    first_seen: null
-    last_push: "2025-09-28"
-  - name: "playground-flight-booking"
-    title: "playground-flight-booking"
-    description: "Spring AI powered expert system demo"
-    language: "Java"
-    topics:
-      - "artificial-intelligence"
-      - "expert-system"
-      - "generative-ai"
-    stars_fact: 377
-    first_seen: null
-    last_push: "2026-02-14"
-  - name: "cloudera-manager-java-client"
-    title: "cloudera-manager-java-client"
-    description: "Java and Android clients for the Cloudera Manager REST API (http://cloudera.github.com/cm_api/apidocs/v1/index.html)"
-    language: "Java"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2022-12-09"
 ---
 
 # tzolov
 
-11 pushes across 7 repositories on 8 active days in the last 90 days of public GitHub push activity.
+9 pushes across 6 repositories on 6 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tzolov

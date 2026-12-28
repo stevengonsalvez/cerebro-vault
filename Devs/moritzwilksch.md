@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "61c0da3a99e7cb28"
-pushes_per_week: [1, 3, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -87,9 +87,9 @@ repos:
       - "code-review"
       - "diff"
       - "pr-review"
-    stars_fact: 215
+    stars_fact: 218
     first_seen: "2026-10-11T06:01:22.164753+00:00"
-    last_push: "2026-12-18"
+    last_push: "2026-12-22"
   - name: "pi-inlineskill"
     title: "pi-inlineskill"
     description: "A pi-extension that enables inline /skill usage"

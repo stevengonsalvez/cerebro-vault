@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [8, 16, 20, 12, 0, 1, 0, 0, 1, 0, 1, 1, 0]
+pushes_per_week: [16, 20, 7, 8, 0, 1, 0, 1, 0, 0, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 60
-    distinct_repos: 17
-    active_days: 21
-    repos_not_owned: 7
-    not_owned_basenames: 7
+    pushes: 55
+    distinct_repos: 14
+    active_days: 18
+    repos_not_owned: 5
+    not_owned_basenames: 5
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 2.8571
-  repo_per_active_day: 0.8095
-  not_owned_ratio: 0.4118
-  basename_concentration: 0.1176
+  push_per_day: 3.0556
+  repo_per_active_day: 0.7778
+  not_owned_ratio: 0.3571
+  basename_concentration: 0.1429
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,18 +65,34 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 60
-    distinct_repos: 17
-    pushes_per_repo: 3.5294
-    active_days: 21
-    repos_not_owned: 7
-    not_owned_basenames: 7
+    pushes: 55
+    distinct_repos: 14
+    pushes_per_repo: 3.9286
+    active_days: 18
+    repos_not_owned: 5
+    not_owned_basenames: 5
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "gilt"
+    title: "gilt"
+    description: "gilt compiler for verified native and web programs"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-28"
+  - name: "language-benchmarks"
+    title: "language-benchmarks"
+    description: "Split compares language performance, verification and agent trials"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-28"
   - name: "Werkli-context"
     title: "Werkli-context"
     description: "Product context, acceptance criteria and delivery backlog for Werkli"
@@ -100,7 +116,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-21"
+    last_push: "2026-12-24"
   - name: "encore-open-songs"
     title: "encore-open-songs"
     description: "Open Songs source plugin for Encore"
@@ -109,28 +125,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-13"
-  - name: "encore-usdb"
-    title: "encore-usdb"
-    description: "Standalone USDB source plugin for Encore"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-13"
-  - name: "aileron"
-    title: "aileron"
-    description: null
-    language: "Rust"
-    topics:
-      - "artificial-intelligence"
-      - "linux"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-12-20"
 ---
 
 # razzeee
 
-60 pushes across 17 repositories on 21 active days in the last 90 days of public GitHub push activity.
+55 pushes across 14 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/razzeee

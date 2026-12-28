@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "60b8ad9be12a8bae"
   - "ffccace0ba14fd15"
-pushes_per_week: [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -80,6 +80,14 @@ reasons:
   - "activity: 1 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "local-agent"
+    title: "local-agent"
+    description: "Run Muse Glimmer 1.5 30B locally on M3 and newer Macs with Splash and fx."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-20"
   - name: "vimtea"
     title: "vimtea"
     description: null
@@ -132,19 +140,6 @@ repos:
     stars_fact: 11
     first_seen: null
     last_push: "2026-04-03"
-  - name: "gk"
-    title: "gk"
-    description: "Go-Kit Genetator"
-    language: "Go"
-    topics:
-      - "cli"
-      - "generator"
-      - "go-kit"
-      - "golang"
-      - "kit-generator"
-    stars_fact: 152
-    first_seen: null
-    last_push: "2017-10-08"
 ---
 
 # kujtimiihoxha

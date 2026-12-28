@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [4, 5, 2, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [5, 4, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 16
+    pushes: 15
     distinct_repos: 12
-    active_days: 10
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.6000
-  repo_per_active_day: 1.2000
+  push_per_day: 1.6667
+  repo_per_active_day: 1.3333
   not_owned_ratio: 0.0000
   basename_concentration: 0.0833
   shapes: []
@@ -65,18 +65,32 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 16
+    pushes: 15
     distinct_repos: 12
-    pushes_per_repo: 1.3333
-    active_days: 10
+    pushes_per_repo: 1.2500
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 10 active days in 90d — pass"
+  - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Swimrankings"
+    title: "Swimrankings"
+    description: "🏊‍♂️ SwimRankings is a lightweight yet powerful Python library designed to streamline access to competitive swimming data from swimrankings.net. Whether you're a coach, athlete, analyst, or developer, this tool empowers you to retrieve race results, swimmer profiles, meet details, and performance times with just a few lines of code."
+    language: "Python"
+    topics:
+      - "api"
+      - "automation"
+      - "python"
+      - "sports-data"
+      - "swimming"
+      - "web-scraper"
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-12-01"
   - name: "NIMStats"
     title: "NIMStats"
     description: "📊 Automated hourly benchmarks for 20+ NVIDIA NIM models — interactive dashboard, zero infra, self-hostable. Open-source & community-driven."
@@ -91,9 +105,9 @@ repos:
       - "nim"
       - "nvidia"
       - "open-source"
-    stars_fact: 65
+    stars_fact: 66
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2026-12-26"
   - name: "TunnelDash"
     title: "TunnelDash"
     description: "An android app built for people who love Cloudflared Tunnels but don't want to remember every cloudflared access command"
@@ -122,21 +136,7 @@ repos:
       - "smartschool"
     stars_fact: 12
     first_seen: null
-    last_push: "2026-12-16"
-  - name: "Swimrankings"
-    title: "Swimrankings"
-    description: "🏊‍♂️ SwimRankings is a lightweight yet powerful Python library designed to streamline access to competitive swimming data from swimrankings.net. Whether you're a coach, athlete, analyst, or developer, this tool empowers you to retrieve race results, swimmer profiles, meet details, and performance times with just a few lines of code."
-    language: "Python"
-    topics:
-      - "api"
-      - "automation"
-      - "python"
-      - "sports-data"
-      - "swimming"
-      - "web-scraper"
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-21"
   - name: "dropship-buster"
     title: "dropship-buster"
     description: "🛡️ Zero-click dropshipping & scam detector Chrome extension with real factory supplier finder and Dockerized telemetry server."
@@ -158,6 +158,6 @@ repos:
 
 # MauroDruwel
 
-16 pushes across 12 repositories on 10 active days in the last 90 days of public GitHub push activity.
+15 pushes across 12 repositories on 9 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/MauroDruwel

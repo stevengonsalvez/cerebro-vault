@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-26T07:13:44.463535+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [3, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 8
+    pushes: 7
     distinct_repos: 2
-    active_days: 6
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.3333
-  repo_per_active_day: 0.3333
+  push_per_day: 1.4000
+  repo_per_active_day: 0.4000
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 8
+    pushes: 7
     distinct_repos: 2
-    pushes_per_repo: 4.0000
-    active_days: 6
+    pushes_per_repo: 3.5000
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 6 active days in 90d — pass"
+  - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dotfiles"
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-22"
   - name: "necofuryai"
     title: "necofuryai"
     description: "necofuryai GitHub profile"
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2026-12-26"
   - name: "necofuryai.dev"
     title: "necofuryai.dev"
     description: null
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2026-12-25"
   - name: "genko-zed"
     title: "genko-zed"
     description: "Lightweight writing tools for Japanese fiction and technical articles (Zed extension)"
@@ -116,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-30"
+    last_push: "2026-12-24"
   - name: "agent-skills"
     title: "agent-skills"
     description: "Agent skills for Claude Code and Codex"
@@ -132,6 +132,6 @@ repos:
 
 # necofuryai
 
-8 pushes across 2 repositories on 6 active days in the last 90 days of public GitHub push activity.
+7 pushes across 2 repositories on 5 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/necofuryai

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "ef03efa8fa36c2ae"
-pushes_per_week: [1, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 4, 0, 0, 0, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 6
+    pushes: 5
     distinct_repos: 1
-    active_days: 3
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.0000
-  repo_per_active_day: 0.3333
+  push_per_day: 2.5000
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.0000
   basename_concentration: 1.0000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 6
+    pushes: 5
     distinct_repos: 1
-    pushes_per_repo: 6.0000
-    active_days: 3
+    pushes_per_repo: 5.0000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 3 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
+  - "activity: 2 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
   - name: "wigolo"
@@ -102,9 +102,9 @@ repos:
       - "web-crawler"
       - "web-scraping"
       - "web-search"
-    stars_fact: 5720
+    stars_fact: 5748
     first_seen: "2026-07-19T06:00:06.180682+00:00"
-    last_push: "2026-12-18"
+    last_push: "2026-12-25"
   - name: "diffdeck"
     title: "diffdeck"
     description: "DiffDeck: 🚀 Streamline Code Reviews and Collaboration with Smart Diffs, Security Scans, and AI-Ready Outputs!"
@@ -124,7 +124,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-18"
+    last_push: "2026-12-25"
   - name: "auto-content-downloader"
     title: "auto-content-downloader"
     description: "Very simple script for downloading massive amount of data automatically. You just drop in all the links you scraped and proxies (optional)."
@@ -153,6 +153,6 @@ repos:
 
 # KnockOutEZ
 
-6 pushes across 1 repository on 3 active days in the last 90 days of public GitHub push activity.
+5 pushes across 1 repository on 2 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/KnockOutEZ

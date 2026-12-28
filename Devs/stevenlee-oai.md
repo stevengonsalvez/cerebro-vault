@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "0388a4f55f4206c8"
   - "04567b42b2d69636"
@@ -71,7 +71,7 @@ provenance:
   - "f810fa430d585988"
   - "f8edf485bd740dbb"
   - "fdbc306787800d20"
-pushes_per_week: [13, 3, 1, 5, 0, 0, 0, 0, 2, 0, 1, 0, 0]
+pushes_per_week: [3, 2, 2, 4, 0, 0, 0, 2, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -88,16 +88,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 25
+    pushes: 14
     distinct_repos: 2
-    active_days: 15
+    active_days: 12
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.6667
-  repo_per_active_day: 0.1333
+  push_per_day: 1.1667
+  repo_per_active_day: 0.1667
   not_owned_ratio: 1.0000
   basename_concentration: 0.5000
   shapes: []
@@ -124,22 +124,22 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 25
+    pushes: 14
     distinct_repos: 2
-    pushes_per_repo: 12.5000
-    active_days: 15
+    pushes_per_repo: 7.0000
+    active_days: 12
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 60 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos: []
 ---
 
 # stevenlee-oai
 
-25 pushes across 2 repositories on 15 active days in the last 90 days of public GitHub push activity.
+14 pushes across 2 repositories on 12 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/stevenlee-oai

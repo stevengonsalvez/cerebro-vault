@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "3e09ebb04c002f64"
-pushes_per_week: [1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 3 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "mg-styles-15"
+    title: "mg-styles-15"
+    description: "15 motion design styles, each made by Claude Opus 5.5 writing code from one prompt: watch the films, copy the prompts, read the full source."
+    language: "Python"
+    topics: []
+    stars_fact: 5097
+    first_seen: null
+    last_push: "2026-12-23"
   - name: "video-shotcraft"
     title: "video-shotcraft"
     description: "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export."
@@ -96,9 +104,9 @@ repos:
       - "remotion"
       - "video-generation"
       - "video-production"
-    stars_fact: 27877
+    stars_fact: 29079
     first_seen: "2026-08-12T06:00:07.613191+00:00"
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
   - name: "video-talkcraft"
     title: "video-talkcraft"
     description: "Agent skill that turns Claude Code / Codex into a motion-design studio for voiceover-driven explainer videos — word-level voiceover sync, 109 motion recipe cards, an anti-slideshow camera system, Remotion rendering."
@@ -116,17 +124,9 @@ repos:
       - "remotion"
       - "talking-head"
       - "video-production"
-    stars_fact: 2889
+    stars_fact: 2974
     first_seen: null
-    last_push: "2026-12-14"
-  - name: "mg-styles-15"
-    title: "mg-styles-15"
-    description: "15 motion design styles, each made by Claude Opus 5.5 writing code from one prompt: watch the films, copy the prompts, read the full source."
-    language: "Python"
-    topics: []
-    stars_fact: 4977
-    first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-23"
   - name: "anything2explainer"
     title: "anything2explainer"
     description: "Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canvas motion-graphics explainer video with TTS voiceover, subtitles and a chapter progress bar. Chinese or English; every frame drawn in code with Remotion."
@@ -150,25 +150,39 @@ repos:
       - "tts"
       - "typescript"
       - "video-generation"
-    stars_fact: 4162
+    stars_fact: 4289
     first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-23"
   - name: "Vincentwei1021"
     title: "Vincentwei1021"
     description: "Build in public · 我相信，代码可以创造世界。"
     language: null
     topics: []
-    stars_fact: 60
+    stars_fact: 63
     first_seen: null
-    last_push: "2026-12-14"
-  - name: "Synapse"
-    title: "Synapse"
-    description: "Research orchestration platform where human researchers and AI agents collaborate"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 47
+    last_push: "2026-12-23"
+  - name: "kronos-guide-cn"
+    title: "kronos-guide-cn"
+    description: "📈 Kronos Chinese Guide | Financial K-Line Foundation Model | A 股 K 线预测中文实战指南 — 数据获取 · 预测实战 · 微调教程 · 回测集成 | AAAI 2026 | Zero-shot RankIC +93%"
+    language: null
+    topics:
+      - "a-shares"
+      - "chinese"
+      - "deep-learning"
+      - "financial-ai"
+      - "fintech"
+      - "foundation-model"
+      - "guide"
+      - "k-line"
+      - "kronos"
+      - "quant"
+      - "quantitative-trading"
+      - "stock-prediction"
+      - "time-series"
+      - "tutorial"
+    stars_fact: 79
     first_seen: null
-    last_push: "2026-07-21"
+    last_push: "2026-04-17"
 ---
 
 # Vincentwei1021

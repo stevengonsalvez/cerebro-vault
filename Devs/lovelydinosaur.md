@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "1be978947e68d1f2"
   - "1fd729751fd7a243"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -79,20 +79,28 @@ reasons:
   - "activity: 1 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
-  - name: "mkdocs-theme"
-    title: "mkdocs-theme"
-    description: "Testing"
-    language: "CSS"
+  - name: "lovelydinosaur"
+    title: "lovelydinosaur"
+    description: null
+    language: "HTML"
     topics: []
-    stars_fact: 2
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-02-13"
+    last_push: "2026-12-23"
   - name: "kelp-theme"
     title: "kelp-theme"
     description: "A Kelp UI theme for MkDocs 2.0"
     language: "CSS"
     topics: []
-    stars_fact: 0
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-02-13"
+  - name: "mkdocs-theme"
+    title: "mkdocs-theme"
+    description: "Testing"
+    language: "CSS"
+    topics: []
+    stars_fact: 3
     first_seen: null
     last_push: "2026-02-13"
 ---

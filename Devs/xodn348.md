@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [1, 2, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -108,7 +108,7 @@ repos:
       - "website"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-18"
+    last_push: "2026-12-25"
   - name: "xodn348"
     title: "xodn348"
     description: "readme"
@@ -116,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2026-12-26"
   - name: "computermoney"
     title: "computermoney"
     description: "Autonomous payments between AI agents"

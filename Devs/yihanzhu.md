@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [33, 3, 11, 5, 4, 0, 0, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [12, 8, 7, 6, 0, 0, 0, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 57
+    pushes: 34
     distinct_repos: 2
-    active_days: 18
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.1667
-  repo_per_active_day: 0.1111
+  push_per_day: 2.2667
+  repo_per_active_day: 0.1333
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
   shapes: []
@@ -57,34 +57,50 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 57
+    pushes: 34
     distinct_repos: 2
-    pushes_per_repo: 28.5000
-    active_days: 18
+    pushes_per_repo: 17.0000
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 18 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ystack"
     title: "ystack"
-    description: "A small autonomous coding team that takes a north star and ships the work itself."
+    description: null
     language: "Shell"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-23"
+  - name: "snow-watch"
+    title: "snow-watch"
+    description: "Tells you when a lot of snow is coming to the ski resorts that you follow"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "ystack-gate-trial"
+    title: "ystack-gate-trial"
+    description: "Throwaway trial of the ystack merge gate"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
   - name: "valor"
     title: "valor"
     description: "career coach for developers"
@@ -99,7 +115,7 @@ repos:
       - "local-first"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-20"
   - name: "cs336-ai-study"
     title: "cs336-ai-study"
     description: "English-first bilingual Stanford CS336 AI tutoring; 299 points; learner progress stays local"
@@ -115,27 +131,11 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-10-19"
-  - name: "yihanzhu"
-    title: "yihanzhu"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-27"
-  - name: "ystack-dummy-target"
-    title: "ystack-dummy-target"
-    description: "Fresh, unrelated target repo for ystack's external-target portability proof (TR-1 Q1)"
-    language: "Shell"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-11"
+    last_push: "2026-12-20"
 ---
 
 # yihanzhu
 
-57 pushes across 2 repositories on 18 active days in the last 90 days of public GitHub push activity.
+34 pushes across 2 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/yihanzhu

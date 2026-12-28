@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [0, 4, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 4, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "dotfiles"
+    title: "dotfiles"
+    description: "My dotfiles"
+    language: "Shell"
+    topics: []
+    stars_fact: 12
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "go-build-template"
+    title: "go-build-template"
+    description: "A Makefile/Dockerfile example for Go projects."
+    language: "Makefile"
+    topics: []
+    stars_fact: 3334
+    first_seen: null
+    last_push: "2026-12-12"
   - name: "micro-demos"
     title: "micro-demos"
     description: "Scripted automation for live CLI demos"
@@ -85,22 +101,6 @@ repos:
     stars_fact: 192
     first_seen: null
     last_push: "2024-08-01"
-  - name: "go-build-template"
-    title: "go-build-template"
-    description: "A Makefile/Dockerfile example for Go projects."
-    language: "Makefile"
-    topics: []
-    stars_fact: 3333
-    first_seen: null
-    last_push: "2026-12-12"
-  - name: "dotfiles"
-    title: "dotfiles"
-    description: "My dotfiles"
-    language: "Vim Script"
-    topics: []
-    stars_fact: 12
-    first_seen: null
-    last_push: "2026-12-13"
   - name: "exploding-clusters-online"
     title: "exploding-clusters-online"
     description: "exploding-clusters-online"

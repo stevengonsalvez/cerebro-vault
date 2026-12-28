@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [1, 3, 5, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 3, 3, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 11
+    pushes: 10
     distinct_repos: 6
-    active_days: 8
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.3750
-  repo_per_active_day: 0.7500
+  push_per_day: 1.4286
+  repo_per_active_day: 0.8571
   not_owned_ratio: 0.0000
   basename_concentration: 0.1667
   shapes: []
@@ -65,18 +65,34 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 11
+    pushes: 10
     distinct_repos: 6
-    pushes_per_repo: 1.8333
-    active_days: 8
+    pushes_per_repo: 1.6667
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "SkillCheck-Free"
+    title: "SkillCheck-Free"
+    description: "Validate Claude Code skills against the agentskills specification (Free tier)"
+    language: null
+    topics:
+      - "agentskills"
+      - "ai-tools"
+      - "claude-code"
+      - "claude-skills"
+      - "linter"
+      - "mcp"
+      - "skill-validation"
+      - "skillsmp"
+    stars_fact: 48
+    first_seen: null
+    last_push: "2026-12-21"
   - name: "mediawiki-mcp-server"
     title: "mediawiki-mcp-server"
     description: "MCP server for MediaWiki wikis - search, read, and edit wiki content from AI assistants"
@@ -95,23 +111,7 @@ repos:
       - "wikipedia"
     stars_fact: 27
     first_seen: null
-    last_push: "2026-12-18"
-  - name: "SkillCheck-Free"
-    title: "SkillCheck-Free"
-    description: "Validate Claude Code skills against the agentskills specification (Free tier)"
-    language: null
-    topics:
-      - "agentskills"
-      - "ai-tools"
-      - "claude-code"
-      - "claude-skills"
-      - "linter"
-      - "mcp"
-      - "skill-validation"
-      - "skillsmp"
-    stars_fact: 47
-    first_seen: null
-    last_push: "2026-12-06"
+    last_push: "2026-12-23"
   - name: "tilbudstrolden-mcp"
     title: "tilbudstrolden-mcp"
     description: "MCP server for Nordic grocery deal hunting via the Tjek API (Denmark, Norway, Sweden, Finland)"
@@ -139,7 +139,7 @@ repos:
       - "typescript"
     stars_fact: 55
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-22"
   - name: "linkedin-rs"
     title: "linkedin-rs"
     description: "LinkedIn in the terminal. Inbox, messages, feed, search, jobs, profile audit, network overlap; no browser needed. Fork of eisbaw/linkedin-rs."
@@ -151,7 +151,7 @@ repos:
       - "terminal"
     stars_fact: 9
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-21"
   - name: "miro-cli"
     title: "miro-cli"
     description: "Single-binary CLI that wraps the Miro REST API as shell commands, with a local SQLite mirror for offline search."
@@ -169,7 +169,7 @@ repos:
       - "whiteboard"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-22"
   - name: "ridge"
     title: "ridge"
     description: "MCP server that reverse-engineers architecture from code (Go, TypeScript, Python) and markdown into a structured graph. Detects drift between any two branches, tags, or commits"
@@ -196,11 +196,11 @@ repos:
       - "tree-sitter"
     stars_fact: 8
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-22"
 ---
 
 # olgasafonova
 
-11 pushes across 6 repositories on 8 active days in the last 90 days of public GitHub push activity.
+10 pushes across 6 repositories on 7 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/olgasafonova

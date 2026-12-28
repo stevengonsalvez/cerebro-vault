@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
-pushes_per_week: [7, 1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 0]
+pushes_per_week: [6, 1, 0, 0, 0, 0, 1, 0, 0, 1, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 11
+    pushes: 10
     distinct_repos: 4
-    active_days: 7
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.5714
-  repo_per_active_day: 0.5714
+  push_per_day: 1.6667
+  repo_per_active_day: 0.6667
   not_owned_ratio: 0.0000
   basename_concentration: 0.2500
   shapes: []
@@ -65,29 +65,18 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 11
+    pushes: 10
     distinct_repos: 4
-    pushes_per_repo: 2.7500
-    active_days: 7
+    pushes_per_repo: 2.5000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 7 active days in 90d — pass"
+  - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "personal-pin"
-    title: "personal-pin"
-    description: "Claude Code mod that pins Artifacts and Remote Control (/rc) to a designated account while keeping inference on the active session account."
-    language: "JavaScript"
-    topics:
-      - "claude-code"
-      - "claude-code-mod"
-      - "claude-code-plugin"
-    stars_fact: 107
-    first_seen: null
-    last_push: "2026-12-16"
   - name: "herdr-jev"
     title: "herdr-jev"
     description: "Jev-driven multi-model triage and Triad orchestration plugin for Herdr and AI-Harness"
@@ -102,13 +91,44 @@ repos:
       - "multi-agent"
       - "orchestration"
       - "typescript"
-    stars_fact: 287
+    stars_fact: 288
     first_seen: null
-    last_push: "2026-12-18"
+    last_push: "2026-12-24"
+  - name: "personal-pin"
+    title: "personal-pin"
+    description: "Claude Code mod that pins Artifacts and Remote Control (/rc) to a designated account while keeping inference on the active session account."
+    language: "JavaScript"
+    topics:
+      - "claude-code"
+      - "claude-code-mod"
+      - "claude-code-plugin"
+    stars_fact: 122
+    first_seen: null
+    last_push: "2026-12-25"
+  - name: "duetforge"
+    title: "duetforge"
+    description: "DuetForge: Rust engine for Claude Duet, with a local API, SSE chat, OpenAI-compatible responses, an idempotent job ledger, a CDP browser bridge and an MCP stdio server."
+    language: "Rust"
+    topics:
+      - "browser-automation"
+      - "claude"
+      - "claude-duet"
+      - "cli"
+      - "developer-tools"
+      - "good-first-issue"
+      - "help-wanted"
+      - "mcp"
+      - "mcp-server"
+      - "model-context-protocol"
+      - "open-source"
+      - "rust"
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-12-16"
 ---
 
 # flaviomartil
 
-11 pushes across 4 repositories on 7 active days in the last 90 days of public GitHub push activity.
+10 pushes across 4 repositories on 6 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/flaviomartil

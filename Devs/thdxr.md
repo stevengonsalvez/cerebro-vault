@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [0, 1, 7, 6, 4, 2, 2, 3, 21, 0, 0, 0, 0]
+pushes_per_week: [0, 7, 2, 9, 0, 3, 3, 22, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,12 +77,20 @@ reasons:
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "all-my-stuff"
+    title: "all-my-stuff"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2015-09-08"
   - name: "environment"
     title: "environment"
     description: null
     language: "Lua"
     topics: []
-    stars_fact: 159
+    stars_fact: 160
     first_seen: null
     last_push: "2026-07-02"
   - name: "docs"
@@ -117,14 +125,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2023-09-22"
-  - name: "overlay"
-    title: "overlay"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2022-08-14"
 ---
 
 # thdxr

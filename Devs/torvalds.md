@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "8a1948cc7f7c09c4"
-pushes_per_week: [4, 3, 3, 2, 1, 0, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [5, 3, 0, 3, 0, 0, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
+    pushes: 12
     distinct_repos: 2
-    active_days: 11
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.2727
-  repo_per_active_day: 0.1818
+  push_per_day: 1.3333
+  repo_per_active_day: 0.2222
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
+    pushes: 12
     distinct_repos: 2
-    pushes_per_repo: 7.0000
-    active_days: 11
+    pushes_per_repo: 6.0000
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "linux"
@@ -82,53 +82,53 @@ repos:
     description: "Linux kernel source tree"
     language: "C"
     topics: []
-    stars_fact: 257226
+    stars_fact: 257902
     first_seen: "2026-08-23T06:00:01.522669+00:00"
-    last_push: "2026-12-19"
+    last_push: "2026-12-24"
   - name: "AudioNoise"
     title: "AudioNoise"
     description: "Random digital audio effects"
     language: "C"
     topics: []
-    stars_fact: 4548
+    stars_fact: 4553
     first_seen: null
     last_push: "2026-05-08"
+  - name: "GuitarPedal"
+    title: "GuitarPedal"
+    description: "Linus learns analog circuits"
+    language: "C"
+    topics: []
+    stars_fact: 2580
+    first_seen: null
+    last_push: "2026-11-06"
   - name: "test-tlb"
     title: "test-tlb"
     description: "Stupid memory latency and TLB tester"
     language: "C"
     topics: []
-    stars_fact: 1098
+    stars_fact: 1101
     first_seen: null
     last_push: "2024-08-19"
-  - name: "pesconvert"
-    title: "pesconvert"
-    description: "Brother PES file converter"
-    language: "C"
-    topics: []
-    stars_fact: 597
-    first_seen: null
-    last_push: "2022-12-22"
-  - name: "HunspellColorize"
-    title: "HunspellColorize"
-    description: "Wrapper around 'less' to colorize spelling mistakes using Hunspell"
-    language: "C"
-    topics: []
-    stars_fact: 407
-    first_seen: null
-    last_push: "2026-01-19"
   - name: "uemacs"
     title: "uemacs"
     description: "Random version of microemacs with my private modificatons"
     language: "C"
     topics: []
-    stars_fact: 2221
+    stars_fact: 2224
     first_seen: null
     last_push: "2026-08-06"
+  - name: "pesconvert"
+    title: "pesconvert"
+    description: "Brother PES file converter"
+    language: "C"
+    topics: []
+    stars_fact: 598
+    first_seen: null
+    last_push: "2022-12-22"
 ---
 
 # torvalds
 
-14 pushes across 2 repositories on 11 active days in the last 90 days of public GitHub push activity.
+12 pushes across 2 repositories on 9 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/torvalds

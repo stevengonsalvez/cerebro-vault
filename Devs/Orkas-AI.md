@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-27T07:12:21.940219+00:00"
 provenance:
   - "c876a536f70a15e7"
-pushes_per_week: [2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 2
+    pushes: 1
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
   push_per_day: 1.0000
-  repo_per_active_day: 0.5000
+  repo_per_active_day: 1.0000
   not_owned_ratio: 0.0000
   basename_concentration: 1.0000
   shapes: []
@@ -65,46 +65,18 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 2
+    pushes: 1
     distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 2
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 2 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
+  - "activity: 1 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
-  - name: "Orkas-VideoStudio"
-    title: "Orkas-VideoStudio"
-    description: "AI video editor for coding agents: Claude Code, Codex or Cursor edits your footage, makes motion graphics, adds narration and captions, and renders a checked MP4. Open-source alternative to Claude Motion, CapCut and Higgsfield. Also built into the Orkas desktop app."
-    language: "TypeScript"
-    topics:
-      - "ai-agents"
-      - "ai-video"
-      - "ai-video-editor"
-      - "capcut-alternative"
-      - "claude-code"
-      - "claude-code-skill"
-      - "claude-motion"
-      - "coding-agents"
-      - "explainer-video"
-      - "ffmpeg"
-      - "higgsfield-alternative"
-      - "hyperframes"
-      - "mcp-server"
-      - "motion-graphics"
-      - "subtitles"
-      - "text-to-video"
-      - "video-automation"
-      - "video-editing"
-      - "video-editor"
-      - "video-generation"
-    stars_fact: 677
-    first_seen: null
-    last_push: "2026-12-13"
   - name: "Orkas"
     title: "Orkas"
     description: "Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, OpenCode, OpenClaw and Hermes, with projects, scheduled automations and connectors. Free app for macOS & Windows; built-in models or your own keys."
@@ -130,9 +102,37 @@ repos:
       - "multi-agent-system"
       - "self-evolving-agents"
       - "task-automation"
-    stars_fact: 6434
+    stars_fact: 5472
     first_seen: "2026-11-01T07:00:37.933063+00:00"
-    last_push: "2026-12-18"
+    last_push: "2026-12-26"
+  - name: "Orkas-VideoStudio"
+    title: "Orkas-VideoStudio"
+    description: "AI video editor for coding agents: Claude Code, Codex or Cursor edits your footage, makes motion graphics, adds narration and captions, and renders a checked MP4. Open-source alternative to Claude Motion, CapCut and Higgsfield. Also built into the Orkas desktop app."
+    language: "TypeScript"
+    topics:
+      - "ai-agents"
+      - "ai-video"
+      - "ai-video-editor"
+      - "capcut-alternative"
+      - "claude-code"
+      - "claude-code-skill"
+      - "claude-motion"
+      - "coding-agents"
+      - "explainer-video"
+      - "ffmpeg"
+      - "higgsfield-alternative"
+      - "hyperframes"
+      - "mcp-server"
+      - "motion-graphics"
+      - "subtitles"
+      - "text-to-video"
+      - "video-automation"
+      - "video-editing"
+      - "video-editor"
+      - "video-generation"
+    stars_fact: 798
+    first_seen: null
+    last_push: "2026-12-25"
   - name: "Orkas-Awesome-AgentSkills"
     title: "Orkas-Awesome-AgentSkills"
     description: "Curated Orkas agents and skills for education, product development, content creation, data analysis, office automation, and e-commerce workflows."
@@ -181,6 +181,6 @@ repos:
 
 # Orkas-AI
 
-2 pushes across 1 repository on 2 active days in the last 90 days of public GitHub push activity.
+1 push across 1 repository on 1 active day in the last 90 days of public GitHub push activity.
 
 https://github.com/Orkas-AI

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [12, 13, 12, 6, 1, 0, 1, 2, 2, 0, 0, 1, 0]
+pushes_per_week: [17, 9, 6, 5, 0, 0, 1, 4, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 50
+    pushes: 43
     distinct_repos: 1
-    active_days: 23
+    active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.1739
-  repo_per_active_day: 0.0435
+  push_per_day: 2.1500
+  repo_per_active_day: 0.0500
   not_owned_ratio: 0.0000
   basename_concentration: 1.0000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 50
+    pushes: 43
     distinct_repos: 1
-    pushes_per_repo: 50.0000
-    active_days: 23
+    pushes_per_repo: 43.0000
+    active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "oxidelica"
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-18"
+    last_push: "2026-12-25"
   - name: "thulr"
     title: "thulr"
     description: "A workspace index that answers the questions grep cannot: plain-English search across several repositories, settings traced from config to code across spellings, and definitions traced to the commits that wrote them."
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
   - name: "holofs"
     title: "holofs"
     description: null
@@ -129,6 +129,6 @@ repos:
 
 # rmorenko
 
-50 pushes across 1 repository on 23 active days in the last 90 days of public GitHub push activity.
+43 pushes across 1 repository on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rmorenko

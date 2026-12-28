@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [11, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [10, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
+    pushes: 11
     distinct_repos: 4
-    active_days: 7
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.0000
-  repo_per_active_day: 0.5714
+  push_per_day: 2.2000
+  repo_per_active_day: 0.8000
   not_owned_ratio: 0.0000
   basename_concentration: 0.2500
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
+    pushes: 11
     distinct_repos: 4
-    pushes_per_repo: 3.5000
-    active_days: 7
+    pushes_per_repo: 2.7500
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 7 active days in 90d — pass"
+  - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "refract"
@@ -94,9 +94,9 @@ repos:
       - "speculative-decoding"
       - "vision-language-model"
       - "zig"
-    stars_fact: 26
+    stars_fact: 31
     first_seen: null
-    last_push: "2026-12-18"
+    last_push: "2026-12-26"
   - name: "homebrew-tap"
     title: "homebrew-tap"
     description: null
@@ -104,7 +104,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-26"
   - name: "Latch"
     title: "Latch"
     description: "Local workload scheduler for autonomous agents sharing an Apple Silicon Mac."
@@ -120,7 +120,7 @@ repos:
       - "swift"
     stars_fact: 15
     first_seen: null
-    last_push: "2026-11-04"
+    last_push: "2026-12-23"
   - name: "Silibar"
     title: "Silibar"
     description: "An Apple Silicon metrics and tab bar for Zellij, powered by macmon."
@@ -133,6 +133,6 @@ repos:
 
 # CerebralCoding
 
-14 pushes across 4 repositories on 7 active days in the last 90 days of public GitHub push activity.
+11 pushes across 4 repositories on 5 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/CerebralCoding

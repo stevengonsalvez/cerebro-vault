@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-26T07:13:44.463535+00:00"
 provenance:
   - "25764ed5c03fca05"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,32 @@ reasons:
   - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "cve-mcp-server"
+    title: "cve-mcp-server"
+    description: "Production-grade MCP server giving Claude 27 security intelligence tools across 21 APIs — CVE lookup, EPSS scoring, CISA KEV, MITRE ATT&CK, Shodan, VirusTotal, and more."
+    language: "Python"
+    topics:
+      - "cisa-kev"
+      - "claude-ai"
+      - "cve"
+      - "cybersecurity"
+      - "devsecops"
+      - "epss"
+      - "fastmcp"
+      - "mcp"
+      - "mitre-attack"
+      - "model-context-protocol"
+      - "nvd"
+      - "osv"
+      - "python"
+      - "security"
+      - "shodan"
+      - "threat-intelligence"
+      - "virustotal"
+      - "vulnerability-management"
+    stars_fact: 1938
+    first_seen: null
+    last_push: "2026-10-01"
   - name: "Anthropic-Cybersecurity-Skills"
     title: "Anthropic-Cybersecurity-Skills"
     description: "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0"
@@ -102,62 +128,69 @@ repos:
       - "security-automation"
       - "threat-hunting"
       - "threat-intelligence"
-    stars_fact: 37756
+    stars_fact: 38188
     first_seen: "2026-08-19T06:00:14.375290+00:00"
     last_push: "2026-12-10"
-  - name: "mcp-web-scrape"
-    title: "mcp-web-scrape"
-    description: "🚀 mcp-web-scrape — Clean, cache-aware web content fetcher for AI agents. Fetch any URL → extract readable content → return Markdown/JSON with citations. ⚡ Fast caching, 🤝 robots.txt compliant, 📝 Markdown-ready output, �� works with ChatGPT/Claude Desktop."
-    language: "TypeScript"
-    topics:
-      - "agent"
-      - "ai"
-      - "api"
-      - "cache"
-      - "chatgpt"
-      - "citations"
-      - "claude"
-      - "content-extraction"
-      - "llm"
-      - "markdown"
-      - "mcp"
-      - "model-context-protocol"
-      - "nodejs"
-      - "scraper"
-      - "sse"
-      - "stdio"
-      - "typescript"
-      - "web-crawler"
-      - "web-scraping"
-    stars_fact: 54
+  - name: "BHUSA-Anthropic-CyberSecurity-Skills"
+    title: "BHUSA-Anthropic-CyberSecurity-Skills"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 14
     first_seen: null
-    last_push: "2026-02-16"
-  - name: "cve-mcp-server"
-    title: "cve-mcp-server"
-    description: "Production-grade MCP server giving Claude 27 security intelligence tools across 21 APIs — CVE lookup, EPSS scoring, CISA KEV, MITRE ATT&CK, Shodan, VirusTotal, and more."
+    last_push: "2026-08-23"
+  - name: "Malware-Sandbox-mcp"
+    title: "Malware-Sandbox-mcp"
+    description: "Detonate files & URLs in cloud malware sandboxes (Hybrid Analysis, tria.ge, ANY.RUN) and enrich IOCs across MalwareBazaar, ThreatFox, URLhaus, Feodo, URLScan & VirusTotal — straight from Claude. BYOK, async, MITRE ATT&CK."
     language: "Python"
     topics:
-      - "cisa-kev"
-      - "claude-ai"
-      - "cve"
+      - "anyrun"
+      - "claude"
       - "cybersecurity"
-      - "devsecops"
-      - "epss"
+      - "dfir"
       - "fastmcp"
+      - "hybrid-analysis"
+      - "ioc"
+      - "malware-analysis"
+      - "malwarebazaar"
       - "mcp"
       - "mitre-attack"
       - "model-context-protocol"
-      - "nvd"
-      - "osv"
       - "python"
-      - "security"
-      - "shodan"
+      - "sandbox"
+      - "security-tools"
       - "threat-intelligence"
-      - "virustotal"
-      - "vulnerability-management"
-    stars_fact: 1826
+    stars_fact: 42
     first_seen: null
-    last_push: "2026-10-01"
+    last_push: "2026-08-05"
+  - name: "Privacy-Data-Protection-Skills"
+    title: "Privacy-Data-Protection-Skills"
+    description: "282+ structured privacy & data protection skills for AI agents. GDPR, CCPA, EU AI Act, HIPAA, LGPD, PIPL, DPDP Act."
+    language: "Python"
+    topics:
+      - "ai-agents"
+      - "ai-compliance"
+      - "ccpa"
+      - "compliance"
+      - "data-governance"
+      - "data-privacy"
+      - "data-protection"
+      - "dpdp-act"
+      - "eu-ai-act"
+      - "gdpr"
+      - "hipaa"
+      - "lgpd"
+      - "machine-readable"
+      - "open-source-compliance"
+      - "pipl"
+      - "privacy"
+      - "privacy-automation"
+      - "privacy-by-design"
+      - "privacy-engineering"
+      - "regulatory-compliance"
+    stars_fact: 384
+    first_seen: null
+    last_push: "2026-03-16"
   - name: "Threatswarm"
     title: "Threatswarm"
     description: "27 scope-enforced AI agents that run the full pentest kill-chain (recon → exploit → post-ex → DFIR → report) as a one-command Claude Code plugin. Backed by 754 MITRE-mapped skills."
@@ -183,44 +216,9 @@ repos:
       - "red-team"
       - "scope-enforcement"
       - "security-tools"
-    stars_fact: 106
+    stars_fact: 108
     first_seen: null
     last_push: "2026-04-29"
-  - name: "BHEU26-Anthropic-Cybersecurity-Skills"
-    title: "BHEU26-Anthropic-Cybersecurity-Skills"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-15"
-  - name: "claude-team-dashboard"
-    title: "claude-team-dashboard"
-    description: "📊 Real-time monitoring dashboard for Claude Code agent teams"
-    language: "JavaScript"
-    topics:
-      - "agent-monitoring"
-      - "agentic-ai"
-      - "ai-agents"
-      - "ai-coding"
-      - "ai-dashboard"
-      - "anthropic"
-      - "claude"
-      - "claude-code"
-      - "dashboard"
-      - "developer-tools"
-      - "javascript"
-      - "llm"
-      - "mcp"
-      - "monitoring"
-      - "nodejs"
-      - "observability"
-      - "open-source"
-      - "real-time"
-      - "websocket"
-    stars_fact: 84
-    first_seen: null
-    last_push: "2026-05-25"
 ---
 
 # mukul975

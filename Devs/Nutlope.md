@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "56ed6f5b1a23b5b5"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -82,47 +82,47 @@ repos:
     description: "Anti-AI-slop design skill for Claude Code, Cursor, and Codex."
     language: "CSS"
     topics: []
-    stars_fact: 71737
+    stars_fact: 73269
     first_seen: "2026-09-04T06:00:17.162493+00:00"
     last_push: "2026-11-11"
+  - name: "aicommits"
+    title: "aicommits"
+    description: "A CLI that writes your git commit messages for you with AI"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 9136
+    first_seen: null
+    last_push: "2026-10-27"
+  - name: "inspo"
+    title: "inspo"
+    description: "Real websites for your coding agent to learn design from, searchable over MCP."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1195
+    first_seen: null
+    last_push: "2026-10-28"
+  - name: "bygga"
+    title: "bygga"
+    description: "IKEA assembly, step by step: animated, manual-style 3D guides. Scan any paper manual with Together AI."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 773
+    first_seen: null
+    last_push: "2026-10-29"
   - name: "llamacoder"
     title: "llamacoder"
     description: "Open source Claude Artifacts – built with Llama 3.1 405B"
     language: "TypeScript"
     topics: []
-    stars_fact: 7169
+    stars_fact: 7170
     first_seen: null
     last_push: "2026-10-22"
-  - name: "restorePhotos"
-    title: "restorePhotos"
-    description: "Restoring old and blurry face photos with AI."
+  - name: "picMenu"
+    title: "picMenu"
+    description: "Visualize menus in seconds with AI"
     language: "TypeScript"
     topics: []
-    stars_fact: 4439
-    first_seen: null
-    last_push: "2024-06-20"
-  - name: "roomGPT"
-    title: "roomGPT"
-    description: "Upload a photo of your room to generate your dream room with AI."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 10734
-    first_seen: null
-    last_push: "2024-04-20"
-  - name: "pdftochat"
-    title: "pdftochat"
-    description: "Chat with your PDFs with AI"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1446
-    first_seen: null
-    last_push: "2026-10-23"
-  - name: "notesGPT"
-    title: "notesGPT"
-    description: "Record voice notes & transcribe, summarize, and get tasks"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 2164
+    stars_fact: 467
     first_seen: null
     last_push: "2026-07-12"
 ---

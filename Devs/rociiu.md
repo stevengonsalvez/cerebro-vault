@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "5c1db9239c15fa63"
-pushes_per_week: [0, 0, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 4, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,24 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "wirestoat"
+    title: "wirestoat"
+    description: "A local-first desktop workbench for web application & API security testing, powered by Electron and an embedded Chromium browser"
+    language: "TypeScript"
+    topics:
+      - "api-testing"
+      - "appsec"
+      - "chromium"
+      - "desktop-app"
+      - "devtools"
+      - "electron"
+      - "electron-app"
+      - "http-proxy"
+      - "pentesting"
+      - "security"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-28"
   - name: "talorys"
     title: "talorys"
     description: "Your personal AI agent in your own Cloudflare account. Chat, memory, tasks, notes and scheduled reminders, deployed with one command: npx create-talorys@latest. Free-tier friendly, single-user, no telemetry."
@@ -91,9 +109,9 @@ repos:
       - "self-hosted"
       - "typescript"
       - "workers-ai"
-    stars_fact: 1505
+    stars_fact: 1509
     first_seen: "2026-10-11T06:01:22.164700+00:00"
-    last_push: "2026-12-21"
+    last_push: "2026-12-28"
   - name: "ucp-ruby"
     title: "ucp-ruby"
     description: "A specification-driven Ruby SDK for the Universal Commerce Protocol (UCP), with generated models, schema validation, and idiomatic Ruby APIs for agentic commerce."
@@ -136,14 +154,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-21"
-  - name: "webvet"
-    title: "webvet"
-    description: null
-    language: "Go"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-08-31"
 ---
 
 # rociiu

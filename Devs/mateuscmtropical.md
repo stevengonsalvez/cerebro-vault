@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [0, 0, 0, 18, 4, 1, 0, 1, 1, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 2, 20, 0, 1, 0, 2, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-26"
   - name: "vanguarda"
     title: "vanguarda"
     description: "Team FPS against bots in C++20 + raylib: TDM, co-op operations and assault mode, procedural weapons, maps and art"
@@ -118,7 +118,7 @@ repos:
       - "vps"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-26"
   - name: "cloudbot-templates"
     title: "cloudbot-templates"
     description: "Bot templates for CloudBot. Pick one in the chat or share your own."

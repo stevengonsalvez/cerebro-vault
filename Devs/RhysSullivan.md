@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [32, 24, 12, 1, 8, 0, 0, 1, 0, 0, 1, 0, 0]
+pushes_per_week: [19, 30, 1, 9, 0, 0, 0, 1, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 79
-    distinct_repos: 6
-    active_days: 22
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    pushes: 61
+    distinct_repos: 4
+    active_days: 19
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.5909
-  repo_per_active_day: 0.2727
-  not_owned_ratio: 0.6667
-  basename_concentration: 0.1667
+  push_per_day: 3.2105
+  repo_per_active_day: 0.2105
+  not_owned_ratio: 0.5000
+  basename_concentration: 0.2500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,18 +65,50 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 79
-    distinct_repos: 6
-    pushes_per_repo: 13.1667
-    active_days: 22
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    pushes: 61
+    distinct_repos: 4
+    pushes_per_repo: 15.2500
+    active_days: 19
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "fastergh"
+    title: "fastergh"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 158
+    first_seen: null
+    last_push: "2026-02-23"
+  - name: "aeronautics-fabric-26.3"
+    title: "aeronautics-fabric-26.3"
+    description: "Unofficial Fabric 26.3 port of Sable, Simulated, Create Aeronautics and Offroad (source, without the original art)"
+    language: "Java"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-28"
+  - name: "tenant-kit"
+    title: "tenant-kit"
+    description: "A collection of documentation, components, and resources for building multi-tenant applications."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 196
+    first_seen: null
+    last_push: "2025-03-20"
+  - name: "typlit"
+    title: "typlit"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 25
+    first_seen: null
+    last_push: "2025-12-14"
   - name: "epstein-files-browser"
     title: "epstein-files-browser"
     description: null
@@ -85,14 +117,6 @@ repos:
     stars_fact: 757
     first_seen: null
     last_push: "2025-12-20"
-  - name: "fastergh"
-    title: "fastergh"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 159
-    first_seen: null
-    last_push: "2026-02-23"
   - name: "twitter-account-location-in-username"
     title: "twitter-account-location-in-username"
     description: null
@@ -101,34 +125,10 @@ repos:
     stars_fact: 328
     first_seen: null
     last_push: "2025-11-23"
-  - name: "aeronautics-fabric-26.3"
-    title: "aeronautics-fabric-26.3"
-    description: "Unofficial Fabric 26.3 port of Sable, Simulated, Create Aeronautics and Offroad (source, without the original art)"
-    language: "Java"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-28"
-  - name: "claudestronomy-board"
-    title: "claudestronomy-board"
-    description: "Self-hosted @vercel/board + MCP message board for Claudestronomy researchers and AI agents on Cloudflare Workers"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-09"
-  - name: "shiptalkers"
-    title: "shiptalkers"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 795
-    first_seen: null
-    last_push: "2026-10-22"
 ---
 
 # RhysSullivan
 
-79 pushes across 6 repositories on 22 active days in the last 90 days of public GitHub push activity.
+61 pushes across 4 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/RhysSullivan

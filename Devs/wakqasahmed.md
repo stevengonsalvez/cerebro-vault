@@ -7,16 +7,14 @@ discovered_via_all:
 provenance_repos:
   - "alibaba/open-code-review"
   - "alirezarezvani/claude-skills"
-  - "ayghri/i-have-adhd"
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-  - "46f3c1d6124190bd"
   - "c489e6fb5febf2ab"
-pushes_per_week: [6, 2, 1, 0, 1, 0, 0, 0, 2, 0, 3, 0, 0]
+pushes_per_week: [7, 2, 0, 1, 0, 0, 0, 2, 0, 3, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,7 +75,7 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
-  - "provenance: 3 vault signal(s) — pass"
+  - "provenance: 2 vault signal(s) — pass"
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:

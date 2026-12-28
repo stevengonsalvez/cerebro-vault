@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [3, 2, 1, 3, 1, 0, 1, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [2, 1, 0, 4, 0, 0, 1, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 12
+    pushes: 9
     distinct_repos: 6
-    active_days: 7
+    active_days: 6
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 1.7143
-  repo_per_active_day: 0.8571
+  push_per_day: 1.5000
+  repo_per_active_day: 1.0000
   not_owned_ratio: 0.8333
   basename_concentration: 0.3333
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 12
+    pushes: 9
     distinct_repos: 6
-    pushes_per_repo: 2.0000
-    active_days: 7
+    pushes_per_repo: 1.5000
+    active_days: 6
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 7 active days in 90d — pass"
+  - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "toolhive-cedar-demo"
@@ -129,6 +129,6 @@ repos:
 
 # ChrisJBurns
 
-12 pushes across 6 repositories on 7 active days in the last 90 days of public GitHub push activity.
+9 pushes across 6 repositories on 6 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ChrisJBurns

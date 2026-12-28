@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "c6ad98147159ef5c"
-pushes_per_week: [2, 5, 1, 2, 0, 0, 0, 0, 1, 1, 0, 0, 0]
+pushes_per_week: [5, 1, 1, 2, 0, 0, 0, 1, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 12
-    distinct_repos: 9
-    active_days: 10
+    pushes: 11
+    distinct_repos: 8
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.2000
-  repo_per_active_day: 0.9000
+  push_per_day: 1.2222
+  repo_per_active_day: 0.8889
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1111
+  basename_concentration: 0.1250
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 12
-    distinct_repos: 9
-    pushes_per_repo: 1.3333
-    active_days: 10
+    pushes: 11
+    distinct_repos: 8
+    pushes_per_repo: 1.3750
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 10 active days in 90d — pass"
+  - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "prospero"
@@ -82,53 +82,53 @@ repos:
     description: "Prospero coding harness"
     language: "C++"
     topics: []
-    stars_fact: 354
+    stars_fact: 360
     first_seen: "2026-11-28T07:01:17.604731+00:00"
-    last_push: "2026-12-21"
-  - name: "swashm"
-    title: "swashm"
-    description: "Wasm 3.0 runtime library in stdlib-free C++ with C API"
-    language: "C++"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-12-21"
+    last_push: "2026-12-28"
   - name: "w64devkit"
     title: "w64devkit"
     description: "Portable C and C++ Development Kit for x64 (and x86) Windows"
     language: "C"
     topics: []
-    stars_fact: 5081
+    stars_fact: 5092
     first_seen: null
     last_push: "2026-12-19"
-  - name: "scratch"
-    title: "scratch"
-    description: "Personal scratch code"
+  - name: "ariel"
+    title: "ariel"
+    description: "Ariel Terminal Emulator"
     language: "C"
     topics: []
-    stars_fact: 474
+    stars_fact: 6
     first_seen: null
-    last_push: "2026-12-10"
-  - name: "wasmdevkit"
-    title: "wasmdevkit"
-    description: "Like w64devkit but for WebAssembly"
-    language: "Dockerfile"
+    last_push: "2026-12-21"
+  - name: "recipes"
+    title: "recipes"
+    description: "Personal recipe collection"
+    language: null
     topics: []
-    stars_fact: 1
+    stars_fact: 7
     first_seen: null
-    last_push: "2026-12-19"
-  - name: "endlessh"
-    title: "endlessh"
-    description: "SSH tarpit that slowly sends an endless banner"
-    language: "C"
+    last_push: "2026-12-22"
+  - name: "magog"
+    title: "magog"
+    description: "GOG offline installer manager"
+    language: "C++"
     topics: []
-    stars_fact: 8614
+    stars_fact: 4
     first_seen: null
-    last_push: "2024-06-03"
+    last_push: "2026-12-20"
+  - name: "swashm"
+    title: "swashm"
+    description: "Wasm 3.0 runtime library in stdlib-free C++ with C API"
+    language: "C++"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-12-27"
 ---
 
 # skeeto
 
-12 pushes across 9 repositories on 10 active days in the last 90 days of public GitHub push activity.
+11 pushes across 8 repositories on 9 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/skeeto

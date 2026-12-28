@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "ef17663e884139a8"
-pushes_per_week: [15, 8, 18, 1, 1, 0, 0, 0, 3, 0, 2, 1, 0]
+pushes_per_week: [17, 15, 3, 2, 0, 0, 0, 3, 0, 2, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 49
+    pushes: 43
     distinct_repos: 10
-    active_days: 20
+    active_days: 17
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.4500
-  repo_per_active_day: 0.5000
+  push_per_day: 2.5294
+  repo_per_active_day: 0.5882
   not_owned_ratio: 0.3000
   basename_concentration: 0.1000
   shapes: []
@@ -65,18 +65,50 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 49
+    pushes: 43
     distinct_repos: 10
-    pushes_per_repo: 4.9000
-    active_days: 20
+    pushes_per_repo: 4.3000
+    active_days: 17
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "dotagents"
+    title: "dotagents"
+    description: "My personal Pi coding agent config, extensions, and skills with 1-command bootstrap."
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "dotai"
+    title: "dotai"
+    description: "My Local VLLM on Nvidia DGX Spark, Nginx proxy on any Linux AI server setup"
+    language: "Makefile"
+    topics:
+      - "dgx-spark"
+      - "local-llm"
+      - "nginx"
+      - "nginx-proxy"
+      - "vllm"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-27"
+  - name: "sdp-compact"
+    title: "sdp-compact"
+    description: "shorten WebRTC Session Description Protocol (SDP) based on Unified Plan SDP"
+    language: "TypeScript"
+    topics:
+      - "p2p"
+      - "sdp"
+      - "webrtc"
+    stars_fact: 11
+    first_seen: null
+    last_push: "2026-10-06"
   - name: "zerocoach"
     title: "zerocoach"
     description: "An open-source, privacy-first AI health coach. Features offline mobile LLM inference, visual nutrition tracking, wearable sync, and adaptive lifestyle."
@@ -110,48 +142,10 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-10-04"
-  - name: "instragram-auto-unfollow"
-    title: "instragram-auto-unfollow"
-    description: "Automatically unfollow Instagram accounts that don't follow you back"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2025-08-26"
-  - name: "github-profile-repositories"
-    title: "github-profile-repositories"
-    description: "Automatically create repositories list for your Github Profile."
-    language: "TypeScript"
-    topics:
-      - "github"
-      - "github-actions"
-      - "github-api"
-      - "github-profile"
-      - "hacktoberfest"
-    stars_fact: 6
-    first_seen: null
-    last_push: "2022-12-12"
-  - name: "zero-share"
-    title: "zero-share"
-    description: "A secure P2P file sharing using WebRTC without server-side need."
-    language: "JavaScript"
-    topics:
-      - "astro"
-      - "data-sharing"
-      - "data-transfer"
-      - "file-sharing"
-      - "file-transfer"
-      - "hacktoberfest"
-      - "p2p"
-      - "svelte"
-      - "webrtc"
-    stars_fact: 152
-    first_seen: null
-    last_push: "2026-12-14"
 ---
 
 # ntsd
 
-49 pushes across 10 repositories on 20 active days in the last 90 days of public GitHub push activity.
+43 pushes across 10 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ntsd

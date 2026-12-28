@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [9, 9, 5, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [12, 6, 2, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 26
-    distinct_repos: 10
-    active_days: 13
+    pushes: 23
+    distinct_repos: 9
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.0000
-  repo_per_active_day: 0.7692
+  push_per_day: 1.9167
+  repo_per_active_day: 0.7500
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1000
+  basename_concentration: 0.1111
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,18 +65,26 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 26
-    distinct_repos: 10
-    pushes_per_repo: 2.6000
-    active_days: 13
+    pushes: 23
+    distinct_repos: 9
+    pushes_per_repo: 2.5556
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 13 active days in 90d — pass"
+  - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "debrid-cache-telegram-bot"
+    title: "debrid-cache-telegram-bot"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
   - name: "ps5-custom-payloads"
     title: "ps5-custom-payloads"
     description: null
@@ -84,7 +92,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-25"
   - name: "opencode-openai-proxy"
     title: "opencode-openai-proxy"
     description: "docker image to expose openai compatible api from opencode"
@@ -95,7 +103,7 @@ repos:
       - "opencode"
     stars_fact: 16
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-23"
   - name: "arrmate"
     title: "arrmate"
     description: "A companion app for Radarr and Sonarr instances."
@@ -110,7 +118,7 @@ repos:
       - "sonarr"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-25"
   - name: "opencode-classifier-plugin"
     title: "opencode-classifier-plugin"
     description: null
@@ -127,21 +135,10 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-06-03"
-  - name: "chatgpt-openai-proxy"
-    title: "chatgpt-openai-proxy"
-    description: "Use your chatgpt plan as an openai compatible api"
-    language: "Python"
-    topics:
-      - "api"
-      - "chatgpt"
-      - "openai"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-10"
 ---
 
 # lucasliet
 
-26 pushes across 10 repositories on 13 active days in the last 90 days of public GitHub push activity.
+23 pushes across 9 repositories on 12 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/lucasliet

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [27, 10, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [20, 6, 2, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 43
-    distinct_repos: 10
-    active_days: 12
+    pushes: 31
+    distinct_repos: 9
+    active_days: 9
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.5833
-  repo_per_active_day: 0.8333
-  not_owned_ratio: 0.4000
-  basename_concentration: 0.1000
+  push_per_day: 3.4444
+  repo_per_active_day: 1.0000
+  not_owned_ratio: 0.4444
+  basename_concentration: 0.1111
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 43
-    distinct_repos: 10
-    pushes_per_repo: 4.3000
-    active_days: 12
+    pushes: 31
+    distinct_repos: 9
+    pushes_per_repo: 3.4444
+    active_days: 9
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "vibing-video"
@@ -144,6 +144,6 @@ repos:
 
 # JasonYeYuhe
 
-43 pushes across 10 repositories on 12 active days in the last 90 days of public GitHub push activity.
+31 pushes across 9 repositories on 9 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/JasonYeYuhe

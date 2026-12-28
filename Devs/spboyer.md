@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [7, 3, 13, 3, 0, 1, 2, 2, 10, 0, 0, 0, 0]
+pushes_per_week: [10, 10, 4, 2, 0, 1, 4, 10, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2026-12-22"
   - name: "nuget-gallery-aw-demo"
     title: "nuget-gallery-aw-demo"
     description: "Standalone NuGetGallery copy for a minimal GitHub Agentic Workflows modernization demo"
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 13
     first_seen: null
-    last_push: "2026-12-20"
+    last_push: "2026-12-25"
   - name: "sensei"
     title: "sensei"
     description: "Skill for iteratively improving SKILL.md frontmatter compliance using the Ralph loop pattern"
@@ -114,7 +114,7 @@ repos:
       - "testing-tools"
     stars_fact: 61
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2026-12-24"
   - name: "PyContainer.Aspire.Hosting"
     title: "PyContainer.Aspire.Hosting"
     description: "Build and push Aspire Python app images with pycontainer-build, no Docker or Podman required"
@@ -122,7 +122,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-20"
+    last_push: "2026-12-25"
   - name: "vapor-squad"
     title: "vapor-squad"
     description: "Copilot skill to set up bradygaster/squad in any Git repo without committing Squad files"

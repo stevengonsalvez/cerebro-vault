@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "8cd2b09735411bfb"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -79,8 +79,16 @@ reasons:
 repos:
   - name: "kryptcode"
     title: "kryptcode"
-    description: null
+    description: "The secrets and permissions gateway for AI coding agents: one local gateway for everything your agents do on the network."
     language: "Go"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "Saivineeth147"
+    title: "Saivineeth147"
+    description: null
+    language: null
     topics: []
     stars_fact: 0
     first_seen: null
@@ -100,7 +108,7 @@ repos:
       - "speedrun"
     stars_fact: 153
     first_seen: "2026-07-20T06:00:02.127739+00:00"
-    last_push: "2026-09-12"
+    last_push: "2026-12-25"
   - name: "cognivox-record"
     title: "cognivox-record"
     description: "Record a running app into a test suite, replay it with no database. HTTP, HTTPS, Postgres, Redis, MongoDB at the wire level — no eBPF, no root, any OS. MIT."
@@ -145,22 +153,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-09-15"
-  - name: "wontfly"
-    title: "wontfly"
-    description: "Catch the CI failures a linter can't see — before you push. Verifies action versions, inputs, and secrets against live GitHub; pins actions to SHAs."
-    language: "Rust"
-    topics:
-      - "ci"
-      - "cli"
-      - "developer-tools"
-      - "devops"
-      - "github-actions"
-      - "linter"
-      - "rust"
-      - "supply-chain-security"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-07-25"
 ---
 
 # Saivineeth147

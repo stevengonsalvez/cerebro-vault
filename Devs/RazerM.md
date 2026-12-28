@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [1, 2, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "crabwalk"
+    title: "crabwalk"
+    description: "Fast recursive directory iterator which supports .gitignore files, file types, and glob filtering."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-26"
   - name: "sqlalchemy_aio"
     title: "sqlalchemy_aio"
     description: "Asyncio strategy for SQLAlchemy."
@@ -105,7 +113,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-01"
+    last_push: "2026-12-28"
   - name: "parver"
     title: "parver"
     description: "Parse and manipulate version numbers."
@@ -115,7 +123,7 @@ repos:
       - "version"
     stars_fact: 48
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-26"
   - name: "represent"
     title: "represent"
     description: "Create __repr__ automatically or declaratively."
@@ -123,15 +131,7 @@ repos:
     topics: []
     stars_fact: 13
     first_seen: null
-    last_push: "2026-12-07"
-  - name: "orbital"
-    title: "orbital"
-    description: "High level orbital mechanics package."
-    language: "Python"
-    topics: []
-    stars_fact: 102
-    first_seen: null
-    last_push: "2026-02-11"
+    last_push: "2026-12-26"
 ---
 
 # RazerM

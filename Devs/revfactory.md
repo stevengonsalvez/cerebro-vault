@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "7def51b1549aee4a"
-pushes_per_week: [0, 1, 0, 0, 0, 0, 0, 2, 1, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 0, 0, 0, 0, 2, 0, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,9 +22,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -57,10 +57,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -86,49 +86,59 @@ repos:
       - "claude-code-plugin"
       - "harness"
       - "harness-engineering"
-    stars_fact: 9478
+    stars_fact: 9485
     first_seen: "2026-06-25T06:00:02.443471+00:00"
     last_push: "2026-12-15"
-  - name: "harness-lab"
-    title: "harness-lab"
-    description: "강의 「하네스 엔지니어링으로 AI 에이전트팀을 설계하고 운영하기」 실습 자료(가상 예시 데이터)"
-    language: null
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-29"
   - name: "harness-100"
     title: "harness-100"
     description: null
     language: null
     topics: []
-    stars_fact: 1337
+    stars_fact: 1341
     first_seen: null
     last_push: "2026-03-22"
-  - name: "loop-timing-knolo"
-    title: "loop-timing-knolo"
-    description: "Diagnose game music loop drift with seven worked examples, a timing calculator and reproducible Knolo receipts."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-20"
-  - name: "codex-harness"
-    title: "codex-harness"
-    description: "Codex-native harness with reusable agents, persistent multi-agent orchestration, and communication logs."
-    language: "Python"
-    topics: []
-    stars_fact: 76
-    first_seen: null
-    last_push: "2026-09-24"
   - name: "claude-code-mastering"
     title: "claude-code-mastering"
     description: null
     language: "JavaScript"
     topics: []
-    stars_fact: 774
+    stars_fact: 773
     first_seen: null
     last_push: "2026-01-22"
+  - name: "codex-harness"
+    title: "codex-harness"
+    description: "Codex-native harness with reusable agents, persistent multi-agent orchestration, and communication logs."
+    language: "Python"
+    topics: []
+    stars_fact: 78
+    first_seen: null
+    last_push: "2026-09-24"
+  - name: "showreel"
+    title: "showreel"
+    description: "Claude Code skill that produces Korean motion-graphics videos end to end: brief, research, script, ElevenLabs narration, music, images, deterministic HTML render, mix and automated QA."
+    language: "Python"
+    topics:
+      - "agent-skills"
+      - "claude-code"
+      - "claude-skills"
+      - "elevenlabs"
+      - "ffmpeg"
+      - "korean"
+      - "motion-graphics"
+      - "playwright"
+      - "showreel"
+      - "video-generation"
+    stars_fact: 87
+    first_seen: null
+    last_push: "2026-10-30"
+  - name: "ai-trend-onboarding"
+    title: "ai-trend-onboarding"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 54
+    first_seen: null
+    last_push: "2026-03-15"
 ---
 
 # revfactory

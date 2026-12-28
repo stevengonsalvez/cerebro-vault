@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [19, 5, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [14, 3, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 28
-    distinct_repos: 9
-    active_days: 13
+    pushes: 20
+    distinct_repos: 4
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.1538
-  repo_per_active_day: 0.6923
+  push_per_day: 2.0000
+  repo_per_active_day: 0.4000
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1111
+  basename_concentration: 0.2500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,78 +65,70 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 28
-    distinct_repos: 9
-    pushes_per_repo: 3.1111
-    active_days: 13
+    pushes: 20
+    distinct_repos: 4
+    pushes_per_repo: 5.0000
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 13 active days in 90d — pass"
+  - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "fedora-base"
-    title: "fedora-base"
-    description: "Fedora 45 base image for Dev Containers, published to ghcr.io"
-    language: "Shell"
-    topics:
-      - "devcontainer"
-      - "docker"
-      - "fedora"
+  - name: "bloomlx"
+    title: "bloomlx"
+    description: "Blood-powered local inference server for Apple Silicon, derived from oMLX."
+    language: "Python"
+    topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2026-12-28"
   - name: "media-mcp"
     title: "media-mcp"
     description: "MCP tools to connect to OpenAI-ish REST APIs for audio/images/etc"
-    language: "Rust"
+    language: "Python"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-17"
-  - name: "winwal"
-    title: "winwal"
-    description: "A PowerShell wrapper around the pywal tool"
-    language: "PowerShell"
-    topics: []
-    stars_fact: 57
-    first_seen: null
-    last_push: "2026-07-06"
-  - name: "gh-rex"
-    title: "gh-rex"
-    description: "Connect to codespaces that have rex server installed"
-    language: "Go"
-    topics:
-      - "gh-extension"
-      - "gh-extensions"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-04"
+    last_push: "2026-12-27"
   - name: "scarypilot"
     title: "scarypilot"
     description: "Copilot CLI Plugin Marketplace"
-    language: "TypeScript"
+    language: "JavaScript"
     topics: []
     stars_fact: 5
     first_seen: null
-    last_push: "2026-12-19"
-  - name: "base16-opencode"
-    title: "base16-opencode"
-    description: "themes for opencode using tinted theming base16/24"
-    language: "Mustache"
-    topics:
-      - "base16"
-      - "opencode"
-      - "themes"
-    stars_fact: 8
+    last_push: "2026-12-27"
+  - name: "codigami"
+    title: "codigami"
+    description: "delete, delete, delete"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-04-18"
+    last_push: "2026-06-05"
+  - name: "blood-mcp-sdk"
+    title: "blood-mcp-sdk"
+    description: "Native Blood MCP SDK for stateless MCP 2026-07-28 over stdio, with Events, Skills, and Tasks"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "lolblood"
+    title: "lolblood"
+    description: "lolcat for motion: pipe any terminal tool through it and the terminal becomes a pool of blood that ripples where the output moves"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-28"
 ---
 
 # scaryrawr
 
-28 pushes across 9 repositories on 13 active days in the last 90 days of public GitHub push activity.
+20 pushes across 4 repositories on 10 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/scaryrawr

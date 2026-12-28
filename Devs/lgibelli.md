@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "ae05babd8ff3098f"
-pushes_per_week: [0, 2, 13, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 3, 11, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,8 +77,8 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "sdrspy-app"
-    title: "sdrspy-app"
+  - name: "rabbitsdr-app"
+    title: "rabbitsdr-app"
     description: "Automatic Airspy HF+ scanner for Mac. Sweeps short wave and VHF by itself, records conversations, reads FT8, APRS, SSTV and Morse. Native macOS SDR app."
     language: "Swift"
     topics:
@@ -104,7 +104,23 @@ repos:
       - "swl"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
+  - name: "syp"
+    title: "syp"
+    description: "SYP (Sync Your Playlists): browser extension to export, import and copy playlists between Spotify, YouTube Music, Apple Music and Amazon Music, locally in your browser."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-22"
+  - name: "hidemyemail-oneclick"
+    title: "hidemyemail-oneclick"
+    description: "macOS menu bar app: create an iCloud Hide My Email address in one click, labelled with the site you're on"
+    language: "Swift"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-26"
   - name: "grabber"
     title: "grabber"
     description: "A friendly app for downloading video and audio from YouTube and over a thousand other sites, powered by yt-dlp"
@@ -113,14 +129,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-16"
-  - name: "syp"
-    title: "syp"
-    description: "SYP (Sync Your Playlists): browser extension to export, import and copy playlists between Spotify, YouTube Music, Apple Music and Amazon Music, locally in your browser."
-    language: null
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-20"
   - name: "mydiskisfull"
     title: "mydiskisfull"
     description: "Watches your Mac's disk over time: predicts when it will be full, catches runaway disk fillers, explains why and how to avoid it. Free and open source."
@@ -136,15 +144,7 @@ repos:
       - "time-machine"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-12"
-  - name: "hidemyemail-oneclick"
-    title: "hidemyemail-oneclick"
-    description: "macOS menu bar app: create an iCloud Hide My Email address in one click, labelled with the site you're on"
-    language: "Swift"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-19"
   - name: "buytracker"
     title: "buytracker"
     description: "Browser extension that watches product pages for price drops, new offers, and restocks — JSON-LD + Shopify + cheap-LLM extraction, CamelCamelCamel-style history"

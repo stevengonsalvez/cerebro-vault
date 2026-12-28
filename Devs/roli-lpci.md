@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "0eec722f11509f67"
   - "3cb7ff1cdcf97c6b"
@@ -19,7 +19,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [38, 1, 0, 4, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [24, 0, 0, 4, 0, 0, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -36,18 +36,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 44
-    distinct_repos: 22
-    active_days: 9
-    repos_not_owned: 12
-    not_owned_basenames: 12
+    pushes: 29
+    distinct_repos: 19
+    active_days: 6
+    repos_not_owned: 11
+    not_owned_basenames: 11
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.8889
-  repo_per_active_day: 2.4444
-  not_owned_ratio: 0.5455
-  basename_concentration: 0.0455
+  push_per_day: 4.8333
+  repo_per_active_day: 3.1667
+  not_owned_ratio: 0.5789
+  basename_concentration: 0.0526
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -72,16 +72,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 44
-    distinct_repos: 22
-    pushes_per_repo: 2.0000
-    active_days: 9
-    repos_not_owned: 12
-    not_owned_basenames: 12
+    pushes: 29
+    distinct_repos: 19
+    pushes_per_repo: 1.5263
+    active_days: 6
+    repos_not_owned: 11
+    not_owned_basenames: 11
     not_owned_owners: 1
 reasons:
   - "provenance: 7 vault signal(s) — pass"
-  - "activity: 9 active days in 90d — pass"
+  - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "rule-audit"
@@ -172,6 +172,6 @@ repos:
 
 # roli-lpci
 
-44 pushes across 22 repositories on 9 active days in the last 90 days of public GitHub push activity.
+29 pushes across 19 repositories on 6 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/roli-lpci

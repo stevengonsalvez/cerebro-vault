@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [6, 2, 4, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [8, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Viicos.github.io"
+    title: "Viicos.github.io"
+    description: "Source code for the Hugo blog"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-22"
   - name: "imf-parser"
     title: "imf-parser"
     description: "An Internet Message Format parser, as per RFC 5322"
@@ -120,14 +128,6 @@ repos:
     stars_fact: 12
     first_seen: null
     last_push: "2026-09-07"
-  - name: "rtfc"
-    title: "rtfc"
-    description: "A tool to manage changelogs and versioning."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-08-29"
 ---
 
 # Viicos

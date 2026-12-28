@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "c47cbc7eb3e22410"
-pushes_per_week: [127, 77, 40, 51, 105, 0, 2, 15, 17, 6, 21, 2, 0]
+pushes_per_week: [87, 58, 26, 143, 0, 1, 13, 20, 1, 14, 14, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 463
-    distinct_repos: 23
-    active_days: 43
-    repos_not_owned: 20
-    not_owned_basenames: 11
+    pushes: 377
+    distinct_repos: 22
+    active_days: 40
+    repos_not_owned: 19
+    not_owned_basenames: 10
     not_owned_owners: 12
 automation:
   state: "clear"
-  push_per_day: 10.7674
-  repo_per_active_day: 0.5349
-  not_owned_ratio: 0.8696
-  basename_concentration: 0.4783
+  push_per_day: 9.4250
+  repo_per_active_day: 0.5500
+  not_owned_ratio: 0.8636
+  basename_concentration: 0.5000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,18 +65,26 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 463
-    distinct_repos: 23
-    pushes_per_repo: 20.1304
-    active_days: 43
-    repos_not_owned: 20
-    not_owned_basenames: 11
+    pushes: 377
+    distinct_repos: 22
+    pushes_per_repo: 17.1364
+    active_days: 40
+    repos_not_owned: 19
+    not_owned_basenames: 10
     not_owned_owners: 12
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "openmodeling"
+    title: "openmodeling"
+    description: "One command turns pictures into a textured, rigged, game-ready GLB on a single NVIDIA GPU (Apache-2.0)"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-26"
   - name: "opencodex"
     title: "opencodex"
     description: "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code"
@@ -102,57 +110,12 @@ repos:
       - "openrouter"
       - "proxy"
       - "typescript"
-    stars_fact: 19141
+    stars_fact: 19216
     first_seen: "2026-08-09T06:00:06.171867+00:00"
-    last_push: "2026-12-19"
-  - name: "fuck-powershell"
-    title: "fuck-powershell"
-    description: "PowerShell landmine archive: reproducible cases where POSIX assumptions explode. With an installable agent skill + docs site."
-    language: "JavaScript"
-    topics:
-      - "agent-skills"
-      - "cross-platform"
-      - "gotchas"
-      - "powershell"
-      - "windows"
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-12-09"
-  - name: "claude-e"
-    title: "claude-e"
-    description: "PTY-backed claude -p-style executor for Claude Code, packaged as the claude-e npm CLI"
-    language: "Rust"
-    topics:
-      - "ai-agents"
-      - "claude"
-      - "claude-code"
-      - "cli"
-      - "cli-jaw"
-      - "npm-package"
-      - "pty"
-      - "rust"
-    stars_fact: 19
-    first_seen: null
-    last_push: "2026-06-01"
-  - name: "noslopdesign"
-    title: "noslopdesign"
-    description: "Anti-slop design skills for coding agents: noslop-frontend builds pages that don't look AI-made, noslop-uiux sets the direction first. Korean-first, synced from CodexClaw."
-    language: "JavaScript"
-    topics:
-      - "agent-skills"
-      - "anti-slop"
-      - "claude-code"
-      - "codex"
-      - "design"
-      - "frontend"
-      - "korean"
-      - "ui-ux"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-26"
   - name: "codexclaw"
     title: "codexclaw"
-    description: "Development discipline + multi-model subagents for OpenAI Codex — 13 dev skills, PABCD workflow, repo map, recall, skill search. Single plugin, no external harness."
+    description: "Development discipline and multi-model subagents for OpenAI Codex: 30 skills, research-first PABCD loops, repo map, recall and skill search. No lifecycle hooks."
     language: "TypeScript"
     topics:
       - "ai-agents"
@@ -169,7 +132,7 @@ repos:
       - "workflow-automation"
     stars_fact: 59
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-26"
   - name: "aside-codemode"
     title: "aside-codemode"
     description: "One call where Aside used to spend fifty — rg-backed search, Aside-shaped file tools, and batched browser work inside a single sandboxed JavaScript block. On a real folder, 55s of find+grep became 1s."
@@ -190,13 +153,29 @@ repos:
       - "playwright"
       - "ripgrep"
       - "sandbox"
-    stars_fact: 133
+    stars_fact: 134
     first_seen: null
     last_push: "2026-10-16"
+  - name: "koreauni-gta"
+    title: "koreauni-gta"
+    description: "Korea University & Anam open-world WebGPU 3D browser game (code-only source repository)"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "progrok"
+    title: "progrok"
+    description: "Use Grok models for free via OAuth proxy. No API key needed."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 20
+    first_seen: null
+    last_push: "2026-11-20"
 ---
 
 # lidge-jun
 
-463 pushes across 23 repositories on 43 active days in the last 90 days of public GitHub push activity.
+377 pushes across 22 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/lidge-jun

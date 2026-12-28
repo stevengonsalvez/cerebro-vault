@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [114, 55, 81, 20, 20, 1, 2, 11, 25, 2, 7, 4, 0]
+pushes_per_week: [67, 101, 16, 32, 0, 2, 9, 27, 1, 7, 6, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 14
-    distinct_repos: 11
-    active_days: 7
-    repos_not_owned: 4
-    not_owned_basenames: 4
-    not_owned_owners: 2
+    pushes: 13
+    distinct_repos: 10
+    active_days: 6
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 1
   "90d":
-    pushes: 342
-    distinct_repos: 54
-    active_days: 42
-    repos_not_owned: 20
-    not_owned_basenames: 19
-    not_owned_owners: 4
+    pushes: 268
+    distinct_repos: 50
+    active_days: 39
+    repos_not_owned: 18
+    not_owned_basenames: 18
+    not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 8.1429
-  repo_per_active_day: 1.2857
-  not_owned_ratio: 0.3704
-  basename_concentration: 0.0370
+  push_per_day: 6.8718
+  repo_per_active_day: 1.2821
+  not_owned_ratio: 0.3600
+  basename_concentration: 0.0200
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 14
-    distinct_repos: 11
-    pushes_per_repo: 1.2727
-    active_days: 7
-    repos_not_owned: 4
-    not_owned_basenames: 4
-    not_owned_owners: 2
+    pushes: 13
+    distinct_repos: 10
+    pushes_per_repo: 1.3000
+    active_days: 6
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 1
   "90d":
-    pushes: 342
-    distinct_repos: 54
-    pushes_per_repo: 6.3333
-    active_days: 42
-    repos_not_owned: 20
-    not_owned_basenames: 19
-    not_owned_owners: 4
+    pushes: 268
+    distinct_repos: 50
+    pushes_per_repo: 5.3600
+    active_days: 39
+    repos_not_owned: 18
+    not_owned_basenames: 18
+    not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 42 active days in 90d — pass"
+  - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "MagicNet"
@@ -153,6 +153,6 @@ repos:
 
 # LIghtJUNction
 
-342 pushes across 54 repositories on 42 active days in the last 90 days of public GitHub push activity.
+268 pushes across 50 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/LIghtJUNction

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [2, 2, 15, 1, 6, 2, 0, 0, 17, 1, 0, 0, 0]
+pushes_per_week: [3, 2, 14, 7, 0, 2, 0, 15, 2, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,9 +22,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
+    pushes: 1
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -57,10 +57,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
+    pushes: 1
     distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 2
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -77,51 +77,14 @@ reasons:
   - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "superlocal"
-    title: "superlocal"
-    description: "An email client & provider gateway so you can build your best email experience."
-    language: "TypeScript"
-    topics:
-      - "email"
-      - "fast"
-      - "local-first"
-    stars_fact: 235
-    first_seen: null
-    last_push: "2026-09-08"
-  - name: "dashsplat"
-    title: "dashsplat"
-    description: "Turn a car's dashcam footage into a 3D world you can drive through again: Gaussian splats, a 1 cm road atlas, tracked vehicles and a diffusion-repaired chase view."
-    language: "Python"
-    topics: []
-    stars_fact: 460
-    first_seen: null
-    last_push: "2026-11-22"
-  - name: "skills"
-    title: "skills"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 164
-    first_seen: null
-    last_push: "2026-11-01"
-  - name: "vibe-mode"
-    title: "vibe-mode"
-    description: "A better way to OpenCode"
+  - name: "teslanav.com"
+    title: "teslanav.com"
+    description: "TeslaNav - Waze and other alerts native on a Tesla in car infotainment"
     language: "TypeScript"
     topics: []
-    stars_fact: 17
+    stars_fact: 45
     first_seen: null
-    last_push: "2026-05-07"
-  - name: "opensend"
-    title: "opensend"
-    description: "self-hosted transactional & marketing email layer on top of aws ses"
-    language: "TypeScript"
-    topics:
-      - "email"
-      - "email-marketing"
-    stars_fact: 176
-    first_seen: null
-    last_push: "2026-11-12"
+    last_push: "2026-08-21"
   - name: "sidetone"
     title: "sidetone"
     description: "iPhone notifications, approvals, Live Activities, on-call paging and signed-in mini apps for developers and their agents."
@@ -133,9 +96,46 @@ repos:
       - "notifications"
       - "on-call"
       - "webhooks"
-    stars_fact: 262
+    stars_fact: 265
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-23"
+  - name: "dashsplat"
+    title: "dashsplat"
+    description: "Turn a car's dashcam footage into a 3D world you can drive through again: Gaussian splats, a 1 cm road atlas, tracked vehicles and a diffusion-repaired chase view."
+    language: "Python"
+    topics: []
+    stars_fact: 471
+    first_seen: null
+    last_push: "2026-11-22"
+  - name: "skills"
+    title: "skills"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 164
+    first_seen: null
+    last_push: "2026-11-01"
+  - name: "pgrok"
+    title: "pgrok"
+    description: "Personal ngrok alternative. Expose local ports to the internet with automatic HTTPS via SSH tunnels + Caddy."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1173
+    first_seen: null
+    last_push: "2026-02-11"
+  - name: "bloom"
+    title: "bloom"
+    description: "DOOM's shareware episode rewritten in Blood: a 34 KB WebAssembly engine, playable inside an X post"
+    language: "HTML"
+    topics:
+      - "blood"
+      - "doom"
+      - "game-engine"
+      - "wasm"
+      - "webassembly"
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-12-23"
 ---
 
 # R44VC0RP

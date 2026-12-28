@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [7, 11, 4, 4, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [15, 3, 5, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,9 +82,9 @@ repos:
     description: "MySQLTuner is a script written in Perl that will assist you with your MySQL configuration and make recommendations for increased performance and stability."
     language: "Perl"
     topics: []
-    stars_fact: 9484
+    stars_fact: 9481
     first_seen: null
-    last_push: "2026-12-15"
+    last_push: "2026-12-23"
   - name: "vl-tv-bridge"
     title: "vl-tv-bridge"
     description: null
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 5
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-25"
   - name: "stopdisablingselinux.com"
     title: "stopdisablingselinux.com"
     description: "Files for hosting stopdisablingselinux.com"
@@ -111,7 +111,7 @@ repos:
       - "trading"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-12-18"
+    last_push: "2026-12-25"
   - name: "fedora-rpm-specs"
     title: "fedora-rpm-specs"
     description: "Tracking changes to Fedora RPM spec files"
@@ -119,7 +119,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2026-12-26"
   - name: "major.io"
     title: "major.io"
     description: "Source code for major.io"
@@ -127,7 +127,7 @@ repos:
     topics: []
     stars_fact: 13
     first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-26"
 ---
 
 # major

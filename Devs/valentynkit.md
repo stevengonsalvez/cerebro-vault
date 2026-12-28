@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-26T07:13:44.463535+00:00"
 provenance:
   - "8a25523a85f8c594"
 pushes_per_week: [2, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -93,9 +93,17 @@ repos:
       - "system1"
       - "typed-decisions"
       - "typesafe"
-    stars_fact: 191
+    stars_fact: 190
     first_seen: null
-    last_push: "2026-12-18"
+    last_push: "2026-12-25"
+  - name: "jev-belay"
+    title: "jev-belay"
+    description: "Claude Code Stop hook that blocks an unverified done: reads the transcript for evidence, asks Jev once, fails open on everything else"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 45
+    first_seen: "2026-10-05T06:00:42.527601+00:00"
+    last_push: "2026-10-09"
   - name: "jev-skip"
     title: "jev-skip"
     description: "YouTube sponsor skipper that reads the captions and decides at watch time: a probability heatmap on the seek bar, no crowd database"
@@ -111,14 +119,6 @@ repos:
     topics: []
     stars_fact: 8
     first_seen: null
-    last_push: "2026-10-09"
-  - name: "jev-belay"
-    title: "jev-belay"
-    description: "Claude Code Stop hook that blocks an unverified done: reads the transcript for evidence, asks Jev once, fails open on everything else"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 46
-    first_seen: "2026-10-05T06:00:42.527601+00:00"
     last_push: "2026-10-09"
   - name: "jev-commit"
     title: "jev-commit"

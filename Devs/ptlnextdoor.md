@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [0, 0, 0, 1, 10, 0, 0, 1, 6, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 11, 0, 0, 1, 6, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,20 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "fpi-builders"
+    title: "fpi-builders"
+    description: "Small tools that help New York animal-policy advocates find allies in the State Legislature. Built on fpi-lab public records."
+    language: null
+    topics:
+      - "animal-policy"
+      - "animal-welfare"
+      - "civic-tech"
+      - "new-york"
+      - "public-records"
+      - "state-legislature"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-20"
   - name: "unskippable"
     title: "unskippable"
     description: "An agent skill for pitch decks people read to the end."
@@ -92,7 +106,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2026-12-26"
   - name: "stemrankings"
     title: "stemrankings"
     description: "Science & engineering rankings across all of STEM. CSRankings-style UI over OpenAlex data."
@@ -114,22 +128,6 @@ repos:
     description: "mato: agent to improve other agents :)"
     language: null
     topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-17"
-  - name: "ouroboros"
-    title: "ouroboros"
-    description: "An agent team that trains its own next brain. Self-improving LoRA generations gated by a held-out jury. Recursive Agents Hackathon 2026."
-    language: "JavaScript"
-    topics:
-      - "crusoe"
-      - "expert-iteration"
-      - "hackathon"
-      - "llm"
-      - "lora"
-      - "nemotron"
-      - "self-improving-agents"
-      - "vllm"
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-17"

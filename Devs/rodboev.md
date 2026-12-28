@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "68551dc8cb2a5ed6"
-pushes_per_week: [34, 51, 79, 66, 12, 2, 2, 5, 2, 2, 0, 0, 0]
+pushes_per_week: [60, 55, 67, 55, 1, 1, 4, 4, 1, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
-    distinct_repos: 3
-    active_days: 3
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    pushes: 2
+    distinct_repos: 2
+    active_days: 2
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 255
+    pushes: 250
     distinct_repos: 27
-    active_days: 37
+    active_days: 35
     repos_not_owned: 21
     not_owned_basenames: 8
     not_owned_owners: 11
 automation:
   state: "clear"
-  push_per_day: 6.8919
-  repo_per_active_day: 0.7297
+  push_per_day: 7.1429
+  repo_per_active_day: 0.7714
   not_owned_ratio: 0.7778
   basename_concentration: 0.3333
   shapes: []
@@ -57,26 +57,34 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
-    distinct_repos: 3
+    pushes: 2
+    distinct_repos: 2
     pushes_per_repo: 1.0000
-    active_days: 3
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    active_days: 2
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 255
+    pushes: 250
     distinct_repos: 27
-    pushes_per_repo: 9.4444
-    active_days: 37
+    pushes_per_repo: 9.2593
+    active_days: 35
     repos_not_owned: 21
     not_owned_basenames: 8
     not_owned_owners: 11
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 37 active days in 90d — pass"
+  - "activity: 35 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "evals"
+    title: "evals"
+    description: "Test whether a skill, prompt, or model does its job, on real past work"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-26"
   - name: "basedin.nyc"
     title: "basedin.nyc"
     description: null
@@ -84,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-21"
+    last_push: "2026-12-26"
   - name: "codex-compact"
     title: "codex-compact"
     description: null
@@ -117,18 +125,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-09-21"
-  - name: "AHK"
-    title: "AHK"
-    description: null
-    language: "AutoHotkey"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-15"
 ---
 
 # rodboev
 
-255 pushes across 27 repositories on 37 active days in the last 90 days of public GitHub push activity.
+250 pushes across 27 repositories on 35 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rodboev

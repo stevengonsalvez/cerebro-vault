@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "59baa2731025f811"
-pushes_per_week: [0, 6, 5, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [6, 4, 1, 2, 0, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,19 @@ reasons:
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "morse"
+    title: "morse"
+    description: "A comfortable GUI for the Pi + OpenCode"
+    language: "TypeScript"
+    topics:
+      - "angular"
+      - "nestjs"
+      - "opencode"
+      - "opencode-v2"
+      - "pi"
+    stars_fact: 16
+    first_seen: "2026-10-21T06:01:21.528026+00:00"
+    last_push: "2026-12-26"
   - name: "geo-smart-system"
     title: "geo-smart-system"
     description: "Open Source Realtime Tracking System"
@@ -110,20 +123,7 @@ repos:
       - "shell"
     stars_fact: 10
     first_seen: null
-    last_push: "2026-12-16"
-  - name: "morse"
-    title: "morse"
-    description: "A comfortable GUI for the Pi + OpenCode"
-    language: "TypeScript"
-    topics:
-      - "angular"
-      - "nestjs"
-      - "opencode"
-      - "opencode-v2"
-      - "pi"
-    stars_fact: 17
-    first_seen: "2026-10-21T06:01:21.528026+00:00"
-    last_push: "2026-12-18"
+    last_push: "2026-12-25"
   - name: "supanadit"
     title: "supanadit"
     description: "Github Secret"

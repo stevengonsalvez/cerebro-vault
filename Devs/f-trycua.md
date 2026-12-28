@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "feacb1c4ff8cc40f"
-pushes_per_week: [53, 16, 22, 18, 5, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [20, 23, 16, 15, 0, 1, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,39 +29,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 115
-    distinct_repos: 11
-    active_days: 24
-    repos_not_owned: 11
-    not_owned_basenames: 3
-    not_owned_owners: 10
+    pushes: 75
+    distinct_repos: 5
+    active_days: 21
+    repos_not_owned: 5
+    not_owned_basenames: 2
+    not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 4.7917
-  repo_per_active_day: 0.4583
+  push_per_day: 3.5714
+  repo_per_active_day: 0.2381
   not_owned_ratio: 1.0000
-  basename_concentration: 0.8182
-  shapes:
-    - "fork_farm_third_party"
-  shape_evidence:
-    - "basename concentration 0.8182 (9 of 11 repos share one basename), 11 not owned across 3 basenames — 5 of 5 sampled repos resolved; 5 fork somebody else's repo; upstreams: trycua/cua"
+  basename_concentration: 0.8000
+  shapes: []
+  shape_evidence: []
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
-  fork_provenance:
-    checked: 5
-    own_upstream: 0
-    third_party: 5
-    no_upstream: 0
-    unresolved: 0
-    truncated: false
-    sampled:
-      - "DragonQLF/cua"
-      - "FenjuFu/cua"
-      - "kvnloo/cua"
-      - "lorenzozanee/cua"
-      - "redreceipt/cua"
-    upstreams:
-      - "trycua/cua"
+  fork_provenance: null
   prefilter: "rest_verified"
 facets:
   "7d":
@@ -81,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 115
-    distinct_repos: 11
-    pushes_per_repo: 10.4545
-    active_days: 24
-    repos_not_owned: 11
-    not_owned_basenames: 3
-    not_owned_owners: 10
+    pushes: 75
+    distinct_repos: 5
+    pushes_per_repo: 15.0000
+    active_days: 21
+    repos_not_owned: 5
+    not_owned_basenames: 2
+    not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 24 active days in 90d — pass"
+  - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "johto-autumn"
@@ -105,6 +89,6 @@ repos:
 
 # f-trycua
 
-115 pushes across 11 repositories on 24 active days in the last 90 days of public GitHub push activity.
+75 pushes across 5 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/f-trycua

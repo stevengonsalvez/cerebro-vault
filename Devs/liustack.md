@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "6df1aababb3856e0"
-pushes_per_week: [18, 4, 5, 3, 1, 1, 0, 2, 3, 2, 1, 0, 0]
+pushes_per_week: [5, 5, 3, 3, 0, 1, 2, 3, 0, 3, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 40
-    distinct_repos: 9
-    active_days: 22
+    pushes: 25
+    distinct_repos: 8
+    active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.8182
-  repo_per_active_day: 0.4091
+  push_per_day: 1.2500
+  repo_per_active_day: 0.4000
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1111
+  basename_concentration: 0.1250
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 40
-    distinct_repos: 9
-    pushes_per_repo: 4.4444
-    active_days: 22
+    pushes: 25
+    distinct_repos: 8
+    pushes_per_repo: 3.1250
+    active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "modlens"
@@ -102,9 +102,17 @@ repos:
       - "text-only-llm"
       - "vision"
       - "vision-transformer"
-    stars_fact: 5200
+    stars_fact: 5229
     first_seen: "2026-08-25T06:00:04.386196+00:00"
     last_push: "2026-12-08"
+  - name: "mywhale"
+    title: "mywhale"
+    description: null
+    language: "Go"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-25"
   - name: "modsearch"
     title: "modsearch"
     description: "🥇 The strongest free web search plugin for DeepSeek Harness, and the search bridge for every model without native web access. Free, no signup, no API key. Ask the web or X, get structured JSON evidence. | 🥇 全网最强的 DeepSeek Harness 免费联网搜索插件，免费免注册免 API key。为不能联网的模型补上搜索，问网页或 X，拿回结构化 JSON 证据（搜索、抓取、引用）。"
@@ -129,23 +137,9 @@ repos:
       - "pi-agent"
       - "web-fetch"
       - "web-search"
-    stars_fact: 1117
+    stars_fact: 1121
     first_seen: null
-    last_push: "2026-11-25"
-  - name: "vibemaster"
-    title: "vibemaster"
-    description: "The lighter, stronger Superpowers alternative: four skills, one working loop. Shape it, code it, dig it, snapshot it."
-    language: "Python"
-    topics:
-      - "agent-skills"
-      - "claude-code"
-      - "codex"
-      - "debugging"
-      - "superpowers-alternative"
-      - "tdd"
-    stars_fact: 16
-    first_seen: null
-    last_push: "2026-08-14"
+    last_push: "2026-12-24"
   - name: "sqlite"
     title: "sqlite"
     description: "The fastest cgo-free SQLite driver for Go's database/sql. It builds with CGO_ENABLED=0, and on most workloads it beats the cgo driver too."
@@ -160,28 +154,9 @@ repos:
       - "sql-driver"
       - "sqlite"
       - "sqlite3"
-    stars_fact: 261
+    stars_fact: 263
     first_seen: null
-    last_push: "2026-12-17"
-  - name: "beastjs"
-    title: "beastjs"
-    description: "The fastest pure Go JavaScript engine for rendering React."
-    language: "Assembly"
-    topics:
-      - "golang"
-      - "interpreter"
-      - "javascript"
-      - "javascript-engine"
-      - "js-runtime"
-      - "jsx-renderer"
-      - "purego"
-      - "react"
-      - "server-side-rendering"
-      - "ssr"
-      - "tifa"
-    stars_fact: 64
-    first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-25"
   - name: "tifa"
     title: "tifa"
     description: "Full-stack Go web framework with pure-Go React SSR. Ships as one executable with no Node in production."
@@ -206,13 +181,21 @@ repos:
       - "vite"
       - "vps"
       - "web-framework"
-    stars_fact: 72
+    stars_fact: 75
     first_seen: null
-    last_push: "2026-12-18"
+    last_push: "2026-12-23"
+  - name: "tifa-web"
+    title: "tifa-web"
+    description: "The source of tifago.com, the website of Tifa. Built with Tifa."
+    language: "Go"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-23"
 ---
 
 # liustack
 
-40 pushes across 9 repositories on 22 active days in the last 90 days of public GitHub push activity.
+25 pushes across 8 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/liustack

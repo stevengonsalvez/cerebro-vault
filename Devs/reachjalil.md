@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "fae7e9e22c64821d"
-pushes_per_week: [32, 5, 10, 16, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [19, 5, 9, 15, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 63
+    pushes: 48
     distinct_repos: 1
-    active_days: 13
+    active_days: 12
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.8462
-  repo_per_active_day: 0.0769
+  push_per_day: 4.0000
+  repo_per_active_day: 0.0833
   not_owned_ratio: 1.0000
   basename_concentration: 1.0000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 63
+    pushes: 48
     distinct_repos: 1
-    pushes_per_repo: 63.0000
-    active_days: 13
+    pushes_per_repo: 48.0000
+    active_days: 12
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 13 active days in 90d — pass"
+  - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "jevlogs"
@@ -82,9 +82,44 @@ repos:
     description: "Open-source Jev log triage for OpenTelemetry. Score the signal before expensive LLM analysis."
     language: "JavaScript"
     topics: []
-    stars_fact: 24
+    stars_fact: 25
     first_seen: null
     last_push: "2026-10-04"
+  - name: "lemmadb"
+    title: "lemmadb"
+    description: "A very small PostgreSQL-compatible database. The Rattle compiler has accepted its core, written in Rattle, against its contracts. SQL, files and network are tested. Research preview."
+    language: "Rust"
+    topics:
+      - "antt"
+      - "crash-recovery"
+      - "database"
+      - "formal-verification"
+      - "mvcc"
+      - "postgresql"
+      - "rattle"
+      - "rust"
+      - "theorem-proving"
+      - "transactions"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "harness-config"
+    title: "harness-config"
+    description: "Harness config specification proposal and alpha CLI for repo-local multi-agent configuration."
+    language: "TypeScript"
+    topics:
+      - "agent-configuration"
+      - "ai-agents"
+      - "claude-code"
+      - "cli"
+      - "cursor"
+      - "gemini-cli"
+      - "github-copilot"
+      - "specification"
+      - "typescript"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-08-02"
   - name: "jev-tree"
     title: "jev-tree"
     description: "Recursive Jev choice over a taxonomy. Select from more than 255 options without breaking TypeSafe Jev's choice cap."
@@ -119,26 +154,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-09-29"
-  - name: "freestyle-volumes"
-    title: "freestyle-volumes"
-    description: "Daytona-style persistent volumes for Freestyle VMs, backed by S3-compatible object storage through an rclone FUSE mount"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-25"
-  - name: "reachjalil.github.io"
-    title: "reachjalil.github.io"
-    description: "Personal site — AI product engineer, creator of Harness Config"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-25"
 ---
 
 # reachjalil
 
-63 pushes across 1 repository on 13 active days in the last 90 days of public GitHub push activity.
+48 pushes across 1 repository on 12 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/reachjalil

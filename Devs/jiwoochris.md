@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "9f632cab038b694b"
-pushes_per_week: [5, 22, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [20, 8, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -96,49 +96,51 @@ repos:
       - "security-tools"
       - "sigma-rules"
       - "threat-detection"
-    stars_fact: 6663
+    stars_fact: 6880
     first_seen: "2026-12-03T15:10:44.383323+00:00"
     last_push: "2026-11-19"
-  - name: "AI-driven-Asset-Allocation-Model"
-    title: "AI-driven-Asset-Allocation-Model"
-    description: "AI model to predict the asset prices with economical factors for optimal asset allocation portfolio"
-    language: "Python"
+  - name: "Wi-Fi_based_Indoor_Positioning_App"
+    title: "Wi-Fi_based_Indoor_Positioning_App"
+    description: "Wi-Fi Indoor positioning Application"
+    language: "Java"
     topics: []
-    stars_fact: 2
+    stars_fact: 1
     first_seen: null
-    last_push: "2023-05-29"
-  - name: "robot-llm"
-    title: "robot-llm"
-    description: "Robot-LLM: Expanding AGI Capabilities with a Language Learning Model for Robotics 🤖"
-    language: "Python"
+    last_push: "2022-07-02"
+  - name: "LAW-Alpaca"
+    title: "LAW-Alpaca"
+    description: "AI 법률 어드바이저 모델 : KoAlpaca 모델에 생활법령 데이터를 학습시켜 LoRA finetuning & 생활 법령 100문 100답 데이터 2,195개를 스크랩 하여 LLM 학습을 위한 대화 형식의 json 파일로 제작"
+    language: "Shell"
     topics: []
-    stars_fact: 5
+    stars_fact: 18
     first_seen: null
-    last_push: "2023-08-07"
-  - name: "digital-culture-center"
-    title: "digital-culture-center"
-    description: null
+    last_push: "2026-09-20"
+  - name: "BTC_ETH_Infinite_buy_bot"
+    title: "BTC_ETH_Infinite_buy_bot"
+    description: "Quant investment program that automatically buys Bitcoin and Ethereum periodically (in Upbit)"
     language: "Python"
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2023-10-29"
-  - name: "Machine_Learning"
-    title: "Machine_Learning"
-    description: null
+    last_push: "2022-06-28"
+  - name: "6DRotation_Estimation"
+    title: "6DRotation_Estimation"
+    description: "End-to-end 6D Rotation Estimation for desire object in realtime (Pytorch)"
     language: "Python"
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2022-11-22"
-  - name: "BS_courses"
-    title: "BS_courses"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 1
+    last_push: "2023-07-08"
+  - name: "Coding-With_ChatGPT-Guidance"
+    title: "Coding-With_ChatGPT-Guidance"
+    description: "[🎖️1등 솔루션] 데이콘 ChatGPT 활용 AI 경진대회 (ChatGPT에게 질문만으로 AI 프로젝트를 수행하는 코드를 완성 : AI competition using ChatGPT)"
+    language: "Jupyter Notebook"
+    topics:
+      - "chatgpt"
+      - "dacon"
+    stars_fact: 12
     first_seen: null
-    last_push: "2025-03-27"
+    last_push: "2023-07-10"
 ---
 
 # jiwoochris

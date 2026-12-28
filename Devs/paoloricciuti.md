@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [1, 5, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 3, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 9
-    distinct_repos: 7
-    active_days: 6
-    repos_not_owned: 6
-    not_owned_basenames: 5
-    not_owned_owners: 4
+    pushes: 8
+    distinct_repos: 6
+    active_days: 5
+    repos_not_owned: 5
+    not_owned_basenames: 4
+    not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 1.5000
-  repo_per_active_day: 1.1667
-  not_owned_ratio: 0.8571
-  basename_concentration: 0.2857
+  push_per_day: 1.6000
+  repo_per_active_day: 1.2000
+  not_owned_ratio: 0.8333
+  basename_concentration: 0.3333
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,18 +65,49 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 9
-    distinct_repos: 7
-    pushes_per_repo: 1.2857
-    active_days: 6
-    repos_not_owned: 6
-    not_owned_basenames: 5
-    not_owned_owners: 4
+    pushes: 8
+    distinct_repos: 6
+    pushes_per_repo: 1.3333
+    active_days: 5
+    repos_not_owned: 5
+    not_owned_basenames: 4
+    not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 6 active days in 90d — pass"
+  - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "tmcp"
+    title: "tmcp"
+    description: "Typescript SDK to build MCP servers in an agnostic way"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 206
+    first_seen: null
+    last_push: "2026-12-18"
+  - name: "opentui-svelte"
+    title: "opentui-svelte"
+    description: "A svelte custom renderer for build TUI with opentui using svelte to define the views"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 37
+    first_seen: null
+    last_push: "2026-12-27"
+  - name: "sveltekit-search-params"
+    title: "sveltekit-search-params"
+    description: "The easiest way to read and WRITE from query parameters in sveltekit."
+    language: "TypeScript"
+    topics:
+      - "hacktoberfest"
+      - "query-params"
+      - "search-params"
+      - "svelte"
+      - "svelte-store"
+      - "svelte-stores"
+      - "sveltekit"
+    stars_fact: 671
+    first_seen: null
+    last_push: "2026-12-21"
   - name: "hexwords"
     title: "hexwords"
     description: null
@@ -85,14 +116,6 @@ repos:
     stars_fact: 102
     first_seen: null
     last_push: "2022-06-11"
-  - name: "opentui-svelte"
-    title: "opentui-svelte"
-    description: "A svelte custom renderer for build TUI with opentui using svelte to define the views"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 35
-    first_seen: null
-    last_push: "2026-12-15"
   - name: "computer-build-me-an-app-v2026"
     title: "computer-build-me-an-app-v2026"
     description: "Slides for my talk \"Computer build me an app v2026\""
@@ -114,33 +137,10 @@ repos:
     stars_fact: 189
     first_seen: null
     last_push: "2026-11-02"
-  - name: "sveltekit-search-params"
-    title: "sveltekit-search-params"
-    description: "The easiest way to read and WRITE from query parameters in sveltekit."
-    language: "TypeScript"
-    topics:
-      - "hacktoberfest"
-      - "query-params"
-      - "search-params"
-      - "svelte"
-      - "svelte-store"
-      - "svelte-stores"
-      - "sveltekit"
-    stars_fact: 673
-    first_seen: null
-    last_push: "2026-12-18"
-  - name: "tmcp"
-    title: "tmcp"
-    description: "Typescript SDK to build MCP servers in an agnostic way"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 207
-    first_seen: null
-    last_push: "2026-12-18"
 ---
 
 # paoloricciuti
 
-9 pushes across 7 repositories on 6 active days in the last 90 days of public GitHub push activity.
+8 pushes across 6 repositories on 5 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/paoloricciuti

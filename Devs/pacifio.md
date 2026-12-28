@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "4930e4f9e24bb204"
-pushes_per_week: [3, 0, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 6
+    pushes: 5
     distinct_repos: 2
-    active_days: 6
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
   push_per_day: 1.0000
-  repo_per_active_day: 0.3333
+  repo_per_active_day: 0.4000
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
   shapes: []
@@ -65,30 +65,26 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 6
+    pushes: 5
     distinct_repos: 2
-    pushes_per_repo: 3.0000
-    active_days: 6
+    pushes_per_repo: 2.5000
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 6 active days in 90d — pass"
+  - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "autocap"
-    title: "autocap"
-    description: "Autocap - generate subtitles with a single python script"
-    language: "Python"
-    topics:
-      - "ai"
-      - "python3"
-      - "subtitle-generator"
-      - "whisper"
-    stars_fact: 43
+  - name: "enigma-kit"
+    title: "enigma-kit"
+    description: "Open source interface for AI Agents"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
     first_seen: null
-    last_push: "2023-08-18"
+    last_push: "2026-12-28"
   - name: "cersei"
     title: "cersei"
     description: "The Rust SDK for building coding agents. Tools, streaming, graph, sub-agent orchestration, MCP — as composable functions"
@@ -105,6 +101,14 @@ repos:
     stars_fact: 464
     first_seen: null
     last_push: "2026-08-06"
+  - name: "gpui-flow"
+    title: "gpui-flow"
+    description: "visual node editor react flow for gpui"
+    language: "Rust"
+    topics: []
+    stars_fact: 60
+    first_seen: null
+    last_push: "2026-03-23"
   - name: "flutter_apps"
     title: "flutter_apps"
     description: "A collection of beautiful apps using flutter , inspired by dribble or youtube UI projects :heart: :heart:"
@@ -116,17 +120,21 @@ repos:
       - "flutter-ui"
       - "flutter-ui-challenges"
       - "ui"
-    stars_fact: 771
+    stars_fact: 772
     first_seen: null
     last_push: "2021-02-05"
-  - name: "gpui-flow"
-    title: "gpui-flow"
-    description: "visual node editor react flow for gpui"
-    language: "Rust"
-    topics: []
-    stars_fact: 59
+  - name: "autocap"
+    title: "autocap"
+    description: "Autocap - generate subtitles with a single python script"
+    language: "Python"
+    topics:
+      - "ai"
+      - "python3"
+      - "subtitle-generator"
+      - "whisper"
+    stars_fact: 43
     first_seen: null
-    last_push: "2026-03-23"
+    last_push: "2023-08-18"
   - name: "untoken"
     title: "untoken"
     description: "Token compression for LLM prompts via a learned token selector."
@@ -135,18 +143,10 @@ repos:
     stars_fact: 15
     first_seen: null
     last_push: "2026-03-10"
-  - name: "ui"
-    title: "ui"
-    description: "The shadcn for agent UI. A framework-agnostic design language for dense, AMOLED-black, multi-surface interfaces"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 154
-    first_seen: null
-    last_push: "2026-04-24"
 ---
 
 # pacifio
 
-6 pushes across 2 repositories on 6 active days in the last 90 days of public GitHub push activity.
+5 pushes across 2 repositories on 5 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/pacifio

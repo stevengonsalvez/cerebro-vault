@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-27T07:12:21.940219+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [3, 2, 1, 0, 2, 0, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 1, 1, 2, 0, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 9
+    pushes: 8
     distinct_repos: 4
-    active_days: 7
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.2857
-  repo_per_active_day: 0.5714
+  push_per_day: 1.3333
+  repo_per_active_day: 0.6667
   not_owned_ratio: 0.0000
   basename_concentration: 0.2500
   shapes: []
@@ -65,26 +65,34 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 9
+    pushes: 8
     distinct_repos: 4
-    pushes_per_repo: 2.2500
-    active_days: 7
+    pushes_per_repo: 2.0000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 7 active days in 90d — pass"
+  - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "twiggy-genie"
+    title: "twiggy-genie"
+    description: "Twiggy commerce API, authenticated MCP tools, and Genie food ordering demo"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-20"
   - name: "atlas"
     title: "atlas"
     description: "Parallel agents. One verified result. Evidence-driven AI integration infrastructure."
     language: "JavaScript"
     topics: []
-    stars_fact: 0
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-12-18"
+    last_push: "2026-12-24"
   - name: "elip-intelligence-lab"
     title: "elip-intelligence-lab"
     description: "Independent career intelligence lab: temporal memory, real match impact previews, application events and consent-based feedback."
@@ -113,7 +121,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2026-12-26"
   - name: "ControlSurface"
     title: "ControlSurface"
     description: "Production engineering for AI agents — observability, reliability, incident intelligence, regression testing, and release gates."
@@ -133,19 +141,11 @@ repos:
       - "sre"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-14"
-  - name: "CortexOS"
-    title: "CortexOS"
-    description: "CortexOS is an AI-native intelligence operating system that uses autonomous agents to research companies, analyze market signals, verify insights, and generate actionable business intelligence in real time through scalable multi-agent workflows and verification-first pipelines."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-07-02"
+    last_push: "2026-12-21"
 ---
 
 # DevChiniwala
 
-9 pushes across 4 repositories on 7 active days in the last 90 days of public GitHub push activity.
+8 pushes across 4 repositories on 6 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/DevChiniwala

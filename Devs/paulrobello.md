@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [47, 16, 2, 5, 4, 0, 0, 0, 1, 0, 1, 0, 0]
+pushes_per_week: [19, 13, 1, 8, 0, 0, 0, 1, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 76
-    distinct_repos: 15
-    active_days: 21
+    pushes: 43
+    distinct_repos: 12
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.6190
-  repo_per_active_day: 0.7143
+  push_per_day: 2.3889
+  repo_per_active_day: 0.6667
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0667
+  basename_concentration: 0.0833
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,18 +65,50 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 76
-    distinct_repos: 15
-    pushes_per_repo: 5.0667
-    active_days: 21
+    pushes: 43
+    distinct_repos: 12
+    pushes_per_repo: 3.5833
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "curio-cove"
+    title: "curio-cove"
+    description: "Relaxing mobile-first hidden object and sorting puzzle game."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-28"
+  - name: "claude-office"
+    title: "claude-office"
+    description: "Real-time pixel art office simulation that visualizes Claude Code operations"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 642
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "cc2cc"
+    title: "cc2cc"
+    description: "Claude-to-Claude hub: lets Claude Code instances on a LAN communicate via typed messages"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-07-28"
+  - name: "termflix"
+    title: "termflix"
+    description: "Terminal animation player with 43 procedurally generated animations, multiple render modes, and true color support"
+    language: "Rust"
+    topics: []
+    stars_fact: 96
+    first_seen: null
+    last_push: "2026-12-18"
   - name: "parllama"
     title: "parllama"
     description: "TUI for Ollama and other LLM providers"
@@ -93,7 +125,7 @@ repos:
       - "tui"
     stars_fact: 502
     first_seen: null
-    last_push: "2026-10-16"
+    last_push: "2026-12-27"
   - name: "parvitar"
     title: "parvitar"
     description: null
@@ -102,42 +134,10 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-12-20"
-  - name: "claude-office"
-    title: "claude-office"
-    description: "Real-time pixel art office simulation that visualizes Claude Code operations"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 642
-    first_seen: null
-    last_push: "2026-12-08"
-  - name: "par-game-saves"
-    title: "par-game-saves"
-    description: "Local-first browser game saves with Google login and revision checks for par-rt-db"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-14"
-  - name: "department-of-death"
-    title: "department-of-death"
-    description: "Death is a team effort. A darkly comic incremental browser game about automating the afterlife."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-15"
-  - name: "termflix"
-    title: "termflix"
-    description: "Terminal animation player with 43 procedurally generated animations, multiple render modes, and true color support"
-    language: "Rust"
-    topics: []
-    stars_fact: 95
-    first_seen: null
-    last_push: "2026-12-18"
 ---
 
 # paulrobello
 
-76 pushes across 15 repositories on 21 active days in the last 90 days of public GitHub push activity.
+43 pushes across 12 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/paulrobello

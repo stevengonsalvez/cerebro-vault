@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [4, 6, 2, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [5, 4, 2, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 15
+    pushes: 14
     distinct_repos: 8
-    active_days: 9
+    active_days: 8
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.6667
-  repo_per_active_day: 0.8889
+  push_per_day: 1.7500
+  repo_per_active_day: 1.0000
   not_owned_ratio: 0.3750
   basename_concentration: 0.1250
   shapes: []
@@ -65,26 +65,58 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 15
+    pushes: 14
     distinct_repos: 8
-    pushes_per_repo: 1.8750
-    active_days: 9
+    pushes_per_repo: 1.7500
+    active_days: 8
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 9 active days in 90d — pass"
+  - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "anyhenge"
+    title: "anyhenge"
+    description: "See what dates the sunset aligns with any street grid on Earth."
+    language: "HTML"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-10-08"
   - name: "swiss-design-skill"
     title: "swiss-design-skill"
     description: "A Swiss International Style design system skill for AI agents"
     language: "TypeScript"
     topics: []
-    stars_fact: 170
+    stars_fact: 171
     first_seen: null
     last_push: "2026-09-24"
+  - name: "yolox"
+    title: "yolox"
+    description: "🤞 Use AI language models to write one-liner shell commands, then execute them."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 31
+    first_seen: null
+    last_push: "2025-11-17"
+  - name: "aimg"
+    title: "aimg"
+    description: "🧑‍🎨 A Node.js CLI for generating AI images with Replicate and saving them to disk."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 26
+    first_seen: null
+    last_push: "2026-06-24"
+  - name: "universe-22"
+    title: "universe-22"
+    description: ":octocat: Slides for my talk at GitHub Universe 2022: Building an AI artist with Codespaces and Replicate."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 26
+    first_seen: null
+    last_push: "2022-12-08"
   - name: "semantic-pull-requests"
     title: "semantic-pull-requests"
     description: ":robot: Let the robots take care of the semantic versioning"
@@ -93,42 +125,10 @@ repos:
     stars_fact: 1230
     first_seen: null
     last_push: "2022-05-30"
-  - name: "lets-get-meta"
-    title: "lets-get-meta"
-    description: "Extract meta tags from an HTML string in Node.js (not browsers)"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 6
-    first_seen: null
-    last_push: "2022-05-25"
-  - name: "obs-skill"
-    title: "obs-skill"
-    description: "An agent skill for controlling OBS Studio with natural language"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-09-24"
-  - name: "obs-pointer-zoom"
-    title: "obs-pointer-zoom"
-    description: "Hold a hotkey in OBS to zoom the current Display Capture source toward your mouse pointer"
-    language: "Python"
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-07-15"
-  - name: "gemini-media-interpreter"
-    title: "gemini-media-interpreter"
-    description: "Use Google's Gemini API to extract data from audio files, video files, and YouTube URLs"
-    language: "Python"
-    topics: []
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-01-28"
 ---
 
 # zeke
 
-15 pushes across 8 repositories on 9 active days in the last 90 days of public GitHub push activity.
+14 pushes across 8 repositories on 8 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/zeke

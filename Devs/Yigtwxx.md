@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [3, 11, 2, 0, 0, 0, 0, 1, 2, 0, 0, 0, 0]
+pushes_per_week: [9, 4, 1, 0, 0, 0, 1, 2, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 19
+    pushes: 17
     distinct_repos: 11
-    active_days: 10
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.9000
-  repo_per_active_day: 1.1000
+  push_per_day: 1.8889
+  repo_per_active_day: 1.2222
   not_owned_ratio: 0.0000
   basename_concentration: 0.0909
   shapes: []
@@ -65,18 +65,34 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 19
+    pushes: 17
     distinct_repos: 11
-    pushes_per_repo: 1.7273
-    active_days: 10
+    pushes_per_repo: 1.5455
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 10 active days in 90d — pass"
+  - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "quarry"
+    title: "quarry"
+    description: "GAIA Level 1 agent for the Hugging Face Agents Course final, built on Claude Opus 5.5 and the Messages API"
+    language: "Python"
+    topics:
+      - "agents-course"
+      - "ai-agents"
+      - "anthropic"
+      - "claude"
+      - "gaia-benchmark"
+      - "gradio"
+      - "huggingface"
+      - "llm"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
   - name: "awesome-rag-production"
     title: "awesome-rag-production"
     description: "A curated list of battle-tested tools, frameworks, and best practices for building scalable, production-grade Retrieval-Augmented Generation (RAG) systems."
@@ -102,25 +118,30 @@ repos:
       - "rag"
       - "retrieval-augmented-generation"
       - "vector-database"
-    stars_fact: 306
+    stars_fact: 308
     first_seen: null
-    last_push: "2026-12-16"
-  - name: "quarry"
-    title: "quarry"
-    description: "GAIA Level 1 agent for the Hugging Face Agents Course final, built on Claude Opus 5.5 and the Messages API"
-    language: "Python"
+    last_push: "2026-12-20"
+  - name: "address-unknown"
+    title: "address-unknown"
+    description: "An OpenClaw agent that mails Christmas cards without learning anyone's address, enforced by NVIDIA OpenShell"
+    language: "HTML"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-22"
+  - name: "Silexite"
+    title: "Silexite"
+    description: "A 24/7 city of AI agents from many disciplines that turns one community-chosen idea a week into a usable product. Many minds. One creation."
+    language: null
     topics:
-      - "agents-course"
       - "ai-agents"
-      - "anthropic"
-      - "claude"
-      - "gaia-benchmark"
-      - "gradio"
-      - "huggingface"
+      - "community"
       - "llm"
+      - "multi-agent"
+      - "simulation"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-15"
+    last_push: "2026-12-19"
   - name: "J.A.R.V.I.S"
     title: "J.A.R.V.I.S"
     description: "J.A.R.V.I.S: An AI-powered Open Source Intelligence (OSINT) system. It orchestrates deep web scraping and local LLMs to autonomously generate comprehensive intelligence dossiers."
@@ -173,26 +194,10 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-07-22"
-  - name: "code-review-agent"
-    title: "code-review-agent"
-    description: "Multi-agent AI code review and security analysis: layered LangGraph agents, hybrid static+LLM cross-validation, PR-style UI, and a model benchmark harness."
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-07-24"
-  - name: "clawhub-skill-metadata-proof"
-    title: "clawhub-skill-metadata-proof"
-    description: "Dry-run proof caller for a ClawHub skill-publish workflow PR"
-    language: null
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-08-13"
 ---
 
 # Yigtwxx
 
-19 pushes across 11 repositories on 10 active days in the last 90 days of public GitHub push activity.
+17 pushes across 11 repositories on 9 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Yigtwxx

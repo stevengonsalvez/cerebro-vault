@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "dd9400311fbaa816"
-pushes_per_week: [16, 37, 103, 61, 31, 0, 0, 0, 0, 1, 1, 0, 0]
+pushes_per_week: [30, 84, 51, 72, 0, 0, 0, 0, 0, 1, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 250
+    pushes: 239
     distinct_repos: 4
-    active_days: 28
+    active_days: 24
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 8.9286
-  repo_per_active_day: 0.1429
+  push_per_day: 9.9583
+  repo_per_active_day: 0.1667
   not_owned_ratio: 0.7500
   basename_concentration: 0.5000
   shapes: []
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 250
+    pushes: 239
     distinct_repos: 4
-    pushes_per_repo: 62.5000
-    active_days: 28
+    pushes_per_repo: 59.7500
+    active_days: 24
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 28 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "tstack"
@@ -83,17 +83,9 @@ repos:
     description: "The agent skills I use every day. Works with Claude Code and Codex."
     language: "Python"
     topics: []
-    stars_fact: 5172
+    stars_fact: 5468
     first_seen: "2026-10-24T06:00:35.391503+00:00"
     last_push: "2026-12-14"
-  - name: "t3dotgg"
-    title: "t3dotgg"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 77
-    first_seen: null
-    last_push: "2026-10-29"
   - name: "stripe-recommendations"
     title: "stripe-recommendations"
     description: "How to implement Stripe without going mad"
@@ -105,37 +97,45 @@ repos:
       - "payments"
       - "stripe"
       - "typescript"
-    stars_fact: 6488
+    stars_fact: 6493
     first_seen: null
     last_push: "2025-02-07"
-  - name: "lust-lang"
-    title: "lust-lang"
-    description: "lust: a Rust-subset compiler with an incremental daemon (fast dev checks for ts-rust)"
+  - name: "v8-rattle"
+    title: "v8-rattle"
+    description: "⚠️ EXPERIMENTAL, DO NOT USE. V8 15.9 machine-translated from C++ to Rattle's Rust dialect by AI agents. Unproved, unreviewed, unmaintained and not secure. Not affiliated with Google, V8 or Anthropic."
     language: "Rust"
     topics: []
-    stars_fact: 115
+    stars_fact: 22
     first_seen: null
-    last_push: "2026-10-22"
-  - name: "quickpic"
-    title: "quickpic"
-    description: "Turn SVGs into high resolution PNGs in 2 clicks"
+    last_push: "2026-12-21"
+  - name: "drive-tutorial"
+    title: "drive-tutorial"
+    description: null
     language: "TypeScript"
     topics: []
-    stars_fact: 1307
+    stars_fact: 194
     first_seen: null
-    last_push: "2024-11-24"
-  - name: "yerba"
-    title: "yerba"
-    description: "Electron Turborepo monorepo with Next.js, Typescript, Vite and more"
+    last_push: "2025-01-31"
+  - name: "t3dotgg"
+    title: "t3dotgg"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 80
+    first_seen: null
+    last_push: "2026-10-29"
+  - name: "slotslop"
+    title: "slotslop"
+    description: "A Vegas-style CLI slot machine that rolls your AI coding harness, model, and effort, then runs the command."
     language: "TypeScript"
     topics: []
-    stars_fact: 410
+    stars_fact: 54
     first_seen: null
-    last_push: "2022-09-23"
+    last_push: "2026-05-29"
 ---
 
 # t3dotgg
 
-250 pushes across 4 repositories on 28 active days in the last 90 days of public GitHub push activity.
+239 pushes across 4 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/t3dotgg

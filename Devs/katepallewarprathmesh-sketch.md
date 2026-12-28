@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [2, 14, 13, 3, 1, 0, 0, 1, 1, 0, 0, 0, 0]
+pushes_per_week: [10, 12, 8, 3, 0, 0, 1, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,28 @@ reasons:
   - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "PulseGuard"
+    title: "PulseGuard"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "ProofLock"
+    title: "ProofLock"
+    description: "Formally verified spending & action firewall for autonomous AI agents - Anthropic Rattle + AnTT, Boros parallel ML risk scoring, Rust lock-step parity engine, Go HA egress gateway, and Solana companion vault."
+    language: "Python"
+    topics:
+      - "ai-agents"
+      - "formal-verification"
+      - "golang"
+      - "rattle"
+      - "rust"
+      - "solana"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-21"
   - name: "Dropsort"
     title: "Dropsort"
     description: "A local-first file organizer, built with Rust and Tauri."
@@ -118,32 +140,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-11"
-  - name: "QShield-PQC"
-    title: "QShield-PQC"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-05"
-  - name: "sensor2spike"
-    title: "sensor2spike"
-    description: "Find the spike encoding that gives you the accuracy you need for the fewest spikes. Five encoders, three SNN backends (one trained by surrogate-gradient backprop in NumPy), multi-objective search, and fully reproducible experiments."
-    language: "Python"
-    topics:
-      - "event-based"
-      - "machine-learning"
-      - "neuromorphic"
-      - "optimization"
-      - "pareto-front"
-      - "python"
-      - "sensor-data"
-      - "snn"
-      - "spike-encoding"
-      - "spiking-neural-networks"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-29"
 ---
 
 # katepallewarprathmesh-sketch

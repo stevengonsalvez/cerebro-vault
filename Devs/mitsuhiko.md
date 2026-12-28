@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [41, 18, 4, 5, 4, 0, 0, 0, 2, 0, 0, 1, 0]
+pushes_per_week: [26, 4, 3, 9, 0, 0, 0, 2, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 75
+    pushes: 45
     distinct_repos: 11
-    active_days: 22
+    active_days: 19
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.4091
-  repo_per_active_day: 0.5000
+  push_per_day: 2.3684
+  repo_per_active_day: 0.5789
   not_owned_ratio: 0.4545
   basename_concentration: 0.1818
   shapes: []
@@ -65,34 +65,45 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 75
+    pushes: 45
     distinct_repos: 11
-    pushes_per_repo: 6.8182
-    active_days: 22
+    pushes_per_repo: 4.0909
+    active_days: 19
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "agent-stuff"
-    title: "agent-stuff"
-    description: "These are commands I use with agents, mostly Claude"
+  - name: "pluginbase"
+    title: "pluginbase"
+    description: "A simple but flexible plugin system for Python."
+    language: "Python"
+    topics: []
+    stars_fact: 1136
+    first_seen: null
+    last_push: "2021-05-16"
+  - name: "pi-kanban-orchestrator"
+    title: "pi-kanban-orchestrator"
+    description: "An alternative UI to roam"
     language: "TypeScript"
     topics: []
-    stars_fact: 3256
+    stars_fact: 22
     first_seen: null
-    last_push: "2026-09-27"
-  - name: "sha1-smol"
-    title: "sha1-smol"
-    description: "Minimal and dependency free implementation of SHA1 for Rust"
+    last_push: "2026-12-25"
+  - name: "insta"
+    title: "insta"
+    description: "A snapshot testing library for rust"
     language: "Rust"
-    topics: []
-    stars_fact: 80
+    topics:
+      - "rust"
+      - "snapshot-tests"
+      - "vscode-extension"
+    stars_fact: 3008
     first_seen: null
-    last_push: "2024-07-21"
+    last_push: "2026-12-24"
   - name: "minijinja"
     title: "minijinja"
     description: "MiniJinja is a powerful but minimal dependency template engine for Rust compatible with Jinja/Jinja2"
@@ -102,40 +113,29 @@ repos:
       - "jinja2"
       - "rust"
       - "templates"
-    stars_fact: 2864
+    stars_fact: 2871
     first_seen: null
     last_push: "2026-12-12"
-  - name: "dotfiles"
-    title: "dotfiles"
-    description: "My dotfiles (vim / bash etc.)"
-    language: "Vim Script"
+  - name: "pi-bbc-micro"
+    title: "pi-bbc-micro"
+    description: "Pi Roam plugin: develop for a BBC micro:bit v2 with agents, in MicroPython, Rust and MakeCode blocks"
+    language: "TypeScript"
     topics: []
-    stars_fact: 449
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "lucumr"
-    title: "lucumr"
-    description: "My personal website"
-    language: "JavaScript"
+    last_push: "2026-12-25"
+  - name: "speaklater"
+    title: "speaklater"
+    description: "Lazy strings for Python"
+    language: "Python"
     topics: []
-    stars_fact: 321
+    stars_fact: 62
     first_seen: null
-    last_push: "2026-12-13"
-  - name: "insta"
-    title: "insta"
-    description: "A snapshot testing library for rust"
-    language: "Rust"
-    topics:
-      - "rust"
-      - "snapshot-tests"
-      - "vscode-extension"
-    stars_fact: 3005
-    first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2016-01-07"
 ---
 
 # mitsuhiko
 
-75 pushes across 11 repositories on 22 active days in the last 90 days of public GitHub push activity.
+45 pushes across 11 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mitsuhiko

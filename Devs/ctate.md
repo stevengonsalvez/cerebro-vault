@@ -11,12 +11,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "0dadaefdea9260e5"
   - "23746973c38c4e68"
   - "401c6af5b51d16a5"
-pushes_per_week: [35, 44, 36, 66, 50, 2, 0, 7, 12, 2, 12, 1, 0]
+pushes_per_week: [27, 46, 30, 103, 0, 2, 6, 9, 6, 6, 6, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -26,25 +26,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 19
+    pushes: 15
     distinct_repos: 5
-    active_days: 9
+    active_days: 8
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 267
-    distinct_repos: 8
-    active_days: 43
-    repos_not_owned: 8
-    not_owned_basenames: 8
+    pushes: 242
+    distinct_repos: 7
+    active_days: 40
+    repos_not_owned: 7
+    not_owned_basenames: 7
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.2093
-  repo_per_active_day: 0.1860
+  push_per_day: 6.0500
+  repo_per_active_day: 0.1750
   not_owned_ratio: 1.0000
-  basename_concentration: 0.1250
+  basename_concentration: 0.1429
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -61,24 +61,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 19
+    pushes: 15
     distinct_repos: 5
-    pushes_per_repo: 3.8000
-    active_days: 9
+    pushes_per_repo: 3.0000
+    active_days: 8
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 267
-    distinct_repos: 8
-    pushes_per_repo: 33.3750
-    active_days: 43
-    repos_not_owned: 8
-    not_owned_basenames: 8
+    pushes: 242
+    distinct_repos: 7
+    pushes_per_repo: 34.5714
+    active_days: 40
+    repos_not_owned: 7
+    not_owned_basenames: 7
     not_owned_owners: 1
 reasons:
   - "provenance: 3 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "3d-model-generator"
@@ -142,6 +142,6 @@ repos:
 
 # ctate
 
-267 pushes across 8 repositories on 43 active days in the last 90 days of public GitHub push activity.
+242 pushes across 7 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ctate

@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [15, 5, 6, 3, 1, 0, 0, 2, 0, 0, 0, 1, 0]
+pushes_per_week: [4, 6, 7, 2, 0, 0, 2, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 33
-    distinct_repos: 4
-    active_days: 16
-    repos_not_owned: 4
-    not_owned_basenames: 3
-    not_owned_owners: 2
+    pushes: 22
+    distinct_repos: 2
+    active_days: 14
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.0625
-  repo_per_active_day: 0.2500
+  push_per_day: 1.5714
+  repo_per_active_day: 0.1429
   not_owned_ratio: 1.0000
   basename_concentration: 0.5000
   shapes: []
@@ -66,24 +66,32 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 33
-    distinct_repos: 4
-    pushes_per_repo: 8.2500
-    active_days: 16
-    repos_not_owned: 4
-    not_owned_basenames: 3
-    not_owned_owners: 2
+    pushes: 22
+    distinct_repos: 2
+    pushes_per_repo: 11.0000
+    active_days: 14
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "helloworld"
+    title: "helloworld"
+    description: "AstrBot Plugin Template"
+    language: "Python"
+    topics: []
+    stars_fact: 195
+    first_seen: null
+    last_push: "2026-12-06"
   - name: "astrbot_plugin_bilibili"
     title: "astrbot_plugin_bilibili"
     description: null
     language: "Python"
     topics: []
-    stars_fact: 104
+    stars_fact: 105
     first_seen: null
     last_push: "2026-12-09"
   - name: "wav-spectrum-visualizer"
@@ -94,14 +102,6 @@ repos:
     stars_fact: 4
     first_seen: null
     last_push: "2024-12-09"
-  - name: "helloworld"
-    title: "helloworld"
-    description: "AstrBot Plugin Template"
-    language: "Python"
-    topics: []
-    stars_fact: 194
-    first_seen: null
-    last_push: "2026-12-06"
   - name: "astrbot_plugin_github_cards"
     title: "astrbot_plugin_github_cards"
     description: "根据群聊中 GitHub 相关链接自动发送 GitHub OpenGraph 图片"
@@ -130,6 +130,6 @@ repos:
 
 # Soulter
 
-33 pushes across 4 repositories on 16 active days in the last 90 days of public GitHub push activity.
+22 pushes across 2 repositories on 14 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Soulter

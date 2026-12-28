@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-27T07:12:21.940219+00:00"
 provenance:
   - "1a4e40e8e8763b4b"
-pushes_per_week: [3, 2, 7, 2, 0, 0, 0, 2, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 3, 6, 2, 0, 0, 2, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -103,9 +103,29 @@ repos:
       - "skills"
       - "slides"
       - "ui-design"
-    stars_fact: 32533
+    stars_fact: 32852
     first_seen: "2026-10-27T07:00:53.776131+00:00"
-    last_push: "2026-12-10"
+    last_push: "2026-12-25"
+  - name: "huashu-art-motion"
+    title: "huashu-art-motion"
+    description: "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。"
+    language: "JavaScript"
+    topics:
+      - "agent-skills"
+      - "animation"
+      - "claude-code"
+      - "claude-code-skills"
+      - "claude-skills"
+      - "codex"
+      - "explainer-video"
+      - "generative-art"
+      - "huashu-skills"
+      - "motion-graphics"
+      - "skills"
+      - "video"
+    stars_fact: 9115
+    first_seen: null
+    last_push: "2026-12-22"
   - name: "nuwa-skill"
     title: "nuwa-skill"
     description: "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks."
@@ -131,106 +151,64 @@ repos:
       - "persona"
       - "prompt-engineering"
       - "skills"
-    stars_fact: 40757
+    stars_fact: 41267
     first_seen: null
-    last_push: "2026-12-10"
-  - name: "huashu-art-motion"
-    title: "huashu-art-motion"
-    description: "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。"
-    language: "JavaScript"
-    topics:
-      - "agent-skills"
-      - "animation"
-      - "claude-code"
-      - "claude-code-skills"
-      - "claude-skills"
-      - "codex"
-      - "explainer-video"
-      - "generative-art"
-      - "huashu-skills"
-      - "motion-graphics"
-      - "skills"
-      - "video"
-    stars_fact: 8882
-    first_seen: null
-    last_push: "2026-12-11"
-  - name: "zhangxuefeng-skill"
-    title: "zhangxuefeng-skill"
-    description: "张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。"
+    last_push: "2026-12-25"
+  - name: "loop-engineering-orange-book"
+    title: "loop-engineering-orange-book"
+    description: "别再问我什么是 Loop Engineering — 橙皮书系列。A plain-language guide to loop engineering (中文 + English PDF). Free."
     language: null
     topics:
-      - "agent-skills"
-      - "career-planning"
-      - "claude-code"
-      - "claude-code-skills"
-      - "claude-skills"
-      - "codex"
-      - "cursor"
-      - "decision-making"
-      - "education"
-      - "gaokao"
-      - "gemini-cli"
-      - "hermes-agent"
-      - "huashu-skills"
-      - "mental-models"
-      - "nuwa-skill"
-      - "openclaw"
-      - "opencode"
-      - "persona"
-      - "prompt-engineering"
-      - "skills"
-    stars_fact: 10916
-    first_seen: null
-    last_push: "2026-10-13"
-  - name: "x-mentor-skill"
-    title: "x-mentor-skill"
-    description: "X导师.skill — 女娲的第一个「非人类」作品。蒸馏6位顶级X创作者方法论 + 开源算法数据，提炼完整的选题-写作-增长操作手册。Made with 女娲.skill"
-    language: null
-    topics:
-      - "agent-skills"
-      - "claude-code"
-      - "claude-code-skills"
-      - "claude-skills"
-      - "codex"
-      - "content-creation"
-      - "content-strategy"
-      - "cursor"
-      - "decision-making"
-      - "gemini-cli"
-      - "hermes-agent"
-      - "huashu-skills"
-      - "mental-models"
-      - "nuwa-skill"
-      - "openclaw"
-      - "opencode"
-      - "persona"
-      - "prompt-engineering"
-      - "skills"
-      - "twitter"
-    stars_fact: 1380
+      - "agentic-coding"
+      - "ai-agents"
+      - "ai-coding"
+      - "ebook"
+      - "guide"
+      - "loop-engineering"
+      - "orange-book"
+      - "pdf"
+      - "tutorial"
+    stars_fact: 1154
     first_seen: null
     last_push: "2026-12-08"
-  - name: "huashu-motion"
-    title: "huashu-motion"
-    description: "让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it."
-    language: "JavaScript"
+  - name: "huashu-report"
+    title: "huashu-report"
+    description: "机构级研究报告 Agent Skill · 规范从 2026 年顶级机构报告实物反向提炼，42 份采集／41 份进量化基线（Stanford/McKinsey/BCG/OpenAI/PwC/World Bank 等）· 六种报告原型 + 8 种图表模式 + 可复用生产流水线 · 跨 agent 通用"
+    language: "Python"
     topics:
       - "agent-skills"
-      - "animation"
+      - "claude-code"
+      - "claude-code-skills"
+      - "claude-skills"
+      - "consulting"
+      - "data-visualization"
+      - "huashu-skills"
+      - "report-generation"
+      - "research-report"
+      - "skills"
+    stars_fact: 523
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "huashu-weread"
+    title: "huashu-weread"
+    description: "微信读书高阶顾问 · 在官方 weread skill 之上加一层「读书顾问的工作流」· 书架+笔记交叉分析 · 4 个 workflow (advisor/path/alchemy/review) · Made by 花叔"
+    language: null
+    topics:
+      - "agent-skills"
+      - "book-notes"
       - "claude-code"
       - "claude-code-skills"
       - "claude-skills"
       - "codex"
-      - "explainer-video"
-      - "gsap"
+      - "cursor"
       - "huashu-skills"
-      - "launch-video"
-      - "motion-graphics"
+      - "openclaw"
+      - "reading"
       - "skills"
-      - "video"
-    stars_fact: 3778
+      - "weread"
+    stars_fact: 165
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-08-25"
 ---
 
 # alchaincyf

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "16a73b8e53c5832a"
-pushes_per_week: [0, 1, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 4, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -95,9 +95,25 @@ repos:
       - "rag"
       - "self-study"
       - "study-tools"
-    stars_fact: 40566
+    stars_fact: 40931
     first_seen: "2026-08-15T06:00:05.480011+00:00"
-    last_push: "2026-12-19"
+    last_push: "2026-12-26"
+  - name: "localpdf.io"
+    title: "localpdf.io"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 281
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "virgiliojr94"
+    title: "virgiliojr94"
+    description: "my profile README"
+    language: null
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-12-20"
   - name: "modulo-devops-11"
     title: "modulo-devops-11"
     description: null
@@ -122,26 +138,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-14"
-  - name: "book-to-skill-use-cases"
-    title: "book-to-skill-use-cases"
-    description: "Community use cases for book-to-skill — one line here, the full account in the author's own Gist. No generated skills, no book content."
-    language: null
-    topics:
-      - "agent-skills"
-      - "book-to-skill"
-      - "showcase"
-      - "use-cases"
-    stars_fact: 27
-    first_seen: null
-    last_push: "2026-09-15"
-  - name: "duolingo-ux-reference"
-    title: "duolingo-ux-reference"
-    description: "Unofficial UI/UX reference distilled from Duolingo's public design guidelines — an agent skill for frontend devs. Not affiliated with Duolingo."
-    language: null
-    topics: []
-    stars_fact: 11
-    first_seen: null
-    last_push: "2026-07-17"
 ---
 
 # virgiliojr94

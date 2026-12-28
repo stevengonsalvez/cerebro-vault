@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [7, 2, 5, 0, 2, 1, 1, 2, 3, 0, 0, 0, 0]
+pushes_per_week: [4, 5, 1, 2, 0, 2, 2, 3, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 23
+    pushes: 19
     distinct_repos: 1
-    active_days: 15
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.5333
-  repo_per_active_day: 0.0667
+  push_per_day: 1.5833
+  repo_per_active_day: 0.0833
   not_owned_ratio: 0.0000
   basename_concentration: 1.0000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 23
+    pushes: 19
     distinct_repos: 1
-    pushes_per_repo: 23.0000
-    active_days: 15
+    pushes_per_repo: 19.0000
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "codex-ci-concurrency-probe-20261211-2059"
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2026-12-26"
   - name: "telometto"
     title: "telometto"
     description: null
@@ -129,6 +129,6 @@ repos:
 
 # telometto
 
-23 pushes across 1 repository on 15 active days in the last 90 days of public GitHub push activity.
+19 pushes across 1 repository on 12 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/telometto

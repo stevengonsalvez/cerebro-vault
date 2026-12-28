@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "25bff0b4a0ece6bc"
-pushes_per_week: [7, 6, 6, 6, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [9, 5, 3, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 28
+    pushes: 25
     distinct_repos: 3
-    active_days: 19
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.4737
-  repo_per_active_day: 0.1579
+  push_per_day: 1.4706
+  repo_per_active_day: 0.1765
   not_owned_ratio: 0.0000
   basename_concentration: 0.3333
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 28
+    pushes: 25
     distinct_repos: 3
-    pushes_per_repo: 9.3333
-    active_days: 19
+    pushes_per_repo: 8.3333
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "claude-code-templates"
@@ -139,6 +139,6 @@ repos:
 
 # davila7
 
-28 pushes across 3 repositories on 19 active days in the last 90 days of public GitHub push activity.
+25 pushes across 3 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/davila7

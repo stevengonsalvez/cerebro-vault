@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [0, 0, 9, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 5, 5, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,34 @@ reasons:
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "revisiongate"
+    title: "revisiongate"
+    description: "RevisionGate"
+    language: "Python"
+    topics:
+      - "agent-hijack"
+      - "ai-radar"
+      - "intranet"
+      - "model-artifact"
+      - "revision-diff"
+      - "template-injection"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-25"
+  - name: "bioscope"
+    title: "bioscope"
+    description: "BioScope"
+    language: "Python"
+    topics:
+      - "agent"
+      - "ai-radar"
+      - "bioinformatics"
+      - "biomedical"
+      - "cn-local-private-llm"
+      - "protocol-scope"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-23"
   - name: "lianqiu-lake-royale"
     title: "lianqiu-lake-royale"
     description: "练秋湖 · 精英 | Three.js 多人开放世界游戏"
@@ -136,44 +164,6 @@ repos:
       - "python"
       - "token-accounting"
     stars_fact: 3
-    first_seen: null
-    last_push: "2026-12-11"
-  - name: "coverlock"
-    title: "coverlock"
-    description: "CoverLock 是给小红书图文创作者的封面套图 Skill：一次锁定账号级 style-pack，之后每帖封面自动继承同一视觉、尺寸永远合规、标题永远落在安全区，还能保留风格只重绘单张"
-    language: "Python"
-    topics:
-      - "ai-radar"
-      - "brand-consistency"
-      - "cli"
-      - "cover-design"
-      - "creator-tools"
-      - "image-generation"
-      - "python"
-      - "skill"
-      - "style-pack"
-      - "xiaohongshu"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-11"
-  - name: "attestload"
-    title: "attestload"
-    description: "AttestLoad 给每个 Skill 和 MCP server 装上可验证的 SBOM 与构建溯源签名，让 Coding Agent 在加载前拒绝任何未经签名的代码——信任从 star 数变成密码学事实。"
-    language: "TypeScript"
-    topics:
-      - "agent-security"
-      - "ai-radar"
-      - "attestation"
-      - "coding-agent"
-      - "cross-domain-supply-chain"
-      - "mcp"
-      - "provenance"
-      - "sbom"
-      - "security"
-      - "sigstore"
-      - "skill"
-      - "supply-chain"
-    stars_fact: 1
     first_seen: null
     last_push: "2026-12-11"
 ---

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [0, 0, 5, 3, 0, 0, 0, 0, 1, 0, 1, 0, 0]
+pushes_per_week: [0, 5, 3, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,50 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "dsh-extra-income"
+    title: "dsh-extra-income"
+    description: "DeepSeek Harness plugin that bundles the monetize skill: turn a career history into an honest, actionable side-income plan"
+    language: "Python"
+    topics:
+      - "agent-skills"
+      - "deepseek-harness"
+      - "dsh-plugin"
+      - "skills"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-17"
+  - name: "monetize-skill"
+    title: "monetize-skill"
+    description: "An Agent Skills package that turns your career history into an honest, actionable side-income plan / 把职业经历变成诚实、可执行的变现方案"
+    language: null
+    topics:
+      - "agent-skills"
+      - "ai-skills"
+      - "career-development"
+      - "claude-code"
+      - "claude-skills"
+      - "monetization"
+      - "side-hustle"
+      - "zcode"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-15"
+  - name: "HowTheyStar"
+    title: "HowTheyStar"
+    description: "Daily open-source discovery and evidence-based GitHub growth timelines"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-25"
+  - name: "paper-revise"
+    title: "paper-revise"
+    description: "英文论文降重与审校 Codex Skill · Offline side-by-side DOCX review, word-level diffs and local Word sync."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-22"
   - name: "interview-mate"
     title: "interview-mate"
     description: "🎯 AI Agent 驱动的面试训练系统：智能体教练 / 模拟面试 / 间隔重复 / 岗位雷达 / 简历工坊，零依赖本地运行"
@@ -110,46 +154,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-06"
-  - name: "pixel-idle-dungeon"
-    title: "pixel-idle-dungeon"
-    description: "余烬深渊 · Ember Abyss — 零构建像素风地下城挂机 RPG"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-15"
-  - name: "dsh-extra-income"
-    title: "dsh-extra-income"
-    description: "DeepSeek Harness plugin that bundles the monetize skill: turn a career history into an honest, actionable side-income plan"
-    language: "Python"
-    topics:
-      - "agent-skills"
-      - "deepseek-harness"
-      - "dsh-plugin"
-      - "skills"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-17"
-  - name: "lexiflow"
-    title: "lexiflow"
-    description: "本地优先的全能英语学习应用:沉浸阅读+SM-2+词书+AI 口语(BYO key),零构建零依赖"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-15"
-  - name: "dsh-readme-polish"
-    title: "dsh-readme-polish"
-    description: "DeepSeek Harness plugin that bundles the readme-polish skill: upgrade an existing README to the standard of top repos in its own ecosystem"
-    language: "Python"
-    topics:
-      - "agent-skills"
-      - "deepseek-harness"
-      - "dsh-plugin"
-      - "readme"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-17"
 ---
 
 # zhengqiuyang

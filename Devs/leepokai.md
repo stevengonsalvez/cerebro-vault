@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [22, 13, 10, 6, 10, 0, 0, 0, 1, 1, 2, 1, 0]
+pushes_per_week: [25, 9, 7, 14, 0, 0, 0, 1, 1, 0, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 66
+    pushes: 60
     distinct_repos: 9
-    active_days: 28
+    active_days: 25
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.3571
-  repo_per_active_day: 0.3214
+  push_per_day: 2.4000
+  repo_per_active_day: 0.3600
   not_owned_ratio: 0.2222
   basename_concentration: 0.3333
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 66
+    pushes: 60
     distinct_repos: 9
-    pushes_per_repo: 7.3333
-    active_days: 28
+    pushes_per_repo: 6.6667
+    active_days: 25
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 28 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Codync"
@@ -102,9 +102,9 @@ repos:
       - "open-source"
       - "rust"
       - "self-hosted"
-    stars_fact: 2744
+    stars_fact: 2813
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2026-12-26"
   - name: "jev-guard"
     title: "jev-guard"
     description: "Auto mode for every coding agent, built on Jev: risk-scores every tool call with session context (deny / ask / allow), flags prompt injection in results, checks skills and plugins. Claude Code, Codex, Copilot, Gemini, Cursor, pi, OpenCode, ACP."
@@ -120,7 +120,7 @@ repos:
       - "opencode"
       - "prompt-injection"
       - "security"
-    stars_fact: 162
+    stars_fact: 163
     first_seen: null
     last_push: "2026-10-02"
   - name: "codync-sandbox"
@@ -159,6 +159,6 @@ repos:
 
 # leepokai
 
-66 pushes across 9 repositories on 28 active days in the last 90 days of public GitHub push activity.
+60 pushes across 9 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/leepokai

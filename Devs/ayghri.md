@@ -3,14 +3,13 @@ login: "ayghri"
 name: null
 discovered_via: "vault"
 discovered_via_all:
-  - "fanout"
   - "vault"
 provenance_repos:
   - "ayghri/i-have-adhd"
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-19T07:06:46.025387+00:00"
+generated_at: "2026-12-27T07:12:21.940219+00:00"
 provenance:
   - "46f3c1d6124190bd"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -89,7 +88,7 @@ repos:
       - "claude-skills"
       - "developer-tools"
       - "productivity"
-    stars_fact: 67076
+    stars_fact: 67794
     first_seen: "2026-08-07T06:00:04.662798+00:00"
     last_push: "2026-12-10"
   - name: "qwantize"
@@ -100,7 +99,7 @@ repos:
       - "documentation"
     stars_fact: 7
     first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-23"
   - name: "pyremark42"
     title: "pyremark42"
     description: null
@@ -116,7 +115,7 @@ repos:
     topics: []
     stars_fact: 6
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2026-12-23"
   - name: "tweet_rss"
     title: "tweet_rss"
     description: null

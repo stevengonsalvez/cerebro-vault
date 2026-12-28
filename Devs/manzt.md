@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [5, 1, 8, 17, 1, 0, 0, 0, 0, 0, 2, 0, 0]
+pushes_per_week: [3, 6, 11, 10, 0, 0, 0, 0, 0, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 34
+    pushes: 32
     distinct_repos: 2
-    active_days: 12
+    active_days: 11
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.8333
-  repo_per_active_day: 0.1667
+  push_per_day: 2.9091
+  repo_per_active_day: 0.1818
   not_owned_ratio: 1.0000
   basename_concentration: 0.5000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 34
+    pushes: 32
     distinct_repos: 2
-    pushes_per_repo: 17.0000
-    active_days: 12
+    pushes_per_repo: 16.0000
+    active_days: 11
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "anywidget"
@@ -86,17 +86,25 @@ repos:
       - "marimo"
       - "python"
       - "widgets"
-    stars_fact: 960
+    stars_fact: 962
     first_seen: null
     last_push: "2026-11-06"
+  - name: "juv"
+    title: "juv"
+    description: "Create, manage, and run Jupyter notebooks with their dependencies"
+    language: "Python"
+    topics: []
+    stars_fact: 325
+    first_seen: null
+    last_push: "2026-12-18"
   - name: "marimo.nvim"
     title: "marimo.nvim"
     description: "a neovim client for marimo"
     language: "Lua"
     topics: []
-    stars_fact: 15
+    stars_fact: 16
     first_seen: null
-    last_push: "2026-12-08"
+    last_push: "2026-12-20"
   - name: "quak"
     title: "quak"
     description: "a scalable data profiler"
@@ -110,14 +118,6 @@ repos:
     stars_fact: 412
     first_seen: null
     last_push: "2026-07-17"
-  - name: "juv"
-    title: "juv"
-    description: "Create, manage, and run Jupyter notebooks with their dependencies"
-    language: "Python"
-    topics: []
-    stars_fact: 323
-    first_seen: null
-    last_push: "2026-12-18"
   - name: "numcodecs.js"
     title: "numcodecs.js"
     description: "Buffer compression and transformation codecs"
@@ -138,11 +138,11 @@ repos:
       - "zarr"
     stars_fact: 163
     first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-22"
 ---
 
 # manzt
 
-34 pushes across 2 repositories on 12 active days in the last 90 days of public GitHub push activity.
+32 pushes across 2 repositories on 11 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/manzt

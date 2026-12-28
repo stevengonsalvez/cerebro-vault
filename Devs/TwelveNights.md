@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [2, 0, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,71 +77,6 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "terraform-provider-hikvision"
-    title: "terraform-provider-hikvision"
-    description: "OpenTofu / Terraform provider for declaratively managing Hikvision NVRs and IP cameras via ISAPI"
-    language: "Go"
-    topics:
-      - "cctv"
-      - "go"
-      - "hikvision"
-      - "homelab"
-      - "infrastructure-as-code"
-      - "ip-camera"
-      - "isapi"
-      - "nvr"
-      - "opentofu"
-      - "opentofu-provider"
-      - "terraform"
-      - "terraform-provider"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-15"
-  - name: "ComfyUI-3D-rocm"
-    title: "ComfyUI-3D-rocm"
-    description: "Image to textured 3D asset in ComfyUI on AMD GPUs (ROCm, Windows + Linux): TripoSG and Hunyuan3D-2.1 PBR texturing nodes, no CUDA extensions"
-    language: "Python"
-    topics:
-      - "3d-generation"
-      - "amd"
-      - "amd-gpu"
-      - "comfyui"
-      - "comfyui-custom-nodes"
-      - "comfyui-nodes"
-      - "game-assets"
-      - "hunyuan3d"
-      - "image-to-3d"
-      - "pbr-texture"
-      - "radeon"
-      - "rocm"
-      - "triposg"
-      - "windows"
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-12-14"
-  - name: "TripoSG-rocm"
-    title: "TripoSG-rocm"
-    description: "TripoSG image-to-3D on AMD GPUs (ROCm, Linux and Windows): no CUDA-only dependencies, faster settings, works with current diffusers"
-    language: "Python"
-    topics:
-      - "3d-generation"
-      - "amd"
-      - "amd-gpu"
-      - "diffusers"
-      - "game-assets"
-      - "generative-ai"
-      - "image-to-3d"
-      - "mesh-generation"
-      - "pytorch"
-      - "radeon"
-      - "rocm"
-      - "sageattention"
-      - "text-to-3d"
-      - "triposg"
-      - "windows"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-14"
   - name: "Hunyuan3D-2.1-rocm"
     title: "Hunyuan3D-2.1-rocm"
     description: "Hunyuan3D-2.1 image-to-3D with PBR textures on AMD GPUs (ROCm, Linux and Windows): no CUDA/C++ extensions or Blender, texturing fits 16 GB"
@@ -166,32 +101,127 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-14"
-  - name: "ComfyUI-nunchaku-rocm"
-    title: "ComfyUI-nunchaku-rocm"
-    description: "ComfyUI nodes for Nunchaku 4-bit models on AMD GPUs (ROCm): FLUX.2 [klein], FLUX.1, Qwen-Image, Z-Image-Turbo, SDXL"
+  - name: "ComfyUI-3D-rocm"
+    title: "ComfyUI-3D-rocm"
+    description: "Image & sketch to PBR-textured 3D in ComfyUI on AMD GPUs (ROCm, Windows + Linux): TripoSG/Scribble, TripoSR, Step1X, Hunyuan3D-2.1 Paint, plus TRELLIS.2 & Pixal3D workflows — no CUDA extensions"
     language: "Python"
     topics:
+      - "3d-generation"
       - "amd"
+      - "amd-gpu"
       - "comfyui"
+      - "comfyui-custom-nodes"
       - "comfyui-nodes"
+      - "game-assets"
+      - "gltf"
+      - "hunyuan3d"
+      - "image-to-3d"
+      - "linux"
+      - "pbr-texture"
+      - "radeon"
+      - "rocm"
+      - "sketch-to-3d"
+      - "step1x-3d"
+      - "trellis"
+      - "triposg"
+      - "triposr"
+      - "windows"
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-12-19"
+  - name: "sops-age-agent"
+    title: "sops-age-agent"
+    description: "Cross-platform, zero-dependency RAM-only TTL key cache daemon for SOPS SOPS_AGE_KEY_CMD (Windows Named Pipes & Unix sockets)"
+    language: "Go"
+    topics:
+      - "1password"
+      - "age"
+      - "cli"
+      - "devops"
+      - "golang"
+      - "secrets"
+      - "security"
+      - "sops"
+      - "windows"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-19"
+  - name: "nunchaku-rocm"
+    title: "nunchaku-rocm"
+    description: "Quant ROCm (nunchaku-rocm) — 4-bit SVDQuant & calibrated INT4 diffusion on AMD Radeon & Instinct (ROCm/Triton): FLUX.1/2/3 [klein], Qwen-Image/2.1, Z-Image, SDXL, LoRA, offline INT4 calibration & ComfyUI nodes"
+    language: "Python"
+    topics:
+      - "4-bit"
+      - "amd"
+      - "amd-gpu"
+      - "comfyui"
+      - "diffusion-models"
       - "flux"
+      - "int4"
+      - "lora"
       - "nunchaku"
+      - "pytorch"
+      - "quant-rocm"
+      - "quantization"
       - "qwen-image"
+      - "radeon"
+      - "rocm"
+      - "sdxl"
+      - "svdquant"
+      - "text-to-image"
+      - "triton"
+      - "z-image"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "ComfyUI-nunchaku-rocm"
+    title: "ComfyUI-nunchaku-rocm"
+    description: "Quant ROCm (formerly Nunchaku ROCm) — ComfyUI nodes for 4-bit SVDQuant & calibrated INT4 models on AMD GPUs: FLUX.1/2/3 [klein], Qwen-Image/2.1, Z-Image, SDXL, LoRA & image editing"
+    language: "Python"
+    topics:
+      - "4-bit"
+      - "amd"
+      - "amd-gpu"
+      - "comfyui"
+      - "comfyui-custom-nodes"
+      - "comfyui-nodes"
+      - "diffusion-models"
+      - "flux"
+      - "image-editing"
+      - "int4"
+      - "lora"
+      - "nunchaku"
+      - "quant-rocm"
+      - "quantization"
+      - "qwen-image"
+      - "radeon"
       - "rocm"
       - "sdxl"
       - "svdquant"
       - "z-image"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-15"
-  - name: "SageAttention-rocm"
-    title: "SageAttention-rocm"
-    description: "SageAttention on AMD ROCm (Triton + native RDNA3 kernel), fork of thu-ml/SageAttention"
-    language: "Python"
-    topics: []
-    stars_fact: 3
+    last_push: "2026-12-19"
+  - name: "terraform-provider-hikvision"
+    title: "terraform-provider-hikvision"
+    description: "OpenTofu / Terraform provider for declaratively managing Hikvision NVRs and IP cameras via ISAPI"
+    language: "Go"
+    topics:
+      - "cctv"
+      - "go"
+      - "hikvision"
+      - "homelab"
+      - "infrastructure-as-code"
+      - "ip-camera"
+      - "isapi"
+      - "nvr"
+      - "opentofu"
+      - "opentofu-provider"
+      - "terraform"
+      - "terraform-provider"
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-15"
 ---
 
 # TwelveNights

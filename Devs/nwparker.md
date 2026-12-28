@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "0a8884baa5f55aa6"
   - "2a7f0fddd2dac162"
-pushes_per_week: [137, 130, 119, 117, 97, 0, 2, 13, 19, 2, 12, 7, 0]
+pushes_per_week: [160, 60, 121, 180, 0, 1, 12, 19, 2, 5, 11, 5, 0]
 windows:
   "7d":
     pushes: 0
@@ -25,29 +25,29 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 23
-    distinct_repos: 10
-    active_days: 11
-    repos_not_owned: 10
+    pushes: 21
+    distinct_repos: 9
+    active_days: 10
+    repos_not_owned: 9
     not_owned_basenames: 2
-    not_owned_owners: 10
+    not_owned_owners: 9
   "90d":
-    pushes: 655
-    distinct_repos: 36
-    active_days: 47
-    repos_not_owned: 35
+    pushes: 576
+    distinct_repos: 33
+    active_days: 44
+    repos_not_owned: 32
     not_owned_basenames: 5
-    not_owned_owners: 32
+    not_owned_owners: 29
 automation:
   state: "clear"
-  push_per_day: 13.9362
-  repo_per_active_day: 0.7660
-  not_owned_ratio: 0.9722
-  basename_concentration: 0.8889
+  push_per_day: 13.0909
+  repo_per_active_day: 0.7500
+  not_owned_ratio: 0.9697
+  basename_concentration: 0.8788
   shapes:
     - "fork_farm_third_party"
   shape_evidence:
-    - "basename concentration 0.8889 (32 of 36 repos share one basename), 35 not owned across 5 basenames — 5 of 5 sampled repos resolved; 5 fork somebody else's repo; upstreams: stablyai/orca"
+    - "basename concentration 0.8788 (29 of 33 repos share one basename), 32 not owned across 5 basenames — 5 of 5 sampled repos resolved; 5 fork somebody else's repo; upstreams: stablyai/orca"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance:
@@ -61,8 +61,8 @@ automation:
       - "abena07/orca"
       - "alksv1/orca"
       - "AmoabaKelvin/orca"
-      - "anajuliabit/orca"
       - "apple-ouyang/orca"
+      - "audichuang/orca"
     upstreams:
       - "stablyai/orca"
   prefilter: "rest_verified"
@@ -76,24 +76,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 23
-    distinct_repos: 10
-    pushes_per_repo: 2.3000
-    active_days: 11
-    repos_not_owned: 10
+    pushes: 21
+    distinct_repos: 9
+    pushes_per_repo: 2.3333
+    active_days: 10
+    repos_not_owned: 9
     not_owned_basenames: 2
-    not_owned_owners: 10
+    not_owned_owners: 9
   "90d":
-    pushes: 655
-    distinct_repos: 36
-    pushes_per_repo: 18.1944
-    active_days: 47
-    repos_not_owned: 35
+    pushes: 576
+    distinct_repos: 33
+    pushes_per_repo: 17.4545
+    active_days: 44
+    repos_not_owned: 32
     not_owned_basenames: 5
-    not_owned_owners: 32
+    not_owned_owners: 29
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 47 active days in 90d — pass"
+  - "activity: 44 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "orca-mirror"
@@ -148,6 +148,6 @@ repos:
 
 # nwparker
 
-655 pushes across 36 repositories on 47 active days in the last 90 days of public GitHub push activity.
+576 pushes across 33 repositories on 44 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nwparker

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [2, 0, 4, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [2, 3, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -122,7 +122,7 @@ repos:
       - "worktree"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-23"
   - name: "ieee-balance-bot"
     title: "ieee-balance-bot"
     description: "Two-wheeled self-balancing robot with ESP32-S3 firmware, physics simulator, and Python speech telemetry bridge"
@@ -148,7 +148,7 @@ repos:
       - "profile-readme"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-08"
+    last_push: "2026-12-20"
   - name: "proofx"
     title: "proofx"
     description: "Hunts counterexamples to number-theory conjectures and publishes seeded, replayable search ledgers."

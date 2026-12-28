@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "91526b8597b5b63d"
-pushes_per_week: [12, 3, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [5, 5, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 20
+    pushes: 13
     distinct_repos: 4
-    active_days: 9
+    active_days: 8
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.2222
-  repo_per_active_day: 0.4444
+  push_per_day: 1.6250
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.7500
   basename_concentration: 1.0000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 20
+    pushes: 13
     distinct_repos: 4
-    pushes_per_repo: 5.0000
-    active_days: 9
+    pushes_per_repo: 3.2500
+    active_days: 8
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 9 active days in 90d — pass"
+  - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "sub2api"
@@ -91,9 +91,9 @@ repos:
       - "crs"
       - "crs2"
       - "gemini"
-    stars_fact: 47740
+    stars_fact: 48171
     first_seen: "2026-08-23T06:00:02.900682+00:00"
-    last_push: "2026-12-19"
+    last_push: "2026-12-26"
   - name: "claude-relay-service"
     title: "claude-relay-service"
     description: "CRS-自建Claude Code镜像，一站式开源中转服务，让 Claude、OpenAI、Gemini、Droid 订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。"
@@ -109,9 +109,17 @@ repos:
       - "droid-cli"
       - "droid2api"
       - "gemini-cli"
-    stars_fact: 12873
+    stars_fact: 12891
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2026-12-26"
+  - name: "model-price-repo"
+    title: "model-price-repo"
+    description: "This repository stores model pricing files for CRS and sub2api projects. It synchronizes remote price files and allows custom price definitions for better flexibility."
+    language: "Python"
+    topics: []
+    stars_fact: 44
+    first_seen: null
+    last_push: "2026-12-26"
   - name: "lnmpr"
     title: "lnmpr"
     description: "lnmpr一键安装脚本"
@@ -128,14 +136,6 @@ repos:
     stars_fact: 22
     first_seen: null
     last_push: "2026-03-31"
-  - name: "model-price-repo"
-    title: "model-price-repo"
-    description: "This repository stores model pricing files for CRS and sub2api projects. It synchronizes remote price files and allows custom price definitions for better flexibility."
-    language: "Python"
-    topics: []
-    stars_fact: 42
-    first_seen: null
-    last_push: "2026-12-19"
   - name: "rsa-js-php"
     title: "rsa-js-php"
     description: "RSA demonstration of Javascript and PHP"
@@ -149,6 +149,6 @@ repos:
 
 # Wei-Shaw
 
-20 pushes across 4 repositories on 9 active days in the last 90 days of public GitHub push activity.
+13 pushes across 4 repositories on 8 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Wei-Shaw

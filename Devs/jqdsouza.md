@@ -8,12 +8,12 @@ discovered_via_all:
 provenance_repos:
   - "Asymptote-Labs/agent-beacon"
 admitted: true
-low_n: false
+low_n: true
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
-pushes_per_week: [4, 14, 17, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [14, 17, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 36
+    pushes: 32
     distinct_repos: 1
-    active_days: 6
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.0000
-  repo_per_active_day: 0.1667
+  push_per_day: 8.0000
+  repo_per_active_day: 0.2500
   not_owned_ratio: 1.0000
   basename_concentration: 1.0000
   shapes: []
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 36
+    pushes: 32
     distinct_repos: 1
-    pushes_per_repo: 36.0000
-    active_days: 6
+    pushes_per_repo: 32.0000
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 6 active days in 90d — pass"
+  - "activity: 4 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
   - name: "jqdsouza"
@@ -130,6 +130,6 @@ repos:
 
 # jqdsouza
 
-36 pushes across 1 repository on 6 active days in the last 90 days of public GitHub push activity.
+32 pushes across 1 repository on 4 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jqdsouza

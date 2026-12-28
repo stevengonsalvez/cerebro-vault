@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "cb8f252ccaaf10b0"
-pushes_per_week: [19, 30, 11, 5, 5, 2, 0, 0, 0, 1, 1, 0, 0]
+pushes_per_week: [40, 12, 1, 9, 0, 2, 0, 0, 1, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 74
+    pushes: 66
     distinct_repos: 3
-    active_days: 21
+    active_days: 18
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.5238
-  repo_per_active_day: 0.1429
+  push_per_day: 3.6667
+  repo_per_active_day: 0.1667
   not_owned_ratio: 1.0000
   basename_concentration: 0.3333
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 74
+    pushes: 66
     distinct_repos: 3
-    pushes_per_repo: 24.6667
-    active_days: 21
+    pushes_per_repo: 22.0000
+    active_days: 18
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "node-multi-server-chat"
@@ -153,6 +153,6 @@ repos:
 
 # cliffhall
 
-74 pushes across 3 repositories on 21 active days in the last 90 days of public GitHub push activity.
+66 pushes across 3 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cliffhall

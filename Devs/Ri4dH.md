@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-21T07:05:19.149898+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "8a80ff7a1f732ff5"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,39 @@ reasons:
   - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "ramgod"
+    title: "ramgod"
+    description: "Run Mixture-of-Experts LLMs bigger than your RAM on a Mac, 3–5× faster than llama.cpp"
+    language: "C++"
+    topics:
+      - "apple-silicon"
+      - "gpt-oss"
+      - "inference"
+      - "llama-cpp"
+      - "llm"
+      - "local-llm"
+      - "macos"
+      - "mixture-of-experts"
+      - "qwen3"
+    stars_fact: 9
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "dudcheck"
+    title: "dudcheck"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-25"
+  - name: "GcodeGuard"
+    title: "GcodeGuard"
+    description: "A safety firewall for 3D printers: checks every G-code command against the machine's physical limits before it runs."
+    language: "Python"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-06"
   - name: "budget-locker"
     title: "budget-locker"
     description: "Private personal finance tracker for iPhone, iPad and Mac. Your data stays on your devices."
@@ -120,51 +153,7 @@ repos:
       - "virtual-patching"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-19"
-  - name: "failtrace"
-    title: "failtrace"
-    description: "Stop guessing why CI failed. Reproduce it locally."
-    language: "Go"
-    topics:
-      - "ci"
-      - "cli"
-      - "debugging"
-      - "developer-tools"
-      - "github-actions"
-      - "golang"
-    stars_fact: 37
-    first_seen: "2026-11-19T07:00:47.104391+00:00"
-    last_push: "2026-11-19"
-  - name: "disablebar"
-    title: "disablebar"
-    description: "Turn off a flickering MacBook Pro Touch Bar with one click — and stop ghost touches. Menu bar app for macOS."
-    language: "Swift"
-    topics:
-      - "macbook-pro"
-      - "macos"
-      - "menubar-app"
-      - "swiftui"
-      - "touchbar"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-23"
-  - name: "ramgod"
-    title: "ramgod"
-    description: "Run Mixture-of-Experts LLMs bigger than your RAM on a Mac, 3–5× faster than llama.cpp"
-    language: "C++"
-    topics:
-      - "apple-silicon"
-      - "gpt-oss"
-      - "inference"
-      - "llama-cpp"
-      - "llm"
-      - "local-llm"
-      - "macos"
-      - "mixture-of-experts"
-      - "qwen3"
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-11-27"
+    last_push: "2026-12-24"
 ---
 
 # Ri4dH

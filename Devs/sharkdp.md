@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [10, 14, 6, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [16, 10, 3, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 31
+    pushes: 30
     distinct_repos: 7
-    active_days: 10
+    active_days: 9
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.1000
-  repo_per_active_day: 0.7000
+  push_per_day: 3.3333
+  repo_per_active_day: 0.7778
   not_owned_ratio: 0.5714
   basename_concentration: 0.4286
   shapes: []
@@ -65,60 +65,18 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 31
+    pushes: 30
     distinct_repos: 7
-    pushes_per_repo: 4.4286
-    active_days: 10
+    pushes_per_repo: 4.2857
+    active_days: 9
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 10 active days in 90d — pass"
+  - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "dbg-macro"
-    title: "dbg-macro"
-    description: "A dbg(…) macro for C++"
-    language: "C++"
-    topics:
-      - "cpp"
-      - "debugging"
-      - "macro"
-      - "pretty-printing"
-    stars_fact: 3243
-    first_seen: null
-    last_push: "2026-02-14"
-  - name: "hyperfine"
-    title: "hyperfine"
-    description: "A command-line benchmarking tool"
-    language: "Rust"
-    topics:
-      - "benchmark"
-      - "cli"
-      - "command-line"
-      - "rust"
-      - "terminal"
-      - "tool"
-    stars_fact: 29535
-    first_seen: null
-    last_push: "2026-11-01"
-  - name: "bat"
-    title: "bat"
-    description: "A cat(1) clone with wings."
-    language: "Rust"
-    topics:
-      - "cli"
-      - "command-line"
-      - "git"
-      - "hacktoberfest"
-      - "rust"
-      - "syntax-highlighting"
-      - "terminal"
-      - "tool"
-    stars_fact: 61909
-    first_seen: null
-    last_push: "2026-12-19"
   - name: "fd"
     title: "fd"
     description: "A simple, fast and user-friendly alternative to 'find'"
@@ -133,9 +91,67 @@ repos:
       - "search"
       - "terminal"
       - "tool"
-    stars_fact: 45482
+    stars_fact: 45641
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-24"
+  - name: "bat"
+    title: "bat"
+    description: "A cat(1) clone with wings."
+    language: "Rust"
+    topics:
+      - "cli"
+      - "command-line"
+      - "git"
+      - "hacktoberfest"
+      - "rust"
+      - "syntax-highlighting"
+      - "terminal"
+      - "tool"
+    stars_fact: 61936
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "hyperfine"
+    title: "hyperfine"
+    description: "A command-line benchmarking tool"
+    language: "Rust"
+    topics:
+      - "benchmark"
+      - "cli"
+      - "command-line"
+      - "rust"
+      - "terminal"
+      - "tool"
+    stars_fact: 29566
+    first_seen: null
+    last_push: "2026-11-01"
+  - name: "hexyl"
+    title: "hexyl"
+    description: "A command-line hex viewer"
+    language: "Rust"
+    topics:
+      - "binary-data"
+      - "command-line"
+      - "hexadecimal"
+      - "rust"
+      - "tool"
+    stars_fact: 10425
+    first_seen: null
+    last_push: "2026-04-30"
+  - name: "numbat"
+    title: "numbat"
+    description: "A statically typed programming language for scientific computations with first class support for physical dimensions and units"
+    language: "Rust"
+    topics:
+      - "calculator"
+      - "physics"
+      - "programming-language"
+      - "statically-typed"
+      - "terminal-based"
+      - "units"
+      - "web-app"
+    stars_fact: 2891
+    first_seen: null
+    last_push: "2026-10-11"
   - name: "pastel"
     title: "pastel"
     description: "A command-line tool to generate, analyze, convert and manipulate colors"
@@ -149,28 +165,13 @@ repos:
       - "rust"
       - "terminal"
       - "tool"
-    stars_fact: 6680
+    stars_fact: 6685
     first_seen: null
     last_push: "2026-05-01"
-  - name: "numbat"
-    title: "numbat"
-    description: "A statically typed programming language for scientific computations with first class support for physical dimensions and units"
-    language: "Rust"
-    topics:
-      - "calculator"
-      - "physics"
-      - "programming-language"
-      - "statically-typed"
-      - "terminal-based"
-      - "units"
-      - "web-app"
-    stars_fact: 2881
-    first_seen: null
-    last_push: "2026-10-11"
 ---
 
 # sharkdp
 
-31 pushes across 7 repositories on 10 active days in the last 90 days of public GitHub push activity.
+30 pushes across 7 repositories on 9 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/sharkdp

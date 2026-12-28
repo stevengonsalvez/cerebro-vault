@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [16, 0, 0, 0, 3, 0, 0, 1, 2, 0, 1, 2, 0]
+pushes_per_week: [2, 0, 0, 3, 0, 0, 0, 3, 0, 0, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 25
-    distinct_repos: 7
-    active_days: 11
+    pushes: 11
+    distinct_repos: 6
+    active_days: 8
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.2727
-  repo_per_active_day: 0.6364
-  not_owned_ratio: 0.4286
-  basename_concentration: 0.2857
+  push_per_day: 1.3750
+  repo_per_active_day: 0.7500
+  not_owned_ratio: 0.5000
+  basename_concentration: 0.3333
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 25
-    distinct_repos: 7
-    pushes_per_repo: 3.5714
-    active_days: 11
+    pushes: 11
+    distinct_repos: 6
+    pushes_per_repo: 1.8333
+    active_days: 8
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "opencode-dynamic-context-pruning"
@@ -82,7 +82,7 @@ repos:
     description: "Dynamic context pruning plugin for OpenCode - intelligently manages conversation context to optimize token usage"
     language: "TypeScript"
     topics: []
-    stars_fact: 4613
+    stars_fact: 4638
     first_seen: null
     last_push: "2026-12-03"
   - name: "opencode-vim"
@@ -90,7 +90,7 @@ repos:
     description: "Vim-style editing and conversation navigation for OpenCode. Edit prompts, select and copy text, and browse your chats—all from the keyboard."
     language: "TypeScript"
     topics: []
-    stars_fact: 100
+    stars_fact: 103
     first_seen: null
     last_push: "2026-11-19"
   - name: "oc-tps"
@@ -100,7 +100,15 @@ repos:
     topics: []
     stars_fact: 174
     first_seen: null
-    last_push: "2026-09-27"
+    last_push: "2026-12-22"
+  - name: "opencode-smart-title"
+    title: "opencode-smart-title"
+    description: "Auto-generate meaningful session titles for OpenCode conversations using AI"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 56
+    first_seen: null
+    last_push: "2025-12-25"
   - name: "opencode-claude-usage"
     title: "opencode-claude-usage"
     description: "OpenCode Desktop plugin that shows your Claude subscription usage"
@@ -109,14 +117,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-16"
-  - name: "opencode-smart-title"
-    title: "opencode-smart-title"
-    description: "Auto-generate meaningful session titles for OpenCode conversations using AI"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 57
-    first_seen: null
-    last_push: "2025-12-25"
   - name: "opencode-claude-agent"
     title: "opencode-claude-agent"
     description: "Experimental opencode plugin that runs Claude Code models through the Claude Agent SDK"
@@ -124,11 +124,11 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-18"
+    last_push: "2026-12-19"
 ---
 
 # Tarquinen
 
-25 pushes across 7 repositories on 11 active days in the last 90 days of public GitHub push activity.
+11 pushes across 6 repositories on 8 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Tarquinen

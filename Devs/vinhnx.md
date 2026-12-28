@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-27T07:12:21.940219+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [5, 2, 2, 3, 0, 0, 0, 0, 2, 0, 2, 0, 0]
+pushes_per_week: [6, 3, 0, 3, 0, 0, 0, 2, 0, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -92,9 +92,9 @@ repos:
       - "rust"
       - "tui"
       - "webmcp"
-    stars_fact: 934
+    stars_fact: 936
     first_seen: null
-    last_push: "2026-12-18"
+    last_push: "2026-12-25"
   - name: "Clendar"
     title: "Clendar"
     description: "Clendar - Minimal Calendar app. Written in SwiftUI."
@@ -118,7 +118,7 @@ repos:
       - "swiftui"
       - "watchos"
       - "widget"
-    stars_fact: 748
+    stars_fact: 749
     first_seen: null
     last_push: "2026-12-02"
   - name: "homebrew-tap"
@@ -128,7 +128,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-18"
+    last_push: "2026-12-24"
   - name: "tui-shimmer"
     title: "tui-shimmer"
     description: "Shimmer text effect for Ratatui"

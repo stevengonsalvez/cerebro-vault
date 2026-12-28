@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "9ee133e6f5024f08"
-pushes_per_week: [1, 2, 0, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 0, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,9 +82,25 @@ repos:
     description: "Benchmark for tracking model capability after release."
     language: "Python"
     topics: []
-    stars_fact: 2229
+    stars_fact: 2257
     first_seen: "2026-09-30T06:02:10.916514+00:00"
-    last_push: "2026-12-19"
+    last_push: "2026-12-26"
+  - name: "pinpull-support"
+    title: "pinpull-support"
+    description: "Help and privacy pages for Pin Pull: Flip Rescue"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "nemochonk-engine"
+    title: "nemochonk-engine"
+    description: "CUDA engine that runs NemoChonk-Nano-95B-A7B on 12 GB graphics cards"
+    language: "Cuda"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-23"
   - name: "china-gpu-tracker"
     title: "china-gpu-tracker"
     description: "Counting Nvidia B300 GPUs visible in public Chinese GitHub repositories"
@@ -116,22 +132,6 @@ repos:
     stars_fact: 251
     first_seen: null
     last_push: "2026-12-01"
-  - name: "livenerf-site"
-    title: "livenerf-site"
-    description: "LiveNerf: is Claude nerfed today? Daily pre-registered measurements."
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-18"
-  - name: "backrooms-support"
-    title: "backrooms-support"
-    description: "Support and privacy policy for Backrooms: Office Simulator (iOS)"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-06"
 ---
 
 # ninjahawk

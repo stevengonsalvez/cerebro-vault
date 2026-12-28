@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "4f795faf4eede06c"
-pushes_per_week: [0, 8, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-28"
   - name: "switch-case-studio"
     title: "switch-case-studio"
     description: "the studio site. react on vite, statically pre-rendered to 36 routes so it loads fast and google can read it without running any javascript."
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-24"
   - name: "fl-energy-savings-assistance-program"
     title: "fl-energy-savings-assistance-program"
     description: null

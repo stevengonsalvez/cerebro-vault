@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [199, 32, 7, 53, 31, 3, 0, 2, 15, 1, 2, 1, 0]
+pushes_per_week: [115, 35, 18, 67, 1, 2, 1, 15, 1, 2, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
-    distinct_repos: 4
-    active_days: 5
-    repos_not_owned: 4
-    not_owned_basenames: 4
-    not_owned_owners: 2
+    pushes: 4
+    distinct_repos: 3
+    active_days: 4
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 1
   "90d":
-    pushes: 346
-    distinct_repos: 77
-    active_days: 34
-    repos_not_owned: 74
-    not_owned_basenames: 69
+    pushes: 259
+    distinct_repos: 75
+    active_days: 31
+    repos_not_owned: 73
+    not_owned_basenames: 68
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 10.1765
-  repo_per_active_day: 2.2647
-  not_owned_ratio: 0.9610
-  basename_concentration: 0.0390
+  push_per_day: 8.3548
+  repo_per_active_day: 2.4194
+  not_owned_ratio: 0.9733
+  basename_concentration: 0.0400
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
-    distinct_repos: 4
-    pushes_per_repo: 1.2500
-    active_days: 5
-    repos_not_owned: 4
-    not_owned_basenames: 4
-    not_owned_owners: 2
+    pushes: 4
+    distinct_repos: 3
+    pushes_per_repo: 1.3333
+    active_days: 4
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 1
   "90d":
-    pushes: 346
-    distinct_repos: 77
-    pushes_per_repo: 4.4935
-    active_days: 34
-    repos_not_owned: 74
-    not_owned_basenames: 69
+    pushes: 259
+    distinct_repos: 75
+    pushes_per_repo: 3.4533
+    active_days: 31
+    repos_not_owned: 73
+    not_owned_basenames: 68
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 34 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "engineering-notes"
@@ -161,6 +161,6 @@ repos:
 
 # CybotTM
 
-346 pushes across 77 repositories on 34 active days in the last 90 days of public GitHub push activity.
+259 pushes across 75 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/CybotTM

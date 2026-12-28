@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [12, 6, 10, 7, 1, 2, 0, 0, 0, 0, 0, 1, 0]
+pushes_per_week: [13, 10, 5, 6, 1, 1, 0, 0, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 39
+    pushes: 37
     distinct_repos: 6
-    active_days: 19
+    active_days: 17
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.0526
-  repo_per_active_day: 0.3158
+  push_per_day: 2.1765
+  repo_per_active_day: 0.3529
   not_owned_ratio: 0.5000
   basename_concentration: 0.6667
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 39
+    pushes: 37
     distinct_repos: 6
-    pushes_per_repo: 6.5000
-    active_days: 19
+    pushes_per_repo: 6.1667
+    active_days: 17
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "gateway-api-bench"
@@ -130,6 +130,6 @@ repos:
 
 # howardjohn
 
-39 pushes across 6 repositories on 19 active days in the last 90 days of public GitHub push activity.
+37 pushes across 6 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/howardjohn

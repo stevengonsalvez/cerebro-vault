@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [12, 4, 3, 3, 1, 0, 0, 1, 1, 0, 0, 0, 0]
+pushes_per_week: [7, 2, 3, 2, 0, 0, 1, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 25
-    distinct_repos: 8
-    active_days: 16
+    pushes: 16
+    distinct_repos: 7
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.5625
-  repo_per_active_day: 0.5000
+  push_per_day: 1.2308
+  repo_per_active_day: 0.5385
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1250
+  basename_concentration: 0.1429
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,18 +65,26 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 25
-    distinct_repos: 8
-    pushes_per_repo: 3.1250
-    active_days: 16
+    pushes: 16
+    distinct_repos: 7
+    pushes_per_repo: 2.2857
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "cf-tempmail-api"
+    title: "cf-tempmail-api"
+    description: "Minimal, headless disposable email API on Cloudflare Workers, D1, and Email Routing."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-25"
   - name: "morphe-patches"
     title: "morphe-patches"
     description: "Yet another Morphe Patches"
@@ -92,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-18"
+    last_push: "2026-12-26"
   - name: "UnityFontSync"
     title: "UnityFontSync"
     description: "Configurable glyph fallback and TextMeshPro font synchronization for Unity Mono games."
@@ -108,7 +116,7 @@ repos:
     topics: []
     stars_fact: 6
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2026-12-25"
   - name: "pi-packages"
     title: "pi-packages"
     description: "Yet another Pi packages"
@@ -116,11 +124,11 @@ repos:
     topics: []
     stars_fact: 8
     first_seen: null
-    last_push: "2026-12-15"
+    last_push: "2026-12-24"
 ---
 
 # zeldrisho
 
-25 pushes across 8 repositories on 16 active days in the last 90 days of public GitHub push activity.
+16 pushes across 7 repositories on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/zeldrisho

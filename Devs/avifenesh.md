@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [175, 78, 99, 48, 21, 5, 1, 4, 6, 2, 2, 0, 0]
+pushes_per_week: [90, 90, 55, 57, 0, 6, 3, 7, 1, 3, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 441
-    distinct_repos: 57
-    active_days: 40
-    repos_not_owned: 29
-    not_owned_basenames: 29
+    pushes: 312
+    distinct_repos: 54
+    active_days: 37
+    repos_not_owned: 27
+    not_owned_basenames: 27
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 11.0250
-  repo_per_active_day: 1.4250
-  not_owned_ratio: 0.5088
-  basename_concentration: 0.0175
+  push_per_day: 8.4324
+  repo_per_active_day: 1.4595
+  not_owned_ratio: 0.5000
+  basename_concentration: 0.0185
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 441
-    distinct_repos: 57
-    pushes_per_repo: 7.7368
-    active_days: 40
-    repos_not_owned: 29
-    not_owned_basenames: 29
+    pushes: 312
+    distinct_repos: 54
+    pushes_per_repo: 5.7778
+    active_days: 37
+    repos_not_owned: 27
+    not_owned_basenames: 27
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 40 active days in 90d — pass"
+  - "activity: 37 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "myron"
@@ -170,6 +170,6 @@ repos:
 
 # avifenesh
 
-441 pushes across 57 repositories on 40 active days in the last 90 days of public GitHub push activity.
+312 pushes across 54 repositories on 37 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/avifenesh

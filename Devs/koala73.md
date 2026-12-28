@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "5fce3c914fe93bcc"
-pushes_per_week: [32, 42, 17, 27, 11, 3, 2, 4, 2, 0, 3, 0, 0]
+pushes_per_week: [35, 33, 17, 28, 2, 1, 5, 3, 0, 0, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,17 +29,17 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 143
-    distinct_repos: 2
-    active_days: 36
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 127
+    distinct_repos: 1
+    active_days: 33
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.9722
-  repo_per_active_day: 0.0556
-  not_owned_ratio: 0.5000
+  push_per_day: 3.8485
+  repo_per_active_day: 0.0303
+  not_owned_ratio: 0.0000
   basename_concentration: 1.0000
   shapes: []
   shape_evidence: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 143
-    distinct_repos: 2
-    pushes_per_repo: 71.5000
-    active_days: 36
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 127
+    distinct_repos: 1
+    pushes_per_repo: 127.0000
+    active_days: 33
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 36 active days in 90d — pass"
+  - "activity: 33 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "worldmonitor"
@@ -95,9 +95,25 @@ repos:
       - "osint"
       - "palantir"
       - "situation"
-    stars_fact: 95635
+    stars_fact: 96211
     first_seen: "2026-08-01T06:00:04.424073+00:00"
-    last_push: "2026-12-19"
+    last_push: "2026-12-26"
+  - name: "worldmonitor-hermes-plugin"
+    title: "worldmonitor-hermes-plugin"
+    description: "Source-aware global intelligence for Hermes via WorldMonitor MCP."
+    language: null
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-06"
+  - name: "worldmonitor-plugins"
+    title: "worldmonitor-plugins"
+    description: "World Monitor plugins for AI assistants. Mirrored from koala73/worldmonitor; edit there."
+    language: null
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-20"
   - name: "worldmonitor-antigravity"
     title: "worldmonitor-antigravity"
     description: "WorldMonitor plugin for Google Antigravity: live global intelligence MCP server and skills (MIT). Mirrored from koala73/worldmonitor/antigravity-plugin."
@@ -105,15 +121,15 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-12"
-  - name: "worldmonitor-plugins"
-    title: "worldmonitor-plugins"
-    description: "World Monitor plugins for AI assistants. Mirrored from koala73/worldmonitor; edit there."
+    last_push: "2026-12-20"
+  - name: "localscribe-releases"
+    title: "localscribe-releases"
+    description: "Signed macOS release binaries and Sparkle 2 appcast for Local Scribe (https://uselocalscribe.com)"
     language: null
     topics: []
-    stars_fact: 1
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-21"
   - name: "whoopskill"
     title: "whoopskill"
     description: "CLI to Get Whoop wearable data via Rest API, perfect for Agents to be taught as a SKILL"
@@ -122,26 +138,10 @@ repos:
     stars_fact: 48
     first_seen: null
     last_push: "2026-01-25"
-  - name: "worldmonitor-hermes-plugin"
-    title: "worldmonitor-hermes-plugin"
-    description: "Source-aware global intelligence for Hermes via WorldMonitor MCP."
-    language: null
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-06"
-  - name: "docs"
-    title: "docs"
-    description: null
-    language: "MDX"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-03-09"
 ---
 
 # koala73
 
-143 pushes across 2 repositories on 36 active days in the last 90 days of public GitHub push activity.
+127 pushes across 1 repository on 33 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/koala73

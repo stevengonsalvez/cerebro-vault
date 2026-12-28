@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [0, 0, 1, 23, 6, 1, 0, 2, 15, 3, 0, 0, 0]
+pushes_per_week: [0, 0, 8, 22, 0, 1, 1, 16, 1, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -102,9 +102,22 @@ repos:
       - "tsv"
       - "typescript"
       - "vscode-extension"
-    stars_fact: 15
+    stars_fact: 24
     first_seen: null
-    last_push: "2026-12-15"
+    last_push: "2026-12-24"
+  - name: "avpact"
+    title: "avpact"
+    description: "Declarative, inspectable, and verifiable media transformations."
+    language: "Rust"
+    topics:
+      - "agent-native"
+      - "ai-agents"
+      - "cli"
+      - "ffmpeg"
+      - "media-processing"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-20"
   - name: "sqrail"
     title: "sqrail"
     description: "A bounded SQL-on-files CLI for coding agents. SQL in, files out."
@@ -148,7 +161,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
+    last_push: "2026-12-23"
   - name: "pyropdf"
     title: "pyropdf"
     description: "Read, render, and edit PDFs in Python with a Rust core. Undo/redo, atomic transactions, and incremental saves. MIT licensed."
@@ -166,14 +179,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-12-09"
-  - name: "yhay81"
-    title: "yhay81"
-    description: "GitHub public profile"
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-17"
 ---
 
 # yhay81

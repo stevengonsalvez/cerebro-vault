@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [4, 0, 1, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 0, 3, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 11
+    pushes: 9
     distinct_repos: 5
-    active_days: 7
+    active_days: 6
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.5714
-  repo_per_active_day: 0.7143
+  push_per_day: 1.5000
+  repo_per_active_day: 0.8333
   not_owned_ratio: 0.2000
   basename_concentration: 0.2000
   shapes: []
@@ -65,18 +65,34 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 11
+    pushes: 9
     distinct_repos: 5
-    pushes_per_repo: 2.2000
-    active_days: 7
+    pushes_per_repo: 1.8000
+    active_days: 6
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 7 active days in 90d — pass"
+  - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "typst-ttrpg-template"
+    title: "typst-ttrpg-template"
+    description: "A Typst template for creating TTRPG documents"
+    language: "Typst"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "oss-tools"
+    title: "oss-tools"
+    description: "A mix of tooling and test harnesses used in various projects"
+    language: "Assembly"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-22"
   - name: "grottos-and-ghouls"
     title: "grottos-and-ghouls"
     description: null
@@ -84,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-23"
   - name: "testmaturin"
     title: "testmaturin"
     description: null
@@ -101,14 +117,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-17"
-  - name: "oss-tools"
-    title: "oss-tools"
-    description: "A mix of tooling and test harnesses used in various projects"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-10"
   - name: "boardgarden"
     title: "boardgarden"
     description: "tgamblin's boardfarm repo, built for testing RISC-V development boards with Labgrid and Forgejo Actions"
@@ -117,18 +125,10 @@ repos:
     stars_fact: 4
     first_seen: null
     last_push: "2026-12-17"
-  - name: "meta-testv"
-    title: "meta-testv"
-    description: "Yocto-based testing distro for (meta-)riscv, because Poky is a reference"
-    language: "C"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-15"
 ---
 
 # threexc
 
-11 pushes across 5 repositories on 7 active days in the last 90 days of public GitHub push activity.
+9 pushes across 5 repositories on 6 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/threexc

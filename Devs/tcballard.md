@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "c954be1eb1223fa4"
   - "eb166180687b6629"
-pushes_per_week: [20, 14, 16, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [21, 12, 11, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -31,18 +31,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 56
-    distinct_repos: 17
-    active_days: 19
+    pushes: 48
+    distinct_repos: 13
+    active_days: 16
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.9474
-  repo_per_active_day: 0.8947
-  not_owned_ratio: 0.0588
-  basename_concentration: 0.0588
+  push_per_day: 3.0000
+  repo_per_active_day: 0.8125
+  not_owned_ratio: 0.0769
+  basename_concentration: 0.0769
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 56
-    distinct_repos: 17
-    pushes_per_repo: 3.2941
-    active_days: 19
+    pushes: 48
+    distinct_repos: 13
+    pushes_per_repo: 3.6923
+    active_days: 16
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "omarchy-plugin-grokbot-desktop"
@@ -131,6 +131,6 @@ repos:
 
 # tcballard
 
-56 pushes across 17 repositories on 19 active days in the last 90 days of public GitHub push activity.
+48 pushes across 13 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tcballard

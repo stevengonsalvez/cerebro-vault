@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "422d724d1779eadb"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
+  - name: "gnat-optional-objects"
+    title: "gnat-optional-objects"
+    description: "Experimental GNAT implementation of the Ada proposal for optional objects (null or T) and 'Move: pointer-free recursive data structures"
+    language: "Ada"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-27"
   - name: "adi2"
     title: "adi2"
     description: "A modern GUI library for Ada: CSS styling, XML UI, SDL3"
@@ -93,7 +101,7 @@ repos:
       - "widgets"
     stars_fact: 65
     first_seen: "2026-08-25T06:00:02.050180+00:00"
-    last_push: "2026-12-01"
+    last_push: "2026-12-27"
   - name: "alire-index-gnat-llvm"
     title: "alire-index-gnat-llvm"
     description: "Alire index for the gnat_llvm toolchain (GNAT-LLVM, WebAssembly)"
@@ -119,14 +127,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-08"
-  - name: "gnat-optional-objects"
-    title: "gnat-optional-objects"
-    description: "Experimental GNAT implementation of the Ada proposal for optional objects (null or T) and 'Move: pointer-free recursive data structures"
-    language: "Ada"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-09"
   - name: "fresh-ada"
     title: "fresh-ada"
     description: "Ada, SPARK and Alire support for the Fresh editor: highlighting, Ada Language Server, Alire/GPR build and gnatprove commands"

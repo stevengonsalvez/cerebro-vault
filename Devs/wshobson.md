@@ -7,12 +7,12 @@ discovered_via_all:
 provenance_repos:
   - "wshobson/agents"
 admitted: true
-low_n: false
+low_n: true
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "31661aae5fd34dec"
-pushes_per_week: [15, 2, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0]
+pushes_per_week: [8, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 20
-    distinct_repos: 6
-    active_days: 7
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 2
+    pushes: 11
+    distinct_repos: 4
+    active_days: 4
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.8571
-  repo_per_active_day: 0.8571
+  push_per_day: 2.7500
+  repo_per_active_day: 1.0000
   not_owned_ratio: 0.5000
-  basename_concentration: 0.3333
+  basename_concentration: 0.2500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,74 +65,74 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 20
-    distinct_repos: 6
-    pushes_per_repo: 3.3333
-    active_days: 7
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 2
+    pushes: 11
+    distinct_repos: 4
+    pushes_per_repo: 2.7500
+    active_days: 4
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 7 active days in 90d — pass"
+  - "activity: 4 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos:
   - name: "agents"
     title: "agents"
-    description: "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals."
+    description: "Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals."
     language: "Python"
     topics:
       - "agent-skills"
       - "agentic-ai"
       - "ai-agents"
-      - "anthropic"
+      - "ai-tools"
       - "antigravity"
       - "claude"
       - "claude-code"
-      - "claude-code-marketplace"
       - "claude-code-plugin"
+      - "claude-code-skills"
       - "claude-skills"
+      - "code-review"
       - "codex"
+      - "codex-skills"
       - "coding-agents"
       - "cursor"
-      - "cursor-rules"
+      - "developer-tools"
       - "github-copilot"
-      - "mcp"
       - "multi-agent"
       - "opencode"
-      - "pi-coding-agent"
       - "subagents"
-    stars_fact: 43933
+    stars_fact: 44120
     first_seen: "2026-10-21T06:01:17.877066+00:00"
-    last_push: "2026-12-14"
+    last_push: "2026-12-25"
   - name: "maverick-mcp"
     title: "maverick-mcp"
-    description: "Stock market MCP server for Yahoo Finance data, technical analysis, portfolio tracking, and Python backtesting. Runs locally with no API key for core tools."
+    description: "Stock market MCP server with Yahoo Finance data for Claude, Codex, and Cursor. Look up options, earnings, and SEC filings, run stock screens and technical analysis, track a portfolio, and backtest trading strategies. Runs on your computer, and the core tools need no API key."
     language: "Python"
     topics:
       - "ai-agents"
-      - "anthropic"
       - "backtesting"
       - "claude"
-      - "fastmcp"
       - "finance"
       - "financial-analysis"
-      - "llm"
+      - "investing"
+      - "investment"
       - "mcp"
       - "mcp-server"
       - "model-context-protocol"
-      - "portfolio-tracking"
-      - "python"
+      - "portfolio-management"
+      - "quant"
       - "quantitative-finance"
       - "stock-analysis"
       - "stock-market"
-      - "stock-screening"
+      - "stock-screener"
       - "stocks"
       - "technical-analysis"
+      - "yahoo-finance"
       - "yfinance"
-    stars_fact: 745
+    stars_fact: 746
     first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-25"
   - name: "financial-chat"
     title: "financial-chat"
     description: "A financial chat application powered by LangChain, OpenBB, and Claude 3 Opus."
@@ -166,7 +166,7 @@ repos:
     topics: []
     stars_fact: 28
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-24"
   - name: "wshobson.github.io"
     title: "wshobson.github.io"
     description: "sethhobson.com — single-page personal site on GitHub Pages"
@@ -174,7 +174,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-24"
   - name: "minimax-dgx-spark"
     title: "minimax-dgx-spark"
     description: "MiniMax M2 inference server for NVIDIA DGX Spark"
@@ -193,6 +193,6 @@ repos:
 
 # wshobson
 
-20 pushes across 6 repositories on 7 active days in the last 90 days of public GitHub push activity.
+11 pushes across 4 repositories on 4 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/wshobson

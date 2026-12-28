@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-11T07:07:34.907277+00:00"
+generated_at: "2026-12-26T07:13:44.463535+00:00"
 provenance:
   - "09eeff563c884fd5"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -82,7 +82,7 @@ repos:
     description: "Claude Code skill: Generate file-by-file code tutorial websites for any repository with parallel agent teams"
     language: null
     topics: []
-    stars_fact: 30
+    stars_fact: 31
     first_seen: null
     last_push: "2026-03-13"
   - name: "sliding-window-protocols"

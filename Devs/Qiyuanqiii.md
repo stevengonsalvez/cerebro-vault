@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [5, 6, 8, 17, 0, 0, 4, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [8, 6, 8, 12, 0, 0, 5, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 41
+    pushes: 39
     distinct_repos: 4
-    active_days: 19
+    active_days: 17
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.1579
-  repo_per_active_day: 0.2105
+  push_per_day: 2.2941
+  repo_per_active_day: 0.2353
   not_owned_ratio: 0.5000
   basename_concentration: 0.2500
   shapes: []
@@ -65,18 +65,34 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 41
+    pushes: 39
     distinct_repos: 4
-    pushes_per_repo: 10.2500
-    active_days: 19
+    pushes_per_repo: 9.7500
+    active_days: 17
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "cwnu-fps"
+    title: "cwnu-fps"
+    description: "V0.0.1 地图 · 西华师范大学华凤校区外景三维地图 · cwnu-fps"
+    language: "Python"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-22"
+  - name: "aah-studio"
+    title: "aah-studio"
+    description: "A native Android coding agent that edits code, runs tests, and builds APKs on-device."
+    language: "Kotlin"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-26"
   - name: "super-swarm"
     title: "super-swarm"
     description: "Coordinate native agents in Codex, Qoder and DeepSeek Harness with a local task board, direct handoffs and independent review."
@@ -84,15 +100,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-19"
-  - name: "aah-studio"
-    title: "aah-studio"
-    description: "A native Android coding agent that edits code, runs tests, and builds APKs on-device."
-    language: "Kotlin"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-21"
+    last_push: "2026-12-26"
   - name: "Qiyuanqiii"
     title: "Qiyuanqiii"
     description: "Profile README · Go · AI Agents · Cybersecurity · Open Source"
@@ -100,7 +108,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-20"
+    last_push: "2026-12-27"
   - name: "ocr-behavior-review"
     title: "ocr-behavior-review"
     description: "An opt-in behavior contract and counterexample review policy for OpenCodeReview."
@@ -117,18 +125,10 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-09-18"
-  - name: "VulnGym-bv2-private"
-    title: "VulnGym-bv2-private"
-    description: "Private engineering repository for the VulnGym T1 x T2 B-v2 automation loop"
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-09-09"
 ---
 
 # Qiyuanqiii
 
-41 pushes across 4 repositories on 19 active days in the last 90 days of public GitHub push activity.
+39 pushes across 4 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Qiyuanqiii

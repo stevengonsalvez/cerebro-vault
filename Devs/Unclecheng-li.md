@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "135bded64aec62fb"
-pushes_per_week: [1, 7, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [6, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 10
+    pushes: 9
     distinct_repos: 4
-    active_days: 6
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.6667
-  repo_per_active_day: 0.6667
+  push_per_day: 1.8000
+  repo_per_active_day: 0.8000
   not_owned_ratio: 0.0000
   basename_concentration: 0.2500
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 10
+    pushes: 9
     distinct_repos: 4
-    pushes_per_repo: 2.5000
-    active_days: 6
+    pushes_per_repo: 2.2500
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 6 active days in 90d — pass"
+  - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "AI_Animation"
@@ -95,25 +95,9 @@ repos:
       - "prompt-engineering"
       - "skill"
       - "skills"
-    stars_fact: 1973
+    stars_fact: 2001
     first_seen: null
-    last_push: "2026-12-18"
-  - name: "AI-Animation-Skill"
-    title: "AI-Animation-Skill"
-    description: "使用 AI 生成 HTML 演示动画的工具集，让视频创作者能够快速将科普文本转换为炫酷的演示动画。"
-    language: "HTML"
-    topics:
-      - "css"
-      - "css3"
-      - "front-end"
-      - "html5"
-      - "html5-css3"
-      - "html5-css3-javascript"
-      - "javascript"
-      - "ppt"
-    stars_fact: 642
-    first_seen: null
-    last_push: "2026-04-16"
+    last_push: "2026-12-20"
   - name: "poc-lab"
     title: "poc-lab"
     description: "Recent CVE PoC & reproduction scripts. Focused on high-severity vulnerabilities across Linux kernel, Windows, macOS and more."
@@ -126,30 +110,9 @@ repos:
       - "python"
       - "python3"
       - "vulnerability"
-    stars_fact: 833
+    stars_fact: 836
     first_seen: null
     last_push: "2026-12-12"
-  - name: "cybersecurity-daily"
-    title: "cybersecurity-daily"
-    description: "网络安全日报—每日推送；Daily updated report on cybersecurity hotspots"
-    language: "HTML"
-    topics:
-      - "cybersecurity"
-      - "hacker-news"
-      - "html"
-      - "security"
-      - "vulnerability"
-    stars_fact: 142
-    first_seen: null
-    last_push: "2026-12-18"
-  - name: "note-skill"
-    title: "note-skill"
-    description: "生成手写笔记本风格的单文件 HTML 学习笔记。当用户需要将技术内容、漏洞分析、知识总结等转化为视觉精美的网页笔记时使用。"
-    language: "HTML"
-    topics: []
-    stars_fact: 214
-    first_seen: null
-    last_push: "2026-06-12"
   - name: "DeepSec"
     title: "DeepSec"
     description: "DeepSec — AI Security Offense & Defense Platform. Shield audits AI-generated code for hallucinated packages, missing safeguards & AI pattern errors in real time. Spear automates authorized penetration testing with 40+ skill packs, from recon to PoC."
@@ -178,10 +141,34 @@ repos:
     stars_fact: 529
     first_seen: null
     last_push: "2026-08-24"
+  - name: "market-predict-daily"
+    title: "market-predict-daily"
+    description: "市场预测日报：AI 每日盘后预测 T+1 方向与概率，次日行情自动记分、公开准确率与基线对比"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-25"
+  - name: "note-skill"
+    title: "note-skill"
+    description: "生成手写笔记本风格的单文件 HTML 学习笔记。当用户需要将技术内容、漏洞分析、知识总结等转化为视觉精美的网页笔记时使用。"
+    language: "HTML"
+    topics: []
+    stars_fact: 213
+    first_seen: null
+    last_push: "2026-06-12"
+  - name: "starlit.com"
+    title: "starlit.com"
+    description: "星伴公开项目主页：本地二次元角色聊天，Windows 与 Android 双端"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 30
+    first_seen: null
+    last_push: "2026-12-13"
 ---
 
 # Unclecheng-li
 
-10 pushes across 4 repositories on 6 active days in the last 90 days of public GitHub push activity.
+9 pushes across 4 repositories on 5 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Unclecheng-li

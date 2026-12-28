@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [9, 3, 7, 2, 3, 1, 0, 0, 0, 0, 4, 0, 0]
+pushes_per_week: [3, 5, 6, 4, 0, 1, 0, 0, 0, 1, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 29
+    pushes: 23
     distinct_repos: 12
-    active_days: 17
+    active_days: 15
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.7059
-  repo_per_active_day: 0.7059
+  push_per_day: 1.5333
+  repo_per_active_day: 0.8000
   not_owned_ratio: 0.1667
   basename_concentration: 0.0833
   shapes: []
@@ -65,18 +65,29 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 29
+    pushes: 23
     distinct_repos: 12
-    pushes_per_repo: 2.4167
-    active_days: 17
+    pushes_per_repo: 1.9167
+    active_days: 15
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 17 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "astrbot_plugin_simple_long_memory"
+    title: "astrbot_plugin_simple_long_memory"
+    description: "为 AstrBot 提供简易的长期记忆能力，基于内置知识库实现用户偏好、历史交互和重要事实的记忆存储与召回。"
+    language: "Python"
+    topics:
+      - "astrbot-plugin"
+      - "long-term-memory"
+      - "memory"
+    stars_fact: 25
+    first_seen: null
+    last_push: "2026-12-18"
   - name: "astrbot_plugin_ctx"
     title: "astrbot_plugin_ctx"
     description: "在 AstrBot /stats 中显示当前上下文窗口占用"
@@ -113,7 +124,7 @@ repos:
       - "minimax-search"
     stars_fact: 10
     first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-22"
   - name: "astrbot_plugin_tencent_channel_community"
     title: "astrbot_plugin_tencent_channel_community"
     description: "通过腾讯频道官方接口管理 QQ 频道。"
@@ -132,20 +143,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-10"
-  - name: "astrbot_plugin_qqoffice_expand"
-    title: "astrbot_plugin_qqoffice_expand"
-    description: "扩展缺失QQ官方bot能力"
-    language: "Python"
-    topics:
-      - "astrbot-plugin"
-      - "qqbot"
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-12-10"
 ---
 
 # piexian
 
-29 pushes across 12 repositories on 17 active days in the last 90 days of public GitHub push activity.
+23 pushes across 12 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/piexian

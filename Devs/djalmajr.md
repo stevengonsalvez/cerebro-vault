@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [27, 13, 13, 12, 6, 1, 0, 0, 2, 0, 0, 1, 0]
+pushes_per_week: [22, 16, 7, 12, 0, 1, 0, 2, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 75
+    pushes: 61
     distinct_repos: 10
-    active_days: 28
+    active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.6786
-  repo_per_active_day: 0.3571
+  push_per_day: 2.5417
+  repo_per_active_day: 0.4167
   not_owned_ratio: 0.0000
   basename_concentration: 0.1000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 75
+    pushes: 61
     distinct_repos: 10
-    pushes_per_repo: 7.5000
-    active_days: 28
+    pushes_per_repo: 6.1000
+    active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 28 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "e2e-tauri"
@@ -136,6 +136,6 @@ repos:
 
 # djalmajr
 
-75 pushes across 10 repositories on 28 active days in the last 90 days of public GitHub push activity.
+61 pushes across 10 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/djalmajr

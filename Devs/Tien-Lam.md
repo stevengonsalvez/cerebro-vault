@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "716cf9e2237ac9db"
-pushes_per_week: [0, 12, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [12, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "lg-tv-launcher"
+    title: "lg-tv-launcher"
+    description: "Inputs-focused launcher for LG TVs, run through Glasshouse"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-26"
   - name: "LaunchDeck"
     title: "LaunchDeck"
     description: "Xbox Game Bar widget that launches apps, URLs, and Store apps from a configurable tile grid overlay"
@@ -90,7 +98,7 @@ repos:
       - "xbox-game-bar"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-10-08"
+    last_push: "2026-12-26"
   - name: "time-to-local"
     title: "time-to-local"
     description: "Private timezone converter that works offline. Paste a message, convert times to your timezone, and keep your text on your device."
@@ -98,7 +106,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-10-16"
+    last_push: "2026-12-25"
   - name: "context-switch-game"
     title: "context-switch-game"
     description: "A terminal-first game about managing fictional coding agents"
@@ -130,14 +138,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-05-29"
-  - name: "Room-Booking"
-    title: "Room-Booking"
-    description: "A redesign of the UTS room booking system on iOS"
-    language: "Swift"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2023-01-11"
 ---
 
 # Tien-Lam

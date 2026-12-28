@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [25, 2, 4, 6, 1, 0, 0, 0, 9, 0, 4, 0, 0]
+pushes_per_week: [6, 4, 5, 4, 0, 0, 0, 8, 1, 2, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
+    pushes: 4
     distinct_repos: 2
-    active_days: 5
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 51
+    pushes: 32
     distinct_repos: 6
-    active_days: 22
+    active_days: 19
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.3182
-  repo_per_active_day: 0.2727
+  push_per_day: 1.6842
+  repo_per_active_day: 0.3158
   not_owned_ratio: 0.8333
   basename_concentration: 0.1667
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
+    pushes: 4
     distinct_repos: 2
-    pushes_per_repo: 2.5000
-    active_days: 5
+    pushes_per_repo: 2.0000
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 51
+    pushes: 32
     distinct_repos: 6
-    pushes_per_repo: 8.5000
-    active_days: 22
+    pushes_per_repo: 5.3333
+    active_days: 19
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "free-one-api"
@@ -98,17 +98,17 @@ repos:
       - "revchatgpt"
       - "reverse-engineering"
       - "tongyiqianwen"
-    stars_fact: 972
+    stars_fact: 978
     first_seen: null
     last_push: "2026-11-21"
-  - name: "RockChinQ"
-    title: "RockChinQ"
-    description: null
-    language: null
+  - name: "harhub"
+    title: "harhub"
+    description: "Your private vault for Agent Harness assets, including Skills, MCPs and rules. 🤩📚 Self-hostable skills hub for everyone: yourself, your team, even your family."
+    language: "TypeScript"
     topics: []
-    stars_fact: 19
+    stars_fact: 3
     first_seen: null
-    last_push: "2026-10-22"
+    last_push: "2026-08-07"
   - name: "WebwlkrPlugin"
     title: "WebwlkrPlugin"
     description: "LangBot 项目的WebPilot插件，为其提供联网支持 | 让 ChatGPT 联网"
@@ -117,9 +117,17 @@ repos:
       - "chatgpt"
       - "plugin"
       - "webpilot"
-    stars_fact: 44
+    stars_fact: 45
     first_seen: null
     last_push: "2023-08-11"
+  - name: "RockChinQ"
+    title: "RockChinQ"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 19
+    first_seen: null
+    last_push: "2026-12-24"
   - name: "revLibs"
     title: "revLibs"
     description: "【已弃用】ChatGPT、Claude QQ 机器人，以插件形式为 QChatGPT 项目接入ChatGPT、Claude、Bard、gpt4free等接口的逆向工程库"
@@ -146,18 +154,10 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-13"
-  - name: "blog"
-    title: "blog"
-    description: "Personal blog powered by Hugo"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-11"
 ---
 
 # RockChinQ
 
-51 pushes across 6 repositories on 22 active days in the last 90 days of public GitHub push activity.
+32 pushes across 6 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/RockChinQ

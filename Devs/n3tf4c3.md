@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-24T07:12:12.144403+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [2, 1, 10, 6, 1, 0, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [1, 5, 6, 6, 0, 0, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 21
-    distinct_repos: 7
-    active_days: 12
+    pushes: 19
+    distinct_repos: 6
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.7500
-  repo_per_active_day: 0.5833
+  push_per_day: 1.9000
+  repo_per_active_day: 0.6000
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1429
+  basename_concentration: 0.1667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,83 +65,101 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 21
-    distinct_repos: 7
-    pushes_per_repo: 3.0000
-    active_days: 12
+    pushes: 19
+    distinct_repos: 6
+    pushes_per_repo: 3.1667
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "awikabot"
-    title: "awikabot"
-    description: "Agentes autônomos de IA"
-    language: "Rust"
-    topics: []
+  - name: "riscote"
+    title: "riscote"
+    description: "Browser-based drawing and sketching game"
+    language: "HTML"
+    topics:
+      - "browser-game"
+      - "game"
+      - "html"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-18"
-  - name: "tokenbar"
-    title: "tokenbar"
-    description: "Cota das assinaturas Claude, Codex e Antigravity na bandeja do Windows"
+    last_push: "2026-12-26"
+  - name: "trukenza"
+    title: "trukenza"
+    description: "Browser-based 3D multiplayer Truco card game"
     language: "TypeScript"
     topics:
-      - "ai"
-      - "system-tray"
+      - "3d"
+      - "card-game"
+      - "docker"
+      - "multiplayer"
       - "typescript"
-      - "windows"
-    stars_fact: 3
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-11-24"
+    last_push: "2026-12-25"
+  - name: "afetilu"
+    title: "afetilu"
+    description: "Local-first daily routine tracker for families of autistic individuals"
+    language: "TypeScript"
+    topics:
+      - "accessibility"
+      - "autism"
+      - "local-first"
+      - "routine-tracker"
+      - "typescript"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-25"
   - name: "datfrag"
     title: "datfrag"
-    description: "Advanced Storage Utility"
+    description: "Windows storage analyzer with folder maps, daily volume snapshots, build-spike tracking, and NTFS rollback"
     language: "PowerShell"
-    topics: []
+    topics:
+      - "csharp"
+      - "disk-usage"
+      - "ntfs"
+      - "powershell"
+      - "storage"
+      - "windows"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-03"
-  - name: "n3tf4c3"
-    title: "n3tf4c3"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-11"
+    last_push: "2026-12-20"
   - name: "bytehalt"
     title: "bytehalt"
-    description: "Windows Drive & Folder Security"
+    description: "Automatic BitLocker drive locker and folder security utility for Windows"
     language: "Rust"
     topics:
       - "bitlocker"
+      - "encryption"
+      - "powershell"
       - "rust"
       - "security"
       - "windows"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-20"
   - name: "netlane"
     title: "netlane"
-    description: "Diagnóstico de rede com IA para Windows"
+    description: "AI-assisted network diagnostics and packet inspection tool for Windows"
     language: "Rust"
     topics:
       - "ai"
+      - "diagnostics"
       - "networking"
       - "pcap"
       - "rust"
       - "windows"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-25"
 ---
 
 # n3tf4c3
 
-21 pushes across 7 repositories on 12 active days in the last 90 days of public GitHub push activity.
+19 pushes across 6 repositories on 10 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/n3tf4c3

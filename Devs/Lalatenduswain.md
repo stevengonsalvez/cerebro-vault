@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+generated_at: "2026-12-26T07:13:44.463535+00:00"
 provenance:
   - "234088bc43763aa2"
 pushes_per_week: [1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0]
@@ -77,6 +77,14 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "uninstall-libreoffice"
+    title: "uninstall-libreoffice"
+    description: "Completely uninstall LibreOffice from Ubuntu/Debian (APT + Snap) with one script"
+    language: "Shell"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-07-13"
   - name: "Open-Source-Alternatives-to-Microsoft-Entra-Conditional-Access-and-Intune"
     title: "Open-Source-Alternatives-to-Microsoft-Entra-Conditional-Access-and-Intune"
     description: null
@@ -118,14 +126,6 @@ repos:
     stars_fact: 15
     first_seen: null
     last_push: "2026-06-03"
-  - name: "poweroff-remote"
-    title: "poweroff-remote"
-    description: "Android app to power servers off over SSH and back on with Wake-on-LAN, credentials encrypted on-device"
-    language: "Kotlin"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-22"
 ---
 
 # Lalatenduswain

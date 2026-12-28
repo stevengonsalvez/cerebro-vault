@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-23T07:06:35.705985+00:00"
+generated_at: "2026-12-28T07:14:08.301901+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [2, 1, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -82,9 +82,36 @@ reasons:
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "remote-controlled-man.github.io"
+    title: "remote-controlled-man.github.io"
+    description: "Steven Huang — projects, agent harnesses, evaluation, and notes"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-25"
+  - name: "roborundiff"
+    title: "roborundiff"
+    description: "Offline regression testing for robot agents. Compare two evaluation runs, catch false success claims and find regressions hidden by unchanged success rates."
+    language: "Python"
+    topics:
+      - "cli"
+      - "embodied-ai"
+      - "libero"
+      - "policy-evaluation"
+      - "python"
+      - "regression-testing"
+      - "robot-agents"
+      - "robot-learning"
+      - "robot-use"
+      - "robotics"
+      - "robotwin"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-24"
   - name: "skillfit"
     title: "skillfit"
-    description: "A/B testing for agent configuration: paired evaluation of Skills, rules and MCP setups, with deterministic verifiers and replayable evidence."
+    description: "A/B test agent Skills in Codex CLI, Claude Code and Kimi Code. Compare two versions on the same tasks and catch regressions before you merge."
     language: "TypeScript"
     topics:
       - "ab-testing"
@@ -99,15 +126,28 @@ repos:
       - "mcp"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-12-17"
-  - name: "remote-controlled-man.github.io"
-    title: "remote-controlled-man.github.io"
-    description: "Steven Huang — projects, agent harnesses, evaluation, and notes"
-    language: "CSS"
+    last_push: "2026-12-24"
+  - name: "opencode-mcp-output"
+    title: "opencode-mcp-output"
+    description: "Preserve MCP text, images and structured results in OpenCode. Includes compatibility tests and measured token overhead."
+    language: "Python"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-26"
+    last_push: "2026-12-23"
+  - name: "mcp-output-probe"
+    title: "mcp-output-probe"
+    description: "Trace text, PNG images and JSON from MCP tool results into Codex and OpenCode model requests. Includes a reproducible 12-case study."
+    language: "Python"
+    topics:
+      - "codex"
+      - "mcp"
+      - "model-context-protocol"
+      - "opencode"
+      - "reproducibility"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-21"
   - name: "remote-controlled-man"
     title: "remote-controlled-man"
     description: "Steven Huang | Agent systems, evaluation, and LLM post-training | HKU"
@@ -115,30 +155,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-15"
-  - name: "device-agent-arena"
-    title: "device-agent-arena"
-    description: "Auditable benchmark, post-training pipeline, and compound-agent harness for stateful Chinese tool-use agents."
-    language: "Python"
-    topics:
-      - "agent-benchmark"
-      - "function-calling"
-      - "llm-agent"
-      - "post-training"
-      - "python"
-      - "qlora"
-      - "tool-use"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-10"
-  - name: "llm-paper-wiki"
-    title: "llm-paper-wiki"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-18"
+    last_push: "2026-12-23"
 ---
 
 # remote-controlled-man
