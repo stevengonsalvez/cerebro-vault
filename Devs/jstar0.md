@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [3, 5, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [22, 35, 13, 6, 1, 1, 1, 6, 4, 2, 5, 19, 85]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 9
+    pushes: 98
     distinct_repos: 6
     active_days: 7
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "30d":
+    pushes: 111
+    distinct_repos: 13
+    active_days: 13
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "90d":
+    pushes: 200
+    distinct_repos: 46
+    active_days: 33
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.2857
-  repo_per_active_day: 0.8571
-  not_owned_ratio: 0.0000
-  basename_concentration: 0.1667
+  push_per_day: 6.0606
+  repo_per_active_day: 1.3939
+  not_owned_ratio: 0.0652
+  basename_concentration: 0.0435
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,34 +49,68 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 9
+    pushes: 98
     distinct_repos: 6
-    pushes_per_repo: 1.5000
+    pushes_per_repo: 16.3333
     active_days: 7
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "30d":
+    pushes: 111
+    distinct_repos: 13
+    pushes_per_repo: 8.5385
+    active_days: 13
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "90d":
+    pushes: 200
+    distinct_repos: 46
+    pushes_per_repo: 4.3478
+    active_days: 33
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 7 active days in 90d — pass"
+  - "activity: 33 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "soseek"
+    title: "soseek"
+    description: "Web search for AI agents. Combine results from multiple services, read relevant passages, and get answers with sources."
+    language: "Go"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-27"
+  - name: "codexfold"
+    title: "codexfold"
+    description: "Local-first deduplication and transparent storage for Codex sessions"
+    language: "Go"
+    topics:
+      - "codex"
+      - "content-addressable-storage"
+      - "deduplication"
+      - "filesystem"
+      - "fskit"
+      - "fuse"
+      - "golang"
+      - "jsonl"
+      - "local-first"
+      - "macos"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-28"
+  - name: "PrivateRelayLab"
+    title: "PrivateRelayLab"
+    description: "A source-available macOS research tool for iCloud Private Relay region behavior"
+    language: "Swift"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-07-27"
   - name: "magpie-candy-guard"
     title: "magpie-candy-guard"
     description: "Magpie plugin: check each Codex/ChatGPT subscription with a fixed-answer puzzle and turn off accounts that keep failing it"
@@ -85,14 +119,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-15"
-  - name: "PrivateRelayLab"
-    title: "PrivateRelayLab"
-    description: "A source-available macOS research tool for iCloud Private Relay region behavior"
-    language: "Swift"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-07-27"
   - name: "peer-work"
     title: "peer-work"
     description: "An agent skill for working with another model as a peer."
@@ -109,28 +135,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-09"
-  - name: "jstar0"
-    title: "jstar0"
-    description: "Profile of My GitHub Account."
-    language: "TypeScript"
-    topics:
-      - "config"
-      - "github-config"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-20"
-  - name: "slotforge"
-    title: "slotforge"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-02"
 ---
 
 # jstar0
 
-9 pushes across 6 repositories on 7 active days in the last 90 days of public GitHub push activity.
+200 pushes across 46 repositories on 33 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jstar0

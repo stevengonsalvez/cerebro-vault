@@ -8,11 +8,11 @@ provenance_repos:
   - "agavra/tuicr"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [17, 15, 2, 8, 1, 1, 0, 1, 0, 1, 0, 0, 0]
+pushes_per_week: [102, 106, 29, 63, 236, 75, 45, 57, 74, 97, 62, 43, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 226
+    distinct_repos: 28
+    active_days: 22
+    repos_not_owned: 17
+    not_owned_basenames: 17
+    not_owned_owners: 4
   "90d":
-    pushes: 46
-    distinct_repos: 14
-    active_days: 21
-    repos_not_owned: 7
-    not_owned_basenames: 7
-    not_owned_owners: 3
+    pushes: 989
+    distinct_repos: 41
+    active_days: 77
+    repos_not_owned: 24
+    not_owned_basenames: 20
+    not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 2.1905
-  repo_per_active_day: 0.6667
-  not_owned_ratio: 0.5000
-  basename_concentration: 0.1429
+  push_per_day: 12.8442
+  repo_per_active_day: 0.5325
+  not_owned_ratio: 0.5854
+  basename_concentration: 0.1220
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,78 +57,30 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 226
+    distinct_repos: 28
+    pushes_per_repo: 8.0714
+    active_days: 22
+    repos_not_owned: 17
+    not_owned_basenames: 17
+    not_owned_owners: 4
   "90d":
-    pushes: 46
-    distinct_repos: 14
-    pushes_per_repo: 3.2857
-    active_days: 21
-    repos_not_owned: 7
-    not_owned_basenames: 7
-    not_owned_owners: 3
+    pushes: 989
+    distinct_repos: 41
+    pushes_per_repo: 24.1220
+    active_days: 77
+    repos_not_owned: 24
+    not_owned_basenames: 20
+    not_owned_owners: 8
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 77 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "vtmux-apt"
-    title: "vtmux-apt"
-    description: "APT repository for vtmux (Ubuntu 22.04+, Debian 12+)"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-21"
-  - name: "homebrew-tap"
-    title: "homebrew-tap"
-    description: "Homebrew tap for martintrojer"
-    language: "Ruby"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-21"
-  - name: "vtmux"
-    title: "vtmux"
-    description: "Drop-in tmux replacement. Modern stack. Better rendering. Live upgrades."
-    language: "Rust"
-    topics: []
-    stars_fact: 30
-    first_seen: null
-    last_push: "2026-12-20"
-  - name: "vecgrep"
-    title: "vecgrep"
-    description: "Semantic grep — like ripgrep, but with vector search"
-    language: "Rust"
-    topics: []
-    stars_fact: 13
-    first_seen: null
-    last_push: "2026-11-12"
-  - name: "earq"
-    title: "earq"
-    description: "headphone EQ that learns your ears, and how you hear."
-    language: "Swift"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-03"
-  - name: "jj-fugitive"
-    title: "jj-fugitive"
-    description: "A Neovim plugin that brings vim-fugitive-style version control integration for Jujutsu (jj)."
-    language: "Lua"
-    topics: []
-    stars_fact: 10
-    first_seen: null
-    last_push: "2026-04-09"
+repos: []
 ---
 
 # martintrojer
 
-46 pushes across 14 repositories on 21 active days in the last 90 days of public GitHub push activity.
+989 pushes across 41 repositories on 77 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/martintrojer

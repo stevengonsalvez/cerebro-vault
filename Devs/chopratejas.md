@@ -10,39 +10,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "668711a6e1072822"
   - "73468cde177ddae6"
-pushes_per_week: [8, 17, 1, 4, 0, 0, 0, 1, 0, 1, 0, 0, 0]
+pushes_per_week: [52, 225, 43, 57, 37, 0, 34, 30, 39, 115, 75, 152, 39]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 43
+    distinct_repos: 3
+    active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
-  "90d":
-    pushes: 32
-    distinct_repos: 2
-    active_days: 11
+  "30d":
+    pushes: 407
+    distinct_repos: 5
+    active_days: 27
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
+  "90d":
+    pushes: 898
+    distinct_repos: 10
+    active_days: 71
+    repos_not_owned: 5
+    not_owned_basenames: 2
+    not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 2.9091
-  repo_per_active_day: 0.1818
-  not_owned_ratio: 1.0000
-  basename_concentration: 0.5000
+  push_per_day: 12.6479
+  repo_per_active_day: 0.1408
+  not_owned_ratio: 0.5000
+  basename_concentration: 0.4000
   shapes: []
   shape_evidence: []
   cleared_by: "e01-builder"
@@ -51,32 +51,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 43
+    distinct_repos: 3
+    pushes_per_repo: 14.3333
+    active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
-  "90d":
-    pushes: 32
-    distinct_repos: 2
-    pushes_per_repo: 16.0000
-    active_days: 11
+  "30d":
+    pushes: 407
+    distinct_repos: 5
+    pushes_per_repo: 81.4000
+    active_days: 27
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
+  "90d":
+    pushes: 898
+    distinct_repos: 10
+    pushes_per_repo: 89.8000
+    active_days: 71
+    repos_not_owned: 5
+    not_owned_basenames: 2
+    not_owned_owners: 4
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "activity: 71 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "headroom-zed"
@@ -141,6 +141,6 @@ repos:
 
 # chopratejas
 
-32 pushes across 2 repositories on 11 active days in the last 90 days of public GitHub push activity.
+898 pushes across 10 repositories on 71 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/chopratejas

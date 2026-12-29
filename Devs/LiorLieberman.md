@@ -8,11 +8,11 @@ provenance_repos:
   - "agent-substrate/substrate"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-27T07:12:21.940219+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [5, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [26, 3, 2, 2, 1, 0, 4, 7, 3, 4, 2, 3, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 11
+    distinct_repos: 2
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 7
-    distinct_repos: 2
-    active_days: 5
-    repos_not_owned: 1
+    pushes: 57
+    distinct_repos: 5
+    active_days: 27
+    repos_not_owned: 3
     not_owned_basenames: 1
-    not_owned_owners: 1
+    not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 1.4000
-  repo_per_active_day: 0.4000
-  not_owned_ratio: 0.5000
-  basename_concentration: 0.5000
+  push_per_day: 2.1111
+  repo_per_active_day: 0.1852
+  not_owned_ratio: 0.6000
+  basename_concentration: 0.6000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,78 +57,30 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 11
+    distinct_repos: 2
+    pushes_per_repo: 5.5000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 7
-    distinct_repos: 2
-    pushes_per_repo: 3.5000
-    active_days: 5
-    repos_not_owned: 1
+    pushes: 57
+    distinct_repos: 5
+    pushes_per_repo: 11.4000
+    active_days: 27
+    repos_not_owned: 3
     not_owned_basenames: 1
-    not_owned_owners: 1
+    not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 5 active days in 90d — pass"
+  - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "substrate-helm"
-    title: "substrate-helm"
-    description: "Helm charts for agent-substrate"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-16"
-  - name: "claude-tracker"
-    title: "claude-tracker"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "substrate-gcp-secrets-manager-plugin"
-    title: "substrate-gcp-secrets-manager-plugin"
-    description: "GCP secrets manager plugin that implements substrate credential provider protos"
-    language: "Go"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-28"
-  - name: "ext-proc-server-subsets-example"
-    title: "ext-proc-server-subsets-example"
-    description: null
-    language: "Go"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2025-03-06"
-  - name: "grafana-dashboards-helm"
-    title: "grafana-dashboards-helm"
-    description: "This chart will convert json files in the dashboards directory to a Kubernetes configmap that eventually will be a dashboard in grafana"
-    language: "Mustache"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2022-04-25"
-  - name: "identity-based-authorization"
-    title: "identity-based-authorization"
-    description: "This repository holds new Kubernetes APIs to provide identity-based authorization in Kubernetes."
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2024-10-03"
+repos: []
 ---
 
 # LiorLieberman
 
-7 pushes across 2 repositories on 5 active days in the last 90 days of public GitHub push activity.
+57 pushes across 5 repositories on 27 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/LiorLieberman

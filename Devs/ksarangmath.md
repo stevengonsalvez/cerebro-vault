@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "a1ee33a52509d445"
-pushes_per_week: [3, 1, 2, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [17, 51, 37, 26, 7, 32, 25, 3, 18, 35, 43, 14, 7]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 8
+    pushes: 7
     distinct_repos: 1
-    active_days: 7
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
+  "30d":
+    pushes: 106
+    distinct_repos: 2
+    active_days: 18
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "90d":
+    pushes: 315
+    distinct_repos: 3
+    active_days: 57
+    repos_not_owned: 2
+    not_owned_basenames: 1
+    not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.1429
-  repo_per_active_day: 0.1429
-  not_owned_ratio: 1.0000
-  basename_concentration: 1.0000
+  push_per_day: 5.5263
+  repo_per_active_day: 0.0526
+  not_owned_ratio: 0.6667
+  basename_concentration: 0.6667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 8
+    pushes: 7
     distinct_repos: 1
-    pushes_per_repo: 8.0000
-    active_days: 7
+    pushes_per_repo: 7.0000
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
+  "30d":
+    pushes: 106
+    distinct_repos: 2
+    pushes_per_repo: 53.0000
+    active_days: 18
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "90d":
+    pushes: 315
+    distinct_repos: 3
+    pushes_per_repo: 105.0000
+    active_days: 57
+    repos_not_owned: 2
+    not_owned_basenames: 1
+    not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 7 active days in 90d — pass"
+  - "activity: 57 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "agent-world"
@@ -121,6 +121,6 @@ repos:
 
 # ksarangmath
 
-8 pushes across 1 repository on 7 active days in the last 90 days of public GitHub push activity.
+315 pushes across 3 repositories on 57 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ksarangmath

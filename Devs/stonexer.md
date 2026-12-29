@@ -8,39 +8,39 @@ provenance_repos:
   - "superdesigndev/treg"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "8b01562a542974d1"
-pushes_per_week: [3, 2, 6, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [14, 31, 44, 24, 73, 24, 15, 2, 13, 17, 20, 14, 9]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 12
-    distinct_repos: 1
-    active_days: 8
+    pushes: 11
+    distinct_repos: 2
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
+  "30d":
+    pushes: 63
+    distinct_repos: 5
+    active_days: 21
+    repos_not_owned: 3
+    not_owned_basenames: 1
+    not_owned_owners: 3
+  "90d":
+    pushes: 300
+    distinct_repos: 6
+    active_days: 65
+    repos_not_owned: 4
+    not_owned_basenames: 1
+    not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 1.5000
-  repo_per_active_day: 0.1250
-  not_owned_ratio: 1.0000
-  basename_concentration: 1.0000
+  push_per_day: 4.6154
+  repo_per_active_day: 0.0923
+  not_owned_ratio: 0.6667
+  basename_concentration: 0.6667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,86 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 12
-    distinct_repos: 1
-    pushes_per_repo: 12.0000
-    active_days: 8
+    pushes: 11
+    distinct_repos: 2
+    pushes_per_repo: 5.5000
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
+  "30d":
+    pushes: 63
+    distinct_repos: 5
+    pushes_per_repo: 12.6000
+    active_days: 21
+    repos_not_owned: 3
+    not_owned_basenames: 1
+    not_owned_owners: 3
+  "90d":
+    pushes: 300
+    distinct_repos: 6
+    pushes_per_repo: 50.0000
+    active_days: 65
+    repos_not_owned: 4
+    not_owned_basenames: 1
+    not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 65 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "wechatBot"
-    title: "wechatBot"
-    description: "面向个人的微信 wechat 机器人平台 - 使用微信网页版接口 wechat4u"
-    language: "Vue"
-    topics: []
-    stars_fact: 402
-    first_seen: null
-    last_push: "2019-10-21"
-  - name: "personal-website"
-    title: "personal-website"
-    description: "my personal website"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-22"
-  - name: "echospace"
-    title: "echospace"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-06-11"
-  - name: "wechatplus"
-    title: "wechatplus"
-    description: "a third-party wechat client by vue - 微信第三方网页客户端"
-    language: "Vue"
-    topics: []
-    stars_fact: 16
-    first_seen: null
-    last_push: "2016-05-23"
-  - name: "image-token-meter"
-    title: "image-token-meter"
-    description: "A lightweight tool to estimate the number of tokens consumed by images in GPT-4o(others in the future) based on image size."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2025-07-05"
-  - name: "graphiql-picker"
-    title: "graphiql-picker"
-    description: "A prototype picker plugin for graphiql"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2022-04-26"
+repos: []
 ---
 
 # stonexer
 
-12 pushes across 1 repository on 8 active days in the last 90 days of public GitHub push activity.
+300 pushes across 6 repositories on 65 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/stonexer

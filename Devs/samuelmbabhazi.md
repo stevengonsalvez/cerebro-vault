@@ -8,39 +8,39 @@ provenance_repos:
   - "abhigyanpatwari/GitNexus"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [0, 4, 0, 1, 0, 0, 1, 8, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 6, 16, 15, 11, 9, 26, 137, 148, 81, 40, 228, 39]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 14
-    distinct_repos: 5
+    pushes: 50
+    distinct_repos: 4
     active_days: 6
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
+  "30d":
+    pushes: 405
+    distinct_repos: 7
+    active_days: 25
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
+  "90d":
+    pushes: 758
+    distinct_repos: 18
+    active_days: 61
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.3333
-  repo_per_active_day: 0.8333
-  not_owned_ratio: 0.2000
-  basename_concentration: 0.2000
+  push_per_day: 12.4262
+  repo_per_active_day: 0.2951
+  not_owned_ratio: 0.1111
+  basename_concentration: 0.0556
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,88 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 14
-    distinct_repos: 5
-    pushes_per_repo: 2.8000
+    pushes: 50
+    distinct_repos: 4
+    pushes_per_repo: 12.5000
     active_days: 6
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
+  "30d":
+    pushes: 405
+    distinct_repos: 7
+    pushes_per_repo: 57.8571
+    active_days: 25
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
+  "90d":
+    pushes: 758
+    distinct_repos: 18
+    pushes_per_repo: 42.1111
+    active_days: 61
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 6 active days in 90d — pass"
+  - "activity: 61 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "findit"
-    title: "findit"
-    description: "Alost and found management platform for university campuses in Rwanda*"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-01-25"
-  - name: "findit-backend"
-    title: "findit-backend"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-01-29"
-  - name: "fugaji-releases"
-    title: "fugaji-releases"
-    description: "Fugaji app downloads (Android APK releases)"
-    language: null
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-13"
-  - name: ".github"
-    title: ".github"
-    description: "Default community health files and funding links"
-    language: null
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-06"
-  - name: "nest-graceful-shutdown-repro"
-    title: "nest-graceful-shutdown-repro"
-    description: "Reproduction: handlers in flight lose their reply when a NestJS microservice closes (Redis, MQTT, RabbitMQ, NATS, TCP)"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-12"
-  - name: "samuelmbabhazi"
-    title: "samuelmbabhazi"
-    description: "Config files for my GitHub profile."
-    language: "Python"
-    topics:
-      - "config"
-      - "github-config"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-25"
+repos: []
 ---
 
 # samuelmbabhazi
 
-14 pushes across 5 repositories on 6 active days in the last 90 days of public GitHub push activity.
+758 pushes across 18 repositories on 61 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/samuelmbabhazi

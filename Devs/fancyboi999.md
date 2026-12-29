@@ -10,39 +10,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "541318303a272608"
   - "d1946b21c02e5fa5"
-pushes_per_week: [0, 1, 2, 4, 0, 0, 2, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 32, 8, 30, 11, 6, 8, 4, 5, 12, 21, 8, 9]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 12
+    distinct_repos: 5
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 50
+    distinct_repos: 9
+    active_days: 16
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 9
-    distinct_repos: 6
-    active_days: 5
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 155
+    distinct_repos: 17
+    active_days: 42
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.8000
-  repo_per_active_day: 1.2000
-  not_owned_ratio: 0.0000
-  basename_concentration: 0.1667
+  push_per_day: 3.6905
+  repo_per_active_day: 0.4048
+  not_owned_ratio: 0.0588
+  basename_concentration: 0.1176
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -51,32 +51,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 12
+    distinct_repos: 5
+    pushes_per_repo: 2.4000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 50
+    distinct_repos: 9
+    pushes_per_repo: 5.5556
+    active_days: 16
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 9
-    distinct_repos: 6
-    pushes_per_repo: 1.5000
-    active_days: 5
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 155
+    distinct_repos: 17
+    pushes_per_repo: 9.1176
+    active_days: 42
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 5 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Loomic"
@@ -199,6 +199,6 @@ repos:
 
 # fancyboi999
 
-9 pushes across 6 repositories on 5 active days in the last 90 days of public GitHub push activity.
+155 pushes across 17 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/fancyboi999

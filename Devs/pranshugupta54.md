@@ -8,39 +8,39 @@ provenance_repos:
   - "abi/screenshot-to-code"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "ef17663e884139a8"
-pushes_per_week: [4, 0, 1, 1, 0, 0, 0, 0, 0, 1, 0, 1, 0]
+pushes_per_week: [11, 6, 18, 7, 69, 3, 0, 1, 5, 39, 333, 114, 52]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 2
+    pushes: 54
     distinct_repos: 1
-    active_days: 2
+    active_days: 7
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "30d":
+    pushes: 542
+    distinct_repos: 2
+    active_days: 28
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 8
-    distinct_repos: 2
-    active_days: 6
+    pushes: 658
+    distinct_repos: 3
+    active_days: 58
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.3333
-  repo_per_active_day: 0.3333
-  not_owned_ratio: 0.5000
-  basename_concentration: 0.5000
+  push_per_day: 11.3448
+  repo_per_active_day: 0.0517
+  not_owned_ratio: 0.3333
+  basename_concentration: 0.3333
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,101 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 2
+    pushes: 54
     distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 2
+    pushes_per_repo: 54.0000
+    active_days: 7
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "30d":
+    pushes: 542
+    distinct_repos: 2
+    pushes_per_repo: 271.0000
+    active_days: 28
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 8
-    distinct_repos: 2
-    pushes_per_repo: 4.0000
-    active_days: 6
+    pushes: 658
+    distinct_repos: 3
+    pushes_per_repo: 219.3333
+    active_days: 58
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 6 active days in 90d — pass"
+  - "activity: 58 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "site"
-    title: "site"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-09"
-  - name: "pranshugupta54"
-    title: "pranshugupta54"
-    description: "Config files for my GitHub profile."
-    language: null
-    topics:
-      - "config"
-      - "github-config"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-01"
-  - name: "hertz"
-    title: "hertz"
-    description: "📊 A tiny native macOS menu-bar system monitor — CPU, memory, disk, network & battery."
-    language: "Swift"
-    topics:
-      - "activity-monitor"
-      - "cpu"
-      - "istat"
-      - "mac"
-      - "macos"
-      - "menu-bar"
-      - "menubar"
-      - "menubar-app"
-      - "monitoring"
-      - "performance"
-      - "swift"
-      - "swiftui"
-      - "system-monitor"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-06-08"
-  - name: "skills"
-    title: "skills"
-    description: "Agent skills for coding agents — install with: npx skills add pranshugupta54/skills"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-18"
-  - name: "homebrew-tap"
-    title: "homebrew-tap"
-    description: null
-    language: "Ruby"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-06-09"
-  - name: "docs"
-    title: "docs"
-    description: null
-    language: "MDX"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2025-08-29"
+repos: []
 ---
 
 # pranshugupta54
 
-8 pushes across 2 repositories on 6 active days in the last 90 days of public GitHub push activity.
+658 pushes across 3 repositories on 58 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/pranshugupta54

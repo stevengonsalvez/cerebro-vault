@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [30, 4, 6, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [96, 46, 95, 105, 55, 16, 36, 18, 14, 21, 25, 27, 59]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 46
-    distinct_repos: 11
-    active_days: 15
+    pushes: 61
+    distinct_repos: 10
+    active_days: 7
     repos_not_owned: 5
     not_owned_basenames: 5
+    not_owned_owners: 1
+  "30d":
+    pushes: 138
+    distinct_repos: 12
+    active_days: 28
+    repos_not_owned: 6
+    not_owned_basenames: 6
+    not_owned_owners: 1
+  "90d":
+    pushes: 613
+    distinct_repos: 29
+    active_days: 82
+    repos_not_owned: 9
+    not_owned_basenames: 9
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.0667
-  repo_per_active_day: 0.7333
-  not_owned_ratio: 0.4545
-  basename_concentration: 0.0909
+  push_per_day: 7.4756
+  repo_per_active_day: 0.3537
+  not_owned_ratio: 0.3103
+  basename_concentration: 0.0345
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 46
-    distinct_repos: 11
-    pushes_per_repo: 4.1818
-    active_days: 15
+    pushes: 61
+    distinct_repos: 10
+    pushes_per_repo: 6.1000
+    active_days: 7
     repos_not_owned: 5
     not_owned_basenames: 5
+    not_owned_owners: 1
+  "30d":
+    pushes: 138
+    distinct_repos: 12
+    pushes_per_repo: 11.5000
+    active_days: 28
+    repos_not_owned: 6
+    not_owned_basenames: 6
+    not_owned_owners: 1
+  "90d":
+    pushes: 613
+    distinct_repos: 29
+    pushes_per_repo: 21.1379
+    active_days: 82
+    repos_not_owned: 9
+    not_owned_basenames: 9
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 82 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "glimmer"
@@ -168,6 +168,6 @@ repos:
 
 # aryasaatvik
 
-46 pushes across 11 repositories on 15 active days in the last 90 days of public GitHub push activity.
+613 pushes across 29 repositories on 82 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/aryasaatvik

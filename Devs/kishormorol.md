@@ -9,39 +9,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-27T07:12:21.940219+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [2, 0, 2, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [6, 10, 13, 40, 15, 8, 2, 6, 0, 5, 11, 6, 7]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 10
+    pushes: 7
     distinct_repos: 4
-    active_days: 6
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    active_days: 3
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "30d":
+    pushes: 29
+    distinct_repos: 19
+    active_days: 8
+    repos_not_owned: 12
+    not_owned_basenames: 9
+    not_owned_owners: 4
+  "90d":
+    pushes: 129
+    distinct_repos: 31
+    active_days: 35
+    repos_not_owned: 12
+    not_owned_basenames: 9
+    not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 1.6667
-  repo_per_active_day: 0.6667
-  not_owned_ratio: 0.0000
-  basename_concentration: 0.2500
+  push_per_day: 3.6857
+  repo_per_active_day: 0.8857
+  not_owned_ratio: 0.3871
+  basename_concentration: 0.0968
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -50,32 +50,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 10
+    pushes: 7
     distinct_repos: 4
-    pushes_per_repo: 2.5000
-    active_days: 6
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes_per_repo: 1.7500
+    active_days: 3
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "30d":
+    pushes: 29
+    distinct_repos: 19
+    pushes_per_repo: 1.5263
+    active_days: 8
+    repos_not_owned: 12
+    not_owned_basenames: 9
+    not_owned_owners: 4
+  "90d":
+    pushes: 129
+    distinct_repos: 31
+    pushes_per_repo: 4.1613
+    active_days: 35
+    repos_not_owned: 12
+    not_owned_basenames: 9
+    not_owned_owners: 4
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 6 active days in 90d — pass"
+  - "activity: 35 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "sponsor-the-long-wait"
@@ -195,6 +195,6 @@ repos:
 
 # kishormorol
 
-10 pushes across 4 repositories on 6 active days in the last 90 days of public GitHub push activity.
+129 pushes across 31 repositories on 35 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kishormorol

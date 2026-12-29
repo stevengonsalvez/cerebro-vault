@@ -8,39 +8,39 @@ provenance_repos:
   - "ag-ui-protocol/ag-ui"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [6, 4, 4, 2, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [34, 29, 28, 21, 59, 9, 9, 14, 11, 26, 13, 3, 8]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 8
+    distinct_repos: 4
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 50
+    distinct_repos: 12
+    active_days: 21
+    repos_not_owned: 4
+    not_owned_basenames: 4
+    not_owned_owners: 3
   "90d":
-    pushes: 17
-    distinct_repos: 8
-    active_days: 15
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
+    pushes: 264
+    distinct_repos: 25
+    active_days: 72
+    repos_not_owned: 10
+    not_owned_basenames: 9
+    not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 1.1333
-  repo_per_active_day: 0.5333
-  not_owned_ratio: 0.2500
-  basename_concentration: 0.1250
+  push_per_day: 3.6667
+  repo_per_active_day: 0.3472
+  not_owned_ratio: 0.4000
+  basename_concentration: 0.0800
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,111 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 8
+    distinct_repos: 4
+    pushes_per_repo: 2.0000
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 50
+    distinct_repos: 12
+    pushes_per_repo: 4.1667
+    active_days: 21
+    repos_not_owned: 4
+    not_owned_basenames: 4
+    not_owned_owners: 3
   "90d":
-    pushes: 17
-    distinct_repos: 8
-    pushes_per_repo: 2.1250
-    active_days: 15
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
+    pushes: 264
+    distinct_repos: 25
+    pushes_per_repo: 10.5600
+    active_days: 72
+    repos_not_owned: 10
+    not_owned_basenames: 9
+    not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 72 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "storybook-test-errors-filter-repro"
-    title: "storybook-test-errors-filter-repro"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-13"
-  - name: "kust-oyny"
-    title: "kust-oyny"
-    description: "Küşt oýny: learn chess from zero in Turkmen. Offline mobile app in Delphi (FireMonkey)."
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-03"
-  - name: "build-your-own-agent"
-    title: "build-your-own-agent"
-    description: "The build-your-own-x of the AI-agent stack: the strongest from-scratch tutorial for each of 10 components, plus runnable zero-dependency reference implementations."
-    language: "JavaScript"
-    topics:
-      - "agent"
-      - "ai-agents"
-      - "ai-engineering"
-      - "awesome-list"
-      - "build-your-own"
-      - "claude-code"
-      - "coding-agent"
-      - "course"
-      - "educational"
-      - "from-scratch"
-      - "javascript"
-      - "llm"
-      - "mcp"
-      - "nodejs"
-      - "rag"
-      - "tutorial"
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-10-19"
-  - name: "learn-javascript"
-    title: "learn-javascript"
-    description: null
-    language: "MDX"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-05"
-  - name: "TheSeydiCharyyev"
-    title: "TheSeydiCharyyev"
-    description: "Config files for my GitHub profile."
-    language: null
-    topics:
-      - "config"
-      - "github-config"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-26"
-  - name: "quotaburn"
-    title: "quotaburn"
-    description: "Find out WHERE your Claude Code quota burns - per-tool attribution, cache expiry bills, repeated reads, savings ledger. Local logs only, zero deps."
-    language: "TypeScript"
-    topics:
-      - "anthropic"
-      - "claude"
-      - "claude-code"
-      - "cli"
-      - "cost-tracking"
-      - "developer-tools"
-      - "token-usage"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-19"
+repos: []
 ---
 
 # TheSeydiCharyyev
 
-17 pushes across 8 repositories on 15 active days in the last 90 days of public GitHub push activity.
+264 pushes across 25 repositories on 72 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/TheSeydiCharyyev

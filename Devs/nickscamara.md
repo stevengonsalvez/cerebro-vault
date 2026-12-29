@@ -8,41 +8,41 @@ provenance_repos:
   - "firecrawl/firecrawl"
   - "firecrawl/pdf-inspector"
 admitted: true
-low_n: true
+low_n: false
 repos_populated: true
-generated_at: "2026-12-27T07:12:21.940219+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "4fcf7dd2b25b7a7c"
   - "e9dbf459bd01dca3"
-pushes_per_week: [0, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [22, 4, 19, 3, 3, 5, 0, 3, 5, 3, 12, 9, 0]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 25
+    distinct_repos: 4
+    active_days: 13
+    repos_not_owned: 4
+    not_owned_basenames: 4
+    not_owned_owners: 1
   "90d":
-    pushes: 4
-    distinct_repos: 3
-    active_days: 3
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    pushes: 88
+    distinct_repos: 4
+    active_days: 33
+    repos_not_owned: 4
+    not_owned_basenames: 4
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.3333
-  repo_per_active_day: 1.0000
+  push_per_day: 2.6667
+  repo_per_active_day: 0.1212
   not_owned_ratio: 1.0000
-  basename_concentration: 0.3333
+  basename_concentration: 0.2500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -51,32 +51,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 25
+    distinct_repos: 4
+    pushes_per_repo: 6.2500
+    active_days: 13
+    repos_not_owned: 4
+    not_owned_basenames: 4
+    not_owned_owners: 1
   "90d":
-    pushes: 4
-    distinct_repos: 3
-    pushes_per_repo: 1.3333
-    active_days: 3
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    pushes: 88
+    distinct_repos: 4
+    pushes_per_repo: 22.0000
+    active_days: 33
+    repos_not_owned: 4
+    not_owned_basenames: 4
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 3 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
+  - "activity: 33 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "open-deep-research"
@@ -131,6 +131,6 @@ repos:
 
 # nickscamara
 
-4 pushes across 3 repositories on 3 active days in the last 90 days of public GitHub push activity.
+88 pushes across 4 repositories on 33 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nickscamara

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "301e50a5ca3d0c34"
-pushes_per_week: [10, 0, 36, 14, 0, 2, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [70, 69, 270, 93, 14, 54, 99, 82, 6, 6, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 8
+    distinct_repos: 2
+    active_days: 6
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
   "90d":
-    pushes: 63
+    pushes: 764
     distinct_repos: 3
-    active_days: 12
+    active_days: 54
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.2500
-  repo_per_active_day: 0.2500
+  push_per_day: 14.1481
+  repo_per_active_day: 0.0556
   not_owned_ratio: 1.0000
   basename_concentration: 0.3333
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 8
+    distinct_repos: 2
+    pushes_per_repo: 4.0000
+    active_days: 6
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
   "90d":
-    pushes: 63
+    pushes: 764
     distinct_repos: 3
-    pushes_per_repo: 21.0000
-    active_days: 12
+    pushes_per_repo: 254.6667
+    active_days: 54
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 54 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "guidelines"
@@ -105,6 +105,6 @@ repos:
 
 # jelveh
 
-63 pushes across 3 repositories on 12 active days in the last 90 days of public GitHub push activity.
+764 pushes across 3 repositories on 54 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jelveh

@@ -8,40 +8,40 @@ discovered_via_all:
 provenance_repos:
   - "Apakottur/unref"
 admitted: true
-low_n: true
+low_n: false
 repos_populated: true
-generated_at: "2026-12-27T07:12:21.940219+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "e1f0381c8cfc61e3"
-pushes_per_week: [0, 4, 19, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 30, 88, 12, 0, 3, 50, 48, 49, 22, 35, 10, 17]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 24
+    distinct_repos: 3
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 117
+    distinct_repos: 7
+    active_days: 16
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 24
-    distinct_repos: 2
-    active_days: 4
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 366
+    distinct_repos: 10
+    active_days: 38
+    repos_not_owned: 3
+    not_owned_basenames: 1
+    not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 6.0000
-  repo_per_active_day: 0.5000
-  not_owned_ratio: 0.0000
-  basename_concentration: 0.5000
+  push_per_day: 9.6316
+  repo_per_active_day: 0.2632
+  not_owned_ratio: 0.3000
+  basename_concentration: 0.4000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -50,32 +50,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 24
+    distinct_repos: 3
+    pushes_per_repo: 8.0000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 117
+    distinct_repos: 7
+    pushes_per_repo: 16.7143
+    active_days: 16
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 24
-    distinct_repos: 2
-    pushes_per_repo: 12.0000
-    active_days: 4
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 366
+    distinct_repos: 10
+    pushes_per_repo: 36.6000
+    active_days: 38
+    repos_not_owned: 3
+    not_owned_basenames: 1
+    not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 4 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
+  - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "unref-vscode"
@@ -162,6 +162,6 @@ repos:
 
 # Apakottur
 
-24 pushes across 2 repositories on 4 active days in the last 90 days of public GitHub push activity.
+366 pushes across 10 repositories on 38 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Apakottur

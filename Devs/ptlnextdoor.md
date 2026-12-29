@@ -8,39 +8,39 @@ provenance_repos:
   - "1jehuang/jcode"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [0, 0, 0, 11, 0, 0, 1, 6, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 5, 49, 147, 165, 61, 66, 116, 10, 12, 35, 23, 12]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 17
+    distinct_repos: 5
+    active_days: 6
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 91
+    distinct_repos: 15
+    active_days: 24
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 18
-    distinct_repos: 3
-    active_days: 7
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 701
+    distinct_repos: 25
+    active_days: 62
+    repos_not_owned: 6
+    not_owned_basenames: 6
+    not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.5714
-  repo_per_active_day: 0.4286
-  not_owned_ratio: 0.0000
-  basename_concentration: 0.3333
+  push_per_day: 11.3065
+  repo_per_active_day: 0.4032
+  not_owned_ratio: 0.2400
+  basename_concentration: 0.0400
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,92 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 17
+    distinct_repos: 5
+    pushes_per_repo: 3.4000
+    active_days: 6
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 91
+    distinct_repos: 15
+    pushes_per_repo: 6.0667
+    active_days: 24
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 18
-    distinct_repos: 3
-    pushes_per_repo: 6.0000
-    active_days: 7
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 701
+    distinct_repos: 25
+    pushes_per_repo: 28.0400
+    active_days: 62
+    repos_not_owned: 6
+    not_owned_basenames: 6
+    not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 7 active days in 90d — pass"
+  - "activity: 62 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "fpi-builders"
-    title: "fpi-builders"
-    description: "Small tools that help New York animal-policy advocates find allies in the State Legislature. Built on fpi-lab public records."
-    language: null
-    topics:
-      - "animal-policy"
-      - "animal-welfare"
-      - "civic-tech"
-      - "new-york"
-      - "public-records"
-      - "state-legislature"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-20"
-  - name: "unskippable"
-    title: "unskippable"
-    description: "An agent skill for pitch decks people read to the end."
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-06"
-  - name: "ptlnextdoor"
-    title: "ptlnextdoor"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-26"
-  - name: "stemrankings"
-    title: "stemrankings"
-    description: "Science & engineering rankings across all of STEM. CSRankings-style UI over OpenAlex data."
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-05"
-  - name: "reflex"
-    title: "reflex"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-16"
-  - name: "mato"
-    title: "mato"
-    description: "mato: agent to improve other agents :)"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-17"
+repos: []
 ---
 
 # ptlnextdoor
 
-18 pushes across 3 repositories on 7 active days in the last 90 days of public GitHub push activity.
+701 pushes across 25 repositories on 62 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ptlnextdoor

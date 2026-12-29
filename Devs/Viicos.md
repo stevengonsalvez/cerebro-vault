@@ -8,39 +8,39 @@ provenance_repos:
   - "astral-sh/uv"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [8, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [24, 32, 27, 28, 67, 13, 2, 10, 15, 25, 21, 20, 11]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 17
+    distinct_repos: 3
+    active_days: 4
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 13
-    distinct_repos: 5
-    active_days: 9
-    repos_not_owned: 3
-    not_owned_basenames: 2
+    pushes: 82
+    distinct_repos: 9
+    active_days: 17
+    repos_not_owned: 5
+    not_owned_basenames: 5
     not_owned_owners: 2
+  "90d":
+    pushes: 295
+    distinct_repos: 31
+    active_days: 58
+    repos_not_owned: 21
+    not_owned_basenames: 13
+    not_owned_owners: 10
 automation:
   state: "clear"
-  push_per_day: 1.4444
-  repo_per_active_day: 0.5556
-  not_owned_ratio: 0.6000
-  basename_concentration: 0.4000
+  push_per_day: 5.0862
+  repo_per_active_day: 0.5345
+  not_owned_ratio: 0.6774
+  basename_concentration: 0.2581
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,89 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 17
+    distinct_repos: 3
+    pushes_per_repo: 5.6667
+    active_days: 4
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 13
-    distinct_repos: 5
-    pushes_per_repo: 2.6000
-    active_days: 9
-    repos_not_owned: 3
-    not_owned_basenames: 2
+    pushes: 82
+    distinct_repos: 9
+    pushes_per_repo: 9.1111
+    active_days: 17
+    repos_not_owned: 5
+    not_owned_basenames: 5
     not_owned_owners: 2
+  "90d":
+    pushes: 295
+    distinct_repos: 31
+    pushes_per_repo: 9.5161
+    active_days: 58
+    repos_not_owned: 21
+    not_owned_basenames: 13
+    not_owned_owners: 10
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 9 active days in 90d — pass"
+  - "activity: 58 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "Viicos.github.io"
-    title: "Viicos.github.io"
-    description: "Source code for the Hugo blog"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-22"
-  - name: "imf-parser"
-    title: "imf-parser"
-    description: "An Internet Message Format parser, as per RFC 5322"
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-29"
-  - name: "django-autotyping"
-    title: "django-autotyping"
-    description: "Automatically add type hints for Django powered applications."
-    language: "Python"
-    topics: []
-    stars_fact: 75
-    first_seen: null
-    last_push: "2024-05-29"
-  - name: "regex-rs"
-    title: "regex-rs"
-    description: "Python bindings to the Rust regex crate"
-    language: "Rust"
-    topics:
-      - "python"
-      - "regex"
-      - "rust"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-01"
-  - name: "clamdpy"
-    title: "clamdpy"
-    description: "A Python wrapper around clamd, the ClamAV daemon"
-    language: "Python"
-    topics: []
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-08-06"
-  - name: "jsonlogic"
-    title: "jsonlogic"
-    description: "An extensible and sane implementation of JsonLogic"
-    language: "Python"
-    topics: []
-    stars_fact: 12
-    first_seen: null
-    last_push: "2026-09-07"
+repos: []
 ---
 
 # Viicos
 
-13 pushes across 5 repositories on 9 active days in the last 90 days of public GitHub push activity.
+295 pushes across 31 repositories on 58 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Viicos

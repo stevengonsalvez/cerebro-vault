@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "83e0e833f0504fcd"
-pushes_per_week: [1, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [17, 12, 24, 25, 4, 2, 8, 17, 9, 42, 30, 7, 5]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 5
-    distinct_repos: 3
-    active_days: 5
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 10
+    distinct_repos: 2
+    active_days: 4
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
+  "30d":
+    pushes: 85
+    distinct_repos: 20
+    active_days: 15
+    repos_not_owned: 17
+    not_owned_basenames: 7
+    not_owned_owners: 12
+  "90d":
+    pushes: 202
+    distinct_repos: 37
+    active_days: 47
+    repos_not_owned: 33
+    not_owned_basenames: 12
+    not_owned_owners: 23
 automation:
   state: "clear"
-  push_per_day: 1.0000
-  repo_per_active_day: 0.6000
-  not_owned_ratio: 0.6667
-  basename_concentration: 0.3333
+  push_per_day: 4.2979
+  repo_per_active_day: 0.7872
+  not_owned_ratio: 0.8919
+  basename_concentration: 0.2162
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 5
-    distinct_repos: 3
-    pushes_per_repo: 1.6667
-    active_days: 5
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 10
+    distinct_repos: 2
+    pushes_per_repo: 5.0000
+    active_days: 4
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
+  "30d":
+    pushes: 85
+    distinct_repos: 20
+    pushes_per_repo: 4.2500
+    active_days: 15
+    repos_not_owned: 17
+    not_owned_basenames: 7
+    not_owned_owners: 12
+  "90d":
+    pushes: 202
+    distinct_repos: 37
+    pushes_per_repo: 5.4595
+    active_days: 47
+    repos_not_owned: 33
+    not_owned_basenames: 12
+    not_owned_owners: 23
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 5 active days in 90d — pass"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "obsidian-minimal"
@@ -170,6 +170,6 @@ repos:
 
 # kepano
 
-5 pushes across 3 repositories on 5 active days in the last 90 days of public GitHub push activity.
+202 pushes across 37 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kepano

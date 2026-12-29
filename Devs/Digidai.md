@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [3, 3, 0, 3, 0, 1, 0, 4, 0, 0, 0, 0, 0]
+pushes_per_week: [40, 1, 13, 38, 71, 25, 7, 22, 0, 2, 37, 0, 8]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 8
+    distinct_repos: 4
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 14
-    distinct_repos: 8
-    active_days: 9
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    pushes: 47
+    distinct_repos: 7
+    active_days: 8
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
+  "90d":
+    pushes: 264
+    distinct_repos: 21
+    active_days: 43
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.5556
-  repo_per_active_day: 0.8889
-  not_owned_ratio: 0.1250
-  basename_concentration: 0.2500
+  push_per_day: 6.1395
+  repo_per_active_day: 0.4884
+  not_owned_ratio: 0.1429
+  basename_concentration: 0.0952
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 8
+    distinct_repos: 4
+    pushes_per_repo: 2.0000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 14
-    distinct_repos: 8
-    pushes_per_repo: 1.7500
-    active_days: 9
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    pushes: 47
+    distinct_repos: 7
+    pushes_per_repo: 6.7143
+    active_days: 8
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
+  "90d":
+    pushes: 264
+    distinct_repos: 21
+    pushes_per_repo: 12.5714
+    active_days: 43
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 9 active days in 90d — pass"
+  - "activity: 43 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "website2markdown"
@@ -177,6 +177,6 @@ repos:
 
 # Digidai
 
-14 pushes across 8 repositories on 9 active days in the last 90 days of public GitHub push activity.
+264 pushes across 21 repositories on 43 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Digidai

@@ -8,11 +8,11 @@ provenance_repos:
   - "AstrBotDevs/AstrBot"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [47, 6, 9, 0, 0, 0, 0, 0, 2, 9, 2, 16, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 27
+    distinct_repos: 4
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 10
-    distinct_repos: 4
-    active_days: 5
+    pushes: 91
+    distinct_repos: 8
+    active_days: 19
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.0000
-  repo_per_active_day: 0.8000
-  not_owned_ratio: 0.5000
-  basename_concentration: 0.2500
+  push_per_day: 4.7895
+  repo_per_active_day: 0.4211
+  not_owned_ratio: 0.2500
+  basename_concentration: 0.1250
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,78 +57,30 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 27
+    distinct_repos: 4
+    pushes_per_repo: 6.7500
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 10
-    distinct_repos: 4
-    pushes_per_repo: 2.5000
-    active_days: 5
+    pushes: 91
+    distinct_repos: 8
+    pushes_per_repo: 11.3750
+    active_days: 19
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 5 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "Miuno"
-    title: "Miuno"
-    description: "Self-hosted federated social server with a Go backend and a Vue web client."
-    language: "Go"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-12-27"
-  - name: "Rimuno"
-    title: "Rimuno"
-    description: "一个简单的无服务器 API，用于展示你自己的 Steam 用户信息。"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-10-04"
-  - name: "PaloMiku-AUR-Action"
-    title: "PaloMiku-AUR-Action"
-    description: null
-    language: "Shell"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-23"
-  - name: "astrbot_plugin_searxng"
-    title: "astrbot_plugin_searxng"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2025-09-30"
-  - name: "blog-public"
-    title: "blog-public"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-10"
-  - name: "profile-api"
-    title: "profile-api"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-05-07"
+repos: []
 ---
 
 # PaloMiku
 
-10 pushes across 4 repositories on 5 active days in the last 90 days of public GitHub push activity.
+91 pushes across 8 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/PaloMiku

@@ -10,39 +10,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-27T07:12:21.940219+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "3b439583676e3165"
   - "6f34a46298f6d945"
-pushes_per_week: [0, 0, 0, 3, 0, 0, 0, 0, 0, 2, 0, 0, 0]
+pushes_per_week: [0, 3, 90, 12, 8, 7, 5, 6, 28, 32, 46, 12, 27]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 29
+    distinct_repos: 1
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 2
-    distinct_repos: 1
-    active_days: 2
+    pushes: 127
+    distinct_repos: 3
+    active_days: 28
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 5
-    distinct_repos: 2
-    active_days: 5
+    pushes: 276
+    distinct_repos: 5
+    active_days: 52
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.0000
-  repo_per_active_day: 0.4000
+  push_per_day: 5.3077
+  repo_per_active_day: 0.0962
   not_owned_ratio: 0.0000
-  basename_concentration: 0.5000
+  basename_concentration: 0.2000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -51,32 +51,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 29
+    distinct_repos: 1
+    pushes_per_repo: 29.0000
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 2
-    distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 2
+    pushes: 127
+    distinct_repos: 3
+    pushes_per_repo: 42.3333
+    active_days: 28
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 5
-    distinct_repos: 2
-    pushes_per_repo: 2.5000
-    active_days: 5
+    pushes: 276
+    distinct_repos: 5
+    pushes_per_repo: 55.2000
+    active_days: 52
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 5 active days in 90d — pass"
+  - "activity: 52 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "CL4R1T4S"
@@ -173,6 +173,6 @@ repos:
 
 # elder-plinius
 
-5 pushes across 2 repositories on 5 active days in the last 90 days of public GitHub push activity.
+276 pushes across 5 repositories on 52 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/elder-plinius

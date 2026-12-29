@@ -8,39 +8,39 @@ provenance_repos:
   - "alirezarezvani/claude-skills"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [4, 5, 1, 2, 0, 2, 2, 3, 0, 0, 0, 0, 0]
+pushes_per_week: [34, 44, 32, 22, 39, 15, 18, 65, 42, 132, 36, 44, 41]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 48
+    distinct_repos: 2
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 264
+    distinct_repos: 6
+    active_days: 30
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 19
-    distinct_repos: 1
-    active_days: 12
+    pushes: 564
+    distinct_repos: 7
+    active_days: 87
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.5833
-  repo_per_active_day: 0.0833
+  push_per_day: 6.4828
+  repo_per_active_day: 0.0805
   not_owned_ratio: 0.0000
-  basename_concentration: 1.0000
+  basename_concentration: 0.1429
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,86 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 48
+    distinct_repos: 2
+    pushes_per_repo: 24.0000
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 264
+    distinct_repos: 6
+    pushes_per_repo: 44.0000
+    active_days: 30
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 19
-    distinct_repos: 1
-    pushes_per_repo: 19.0000
-    active_days: 12
+    pushes: 564
+    distinct_repos: 7
+    pushes_per_repo: 80.5714
+    active_days: 87
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 87 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "codex-ci-concurrency-probe-20261211-2059"
-    title: "codex-ci-concurrency-probe-20261211-2059"
-    description: "Disposable synthetic GitHub Actions concurrency probe for nix-config PR 7486. No Nix configuration or secrets."
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-12"
-  - name: "nix-microvms"
-    title: "nix-microvms"
-    description: "Reusable NixOS MicroVM guest modules and service profiles"
-    language: "Nix"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-30"
-  - name: "homelab-apps"
-    title: "homelab-apps"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-08"
-  - name: "nix-config"
-    title: "nix-config"
-    description: "Personal Nix repo. Claude was introduced May 2026."
-    language: "Nix"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-26"
-  - name: "telometto"
-    title: "telometto"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-05-15"
-  - name: "libvibrant"
-    title: "libvibrant"
-    description: null
-    language: "C"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2021-08-21"
+repos: []
 ---
 
 # telometto
 
-19 pushes across 1 repository on 12 active days in the last 90 days of public GitHub push activity.
+564 pushes across 7 repositories on 87 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/telometto

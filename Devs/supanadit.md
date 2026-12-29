@@ -8,39 +8,39 @@ provenance_repos:
   - "supanadit/morse"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "59baa2731025f811"
-pushes_per_week: [6, 4, 1, 2, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [41, 46, 2, 12, 52, 0, 6, 20, 22, 0, 0, 8, 17]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 19
+    distinct_repos: 2
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 25
+    distinct_repos: 2
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
-    distinct_repos: 3
-    active_days: 8
+    pushes: 226
+    distinct_repos: 7
+    active_days: 39
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.7500
-  repo_per_active_day: 0.3750
+  push_per_day: 5.7949
+  repo_per_active_day: 0.1795
   not_owned_ratio: 0.0000
-  basename_concentration: 0.3333
+  basename_concentration: 0.1429
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,111 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 19
+    distinct_repos: 2
+    pushes_per_repo: 9.5000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 25
+    distinct_repos: 2
+    pushes_per_repo: 12.5000
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
-    distinct_repos: 3
-    pushes_per_repo: 4.6667
-    active_days: 8
+    pushes: 226
+    distinct_repos: 7
+    pushes_per_repo: 32.2857
+    active_days: 39
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "morse"
-    title: "morse"
-    description: "A comfortable GUI for the Pi + OpenCode"
-    language: "TypeScript"
-    topics:
-      - "angular"
-      - "nestjs"
-      - "opencode"
-      - "opencode-v2"
-      - "pi"
-    stars_fact: 16
-    first_seen: "2026-10-21T06:01:21.528026+00:00"
-    last_push: "2026-12-26"
-  - name: "geo-smart-system"
-    title: "geo-smart-system"
-    description: "Open Source Realtime Tracking System"
-    language: "Go"
-    topics:
-      - "api-rest"
-      - "geo-smart"
-      - "gin"
-      - "gin-gonic"
-      - "go"
-      - "golang"
-      - "realtime"
-      - "realtime-tracking"
-      - "rest-api"
-      - "server-sent-events"
-      - "sse"
-      - "tile38"
-      - "tracking-system"
-      - "tracking-system-for-vehicles"
-    stars_fact: 47
-    first_seen: null
-    last_push: "2022-09-10"
-  - name: "phpv"
-    title: "phpv"
-    description: "PHP Version Manager"
-    language: "Go"
-    topics:
-      - "bash"
-      - "php"
-      - "posix-compliant"
-      - "shell"
-    stars_fact: 10
-    first_seen: null
-    last_push: "2026-12-25"
-  - name: "supanadit"
-    title: "supanadit"
-    description: "Github Secret"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-01"
-  - name: "containers-docs"
-    title: "containers-docs"
-    description: "Documentation for the Containers Collection"
-    language: "PHP"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-01"
-  - name: "containers"
-    title: "containers"
-    description: "Specialized and Custom Made Containers"
-    language: "JavaScript"
-    topics:
-      - "containers"
-      - "docker"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-01"
+repos: []
 ---
 
 # supanadit
 
-14 pushes across 3 repositories on 8 active days in the last 90 days of public GitHub push activity.
+226 pushes across 7 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/supanadit

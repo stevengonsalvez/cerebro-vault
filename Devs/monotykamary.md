@@ -8,39 +8,39 @@ provenance_repos:
   - "anomalyco/opencode"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [23, 20, 6, 15, 0, 0, 1, 2, 0, 0, 0, 0, 0]
+pushes_per_week: [96, 160, 223, 91, 99, 20, 30, 50, 33, 27, 123, 94, 43]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 54
+    distinct_repos: 14
+    active_days: 7
+    repos_not_owned: 4
+    not_owned_basenames: 4
+    not_owned_owners: 2
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 304
+    distinct_repos: 54
+    active_days: 30
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 2
   "90d":
-    pushes: 67
-    distinct_repos: 36
-    active_days: 23
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 3
+    pushes: 1089
+    distinct_repos: 136
+    active_days: 86
+    repos_not_owned: 20
+    not_owned_basenames: 13
+    not_owned_owners: 10
 automation:
   state: "clear"
-  push_per_day: 2.9130
-  repo_per_active_day: 1.5652
-  not_owned_ratio: 0.0833
-  basename_concentration: 0.0556
+  push_per_day: 12.6628
+  repo_per_active_day: 1.5814
+  not_owned_ratio: 0.1471
+  basename_concentration: 0.0441
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,99 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 54
+    distinct_repos: 14
+    pushes_per_repo: 3.8571
+    active_days: 7
+    repos_not_owned: 4
+    not_owned_basenames: 4
+    not_owned_owners: 2
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 304
+    distinct_repos: 54
+    pushes_per_repo: 5.6296
+    active_days: 30
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 2
   "90d":
-    pushes: 67
-    distinct_repos: 36
-    pushes_per_repo: 1.8611
-    active_days: 23
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 3
+    pushes: 1089
+    distinct_repos: 136
+    pushes_per_repo: 8.0074
+    active_days: 86
+    repos_not_owned: 20
+    not_owned_basenames: 13
+    not_owned_owners: 10
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 86 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "pi-neuralwatt-provider"
-    title: "pi-neuralwatt-provider"
-    description: "A pi extension that adds Neuralwatt as a custom model provider."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 23
-    first_seen: null
-    last_push: "2026-12-22"
-  - name: "reflex"
-    title: "reflex"
-    description: "One reflex to every coding agent you run in herdr — a Mac edge rail, an ⌥⌥ ask bar and a phone remote, routed by a System 1 model (Jev). Core in Bend, its laws proved."
-    language: "Swift"
-    topics: []
-    stars_fact: 18
-    first_seen: null
-    last_push: "2026-12-22"
-  - name: "gdp-wired"
-    title: "gdp-wired"
-    description: "Automatic, kernel-checked prover for stateful rules in TypeScript & Rust: zero proof files, Lean 4 replay, GPU counterexamples, and multi-language CLI."
-    language: "TypeScript"
-    topics:
-      - "formal-verification"
-      - "invariants"
-      - "lean4"
-      - "rust"
-      - "state-machine"
-      - "theorem-proving"
-      - "typescript"
-    stars_fact: 37
-    first_seen: null
-    last_push: "2026-12-22"
-  - name: "jmgo-controller"
-    title: "jmgo-controller"
-    description: "Control JMGO projectors from the terminal — LAN remote, live state, ADB automation, and verified Google Play APK delivery."
-    language: "TypeScript"
-    topics:
-      - "adb"
-      - "android-tv"
-      - "home-automation"
-      - "jmgo"
-      - "projector"
-      - "typescript"
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-10-06"
-  - name: "pi-autoresearch-harness"
-    title: "pi-autoresearch-harness"
-    description: "Autonomous experiment loop extension for pi with worktrees as a harness version"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 16
-    first_seen: null
-    last_push: "2026-12-12"
-  - name: "pi-messenger-swarm"
-    title: "pi-messenger-swarm"
-    description: "Swarm-first multi-agent messaging and task orchestration extension for Pi"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 47
-    first_seen: null
-    last_push: "2026-12-12"
+repos: []
 ---
 
 # monotykamary
 
-67 pushes across 36 repositories on 23 active days in the last 90 days of public GitHub push activity.
+1089 pushes across 136 repositories on 86 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/monotykamary

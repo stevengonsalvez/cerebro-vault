@@ -9,39 +9,39 @@ provenance_repos:
   - "AstrBotDevs/AstrBot"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [4, 6, 7, 2, 0, 0, 2, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [52, 41, 64, 65, 16, 5, 29, 21, 49, 33, 32, 42, 32]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
-  "90d":
-    pushes: 22
+    pushes: 32
     distinct_repos: 2
-    active_days: 14
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
+  "30d":
+    pushes: 151
+    distinct_repos: 14
+    active_days: 22
+    repos_not_owned: 13
+    not_owned_basenames: 5
+    not_owned_owners: 10
+  "90d":
+    pushes: 481
+    distinct_repos: 28
+    active_days: 69
+    repos_not_owned: 24
+    not_owned_basenames: 9
+    not_owned_owners: 18
 automation:
   state: "clear"
-  push_per_day: 1.5714
-  repo_per_active_day: 0.1429
-  not_owned_ratio: 1.0000
-  basename_concentration: 0.5000
+  push_per_day: 6.9710
+  repo_per_active_day: 0.4058
+  not_owned_ratio: 0.8571
+  basename_concentration: 0.5714
   shapes: []
   shape_evidence: []
   cleared_by: "e01-builder"
@@ -50,86 +50,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
-  "90d":
-    pushes: 22
+    pushes: 32
     distinct_repos: 2
-    pushes_per_repo: 11.0000
-    active_days: 14
+    pushes_per_repo: 16.0000
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
+  "30d":
+    pushes: 151
+    distinct_repos: 14
+    pushes_per_repo: 10.7857
+    active_days: 22
+    repos_not_owned: 13
+    not_owned_basenames: 5
+    not_owned_owners: 10
+  "90d":
+    pushes: 481
+    distinct_repos: 28
+    pushes_per_repo: 17.1786
+    active_days: 69
+    repos_not_owned: 24
+    not_owned_basenames: 9
+    not_owned_owners: 18
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 14 active days in 90d — pass"
+  - "activity: 69 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "helloworld"
-    title: "helloworld"
-    description: "AstrBot Plugin Template"
-    language: "Python"
-    topics: []
-    stars_fact: 195
-    first_seen: null
-    last_push: "2026-12-06"
-  - name: "astrbot_plugin_bilibili"
-    title: "astrbot_plugin_bilibili"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 105
-    first_seen: null
-    last_push: "2026-12-09"
-  - name: "wav-spectrum-visualizer"
-    title: "wav-spectrum-visualizer"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2024-12-09"
-  - name: "astrbot_plugin_github_cards"
-    title: "astrbot_plugin_github_cards"
-    description: "根据群聊中 GitHub 相关链接自动发送 GitHub OpenGraph 图片"
-    language: "Python"
-    topics: []
-    stars_fact: 39
-    first_seen: null
-    last_push: "2026-09-07"
-  - name: "StarIsle"
-    title: "StarIsle"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-16"
-  - name: "astrbot_plugin_essential"
-    title: "astrbot_plugin_essential"
-    description: "AstrBot Q群插件 | 随机动漫图片、以图搜番、Minecraft服务器、一言、今天吃什么、群早晚安记录、EPIC喜加一。"
-    language: "Python"
-    topics: []
-    stars_fact: 55
-    first_seen: null
-    last_push: "2026-01-19"
+repos: []
 ---
 
 # Soulter
 
-22 pushes across 2 repositories on 14 active days in the last 90 days of public GitHub push activity.
+481 pushes across 28 repositories on 69 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Soulter

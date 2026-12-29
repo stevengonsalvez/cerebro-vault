@@ -1,0 +1,134 @@
+---
+login: "arvsrn"
+name: null
+discovered_via: "fanout"
+discovered_via_all:
+  - "fanout"
+provenance_repos:
+  - "anomalyco/opencode"
+admitted: true
+low_n: false
+repos_populated: true
+generated_at: "2026-12-29T07:12:10.233800+00:00"
+provenance:
+  - "ffccace0ba14fd15"
+pushes_per_week: [0, 0, 39, 9, 26, 0, 12, 3, 22, 7, 1, 0, 0]
+windows:
+  "7d":
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
+  "30d":
+    pushes: 13
+    distinct_repos: 5
+    active_days: 6
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
+  "90d":
+    pushes: 119
+    distinct_repos: 6
+    active_days: 25
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
+automation:
+  state: "clear"
+  push_per_day: 4.7600
+  repo_per_active_day: 0.2400
+  not_owned_ratio: 0.3333
+  basename_concentration: 0.3333
+  shapes: []
+  shape_evidence: []
+  cleared_by: null
+  cleared_on: null
+  fork_provenance: null
+  prefilter: "rest_verified"
+facets:
+  "7d":
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
+  "30d":
+    pushes: 13
+    distinct_repos: 5
+    pushes_per_repo: 2.6000
+    active_days: 6
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
+  "90d":
+    pushes: 119
+    distinct_repos: 6
+    pushes_per_repo: 19.8333
+    active_days: 25
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
+reasons:
+  - "provenance: 1 vault signal(s) — pass"
+  - "activity: 25 active days in 90d — pass"
+  - "automation: clear — pass"
+repos:
+  - name: "agent-canvas"
+    title: "agent-canvas"
+    description: "A shared canvas where agents put images and people comment on them. WebGPU canvas, MCP server."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "dev-stack"
+    title: "dev-stack"
+    description: "Dev servers for every project and worktree on your Mac, in one menu bar item. Agents run dev-stack up; servers stop when nobody needs them."
+    language: "Swift"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "patch"
+    title: "patch"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-03"
+  - name: "aarv.me"
+    title: "aarv.me"
+    description: "My personal website"
+    language: "Svelte"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-01-02"
+  - name: "components"
+    title: "components"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-05-19"
+  - name: "lace"
+    title: "lace"
+    description: "A programming language"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-04-10"
+---
+
+# arvsrn
+
+119 pushes across 6 repositories on 25 active days in the last 90 days of public GitHub push activity.
+
+https://github.com/arvsrn

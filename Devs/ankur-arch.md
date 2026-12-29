@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [2, 1, 2, 4, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [18, 19, 21, 21, 3, 14, 12, 27, 22, 30, 50, 66, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 149
+    distinct_repos: 29
+    active_days: 13
+    repos_not_owned: 14
+    not_owned_basenames: 7
+    not_owned_owners: 10
   "90d":
-    pushes: 10
-    distinct_repos: 3
-    active_days: 7
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 303
+    distinct_repos: 47
+    active_days: 40
+    repos_not_owned: 18
+    not_owned_basenames: 10
+    not_owned_owners: 11
 automation:
   state: "clear"
-  push_per_day: 1.4286
-  repo_per_active_day: 0.4286
-  not_owned_ratio: 0.3333
-  basename_concentration: 0.3333
+  push_per_day: 7.5750
+  repo_per_active_day: 1.1750
+  not_owned_ratio: 0.3830
+  basename_concentration: 0.1489
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 149
+    distinct_repos: 29
+    pushes_per_repo: 5.1379
+    active_days: 13
+    repos_not_owned: 14
+    not_owned_basenames: 7
+    not_owned_owners: 10
   "90d":
-    pushes: 10
-    distinct_repos: 3
-    pushes_per_repo: 3.3333
-    active_days: 7
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 303
+    distinct_repos: 47
+    pushes_per_repo: 6.4468
+    active_days: 40
+    repos_not_owned: 18
+    not_owned_basenames: 10
+    not_owned_owners: 11
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 7 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "adonisjs-prisma-postgres"
@@ -89,6 +89,6 @@ repos:
 
 # ankur-arch
 
-10 pushes across 3 repositories on 7 active days in the last 90 days of public GitHub push activity.
+303 pushes across 47 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ankur-arch

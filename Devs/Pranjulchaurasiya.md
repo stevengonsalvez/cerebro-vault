@@ -8,39 +8,39 @@ provenance_repos:
   - "abhigyanpatwari/GitNexus"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [4, 6, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [30, 29, 26, 6, 5, 6, 1, 2, 6, 33, 3, 2, 4]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 4
+    distinct_repos: 3
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 45
+    distinct_repos: 11
+    active_days: 13
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
   "90d":
-    pushes: 12
-    distinct_repos: 7
-    active_days: 7
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 153
+    distinct_repos: 30
+    active_days: 39
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.7143
-  repo_per_active_day: 1.0000
-  not_owned_ratio: 0.0000
-  basename_concentration: 0.1429
+  push_per_day: 3.9231
+  repo_per_active_day: 0.7692
+  not_owned_ratio: 0.0667
+  basename_concentration: 0.0667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,105 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 4
+    distinct_repos: 3
+    pushes_per_repo: 1.3333
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 45
+    distinct_repos: 11
+    pushes_per_repo: 4.0909
+    active_days: 13
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
   "90d":
-    pushes: 12
-    distinct_repos: 7
-    pushes_per_repo: 1.7143
-    active_days: 7
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 153
+    distinct_repos: 30
+    pushes_per_repo: 5.1000
+    active_days: 39
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 7 active days in 90d — pass"
+  - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "kestra-flows-demo"
-    title: "kestra-flows-demo"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-12"
-  - name: "PIMpulse-AI"
-    title: "PIMpulse-AI"
-    description: "Autonomous Enterprise Product Enrichment & MDM Delivery Engine for UniHack 2026."
-    language: "Python"
-    topics:
-      - "fastapi"
-      - "groq"
-      - "langgraph"
-      - "master-data-management"
-      - "product-enrichment"
-      - "python"
-      - "unihack-2026"
-      - "unilog"
-    stars_fact: 10
-    first_seen: null
-    last_push: "2026-10-26"
-  - name: "Aegis"
-    title: "Aegis"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-07"
-  - name: "company-brain"
-    title: "company-brain"
-    description: "Autonomous Multi-Agent Swarm on FalkorDB: Canonical graph memory, evidence-backed reasoning, and 3D knowledge topology."
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-18"
-  - name: "TriagePulse-AI"
-    title: "TriagePulse-AI"
-    description: null
-    language: "Python"
-    topics:
-      - "clinical-ai"
-      - "deepgram"
-      - "fastapi"
-      - "fhir"
-      - "groq"
-      - "nhs"
-      - "safety-guardrails"
-      - "sip-telephony"
-      - "triage"
-      - "voice-ai"
-      - "websockets"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-16"
-  - name: "verix"
-    title: "verix"
-    description: "Cryptographically-anchored visual intelligence & counterfeit detection engine powered by SerpApi Google Lens, Merkle audit trees, and Next.js 1"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-14"
+repos: []
 ---
 
 # Pranjulchaurasiya
 
-12 pushes across 7 repositories on 7 active days in the last 90 days of public GitHub push activity.
+153 pushes across 30 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Pranjulchaurasiya

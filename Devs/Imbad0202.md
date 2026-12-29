@@ -7,40 +7,40 @@ discovered_via_all:
 provenance_repos:
   - "Imbad0202/academic-research-skills"
 admitted: true
-low_n: true
+low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "f458b196520daad6"
-pushes_per_week: [1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [15, 6, 3, 23, 5, 3, 3, 8, 7, 4, 14, 28, 47]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 48
+    distinct_repos: 10
+    active_days: 4
+    repos_not_owned: 3
+    not_owned_basenames: 1
+    not_owned_owners: 3
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 94
+    distinct_repos: 10
+    active_days: 18
+    repos_not_owned: 3
+    not_owned_basenames: 1
+    not_owned_owners: 3
   "90d":
-    pushes: 3
-    distinct_repos: 2
-    active_days: 2
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 166
+    distinct_repos: 11
+    active_days: 47
+    repos_not_owned: 4
+    not_owned_basenames: 1
+    not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 1.5000
-  repo_per_active_day: 1.0000
-  not_owned_ratio: 0.0000
-  basename_concentration: 0.5000
+  push_per_day: 3.5319
+  repo_per_active_day: 0.2340
+  not_owned_ratio: 0.3636
+  basename_concentration: 0.4545
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 48
+    distinct_repos: 10
+    pushes_per_repo: 4.8000
+    active_days: 4
+    repos_not_owned: 3
+    not_owned_basenames: 1
+    not_owned_owners: 3
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 94
+    distinct_repos: 10
+    pushes_per_repo: 9.4000
+    active_days: 18
+    repos_not_owned: 3
+    not_owned_basenames: 1
+    not_owned_owners: 3
   "90d":
-    pushes: 3
-    distinct_repos: 2
-    pushes_per_repo: 1.5000
-    active_days: 2
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 166
+    distinct_repos: 11
+    pushes_per_repo: 15.0909
+    active_days: 47
+    repos_not_owned: 4
+    not_owned_basenames: 1
+    not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 2 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "academic-research-skills"
@@ -166,6 +166,6 @@ repos:
 
 # Imbad0202
 
-3 pushes across 2 repositories on 2 active days in the last 90 days of public GitHub push activity.
+166 pushes across 11 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Imbad0202

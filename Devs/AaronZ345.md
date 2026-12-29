@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-27T07:12:21.940219+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [4, 0, 2, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [5, 13, 9, 6, 21, 29, 13, 2, 21, 16, 21, 8, 9]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 9
+    distinct_repos: 5
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 56
+    distinct_repos: 9
+    active_days: 19
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
   "90d":
-    pushes: 8
-    distinct_repos: 4
-    active_days: 5
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 173
+    distinct_repos: 27
+    active_days: 47
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.6000
-  repo_per_active_day: 0.8000
-  not_owned_ratio: 0.0000
-  basename_concentration: 0.2500
+  push_per_day: 3.6809
+  repo_per_active_day: 0.5745
+  not_owned_ratio: 0.0741
+  basename_concentration: 0.0370
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 9
+    distinct_repos: 5
+    pushes_per_repo: 1.8000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 56
+    distinct_repos: 9
+    pushes_per_repo: 6.2222
+    active_days: 19
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
   "90d":
-    pushes: 8
-    distinct_repos: 4
-    pushes_per_repo: 2.0000
-    active_days: 5
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 173
+    distinct_repos: 27
+    pushes_per_repo: 6.4074
+    active_days: 47
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 5 active days in 90d — pass"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "douban-cli"
@@ -164,6 +164,6 @@ repos:
 
 # AaronZ345
 
-8 pushes across 4 repositories on 5 active days in the last 90 days of public GitHub push activity.
+173 pushes across 27 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AaronZ345

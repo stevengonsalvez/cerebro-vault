@@ -9,39 +9,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [3, 8, 1, 6, 0, 0, 2, 2, 0, 0, 0, 0, 0]
+pushes_per_week: [28, 72, 47, 45, 29, 27, 43, 31, 13, 11, 0, 18, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 22
-    distinct_repos: 8
-    active_days: 14
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
+  "30d":
+    pushes: 34
+    distinct_repos: 8
+    active_days: 9
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 2
+  "90d":
+    pushes: 365
+    distinct_repos: 19
+    active_days: 57
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.5714
-  repo_per_active_day: 0.5714
-  not_owned_ratio: 0.1250
-  basename_concentration: 0.1250
+  push_per_day: 6.4035
+  repo_per_active_day: 0.3333
+  not_owned_ratio: 0.2632
+  basename_concentration: 0.1053
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -50,32 +50,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 22
-    distinct_repos: 8
-    pushes_per_repo: 2.7500
-    active_days: 14
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
+  "30d":
+    pushes: 34
+    distinct_repos: 8
+    pushes_per_repo: 4.2500
+    active_days: 9
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 2
+  "90d":
+    pushes: 365
+    distinct_repos: 19
+    pushes_per_repo: 19.2105
+    active_days: 57
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 2
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 14 active days in 90d — pass"
+  - "activity: 57 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "toolcage"
@@ -130,6 +130,6 @@ repos:
 
 # VarunGore36
 
-22 pushes across 8 repositories on 14 active days in the last 90 days of public GitHub push activity.
+365 pushes across 19 repositories on 57 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/VarunGore36

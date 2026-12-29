@@ -8,37 +8,37 @@ provenance_repos:
   - "torvalds/linux"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "8a1948cc7f7c09c4"
-pushes_per_week: [5, 3, 0, 3, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [27, 10, 16, 22, 8, 7, 4, 4, 6, 14, 6, 12, 3]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 5
+    distinct_repos: 1
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
+    pushes: 35
     distinct_repos: 1
-    active_days: 1
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 12
+    pushes: 139
     distinct_repos: 2
-    active_days: 9
+    active_days: 60
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.3333
-  repo_per_active_day: 0.2222
+  push_per_day: 2.3167
+  repo_per_active_day: 0.0333
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
   shapes: []
@@ -49,86 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 5
+    distinct_repos: 1
+    pushes_per_repo: 5.0000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
+    pushes: 35
     distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes_per_repo: 35.0000
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 12
+    pushes: 139
     distinct_repos: 2
-    pushes_per_repo: 6.0000
-    active_days: 9
+    pushes_per_repo: 69.5000
+    active_days: 60
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 9 active days in 90d — pass"
+  - "activity: 60 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "linux"
-    title: "linux"
-    description: "Linux kernel source tree"
-    language: "C"
-    topics: []
-    stars_fact: 257902
-    first_seen: "2026-08-23T06:00:01.522669+00:00"
-    last_push: "2026-12-24"
-  - name: "AudioNoise"
-    title: "AudioNoise"
-    description: "Random digital audio effects"
-    language: "C"
-    topics: []
-    stars_fact: 4553
-    first_seen: null
-    last_push: "2026-05-08"
-  - name: "GuitarPedal"
-    title: "GuitarPedal"
-    description: "Linus learns analog circuits"
-    language: "C"
-    topics: []
-    stars_fact: 2580
-    first_seen: null
-    last_push: "2026-11-06"
-  - name: "test-tlb"
-    title: "test-tlb"
-    description: "Stupid memory latency and TLB tester"
-    language: "C"
-    topics: []
-    stars_fact: 1101
-    first_seen: null
-    last_push: "2024-08-19"
-  - name: "uemacs"
-    title: "uemacs"
-    description: "Random version of microemacs with my private modificatons"
-    language: "C"
-    topics: []
-    stars_fact: 2224
-    first_seen: null
-    last_push: "2026-08-06"
-  - name: "pesconvert"
-    title: "pesconvert"
-    description: "Brother PES file converter"
-    language: "C"
-    topics: []
-    stars_fact: 598
-    first_seen: null
-    last_push: "2022-12-22"
+repos: []
 ---
 
 # torvalds
 
-12 pushes across 2 repositories on 9 active days in the last 90 days of public GitHub push activity.
+139 pushes across 2 repositories on 60 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/torvalds

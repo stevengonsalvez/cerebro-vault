@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [16, 3, 10, 2, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [75, 11, 87, 18, 4, 7, 3, 1, 1, 36, 15, 2, 29]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 32
-    distinct_repos: 2
-    active_days: 11
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    pushes: 30
+    distinct_repos: 11
+    active_days: 5
+    repos_not_owned: 9
+    not_owned_basenames: 9
     not_owned_owners: 1
+  "30d":
+    pushes: 83
+    distinct_repos: 15
+    active_days: 17
+    repos_not_owned: 13
+    not_owned_basenames: 13
+    not_owned_owners: 1
+  "90d":
+    pushes: 289
+    distinct_repos: 21
+    active_days: 45
+    repos_not_owned: 17
+    not_owned_basenames: 16
+    not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.9091
-  repo_per_active_day: 0.1818
-  not_owned_ratio: 0.5000
-  basename_concentration: 0.5000
+  push_per_day: 6.4222
+  repo_per_active_day: 0.4667
+  not_owned_ratio: 0.8095
+  basename_concentration: 0.0952
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 32
-    distinct_repos: 2
-    pushes_per_repo: 16.0000
-    active_days: 11
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    pushes: 30
+    distinct_repos: 11
+    pushes_per_repo: 2.7273
+    active_days: 5
+    repos_not_owned: 9
+    not_owned_basenames: 9
     not_owned_owners: 1
+  "30d":
+    pushes: 83
+    distinct_repos: 15
+    pushes_per_repo: 5.5333
+    active_days: 17
+    repos_not_owned: 13
+    not_owned_basenames: 13
+    not_owned_owners: 1
+  "90d":
+    pushes: 289
+    distinct_repos: 21
+    pushes_per_repo: 13.7619
+    active_days: 45
+    repos_not_owned: 17
+    not_owned_basenames: 16
+    not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "activity: 45 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ovid"
@@ -132,6 +132,6 @@ repos:
 
 # GabrielDrapor
 
-32 pushes across 2 repositories on 11 active days in the last 90 days of public GitHub push activity.
+289 pushes across 21 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/GabrielDrapor

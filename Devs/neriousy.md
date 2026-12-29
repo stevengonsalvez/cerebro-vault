@@ -8,39 +8,39 @@ provenance_repos:
   - "anomalyco/opencode"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [4, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [17, 8, 59, 37, 29, 9, 8, 20, 29, 38, 53, 44, 97]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 7
-    distinct_repos: 2
-    active_days: 6
-    repos_not_owned: 1
+    pushes: 105
+    distinct_repos: 3
+    active_days: 7
+    repos_not_owned: 2
     not_owned_basenames: 1
-    not_owned_owners: 1
+    not_owned_owners: 2
+  "30d":
+    pushes: 237
+    distinct_repos: 6
+    active_days: 26
+    repos_not_owned: 5
+    not_owned_basenames: 1
+    not_owned_owners: 5
+  "90d":
+    pushes: 448
+    distinct_repos: 12
+    active_days: 60
+    repos_not_owned: 8
+    not_owned_basenames: 3
+    not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 1.1667
-  repo_per_active_day: 0.3333
-  not_owned_ratio: 0.5000
-  basename_concentration: 0.5000
+  push_per_day: 7.4667
+  repo_per_active_day: 0.2000
+  not_owned_ratio: 0.6667
+  basename_concentration: 0.5833
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,97 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 7
-    distinct_repos: 2
-    pushes_per_repo: 3.5000
-    active_days: 6
-    repos_not_owned: 1
+    pushes: 105
+    distinct_repos: 3
+    pushes_per_repo: 35.0000
+    active_days: 7
+    repos_not_owned: 2
     not_owned_basenames: 1
-    not_owned_owners: 1
+    not_owned_owners: 2
+  "30d":
+    pushes: 237
+    distinct_repos: 6
+    pushes_per_repo: 39.5000
+    active_days: 26
+    repos_not_owned: 5
+    not_owned_basenames: 1
+    not_owned_owners: 5
+  "90d":
+    pushes: 448
+    distinct_repos: 12
+    pushes_per_repo: 37.3333
+    active_days: 60
+    repos_not_owned: 8
+    not_owned_basenames: 3
+    not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 6 active days in 90d — pass"
+  - "activity: 60 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "opencode-github-panel"
-    title: "opencode-github-panel"
-    description: "Git and GitHub side panel for OpenCode Desktop: graph, PRs, reviews, CI, issues, triage, and agent tools with an approval queue"
-    language: "TypeScript"
-    topics:
-      - "code-review"
-      - "git"
-      - "github"
-      - "opencode"
-      - "opencode-plugin"
-      - "triage"
-    stars_fact: 27
-    first_seen: null
-    last_push: "2026-12-24"
-  - name: "opencode-github-browser"
-    title: "opencode-github-browser"
-    description: "Read GitHub issues and pull requests inside the OpenCode TUI"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 9
-    first_seen: null
-    last_push: "2026-09-06"
-  - name: "opentui-math"
-    title: "opentui-math"
-    description: "Beautiful LaTeX math rendering for OpenTUI"
-    language: "TypeScript"
-    topics:
-      - "latex"
-      - "math"
-      - "opentui"
-      - "terminal"
-      - "tui"
-    stars_fact: 11
-    first_seen: null
-    last_push: "2026-07-30"
-  - name: "opentui-browser"
-    title: "opentui-browser"
-    description: "A Chromium browser surface for OpenTUI using the Kitty graphics protocol"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-08-01"
-  - name: "opencode-browser"
-    title: "opencode-browser"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 30
-    first_seen: null
-    last_push: "2026-08-01"
-  - name: "compact-plugin"
-    title: "compact-plugin"
-    description: "Agent-callable session inspection and compaction tools for OpenCode V2."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-09-17"
+repos: []
 ---
 
 # neriousy
 
-7 pushes across 2 repositories on 6 active days in the last 90 days of public GitHub push activity.
+448 pushes across 12 repositories on 60 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/neriousy

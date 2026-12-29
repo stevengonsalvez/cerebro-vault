@@ -8,39 +8,39 @@ provenance_repos:
   - "addyosmani/agent-skills"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [12, 0, 5, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [63, 32, 37, 45, 40, 16, 34, 5, 10, 3, 11, 13, 5]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 7
+    distinct_repos: 5
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 32
+    distinct_repos: 12
+    active_days: 14
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 20
-    distinct_repos: 1
-    active_days: 10
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 314
+    distinct_repos: 19
+    active_days: 69
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.0000
-  repo_per_active_day: 0.1000
-  not_owned_ratio: 0.0000
-  basename_concentration: 1.0000
+  push_per_day: 4.5507
+  repo_per_active_day: 0.2754
+  not_owned_ratio: 0.1053
+  basename_concentration: 0.0526
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,116 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 7
+    distinct_repos: 5
+    pushes_per_repo: 1.4000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 32
+    distinct_repos: 12
+    pushes_per_repo: 2.6667
+    active_days: 14
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 20
-    distinct_repos: 1
-    pushes_per_repo: 20.0000
-    active_days: 10
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 314
+    distinct_repos: 19
+    pushes_per_repo: 16.5263
+    active_days: 69
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 10 active days in 90d — pass"
+  - "activity: 69 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "agent-first-perf-audits"
-    title: "agent-first-perf-audits"
-    description: "Workshop: a performance gate for pull requests with agents and MCP. Subagents measure Core Web Vitals, deterministic rules decide the verdict and a local LLM explains the cause. Runs on your laptop with Docker Compose, offline."
-    language: "JavaScript"
-    topics:
-      - "agents"
-      - "ai"
-      - "ci"
-      - "corewebvitals"
-      - "llm"
-      - "multi-agent"
-      - "performance"
-      - "webperf"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-18"
-  - name: "image-optimization-workshop"
-    title: "image-optimization-workshop"
-    description: "Image Optimization Workshop"
-    language: "HTML"
-    topics: []
-    stars_fact: 19
-    first_seen: null
-    last_push: "2023-12-31"
-  - name: "extreme-web-performance"
-    title: "extreme-web-performance"
-    description: "Extreme web performance: deep trace analysis with Chrome DevTools and Perfetto, Core Web Vitals, and modern frontend standards with Modern Web Guidance. DevFest Menorca 2026 (CA/ES/EN)."
-    language: "JavaScript"
-    topics:
-      - "core-web-vitals"
-      - "devfest"
-      - "devfest-menorca"
-      - "slides"
-      - "web-development"
-      - "web-performance"
-      - "webperf"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-22"
-  - name: "perf-reviews-lab"
-    title: "perf-reviews-lab"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-15"
-  - name: "AnimacionesCSS-EscuelaIT"
-    title: "AnimacionesCSS-EscuelaIT"
-    description: "Ejercicios del curso Animaciones CSS en Escuela IT"
-    language: "CSS"
-    topics: []
-    stars_fact: 8
-    first_seen: null
-    last_push: "2015-03-09"
-  - name: "webperf-snippets-action"
-    title: "webperf-snippets-action"
-    description: "Performance report on every pull request: Core Web Vitals and audits of the preview deploy compared with production, with regressions, budgets and a single comment. Powered by WebPerf Snippets."
-    language: "JavaScript"
-    topics:
-      - "ci"
-      - "cls"
-      - "core-web-vitals"
-      - "github-actions"
-      - "inp"
-      - "lcp"
-      - "lighthouse-alternative"
-      - "performance-budget"
-      - "performance-testing"
-      - "playwright"
-      - "preview-deployments"
-      - "pull-request"
-      - "regression-testing"
-      - "web-performance"
-      - "webperf"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-14"
+repos: []
 ---
 
 # nucliweb
 
-20 pushes across 1 repository on 10 active days in the last 90 days of public GitHub push activity.
+314 pushes across 19 repositories on 69 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nucliweb

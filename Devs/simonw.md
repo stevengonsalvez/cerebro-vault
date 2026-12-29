@@ -27,7 +27,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "0726bc457d4dcf89"
   - "0eec722f11509f67"
@@ -54,35 +54,35 @@ provenance:
   - "e9879ff70aa53e1e"
   - "f37003b32e1952f4"
   - "f5034dade94eb802"
-pushes_per_week: [4, 10, 5, 3, 0, 0, 0, 6, 0, 0, 0, 0, 0]
+pushes_per_week: [32, 62, 59, 12, 16, 38, 73, 61, 50, 81, 55, 54, 4]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 28
-    distinct_repos: 18
-    active_days: 15
+    pushes: 6
+    distinct_repos: 6
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
+  "30d":
+    pushes: 231
+    distinct_repos: 38
+    active_days: 27
+    repos_not_owned: 17
+    not_owned_basenames: 15
+    not_owned_owners: 6
+  "90d":
+    pushes: 597
+    distinct_repos: 87
+    active_days: 82
+    repos_not_owned: 34
+    not_owned_basenames: 25
+    not_owned_owners: 15
 automation:
   state: "clear"
-  push_per_day: 1.8667
-  repo_per_active_day: 1.2000
-  not_owned_ratio: 0.0556
-  basename_concentration: 0.0556
+  push_per_day: 7.2805
+  repo_per_active_day: 1.0610
+  not_owned_ratio: 0.3908
+  basename_concentration: 0.0690
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -91,32 +91,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 28
-    distinct_repos: 18
-    pushes_per_repo: 1.5556
-    active_days: 15
+    pushes: 6
+    distinct_repos: 6
+    pushes_per_repo: 1.0000
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
+  "30d":
+    pushes: 231
+    distinct_repos: 38
+    pushes_per_repo: 6.0789
+    active_days: 27
+    repos_not_owned: 17
+    not_owned_basenames: 15
+    not_owned_owners: 6
+  "90d":
+    pushes: 597
+    distinct_repos: 87
+    pushes_per_repo: 6.8621
+    active_days: 82
+    repos_not_owned: 34
+    not_owned_basenames: 25
+    not_owned_owners: 15
 reasons:
   - "provenance: 25 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 82 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "speech-analyzer-cli"
@@ -188,6 +188,6 @@ repos:
 
 # simonw
 
-28 pushes across 18 repositories on 15 active days in the last 90 days of public GitHub push activity.
+597 pushes across 87 repositories on 82 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/simonw

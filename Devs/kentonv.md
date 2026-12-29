@@ -9,14 +9,14 @@ provenance_repos:
   - "cloudflare/computer"
   - "cloudflare/security-audit-skill"
 admitted: true
-low_n: true
+low_n: false
 repos_populated: true
-generated_at: "2026-12-27T07:12:21.940219+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "36da1b921f121c1d"
   - "386c24cf5e18fd90"
   - "9c15e014464735eb"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0]
+pushes_per_week: [8, 1, 0, 0, 0, 3, 6, 15, 2, 18, 4, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -26,25 +26,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 23
+    distinct_repos: 4
+    active_days: 8
+    repos_not_owned: 4
+    not_owned_basenames: 4
+    not_owned_owners: 3
   "90d":
-    pushes: 2
-    distinct_repos: 2
-    active_days: 2
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
+    pushes: 57
+    distinct_repos: 5
+    active_days: 24
+    repos_not_owned: 5
+    not_owned_basenames: 4
+    not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 1.0000
-  repo_per_active_day: 1.0000
+  push_per_day: 2.3750
+  repo_per_active_day: 0.2083
   not_owned_ratio: 1.0000
-  basename_concentration: 0.5000
+  basename_concentration: 0.4000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -61,24 +61,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 23
+    distinct_repos: 4
+    pushes_per_repo: 5.7500
+    active_days: 8
+    repos_not_owned: 4
+    not_owned_basenames: 4
+    not_owned_owners: 3
   "90d":
-    pushes: 2
-    distinct_repos: 2
-    pushes_per_repo: 1.0000
-    active_days: 2
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
+    pushes: 57
+    distinct_repos: 5
+    pushes_per_repo: 11.4000
+    active_days: 24
+    repos_not_owned: 5
+    not_owned_basenames: 4
+    not_owned_owners: 4
 reasons:
   - "provenance: 3 vault signal(s) — pass"
-  - "activity: 2 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dvorak-qwerty"
@@ -133,6 +133,6 @@ repos:
 
 # kentonv
 
-2 pushes across 2 repositories on 2 active days in the last 90 days of public GitHub push activity.
+57 pushes across 5 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kentonv

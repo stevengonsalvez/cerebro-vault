@@ -10,73 +10,89 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "576c6507cbdd1cf3"
   - "c87b77df69f1bb71"
-pushes_per_week: [5, 2, 2, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [24, 32, 7, 15, 95, 41, 33, 41, 15, 21, 17, 4, 4]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 10
+    pushes: 5
     distinct_repos: 3
-    active_days: 6
+    active_days: 3
     repos_not_owned: 3
+    not_owned_basenames: 2
+    not_owned_owners: 2
+  "30d":
+    pushes: 55
+    distinct_repos: 4
+    active_days: 19
+    repos_not_owned: 4
     not_owned_basenames: 3
-    not_owned_owners: 1
+    not_owned_owners: 2
+  "90d":
+    pushes: 349
+    distinct_repos: 33
+    active_days: 61
+    repos_not_owned: 32
+    not_owned_basenames: 6
+    not_owned_owners: 28
 automation:
   state: "clear"
-  push_per_day: 1.6667
-  repo_per_active_day: 0.5000
-  not_owned_ratio: 1.0000
-  basename_concentration: 0.3333
-  shapes: []
-  shape_evidence: []
+  push_per_day: 5.7213
+  repo_per_active_day: 0.5410
+  not_owned_ratio: 0.9697
+  basename_concentration: 0.6061
+  shapes:
+    - "fork_farm_third_party"
+  shape_evidence:
+    - "basename concentration 0.6061 (20 of 33 repos share one basename), 32 not owned across 6 basenames — 5 of 5 sampled repos resolved; 4 fork somebody else's repo; 1 are not forks at all; upstreams: herdrdev/herdr-app"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
-  fork_provenance: null
+  fork_provenance:
+    checked: 5
+    own_upstream: 0
+    third_party: 4
+    no_upstream: 1
+    unresolved: 0
+    truncated: false
+    sampled:
+      - "aetoskevin/herdr-app"
+      - "barnuri/herdr-app"
+      - "claytonfaria/herdr-app"
+      - "DeevsDeevs/herdr-app"
+      - "herdrdev/herdr-app"
+    upstreams:
+      - "herdrdev/herdr-app"
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 10
+    pushes: 5
     distinct_repos: 3
-    pushes_per_repo: 3.3333
-    active_days: 6
+    pushes_per_repo: 1.6667
+    active_days: 3
     repos_not_owned: 3
+    not_owned_basenames: 2
+    not_owned_owners: 2
+  "30d":
+    pushes: 55
+    distinct_repos: 4
+    pushes_per_repo: 13.7500
+    active_days: 19
+    repos_not_owned: 4
     not_owned_basenames: 3
-    not_owned_owners: 1
+    not_owned_owners: 2
+  "90d":
+    pushes: 349
+    distinct_repos: 33
+    pushes_per_repo: 10.5758
+    active_days: 61
+    repos_not_owned: 32
+    not_owned_basenames: 6
+    not_owned_owners: 28
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 6 active days in 90d — pass"
+  - "activity: 61 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "herdr-browser"
@@ -145,6 +161,6 @@ repos:
 
 # ogulcancelik
 
-10 pushes across 3 repositories on 6 active days in the last 90 days of public GitHub push activity.
+349 pushes across 33 repositories on 61 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ogulcancelik

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "0388a4f55f4206c8"
   - "04567b42b2d69636"
@@ -71,35 +71,35 @@ provenance:
   - "f810fa430d585988"
   - "f8edf485bd740dbb"
   - "fdbc306787800d20"
-pushes_per_week: [0, 1, 3, 2, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 16, 81, 11, 7, 21, 0, 0, 13, 24, 33, 16, 142]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 7
-    distinct_repos: 4
-    active_days: 5
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 151
+    distinct_repos: 9
+    active_days: 6
+    repos_not_owned: 6
+    not_owned_basenames: 6
     not_owned_owners: 1
+  "30d":
+    pushes: 225
+    distinct_repos: 13
+    active_days: 23
+    repos_not_owned: 7
+    not_owned_basenames: 6
+    not_owned_owners: 2
+  "90d":
+    pushes: 364
+    distinct_repos: 20
+    active_days: 51
+    repos_not_owned: 8
+    not_owned_basenames: 7
+    not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 1.4000
-  repo_per_active_day: 0.8000
-  not_owned_ratio: 0.5000
-  basename_concentration: 0.2500
+  push_per_day: 7.1373
+  repo_per_active_day: 0.3922
+  not_owned_ratio: 0.4000
+  basename_concentration: 0.1000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -108,32 +108,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 7
-    distinct_repos: 4
-    pushes_per_repo: 1.7500
-    active_days: 5
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 151
+    distinct_repos: 9
+    pushes_per_repo: 16.7778
+    active_days: 6
+    repos_not_owned: 6
+    not_owned_basenames: 6
     not_owned_owners: 1
+  "30d":
+    pushes: 225
+    distinct_repos: 13
+    pushes_per_repo: 17.3077
+    active_days: 23
+    repos_not_owned: 7
+    not_owned_basenames: 6
+    not_owned_owners: 2
+  "90d":
+    pushes: 364
+    distinct_repos: 20
+    pushes_per_repo: 18.2000
+    active_days: 51
+    repos_not_owned: 8
+    not_owned_basenames: 7
+    not_owned_owners: 3
 reasons:
   - "provenance: 60 vault signal(s) — pass"
-  - "activity: 5 active days in 90d — pass"
+  - "activity: 51 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "red-blood-libs"
@@ -193,6 +193,6 @@ repos:
 
 # fcoury
 
-7 pushes across 4 repositories on 5 active days in the last 90 days of public GitHub push activity.
+364 pushes across 20 repositories on 51 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/fcoury

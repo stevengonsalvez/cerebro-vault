@@ -8,39 +8,39 @@ provenance_repos:
   - "agentscope-ai/QwenPaw"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [0, 4, 5, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 32, 24, 22, 9, 1, 1, 4, 4, 2, 0, 0, 4]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 14
-    distinct_repos: 3
-    active_days: 8
-    repos_not_owned: 2
+    pushes: 4
+    distinct_repos: 2
+    active_days: 2
+    repos_not_owned: 1
     not_owned_basenames: 1
-    not_owned_owners: 2
+    not_owned_owners: 1
+  "30d":
+    pushes: 6
+    distinct_repos: 2
+    active_days: 3
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "90d":
+    pushes: 103
+    distinct_repos: 6
+    active_days: 24
+    repos_not_owned: 5
+    not_owned_basenames: 1
+    not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 1.7500
-  repo_per_active_day: 0.3750
-  not_owned_ratio: 0.6667
-  basename_concentration: 0.6667
+  push_per_day: 4.2917
+  repo_per_active_day: 0.2500
+  not_owned_ratio: 0.8333
+  basename_concentration: 0.8333
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,86 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 14
-    distinct_repos: 3
-    pushes_per_repo: 4.6667
-    active_days: 8
-    repos_not_owned: 2
+    pushes: 4
+    distinct_repos: 2
+    pushes_per_repo: 2.0000
+    active_days: 2
+    repos_not_owned: 1
     not_owned_basenames: 1
-    not_owned_owners: 2
+    not_owned_owners: 1
+  "30d":
+    pushes: 6
+    distinct_repos: 2
+    pushes_per_repo: 3.0000
+    active_days: 3
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "90d":
+    pushes: 103
+    distinct_repos: 6
+    pushes_per_repo: 17.1667
+    active_days: 24
+    repos_not_owned: 5
+    not_owned_basenames: 1
+    not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "homepage"
-    title: "homepage"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-07-18"
-  - name: "rayrayraykk"
-    title: "rayrayraykk"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-04-20"
-  - name: "aone"
-    title: "aone"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2023-11-27"
-  - name: "test_comment"
-    title: "test_comment"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2024-11-28"
-  - name: "star"
-    title: "star"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2024-03-28"
-  - name: "local_llama"
-    title: "local_llama"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2023-12-11"
+repos: []
 ---
 
 # rayrayraykk
 
-14 pushes across 3 repositories on 8 active days in the last 90 days of public GitHub push activity.
+103 pushes across 6 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rayrayraykk

@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [6, 8, 4, 6, 0, 0, 0, 3, 0, 0, 0, 0, 0]
+pushes_per_week: [24, 67, 52, 28, 15, 5, 20, 44, 39, 82, 27, 32, 33]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 27
-    distinct_repos: 12
-    active_days: 12
+    pushes: 38
+    distinct_repos: 20
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
+  "30d":
+    pushes: 181
+    distinct_repos: 27
+    active_days: 29
+    repos_not_owned: 4
+    not_owned_basenames: 4
+    not_owned_owners: 1
+  "90d":
+    pushes: 468
+    distinct_repos: 44
+    active_days: 76
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.2500
-  repo_per_active_day: 1.0000
-  not_owned_ratio: 0.1667
-  basename_concentration: 0.0833
+  push_per_day: 6.1579
+  repo_per_active_day: 0.5789
+  not_owned_ratio: 0.1136
+  basename_concentration: 0.0227
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 27
-    distinct_repos: 12
-    pushes_per_repo: 2.2500
-    active_days: 12
+    pushes: 38
+    distinct_repos: 20
+    pushes_per_repo: 1.9000
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
+  "30d":
+    pushes: 181
+    distinct_repos: 27
+    pushes_per_repo: 6.7037
+    active_days: 29
+    repos_not_owned: 4
+    not_owned_basenames: 4
+    not_owned_owners: 1
+  "90d":
+    pushes: 468
+    distinct_repos: 44
+    pushes_per_repo: 10.6364
+    active_days: 76
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 76 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "keen-platypus-share"
@@ -129,6 +129,6 @@ repos:
 
 # FabioLeitao
 
-27 pushes across 12 repositories on 12 active days in the last 90 days of public GitHub push activity.
+468 pushes across 44 repositories on 76 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/FabioLeitao

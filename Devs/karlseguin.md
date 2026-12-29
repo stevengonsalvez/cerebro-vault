@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "3fbb0d0462685f17"
-pushes_per_week: [18, 13, 10, 9, 0, 0, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [86, 92, 91, 104, 71, 27, 25, 31, 38, 64, 60, 62, 29]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 39
+    distinct_repos: 7
+    active_days: 6
+    repos_not_owned: 5
+    not_owned_basenames: 2
+    not_owned_owners: 4
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 225
+    distinct_repos: 20
+    active_days: 28
+    repos_not_owned: 13
+    not_owned_basenames: 3
+    not_owned_owners: 11
   "90d":
-    pushes: 51
-    distinct_repos: 15
-    active_days: 20
-    repos_not_owned: 9
-    not_owned_basenames: 4
-    not_owned_owners: 7
+    pushes: 780
+    distinct_repos: 47
+    active_days: 88
+    repos_not_owned: 32
+    not_owned_basenames: 5
+    not_owned_owners: 30
 automation:
   state: "clear"
-  push_per_day: 2.5500
-  repo_per_active_day: 0.7500
-  not_owned_ratio: 0.6000
-  basename_concentration: 0.3333
+  push_per_day: 8.8636
+  repo_per_active_day: 0.5341
+  not_owned_ratio: 0.6809
+  basename_concentration: 0.5106
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 39
+    distinct_repos: 7
+    pushes_per_repo: 5.5714
+    active_days: 6
+    repos_not_owned: 5
+    not_owned_basenames: 2
+    not_owned_owners: 4
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 225
+    distinct_repos: 20
+    pushes_per_repo: 11.2500
+    active_days: 28
+    repos_not_owned: 13
+    not_owned_basenames: 3
+    not_owned_owners: 11
   "90d":
-    pushes: 51
-    distinct_repos: 15
-    pushes_per_repo: 3.4000
-    active_days: 20
-    repos_not_owned: 9
-    not_owned_basenames: 4
-    not_owned_owners: 7
+    pushes: 780
+    distinct_repos: 47
+    pushes_per_repo: 16.5957
+    active_days: 88
+    repos_not_owned: 32
+    not_owned_basenames: 5
+    not_owned_owners: 30
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 88 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "websocket.zig"
@@ -146,6 +146,6 @@ repos:
 
 # karlseguin
 
-51 pushes across 15 repositories on 20 active days in the last 90 days of public GitHub push activity.
+780 pushes across 47 repositories on 88 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/karlseguin

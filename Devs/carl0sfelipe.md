@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [3, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [9, 4, 1, 11, 6, 0, 6, 6, 14, 3, 0, 15, 19]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 19
+    distinct_repos: 4
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 44
+    distinct_repos: 5
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 6
-    distinct_repos: 4
-    active_days: 6
+    pushes: 94
+    distinct_repos: 10
+    active_days: 29
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.0000
-  repo_per_active_day: 0.6667
+  push_per_day: 3.2414
+  repo_per_active_day: 0.3448
   not_owned_ratio: 0.0000
-  basename_concentration: 0.2500
+  basename_concentration: 0.1000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 19
+    distinct_repos: 4
+    pushes_per_repo: 4.7500
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 44
+    distinct_repos: 5
+    pushes_per_repo: 8.8000
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 6
-    distinct_repos: 4
-    pushes_per_repo: 1.5000
-    active_days: 6
+    pushes: 94
+    distinct_repos: 10
+    pushes_per_repo: 9.4000
+    active_days: 29
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 6 active days in 90d — pass"
+  - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "partiu"
@@ -138,6 +138,6 @@ repos:
 
 # carl0sfelipe
 
-6 pushes across 4 repositories on 6 active days in the last 90 days of public GitHub push activity.
+94 pushes across 10 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/carl0sfelipe

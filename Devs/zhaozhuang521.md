@@ -8,40 +8,40 @@ discovered_via_all:
 provenance_repos:
   - "agentscope-ai/QwenPaw"
 admitted: true
-low_n: true
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+low_n: false
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [0, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 11, 12, 13, 9, 0, 2, 6, 13, 11, 5, 8, 55]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 59
+    distinct_repos: 1
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 81
+    distinct_repos: 2
+    active_days: 18
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 4
-    distinct_repos: 1
-    active_days: 4
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 145
+    distinct_repos: 4
+    active_days: 45
+    repos_not_owned: 3
+    not_owned_basenames: 2
+    not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 1.0000
-  repo_per_active_day: 0.2500
-  not_owned_ratio: 0.0000
-  basename_concentration: 1.0000
+  push_per_day: 3.2222
+  repo_per_active_day: 0.0889
+  not_owned_ratio: 0.7500
+  basename_concentration: 0.5000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -50,54 +50,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 59
+    distinct_repos: 1
+    pushes_per_repo: 59.0000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 81
+    distinct_repos: 2
+    pushes_per_repo: 40.5000
+    active_days: 18
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 4
-    distinct_repos: 1
-    pushes_per_repo: 4.0000
-    active_days: 4
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 145
+    distinct_repos: 4
+    pushes_per_repo: 36.2500
+    active_days: 45
+    repos_not_owned: 3
+    not_owned_basenames: 2
+    not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 4 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
+  - "activity: 45 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "excel-bro"
-    title: "excel-bro"
-    description: "An intelligent AI agent for Excel spreadsheets, hoping to be helpful to everyone."
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-08-04"
-  - name: "boke"
-    title: "boke"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2020-10-07"
+repos: []
 ---
 
 # zhaozhuang521
 
-4 pushes across 1 repository on 4 active days in the last 90 days of public GitHub push activity.
+145 pushes across 4 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/zhaozhuang521

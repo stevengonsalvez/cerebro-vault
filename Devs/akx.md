@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [5, 4, 3, 2, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [19, 22, 10, 18, 27, 10, 10, 15, 9, 23, 11, 3, 10]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 10
+    distinct_repos: 2
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
+  "30d":
+    pushes: 54
+    distinct_repos: 26
+    active_days: 18
+    repos_not_owned: 19
+    not_owned_basenames: 19
+    not_owned_owners: 4
   "90d":
-    pushes: 15
-    distinct_repos: 8
-    active_days: 8
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 3
+    pushes: 187
+    distinct_repos: 50
+    active_days: 53
+    repos_not_owned: 35
+    not_owned_basenames: 24
+    not_owned_owners: 16
 automation:
   state: "clear"
-  push_per_day: 1.8750
-  repo_per_active_day: 1.0000
-  not_owned_ratio: 0.3750
-  basename_concentration: 0.1250
+  push_per_day: 3.5283
+  repo_per_active_day: 0.9434
+  not_owned_ratio: 0.7000
+  basename_concentration: 0.2400
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 10
+    distinct_repos: 2
+    pushes_per_repo: 5.0000
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
+  "30d":
+    pushes: 54
+    distinct_repos: 26
+    pushes_per_repo: 2.0769
+    active_days: 18
+    repos_not_owned: 19
+    not_owned_basenames: 19
+    not_owned_owners: 4
   "90d":
-    pushes: 15
-    distinct_repos: 8
-    pushes_per_repo: 1.8750
-    active_days: 8
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 3
+    pushes: 187
+    distinct_repos: 50
+    pushes_per_repo: 3.7400
+    active_days: 53
+    repos_not_owned: 35
+    not_owned_basenames: 24
+    not_owned_owners: 16
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 53 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ollama-dl"
@@ -141,6 +141,6 @@ repos:
 
 # akx
 
-15 pushes across 8 repositories on 8 active days in the last 90 days of public GitHub push activity.
+187 pushes across 50 repositories on 53 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/akx

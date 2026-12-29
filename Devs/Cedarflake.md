@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [0, 2, 15, 14, 0, 0, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 48, 215, 96, 73, 43, 26, 13, 42, 15, 20, 64, 63]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 72
+    distinct_repos: 3
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 32
-    distinct_repos: 3
-    active_days: 11
+    pushes: 173
+    distinct_repos: 6
+    active_days: 23
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
+  "90d":
+    pushes: 718
+    distinct_repos: 8
+    active_days: 70
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.9091
-  repo_per_active_day: 0.2727
-  not_owned_ratio: 0.3333
-  basename_concentration: 0.3333
+  push_per_day: 10.2571
+  repo_per_active_day: 0.1143
+  not_owned_ratio: 0.2500
+  basename_concentration: 0.1250
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 72
+    distinct_repos: 3
+    pushes_per_repo: 24.0000
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 32
-    distinct_repos: 3
-    pushes_per_repo: 10.6667
-    active_days: 11
+    pushes: 173
+    distinct_repos: 6
+    pushes_per_repo: 28.8333
+    active_days: 23
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
+  "90d":
+    pushes: 718
+    distinct_repos: 8
+    pushes_per_repo: 89.7500
+    active_days: 70
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "activity: 70 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Cedarflake-Kaze"
@@ -160,6 +160,6 @@ repos:
 
 # Cedarflake
 
-32 pushes across 3 repositories on 11 active days in the last 90 days of public GitHub push activity.
+718 pushes across 8 repositories on 70 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Cedarflake

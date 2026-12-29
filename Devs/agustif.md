@@ -1,0 +1,143 @@
+---
+login: "agustif"
+name: null
+discovered_via: "fanout"
+discovered_via_all:
+  - "fanout"
+provenance_repos:
+  - "simonw/llm"
+admitted: true
+low_n: false
+repos_populated: true
+generated_at: "2026-12-29T07:12:10.233800+00:00"
+provenance:
+  - "0eec722f11509f67"
+  - "97c4e9cb8b163ddb"
+  - "9d52bf97ae057251"
+  - "c7515e0fa4368a55"
+  - "d3abe74726b22711"
+  - "e7c647c4d0689526"
+pushes_per_week: [2, 8, 3, 0, 5, 1, 0, 0, 0, 0, 0, 3, 0]
+windows:
+  "7d":
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
+  "30d":
+    pushes: 3
+    distinct_repos: 2
+    active_days: 1
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
+  "90d":
+    pushes: 22
+    distinct_repos: 10
+    active_days: 7
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
+automation:
+  state: "clear"
+  push_per_day: 3.1429
+  repo_per_active_day: 1.4286
+  not_owned_ratio: 0.2000
+  basename_concentration: 0.1000
+  shapes: []
+  shape_evidence: []
+  cleared_by: null
+  cleared_on: null
+  fork_provenance: null
+  prefilter: "rest_verified"
+facets:
+  "7d":
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
+  "30d":
+    pushes: 3
+    distinct_repos: 2
+    pushes_per_repo: 1.5000
+    active_days: 1
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
+  "90d":
+    pushes: 22
+    distinct_repos: 10
+    pushes_per_repo: 2.2000
+    active_days: 7
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
+reasons:
+  - "provenance: 6 vault signal(s) — pass"
+  - "activity: 7 active days in 90d — pass"
+  - "automation: clear — pass"
+repos:
+  - name: "opencode-lmstudio"
+    title: "opencode-lmstudio"
+    description: "OpenCode plugin for enhanced LM Studio support with auto-detection and dynamic model discovery"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 157
+    first_seen: null
+    last_push: "2026-09-11"
+  - name: "opencode-copy-continue-on-exit"
+    title: "opencode-copy-continue-on-exit"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-31"
+  - name: "quicklook-typescript"
+    title: "quicklook-typescript"
+    description: "Native macOS Quick Look previews for TypeScript source with Finder's normal Space key."
+    language: "Python"
+    topics:
+      - "macos"
+      - "quicklook"
+      - "swift"
+      - "typescript"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-29"
+  - name: "cargo-target-clean"
+    title: "cargo-target-clean"
+    description: "Preview and safely clean Cargo build directories; run directly with uvx."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-27"
+  - name: "resume"
+    title: "resume"
+    description: "Universal coding-agent session interchange CLI (handoff / transplant) — Claude, Codex, Grok, Cursor, OpenCode, Pi on Effect v4"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-10-31"
+  - name: "sandbox-file-transfer-bridge"
+    title: "sandbox-file-transfer-bridge"
+    description: "Approved file transfer bridge: HTTPS fetch → Actions artifact → ChatGPT sandbox /mnt/data"
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-26"
+---
+
+# agustif
+
+22 pushes across 10 repositories on 7 active days in the last 90 days of public GitHub push activity.
+
+https://github.com/agustif

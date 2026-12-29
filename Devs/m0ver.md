@@ -9,39 +9,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [5, 0, 0, 1, 0, 0, 0, 0, 0, 2, 0, 0, 0]
+pushes_per_week: [18, 0, 6, 14, 1, 1, 0, 2, 2, 10, 19, 5, 5]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 2
+    pushes: 5
     distinct_repos: 2
     active_days: 2
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
+  "30d":
+    pushes: 41
+    distinct_repos: 8
+    active_days: 16
+    repos_not_owned: 7
+    not_owned_basenames: 7
+    not_owned_owners: 1
   "90d":
-    pushes: 8
-    distinct_repos: 7
-    active_days: 5
-    repos_not_owned: 6
-    not_owned_basenames: 6
+    pushes: 83
+    distinct_repos: 13
+    active_days: 31
+    repos_not_owned: 10
+    not_owned_basenames: 10
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.6000
-  repo_per_active_day: 1.4000
-  not_owned_ratio: 0.8571
-  basename_concentration: 0.1429
+  push_per_day: 2.6774
+  repo_per_active_day: 0.4194
+  not_owned_ratio: 0.7692
+  basename_concentration: 0.0769
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -50,32 +50,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 2
+    pushes: 5
     distinct_repos: 2
-    pushes_per_repo: 1.0000
+    pushes_per_repo: 2.5000
     active_days: 2
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
+  "30d":
+    pushes: 41
+    distinct_repos: 8
+    pushes_per_repo: 5.1250
+    active_days: 16
+    repos_not_owned: 7
+    not_owned_basenames: 7
+    not_owned_owners: 1
   "90d":
-    pushes: 8
-    distinct_repos: 7
-    pushes_per_repo: 1.1429
-    active_days: 5
-    repos_not_owned: 6
-    not_owned_basenames: 6
+    pushes: 83
+    distinct_repos: 13
+    pushes_per_repo: 6.3846
+    active_days: 31
+    repos_not_owned: 10
+    not_owned_basenames: 10
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 5 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "bible-online"
@@ -130,6 +130,6 @@ repos:
 
 # m0ver
 
-8 pushes across 7 repositories on 5 active days in the last 90 days of public GitHub push activity.
+83 pushes across 13 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/m0ver

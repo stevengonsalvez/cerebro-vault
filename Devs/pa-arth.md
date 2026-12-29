@@ -8,11 +8,11 @@ provenance_repos:
   - "anthropics/claude-code-action"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [1, 2, 1, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [11, 1, 18, 25, 21, 6, 4, 16, 8, 0, 12, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 7
+    pushes: 19
     distinct_repos: 3
-    active_days: 6
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    active_days: 3
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 1
+  "90d":
+    pushes: 122
+    distinct_repos: 10
+    active_days: 33
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.1667
-  repo_per_active_day: 0.5000
-  not_owned_ratio: 0.0000
-  basename_concentration: 0.3333
+  push_per_day: 3.6970
+  repo_per_active_day: 0.3030
+  not_owned_ratio: 0.3000
+  basename_concentration: 0.2000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,88 +57,30 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 7
+    pushes: 19
     distinct_repos: 3
-    pushes_per_repo: 2.3333
-    active_days: 6
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes_per_repo: 6.3333
+    active_days: 3
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 1
+  "90d":
+    pushes: 122
+    distinct_repos: 10
+    pushes_per_repo: 12.2000
+    active_days: 33
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 6 active days in 90d — pass"
+  - "activity: 33 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "cc-audit"
-    title: "cc-audit"
-    description: "Local-first CLI that audits Claude Code transcripts for spend by model, avoidable context-carry waste, always-on config cost, and AI-fluency signals. Runs fully offline by default; opt-in tiers gate any egress."
-    language: "TypeScript"
-    topics:
-      - "ai-fluency"
-      - "anthropic"
-      - "claude-code"
-      - "cli"
-      - "cost-analysis"
-      - "developer-tools"
-      - "local-first"
-      - "observability"
-    stars_fact: 10
-    first_seen: null
-    last_push: "2026-11-17"
-  - name: "promptster-teams-cli"
-    title: "promptster-teams-cli"
-    description: "Moved to promptster-ai/promptster-teams-cli — this repo only hosts the bridge release for pre-move installs"
-    language: "Shell"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-16"
-  - name: "promptster-docs"
-    title: "promptster-docs"
-    description: "Documentation for the Promptster platform."
-    language: "MDX"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-16"
-  - name: "promptster-setup"
-    title: "promptster-setup"
-    description: "Promptster enrollment installer for Claude Code and Codex telemetry — readable before you run it"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-26"
-  - name: "fine-tuned-computer-use-jev-like-model"
-    title: "fine-tuned-computer-use-jev-like-model"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-19"
-  - name: "pa-arth"
-    title: "pa-arth"
-    description: "Config files for my GitHub profile."
-    language: null
-    topics:
-      - "config"
-      - "github-config"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-07-13"
+repos: []
 ---
 
 # pa-arth
 
-7 pushes across 3 repositories on 6 active days in the last 90 days of public GitHub push activity.
+122 pushes across 10 repositories on 33 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/pa-arth

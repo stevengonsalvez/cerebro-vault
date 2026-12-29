@@ -8,39 +8,39 @@ provenance_repos:
   - "1jehuang/jcode"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-27T07:12:21.940219+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [7, 0, 3, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [26, 6, 17, 43, 34, 4, 0, 3, 0, 11, 0, 18, 2]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 3
+    distinct_repos: 2
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 31
+    distinct_repos: 3
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 20
-    distinct_repos: 5
-    active_days: 9
+    pushes: 164
+    distinct_repos: 9
+    active_days: 32
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.2222
-  repo_per_active_day: 0.5556
+  push_per_day: 5.1250
+  repo_per_active_day: 0.2812
   not_owned_ratio: 0.0000
-  basename_concentration: 0.2000
+  basename_concentration: 0.1111
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,126 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 3
+    distinct_repos: 2
+    pushes_per_repo: 1.5000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 31
+    distinct_repos: 3
+    pushes_per_repo: 10.3333
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 20
-    distinct_repos: 5
-    pushes_per_repo: 4.0000
-    active_days: 9
+    pushes: 164
+    distinct_repos: 9
+    pushes_per_repo: 18.2222
+    active_days: 32
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 9 active days in 90d — pass"
+  - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "human-harness"
-    title: "human-harness"
-    description: "go work"
-    language: "Go"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-18"
-  - name: "qevasion-qnli-study"
-    title: "qevasion-qnli-study"
-    description: "在 QEvasion 上比较回答清晰度分类方法，在 QNLI 上检验词项覆盖率与训练数据量对答案识别的影响。"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-12"
-  - name: "mooncarve"
-    title: "mooncarve"
-    description: "Recover deleted records from SQLite database files: page and b-tree carving with provenance and a reproducible evidence report. Pure MoonBit."
-    language: "MoonBit"
-    topics:
-      - "carving"
-      - "forensics"
-      - "moonbit"
-      - "recovery"
-      - "sqlite"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-12"
-  - name: "moonlake"
-    title: "moonlake"
-    description: "A pure-MoonBit, zero-FFI columnar SQL engine over CSV/Parquet — all 22 TPC-H queries pass against DuckDB, native and WebAssembly from one codebase."
-    language: "MoonBit"
-    topics:
-      - "analytics"
-      - "columnar"
-      - "csv"
-      - "database"
-      - "embedded"
-      - "moonbit"
-      - "olap"
-      - "parquet"
-      - "query-engine"
-      - "sql"
-      - "sql-engine"
-      - "tpc-h"
-      - "vectorized"
-      - "wasm"
-      - "webassembly"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-12"
-  - name: "superbigcup325"
-    title: "superbigcup325"
-    description: "GitHub profile — 每天由 pokefetch 随机画一只宝可梦"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-26"
-  - name: "jumbit"
-    title: "jumbit"
-    description: "A MoonBit rewrite of zoxide — jump to directories in a few keystrokes. Frecency-ranked, 9-shell integration, agent-friendly JSON/TSV output."
-    language: "MoonBit"
-    topics:
-      - "ai-agents"
-      - "bash"
-      - "cli"
-      - "developer-tools"
-      - "directory-jumper"
-      - "elvish"
-      - "fish"
-      - "frecency"
-      - "fzf"
-      - "jump"
-      - "moonbit"
-      - "nushell"
-      - "powershell"
-      - "sesh"
-      - "shell"
-      - "tcsh"
-      - "xonsh"
-      - "yazi"
-      - "zoxide"
-      - "zsh"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-12"
+repos: []
 ---
 
 # superbigcup325
 
-20 pushes across 5 repositories on 9 active days in the last 90 days of public GitHub push activity.
+164 pushes across 9 repositories on 32 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/superbigcup325

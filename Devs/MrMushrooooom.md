@@ -8,39 +8,39 @@ provenance_repos:
   - "anomalyco/opencode"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [1, 3, 4, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [10, 7, 18, 1, 1, 2, 8, 4, 25, 13, 32, 9, 2]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
-  "90d":
-    pushes: 10
+    pushes: 4
     distinct_repos: 2
-    active_days: 8
+    active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
+  "30d":
+    pushes: 58
+    distinct_repos: 3
+    active_days: 19
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 1
+  "90d":
+    pushes: 132
+    distinct_repos: 3
+    active_days: 39
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.2500
-  repo_per_active_day: 0.2500
+  push_per_day: 3.3846
+  repo_per_active_day: 0.0769
   not_owned_ratio: 1.0000
-  basename_concentration: 0.5000
+  basename_concentration: 0.3333
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,86 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
-  "90d":
-    pushes: 10
+    pushes: 4
     distinct_repos: 2
-    pushes_per_repo: 5.0000
-    active_days: 8
+    pushes_per_repo: 2.0000
+    active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
+  "30d":
+    pushes: 58
+    distinct_repos: 3
+    pushes_per_repo: 19.3333
+    active_days: 19
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 1
+  "90d":
+    pushes: 132
+    distinct_repos: 3
+    pushes_per_repo: 44.0000
+    active_days: 39
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "LabVisionWebsite"
-    title: "LabVisionWebsite"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2023-01-05"
-  - name: "DataSense-Site"
-    title: "DataSense-Site"
-    description: "Open-source AI-powered data insight engine. Turn raw data into actionable intelligence with natural language."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2025-12-10"
-  - name: "labvision-report"
-    title: "labvision-report"
-    description: "高校实验室管理平台数据报告项目"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2025-08-20"
-  - name: "robot-competition-website"
-    title: "robot-competition-website"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2025-03-20"
-  - name: "rich-text-editor"
-    title: "rich-text-editor"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2025-01-11"
-  - name: "docs"
-    title: "docs"
-    description: null
-    language: "MDX"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2025-01-09"
+repos: []
 ---
 
 # MrMushrooooom
 
-10 pushes across 2 repositories on 8 active days in the last 90 days of public GitHub push activity.
+132 pushes across 3 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/MrMushrooooom

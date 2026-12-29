@@ -8,40 +8,40 @@ provenance_repos:
   - "Shubhamsaboo/awesome-llm-ap"
   - "Shubhamsaboo/awesome-llm-apps"
 admitted: true
-low_n: true
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+low_n: false
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "fae31da6c227cfde"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 12, 1, 0, 3, 0, 0, 4, 50, 20, 39, 32]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 34
+    distinct_repos: 4
+    active_days: 6
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 141
+    distinct_repos: 5
+    active_days: 13
+    repos_not_owned: 3
+    not_owned_basenames: 2
+    not_owned_owners: 3
   "90d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 161
+    distinct_repos: 5
+    active_days: 20
+    repos_not_owned: 3
+    not_owned_basenames: 2
+    not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 0.0000
-  repo_per_active_day: 0.0000
-  not_owned_ratio: 0.0000
-  basename_concentration: 0.0000
+  push_per_day: 8.0500
+  repo_per_active_day: 0.2500
+  not_owned_ratio: 0.6000
+  basename_concentration: 0.6000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -50,90 +50,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 34
+    distinct_repos: 4
+    pushes_per_repo: 8.5000
+    active_days: 6
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 141
+    distinct_repos: 5
+    pushes_per_repo: 28.2000
+    active_days: 13
+    repos_not_owned: 3
+    not_owned_basenames: 2
+    not_owned_owners: 3
   "90d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 161
+    distinct_repos: 5
+    pushes_per_repo: 32.2000
+    active_days: 20
+    repos_not_owned: 3
+    not_owned_basenames: 2
+    not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "awesome-llm-apps"
-    title: "awesome-llm-apps"
-    description: "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source."
-    language: "Python"
-    topics:
-      - "agents"
-      - "llms"
-      - "python"
-      - "rag"
-    stars_fact: 149702
-    first_seen: "2026-07-13T06:00:03.578926+00:00"
-    last_push: "2026-12-28"
-  - name: "google-memorybank-plugin"
-    title: "google-memorybank-plugin"
-    description: "Vertex AI Memory Bank Plugin for OpenClaw"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 168
-    first_seen: null
-    last_push: "2026-10-05"
-  - name: "Shubhamsaboo"
-    title: "Shubhamsaboo"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 114
-    first_seen: null
-    last_push: "2026-12-24"
-  - name: "repotovideo"
-    title: "repotovideo"
-    description: "Turn any GitHub repository into a promo video in just one-click"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 60
-    first_seen: null
-    last_push: "2026-02-20"
-  - name: "gemini-artboard"
-    title: "gemini-artboard"
-    description: "Self-contained creative coding playground for Gemini 3.1 Pro"
-    language: "HTML"
-    topics: []
-    stars_fact: 75
-    first_seen: null
-    last_push: "2026-02-20"
-  - name: "ai-teleprompter"
-    title: "ai-teleprompter"
-    description: "Voice-following teleprompter — browser + Gemini Live hybrid speech tracking, glass UI"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 13
-    first_seen: null
-    last_push: "2026-07-25"
+repos: []
 ---
 
 # Shubhamsaboo
 
-no pushes attributed in the last 90 days of public GitHub push activity.
+161 pushes across 5 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Shubhamsaboo

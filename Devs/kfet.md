@@ -9,42 +9,42 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "1be978947e68d1f2"
   - "98a2deac3e2f9725"
   - "9a8fde6cfa9ab68c"
   - "b949a65ff91f9791"
   - "e9879ff70aa53e1e"
-pushes_per_week: [12, 3, 4, 12, 0, 0, 0, 2, 0, 0, 0, 0, 0]
+pushes_per_week: [62, 63, 22, 60, 63, 12, 24, 32, 42, 59, 31, 17, 32]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 34
+    distinct_repos: 7
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 154
+    distinct_repos: 14
+    active_days: 28
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 33
-    distinct_repos: 9
-    active_days: 15
+    pushes: 519
+    distinct_repos: 19
+    active_days: 79
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.2000
-  repo_per_active_day: 0.6000
+  push_per_day: 6.5696
+  repo_per_active_day: 0.2405
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1111
+  basename_concentration: 0.0526
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -53,32 +53,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 34
+    distinct_repos: 7
+    pushes_per_repo: 4.8571
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 154
+    distinct_repos: 14
+    pushes_per_repo: 11.0000
+    active_days: 28
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 33
-    distinct_repos: 9
-    pushes_per_repo: 3.6667
-    active_days: 15
+    pushes: 519
+    distinct_repos: 19
+    pushes_per_repo: 27.3158
+    active_days: 79
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 5 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 79 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "tui"
@@ -133,6 +133,6 @@ repos:
 
 # kfet
 
-33 pushes across 9 repositories on 15 active days in the last 90 days of public GitHub push activity.
+519 pushes across 19 repositories on 79 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kfet

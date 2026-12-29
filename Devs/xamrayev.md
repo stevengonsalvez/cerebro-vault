@@ -7,12 +7,12 @@ discovered_via_all:
 provenance_repos:
   - "xamrayev/nexus-cli"
 admitted: true
-low_n: true
-repos_populated: true
-generated_at: "2026-12-27T07:12:21.940219+00:00"
+low_n: false
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "7269783341f1a205"
-pushes_per_week: [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 4, 4, 1, 0, 0, 0, 2, 0, 6, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 8
+    distinct_repos: 3
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 17
+    distinct_repos: 5
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.0000
-  repo_per_active_day: 1.0000
+  push_per_day: 2.1250
+  repo_per_active_day: 0.6250
   not_owned_ratio: 0.0000
-  basename_concentration: 1.0000
+  basename_concentration: 0.2000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,78 +57,30 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 8
+    distinct_repos: 3
+    pushes_per_repo: 2.6667
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 17
+    distinct_repos: 5
+    pushes_per_repo: 3.4000
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 1 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
+  - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "teleos"
-    title: "teleos"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-17"
-  - name: "kriptologiya"
-    title: "kriptologiya"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-02"
-  - name: "commandor"
-    title: "commandor"
-    description: "Cross-platform two-panel (orthodox) file manager in Rust + egui — early development"
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-09"
-  - name: "go-deepseek-web"
-    title: "go-deepseek-web"
-    description: "DeepSeek web interface client and an OpenAI/Anthropic/Ollama-compatible local proxy, in Go"
-    language: "Go"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-05"
-  - name: "nexus-cli"
-    title: "nexus-cli"
-    description: null
-    language: "Go"
-    topics: []
-    stars_fact: 32
-    first_seen: "2026-10-21T06:01:20.271717+00:00"
-    last_push: "2026-11-15"
-  - name: "hamzamon"
-    title: "hamzamon"
-    description: "Hamzamon — dunyo tarixi O'zbekiston nigohida: interaktiv tarix globusi"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-21"
+repos: []
 ---
 
 # xamrayev
 
-1 push across 1 repository on 1 active day in the last 90 days of public GitHub push activity.
+17 pushes across 5 repositories on 8 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/xamrayev

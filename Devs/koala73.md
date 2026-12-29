@@ -9,72 +9,90 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "5fce3c914fe93bcc"
-pushes_per_week: [35, 33, 17, 28, 2, 1, 5, 3, 0, 0, 3, 0, 0]
+pushes_per_week: [280, 260, 469, 358, 460, 179, 242, 171, 277, 562, 345, 208, 120]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 120
+    distinct_repos: 3
+    active_days: 6
+    repos_not_owned: 2
+    not_owned_basenames: 1
+    not_owned_owners: 2
   "30d":
-    pushes: 3
-    distinct_repos: 1
-    active_days: 2
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1352
+    distinct_repos: 18
+    active_days: 30
+    repos_not_owned: 14
+    not_owned_basenames: 1
+    not_owned_owners: 14
   "90d":
-    pushes: 127
-    distinct_repos: 1
-    active_days: 33
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 3931
+    distinct_repos: 34
+    active_days: 90
+    repos_not_owned: 25
+    not_owned_basenames: 1
+    not_owned_owners: 25
 automation:
   state: "clear"
-  push_per_day: 3.8485
-  repo_per_active_day: 0.0303
-  not_owned_ratio: 0.0000
-  basename_concentration: 1.0000
-  shapes: []
-  shape_evidence: []
+  push_per_day: 43.6778
+  repo_per_active_day: 0.3778
+  not_owned_ratio: 0.7353
+  basename_concentration: 0.7647
+  shapes:
+    - "high_push_rate"
+    - "fork_farm_own_upstream"
+  shape_evidence:
+    - "43.68 pushes per active day over 90d (3931 pushes / 90 active days), above the 15 review line"
+    - "basename concentration 0.7647 (26 of 34 repos share one basename), 25 not owned across 1 basenames — 5 of 5 sampled repos resolved; 5 fork an upstream this account owns; upstreams: koala73/worldmonitor"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
-  fork_provenance: null
+  fork_provenance:
+    checked: 5
+    own_upstream: 5
+    third_party: 0
+    no_upstream: 0
+    unresolved: 0
+    truncated: false
+    sampled:
+      - "1-800-CASUALME/worldmonitor"
+      - "afsuyadi/worldmonitor"
+      - "Amsal1/worldmonitor"
+      - "ayobamiseun/worldmonitor"
+      - "b84330808/worldmonitor"
+    upstreams:
+      - "koala73/worldmonitor"
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 120
+    distinct_repos: 3
+    pushes_per_repo: 40.0000
+    active_days: 6
+    repos_not_owned: 2
+    not_owned_basenames: 1
+    not_owned_owners: 2
   "30d":
-    pushes: 3
-    distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 2
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1352
+    distinct_repos: 18
+    pushes_per_repo: 75.1111
+    active_days: 30
+    repos_not_owned: 14
+    not_owned_basenames: 1
+    not_owned_owners: 14
   "90d":
-    pushes: 127
-    distinct_repos: 1
-    pushes_per_repo: 127.0000
-    active_days: 33
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 3931
+    distinct_repos: 34
+    pushes_per_repo: 115.6176
+    active_days: 90
+    repos_not_owned: 25
+    not_owned_basenames: 1
+    not_owned_owners: 25
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 33 active days in 90d — pass"
+  - "activity: 90 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "worldmonitor"
@@ -142,6 +160,6 @@ repos:
 
 # koala73
 
-127 pushes across 1 repository on 33 active days in the last 90 days of public GitHub push activity.
+3931 pushes across 34 repositories on 90 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/koala73

@@ -8,39 +8,39 @@ provenance_repos:
   - "anthropics/sandbox-runtime"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "deec1081721e2a55"
-pushes_per_week: [0, 3, 4, 17, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [70, 53, 83, 139, 67, 12, 10, 22, 21, 25, 8, 7, 28]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 33
+    distinct_repos: 24
+    active_days: 4
+    repos_not_owned: 22
+    not_owned_basenames: 22
+    not_owned_owners: 2
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 84
+    distinct_repos: 38
+    active_days: 15
+    repos_not_owned: 34
+    not_owned_basenames: 34
+    not_owned_owners: 2
   "90d":
-    pushes: 24
-    distinct_repos: 15
-    active_days: 8
-    repos_not_owned: 15
-    not_owned_basenames: 15
+    pushes: 545
+    distinct_repos: 68
+    active_days: 54
+    repos_not_owned: 63
+    not_owned_basenames: 63
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.0000
-  repo_per_active_day: 1.8750
-  not_owned_ratio: 1.0000
-  basename_concentration: 0.0667
+  push_per_day: 10.0926
+  repo_per_active_day: 1.2593
+  not_owned_ratio: 0.9265
+  basename_concentration: 0.0147
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,91 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 33
+    distinct_repos: 24
+    pushes_per_repo: 1.3750
+    active_days: 4
+    repos_not_owned: 22
+    not_owned_basenames: 22
+    not_owned_owners: 2
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 84
+    distinct_repos: 38
+    pushes_per_repo: 2.2105
+    active_days: 15
+    repos_not_owned: 34
+    not_owned_basenames: 34
+    not_owned_owners: 2
   "90d":
-    pushes: 24
-    distinct_repos: 15
-    pushes_per_repo: 1.6000
-    active_days: 8
-    repos_not_owned: 15
-    not_owned_basenames: 15
+    pushes: 545
+    distinct_repos: 68
+    pushes_per_repo: 8.0147
+    active_days: 54
+    repos_not_owned: 63
+    not_owned_basenames: 63
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 54 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "old-hat"
-    title: "old-hat"
-    description: "A menu bar app that gives your Mac's apps a deadline to update, then stops them opening until they do"
-    language: "Swift"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-23"
-  - name: "Google-Play-Music-Desktop-Player-UNOFFICIAL-"
-    title: "Google-Play-Music-Desktop-Player-UNOFFICIAL-"
-    description: "A beautiful cross platform Desktop Player for Google Play Music"
-    language: "JavaScript"
-    topics:
-      - "cross-platform"
-      - "electron"
-      - "google-play-music"
-      - "music"
-      - "player"
-    stars_fact: 8186
-    first_seen: null
-    last_push: "2023-01-04"
-  - name: "kms-codesign"
-    title: "kms-codesign"
-    description: "Sign macOS software with codesign using a private key that never leaves your cloud KMS"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-14"
-  - name: "jetport"
-    title: "jetport"
-    description: "A native macOS client for JetKVM devices (unofficial)"
-    language: "Swift"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-14"
-  - name: "electron-devtools-installer"
-    title: "electron-devtools-installer"
-    description: "An easy way to ensure Chrome DevTools extensions into Electron"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1226
-    first_seen: null
-    last_push: "2025-11-15"
-  - name: "ipc"
-    title: "ipc"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 32
-    first_seen: null
-    last_push: "2026-08-17"
+repos: []
 ---
 
 # MarshallOfSound
 
-24 pushes across 15 repositories on 8 active days in the last 90 days of public GitHub push activity.
+545 pushes across 68 repositories on 54 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/MarshallOfSound

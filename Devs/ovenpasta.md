@@ -7,40 +7,40 @@ discovered_via_all:
 provenance_repos:
   - "ovenpasta/adi2"
 admitted: true
-low_n: true
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+low_n: false
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "422d724d1779eadb"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 4, 0, 0, 13, 2, 0, 1, 2, 7, 5]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 5
+    distinct_repos: 4
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 15
+    distinct_repos: 7
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 34
+    distinct_repos: 9
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 0.0000
-  repo_per_active_day: 0.0000
+  push_per_day: 2.8333
+  repo_per_active_day: 0.7500
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0000
+  basename_concentration: 0.1111
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,100 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 5
+    distinct_repos: 4
+    pushes_per_repo: 1.2500
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 15
+    distinct_repos: 7
+    pushes_per_repo: 2.1429
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 34
+    distinct_repos: 9
+    pushes_per_repo: 3.7778
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
+  - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "gnat-optional-objects"
-    title: "gnat-optional-objects"
-    description: "Experimental GNAT implementation of the Ada proposal for optional objects (null or T) and 'Move: pointer-free recursive data structures"
-    language: "Ada"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-27"
-  - name: "adi2"
-    title: "adi2"
-    description: "A modern GUI library for Ada: CSS styling, XML UI, SDL3"
-    language: "Ada"
-    topics:
-      - "ada"
-      - "ada2022"
-      - "css"
-      - "graphics"
-      - "gui"
-      - "sdl3"
-      - "toolkit"
-      - "ui"
-      - "widgets"
-    stars_fact: 65
-    first_seen: "2026-08-25T06:00:02.050180+00:00"
-    last_push: "2026-12-27"
-  - name: "alire-index-gnat-llvm"
-    title: "alire-index-gnat-llvm"
-    description: "Alire index for the gnat_llvm toolchain (GNAT-LLVM, WebAssembly)"
-    language: null
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-18"
-  - name: "thunderchez"
-    title: "thunderchez"
-    description: "libraries for chez scheme productivity"
-    language: "Common Lisp"
-    topics:
-      - "scheme"
-    stars_fact: 173
-    first_seen: null
-    last_push: "2024-09-27"
-  - name: "alire-index-gnat-optional"
-    title: "alire-index-gnat-optional"
-    description: "Alire index with the gnat_optional toolchain (GNAT 16.1 with optional objects, null or T)"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-08"
-  - name: "fresh-ada"
-    title: "fresh-ada"
-    description: "Ada, SPARK and Alire support for the Fresh editor: highlighting, Ada Language Server, Alire/GPR build and gnatprove commands"
-    language: "TypeScript"
-    topics:
-      - "ada"
-      - "alire"
-      - "fresh-editor"
-      - "spark"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-04"
+repos: []
 ---
 
 # ovenpasta
 
-no pushes attributed in the last 90 days of public GitHub push activity.
+34 pushes across 9 repositories on 12 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ovenpasta

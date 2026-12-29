@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "dffbb846389f9a26"
-pushes_per_week: [4, 6, 6, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [39, 28, 43, 11, 5, 11, 0, 0, 7, 7, 1, 6, 3]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 3
+    distinct_repos: 1
+    active_days: 2
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
     pushes: 19
     distinct_repos: 3
-    active_days: 10
-    repos_not_owned: 2
+    active_days: 12
+    repos_not_owned: 3
     not_owned_basenames: 2
-    not_owned_owners: 1
+    not_owned_owners: 2
+  "90d":
+    pushes: 161
+    distinct_repos: 4
+    active_days: 36
+    repos_not_owned: 3
+    not_owned_basenames: 2
+    not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.9000
-  repo_per_active_day: 0.3000
-  not_owned_ratio: 0.6667
-  basename_concentration: 0.6667
+  push_per_day: 4.4722
+  repo_per_active_day: 0.1111
+  not_owned_ratio: 0.7500
+  basename_concentration: 0.7500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 3
+    distinct_repos: 1
+    pushes_per_repo: 3.0000
+    active_days: 2
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
     pushes: 19
     distinct_repos: 3
     pushes_per_repo: 6.3333
-    active_days: 10
-    repos_not_owned: 2
+    active_days: 12
+    repos_not_owned: 3
     not_owned_basenames: 2
-    not_owned_owners: 1
+    not_owned_owners: 2
+  "90d":
+    pushes: 161
+    distinct_repos: 4
+    pushes_per_repo: 40.2500
+    active_days: 36
+    repos_not_owned: 3
+    not_owned_basenames: 2
+    not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 10 active days in 90d — pass"
+  - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "wren-engine-skills"
@@ -129,6 +129,6 @@ repos:
 
 # goldmedal
 
-19 pushes across 3 repositories on 10 active days in the last 90 days of public GitHub push activity.
+161 pushes across 4 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/goldmedal

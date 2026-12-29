@@ -8,39 +8,39 @@ provenance_repos:
   - "agentskills/agentskills"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-27T07:12:21.940219+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [6, 3, 0, 3, 0, 0, 0, 2, 0, 0, 2, 0, 0]
+pushes_per_week: [25, 29, 27, 13, 8, 7, 2, 13, 8, 12, 45, 9, 14]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 14
+    distinct_repos: 2
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 2
-    distinct_repos: 1
-    active_days: 1
+    pushes: 85
+    distinct_repos: 2
+    active_days: 19
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 16
-    distinct_repos: 3
-    active_days: 12
+    pushes: 212
+    distinct_repos: 10
+    active_days: 56
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.3333
-  repo_per_active_day: 0.2500
+  push_per_day: 3.7857
+  repo_per_active_day: 0.1786
   not_owned_ratio: 0.0000
-  basename_concentration: 0.3333
+  basename_concentration: 0.1000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,126 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 14
+    distinct_repos: 2
+    pushes_per_repo: 7.0000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 2
-    distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 1
+    pushes: 85
+    distinct_repos: 2
+    pushes_per_repo: 42.5000
+    active_days: 19
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 16
-    distinct_repos: 3
-    pushes_per_repo: 5.3333
-    active_days: 12
+    pushes: 212
+    distinct_repos: 10
+    pushes_per_repo: 21.2000
+    active_days: 56
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 56 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "VTCode"
-    title: "VTCode"
-    description: "VT Code is an open-source agent harness."
-    language: "Rust"
-    topics:
-      - "acp"
-      - "coding-agents"
-      - "desktop"
-      - "gpui"
-      - "gpui-kit"
-      - "macos"
-      - "mcp"
-      - "rust"
-      - "tui"
-      - "webmcp"
-    stars_fact: 936
-    first_seen: null
-    last_push: "2026-12-25"
-  - name: "Clendar"
-    title: "Clendar"
-    description: "Clendar - Minimal Calendar app. Written in SwiftUI."
-    language: "Swift"
-    topics:
-      - "apple"
-      - "calendar"
-      - "catalyst"
-      - "eventkit"
-      - "fastlane"
-      - "github-actions"
-      - "ios"
-      - "ipad"
-      - "iphone"
-      - "macos"
-      - "siri"
-      - "swift"
-      - "swift-package-manager"
-      - "swiftformat"
-      - "swiftlint"
-      - "swiftui"
-      - "watchos"
-      - "widget"
-    stars_fact: 749
-    first_seen: null
-    last_push: "2026-12-02"
-  - name: "homebrew-tap"
-    title: "homebrew-tap"
-    description: "My homebrew tap formula"
-    language: "Ruby"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-24"
-  - name: "tui-shimmer"
-    title: "tui-shimmer"
-    description: "Shimmer text effect for Ratatui"
-    language: "Rust"
-    topics:
-      - "ratatui"
-      - "shimmer"
-      - "terminal"
-      - "tui"
-    stars_fact: 31
-    first_seen: null
-    last_push: "2026-10-23"
-  - name: "codemods"
-    title: "codemods"
-    description: "My Codemods"
-    language: "Rust"
-    topics:
-      - "codemod"
-      - "registry"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-11-13"
-  - name: "vtcode-battery-pack"
-    title: "vtcode-battery-pack"
-    description: "Curated battery pack of VT Code crates for building Rust coding agents with OS-native sandboxing, multi-provider LLM support, and extensible skills."
-    language: "Rust"
-    topics:
-      - "battery-pack"
-      - "coding-agent"
-      - "llm"
-      - "rust"
-      - "tui"
-      - "vtcode"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-07-17"
+repos: []
 ---
 
 # vinhnx
 
-16 pushes across 3 repositories on 12 active days in the last 90 days of public GitHub push activity.
+212 pushes across 10 repositories on 56 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/vinhnx

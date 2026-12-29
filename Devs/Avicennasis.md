@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [13, 9, 11, 2, 0, 0, 2, 3, 0, 0, 0, 0, 0]
+pushes_per_week: [66, 57, 53, 28, 22, 4, 24, 24, 12, 5, 22, 20, 56]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 61
+    distinct_repos: 55
+    active_days: 7
+    repos_not_owned: 52
+    not_owned_basenames: 52
+    not_owned_owners: 2
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 106
+    distinct_repos: 66
+    active_days: 20
+    repos_not_owned: 53
+    not_owned_basenames: 53
+    not_owned_owners: 2
   "90d":
-    pushes: 40
-    distinct_repos: 21
-    active_days: 15
-    repos_not_owned: 5
-    not_owned_basenames: 5
+    pushes: 393
+    distinct_repos: 95
+    active_days: 66
+    repos_not_owned: 68
+    not_owned_basenames: 68
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.6667
-  repo_per_active_day: 1.4000
-  not_owned_ratio: 0.2381
-  basename_concentration: 0.0476
+  push_per_day: 5.9545
+  repo_per_active_day: 1.4394
+  not_owned_ratio: 0.7158
+  basename_concentration: 0.0105
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 61
+    distinct_repos: 55
+    pushes_per_repo: 1.1091
+    active_days: 7
+    repos_not_owned: 52
+    not_owned_basenames: 52
+    not_owned_owners: 2
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 106
+    distinct_repos: 66
+    pushes_per_repo: 1.6061
+    active_days: 20
+    repos_not_owned: 53
+    not_owned_basenames: 53
+    not_owned_owners: 2
   "90d":
-    pushes: 40
-    distinct_repos: 21
-    pushes_per_repo: 1.9048
-    active_days: 15
-    repos_not_owned: 5
-    not_owned_basenames: 5
+    pushes: 393
+    distinct_repos: 95
+    pushes_per_repo: 4.1368
+    active_days: 66
+    repos_not_owned: 68
+    not_owned_basenames: 68
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 66 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "scripts-emporium"
@@ -129,6 +129,6 @@ repos:
 
 # Avicennasis
 
-40 pushes across 21 repositories on 15 active days in the last 90 days of public GitHub push activity.
+393 pushes across 95 repositories on 66 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Avicennasis

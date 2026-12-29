@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [16, 20, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [53, 118, 72, 26, 72, 18, 12, 12, 31, 51, 53, 8, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 46
-    distinct_repos: 17
+    pushes: 124
+    distinct_repos: 49
     active_days: 15
-    repos_not_owned: 10
-    not_owned_basenames: 8
-    not_owned_owners: 7
+    repos_not_owned: 17
+    not_owned_basenames: 16
+    not_owned_owners: 9
+  "90d":
+    pushes: 526
+    distinct_repos: 78
+    active_days: 60
+    repos_not_owned: 35
+    not_owned_basenames: 28
+    not_owned_owners: 20
 automation:
   state: "clear"
-  push_per_day: 3.0667
-  repo_per_active_day: 1.1333
-  not_owned_ratio: 0.5882
-  basename_concentration: 0.1176
+  push_per_day: 8.7667
+  repo_per_active_day: 1.3000
+  not_owned_ratio: 0.4487
+  basename_concentration: 0.0385
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 46
-    distinct_repos: 17
-    pushes_per_repo: 2.7059
+    pushes: 124
+    distinct_repos: 49
+    pushes_per_repo: 2.5306
     active_days: 15
-    repos_not_owned: 10
-    not_owned_basenames: 8
-    not_owned_owners: 7
+    repos_not_owned: 17
+    not_owned_basenames: 16
+    not_owned_owners: 9
+  "90d":
+    pushes: 526
+    distinct_repos: 78
+    pushes_per_repo: 6.7436
+    active_days: 60
+    repos_not_owned: 35
+    not_owned_basenames: 28
+    not_owned_owners: 20
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 60 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "snekpack-demo"
@@ -129,6 +129,6 @@ repos:
 
 # cthoyt
 
-46 pushes across 17 repositories on 15 active days in the last 90 days of public GitHub push activity.
+526 pushes across 78 repositories on 60 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cthoyt

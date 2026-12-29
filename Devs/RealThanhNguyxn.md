@@ -8,39 +8,39 @@ provenance_repos:
   - "addyosmani/agent-skills"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [2, 9, 2, 3, 0, 0, 7, 1, 0, 1, 0, 0, 0]
+pushes_per_week: [11, 89, 55, 53, 183, 162, 140, 90, 35, 82, 48, 82, 11]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 15
+    distinct_repos: 9
+    active_days: 5
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 2
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 251
+    distinct_repos: 62
+    active_days: 26
+    repos_not_owned: 29
+    not_owned_basenames: 29
+    not_owned_owners: 2
   "90d":
-    pushes: 25
-    distinct_repos: 14
-    active_days: 13
-    repos_not_owned: 13
-    not_owned_basenames: 13
-    not_owned_owners: 1
+    pushes: 1041
+    distinct_repos: 72
+    active_days: 80
+    repos_not_owned: 35
+    not_owned_basenames: 34
+    not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.9231
-  repo_per_active_day: 1.0769
-  not_owned_ratio: 0.9286
-  basename_concentration: 0.0714
+  push_per_day: 13.0125
+  repo_per_active_day: 0.9000
+  not_owned_ratio: 0.4861
+  basename_concentration: 0.0278
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,38 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 15
+    distinct_repos: 9
+    pushes_per_repo: 1.6667
+    active_days: 5
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 2
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 251
+    distinct_repos: 62
+    pushes_per_repo: 4.0484
+    active_days: 26
+    repos_not_owned: 29
+    not_owned_basenames: 29
+    not_owned_owners: 2
   "90d":
-    pushes: 25
-    distinct_repos: 14
-    pushes_per_repo: 1.7857
-    active_days: 13
-    repos_not_owned: 13
-    not_owned_basenames: 13
-    not_owned_owners: 1
+    pushes: 1041
+    distinct_repos: 72
+    pushes_per_repo: 14.4583
+    active_days: 80
+    repos_not_owned: 35
+    not_owned_basenames: 34
+    not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 13 active days in 90d — pass"
+  - "activity: 80 active days in 90d — pass"
   - "automation: clear — pass"
 repos: []
 ---
 
 # RealThanhNguyxn
 
-25 pushes across 14 repositories on 13 active days in the last 90 days of public GitHub push activity.
+1041 pushes across 72 repositories on 80 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/RealThanhNguyxn

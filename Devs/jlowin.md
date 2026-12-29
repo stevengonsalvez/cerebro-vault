@@ -9,42 +9,42 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "2bd11e9b6557176e"
-pushes_per_week: [21, 6, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [111, 40, 0, 34, 1, 0, 0, 0, 7, 0, 29, 0, 17]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 17
+    distinct_repos: 2
+    active_days: 2
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 34
-    distinct_repos: 9
-    active_days: 6
-    repos_not_owned: 9
+    pushes: 46
+    distinct_repos: 3
+    active_days: 4
+    repos_not_owned: 2
     not_owned_basenames: 2
-    not_owned_owners: 8
+    not_owned_owners: 1
+  "90d":
+    pushes: 239
+    distinct_repos: 17
+    active_days: 16
+    repos_not_owned: 15
+    not_owned_basenames: 2
+    not_owned_owners: 14
 automation:
   state: "clear"
-  push_per_day: 5.6667
-  repo_per_active_day: 1.5000
-  not_owned_ratio: 1.0000
-  basename_concentration: 0.6667
+  push_per_day: 14.9375
+  repo_per_active_day: 1.0625
+  not_owned_ratio: 0.8824
+  basename_concentration: 0.6471
   shapes:
     - "fork_farm"
   shape_evidence:
-    - "basename concentration 0.6667 (6 of 9 repos share one basename), 9 not owned across 2 basenames"
+    - "basename concentration 0.6471 (11 of 17 repos share one basename), 15 not owned across 2 basenames"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance:
@@ -56,41 +56,41 @@ automation:
     truncated: false
     sampled:
       - "Amazinghorseli/fastmcp"
+      - "asasemahmed/fastmcp"
       - "Ashfaqbs/fastmcp"
       - "BlueX888/fastmcp"
       - "FanouZeng-TT/fastmcp"
-      - "liang0417/fastmcp"
     upstreams:
       - "PrefectHQ/fastmcp"
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 17
+    distinct_repos: 2
+    pushes_per_repo: 8.5000
+    active_days: 2
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 34
-    distinct_repos: 9
-    pushes_per_repo: 3.7778
-    active_days: 6
-    repos_not_owned: 9
+    pushes: 46
+    distinct_repos: 3
+    pushes_per_repo: 15.3333
+    active_days: 4
+    repos_not_owned: 2
     not_owned_basenames: 2
-    not_owned_owners: 8
+    not_owned_owners: 1
+  "90d":
+    pushes: 239
+    distinct_repos: 17
+    pushes_per_repo: 14.0588
+    active_days: 16
+    repos_not_owned: 15
+    not_owned_basenames: 2
+    not_owned_owners: 14
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 6 active days in 90d — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "vibecheck"
@@ -158,6 +158,6 @@ repos:
 
 # jlowin
 
-34 pushes across 9 repositories on 6 active days in the last 90 days of public GitHub push activity.
+239 pushes across 17 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jlowin

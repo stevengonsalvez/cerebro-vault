@@ -8,39 +8,39 @@ provenance_repos:
   - "alchaincyf/huashu-design"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "1a4e40e8e8763b4b"
-pushes_per_week: [3, 3, 2, 5, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [13, 26, 8, 36, 10, 15, 4, 10, 12, 32, 31, 13, 29]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 30
+    distinct_repos: 4
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 111
+    distinct_repos: 10
+    active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
-    distinct_repos: 11
-    active_days: 8
+    pushes: 239
+    distinct_repos: 27
+    active_days: 59
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.7500
-  repo_per_active_day: 1.3750
+  push_per_day: 4.0508
+  repo_per_active_day: 0.4576
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0909
+  basename_concentration: 0.0370
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,128 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 30
+    distinct_repos: 4
+    pushes_per_repo: 7.5000
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 111
+    distinct_repos: 10
+    pushes_per_repo: 11.1000
+    active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 14
-    distinct_repos: 11
-    pushes_per_repo: 1.2727
-    active_days: 8
+    pushes: 239
+    distinct_repos: 27
+    pushes_per_repo: 8.8519
+    active_days: 59
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 59 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "Aegis-SAR"
-    title: "Aegis-SAR"
-    description: "AEGIS-SAR — dual-band (NISAR L + ISRO S) FOPEN tip-and-cue workstation: bit-exact deterministic physics kernel, 5-gate confounder control, persisted runs, AI Agent Handoff Packs. Civilian dual-use benchmark."
-    language: "Python"
-    topics:
-      - "change-detection"
-      - "fopen"
-      - "nextjs"
-      - "nisar"
-      - "prisma"
-      - "remote-sensing"
-      - "sar"
-      - "tip-and-cue"
-      - "typescript"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-25"
-  - name: "nihan-mass-lab"
-    title: "nihan-mass-lab"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-25"
-  - name: "Subterra-SAR"
-    title: "Subterra-SAR"
-    description: "SubTerra-SAR (v3.0.0 · EarthArXiv DOI 10.31223/X5KV6K): Pure-physics multi-mission L/S-band NISAR & 11-yr ALOS-2 buried paleochannel discovery (22 reaches, 73.814 km), official HDF5 NESZ scaling (Mode 0005 NASV), post-cyclone hydro-radar dynamics, 164-proof gallery & 5-gate falsification."
-    language: "Jupyter Notebook"
-    topics:
-      - "earth-observation"
-      - "earth-science"
-      - "isro"
-      - "isro-bhoonidhi"
-      - "isro-bhuvan"
-      - "nasa-api"
-      - "nasa-data"
-      - "nisar"
-      - "nisar-lband"
-      - "paleochannel"
-      - "paleohydrology"
-      - "sar"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-22"
-  - name: "whisperflow"
-    title: "whisperflow"
-    description: "WhisperFlow — open-source, local-first AI voice dictation. Your voice, your models, your machine. (whisper.cpp + llama.cpp + HuggingFace)"
-    language: "TypeScript"
-    topics:
-      - "asr"
-      - "dictation"
-      - "huggin"
-      - "huggingface-models"
-      - "llama-cpp"
-      - "local-first"
-      - "speech-to-text"
-      - "transcription"
-      - "voice-to-text"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "atelier"
-    title: "atelier"
-    description: "Studio-grade explorable STEM labs — any AI agent, any harness. npx skills add namandhakad712/atelier"
-    language: "HTML"
-    topics:
-      - "agent-skills"
-      - "canvas2d"
-      - "claude-code"
-      - "cursor"
-      - "data-visualization"
-      - "explorable-explanations"
-      - "gemini-cli"
-      - "interactive-learning"
-      - "pedagogy"
-      - "skills-sh"
-      - "stem-education"
-      - "threejs"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-16"
-  - name: "LRB-Beacon"
-    title: "LRB-Beacon"
-    description: null
-    language: "Kotlin"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-24"
+repos: []
 ---
 
 # namandhakad712
 
-14 pushes across 11 repositories on 8 active days in the last 90 days of public GitHub push activity.
+239 pushes across 27 repositories on 59 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/namandhakad712

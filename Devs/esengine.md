@@ -9,88 +9,90 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "b5590ec052a4f771"
-pushes_per_week: [97, 81, 78, 44, 0, 2, 2, 5, 1, 3, 0, 0, 0]
+pushes_per_week: [445, 665, 784, 409, 218, 137, 116, 139, 431, 467, 341, 115, 6]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 6
+    distinct_repos: 1
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
-    distinct_repos: 2
-    active_days: 3
+    pushes: 1008
+    distinct_repos: 4
+    active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 313
-    distinct_repos: 8
-    active_days: 33
-    repos_not_owned: 4
-    not_owned_basenames: 1
-    not_owned_owners: 4
+    pushes: 4273
+    distinct_repos: 23
+    active_days: 87
+    repos_not_owned: 15
+    not_owned_basenames: 3
+    not_owned_owners: 15
 automation:
   state: "clear"
-  push_per_day: 9.4848
-  repo_per_active_day: 0.2424
-  not_owned_ratio: 0.5000
-  basename_concentration: 0.6250
+  push_per_day: 49.1149
+  repo_per_active_day: 0.2644
+  not_owned_ratio: 0.6522
+  basename_concentration: 0.6087
   shapes:
+    - "high_push_rate"
     - "fork_farm"
   shape_evidence:
-    - "basename concentration 0.6250 (5 of 8 repos share one basename), 4 not owned across 1 basenames"
+    - "49.11 pushes per active day over 90d (4273 pushes / 87 active days), above the 15 review line"
+    - "basename concentration 0.6087 (14 of 23 repos share one basename), 15 not owned across 3 basenames"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance:
-    checked: 5
+    checked: 4
     own_upstream: 4
     third_party: 0
-    no_upstream: 1
-    unresolved: 0
+    no_upstream: 0
+    unresolved: 1
     truncated: false
     sampled:
+      - "boscocp/DeepSeek-Reasonix"
+      - "chuiwenwei/DeepSeek-Reasonix"
       - "Guan0923/DeepSeek-Reasonix"
-      - "keeyangyy/DeepSeek-Reasonix"
-      - "KHG420/DeepSeek-Reasonix"
-      - "xxoingr/DeepSeek-Reasonix"
-      - "esengine/DeepSeek-Reasonix"
+      - "Harbor404/DeepSeek-Reasonix"
+      - "imcreazy/DeepSeek-Reasonix"
     upstreams:
       - "esengine/DeepSeek-Reasonix"
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 6
+    distinct_repos: 1
+    pushes_per_repo: 6.0000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
-    distinct_repos: 2
-    pushes_per_repo: 1.5000
-    active_days: 3
+    pushes: 1008
+    distinct_repos: 4
+    pushes_per_repo: 252.0000
+    active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 313
-    distinct_repos: 8
-    pushes_per_repo: 39.1250
-    active_days: 33
-    repos_not_owned: 4
-    not_owned_basenames: 1
-    not_owned_owners: 4
+    pushes: 4273
+    distinct_repos: 23
+    pushes_per_repo: 185.7826
+    active_days: 87
+    repos_not_owned: 15
+    not_owned_basenames: 3
+    not_owned_owners: 15
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 33 active days in 90d — pass"
+  - "activity: 87 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "estella"
@@ -163,6 +165,6 @@ repos:
 
 # esengine
 
-313 pushes across 8 repositories on 33 active days in the last 90 days of public GitHub push activity.
+4273 pushes across 23 repositories on 87 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/esengine

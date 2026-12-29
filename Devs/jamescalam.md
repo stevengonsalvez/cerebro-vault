@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "1f49d0119cedbc84"
-pushes_per_week: [1, 1, 2, 16, 0, 0, 0, 2, 1, 0, 0, 0, 0]
+pushes_per_week: [0, 3, 72, 136, 34, 6, 4, 7, 22, 41, 2, 2, 30]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 30
+    distinct_repos: 11
+    active_days: 2
+    repos_not_owned: 10
+    not_owned_basenames: 8
+    not_owned_owners: 4
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 89
+    distinct_repos: 13
+    active_days: 13
+    repos_not_owned: 11
+    not_owned_basenames: 8
+    not_owned_owners: 5
   "90d":
-    pushes: 23
-    distinct_repos: 15
-    active_days: 10
-    repos_not_owned: 14
-    not_owned_basenames: 11
-    not_owned_owners: 6
+    pushes: 359
+    distinct_repos: 50
+    active_days: 40
+    repos_not_owned: 44
+    not_owned_basenames: 34
+    not_owned_owners: 14
 automation:
   state: "clear"
-  push_per_day: 2.3000
-  repo_per_active_day: 1.5000
-  not_owned_ratio: 0.9333
-  basename_concentration: 0.2667
+  push_per_day: 8.9750
+  repo_per_active_day: 1.2500
+  not_owned_ratio: 0.8800
+  basename_concentration: 0.2200
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 30
+    distinct_repos: 11
+    pushes_per_repo: 2.7273
+    active_days: 2
+    repos_not_owned: 10
+    not_owned_basenames: 8
+    not_owned_owners: 4
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 89
+    distinct_repos: 13
+    pushes_per_repo: 6.8462
+    active_days: 13
+    repos_not_owned: 11
+    not_owned_basenames: 8
+    not_owned_owners: 5
   "90d":
-    pushes: 23
-    distinct_repos: 15
-    pushes_per_repo: 1.5333
-    active_days: 10
-    repos_not_owned: 14
-    not_owned_basenames: 11
-    not_owned_owners: 6
+    pushes: 359
+    distinct_repos: 50
+    pushes_per_repo: 7.1800
+    active_days: 40
+    repos_not_owned: 44
+    not_owned_basenames: 34
+    not_owned_owners: 14
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 10 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "skill-real-time-lighting"
@@ -133,6 +133,6 @@ repos:
 
 # jamescalam
 
-23 pushes across 15 repositories on 10 active days in the last 90 days of public GitHub push activity.
+359 pushes across 50 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jamescalam

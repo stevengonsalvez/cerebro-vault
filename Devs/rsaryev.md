@@ -8,39 +8,39 @@ provenance_repos:
   - "localixai/tokendoctor"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-27T07:12:21.940219+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "fba317a26ce46e4d"
-pushes_per_week: [0, 0, 0, 5, 0, 0, 3, 2, 1, 2, 0, 0, 0]
+pushes_per_week: [0, 0, 12, 38, 67, 11, 64, 11, 29, 82, 35, 54, 32]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 36
+    distinct_repos: 9
+    active_days: 6
+    repos_not_owned: 9
+    not_owned_basenames: 9
+    not_owned_owners: 1
   "30d":
-    pushes: 2
-    distinct_repos: 2
-    active_days: 2
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 230
+    distinct_repos: 16
+    active_days: 26
+    repos_not_owned: 16
+    not_owned_basenames: 16
     not_owned_owners: 1
   "90d":
-    pushes: 13
-    distinct_repos: 10
-    active_days: 8
-    repos_not_owned: 7
-    not_owned_basenames: 7
+    pushes: 435
+    distinct_repos: 33
+    active_days: 59
+    repos_not_owned: 20
+    not_owned_basenames: 20
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.6250
-  repo_per_active_day: 1.2500
-  not_owned_ratio: 0.7000
-  basename_concentration: 0.2000
+  push_per_day: 7.3729
+  repo_per_active_day: 0.5593
+  not_owned_ratio: 0.6061
+  basename_concentration: 0.0606
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,46 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 36
+    distinct_repos: 9
+    pushes_per_repo: 4.0000
+    active_days: 6
+    repos_not_owned: 9
+    not_owned_basenames: 9
+    not_owned_owners: 1
   "30d":
-    pushes: 2
-    distinct_repos: 2
-    pushes_per_repo: 1.0000
-    active_days: 2
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 230
+    distinct_repos: 16
+    pushes_per_repo: 14.3750
+    active_days: 26
+    repos_not_owned: 16
+    not_owned_basenames: 16
     not_owned_owners: 1
   "90d":
-    pushes: 13
-    distinct_repos: 10
-    pushes_per_repo: 1.3000
-    active_days: 8
-    repos_not_owned: 7
-    not_owned_basenames: 7
+    pushes: 435
+    distinct_repos: 33
+    pushes_per_repo: 13.1818
+    active_days: 59
+    repos_not_owned: 20
+    not_owned_basenames: 20
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 59 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "habit-tracker"
-    title: "habit-tracker"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-10-30"
+repos: []
 ---
 
 # rsaryev
 
-13 pushes across 10 repositories on 8 active days in the last 90 days of public GitHub push activity.
+435 pushes across 33 repositories on 59 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rsaryev

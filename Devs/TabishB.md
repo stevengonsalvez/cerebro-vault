@@ -7,38 +7,38 @@ discovered_via_all:
 provenance_repos:
   - "Fission-AI/OpenSpec"
 admitted: true
-low_n: true
-repos_populated: true
-generated_at: "2026-12-25T07:12:32.917918+00:00"
+low_n: false
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "ed2f687a3182c848"
-pushes_per_week: [2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [3, 0, 0, 0, 0, 0, 3, 0, 3, 19, 26, 3, 3]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 1
-    active_days: 1
+    active_days: 3
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "30d":
+    pushes: 53
+    distinct_repos: 1
+    active_days: 16
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "90d":
+    pushes: 60
+    distinct_repos: 1
+    active_days: 20
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.0000
-  repo_per_active_day: 1.0000
+  push_per_day: 3.0000
+  repo_per_active_day: 0.0500
   not_owned_ratio: 1.0000
   basename_concentration: 1.0000
   shapes: []
@@ -49,88 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 1
+    pushes_per_repo: 3.0000
+    active_days: 3
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "30d":
+    pushes: 53
+    distinct_repos: 1
+    pushes_per_repo: 53.0000
+    active_days: 16
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "90d":
+    pushes: 60
+    distinct_repos: 1
+    pushes_per_repo: 60.0000
+    active_days: 20
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 1 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "TabishB"
-    title: "TabishB"
-    description: "Config files for my GitHub profile."
-    language: null
-    topics:
-      - "config"
-      - "github-config"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-03"
-  - name: "robocode"
-    title: "robocode"
-    description: "Robocode competition for EE'24"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2024-11-15"
-  - name: "dotfiles"
-    title: "dotfiles"
-    description: "My dotfile configurations"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2022-08-04"
-  - name: "TabishB.github.io"
-    title: "TabishB.github.io"
-    description: "Personal Portfolio Website"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2019-08-26"
-  - name: "Churro-Web-App"
-    title: "Churro-Web-App"
-    description: "Chores, tasks and bills splitter for share-houses."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2019-04-09"
-  - name: "NLP-Document-Visualiser"
-    title: "NLP-Document-Visualiser"
-    description: "NLP Based document visualiser. Creates word clouds and topic clouds based off input document. Created as part of University of Sydney Industry Project"
-    language: "Java"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2022-12-08"
+repos: []
 ---
 
 # TabishB
 
-2 pushes across 1 repository on 1 active day in the last 90 days of public GitHub push activity.
+60 pushes across 1 repository on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/TabishB

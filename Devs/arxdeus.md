@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [8, 6, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [51, 101, 12, 13, 9, 3, 2, 12, 6, 56, 53, 38, 22]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 25
+    distinct_repos: 3
+    active_days: 5
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 173
+    distinct_repos: 10
+    active_days: 23
+    repos_not_owned: 3
+    not_owned_basenames: 2
+    not_owned_owners: 3
   "90d":
-    pushes: 15
-    distinct_repos: 2
-    active_days: 7
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 378
+    distinct_repos: 17
+    active_days: 54
+    repos_not_owned: 4
+    not_owned_basenames: 2
+    not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 2.1429
-  repo_per_active_day: 0.2857
-  not_owned_ratio: 0.0000
-  basename_concentration: 0.5000
+  push_per_day: 7.0000
+  repo_per_active_day: 0.3148
+  not_owned_ratio: 0.2353
+  basename_concentration: 0.2353
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 25
+    distinct_repos: 3
+    pushes_per_repo: 8.3333
+    active_days: 5
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 173
+    distinct_repos: 10
+    pushes_per_repo: 17.3000
+    active_days: 23
+    repos_not_owned: 3
+    not_owned_basenames: 2
+    not_owned_owners: 3
   "90d":
-    pushes: 15
-    distinct_repos: 2
-    pushes_per_repo: 7.5000
-    active_days: 7
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 378
+    distinct_repos: 17
+    pushes_per_repo: 22.2353
+    active_days: 54
+    repos_not_owned: 4
+    not_owned_basenames: 2
+    not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 7 active days in 90d — pass"
+  - "activity: 54 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "xcross"
@@ -171,6 +171,6 @@ repos:
 
 # arxdeus
 
-15 pushes across 2 repositories on 7 active days in the last 90 days of public GitHub push activity.
+378 pushes across 17 repositories on 54 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/arxdeus

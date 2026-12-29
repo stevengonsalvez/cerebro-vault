@@ -7,12 +7,12 @@ discovered_via_all:
 provenance_repos:
   - "ComposioHQ/awesome-claude-skills"
 admitted: true
-low_n: true
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+low_n: false
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "438a9b54b319a0a7"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 0, 0, 1, 0, 1, 1, 1, 0, 4, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 5
+    distinct_repos: 2
+    active_days: 3
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
   "90d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 9
+    distinct_repos: 6
+    active_days: 7
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 0.0000
-  repo_per_active_day: 0.0000
-  not_owned_ratio: 0.0000
-  basename_concentration: 0.0000
+  push_per_day: 1.2857
+  repo_per_active_day: 0.8571
+  not_owned_ratio: 0.8333
+  basename_concentration: 0.1667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,103 +57,30 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 5
+    distinct_repos: 2
+    pushes_per_repo: 2.5000
+    active_days: 3
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
   "90d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 9
+    distinct_repos: 6
+    pushes_per_repo: 1.5000
+    active_days: 7
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
+  - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "awesome-llm-skills"
-    title: "awesome-llm-skills"
-    description: "A curated list of awesome LLM and AI Agent Skills, resources and tools for customising AI Agent workflows - that works with Claude Code, Codex, Gemini CLI and your custom AI Agents"
-    language: "Python"
-    topics:
-      - "anthropic"
-      - "awesome-list"
-      - "awesome-lists"
-      - "claude-code"
-      - "claude-skills"
-      - "claude-skills-creator"
-      - "codex"
-      - "codex-cli"
-      - "gemini"
-      - "gemini-cli"
-      - "llama"
-      - "llms"
-      - "openai"
-      - "opencode"
-      - "qwen"
-      - "qwen-coder"
-      - "skills"
-    stars_fact: 1941
-    first_seen: null
-    last_push: "2026-07-14"
-  - name: "free-cluely"
-    title: "free-cluely"
-    description: "Cluely - The invisible desktop assistant that provides real-time insights, answers, and support during meetings, interviews, presentations, and professional conversations."
-    language: "TypeScript"
-    topics:
-      - "ai-note-taking-app"
-      - "cheating"
-      - "cluely"
-      - "fireflies"
-      - "granola"
-      - "interview-coder"
-      - "leetcode"
-      - "notetaker"
-    stars_fact: 1738
-    first_seen: null
-    last_push: "2026-04-07"
-  - name: "phone-use"
-    title: "phone-use"
-    description: "An Android app where a small AI model on the phone operates the phone for you."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-24"
-  - name: "model-router"
-    title: "model-router"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-13"
-  - name: "open-hubspot"
-    title: "open-hubspot"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2025-12-11"
-  - name: "AI-Agents-Academy"
-    title: "AI-Agents-Academy"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 6
-    first_seen: null
-    last_push: "2025-10-03"
+repos: []
 ---
 
 # Prat011
 
-no pushes attributed in the last 90 days of public GitHub push activity.
+9 pushes across 6 repositories on 7 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Prat011

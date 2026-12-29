@@ -7,40 +7,40 @@ discovered_via_all:
 provenance_repos:
   - "lusor-ai/lusor"
 admitted: true
-low_n: true
+low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "29f89b369e4af1e0"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 34, 45]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 49
+    distinct_repos: 9
+    active_days: 6
+    repos_not_owned: 6
+    not_owned_basenames: 4
+    not_owned_owners: 3
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 80
+    distinct_repos: 11
+    active_days: 13
+    repos_not_owned: 8
+    not_owned_basenames: 6
+    not_owned_owners: 3
   "90d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 80
+    distinct_repos: 11
+    active_days: 13
+    repos_not_owned: 8
+    not_owned_basenames: 6
+    not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 0.0000
-  repo_per_active_day: 0.0000
-  not_owned_ratio: 0.0000
-  basename_concentration: 0.0000
+  push_per_day: 6.1538
+  repo_per_active_day: 0.8462
+  not_owned_ratio: 0.7273
+  basename_concentration: 0.2727
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,38 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 49
+    distinct_repos: 9
+    pushes_per_repo: 5.4444
+    active_days: 6
+    repos_not_owned: 6
+    not_owned_basenames: 4
+    not_owned_owners: 3
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 80
+    distinct_repos: 11
+    pushes_per_repo: 7.2727
+    active_days: 13
+    repos_not_owned: 8
+    not_owned_basenames: 6
+    not_owned_owners: 3
   "90d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 80
+    distinct_repos: 11
+    pushes_per_repo: 7.2727
+    active_days: 13
+    repos_not_owned: 8
+    not_owned_basenames: 6
+    not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
+  - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos: []
 ---
 
 # jethlo
 
-no pushes attributed in the last 90 days of public GitHub push activity.
+80 pushes across 11 repositories on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jethlo

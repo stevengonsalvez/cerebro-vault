@@ -9,37 +9,37 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "623376f479d42fb7"
-pushes_per_week: [31, 5, 2, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0]
+pushes_per_week: [133, 22, 66, 3, 3, 22, 2, 9, 10, 79, 70, 25, 49]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 2
-    distinct_repos: 1
-    active_days: 2
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
-  "90d":
-    pushes: 40
+    pushes: 65
     distinct_repos: 2
-    active_days: 11
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
+  "30d":
+    pushes: 229
+    distinct_repos: 7
+    active_days: 25
+    repos_not_owned: 6
+    not_owned_basenames: 3
+    not_owned_owners: 5
+  "90d":
+    pushes: 493
+    distinct_repos: 10
+    active_days: 56
+    repos_not_owned: 9
+    not_owned_basenames: 5
+    not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 3.6364
-  repo_per_active_day: 0.1818
-  not_owned_ratio: 1.0000
+  push_per_day: 8.8036
+  repo_per_active_day: 0.1786
+  not_owned_ratio: 0.9000
   basename_concentration: 0.5000
   shapes: []
   shape_evidence: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 2
-    distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 2
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
-  "90d":
-    pushes: 40
+    pushes: 65
     distinct_repos: 2
-    pushes_per_repo: 20.0000
-    active_days: 11
+    pushes_per_repo: 32.5000
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
+  "30d":
+    pushes: 229
+    distinct_repos: 7
+    pushes_per_repo: 32.7143
+    active_days: 25
+    repos_not_owned: 6
+    not_owned_basenames: 3
+    not_owned_owners: 5
+  "90d":
+    pushes: 493
+    distinct_repos: 10
+    pushes_per_repo: 49.3000
+    active_days: 56
+    repos_not_owned: 9
+    not_owned_basenames: 5
+    not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "activity: 56 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "superlinked_code_walkthrough"
@@ -129,6 +129,6 @@ repos:
 
 # krisztian-gajdar
 
-40 pushes across 2 repositories on 11 active days in the last 90 days of public GitHub push activity.
+493 pushes across 10 repositories on 56 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/krisztian-gajdar

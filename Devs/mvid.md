@@ -8,39 +8,39 @@ provenance_repos:
   - "antirez/ds4"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [9, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [16, 31, 56, 13, 1, 13, 8, 19, 3, 0, 15, 53, 3]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 7
+    distinct_repos: 1
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 74
+    distinct_repos: 2
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 12
-    distinct_repos: 1
-    active_days: 5
+    pushes: 231
+    distinct_repos: 2
+    active_days: 30
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.4000
-  repo_per_active_day: 0.2000
+  push_per_day: 7.7000
+  repo_per_active_day: 0.0667
   not_owned_ratio: 0.0000
-  basename_concentration: 1.0000
+  basename_concentration: 0.5000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,86 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 7
+    distinct_repos: 1
+    pushes_per_repo: 7.0000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 74
+    distinct_repos: 2
+    pushes_per_repo: 37.0000
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 12
-    distinct_repos: 1
-    pushes_per_repo: 12.0000
-    active_days: 5
+    pushes: 231
+    distinct_repos: 2
+    pushes_per_repo: 115.5000
+    active_days: 30
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 5 active days in 90d — pass"
+  - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "nfc_risc_zero"
-    title: "nfc_risc_zero"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2025-10-09"
-  - name: "decision-tree"
-    title: "decision-tree"
-    description: null
-    language: "Java"
-    topics: []
-    stars_fact: 7
-    first_seen: null
-    last_push: "2010-12-02"
-  - name: "nfc-validate"
-    title: "nfc-validate"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2023-01-07"
-  - name: "mvid.github.io"
-    title: "mvid.github.io"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2022-05-21"
-  - name: "Sundial"
-    title: "Sundial"
-    description: "A clock that matches the sun"
-    language: "Swift"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2020-07-13"
-  - name: "resume"
-    title: "resume"
-    description: "my resume"
-    language: "TeX"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2019-11-18"
+repos: []
 ---
 
 # mvid
 
-12 pushes across 1 repository on 5 active days in the last 90 days of public GitHub push activity.
+231 pushes across 2 repositories on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mvid

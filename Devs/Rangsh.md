@@ -8,11 +8,11 @@ provenance_repos:
   - "apache/maka"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [3, 3, 4, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [11, 14, 10, 5, 13, 2, 2, 11, 5, 12, 0, 3, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 17
+    distinct_repos: 4
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 11
-    distinct_repos: 3
-    active_days: 7
+    pushes: 88
+    distinct_repos: 6
+    active_days: 41
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.5714
-  repo_per_active_day: 0.4286
+  push_per_day: 2.1463
+  repo_per_active_day: 0.1463
   not_owned_ratio: 0.0000
-  basename_concentration: 0.3333
+  basename_concentration: 0.1667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,62 +57,30 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 17
+    distinct_repos: 4
+    pushes_per_repo: 4.2500
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 11
-    distinct_repos: 3
-    pushes_per_repo: 3.6667
-    active_days: 7
+    pushes: 88
+    distinct_repos: 6
+    pushes_per_repo: 14.6667
+    active_days: 41
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 7 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "Rangsh"
-    title: "Rangsh"
-    description: "作者个人的生涯展示"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-07"
-  - name: "GitUnite"
-    title: "GitUnite"
-    description: "本地运行的 GitHub + Gitee 贡献统计与编码档案工具。聚合双平台仓库/提交，生成开发者数据看板、提交热力图、语言分布、协作网络、年度编程报告（类似 GitHub Wrapped）、成就徽章；纯前端隐私优先，数据存浏览器，支持私有仓库统计与 JSON/CSV 导出"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-08-06"
-  - name: "springboot-init-master"
-    title: "springboot-init-master"
-    description: "一套面向个人与团队的 Java 后端开发模版。 技术基线为 Spring Boot 3.4 + JDK 17，整合 MyBatis-Plus、MySQL 8、Redis（含连接池与 Redisson）、Sa-Token 鉴权、Knife4j 接口文档、Hutool、腾讯云 COS、OkHttp，并预置 MCP SDK，方便后续扩展智能体工具与独立 MCP Server。 模版聚焦「可开箱的工程骨架」：统一的配置约定、多环境 yml、Maven Wrapper、以及 mcp-server / skills 等扩展目录占位。业务示例与通用能力（统一响应、全局异常等）可持续迭代补充，适合作为新项目起点快速落地。"
-    language: "Java"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-07-30"
-  - name: "DynaPool"
-    title: "DynaPool"
-    description: "动态线程池"
-    language: "Java"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-07-11"
+repos: []
 ---
 
 # Rangsh
 
-11 pushes across 3 repositories on 7 active days in the last 90 days of public GitHub push activity.
+88 pushes across 6 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Rangsh

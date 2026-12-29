@@ -8,39 +8,39 @@ provenance_repos:
   - "liustack/modlens"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "6df1aababb3856e0"
-pushes_per_week: [5, 5, 3, 3, 0, 1, 2, 3, 0, 3, 0, 0, 0]
+pushes_per_week: [19, 26, 45, 62, 175, 39, 49, 103, 80, 109, 52, 33, 39]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 47
+    distinct_repos: 7
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
-    distinct_repos: 2
-    active_days: 2
+    pushes: 280
+    distinct_repos: 8
+    active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 25
-    distinct_repos: 8
-    active_days: 20
+    pushes: 831
+    distinct_repos: 13
+    active_days: 85
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.2500
-  repo_per_active_day: 0.4000
+  push_per_day: 9.7765
+  repo_per_active_day: 0.1529
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1250
+  basename_concentration: 0.0769
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,153 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 47
+    distinct_repos: 7
+    pushes_per_repo: 6.7143
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
-    distinct_repos: 2
-    pushes_per_repo: 1.5000
-    active_days: 2
+    pushes: 280
+    distinct_repos: 8
+    pushes_per_repo: 35.0000
+    active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 25
-    distinct_repos: 8
-    pushes_per_repo: 3.1250
-    active_days: 20
+    pushes: 831
+    distinct_repos: 13
+    pushes_per_repo: 63.9231
+    active_days: 85
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 85 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "modlens"
-    title: "modlens"
-    description: "The first vision plugin for DeepSeek Harness, and the vision bridge for every text-only coding agent. Paste an image, get structured JSON evidence (OCR, layout, semantics). | 全网最强 DeepSeek Harness 外挂视觉插件，为 DeepSeek、GLM 等纯文本模型外挂视觉能力，粘贴图片即得结构化 JSON 证据（OCR、版面、语义）。"
-    language: "TypeScript"
-    topics:
-      - "agent-skills"
-      - "claude-code"
-      - "claude-skills"
-      - "codex"
-      - "cordis"
-      - "deepseek"
-      - "dsh"
-      - "dsh-plugin"
-      - "glm"
-      - "harness"
-      - "harness-engineering"
-      - "hermes-agent"
-      - "image-to-text"
-      - "multimodal"
-      - "ocr"
-      - "openclaw"
-      - "pi-agent"
-      - "text-only-llm"
-      - "vision"
-      - "vision-transformer"
-    stars_fact: 5229
-    first_seen: "2026-08-25T06:00:04.386196+00:00"
-    last_push: "2026-12-08"
-  - name: "mywhale"
-    title: "mywhale"
-    description: null
-    language: "Go"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-25"
-  - name: "modsearch"
-    title: "modsearch"
-    description: "🥇 The strongest free web search plugin for DeepSeek Harness, and the search bridge for every model without native web access. Free, no signup, no API key. Ask the web or X, get structured JSON evidence. | 🥇 全网最强的 DeepSeek Harness 免费联网搜索插件，免费免注册免 API key。为不能联网的模型补上搜索，问网页或 X，拿回结构化 JSON 证据（搜索、抓取、引用）。"
-    language: "TypeScript"
-    topics:
-      - "agent-skills"
-      - "agentic-workflow"
-      - "claude-code"
-      - "claude-skills"
-      - "codex"
-      - "cordis"
-      - "deepseek"
-      - "deepseek-harness"
-      - "dsh"
-      - "dsh-plugin"
-      - "glm"
-      - "harness"
-      - "harness-engineering"
-      - "hermes-agent"
-      - "openclaw"
-      - "opencode"
-      - "pi-agent"
-      - "web-fetch"
-      - "web-search"
-    stars_fact: 1121
-    first_seen: null
-    last_push: "2026-12-24"
-  - name: "sqlite"
-    title: "sqlite"
-    description: "The fastest cgo-free SQLite driver for Go's database/sql. It builds with CGO_ENABLED=0, and on most workloads it beats the cgo driver too."
-    language: "Assembly"
-    topics:
-      - "cgo-free"
-      - "database"
-      - "go"
-      - "golang"
-      - "message-queue"
-      - "purego"
-      - "sql-driver"
-      - "sqlite"
-      - "sqlite3"
-    stars_fact: 263
-    first_seen: null
-    last_push: "2026-12-25"
-  - name: "tifa"
-    title: "tifa"
-    description: "Full-stack Go web framework with pure-Go React SSR. Ships as one executable with no Node in production."
-    language: "Go"
-    topics:
-      - "fullstack"
-      - "go"
-      - "go-framework"
-      - "golang"
-      - "javascript-engine"
-      - "markdown"
-      - "nextjs-alternative"
-      - "quickjs"
-      - "react"
-      - "self-hosted"
-      - "server-side-rendering"
-      - "single-binary"
-      - "ssr"
-      - "tanstack-router"
-      - "typesafe"
-      - "typescript"
-      - "vite"
-      - "vps"
-      - "web-framework"
-    stars_fact: 75
-    first_seen: null
-    last_push: "2026-12-23"
-  - name: "tifa-web"
-    title: "tifa-web"
-    description: "The source of tifago.com, the website of Tifa. Built with Tifa."
-    language: "Go"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-23"
+repos: []
 ---
 
 # liustack
 
-25 pushes across 8 repositories on 20 active days in the last 90 days of public GitHub push activity.
+831 pushes across 13 repositories on 85 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/liustack

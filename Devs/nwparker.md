@@ -11,43 +11,45 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "0a8884baa5f55aa6"
   - "2a7f0fddd2dac162"
-pushes_per_week: [160, 60, 121, 180, 0, 1, 12, 19, 2, 5, 11, 5, 0]
+pushes_per_week: [830, 581, 1241, 1690, 1146, 377, 238, 419, 911, 1394, 2379, 1842, 4392]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 4559
+    distinct_repos: 263
+    active_days: 7
+    repos_not_owned: 263
+    not_owned_basenames: 11
+    not_owned_owners: 260
   "30d":
-    pushes: 21
-    distinct_repos: 9
-    active_days: 10
-    repos_not_owned: 9
-    not_owned_basenames: 2
-    not_owned_owners: 9
+    pushes: 10182
+    distinct_repos: 447
+    active_days: 30
+    repos_not_owned: 447
+    not_owned_basenames: 14
+    not_owned_owners: 443
   "90d":
-    pushes: 576
-    distinct_repos: 33
-    active_days: 44
-    repos_not_owned: 32
-    not_owned_basenames: 5
-    not_owned_owners: 29
+    pushes: 17440
+    distinct_repos: 649
+    active_days: 90
+    repos_not_owned: 647
+    not_owned_basenames: 22
+    not_owned_owners: 637
 automation:
   state: "clear"
-  push_per_day: 13.0909
-  repo_per_active_day: 0.7500
-  not_owned_ratio: 0.9697
-  basename_concentration: 0.8788
+  push_per_day: 193.7778
+  repo_per_active_day: 7.2111
+  not_owned_ratio: 0.9969
+  basename_concentration: 0.9584
   shapes:
+    - "high_push_rate"
     - "fork_farm_third_party"
   shape_evidence:
-    - "basename concentration 0.8788 (29 of 33 repos share one basename), 32 not owned across 5 basenames — 5 of 5 sampled repos resolved; 5 fork somebody else's repo; upstreams: stablyai/orca"
+    - "193.78 pushes per active day over 90d (17440 pushes / 90 active days), above the 15 review line"
+    - "basename concentration 0.9584 (622 of 649 repos share one basename), 647 not owned across 22 basenames — 5 of 5 sampled repos resolved; 5 fork somebody else's repo; upstreams: stablyai/orca"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance:
@@ -58,42 +60,42 @@ automation:
     unresolved: 0
     truncated: false
     sampled:
-      - "abena07/orca"
-      - "alksv1/orca"
-      - "AmoabaKelvin/orca"
-      - "apple-ouyang/orca"
-      - "audichuang/orca"
+      - "Ayinaki/orca"
+      - "AymanKhan9/orca"
+      - "bioneck/orca"
+      - "Boulea7/orca"
+      - "char-yb/orca"
     upstreams:
       - "stablyai/orca"
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 4559
+    distinct_repos: 263
+    pushes_per_repo: 17.3346
+    active_days: 7
+    repos_not_owned: 263
+    not_owned_basenames: 11
+    not_owned_owners: 260
   "30d":
-    pushes: 21
-    distinct_repos: 9
-    pushes_per_repo: 2.3333
-    active_days: 10
-    repos_not_owned: 9
-    not_owned_basenames: 2
-    not_owned_owners: 9
+    pushes: 10182
+    distinct_repos: 447
+    pushes_per_repo: 22.7785
+    active_days: 30
+    repos_not_owned: 447
+    not_owned_basenames: 14
+    not_owned_owners: 443
   "90d":
-    pushes: 576
-    distinct_repos: 33
-    pushes_per_repo: 17.4545
-    active_days: 44
-    repos_not_owned: 32
-    not_owned_basenames: 5
-    not_owned_owners: 29
+    pushes: 17440
+    distinct_repos: 649
+    pushes_per_repo: 26.8721
+    active_days: 90
+    repos_not_owned: 647
+    not_owned_basenames: 22
+    not_owned_owners: 637
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 44 active days in 90d — pass"
+  - "activity: 90 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "orca-mirror"
@@ -148,6 +150,6 @@ repos:
 
 # nwparker
 
-576 pushes across 33 repositories on 44 active days in the last 90 days of public GitHub push activity.
+17440 pushes across 649 repositories on 90 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nwparker

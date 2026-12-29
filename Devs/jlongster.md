@@ -9,37 +9,37 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [4, 2, 0, 9, 0, 0, 0, 0, 1, 1, 0, 0, 0]
+pushes_per_week: [26, 42, 156, 80, 165, 30, 23, 31, 18, 126, 71, 133, 46]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 52
+    distinct_repos: 5
+    active_days: 7
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 1
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 380
+    distinct_repos: 12
+    active_days: 25
+    repos_not_owned: 10
+    not_owned_basenames: 7
+    not_owned_owners: 4
   "90d":
-    pushes: 17
-    distinct_repos: 6
-    active_days: 11
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 1
+    pushes: 947
+    distinct_repos: 24
+    active_days: 72
+    repos_not_owned: 16
+    not_owned_basenames: 10
+    not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 1.5455
-  repo_per_active_day: 0.5455
-  not_owned_ratio: 0.5000
+  push_per_day: 13.1528
+  repo_per_active_day: 0.3333
+  not_owned_ratio: 0.6667
   basename_concentration: 0.1667
   shapes: []
   shape_evidence: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 52
+    distinct_repos: 5
+    pushes_per_repo: 10.4000
+    active_days: 7
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 1
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 380
+    distinct_repos: 12
+    pushes_per_repo: 31.6667
+    active_days: 25
+    repos_not_owned: 10
+    not_owned_basenames: 7
+    not_owned_owners: 4
   "90d":
-    pushes: 17
-    distinct_repos: 6
-    pushes_per_repo: 2.8333
-    active_days: 11
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 1
+    pushes: 947
+    distinct_repos: 24
+    pushes_per_repo: 39.4583
+    active_days: 72
+    repos_not_owned: 16
+    not_owned_basenames: 10
+    not_owned_owners: 7
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "activity: 72 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "opencode-boxes"
@@ -129,6 +129,6 @@ repos:
 
 # jlongster
 
-17 pushes across 6 repositories on 11 active days in the last 90 days of public GitHub push activity.
+947 pushes across 24 repositories on 72 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jlongster

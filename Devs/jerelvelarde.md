@@ -12,12 +12,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "10a12acb9645adcc"
   - "229b322ed982d40b"
   - "c4281af03270173b"
-pushes_per_week: [30, 0, 1, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [164, 12, 44, 19, 15, 16, 5, 26, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -34,18 +34,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 39
-    distinct_repos: 10
-    active_days: 9
-    repos_not_owned: 4
-    not_owned_basenames: 3
-    not_owned_owners: 2
+    pushes: 302
+    distinct_repos: 37
+    active_days: 39
+    repos_not_owned: 22
+    not_owned_basenames: 8
+    not_owned_owners: 16
 automation:
   state: "clear"
-  push_per_day: 4.3333
-  repo_per_active_day: 1.1111
-  not_owned_ratio: 0.4000
-  basename_concentration: 0.3000
+  push_per_day: 7.7436
+  repo_per_active_day: 0.9487
+  not_owned_ratio: 0.5946
+  basename_concentration: 0.2973
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -70,16 +70,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 39
-    distinct_repos: 10
-    pushes_per_repo: 3.9000
-    active_days: 9
-    repos_not_owned: 4
-    not_owned_basenames: 3
-    not_owned_owners: 2
+    pushes: 302
+    distinct_repos: 37
+    pushes_per_repo: 8.1622
+    active_days: 39
+    repos_not_owned: 22
+    not_owned_basenames: 8
+    not_owned_owners: 16
 reasons:
   - "provenance: 3 vault signal(s) — pass"
-  - "activity: 9 active days in 90d — pass"
+  - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "awesome-style-refs"
@@ -134,6 +134,6 @@ repos:
 
 # jerelvelarde
 
-39 pushes across 10 repositories on 9 active days in the last 90 days of public GitHub push activity.
+302 pushes across 37 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jerelvelarde

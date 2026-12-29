@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [0, 6, 0, 4, 0, 0, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [6, 33, 27, 9, 7, 5, 4, 9, 5, 15, 15, 7, 10]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 11
-    distinct_repos: 5
+    pushes: 10
+    distinct_repos: 6
     active_days: 5
-    repos_not_owned: 5
+    repos_not_owned: 6
     not_owned_basenames: 5
-    not_owned_owners: 1
+    not_owned_owners: 2
+  "30d":
+    pushes: 47
+    distinct_repos: 12
+    active_days: 19
+    repos_not_owned: 11
+    not_owned_basenames: 9
+    not_owned_owners: 2
+  "90d":
+    pushes: 152
+    distinct_repos: 18
+    active_days: 48
+    repos_not_owned: 16
+    not_owned_basenames: 12
+    not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 2.2000
-  repo_per_active_day: 1.0000
-  not_owned_ratio: 1.0000
-  basename_concentration: 0.2000
+  push_per_day: 3.1667
+  repo_per_active_day: 0.3750
+  not_owned_ratio: 0.8889
+  basename_concentration: 0.1667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 11
-    distinct_repos: 5
-    pushes_per_repo: 2.2000
+    pushes: 10
+    distinct_repos: 6
+    pushes_per_repo: 1.6667
     active_days: 5
-    repos_not_owned: 5
+    repos_not_owned: 6
     not_owned_basenames: 5
-    not_owned_owners: 1
+    not_owned_owners: 2
+  "30d":
+    pushes: 47
+    distinct_repos: 12
+    pushes_per_repo: 3.9167
+    active_days: 19
+    repos_not_owned: 11
+    not_owned_basenames: 9
+    not_owned_owners: 2
+  "90d":
+    pushes: 152
+    distinct_repos: 18
+    pushes_per_repo: 8.4444
+    active_days: 48
+    repos_not_owned: 16
+    not_owned_basenames: 12
+    not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 5 active days in 90d — pass"
+  - "activity: 48 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "user-profile-migration"
@@ -129,6 +129,6 @@ repos:
 
 # benrfairless
 
-11 pushes across 5 repositories on 5 active days in the last 90 days of public GitHub push activity.
+152 pushes across 18 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/benrfairless

@@ -8,39 +8,39 @@ provenance_repos:
   - "anomalyco/opencode"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [14, 2, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [65, 21, 2, 4, 4, 41, 113, 6, 7, 18, 3, 7, 90]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 92
+    distinct_repos: 2
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 118
+    distinct_repos: 4
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 17
-    distinct_repos: 3
-    active_days: 9
-    repos_not_owned: 2
+    pushes: 381
+    distinct_repos: 12
+    active_days: 42
+    repos_not_owned: 3
     not_owned_basenames: 2
-    not_owned_owners: 1
+    not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.8889
-  repo_per_active_day: 0.3333
-  not_owned_ratio: 0.6667
-  basename_concentration: 0.3333
+  push_per_day: 9.0714
+  repo_per_active_day: 0.2857
+  not_owned_ratio: 0.2500
+  basename_concentration: 0.1667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,101 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 92
+    distinct_repos: 2
+    pushes_per_repo: 46.0000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 118
+    distinct_repos: 4
+    pushes_per_repo: 29.5000
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 17
-    distinct_repos: 3
-    pushes_per_repo: 5.6667
-    active_days: 9
-    repos_not_owned: 2
+    pushes: 381
+    distinct_repos: 12
+    pushes_per_repo: 31.7500
+    active_days: 42
+    repos_not_owned: 3
     not_owned_basenames: 2
-    not_owned_owners: 1
+    not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 9 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "btorrent"
-    title: "btorrent"
-    description: "BitTorrent library in Blood"
-    language: "Python"
-    topics: []
-    stars_fact: 67
-    first_seen: null
-    last_push: "2026-12-27"
-  - name: "torrential"
-    title: "torrential"
-    description: "Find films and shows, and watch them on your computer, phone, or TV while they download."
-    language: "Rust"
-    topics:
-      - "ai-agents"
-      - "bittorrent"
-      - "cli"
-      - "libtorrent"
-      - "rust"
-      - "torrent"
-      - "tui"
-    stars_fact: 192
-    first_seen: null
-    last_push: "2026-12-27"
-  - name: "mini-git"
-    title: "mini-git"
-    description: "simplified version of git from scratch"
-    language: "Go"
-    topics: []
-    stars_fact: 181
-    first_seen: null
-    last_push: "2025-11-10"
-  - name: "talktui"
-    title: "talktui"
-    description: "presentations on the terminal"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 156
-    first_seen: null
-    last_push: "2026-06-29"
-  - name: "nexxel.dev"
-    title: "nexxel.dev"
-    description: "my personal website and blog"
-    language: "MDX"
-    topics:
-      - "blog"
-      - "mdx"
-      - "nextjs"
-      - "personal-website"
-      - "redis"
-      - "tailwindcss"
-      - "typescript"
-      - "vercel"
-    stars_fact: 282
-    first_seen: null
-    last_push: "2026-12-21"
-  - name: "opencode-config"
-    title: "opencode-config"
-    description: "my opencode config"
-    language: "Shell"
-    topics: []
-    stars_fact: 213
-    first_seen: null
-    last_push: "2026-05-22"
+repos: []
 ---
 
 # nexxeln
 
-17 pushes across 3 repositories on 9 active days in the last 90 days of public GitHub push activity.
+381 pushes across 12 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nexxeln

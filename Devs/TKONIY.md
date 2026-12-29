@@ -7,12 +7,12 @@ discovered_via_all:
 provenance_repos:
   - "Tencent-Hunyuan/FlashTopK"
 admitted: true
-low_n: true
-repos_populated: true
-generated_at: "2026-12-26T07:13:44.463535+00:00"
+low_n: false
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "09eeff563c884fd5"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 1, 0, 1, 1, 1, 0, 3, 0, 4, 11, 5, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 20
+    distinct_repos: 4
+    active_days: 7
+    repos_not_owned: 3
+    not_owned_basenames: 2
+    not_owned_owners: 2
   "90d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 28
+    distinct_repos: 7
+    active_days: 13
+    repos_not_owned: 5
+    not_owned_basenames: 4
+    not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 0.0000
-  repo_per_active_day: 0.0000
-  not_owned_ratio: 0.0000
-  basename_concentration: 0.0000
+  push_per_day: 2.1538
+  repo_per_active_day: 0.5385
+  not_owned_ratio: 0.7143
+  basename_concentration: 0.4286
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,82 +57,30 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 20
+    distinct_repos: 4
+    pushes_per_repo: 5.0000
+    active_days: 7
+    repos_not_owned: 3
+    not_owned_basenames: 2
+    not_owned_owners: 2
   "90d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 28
+    distinct_repos: 7
+    pushes_per_repo: 4.0000
+    active_days: 13
+    repos_not_owned: 5
+    not_owned_basenames: 4
+    not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
+  - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "tutorial-any-repo"
-    title: "tutorial-any-repo"
-    description: "Claude Code skill: Generate file-by-file code tutorial websites for any repository with parallel agent teams"
-    language: null
-    topics: []
-    stars_fact: 31
-    first_seen: null
-    last_push: "2026-03-13"
-  - name: "sliding-window-protocols"
-    title: "sliding-window-protocols"
-    description: "北京邮电大学计网实验，模拟数据链路层的滑动窗口协议。"
-    language: "C"
-    topics:
-      - "bupt"
-      - "c"
-      - "datalinklayer"
-      - "sliding-window-protocol"
-    stars_fact: 42
-    first_seen: null
-    last_push: "2021-11-30"
-  - name: "hybrid-world-models"
-    title: "hybrid-world-models"
-    description: "三个开源混合世界模型的可交互中文讲解：代码管规则，视频模型管画面"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-13"
-  - name: "infrabench"
-    title: "infrabench"
-    description: "InfraBench: can AI agents land real pull requests in AI-infrastructure code? Results website by Tencent Hy."
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-30"
-  - name: "obsidian-pica"
-    title: "obsidian-pica"
-    description: "A minimal, focused Obsidian theme with a typewriter aesthetic — warm paper palette, Cutive Mono type, focus dimming, and angular icons."
-    language: "CSS"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-05-29"
-  - name: "notes-site"
-    title: "notes-site"
-    description: "个人笔记库 · a cool offline notes site, maintained with Claude"
-    language: "CSS"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-05-28"
+repos: []
 ---
 
 # TKONIY
 
-no pushes attributed in the last 90 days of public GitHub push activity.
+28 pushes across 7 repositories on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/TKONIY

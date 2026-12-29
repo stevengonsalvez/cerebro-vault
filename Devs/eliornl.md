@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [3, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [32, 56, 18, 35, 30, 20, 34, 16, 11, 12, 102, 9, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 129
+    distinct_repos: 8
+    active_days: 14
+    repos_not_owned: 6
+    not_owned_basenames: 6
+    not_owned_owners: 1
   "90d":
-    pushes: 6
-    distinct_repos: 2
-    active_days: 5
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 375
+    distinct_repos: 10
+    active_days: 56
+    repos_not_owned: 8
+    not_owned_basenames: 8
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.2000
-  repo_per_active_day: 0.4000
-  not_owned_ratio: 1.0000
-  basename_concentration: 0.5000
+  push_per_day: 6.6964
+  repo_per_active_day: 0.1786
+  not_owned_ratio: 0.8000
+  basename_concentration: 0.1000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 129
+    distinct_repos: 8
+    pushes_per_repo: 16.1250
+    active_days: 14
+    repos_not_owned: 6
+    not_owned_basenames: 6
+    not_owned_owners: 1
   "90d":
-    pushes: 6
-    distinct_repos: 2
-    pushes_per_repo: 3.0000
-    active_days: 5
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 375
+    distinct_repos: 10
+    pushes_per_repo: 37.5000
+    active_days: 56
+    repos_not_owned: 8
+    not_owned_basenames: 8
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 5 active days in 90d — pass"
+  - "activity: 56 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "rolemule"
@@ -125,6 +125,6 @@ repos:
 
 # eliornl
 
-6 pushes across 2 repositories on 5 active days in the last 90 days of public GitHub push activity.
+375 pushes across 10 repositories on 56 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/eliornl

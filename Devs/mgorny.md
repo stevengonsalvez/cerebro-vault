@@ -8,39 +8,39 @@ provenance_repos:
   - "astral-sh/uv"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [13, 1, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [44, 23, 25, 28, 24, 8, 13, 8, 10, 30, 21, 42, 11]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 18
-    distinct_repos: 14
+    pushes: 22
+    distinct_repos: 9
     active_days: 6
-    repos_not_owned: 10
-    not_owned_basenames: 10
-    not_owned_owners: 3
+    repos_not_owned: 6
+    not_owned_basenames: 6
+    not_owned_owners: 2
+  "30d":
+    pushes: 110
+    distinct_repos: 23
+    active_days: 24
+    repos_not_owned: 17
+    not_owned_basenames: 16
+    not_owned_owners: 6
+  "90d":
+    pushes: 287
+    distinct_repos: 67
+    active_days: 72
+    repos_not_owned: 47
+    not_owned_basenames: 43
+    not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 3.0000
-  repo_per_active_day: 2.3333
-  not_owned_ratio: 0.7143
-  basename_concentration: 0.0714
+  push_per_day: 3.9861
+  repo_per_active_day: 0.9306
+  not_owned_ratio: 0.7015
+  basename_concentration: 0.0448
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,54 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 18
-    distinct_repos: 14
-    pushes_per_repo: 1.2857
+    pushes: 22
+    distinct_repos: 9
+    pushes_per_repo: 2.4444
     active_days: 6
-    repos_not_owned: 10
-    not_owned_basenames: 10
-    not_owned_owners: 3
+    repos_not_owned: 6
+    not_owned_basenames: 6
+    not_owned_owners: 2
+  "30d":
+    pushes: 110
+    distinct_repos: 23
+    pushes_per_repo: 4.7826
+    active_days: 24
+    repos_not_owned: 17
+    not_owned_basenames: 16
+    not_owned_owners: 6
+  "90d":
+    pushes: 287
+    distinct_repos: 67
+    pushes_per_repo: 4.2836
+    active_days: 72
+    repos_not_owned: 47
+    not_owned_basenames: 43
+    not_owned_owners: 8
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 6 active days in 90d — pass"
+  - "activity: 72 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "gha-artifact-test"
-    title: "gha-artifact-test"
-    description: "testing artifact"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-03"
-  - name: "articles"
-    title: "articles"
-    description: "Source text for my various articles"
-    language: "TeX"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-08-10"
+repos: []
 ---
 
 # mgorny
 
-18 pushes across 14 repositories on 6 active days in the last 90 days of public GitHub push activity.
+287 pushes across 67 repositories on 72 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mgorny

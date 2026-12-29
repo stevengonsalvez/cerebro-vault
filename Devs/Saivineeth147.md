@@ -7,40 +7,40 @@ discovered_via_all:
 provenance_repos:
   - "Saivineeth147/lora-speedrun"
 admitted: true
-low_n: true
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+low_n: false
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "8cd2b09735411bfb"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 39, 24]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 29
+    distinct_repos: 2
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 63
+    distinct_repos: 2
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 63
+    distinct_repos: 2
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 0.0000
-  repo_per_active_day: 0.0000
+  push_per_day: 10.5000
+  repo_per_active_day: 0.3333
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0000
+  basename_concentration: 0.5000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,114 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 29
+    distinct_repos: 2
+    pushes_per_repo: 14.5000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 63
+    distinct_repos: 2
+    pushes_per_repo: 31.5000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 63
+    distinct_repos: 2
+    pushes_per_repo: 31.5000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
+  - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "kryptcode"
-    title: "kryptcode"
-    description: "The secrets and permissions gateway for AI coding agents: one local gateway for everything your agents do on the network."
-    language: "Go"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-12-24"
-  - name: "Saivineeth147"
-    title: "Saivineeth147"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-21"
-  - name: "lora-speedrun"
-    title: "lora-speedrun"
-    description: "Speedrunning LoRA fine-tuning: frozen task, frozen hardware, public wall-clock leaderboard. modded-nanogpt for fine-tuning."
-    language: "Python"
-    topics:
-      - "benchmark"
-      - "fine-tuning"
-      - "leaderboard"
-      - "llm"
-      - "lora"
-      - "peft"
-      - "qlora"
-      - "speedrun"
-    stars_fact: 153
-    first_seen: "2026-07-20T06:00:02.127739+00:00"
-    last_push: "2026-12-25"
-  - name: "cognivox-record"
-    title: "cognivox-record"
-    description: "Record a running app into a test suite, replay it with no database. HTTP, HTTPS, Postgres, Redis, MongoDB at the wire level — no eBPF, no root, any OS. MIT."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-18"
-  - name: "skeptic"
-    title: "skeptic"
-    description: "A coding agent in 5 files, plus a skeptic that catches it faking the fix — verify AI code with a check the agent never saw. Runs on any model (OpenRouter/OpenAI/Ollama)."
-    language: "Python"
-    topics:
-      - "agent"
-      - "agentic-ai"
-      - "ai"
-      - "ai-agents"
-      - "autonomous-agents"
-      - "claude"
-      - "code-generation"
-      - "code-review"
-      - "coding-agent"
-      - "developer-tools"
-      - "from-scratch"
-      - "harness-engineering"
-      - "llm"
-      - "llm-agents"
-      - "machine-learning"
-      - "ollama"
-      - "openai"
-      - "openrouter"
-      - "python"
-      - "tutorial"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-07-23"
-  - name: "glovebox"
-    title: "glovebox"
-    description: "Computer-use automation for legacy back-office applications"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-15"
+repos: []
 ---
 
 # Saivineeth147
 
-no pushes attributed in the last 90 days of public GitHub push activity.
+63 pushes across 2 repositories on 6 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Saivineeth147

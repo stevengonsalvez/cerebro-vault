@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,35 +17,35 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [7, 2, 2, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [15, 21, 0, 15, 68, 8, 11, 23, 5, 42, 14, 20, 4]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 8
+    distinct_repos: 3
+    active_days: 4
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 13
+    pushes: 81
     distinct_repos: 6
-    active_days: 7
-    repos_not_owned: 5
-    not_owned_basenames: 5
+    active_days: 18
+    repos_not_owned: 4
+    not_owned_basenames: 4
     not_owned_owners: 3
+  "90d":
+    pushes: 246
+    distinct_repos: 16
+    active_days: 45
+    repos_not_owned: 13
+    not_owned_basenames: 13
+    not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 1.8571
-  repo_per_active_day: 0.8571
-  not_owned_ratio: 0.8333
-  basename_concentration: 0.1667
+  push_per_day: 5.4667
+  repo_per_active_day: 0.3556
+  not_owned_ratio: 0.8125
+  basename_concentration: 0.0625
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -54,32 +54,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 8
+    distinct_repos: 3
+    pushes_per_repo: 2.6667
+    active_days: 4
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 13
+    pushes: 81
     distinct_repos: 6
-    pushes_per_repo: 2.1667
-    active_days: 7
-    repos_not_owned: 5
-    not_owned_basenames: 5
+    pushes_per_repo: 13.5000
+    active_days: 18
+    repos_not_owned: 4
+    not_owned_basenames: 4
     not_owned_owners: 3
+  "90d":
+    pushes: 246
+    distinct_repos: 16
+    pushes_per_repo: 15.3750
+    active_days: 45
+    repos_not_owned: 13
+    not_owned_basenames: 13
+    not_owned_owners: 5
 reasons:
   - "provenance: 6 vault signal(s) — pass"
-  - "activity: 7 active days in 90d — pass"
+  - "activity: 45 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "gh-rerun-failed"
@@ -140,6 +140,6 @@ repos:
 
 # corneliusroemer
 
-13 pushes across 6 repositories on 7 active days in the last 90 days of public GitHub push activity.
+246 pushes across 16 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/corneliusroemer

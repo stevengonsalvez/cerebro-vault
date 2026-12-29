@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [2, 3, 4, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]
+pushes_per_week: [12, 37, 29, 17, 54, 0, 0, 5, 14, 19, 10, 22, 2]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 10
-    distinct_repos: 2
-    active_days: 6
+    pushes: 2
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
+  "30d":
+    pushes: 60
+    distinct_repos: 7
+    active_days: 13
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 1
+  "90d":
+    pushes: 221
+    distinct_repos: 12
+    active_days: 43
+    repos_not_owned: 4
+    not_owned_basenames: 4
+    not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.6667
-  repo_per_active_day: 0.3333
-  not_owned_ratio: 0.5000
-  basename_concentration: 0.5000
+  push_per_day: 5.1395
+  repo_per_active_day: 0.2791
+  not_owned_ratio: 0.3333
+  basename_concentration: 0.1667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 10
-    distinct_repos: 2
-    pushes_per_repo: 5.0000
-    active_days: 6
+    pushes: 2
+    distinct_repos: 1
+    pushes_per_repo: 2.0000
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
+  "30d":
+    pushes: 60
+    distinct_repos: 7
+    pushes_per_repo: 8.5714
+    active_days: 13
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 1
+  "90d":
+    pushes: 221
+    distinct_repos: 12
+    pushes_per_repo: 18.4167
+    active_days: 43
+    repos_not_owned: 4
+    not_owned_basenames: 4
+    not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 6 active days in 90d — pass"
+  - "activity: 43 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "sceneify"
@@ -143,6 +143,6 @@ repos:
 
 # Brendonovich
 
-10 pushes across 2 repositories on 6 active days in the last 90 days of public GitHub push activity.
+221 pushes across 12 repositories on 43 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Brendonovich

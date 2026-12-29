@@ -10,39 +10,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "c954be1eb1223fa4"
   - "eb166180687b6629"
-pushes_per_week: [21, 12, 11, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [128, 123, 61, 38, 48, 12, 5, 8, 3, 15, 21, 7, 9]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 9
+    distinct_repos: 6
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 55
+    distinct_repos: 14
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 48
-    distinct_repos: 13
-    active_days: 16
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 478
+    distinct_repos: 64
+    active_days: 59
+    repos_not_owned: 4
+    not_owned_basenames: 3
+    not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.0000
-  repo_per_active_day: 0.8125
-  not_owned_ratio: 0.0769
-  basename_concentration: 0.0769
+  push_per_day: 8.1017
+  repo_per_active_day: 1.0847
+  not_owned_ratio: 0.0625
+  basename_concentration: 0.0469
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -51,32 +51,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 9
+    distinct_repos: 6
+    pushes_per_repo: 1.5000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 55
+    distinct_repos: 14
+    pushes_per_repo: 3.9286
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 48
-    distinct_repos: 13
-    pushes_per_repo: 3.6923
-    active_days: 16
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 478
+    distinct_repos: 64
+    pushes_per_repo: 7.4688
+    active_days: 59
+    repos_not_owned: 4
+    not_owned_basenames: 3
+    not_owned_owners: 3
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 59 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "omarchy-plugin-grokbot-desktop"
@@ -131,6 +131,6 @@ repos:
 
 # tcballard
 
-48 pushes across 13 repositories on 16 active days in the last 90 days of public GitHub push activity.
+478 pushes across 64 repositories on 59 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tcballard

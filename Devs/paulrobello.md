@@ -8,39 +8,39 @@ provenance_repos:
   - "abhigyanpatwari/GitNexus"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [19, 13, 1, 8, 0, 0, 0, 1, 0, 1, 0, 0, 0]
+pushes_per_week: [112, 41, 41, 75, 43, 26, 43, 52, 14, 37, 53, 35, 16]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 21
+    distinct_repos: 4
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 147
+    distinct_repos: 27
+    active_days: 27
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 43
-    distinct_repos: 12
-    active_days: 18
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 588
+    distinct_repos: 42
+    active_days: 83
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.3889
-  repo_per_active_day: 0.6667
-  not_owned_ratio: 0.0000
-  basename_concentration: 0.0833
+  push_per_day: 7.0843
+  repo_per_active_day: 0.5060
+  not_owned_ratio: 0.0714
+  basename_concentration: 0.0476
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,95 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 21
+    distinct_repos: 4
+    pushes_per_repo: 5.2500
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 147
+    distinct_repos: 27
+    pushes_per_repo: 5.4444
+    active_days: 27
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 43
-    distinct_repos: 12
-    pushes_per_repo: 3.5833
-    active_days: 18
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 588
+    distinct_repos: 42
+    pushes_per_repo: 14.0000
+    active_days: 83
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 18 active days in 90d — pass"
+  - "activity: 83 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "curio-cove"
-    title: "curio-cove"
-    description: "Relaxing mobile-first hidden object and sorting puzzle game."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-28"
-  - name: "claude-office"
-    title: "claude-office"
-    description: "Real-time pixel art office simulation that visualizes Claude Code operations"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 642
-    first_seen: null
-    last_push: "2026-12-08"
-  - name: "cc2cc"
-    title: "cc2cc"
-    description: "Claude-to-Claude hub: lets Claude Code instances on a LAN communicate via typed messages"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-07-28"
-  - name: "termflix"
-    title: "termflix"
-    description: "Terminal animation player with 43 procedurally generated animations, multiple render modes, and true color support"
-    language: "Rust"
-    topics: []
-    stars_fact: 96
-    first_seen: null
-    last_push: "2026-12-18"
-  - name: "parllama"
-    title: "parllama"
-    description: "TUI for Ollama and other LLM providers"
-    language: "Python"
-    topics:
-      - "ai"
-      - "anthropic"
-      - "gemini"
-      - "ollama"
-      - "ollama-tui"
-      - "openai"
-      - "python"
-      - "terminal"
-      - "tui"
-    stars_fact: 502
-    first_seen: null
-    last_push: "2026-12-27"
-  - name: "parvitar"
-    title: "parvitar"
-    description: null
-    language: "Swift"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-20"
+repos: []
 ---
 
 # paulrobello
 
-43 pushes across 12 repositories on 18 active days in the last 90 days of public GitHub push activity.
+588 pushes across 42 repositories on 83 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/paulrobello

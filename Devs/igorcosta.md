@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [1, 2, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [1, 19, 15, 34, 20, 17, 23, 8, 9, 24, 14, 3, 22]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 22
+    distinct_repos: 1
+    active_days: 4
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 64
+    distinct_repos: 11
+    active_days: 16
+    repos_not_owned: 11
+    not_owned_basenames: 11
+    not_owned_owners: 1
   "90d":
-    pushes: 8
-    distinct_repos: 5
-    active_days: 6
-    repos_not_owned: 5
-    not_owned_basenames: 5
+    pushes: 209
+    distinct_repos: 23
+    active_days: 50
+    repos_not_owned: 22
+    not_owned_basenames: 22
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.3333
-  repo_per_active_day: 0.8333
-  not_owned_ratio: 1.0000
-  basename_concentration: 0.2000
+  push_per_day: 4.1800
+  repo_per_active_day: 0.4600
+  not_owned_ratio: 0.9565
+  basename_concentration: 0.0435
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 22
+    distinct_repos: 1
+    pushes_per_repo: 22.0000
+    active_days: 4
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 64
+    distinct_repos: 11
+    pushes_per_repo: 5.8182
+    active_days: 16
+    repos_not_owned: 11
+    not_owned_basenames: 11
+    not_owned_owners: 1
   "90d":
-    pushes: 8
-    distinct_repos: 5
-    pushes_per_repo: 1.6000
-    active_days: 6
-    repos_not_owned: 5
-    not_owned_basenames: 5
+    pushes: 209
+    distinct_repos: 23
+    pushes_per_repo: 9.0870
+    active_days: 50
+    repos_not_owned: 22
+    not_owned_basenames: 22
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 6 active days in 90d — pass"
+  - "activity: 50 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "flex-maps"
@@ -113,6 +113,6 @@ repos:
 
 # igorcosta
 
-8 pushes across 5 repositories on 6 active days in the last 90 days of public GitHub push activity.
+209 pushes across 23 repositories on 50 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/igorcosta

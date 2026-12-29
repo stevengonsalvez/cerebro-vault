@@ -8,39 +8,39 @@ provenance_repos:
   - "anomalyco/opencode"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [3, 6, 3, 3, 0, 1, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [17, 60, 9, 91, 91, 23, 69, 47, 25, 139, 35, 21, 60]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 17
-    distinct_repos: 5
-    active_days: 13
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    pushes: 61
+    distinct_repos: 2
+    active_days: 7
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
+  "30d":
+    pushes: 269
+    distinct_repos: 16
+    active_days: 29
+    repos_not_owned: 15
+    not_owned_basenames: 6
+    not_owned_owners: 11
+  "90d":
+    pushes: 687
+    distinct_repos: 24
+    active_days: 82
+    repos_not_owned: 20
+    not_owned_basenames: 7
+    not_owned_owners: 16
 automation:
   state: "clear"
-  push_per_day: 1.3077
-  repo_per_active_day: 0.3846
-  not_owned_ratio: 0.6000
-  basename_concentration: 0.2000
+  push_per_day: 8.3780
+  repo_per_active_day: 0.2927
+  not_owned_ratio: 0.8333
+  basename_concentration: 0.5833
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,86 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 17
-    distinct_repos: 5
-    pushes_per_repo: 3.4000
-    active_days: 13
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    pushes: 61
+    distinct_repos: 2
+    pushes_per_repo: 30.5000
+    active_days: 7
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
+  "30d":
+    pushes: 269
+    distinct_repos: 16
+    pushes_per_repo: 16.8125
+    active_days: 29
+    repos_not_owned: 15
+    not_owned_basenames: 6
+    not_owned_owners: 11
+  "90d":
+    pushes: 687
+    distinct_repos: 24
+    pushes_per_repo: 28.6250
+    active_days: 82
+    repos_not_owned: 20
+    not_owned_basenames: 7
+    not_owned_owners: 16
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 13 active days in 90d — pass"
+  - "activity: 82 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "opencode-native-preview"
-    title: "opencode-native-preview"
-    description: "OpenCode Native CLI Preview builds"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 115
-    first_seen: null
-    last_push: "2026-12-07"
-  - name: "godis"
-    title: "godis"
-    description: "godis - an old Redis client for Go"
-    language: "Go"
-    topics: []
-    stars_fact: 85
-    first_seen: null
-    last_push: "2020-02-17"
-  - name: "tigerstyle"
-    title: "tigerstyle"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 45
-    first_seen: null
-    last_push: "2025-11-29"
-  - name: "opentui-bench"
-    title: "opentui-bench"
-    description: null
-    language: "Go"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-13"
-  - name: "opentui-tex"
-    title: "opentui-tex"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-03"
-  - name: "node-demo"
-    title: "node-demo"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-07-09"
+repos: []
 ---
 
 # simonklee
 
-17 pushes across 5 repositories on 13 active days in the last 90 days of public GitHub push activity.
+687 pushes across 24 repositories on 82 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/simonklee

@@ -7,40 +7,40 @@ discovered_via_all:
 provenance_repos:
   - "strands-agents/harness-sdk"
 admitted: true
-low_n: true
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+low_n: false
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "aee9f0d16c69308f"
-pushes_per_week: [1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 3, 2, 16, 5, 3, 8, 53, 16, 2, 55, 43, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 101
+    distinct_repos: 10
+    active_days: 12
+    repos_not_owned: 6
+    not_owned_basenames: 4
+    not_owned_owners: 3
   "90d":
-    pushes: 3
-    distinct_repos: 2
-    active_days: 3
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 209
+    distinct_repos: 10
+    active_days: 38
+    repos_not_owned: 6
+    not_owned_basenames: 4
+    not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 1.0000
-  repo_per_active_day: 0.6667
-  not_owned_ratio: 0.5000
-  basename_concentration: 0.5000
+  push_per_day: 5.5000
+  repo_per_active_day: 0.2632
+  not_owned_ratio: 0.6000
+  basename_concentration: 0.4000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,86 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 101
+    distinct_repos: 10
+    pushes_per_repo: 10.1000
+    active_days: 12
+    repos_not_owned: 6
+    not_owned_basenames: 4
+    not_owned_owners: 3
   "90d":
-    pushes: 3
-    distinct_repos: 2
-    pushes_per_repo: 1.5000
-    active_days: 3
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 209
+    distinct_repos: 10
+    pushes_per_repo: 20.9000
+    active_days: 38
+    repos_not_owned: 6
+    not_owned_basenames: 4
+    not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 3 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
+  - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "Win32Interop.WinHandles"
-    title: "Win32Interop.WinHandles"
-    description: "Provides an abstraction on-top of IntPtr for Win32 windows, and provides methods for interacting with Win32 windows"
-    language: "C#"
-    topics: []
-    stars_fact: 42
-    first_seen: null
-    last_push: "2021-03-01"
-  - name: "yoto-mage"
-    title: "yoto-mage"
-    description: "App for managing your yoto library"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-06-29"
-  - name: "mono-example"
-    title: "mono-example"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-05-15"
-  - name: "docs-2"
-    title: "docs-2"
-    description: "A duplicate of the docs repository"
-    language: "MDX"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-03-09"
-  - name: "system"
-    title: "system"
-    description: "System & OS scripts"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-03-08"
-  - name: "sdk-typescript-private"
-    title: "sdk-typescript-private"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2025-12-03"
+repos: []
 ---
 
 # zastrowm
 
-3 pushes across 2 repositories on 3 active days in the last 90 days of public GitHub push activity.
+209 pushes across 10 repositories on 38 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/zastrowm

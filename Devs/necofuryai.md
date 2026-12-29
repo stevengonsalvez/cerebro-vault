@@ -8,39 +8,39 @@ provenance_repos:
   - "anthropics/claude-code-action"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-26T07:13:44.463535+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [2, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [12, 20, 11, 21, 11, 0, 5, 9, 2, 6, 8, 19, 12]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 7
+    pushes: 12
     distinct_repos: 2
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
+  "30d":
+    pushes: 45
+    distinct_repos: 3
+    active_days: 16
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
+  "90d":
+    pushes: 136
+    distinct_repos: 7
+    active_days: 45
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.4000
-  repo_per_active_day: 0.4000
+  push_per_day: 3.0222
+  repo_per_active_day: 0.1556
   not_owned_ratio: 0.0000
-  basename_concentration: 0.5000
+  basename_concentration: 0.1429
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,89 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 12
+    distinct_repos: 2
+    pushes_per_repo: 6.0000
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 45
+    distinct_repos: 3
+    pushes_per_repo: 15.0000
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 7
-    distinct_repos: 2
-    pushes_per_repo: 3.5000
-    active_days: 5
+    pushes: 136
+    distinct_repos: 7
+    pushes_per_repo: 19.4286
+    active_days: 45
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 5 active days in 90d — pass"
+  - "activity: 45 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "dotfiles"
-    title: "dotfiles"
-    description: "Personal macOS configuration, managed with chezmoi"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-25"
-  - name: "depatrol"
-    title: "depatrol"
-    description: "Read-only control plane for dependency update bots (Dependabot/Renovate)"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-22"
-  - name: "necofuryai"
-    title: "necofuryai"
-    description: "necofuryai GitHub profile"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-26"
-  - name: "necofuryai.dev"
-    title: "necofuryai.dev"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-25"
-  - name: "genko-zed"
-    title: "genko-zed"
-    description: "Lightweight writing tools for Japanese fiction and technical articles (Zed extension)"
-    language: "C"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-24"
-  - name: "agent-skills"
-    title: "agent-skills"
-    description: "Agent skills for Claude Code and Codex"
-    language: "Python"
-    topics:
-      - "agent-skills"
-      - "claude-code"
-      - "codex"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-28"
+repos: []
 ---
 
 # necofuryai
 
-7 pushes across 2 repositories on 5 active days in the last 90 days of public GitHub push activity.
+136 pushes across 7 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/necofuryai

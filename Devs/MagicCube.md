@@ -8,11 +8,11 @@ provenance_repos:
   - "bytedance/deer-flow"
 admitted: true
 low_n: true
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "16389f32495280ea"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 4
+    distinct_repos: 2
+    active_days: 1
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 0.0000
-  repo_per_active_day: 0.0000
-  not_owned_ratio: 0.0000
-  basename_concentration: 0.0000
+  push_per_day: 4.0000
+  repo_per_active_day: 2.0000
+  not_owned_ratio: 1.0000
+  basename_concentration: 0.5000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,97 +65,22 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 4
+    distinct_repos: 2
+    pushes_per_repo: 2.0000
+    active_days: 1
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
+  - "activity: 1 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
-repos:
-  - name: "helixent"
-    title: "helixent"
-    description: "Helixent is a small library for building ReAct-style AI agent loops based on the Bun stack."
-    language: "TypeScript"
-    topics:
-      - "agent"
-      - "agent-loop"
-      - "ai"
-      - "bun"
-      - "cli"
-      - "coding"
-      - "skills"
-    stars_fact: 690
-    first_seen: null
-    last_push: "2026-05-21"
-  - name: "tensorflow-rex-run"
-    title: "tensorflow-rex-run"
-    description: "A TensorFlow.js based AI player platform for T-Rex Runner. T-Rex Runner is originally an easter egg game inside chrome."
-    language: "JavaScript"
-    topics:
-      - "ai"
-      - "chrome"
-      - "easter-egg"
-      - "es6"
-      - "es7"
-      - "javascript"
-      - "neural-network"
-      - "t-rex-runner"
-      - "tensorflow"
-      - "tensorflow-js"
-    stars_fact: 671
-    first_seen: null
-    last_push: "2023-03-07"
-  - name: "g3d"
-    title: "g3d"
-    description: "Realtime WebGL rendering maps and big data visualizations based on MXFramework and Three.js."
-    language: "JavaScript"
-    topics:
-      - "3d-gis"
-      - "blue-3d-glasses"
-      - "gis"
-      - "threejs"
-      - "webgl"
-    stars_fact: 54
-    first_seen: null
-    last_push: "2017-06-02"
-  - name: "dayring-mono"
-    title: "dayring-mono"
-    description: "PaperMono application platform"
-    language: "C++"
-    topics: []
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-09-22"
-  - name: "cli-gpt"
-    title: "cli-gpt"
-    description: "Translate human language to command line using ChatGPT."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 117
-    first_seen: null
-    last_push: "2023-03-15"
-  - name: "movie-board"
-    title: "movie-board"
-    description: "Re-design and implement Douban Movie with React and Redux."
-    language: "JavaScript"
-    topics:
-      - "douban"
-      - "lolomo"
-      - "movie"
-      - "react"
-      - "redux"
-    stars_fact: 135
-    first_seen: null
-    last_push: "2022-02-12"
+repos: []
 ---
 
 # MagicCube
 
-no pushes attributed in the last 90 days of public GitHub push activity.
+4 pushes across 2 repositories on 1 active day in the last 90 days of public GitHub push activity.
 
 https://github.com/MagicCube

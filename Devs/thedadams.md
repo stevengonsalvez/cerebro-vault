@@ -8,39 +8,39 @@ provenance_repos:
   - "agavra/tuicr"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [6, 2, 5, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [30, 44, 44, 12, 25, 9, 10, 2, 4, 18, 32, 2, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 54
+    distinct_repos: 10
+    active_days: 15
+    repos_not_owned: 4
+    not_owned_basenames: 4
+    not_owned_owners: 3
   "90d":
-    pushes: 15
-    distinct_repos: 7
-    active_days: 12
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 1
+    pushes: 233
+    distinct_repos: 32
+    active_days: 56
+    repos_not_owned: 17
+    not_owned_basenames: 15
+    not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 1.2500
-  repo_per_active_day: 0.5833
-  not_owned_ratio: 0.4286
-  basename_concentration: 0.2857
+  push_per_day: 4.1607
+  repo_per_active_day: 0.5714
+  not_owned_ratio: 0.5312
+  basename_concentration: 0.0938
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,86 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 54
+    distinct_repos: 10
+    pushes_per_repo: 5.4000
+    active_days: 15
+    repos_not_owned: 4
+    not_owned_basenames: 4
+    not_owned_owners: 3
   "90d":
-    pushes: 15
-    distinct_repos: 7
-    pushes_per_repo: 2.1429
-    active_days: 12
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 1
+    pushes: 233
+    distinct_repos: 32
+    pushes_per_repo: 7.2812
+    active_days: 56
+    repos_not_owned: 17
+    not_owned_basenames: 15
+    not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 56 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "zed-comment"
-    title: "zed-comment"
-    description: "A comment extension for the Zed editor"
-    language: "Tree-sitter Query"
-    topics: []
-    stars_fact: 191
-    first_seen: null
-    last_push: "2026-09-12"
-  - name: "fresh-inline-blame"
-    title: "fresh-inline-blame"
-    description: "Inline blame text for the Fresh editor"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-10-30"
-  - name: "software-factory"
-    title: "software-factory"
-    description: null
-    language: "Shell"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-25"
-  - name: "ember-one"
-    title: "ember-one"
-    description: "A theme collection based on my personal color scheme derived from the Atom One palette"
-    language: "Lua"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-10"
-  - name: "dotfiles"
-    title: "dotfiles"
-    description: null
-    language: "Lua"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-21"
-  - name: "website"
-    title: "website"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-10"
+repos: []
 ---
 
 # thedadams
 
-15 pushes across 7 repositories on 12 active days in the last 90 days of public GitHub push activity.
+233 pushes across 32 repositories on 56 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/thedadams

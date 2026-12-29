@@ -7,40 +7,40 @@ discovered_via_all:
 provenance_repos:
   - "Ri4dH/failtrace"
 admitted: true
-low_n: true
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+low_n: false
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "8a80ff7a1f732ff5"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 0, 0, 1, 1, 4, 8, 0, 7, 1, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 9
+    distinct_repos: 2
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 23
+    distinct_repos: 9
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 0.0000
-  repo_per_active_day: 0.0000
+  push_per_day: 1.7692
+  repo_per_active_day: 0.6923
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0000
+  basename_concentration: 0.1111
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,115 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 9
+    distinct_repos: 2
+    pushes_per_repo: 4.5000
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 23
+    distinct_repos: 9
+    pushes_per_repo: 2.5556
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 0 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
+  - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "ramgod"
-    title: "ramgod"
-    description: "Run Mixture-of-Experts LLMs bigger than your RAM on a Mac, 3–5× faster than llama.cpp"
-    language: "C++"
-    topics:
-      - "apple-silicon"
-      - "gpt-oss"
-      - "inference"
-      - "llama-cpp"
-      - "llm"
-      - "local-llm"
-      - "macos"
-      - "mixture-of-experts"
-      - "qwen3"
-    stars_fact: 9
-    first_seen: null
-    last_push: "2026-11-27"
-  - name: "dudcheck"
-    title: "dudcheck"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-25"
-  - name: "GcodeGuard"
-    title: "GcodeGuard"
-    description: "A safety firewall for 3D printers: checks every G-code command against the machine's physical limits before it runs."
-    language: "Python"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-06"
-  - name: "budget-locker"
-    title: "budget-locker"
-    description: "Private personal finance tracker for iPhone, iPad and Mac. Your data stays on your devices."
-    language: "Swift"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-14"
-  - name: "patchborn-example"
-    title: "patchborn-example"
-    description: "INTENTIONALLY VULNERABLE Express app: target for Patchborn's AI fix pull requests. Never deploy it."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-10"
-  - name: "Patchborn"
-    title: "Patchborn"
-    description: "Self-defending Node.js apps: an in-process SDK blocks SQL injection, shell injection, path traversal and SSRF at the dangerous call, then a Claude fix agent proposes a verified pull request with a test that replays the real attack. Experimental, MIT. One-command demo: docker compose up."
-    language: "TypeScript"
-    topics:
-      - "ai-agents"
-      - "anthropic"
-      - "application-security"
-      - "appsec"
-      - "claude"
-      - "command-injection"
-      - "express"
-      - "fastify"
-      - "llm-security"
-      - "nextjs"
-      - "nodejs"
-      - "path-traversal"
-      - "rasp"
-      - "runtime-protection"
-      - "security-tools"
-      - "self-healing"
-      - "sql-injection"
-      - "ssrf"
-      - "typescript"
-      - "virtual-patching"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-24"
+repos: []
 ---
 
 # Ri4dH
 
-no pushes attributed in the last 90 days of public GitHub push activity.
+23 pushes across 9 repositories on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Ri4dH

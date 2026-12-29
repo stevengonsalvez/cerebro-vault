@@ -8,39 +8,39 @@ provenance_repos:
   - "alirezarezvani/claude-skills"
 admitted: true
 low_n: false
-repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+repos_populated: false
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [3, 3, 3, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [9, 28, 20, 5, 7, 10, 6, 8, 1, 33, 12, 25, 10]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 18
+    distinct_repos: 10
+    active_days: 4
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 80
+    distinct_repos: 19
+    active_days: 16
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 10
-    distinct_repos: 6
-    active_days: 7
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 174
+    distinct_repos: 20
+    active_days: 43
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.4286
-  repo_per_active_day: 0.8571
-  not_owned_ratio: 0.0000
-  basename_concentration: 0.1667
+  push_per_day: 4.0465
+  repo_per_active_day: 0.4651
+  not_owned_ratio: 0.0500
+  basename_concentration: 0.1000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,158 +49,38 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 18
+    distinct_repos: 10
+    pushes_per_repo: 1.8000
+    active_days: 4
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 80
+    distinct_repos: 19
+    pushes_per_repo: 4.2105
+    active_days: 16
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 10
-    distinct_repos: 6
-    pushes_per_repo: 1.6667
-    active_days: 7
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 174
+    distinct_repos: 20
+    pushes_per_repo: 8.7000
+    active_days: 43
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 7 active days in 90d — pass"
+  - "activity: 43 active days in 90d — pass"
   - "automation: clear — pass"
-repos:
-  - name: "SkillCheck-Free"
-    title: "SkillCheck-Free"
-    description: "Validate Claude Code skills against the agentskills specification (Free tier)"
-    language: null
-    topics:
-      - "agentskills"
-      - "ai-tools"
-      - "claude-code"
-      - "claude-skills"
-      - "linter"
-      - "mcp"
-      - "skill-validation"
-      - "skillsmp"
-    stars_fact: 48
-    first_seen: null
-    last_push: "2026-12-21"
-  - name: "mediawiki-mcp-server"
-    title: "mediawiki-mcp-server"
-    description: "MCP server for MediaWiki wikis - search, read, and edit wiki content from AI assistants"
-    language: "Go"
-    topics:
-      - "anthropic"
-      - "claude"
-      - "go"
-      - "golang"
-      - "mcp"
-      - "mcp-server"
-      - "mediawiki"
-      - "model-context-protocol"
-      - "starred"
-      - "wiki"
-      - "wikipedia"
-    stars_fact: 27
-    first_seen: null
-    last_push: "2026-12-23"
-  - name: "tilbudstrolden-mcp"
-    title: "tilbudstrolden-mcp"
-    description: "MCP server for Nordic grocery deal hunting via the Tjek API (Denmark, Norway, Sweden, Finland)"
-    language: "TypeScript"
-    topics:
-      - "anthropic"
-      - "claude"
-      - "danish"
-      - "deals"
-      - "etilbudsavis"
-      - "finland"
-      - "grocery"
-      - "grocery-deals"
-      - "mcp"
-      - "mcp-server"
-      - "meal-planning"
-      - "model-context-protocol"
-      - "nordic"
-      - "norway"
-      - "price-comparison"
-      - "recipe-manager"
-      - "shopping-list"
-      - "sweden"
-      - "tilbud"
-      - "typescript"
-    stars_fact: 55
-    first_seen: null
-    last_push: "2026-12-22"
-  - name: "linkedin-rs"
-    title: "linkedin-rs"
-    description: "LinkedIn in the terminal. Inbox, messages, feed, search, jobs, profile audit, network overlap; no browser needed. Fork of eisbaw/linkedin-rs."
-    language: "Rust"
-    topics:
-      - "cli"
-      - "linkedin"
-      - "rust"
-      - "terminal"
-    stars_fact: 9
-    first_seen: null
-    last_push: "2026-12-21"
-  - name: "miro-cli"
-    title: "miro-cli"
-    description: "Single-binary CLI that wraps the Miro REST API as shell commands, with a local SQLite mirror for offline search."
-    language: "Go"
-    topics:
-      - "claude"
-      - "claude-code"
-      - "cli"
-      - "cobra"
-      - "collaboration"
-      - "go"
-      - "golang"
-      - "miro"
-      - "miro-api"
-      - "whiteboard"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-12-22"
-  - name: "ridge"
-    title: "ridge"
-    description: "MCP server that reverse-engineers architecture from code (Go, TypeScript, Python) and markdown into a structured graph. Detects drift between any two branches, tags, or commits"
-    language: "Go"
-    topics:
-      - "architecture"
-      - "architecture-diagram"
-      - "c4-model"
-      - "claude"
-      - "claude-code"
-      - "dependency-graph"
-      - "drift-detection"
-      - "excalidraw"
-      - "golang"
-      - "knowledge-graph"
-      - "markdown"
-      - "mcp"
-      - "mcp-server"
-      - "mermaid"
-      - "model-context-protocol"
-      - "obsidian"
-      - "plantuml"
-      - "static-analysis"
-      - "tree-sitter"
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-12-22"
+repos: []
 ---
 
 # olgasafonova
 
-10 pushes across 6 repositories on 7 active days in the last 90 days of public GitHub push activity.
+174 pushes across 20 repositories on 43 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/olgasafonova

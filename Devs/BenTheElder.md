@@ -8,12 +8,12 @@ discovered_via_all:
 provenance_repos:
   - "agent-substrate/substrate"
 admitted: true
-low_n: true
+low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-29T07:12:10.233800+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [0, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [13, 12, 54, 23, 15, 3, 0, 8, 2, 5, 60, 25, 0]
 windows:
   "7d":
     pushes: 0
@@ -23,25 +23,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 92
+    distinct_repos: 17
+    active_days: 13
+    repos_not_owned: 12
+    not_owned_basenames: 7
+    not_owned_owners: 3
   "90d":
-    pushes: 6
-    distinct_repos: 1
-    active_days: 3
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 220
+    distinct_repos: 23
+    active_days: 43
+    repos_not_owned: 15
+    not_owned_basenames: 10
+    not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.0000
-  repo_per_active_day: 0.3333
-  not_owned_ratio: 0.0000
-  basename_concentration: 1.0000
+  push_per_day: 5.1163
+  repo_per_active_day: 0.5349
+  not_owned_ratio: 0.6522
+  basename_concentration: 0.1304
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -58,24 +58,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 92
+    distinct_repos: 17
+    pushes_per_repo: 5.4118
+    active_days: 13
+    repos_not_owned: 12
+    not_owned_basenames: 7
+    not_owned_owners: 3
   "90d":
-    pushes: 6
-    distinct_repos: 1
-    pushes_per_repo: 6.0000
-    active_days: 3
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 220
+    distinct_repos: 23
+    pushes_per_repo: 9.5652
+    active_days: 43
+    repos_not_owned: 15
+    not_owned_basenames: 10
+    not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 3 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
+  - "activity: 43 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "olivaw"
@@ -130,6 +130,6 @@ repos:
 
 # BenTheElder
 
-6 pushes across 1 repository on 3 active days in the last 90 days of public GitHub push activity.
+220 pushes across 23 repositories on 43 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/BenTheElder
