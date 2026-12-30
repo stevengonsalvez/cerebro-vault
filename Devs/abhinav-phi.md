@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [9, 11, 7, 1, 6, 1, 5, 2, 0, 13, 1, 2, 0]
+pushes_per_week: [8, 13, 5, 1, 6, 4, 3, 1, 0, 13, 1, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 58
+    pushes: 57
     distinct_repos: 25
-    active_days: 23
+    active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.5217
-  repo_per_active_day: 1.0870
+  push_per_day: 2.5909
+  repo_per_active_day: 1.1364
   not_owned_ratio: 0.0000
   basename_concentration: 0.0400
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 58
+    pushes: 57
     distinct_repos: 25
-    pushes_per_repo: 2.3200
-    active_days: 23
+    pushes_per_repo: 2.2800
+    active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "abhinav-phi"
@@ -149,6 +149,6 @@ repos:
 
 # abhinav-phi
 
-58 pushes across 25 repositories on 23 active days in the last 90 days of public GitHub push activity.
+57 pushes across 25 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/abhinav-phi

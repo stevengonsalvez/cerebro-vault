@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [6, 0, 16, 10, 1, 0, 3, 1, 4, 16, 0, 0, 0]
+pushes_per_week: [0, 8, 10, 8, 1, 0, 3, 2, 3, 16, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 57
+    pushes: 51
     distinct_repos: 14
-    active_days: 20
+    active_days: 18
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 2.8500
-  repo_per_active_day: 0.7000
+  push_per_day: 2.8333
+  repo_per_active_day: 0.7778
   not_owned_ratio: 0.2857
   basename_concentration: 0.0714
   shapes: []
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 57
+    pushes: 51
     distinct_repos: 14
-    pushes_per_repo: 4.0714
-    active_days: 20
+    pushes_per_repo: 3.6429
+    active_days: 18
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 4
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Android-DataFramework"
@@ -130,6 +130,6 @@ repos:
 
 # jwcastillo
 
-57 pushes across 14 repositories on 20 active days in the last 90 days of public GitHub push activity.
+51 pushes across 14 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jwcastillo

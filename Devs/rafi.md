@@ -8,11 +8,11 @@ provenance_repos:
   - "1jehuang/jcode"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [0, 7, 18, 12, 0, 0, 0, 18, 7, 14, 0, 0, 1]
+pushes_per_week: [0, 16, 9, 12, 0, 0, 12, 6, 10, 11, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -76,7 +76,99 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "awesome-vim-colorschemes"
+    title: "awesome-vim-colorschemes"
+    description: "Collection of awesome color schemes for Neo/vim, merged for quick use."
+    language: "Vim Script"
+    topics:
+      - "collection"
+      - "color-scheme"
+      - "colors"
+      - "gvim"
+      - "macvim"
+      - "neovim"
+      - "nvim"
+      - "plugins"
+      - "themes"
+      - "vim"
+    stars_fact: 2913
+    first_seen: null
+    last_push: "2026-11-24"
+  - name: "vim-config"
+    title: "vim-config"
+    description: "Lean mean Neovim machine, carefully crafted with :heart: Use with latest Neovim."
+    language: "Lua"
+    topics:
+      - "css"
+      - "dotfiles"
+      - "golang"
+      - "html"
+      - "ide"
+      - "javascript"
+      - "language-server-protocol"
+      - "lsp"
+      - "neovim"
+      - "nvim"
+      - "nvim-lsp"
+      - "nvim-lua"
+      - "nvim-telescope"
+      - "php"
+      - "python"
+      - "vim"
+      - "vimrc"
+    stars_fact: 1977
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "telescope-thesaurus.nvim"
+    title: "telescope-thesaurus.nvim"
+    description: "Browse synonyms & definitions from multiple providers with Snacks picker or Telescope."
+    language: "Lua"
+    topics:
+      - "dictionary"
+      - "neovim"
+      - "snacks-nvim"
+      - "telescope-nvim"
+      - "thesaurus"
+    stars_fact: 27
+    first_seen: null
+    last_push: "2026-10-11"
+  - name: "tmux-pass"
+    title: "tmux-pass"
+    description: "Quick password-store browser with preview using fzf in tmux."
+    language: "Shell"
+    topics:
+      - "bash"
+      - "fzf"
+      - "password-store"
+      - "tmux"
+    stars_fact: 25
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "notebook"
+    title: "notebook"
+    description: "My notebook"
+    language: "Lua"
+    topics:
+      - "blog"
+      - "containers"
+      - "docker"
+      - "documentation"
+      - "kubernetes"
+      - "markdown"
+      - "notebook"
+      - "unix"
+    stars_fact: 16
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "pajama"
+    title: "pajama"
+    description: "Open a tmux session per project and restore its pane layout"
+    language: "Rust"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-28"
 ---
 
 # rafi

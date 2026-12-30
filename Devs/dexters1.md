@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "d399d99ef4e490b6"
-pushes_per_week: [78, 41, 60, 24, 45, 10, 12, 14, 11, 2, 37, 38, 22]
+pushes_per_week: [105, 20, 52, 33, 35, 11, 17, 13, 6, 2, 40, 39, 20]
 windows:
   "7d":
-    pushes: 38
+    pushes: 24
     distinct_repos: 2
-    active_days: 5
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
     pushes: 101
     distinct_repos: 2
-    active_days: 14
+    active_days: 13
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 394
+    pushes: 393
     distinct_repos: 4
-    active_days: 49
+    active_days: 48
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 8.0408
-  repo_per_active_day: 0.0816
+  push_per_day: 8.1875
+  repo_per_active_day: 0.0833
   not_owned_ratio: 1.0000
   basename_concentration: 0.2500
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 38
+    pushes: 24
     distinct_repos: 2
-    pushes_per_repo: 19.0000
-    active_days: 5
+    pushes_per_repo: 12.0000
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
@@ -60,21 +60,21 @@ facets:
     pushes: 101
     distinct_repos: 2
     pushes_per_repo: 50.5000
-    active_days: 14
+    active_days: 13
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 394
+    pushes: 393
     distinct_repos: 4
-    pushes_per_repo: 98.5000
-    active_days: 49
+    pushes_per_repo: 98.2500
+    active_days: 48
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 49 active days in 90d — pass"
+  - "activity: 48 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Task-Scheduling-Based-on-Genetic-Algorithms"
@@ -129,6 +129,6 @@ repos:
 
 # dexters1
 
-394 pushes across 4 repositories on 49 active days in the last 90 days of public GitHub push activity.
+393 pushes across 4 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/dexters1

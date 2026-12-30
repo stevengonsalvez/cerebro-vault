@@ -8,11 +8,11 @@ provenance_repos:
   - "agavra/tuicr"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [0, 0, 0, 0, 12, 0, 0, 0, 0, 1, 86, 2, 0]
+pushes_per_week: [0, 0, 0, 0, 12, 0, 0, 0, 0, 9, 80, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,65 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "mcp-inspector"
+    title: "mcp-inspector"
+    description: "Visual debugger for MCP servers — the Postman for Model Context Protocol. Connect, browse tools, call them, inspect responses."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "ngx-mcp"
+    title: "ngx-mcp"
+    description: "Angular MCP client — connect Angular apps to Model Context Protocol servers with Observables and Signals"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "mind"
+    title: "mind"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
+  - name: "glow"
+    title: "glow"
+    description: "CLI hub for your local AI ecosystem (ember + toolbelt + recall + agentcron)"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
+  - name: "prbot"
+    title: "prbot"
+    description: "GitHub PR Review Bot using any OpenAI-compatible LLM (Ollama by default)"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
+  - name: "TypeCraft"
+    title: "TypeCraft"
+    description: "The ultimate typing trainer for programmers - with Code Playground, Git/Vim/Regex training, gamification and PWA support"
+    language: "TypeScript"
+    topics:
+      - "gamification"
+      - "git"
+      - "keyboard-shortcuts"
+      - "learning"
+      - "programming"
+      - "progressive-web-app"
+      - "training"
+      - "typescript"
+      - "typing"
+      - "typing-game"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-14"
 ---
 
 # niklasmarderx

@@ -8,11 +8,11 @@ provenance_repos:
   - "agent-substrate/substrate"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [0, 6, 2, 1, 3, 0, 0, 2, 3, 8, 5, 5, 6]
+pushes_per_week: [0, 6, 2, 2, 2, 0, 0, 2, 8, 3, 5, 7, 4]
 windows:
   "7d":
     pushes: 6
@@ -76,7 +76,31 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "service-orchestrator"
+    title: "service-orchestrator"
+    description: "PTON for Service Orchestrator"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2017-04-27"
+  - name: "Interruptable-Job-Framework"
+    title: "Interruptable-Job-Framework"
+    description: "Interruptable Job Framework for Quartz"
+    language: "Java"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2016-08-13"
+  - name: "myexperiments"
+    title: "myexperiments"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2016-02-12"
 ---
 
 # ramaraochavali

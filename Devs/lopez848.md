@@ -8,11 +8,11 @@ provenance_repos:
   - "AlexsJones/llmfit"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 1, 20, 2, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 4, 17, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,9 +22,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
+    pushes: 3
     distinct_repos: 2
-    active_days: 3
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -57,10 +57,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
+    pushes: 3
     distinct_repos: 2
-    pushes_per_repo: 2.5000
-    active_days: 3
+    pushes_per_repo: 1.5000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -76,7 +76,49 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "libre-echo-teocratico"
+    title: "libre-echo-teocratico"
+    description: "Spanish voice assistant (Mia) for an Echo Dot running LibreEcho: Go bridge with device actions, jw.org content and cloud TTS"
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "adb-pattern-unlock"
+    title: "adb-pattern-unlock"
+    description: "Unlock your own Android phone via ADB: open the pattern prompt from a lock-screen notification and draw the pattern blind (secure surface blocks screenshots)"
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "streamflix-releases"
+    title: "streamflix-releases"
+    description: "StreamFlix APK releases (binaries only) for in-app updates"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-27"
+  - name: "denver-lineageos-root-apatch"
+    title: "denver-lineageos-root-apatch"
+    description: "Rooting the Moto G Stylus 5G (denver) on LineageOS with APatch — and why Magisk/KernelSU fail (non-GKI 5.4 kernel)."
+    language: null
+    topics:
+      - "android"
+      - "apatch"
+      - "denver"
+      - "kernelpatch"
+      - "kernelsu"
+      - "lineageos"
+      - "magisk"
+      - "moto-g-stylus-5g"
+      - "motorola"
+      - "root"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-08-22"
 ---
 
 # lopez848

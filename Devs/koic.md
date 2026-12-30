@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [66, 106, 53, 33, 26, 24, 21, 20, 11, 20, 19, 36, 61]
+pushes_per_week: [66, 97, 43, 35, 24, 29, 19, 18, 13, 17, 20, 47, 52]
 windows:
   "7d":
-    pushes: 64
+    pushes: 63
     distinct_repos: 12
     active_days: 7
     repos_not_owned: 8
     not_owned_basenames: 6
     not_owned_owners: 4
   "30d":
-    pushes: 139
+    pushes: 142
     distinct_repos: 12
-    active_days: 25
+    active_days: 26
     repos_not_owned: 8
     not_owned_basenames: 6
     not_owned_owners: 4
   "90d":
-    pushes: 496
+    pushes: 480
     distinct_repos: 16
     active_days: 81
     repos_not_owned: 11
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 6.1235
+  push_per_day: 5.9259
   repo_per_active_day: 0.1975
   not_owned_ratio: 0.6875
   basename_concentration: 0.3125
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 64
+    pushes: 63
     distinct_repos: 12
-    pushes_per_repo: 5.3333
+    pushes_per_repo: 5.2500
     active_days: 7
     repos_not_owned: 8
     not_owned_basenames: 6
     not_owned_owners: 4
   "30d":
-    pushes: 139
+    pushes: 142
     distinct_repos: 12
-    pushes_per_repo: 11.5833
-    active_days: 25
+    pushes_per_repo: 11.8333
+    active_days: 26
     repos_not_owned: 8
     not_owned_basenames: 6
     not_owned_owners: 4
   "90d":
-    pushes: 496
+    pushes: 480
     distinct_repos: 16
-    pushes_per_repo: 31.0000
+    pushes_per_repo: 30.0000
     active_days: 81
     repos_not_owned: 11
     not_owned_basenames: 8
@@ -141,6 +141,6 @@ repos:
 
 # koic
 
-496 pushes across 16 repositories on 81 active days in the last 90 days of public GitHub push activity.
+480 pushes across 16 repositories on 81 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/koic

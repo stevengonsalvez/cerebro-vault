@@ -8,16 +8,16 @@ provenance_repos:
   - "torvalds/linux"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "8a1948cc7f7c09c4"
-pushes_per_week: [27, 10, 16, 22, 8, 7, 4, 4, 6, 14, 6, 12, 3]
+pushes_per_week: [27, 12, 20, 16, 8, 6, 4, 5, 8, 11, 6, 14, 1]
 windows:
   "7d":
-    pushes: 5
+    pushes: 3
     distinct_repos: 1
-    active_days: 3
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 139
+    pushes: 138
     distinct_repos: 2
-    active_days: 60
+    active_days: 59
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.3167
-  repo_per_active_day: 0.0333
+  push_per_day: 2.3390
+  repo_per_active_day: 0.0339
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
+    pushes: 3
     distinct_repos: 1
-    pushes_per_repo: 5.0000
-    active_days: 3
+    pushes_per_repo: 3.0000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,22 +65,70 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 139
+    pushes: 138
     distinct_repos: 2
-    pushes_per_repo: 69.5000
-    active_days: 60
+    pushes_per_repo: 69.0000
+    active_days: 59
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 60 active days in 90d — pass"
+  - "activity: 59 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "linux"
+    title: "linux"
+    description: "Linux kernel source tree"
+    language: "C"
+    topics: []
+    stars_fact: 257902
+    first_seen: "2026-08-23T06:00:01.522669+00:00"
+    last_push: "2026-12-24"
+  - name: "AudioNoise"
+    title: "AudioNoise"
+    description: "Random digital audio effects"
+    language: "C"
+    topics: []
+    stars_fact: 4553
+    first_seen: null
+    last_push: "2026-05-08"
+  - name: "GuitarPedal"
+    title: "GuitarPedal"
+    description: "Linus learns analog circuits"
+    language: "C"
+    topics: []
+    stars_fact: 2580
+    first_seen: null
+    last_push: "2026-11-06"
+  - name: "test-tlb"
+    title: "test-tlb"
+    description: "Stupid memory latency and TLB tester"
+    language: "C"
+    topics: []
+    stars_fact: 1101
+    first_seen: null
+    last_push: "2024-08-19"
+  - name: "uemacs"
+    title: "uemacs"
+    description: "Random version of microemacs with my private modificatons"
+    language: "C"
+    topics: []
+    stars_fact: 2224
+    first_seen: null
+    last_push: "2026-08-06"
+  - name: "pesconvert"
+    title: "pesconvert"
+    description: "Brother PES file converter"
+    language: "C"
+    topics: []
+    stars_fact: 598
+    first_seen: null
+    last_push: "2022-12-22"
 ---
 
 # torvalds
 
-139 pushes across 2 repositories on 60 active days in the last 90 days of public GitHub push activity.
+138 pushes across 2 repositories on 59 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/torvalds

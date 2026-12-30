@@ -8,16 +8,16 @@ provenance_repos:
   - "AGGIB/Stroq"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "24e1aea537d2f659"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 15, 3, 2, 1, 2, 3, 2]
+pushes_per_week: [0, 0, 0, 0, 0, 1, 14, 5, 0, 1, 2, 3, 2]
 windows:
   "7d":
-    pushes: 3
-    distinct_repos: 3
-    active_days: 2
+    pushes: 2
+    distinct_repos: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
-    distinct_repos: 3
+    pushes: 2
+    distinct_repos: 2
     pushes_per_repo: 1.0000
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -76,7 +76,23 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "tausif-ahmed-guardian.github.io"
+    title: "tausif-ahmed-guardian.github.io"
+    description: "Tausif Ahmed - Founder & CEO, Purplecop Security"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "tausif-ahmed-guardian"
+    title: "tausif-ahmed-guardian"
+    description: "Profile README"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-30"
 ---
 
 # tausif-ahmed-guardian

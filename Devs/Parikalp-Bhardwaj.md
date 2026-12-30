@@ -8,16 +8,16 @@ provenance_repos:
   - "alibaba/open-code-review"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [3, 3, 0, 1, 11, 7, 7, 8, 6, 3, 3, 4, 10]
+pushes_per_week: [3, 3, 0, 3, 10, 6, 7, 10, 5, 2, 3, 4, 10]
 windows:
   "7d":
-    pushes: 11
+    pushes: 10
     distinct_repos: 1
-    active_days: 5
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 11
+    pushes: 10
     distinct_repos: 1
-    pushes_per_repo: 11.0000
-    active_days: 5
+    pushes_per_repo: 10.0000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -76,7 +76,73 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "Solana-Contract-Token"
+    title: "Solana-Contract-Token"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2024-09-26"
+  - name: "Parikalp-Bhardwaj"
+    title: "Parikalp-Bhardwaj"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "deep-learning"
+    title: "deep-learning"
+    description: "Deep learning from scratch in PyTorch: CNNs, RNNs, seq2seq, and NLP projects (sentiment, fake-news, toxic-comment detection)"
+    language: "Jupyter Notebook"
+    topics:
+      - "cnn"
+      - "computer-vision"
+      - "deep-learning"
+      - "machine-learning"
+      - "nlp"
+      - "pytorch"
+      - "rnn"
+      - "sentiment-analysis"
+      - "seq2seq"
+      - "text-classification"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-09-18"
+  - name: "rootproof"
+    title: "rootproof"
+    description: "AI-assisted, terminal-first debugger in Rust that reproduces production failures and validates candidate fixes."
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-18"
+  - name: "qrag-rust"
+    title: "qrag-rust"
+    description: "A complete Retrieval-Augmented Generation (RAG) system in Rust with Qdrant, Rig, and gRPC"
+    language: "Rust"
+    topics:
+      - "embeddings"
+      - "grpc"
+      - "llm"
+      - "qdrant"
+      - "rag"
+      - "rig"
+      - "rust"
+      - "tonic"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "HL-Besu-Clique-proof-of-authority"
+    title: "HL-Besu-Clique-proof-of-authority"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2023-02-11"
 ---
 
 # Parikalp-Bhardwaj

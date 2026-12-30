@@ -8,39 +8,39 @@ provenance_repos:
   - "alibaba/open-code-review"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [46, 36, 160, 106, 42, 35, 26, 16, 24, 3, 48, 69, 34]
+pushes_per_week: [43, 45, 160, 120, 18, 42, 22, 17, 19, 3, 50, 67, 42]
 windows:
   "7d":
-    pushes: 34
-    distinct_repos: 8
-    active_days: 5
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 1
-  "30d":
-    pushes: 156
-    distinct_repos: 12
-    active_days: 22
+    pushes: 42
+    distinct_repos: 10
+    active_days: 7
     repos_not_owned: 4
     not_owned_basenames: 4
-    not_owned_owners: 1
+    not_owned_owners: 2
+  "30d":
+    pushes: 164
+    distinct_repos: 14
+    active_days: 24
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 2
   "90d":
-    pushes: 645
-    distinct_repos: 19
-    active_days: 71
+    pushes: 648
+    distinct_repos: 20
+    active_days: 72
     repos_not_owned: 8
     not_owned_basenames: 6
-    not_owned_owners: 4
+    not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 9.0845
-  repo_per_active_day: 0.2676
-  not_owned_ratio: 0.4211
-  basename_concentration: 0.1579
+  push_per_day: 9.0000
+  repo_per_active_day: 0.2778
+  not_owned_ratio: 0.4000
+  basename_concentration: 0.1500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,38 +49,86 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 34
-    distinct_repos: 8
-    pushes_per_repo: 4.2500
-    active_days: 5
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 1
-  "30d":
-    pushes: 156
-    distinct_repos: 12
-    pushes_per_repo: 13.0000
-    active_days: 22
+    pushes: 42
+    distinct_repos: 10
+    pushes_per_repo: 4.2000
+    active_days: 7
     repos_not_owned: 4
     not_owned_basenames: 4
-    not_owned_owners: 1
+    not_owned_owners: 2
+  "30d":
+    pushes: 164
+    distinct_repos: 14
+    pushes_per_repo: 11.7143
+    active_days: 24
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 2
   "90d":
-    pushes: 645
-    distinct_repos: 19
-    pushes_per_repo: 33.9474
-    active_days: 71
+    pushes: 648
+    distinct_repos: 20
+    pushes_per_repo: 32.4000
+    active_days: 72
     repos_not_owned: 8
     not_owned_basenames: 6
-    not_owned_owners: 4
+    not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 71 active days in 90d — pass"
+  - "activity: 72 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "cwnu-fps"
+    title: "cwnu-fps"
+    description: "V0.0.1 地图 · 西华师范大学华凤校区外景三维地图 · cwnu-fps"
+    language: "Python"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-22"
+  - name: "aah-studio"
+    title: "aah-studio"
+    description: "A native Android coding agent that edits code, runs tests, and builds APKs on-device."
+    language: "Kotlin"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "super-swarm"
+    title: "super-swarm"
+    description: "Coordinate native agents in Codex, Qoder and DeepSeek Harness with a local task board, direct handoffs and independent review."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "Qiyuanqiii"
+    title: "Qiyuanqiii"
+    description: "Profile README · Go · AI Agents · Cybersecurity · Open Source"
+    language: null
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-27"
+  - name: "ocr-behavior-review"
+    title: "ocr-behavior-review"
+    description: "An opt-in behavior contract and counterexample review policy for OpenCodeReview."
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-13"
+  - name: "VulnGym-T2"
+    title: "VulnGym-T2"
+    description: "2026 腾讯开源 VulnGym赛道 T2选题 双证+奖金"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-09-18"
 ---
 
 # Qiyuanqiii
 
-645 pushes across 19 repositories on 71 active days in the last 90 days of public GitHub push activity.
+648 pushes across 20 repositories on 72 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Qiyuanqiii

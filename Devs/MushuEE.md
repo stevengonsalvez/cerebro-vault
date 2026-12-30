@@ -8,11 +8,11 @@ provenance_repos:
   - "agent-substrate/substrate"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [0, 0, 3, 7, 12, 5, 4, 3, 0, 12, 10, 1, 0]
+pushes_per_week: [0, 1, 3, 8, 11, 4, 6, 1, 9, 6, 7, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "loadouts"
+    title: "loadouts"
+    description: "Old School RuneScape Gear Management Clone"
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-27"
+  - name: "mushuee.github.io"
+    title: "mushuee.github.io"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-06-30"
+  - name: "Cost-Manifold"
+    title: "Cost-Manifold"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-05-14"
+  - name: "sbloom"
+    title: "sbloom"
+    description: "Semantic Bloom Filter implementations."
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-05-18"
+  - name: "kubectl-mcp-gen"
+    title: "kubectl-mcp-gen"
+    description: "A kubectl plugin to generate the kubectl MachineConfigPool (MCP) YAML configurations"
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-06-26"
+  - name: "intro-angular-workshop-l8euvc"
+    title: "intro-angular-workshop-l8euvc"
+    description: "Created with StackBlitz ⚡️"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2022-06-16"
 ---
 
 # MushuEE

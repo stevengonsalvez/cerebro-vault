@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [58, 30, 10, 22, 46, 14, 61, 7, 5, 4, 13, 10, 24]
+pushes_per_week: [38, 33, 10, 24, 41, 23, 52, 12, 0, 4, 17, 6, 28]
 windows:
   "7d":
-    pushes: 24
+    pushes: 28
     distinct_repos: 7
-    active_days: 4
+    active_days: 5
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
   "30d":
-    pushes: 51
+    pushes: 55
     distinct_repos: 10
-    active_days: 9
+    active_days: 10
     repos_not_owned: 7
     not_owned_basenames: 3
     not_owned_owners: 6
   "90d":
-    pushes: 304
+    pushes: 288
     distinct_repos: 22
     active_days: 50
     repos_not_owned: 14
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 13
 automation:
   state: "clear"
-  push_per_day: 6.0800
+  push_per_day: 5.7600
   repo_per_active_day: 0.4400
   not_owned_ratio: 0.6364
   basename_concentration: 0.3636
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 24
+    pushes: 28
     distinct_repos: 7
-    pushes_per_repo: 3.4286
-    active_days: 4
+    pushes_per_repo: 4.0000
+    active_days: 5
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
   "30d":
-    pushes: 51
+    pushes: 55
     distinct_repos: 10
-    pushes_per_repo: 5.1000
-    active_days: 9
+    pushes_per_repo: 5.5000
+    active_days: 10
     repos_not_owned: 7
     not_owned_basenames: 3
     not_owned_owners: 6
   "90d":
-    pushes: 304
+    pushes: 288
     distinct_repos: 22
-    pushes_per_repo: 13.8182
+    pushes_per_repo: 13.0909
     active_days: 50
     repos_not_owned: 14
     not_owned_basenames: 3
@@ -145,6 +145,6 @@ repos:
 
 # hikariming
 
-304 pushes across 22 repositories on 50 active days in the last 90 days of public GitHub push activity.
+288 pushes across 22 repositories on 50 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/hikariming

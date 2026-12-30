@@ -8,11 +8,11 @@ provenance_repos:
   - "antirez/ds4"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [0, 0, 10, 24, 0, 3, 3, 5, 0, 0, 10, 3, 7]
+pushes_per_week: [0, 0, 12, 22, 0, 3, 4, 4, 0, 0, 10, 3, 7]
 windows:
   "7d":
     pushes: 7
@@ -76,7 +76,82 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "toast"
+    title: "toast"
+    description: "a batteries-included, beautiful, in-terminal IDE"
+    language: "Go"
+    topics:
+      - "developer-tools"
+      - "go"
+      - "ide"
+      - "neovim-alternative"
+      - "text-editor"
+      - "tui"
+    stars_fact: 299
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "tau"
+    title: "tau"
+    description: "a more useful pi"
+    language: "TypeScript"
+    topics:
+      - "agent"
+      - "ai"
+      - "pi"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-27"
+  - name: "playnice"
+    title: "playnice"
+    description: "Playwright for terminals: drive CLI/TUI apps in a real pty and get screenshots an agent can read"
+    language: "TypeScript"
+    topics:
+      - "ai-agents"
+      - "mcp"
+      - "playwright"
+      - "pty"
+      - "terminal"
+      - "terminal-automation"
+      - "testing"
+      - "tui"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "scout"
+    title: "scout"
+    description: "A private search engine your coding agent calls over MCP: local corpus, honest coverage, no network on the read path."
+    language: "Python"
+    topics:
+      - "faiss"
+      - "local-first"
+      - "mcp"
+      - "rag"
+      - "search-engine"
+      - "sqlite"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-14"
+  - name: "feels-like-github-status"
+    title: "feels-like-github-status"
+    description: "How does GitHub _feel_?"
+    language: "JavaScript"
+    topics:
+      - "github"
+      - "reliability"
+      - "status-page"
+      - "uptime"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "homebrew-tap"
+    title: "homebrew-tap"
+    description: null
+    language: "Ruby"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-21"
 ---
 
 # paradise-runner

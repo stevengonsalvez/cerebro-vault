@@ -8,11 +8,11 @@ provenance_repos:
   - "alibaba/open-code-review"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [0, 1, 12, 1, 0, 3, 1, 0, 2, 1, 6, 0, 2]
+pushes_per_week: [0, 2, 11, 1, 0, 3, 1, 0, 2, 2, 5, 0, 2]
 windows:
   "7d":
     pushes: 2
@@ -76,7 +76,57 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "contextlab"
+    title: "contextlab"
+    description: "Forge app for Jira: check that your Rovo agent still gives the right answer after a Confluence policy changes. Codegeist 2026."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-19"
+  - name: "timequake"
+    title: "timequake"
+    description: "Will your meetings move? Compare a schedule across IANA tz 2026a and tz 2026b, in the browser. Built with Kiro for Kiroween 2026."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "webspec-graph"
+    title: "webspec-graph"
+    description: "Paste a web specification pull request and see which other specifications to check, with the reason for each. Built on Relate."
+    language: "Python"
+    topics:
+      - "relate"
+      - "relate-neo4j-hackathon"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-10"
+  - name: "skrun-archive"
+    title: "skrun-archive"
+    description: "Deploy any Agent Skill as an API via POST /run. Multi-model, stateful, open source."
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-03-30"
+  - name: "terminalchai-profile-archive"
+    title: "terminalchai-profile-archive"
+    description: "GitHub profile README for Terminal Chai"
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-04-02"
+  - name: "bundle-check"
+    title: "bundle-check"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-04-05"
 ---
 
 # terminalchai

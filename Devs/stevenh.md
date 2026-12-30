@@ -8,8 +8,8 @@ provenance_repos:
   - "ag-ui-protocol/ag-ui"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "10a12acb9645adcc"
 pushes_per_week: [1, 1, 0, 123, 0, 2, 0, 0, 0, 0, 2, 4, 0]
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "tracktools"
+    title: "tracktools"
+    description: null
+    language: "Go"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-03-30"
+  - name: "playwright-cleanup-hang"
+    title: "playwright-cleanup-hang"
+    description: "Demo for playwright Page.unroute bug"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-05-19"
+  - name: "playwright-interrupted"
+    title: "playwright-interrupted"
+    description: "Demo for playwright goto interrupted bug"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-05-13"
+  - name: "HttpServer"
+    title: "HttpServer"
+    description: "C# WebServerC# WebServer used in TShock"
+    language: "C#"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2012-02-20"
+  - name: "vscode-testing"
+    title: "vscode-testing"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2023-11-28"
+  - name: "go-uncalled"
+    title: "go-uncalled"
+    description: "go-uncalled checks golang code for missing expected calls."
+    language: "Go"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2023-10-03"
 ---
 
 # stevenh

@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [33, 23, 13, 9, 35, 10, 1, 5, 0, 6, 3, 0, 5]
+pushes_per_week: [21, 23, 13, 17, 29, 8, 1, 5, 1, 5, 3, 0, 6]
 windows:
   "7d":
-    pushes: 5
+    pushes: 6
     distinct_repos: 1
-    active_days: 2
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 14
+    pushes: 15
     distinct_repos: 1
-    active_days: 7
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 143
+    pushes: 132
     distinct_repos: 6
-    active_days: 38
+    active_days: 37
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.7632
-  repo_per_active_day: 0.1579
+  push_per_day: 3.5676
+  repo_per_active_day: 0.1622
   not_owned_ratio: 0.1667
   basename_concentration: 0.3333
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
+    pushes: 6
     distinct_repos: 1
-    pushes_per_repo: 5.0000
-    active_days: 2
+    pushes_per_repo: 6.0000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 14
+    pushes: 15
     distinct_repos: 1
-    pushes_per_repo: 14.0000
-    active_days: 7
+    pushes_per_repo: 15.0000
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 143
+    pushes: 132
     distinct_repos: 6
-    pushes_per_repo: 23.8333
-    active_days: 38
+    pushes_per_repo: 22.0000
+    active_days: 37
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 38 active days in 90d — pass"
+  - "activity: 37 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Drifting"
@@ -153,6 +153,6 @@ repos:
 
 # chihumyum
 
-143 pushes across 6 repositories on 38 active days in the last 90 days of public GitHub push activity.
+132 pushes across 6 repositories on 37 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/chihumyum

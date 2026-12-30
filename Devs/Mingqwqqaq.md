@@ -8,11 +8,11 @@ provenance_repos:
   - "apache/maka"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [3, 1, 5, 0, 1, 0, 1, 0, 0, 2, 0, 3, 3]
+pushes_per_week: [3, 1, 5, 0, 1, 0, 1, 0, 1, 1, 1, 3, 2]
 windows:
   "7d":
     pushes: 3
@@ -76,7 +76,15 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "work"
+    title: "work"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-05-09"
 ---
 
 # Mingqwqqaq

@@ -8,16 +8,16 @@ provenance_repos:
   - "ag-ui-protocol/ag-ui"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [2, 2, 4, 2, 2, 1, 5, 25, 17, 4, 7, 9, 1]
+pushes_per_week: [2, 6, 0, 2, 2, 4, 4, 40, 1, 4, 8, 7, 1]
 windows:
   "7d":
-    pushes: 4
+    pushes: 1
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 4
+    pushes: 1
     distinct_repos: 1
-    pushes_per_repo: 4.0000
-    active_days: 2
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "knowledge-demo"
+    title: "knowledge-demo"
+    description: "Company knowledge base reference built on Mastra Knowledge"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "test-repo-1"
+    title: "test-repo-1"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-18"
+  - name: "mastra-agent-threads"
+    title: "mastra-agent-threads"
+    description: "Mastra PoC: agents that start agents, in per-user Modal sandboxes, with a web app"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-18"
+  - name: "gh-test-project-multi-env"
+    title: "gh-test-project-multi-env"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-08-27"
+  - name: "mastra-editor-demo"
+    title: "mastra-editor-demo"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-08-12"
+  - name: "mastra-hitl-demo"
+    title: "mastra-hitl-demo"
+    description: "Support copilot demo showcasing Mastra subagents, human-in-the-loop tool approvals, observational memory, and MCP — Vite + Assistant UI frontend."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-08-06"
 ---
 
 # roaminro

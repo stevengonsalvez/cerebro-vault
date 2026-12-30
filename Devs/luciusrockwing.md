@@ -8,8 +8,8 @@ provenance_repos:
   - "1jehuang/jcode"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "2a7f0fddd2dac162"
 pushes_per_week: [2, 0, 8, 0, 0, 0, 4, 0, 0, 6, 21, 3, 0]
@@ -76,7 +76,68 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "mygame"
+    title: "mygame"
+    description: null
+    language: "GDScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-20"
+  - name: "Isometric-arpg"
+    title: "Isometric-arpg"
+    description: "arpg sandbox"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-18"
+  - name: "ch546-usb-debug"
+    title: "ch546-usb-debug"
+    description: "Read-only Python MCP workbench for WCH CH546 USB HID discovery, descriptor decoding, safe driver handling, and interrupt-IN JSONL capture."
+    language: "Python"
+    topics:
+      - "ch546"
+      - "embedded-systems"
+      - "hardware-debugging"
+      - "hid"
+      - "linux"
+      - "mcp"
+      - "model-context-protocol"
+      - "python"
+      - "reverse-engineering"
+      - "usb"
+      - "usb-debugging"
+      - "usb-hid"
+      - "wch"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-18"
+  - name: "fool"
+    title: "fool"
+    description: "fool"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "damyou-arpg"
+    title: "damyou-arpg"
+    description: "damn 🦫"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "pstack-fork"
+    title: "pstack-fork"
+    description: "Mirror of cursor/plugins pstack/ with weekly upstream sync"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-21"
 ---
 
 # luciusrockwing

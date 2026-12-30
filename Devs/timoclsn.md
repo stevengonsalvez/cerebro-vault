@@ -8,16 +8,16 @@ provenance_repos:
   - "anomalyco/opencode"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [13, 5, 7, 15, 19, 7, 5, 12, 5, 8, 3, 5, 1]
+pushes_per_week: [13, 5, 8, 17, 16, 9, 3, 14, 4, 8, 3, 4, 1]
 windows:
   "7d":
-    pushes: 3
+    pushes: 1
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
+    pushes: 1
     distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 2
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -76,7 +76,88 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 49 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "dotfiles"
+    title: "dotfiles"
+    description: "My personal dotfiles."
+    language: "Lua"
+    topics:
+      - "ghostty"
+      - "neovim"
+      - "tmux"
+      - "zsh"
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-12-22"
+  - name: "makersleague.de"
+    title: "makersleague.de"
+    description: "Website for Makers League e.V."
+    language: "TypeScript"
+    topics:
+      - "jamstack"
+      - "react"
+      - "tailwindcss"
+      - "typescript"
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "agents-dashboard"
+    title: "agents-dashboard"
+    description: "A TUI/CLI tool for monitoring AI coding agents (Claude, Codex, OpenCode) running across tmux sessions."
+    language: "TypeScript"
+    topics:
+      - "bun"
+      - "claude-code"
+      - "codex"
+      - "opencode"
+      - "opentui"
+      - "tmux"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-09-24"
+  - name: "lifecentereddesign"
+    title: "lifecentereddesign"
+    description: "Life-centered design related resources"
+    language: "TypeScript"
+    topics:
+      - "clerk"
+      - "drizzle-orm"
+      - "nextjs"
+      - "react"
+      - "sqlite"
+      - "tailwindcss"
+      - "turso-db"
+      - "typescript"
+      - "zod"
+    stars_fact: 6
+    first_seen: null
+    last_push: "2025-12-12"
+  - name: "timoclasen.de"
+    title: "timoclasen.de"
+    description: "Personal website"
+    language: "TypeScript"
+    topics:
+      - "blog"
+      - "jamstack"
+      - "personal-website"
+      - "react"
+      - "tailwindcss"
+      - "typescript"
+    stars_fact: 19
+    first_seen: null
+    last_push: "2026-04-24"
+  - name: "mauli-vanilla-extract"
+    title: "mauli-vanilla-extract"
+    description: "Experimental design system exploration with React and Vanilla Extract."
+    language: "TypeScript"
+    topics:
+      - "design-system"
+      - "react"
+      - "typescript"
+      - "vanilla-extract"
+    stars_fact: 30
+    first_seen: null
+    last_push: "2023-03-06"
 ---
 
 # timoclsn

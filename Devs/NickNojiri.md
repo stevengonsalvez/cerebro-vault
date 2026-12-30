@@ -8,11 +8,11 @@ provenance_repos:
   - "anthropics/claude-code-action"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [3, 14, 18, 2, 26, 4, 3, 0, 3, 1, 3, 0, 0]
+pushes_per_week: [3, 17, 15, 9, 19, 4, 3, 0, 3, 1, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,61 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "wildbound-play"
+    title: "wildbound-play"
+    description: "Wildbound: an original creature-bonding game, playable in the browser"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "tft-network"
+    title: "tft-network"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-07"
+  - name: "SocialAgent-Team10"
+    title: "SocialAgent-Team10"
+    description: "oh who wants coffee"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "isi-coaching-site"
+    title: "isi-coaching-site"
+    description: "ISI Coaching 30-Day Muscle Kick Start Challenge landing page (static site for GitHub Pages)"
+    language: "CSS"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-29"
+  - name: "mario-rl"
+    title: "mario-rl"
+    description: "Double-DQN Super Mario Bros agent: CPU/WSL, frame-dedup replay buffer, resumable training, memorization-aware eval"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-29"
+  - name: "relay"
+    title: "relay"
+    description: "Prompt-deployment platform: author prompts collaboratively, A/B-test with feature flags, track cost & latency per variant. Rust + TypeScript + Python monorepo."
+    language: "Python"
+    topics:
+      - "fastapi"
+      - "monorepo"
+      - "nextjs"
+      - "python"
+      - "rust"
+      - "typescript"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-29"
 ---
 
 # NickNojiri

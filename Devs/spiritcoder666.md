@@ -8,11 +8,11 @@ provenance_repos:
   - "addyosmani/agent-skills"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 3, 2, 12, 4, 7]
+pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 3, 5, 10, 3, 7]
 windows:
   "7d":
     pushes: 7
@@ -76,7 +76,77 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "voice-agent-evals"
+    title: "voice-agent-evals"
+    description: "Evaluate phone & voice AI agents before real callers do: launch verdict, evidence for every finding, real-call replay, CI gate. Pipecat, LiveKit, Vapi, Retell. No API key."
+    language: "Python"
+    topics:
+      - "agent-skills"
+      - "ai-testing"
+      - "claude-code"
+      - "codex"
+      - "conversational-ai"
+      - "evals"
+      - "gemini-live"
+      - "indic-languages"
+      - "livekit"
+      - "llm-evaluation"
+      - "openai-realtime"
+      - "pipecat"
+      - "plivo"
+      - "retell-ai"
+      - "speech-to-speech"
+      - "telephony"
+      - "twlio"
+      - "vapi"
+      - "voice-agent"
+      - "voice-ai"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-27"
+  - name: "spiritcoder666"
+    title: "spiritcoder666"
+    description: "Config files for my GitHub profile."
+    language: "Python"
+    topics:
+      - "config"
+      - "github-config"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-30"
+  - name: "neetcode-submissions"
+    title: "neetcode-submissions"
+    description: "My NeetCode.io problem submissions"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "CA-Agent-"
+    title: "CA-Agent-"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-03-24"
+  - name: "Leetcode"
+    title: "Leetcode"
+    description: "This repository is managed by LeetPush extension: https://github.com/husamahmud/LeetPush"
+    language: "C++"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-02-25"
+  - name: "ai-assignment"
+    title: "ai-assignment"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-01-06"
 ---
 
 # spiritcoder666

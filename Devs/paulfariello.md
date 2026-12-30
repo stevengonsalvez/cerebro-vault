@@ -8,11 +8,11 @@ provenance_repos:
   - "agavra/tuicr"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 1, 2, 1]
+pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 3, 0]
 windows:
   "7d":
     pushes: 1
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "rusty-ratchet"
+    title: "rusty-ratchet"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "aparte"
+    title: "aparte"
+    description: "Simple XMPP console client written in Rust and inspired by Profanity."
+    language: "Rust"
+    topics: []
+    stars_fact: 150
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "tuprfr"
+    title: "tuprfr"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-23"
+  - name: "rendsmoimatune"
+    title: "rendsmoimatune"
+    description: "Free software multi-user account management"
+    language: "Rust"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2025-08-06"
+  - name: "radicale-auth-sasl"
+    title: "radicale-auth-sasl"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2019-01-03"
+  - name: "aoc-2020"
+    title: "aoc-2020"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2020-12-03"
 ---
 
 # paulfariello

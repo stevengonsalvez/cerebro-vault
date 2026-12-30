@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [1, 1, 2, 48, 66, 66, 6, 12, 8, 10, 7, 3, 12]
+pushes_per_week: [1, 2, 5, 47, 64, 65, 6, 16, 7, 7, 7, 6, 12]
 windows:
   "7d":
-    pushes: 13
-    distinct_repos: 4
+    pushes: 15
+    distinct_repos: 5
     active_days: 7
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 36
+    pushes: 39
     distinct_repos: 6
-    active_days: 18
+    active_days: 19
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 242
+    pushes: 245
     distinct_repos: 13
-    active_days: 50
+    active_days: 51
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.8400
-  repo_per_active_day: 0.2600
+  push_per_day: 4.8039
+  repo_per_active_day: 0.2549
   not_owned_ratio: 0.3077
   basename_concentration: 0.0769
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 13
-    distinct_repos: 4
-    pushes_per_repo: 3.2500
+    pushes: 15
+    distinct_repos: 5
+    pushes_per_repo: 3.0000
     active_days: 7
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 36
+    pushes: 39
     distinct_repos: 6
-    pushes_per_repo: 6.0000
-    active_days: 18
+    pushes_per_repo: 6.5000
+    active_days: 19
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 242
+    pushes: 245
     distinct_repos: 13
-    pushes_per_repo: 18.6154
-    active_days: 50
+    pushes_per_repo: 18.8462
+    active_days: 51
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 50 active days in 90d — pass"
+  - "activity: 51 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Hackintool"
@@ -129,6 +129,6 @@ repos:
 
 # benbaker76
 
-242 pushes across 13 repositories on 50 active days in the last 90 days of public GitHub push activity.
+245 pushes across 13 repositories on 51 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/benbaker76

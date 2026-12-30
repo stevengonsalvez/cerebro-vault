@@ -8,8 +8,8 @@ provenance_repos:
   - "antirez/ds4"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "3eacb4655aba2497"
 pushes_per_week: [4, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -76,7 +76,23 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "not-financial-advice"
+    title: "not-financial-advice"
+    description: "AAI-520 final project: an autonomous Investment Research Agent plus three LLM workflow patterns"
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-19"
+  - name: "movie-review-sentiment"
+    title: "movie-review-sentiment"
+    description: null
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-08-10"
 ---
 
 # nazeshinjite

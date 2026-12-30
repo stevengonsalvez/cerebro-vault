@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [9, 2, 6, 15, 32, 6, 0, 0, 4, 23, 32, 36, 4]
+pushes_per_week: [7, 2, 7, 16, 30, 6, 0, 0, 4, 23, 40, 32, 3]
 windows:
   "7d":
-    pushes: 4
-    distinct_repos: 1
-    active_days: 1
+    pushes: 7
+    distinct_repos: 3
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
     pushes: 98
-    distinct_repos: 2
-    active_days: 15
+    distinct_repos: 4
+    active_days: 14
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 169
-    distinct_repos: 5
+    pushes: 170
+    distinct_repos: 6
     active_days: 35
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.8286
-  repo_per_active_day: 0.1429
-  not_owned_ratio: 0.2000
-  basename_concentration: 0.2000
+  push_per_day: 4.8571
+  repo_per_active_day: 0.1714
+  not_owned_ratio: 0.1667
+  basename_concentration: 0.1667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 4
-    distinct_repos: 1
-    pushes_per_repo: 4.0000
-    active_days: 1
+    pushes: 7
+    distinct_repos: 3
+    pushes_per_repo: 2.3333
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
     pushes: 98
-    distinct_repos: 2
-    pushes_per_repo: 49.0000
-    active_days: 15
+    distinct_repos: 4
+    pushes_per_repo: 24.5000
+    active_days: 14
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 169
-    distinct_repos: 5
-    pushes_per_repo: 33.8000
+    pushes: 170
+    distinct_repos: 6
+    pushes_per_repo: 28.3333
     active_days: 35
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -142,6 +142,6 @@ repos:
 
 # EurFelux
 
-169 pushes across 5 repositories on 35 active days in the last 90 days of public GitHub push activity.
+170 pushes across 6 repositories on 35 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/EurFelux

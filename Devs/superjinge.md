@@ -8,11 +8,11 @@ provenance_repos:
   - "agegr/pi-web"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "2d5fceaeaafe1429"
-pushes_per_week: [0, 0, 1, 1, 1, 1, 2, 0, 7, 4, 2, 0, 5]
+pushes_per_week: [0, 1, 0, 1, 1, 2, 1, 1, 6, 5, 1, 0, 5]
 windows:
   "7d":
     pushes: 5
@@ -76,7 +76,49 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "trellis-hud"
+    title: "trellis-hud"
+    description: "Head-Up Display"
+    language: "Swift"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-28"
+  - name: "go-to-endpoints"
+    title: "go-to-endpoints"
+    description: "cursor generation plugin, modeled after idea go to endpoints"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-05-20"
+  - name: "Practice"
+    title: "Practice"
+    description: "init"
+    language: "Java"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "superjinge"
+    title: "superjinge"
+    description: "Config files for my GitHub profile."
+    language: null
+    topics:
+      - "config"
+      - "github-config"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2021-11-04"
+  - name: "demo-project"
+    title: "demo-project"
+    description: "Apach Thrift IDL简单应用"
+    language: "Java"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2021-03-12"
 ---
 
 # superjinge

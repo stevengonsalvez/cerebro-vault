@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [71, 79, 100, 56, 26, 3, 1, 7, 13, 3, 0, 10, 29]
+pushes_per_week: [110, 87, 68, 46, 22, 2, 1, 8, 12, 3, 0, 20, 28]
 windows:
   "7d":
     pushes: 31
@@ -23,23 +23,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 42
+    pushes: 51
     distinct_repos: 3
-    active_days: 12
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 398
+    pushes: 407
     distinct_repos: 11
-    active_days: 51
+    active_days: 53
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 7.8039
-  repo_per_active_day: 0.2157
+  push_per_day: 7.6792
+  repo_per_active_day: 0.2075
   not_owned_ratio: 0.0000
   basename_concentration: 0.0909
   shapes: []
@@ -58,24 +58,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 42
+    pushes: 51
     distinct_repos: 3
-    pushes_per_repo: 14.0000
-    active_days: 12
+    pushes_per_repo: 17.0000
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 398
+    pushes: 407
     distinct_repos: 11
-    pushes_per_repo: 36.1818
-    active_days: 51
+    pushes_per_repo: 37.0000
+    active_days: 53
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 51 active days in 90d — pass"
+  - "activity: 53 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "DefenseLoop"
@@ -130,6 +130,6 @@ repos:
 
 # gumwoo
 
-398 pushes across 11 repositories on 51 active days in the last 90 days of public GitHub push activity.
+407 pushes across 11 repositories on 53 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/gumwoo

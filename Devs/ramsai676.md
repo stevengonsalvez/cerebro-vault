@@ -8,16 +8,16 @@ provenance_repos:
   - "Asymptote-Labs/agent-beacon"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
-pushes_per_week: [12, 0, 17, 18, 2, 0, 0, 0, 0, 3, 3, 1, 0]
+pushes_per_week: [12, 0, 22, 13, 2, 0, 0, 0, 0, 3, 3, 1, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -76,7 +76,85 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "ai-business-toolkit"
+    title: "ai-business-toolkit"
+    description: "Four small AI tools for businesses: FAQ chatbot with citations, WhatsApp bot, phishing detector and website security scanner"
+    language: "JavaScript"
+    topics:
+      - "chatbot"
+      - "phishing-detection"
+      - "rag"
+      - "security-scanner"
+      - "small-business"
+      - "whatsapp-bot"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-22"
+  - name: "anchor-mobile"
+    title: "anchor-mobile"
+    description: "Android app that reads a contract and cites every finding to the clause it came from"
+    language: "Kotlin"
+    topics:
+      - "android"
+      - "contracts"
+      - "jetpack-compose"
+      - "kotlin"
+      - "legal-tech"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-01"
+  - name: "hum-acoustic-monitor"
+    title: "hum-acoustic-monitor"
+    description: "Machines tell you before they break. Unsupervised acoustic predictive maintenance running entirely in a browser tab."
+    language: "Python"
+    topics:
+      - "anomaly-detection"
+      - "dsp"
+      - "edge-computing"
+      - "iot"
+      - "predictive-maintenance"
+      - "privacy"
+      - "signal-processing"
+      - "web-audio-api"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-22"
+  - name: "HumanityAI"
+    title: "HumanityAI"
+    description: null
+    language: "TypeScript"
+    topics:
+      - "ai"
+      - "student-project"
+      - "typescript"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-01"
+  - name: "digitalbrings-notesecure"
+    title: "digitalbrings-notesecure"
+    description: "Download page for Digital Brings SecureNote"
+    language: "HTML"
+    topics:
+      - "local-first"
+      - "password-manager"
+      - "privacy"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-01"
+  - name: "signalpost-agent"
+    title: "signalpost-agent"
+    description: "Resolves a Norwegian organisasjonsnummer into a sourced company profile. Every fact carries a source link and a date."
+    language: "JavaScript"
+    topics:
+      - "ai-agent"
+      - "citations"
+      - "company-data"
+      - "javascript"
+      - "norway"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-29"
 ---
 
 # ramsai676

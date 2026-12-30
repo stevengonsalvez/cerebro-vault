@@ -8,11 +8,11 @@ provenance_repos:
   - "AstrBotDevs/AstrBot"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [1, 0, 17, 43, 13, 12, 15, 2, 6, 21, 18, 3, 0]
+pushes_per_week: [1, 0, 35, 37, 1, 12, 15, 2, 8, 19, 18, 3, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,9 +22,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 44
+    pushes: 42
     distinct_repos: 3
-    active_days: 10
+    active_days: 9
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -57,10 +57,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 44
+    pushes: 42
     distinct_repos: 3
-    pushes_per_repo: 14.6667
-    active_days: 10
+    pushes_per_repo: 14.0000
+    active_days: 9
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -76,7 +76,56 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "astrbot_plugin_mnemosyne"
+    title: "astrbot_plugin_mnemosyne"
+    description: "一个AstrBot插件，实现基于RAG技术的长期记忆功能。"
+    language: "Python"
+    topics:
+      - "astrbot-plugin"
+    stars_fact: 260
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "astrbot2github"
+    title: "astrbot2github"
+    description: "为AstrBot实现的基于deno的github加速访问服务"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 353
+    first_seen: null
+    last_push: "2025-06-06"
+  - name: "LumenExplorer"
+    title: "LumenExplorer"
+    description: "A high-fidelity Windows 11 file explorer written in Rust"
+    language: "Rust"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-05"
+  - name: "VelaChat"
+    title: "VelaChat"
+    description: "VelaChat 旨在提供一个零服务器运维成本、开箱即用、并将 OneBot v11 协议作为一等公民的独立聊天平台"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "kestrel"
+    title: "kestrel"
+    description: "Kestrel — a fast, lightweight code editor built in Rust"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "astrbot-live2d-desktop"
+    title: "astrbot-live2d-desktop"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 27
+    first_seen: null
+    last_push: "2026-08-19"
 ---
 
 # lxfight

@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "a50b0e08dbaee74a"
-pushes_per_week: [75, 89, 16, 29, 5, 21, 40, 28, 46, 100, 65, 14, 0]
+pushes_per_week: [76, 86, 12, 30, 5, 31, 30, 30, 60, 96, 57, 9, 0]
 windows:
   "7d":
     pushes: 0
@@ -23,25 +23,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 204
+    pushes: 202
     distinct_repos: 3
     active_days: 19
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "90d":
-    pushes: 528
-    distinct_repos: 7
-    active_days: 66
-    repos_not_owned: 5
+    pushes: 522
+    distinct_repos: 6
+    active_days: 65
+    repos_not_owned: 4
     not_owned_basenames: 1
-    not_owned_owners: 5
+    not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 8.0000
-  repo_per_active_day: 0.1061
-  not_owned_ratio: 0.7143
-  basename_concentration: 0.8571
+  push_per_day: 8.0308
+  repo_per_active_day: 0.0923
+  not_owned_ratio: 0.6667
+  basename_concentration: 0.8333
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -58,24 +58,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 204
+    pushes: 202
     distinct_repos: 3
-    pushes_per_repo: 68.0000
+    pushes_per_repo: 67.3333
     active_days: 19
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "90d":
-    pushes: 528
-    distinct_repos: 7
-    pushes_per_repo: 75.4286
-    active_days: 66
-    repos_not_owned: 5
+    pushes: 522
+    distinct_repos: 6
+    pushes_per_repo: 87.0000
+    active_days: 65
+    repos_not_owned: 4
     not_owned_basenames: 1
-    not_owned_owners: 5
+    not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 66 active days in 90d — pass"
+  - "activity: 65 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "sf-beach-terraform"
@@ -130,6 +130,6 @@ repos:
 
 # herosjourney
 
-528 pushes across 7 repositories on 66 active days in the last 90 days of public GitHub push activity.
+522 pushes across 6 repositories on 65 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/herosjourney

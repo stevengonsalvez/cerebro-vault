@@ -8,8 +8,8 @@ provenance_repos:
   - "Asymptote-Labs/agent-beacon"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
 pushes_per_week: [1, 0, 0, 8, 1, 0, 0, 0, 1, 0, 6, 2, 0]
@@ -76,7 +76,85 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "moonraker-bar"
+    title: "moonraker-bar"
+    description: "Cross-platform menu bar / tray app for Klipper printers via Moonraker. Live progress, time left, temperatures, macros, preheat presets, AFC (Box Turtle) lanes, multiple printers, notifications."
+    language: "TypeScript"
+    topics:
+      - "3d-printer"
+      - "3d-printing"
+      - "box-turtle"
+      - "fluidd"
+      - "klipper"
+      - "linux"
+      - "macos"
+      - "mainsail"
+      - "menubar"
+      - "menubar-app"
+      - "moonraker"
+      - "react"
+      - "rust"
+      - "system-tray"
+      - "tauri"
+      - "tauri-app"
+      - "typescript"
+      - "voron"
+      - "windows"
+    stars_fact: 15
+    first_seen: null
+    last_push: "2026-11-16"
+  - name: "chappe"
+    title: "chappe"
+    description: "Terminal and SSH client for macOS, Linux and Windows. Local shells and servers side by side in tabs, each with an SFTP file panel, a built-in editor and command history."
+    language: "TypeScript"
+    topics:
+      - "linux"
+      - "macos"
+      - "rust"
+      - "sftp"
+      - "ssh"
+      - "ssh-client"
+      - "tauri"
+      - "terminal"
+      - "terminal-emulator"
+      - "typescript"
+      - "windows"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-11"
+  - name: "DevSweep"
+    title: "DevSweep"
+    description: "🧹 Reclaim gigabytes of disk space — scan any folder and clean reinstallable dev dependencies & build artifacts across 15+ languages. Native, fast, cross-platform"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-07-09"
+  - name: "openfang-unraid-template"
+    title: "openfang-unraid-template"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-03-06"
+  - name: "parcel-tracker"
+    title: "parcel-tracker"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-02-18"
+  - name: "multisig"
+    title: "multisig"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-02-05"
 ---
 
 # modship

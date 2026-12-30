@@ -8,11 +8,11 @@ provenance_repos:
   - "asamassekou10/ship-safe"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "9e2ff10d772b1e71"
-pushes_per_week: [3, 5, 2, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0]
+pushes_per_week: [4, 5, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,48 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "banana-split"
+    title: "banana-split"
+    description: "Split large git commits into small, meaningful commits without changing code."
+    language: "Python"
+    topics:
+      - "ai"
+      - "cli"
+      - "code-quality"
+      - "commits"
+      - "developer-tools"
+      - "diff"
+      - "git"
+      - "python"
+      - "refactoring"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-14"
+  - name: "trighap52"
+    title: "trighap52"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-03-15"
+  - name: "towncrier-run"
+    title: "towncrier-run"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-02-26"
+  - name: "killercoda-tutorials"
+    title: "killercoda-tutorials"
+    description: "Faster and More Secure Docker Builds with BuildKit"
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2024-10-06"
 ---
 
 # Trighap52

@@ -10,36 +10,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "69d1a861b67c373a"
-pushes_per_week: [30, 26, 32, 20, 10, 0, 9, 0, 4, 6, 3, 6, 1]
+pushes_per_week: [33, 20, 38, 18, 6, 0, 9, 0, 4, 8, 1, 6, 4]
 windows:
   "7d":
-    pushes: 1
+    pushes: 4
     distinct_repos: 1
-    active_days: 1
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 16
+    pushes: 19
     distinct_repos: 3
-    active_days: 9
+    active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
     pushes: 147
     distinct_repos: 9
-    active_days: 41
+    active_days: 42
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.5854
-  repo_per_active_day: 0.2195
+  push_per_day: 3.5000
+  repo_per_active_day: 0.2143
   not_owned_ratio: 0.1111
   basename_concentration: 0.1111
   shapes: []
@@ -50,18 +50,18 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
+    pushes: 4
     distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes_per_repo: 4.0000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 16
+    pushes: 19
     distinct_repos: 3
-    pushes_per_repo: 5.3333
-    active_days: 9
+    pushes_per_repo: 6.3333
+    active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -69,13 +69,13 @@ facets:
     pushes: 147
     distinct_repos: 9
     pushes_per_repo: 16.3333
-    active_days: 41
+    active_days: 42
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "mcptoon"
@@ -150,6 +150,6 @@ repos:
 
 # activeing123
 
-147 pushes across 9 repositories on 41 active days in the last 90 days of public GitHub push activity.
+147 pushes across 9 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/activeing123

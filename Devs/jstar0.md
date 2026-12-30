@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [22, 35, 13, 6, 1, 1, 1, 6, 4, 2, 5, 19, 85]
+pushes_per_week: [29, 32, 9, 6, 1, 1, 1, 6, 4, 2, 5, 24, 98]
 windows:
   "7d":
-    pushes: 98
-    distinct_repos: 6
+    pushes: 103
+    distinct_repos: 4
     active_days: 7
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 111
+    pushes: 129
     distinct_repos: 13
-    active_days: 13
+    active_days: 14
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 200
+    pushes: 218
     distinct_repos: 46
-    active_days: 33
+    active_days: 34
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 6.0606
-  repo_per_active_day: 1.3939
+  push_per_day: 6.4118
+  repo_per_active_day: 1.3529
   not_owned_ratio: 0.0652
   basename_concentration: 0.0435
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 98
-    distinct_repos: 6
-    pushes_per_repo: 16.3333
+    pushes: 103
+    distinct_repos: 4
+    pushes_per_repo: 25.7500
     active_days: 7
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 111
+    pushes: 129
     distinct_repos: 13
-    pushes_per_repo: 8.5385
-    active_days: 13
+    pushes_per_repo: 9.9231
+    active_days: 14
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 200
+    pushes: 218
     distinct_repos: 46
-    pushes_per_repo: 4.3478
-    active_days: 33
+    pushes_per_repo: 4.7391
+    active_days: 34
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 33 active days in 90d — pass"
+  - "activity: 34 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "soseek"
@@ -139,6 +139,6 @@ repos:
 
 # jstar0
 
-200 pushes across 46 repositories on 33 active days in the last 90 days of public GitHub push activity.
+218 pushes across 46 repositories on 34 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jstar0

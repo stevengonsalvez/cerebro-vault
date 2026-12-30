@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [30, 64, 27, 10, 3, 1, 2, 1, 3, 3, 2, 8, 2]
+pushes_per_week: [28, 73, 18, 10, 3, 1, 2, 1, 4, 2, 2, 8, 2]
 windows:
   "7d":
     pushes: 2
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 156
+    pushes: 154
     distinct_repos: 12
-    active_days: 37
+    active_days: 36
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.2162
-  repo_per_active_day: 0.3243
+  push_per_day: 4.2778
+  repo_per_active_day: 0.3333
   not_owned_ratio: 0.0000
   basename_concentration: 0.1667
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 156
+    pushes: 154
     distinct_repos: 12
-    pushes_per_repo: 13.0000
-    active_days: 37
+    pushes_per_repo: 12.8333
+    active_days: 36
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 37 active days in 90d — pass"
+  - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "nailong-share"
@@ -129,6 +129,6 @@ repos:
 
 # CxHsin
 
-156 pushes across 12 repositories on 37 active days in the last 90 days of public GitHub push activity.
+154 pushes across 12 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/CxHsin

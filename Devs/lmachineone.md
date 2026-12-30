@@ -8,16 +8,16 @@ provenance_repos:
   - "akitaonrails/ai-memory"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [0, 2, 0, 9, 4, 1, 0, 1, 2, 1, 0, 1, 5]
+pushes_per_week: [2, 0, 0, 9, 4, 1, 0, 2, 1, 1, 0, 2, 4]
 windows:
   "7d":
-    pushes: 6
+    pushes: 4
     distinct_repos: 1
-    active_days: 3
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 6
+    pushes: 4
     distinct_repos: 1
-    pushes_per_repo: 6.0000
-    active_days: 3
+    pushes_per_repo: 4.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -76,7 +76,64 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "bash-scripts"
+    title: "bash-scripts"
+    description: "In this repository I store bash scripts that I develop, useful or time-saving for me"
+    language: "Python"
+    topics:
+      - "automation"
+      - "bash"
+      - "ubuntu"
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-11-01"
+  - name: "agent-quota-desktop"
+    title: "agent-quota-desktop"
+    description: "Cross-platform AI agent quota, credit, spend, and reset control plane for macOS, Linux, and Windows."
+    language: "Rust"
+    topics:
+      - "ai"
+      - "cli"
+      - "desktop"
+      - "quota"
+      - "rust"
+      - "tauri"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-06-21"
+  - name: "obsidian-playbook-graph"
+    title: "obsidian-playbook-graph"
+    description: "Obsidian plugin for rendering Markdown product playbooks as an 8D semantic graph"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-05-02"
+  - name: "laravel-monorepo-playbook"
+    title: "laravel-monorepo-playbook"
+    description: "Opinionated public playbook for deploying a multi-domain Laravel 13 monorepo with FrankenPHP, Dokploy, Traefik, Horizon, Redis, and clean Git worktree lanes."
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-03-22"
+  - name: "learning_laravel"
+    title: "learning_laravel"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-02-06"
+  - name: "Analise-IGM-2016"
+    title: "Analise-IGM-2016"
+    description: "Projeto para disciplina"
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2018-12-03"
 ---
 
 # lmachineone

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,33 +17,33 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [0, 17, 11, 12, 5, 1, 2, 0, 7, 15, 2, 8, 5]
+pushes_per_week: [0, 18, 10, 12, 5, 2, 1, 0, 8, 15, 1, 9, 5]
 windows:
   "7d":
-    pushes: 9
-    distinct_repos: 4
-    active_days: 5
+    pushes: 5
+    distinct_repos: 2
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 37
+    pushes: 38
     distinct_repos: 10
-    active_days: 18
+    active_days: 19
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 85
+    pushes: 86
     distinct_repos: 27
-    active_days: 39
+    active_days: 40
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.1795
-  repo_per_active_day: 0.6923
+  push_per_day: 2.1500
+  repo_per_active_day: 0.6750
   not_owned_ratio: 0.0370
   basename_concentration: 0.0370
   shapes: []
@@ -54,32 +54,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 9
-    distinct_repos: 4
-    pushes_per_repo: 2.2500
-    active_days: 5
+    pushes: 5
+    distinct_repos: 2
+    pushes_per_repo: 2.5000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 37
+    pushes: 38
     distinct_repos: 10
-    pushes_per_repo: 3.7000
-    active_days: 18
+    pushes_per_repo: 3.8000
+    active_days: 19
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 85
+    pushes: 86
     distinct_repos: 27
-    pushes_per_repo: 3.1481
-    active_days: 39
+    pushes_per_repo: 3.1852
+    active_days: 40
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 6 vault signal(s) — pass"
-  - "activity: 39 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "obsidian-design-system"
@@ -120,6 +120,6 @@ repos:
 
 # nosmile99
 
-85 pushes across 27 repositories on 39 active days in the last 90 days of public GitHub push activity.
+86 pushes across 27 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nosmile99

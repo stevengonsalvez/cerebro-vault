@@ -8,11 +8,11 @@ provenance_repos:
   - "anthropics/claude-plugins-official"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "02eab667df448997"
-pushes_per_week: [0, 0, 2, 0, 0, 0, 0, 1, 0, 4, 3, 0, 0]
+pushes_per_week: [0, 0, 2, 0, 0, 0, 0, 1, 0, 7, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,71 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "skills-public"
+    title: "skills-public"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-08-04"
+  - name: "my-mac-os"
+    title: "my-mac-os"
+    description: "List of applications and tools that make my macOS experience amazing, inspired by https://github.com/nikitavoloboev/my-mac-os"
+    language: null
+    topics: []
+    stars_fact: 181
+    first_seen: null
+    last_push: "2026-10-20"
+  - name: "remote_saudi"
+    title: "remote_saudi"
+    description: "A list of remote companies in Saudi Arabia"
+    language: null
+    topics:
+      - "remote"
+      - "remote-work"
+      - "remotework"
+      - "saudi"
+      - "saudi-arabia"
+    stars_fact: 7
+    first_seen: null
+    last_push: "2023-09-15"
+  - name: "dotfiles"
+    title: "dotfiles"
+    description: "My dotfiles."
+    language: "Shell"
+    topics:
+      - "dotfiles"
+      - "personal-dotfiles"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "are-you-es5"
+    title: "are-you-es5"
+    description: "A package to help you find out which of your node_modules aren't ES5 so you can add them to your Webpack/Rollup/Parcel transpilation steps."
+    language: "TypeScript"
+    topics:
+      - "babel"
+      - "bundling"
+      - "es5"
+      - "hacktoberfest"
+      - "javascript"
+      - "transpiling"
+      - "webpack"
+    stars_fact: 277
+    first_seen: null
+    last_push: "2023-01-04"
+  - name: "obahareth"
+    title: "obahareth"
+    description: "obahareth's README"
+    language: null
+    topics:
+      - "profile"
+      - "readme"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-30"
 ---
 
 # obahareth

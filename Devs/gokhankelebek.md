@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [24, 7, 8, 8, 5, 2, 6, 8, 9, 24, 29, 3, 16]
+pushes_per_week: [16, 7, 9, 7, 5, 6, 2, 8, 11, 28, 23, 5, 14]
 windows:
   "7d":
-    pushes: 17
+    pushes: 14
     distinct_repos: 1
-    active_days: 5
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 149
+    pushes: 141
     distinct_repos: 11
-    active_days: 41
+    active_days: 40
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.6341
-  repo_per_active_day: 0.2683
+  push_per_day: 3.5250
+  repo_per_active_day: 0.2750
   not_owned_ratio: 0.0909
   basename_concentration: 0.0909
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 17
+    pushes: 14
     distinct_repos: 1
-    pushes_per_repo: 17.0000
-    active_days: 5
+    pushes_per_repo: 14.0000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 149
+    pushes: 141
     distinct_repos: 11
-    pushes_per_repo: 13.5455
-    active_days: 41
+    pushes_per_repo: 12.8182
+    active_days: 40
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "opdown-fc"
@@ -129,6 +129,6 @@ repos:
 
 # gokhankelebek
 
-149 pushes across 11 repositories on 41 active days in the last 90 days of public GitHub push activity.
+141 pushes across 11 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/gokhankelebek

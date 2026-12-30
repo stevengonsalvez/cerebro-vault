@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "dffbb846389f9a26"
-pushes_per_week: [39, 28, 43, 11, 5, 11, 0, 0, 7, 7, 1, 6, 3]
+pushes_per_week: [33, 40, 28, 10, 7, 9, 0, 5, 5, 4, 2, 6, 2]
 windows:
   "7d":
-    pushes: 3
+    pushes: 2
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 19
+    pushes: 18
     distinct_repos: 3
-    active_days: 12
+    active_days: 11
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 161
+    pushes: 151
     distinct_repos: 4
-    active_days: 36
+    active_days: 35
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.4722
-  repo_per_active_day: 0.1111
+  push_per_day: 4.3143
+  repo_per_active_day: 0.1143
   not_owned_ratio: 0.7500
   basename_concentration: 0.7500
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
+    pushes: 2
     distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 2
+    pushes_per_repo: 2.0000
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 19
+    pushes: 18
     distinct_repos: 3
-    pushes_per_repo: 6.3333
-    active_days: 12
+    pushes_per_repo: 6.0000
+    active_days: 11
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 161
+    pushes: 151
     distinct_repos: 4
-    pushes_per_repo: 40.2500
-    active_days: 36
+    pushes_per_repo: 37.7500
+    active_days: 35
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 36 active days in 90d — pass"
+  - "activity: 35 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "wren-engine-skills"
@@ -129,6 +129,6 @@ repos:
 
 # goldmedal
 
-161 pushes across 4 repositories on 36 active days in the last 90 days of public GitHub push activity.
+151 pushes across 4 repositories on 35 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/goldmedal

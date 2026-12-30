@@ -7,12 +7,12 @@ discovered_via_all:
 provenance_repos:
   - "K-Dense-AI/scientific-agent-skills"
 admitted: true
-low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+low_n: true
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "c8f3d928a400ca53"
-pushes_per_week: [25, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [10, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 27
+    pushes: 12
     distinct_repos: 3
-    active_days: 5
+    active_days: 4
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.4000
-  repo_per_active_day: 0.6000
+  push_per_day: 3.0000
+  repo_per_active_day: 0.7500
   not_owned_ratio: 1.0000
   basename_concentration: 0.3333
   shapes: []
@@ -65,22 +65,22 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 27
+    pushes: 12
     distinct_repos: 3
-    pushes_per_repo: 9.0000
-    active_days: 5
+    pushes_per_repo: 4.0000
+    active_days: 4
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 5 active days in 90d — pass"
+  - "activity: 4 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
 repos: []
 ---
 
 # timothykassis
 
-27 pushes across 3 repositories on 5 active days in the last 90 days of public GitHub push activity.
+12 pushes across 3 repositories on 4 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/timothykassis

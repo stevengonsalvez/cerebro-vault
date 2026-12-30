@@ -10,37 +10,37 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "234088bc43763aa2"
   - "b3a86eabb5b1d17b"
-pushes_per_week: [14, 0, 0, 90, 1, 0, 0, 0, 0, 13, 2, 1, 1]
+pushes_per_week: [14, 0, 0, 91, 0, 0, 0, 0, 3, 10, 2, 1, 5]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 5
+    distinct_repos: 2
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 17
+    pushes: 21
     distinct_repos: 8
-    active_days: 8
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 122
+    pushes: 126
     distinct_repos: 25
-    active_days: 15
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 8.1333
-  repo_per_active_day: 1.6667
+  push_per_day: 7.4118
+  repo_per_active_day: 1.4706
   not_owned_ratio: 0.0000
   basename_concentration: 0.0400
   shapes: []
@@ -51,32 +51,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 5
+    distinct_repos: 2
+    pushes_per_repo: 2.5000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 17
+    pushes: 21
     distinct_repos: 8
-    pushes_per_repo: 2.1250
-    active_days: 8
+    pushes_per_repo: 2.6250
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 122
+    pushes: 126
     distinct_repos: 25
-    pushes_per_repo: 4.8800
-    active_days: 15
+    pushes_per_repo: 5.0400
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "QuickContextBuilder"
@@ -91,6 +91,6 @@ repos:
 
 # xiaoheiai4719-collab
 
-122 pushes across 25 repositories on 15 active days in the last 90 days of public GitHub push activity.
+126 pushes across 25 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/xiaoheiai4719-collab

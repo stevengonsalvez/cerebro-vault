@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [10, 13, 1, 7, 0, 2, 4, 1, 0, 0, 2, 1, 0]
+pushes_per_week: [7, 13, 1, 7, 0, 5, 1, 1, 0, 0, 2, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -34,18 +34,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 41
-    distinct_repos: 10
-    active_days: 16
+    pushes: 38
+    distinct_repos: 9
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.5625
-  repo_per_active_day: 0.6250
+  push_per_day: 2.5333
+  repo_per_active_day: 0.6000
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1000
+  basename_concentration: 0.1111
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -70,16 +70,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 41
-    distinct_repos: 10
-    pushes_per_repo: 4.1000
-    active_days: 16
+    pushes: 38
+    distinct_repos: 9
+    pushes_per_repo: 4.2222
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 6 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Noor"
@@ -134,6 +134,6 @@ repos:
 
 # Dhvani30
 
-41 pushes across 10 repositories on 16 active days in the last 90 days of public GitHub push activity.
+38 pushes across 9 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Dhvani30

@@ -8,37 +8,37 @@ provenance_repos:
   - "aws/agent-toolkit-for-aws"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "a50b0e08dbaee74a"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 11, 26, 16, 24, 8]
+pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 15, 22, 18, 24, 7]
 windows:
   "7d":
-    pushes: 10
+    pushes: 8
     distinct_repos: 2
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 80
+    pushes: 81
     distinct_repos: 2
-    active_days: 28
+    active_days: 29
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 85
+    pushes: 86
     distinct_repos: 2
-    active_days: 31
+    active_days: 32
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.7419
-  repo_per_active_day: 0.0645
+  push_per_day: 2.6875
+  repo_per_active_day: 0.0625
   not_owned_ratio: 0.5000
   basename_concentration: 0.5000
   shapes: []
@@ -49,38 +49,54 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 10
+    pushes: 8
     distinct_repos: 2
-    pushes_per_repo: 5.0000
+    pushes_per_repo: 4.0000
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 80
+    pushes: 81
     distinct_repos: 2
-    pushes_per_repo: 40.0000
-    active_days: 28
+    pushes_per_repo: 40.5000
+    active_days: 29
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 85
+    pushes: 86
     distinct_repos: 2
-    pushes_per_repo: 42.5000
-    active_days: 31
+    pushes_per_repo: 43.0000
+    active_days: 32
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 31 active days in 90d — pass"
+  - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "VictorJServin.github.io"
+    title: "VictorJServin.github.io"
+    description: "Legal pages"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "ueno-case-graph"
+    title: "ueno-case-graph"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-30"
 ---
 
 # VictorJServin
 
-85 pushes across 2 repositories on 31 active days in the last 90 days of public GitHub push activity.
+86 pushes across 2 repositories on 32 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/VictorJServin

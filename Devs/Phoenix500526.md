@@ -8,37 +8,37 @@ provenance_repos:
   - "apache/maka"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [7, 11, 4, 10, 4, 9, 9, 12, 3, 8, 9, 8, 14]
+pushes_per_week: [9, 9, 3, 10, 4, 9, 10, 11, 4, 13, 3, 9, 17]
 windows:
   "7d":
-    pushes: 14
+    pushes: 18
     distinct_repos: 3
-    active_days: 5
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 39
+    pushes: 43
     distinct_repos: 4
-    active_days: 15
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 108
+    pushes: 111
     distinct_repos: 9
-    active_days: 47
+    active_days: 49
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.2979
-  repo_per_active_day: 0.1915
+  push_per_day: 2.2653
+  repo_per_active_day: 0.1837
   not_owned_ratio: 0.0000
   basename_concentration: 0.1111
   shapes: []
@@ -49,38 +49,86 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 14
+    pushes: 18
     distinct_repos: 3
-    pushes_per_repo: 4.6667
-    active_days: 5
+    pushes_per_repo: 6.0000
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 39
+    pushes: 43
     distinct_repos: 4
-    pushes_per_repo: 9.7500
-    active_days: 15
+    pushes_per_repo: 10.7500
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 108
+    pushes: 111
     distinct_repos: 9
-    pushes_per_repo: 12.0000
-    active_days: 47
+    pushes_per_repo: 12.3333
+    active_days: 49
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 47 active days in 90d — pass"
+  - "activity: 49 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "Phoenix500526"
+    title: "Phoenix500526"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "Phoenix500526.github.io"
+    title: "Phoenix500526.github.io"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "2048"
+    title: "2048"
+    description: "My project"
+    language: "C"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2014-10-31"
+  - name: "Tmuduo"
+    title: "Tmuduo"
+    description: null
+    language: "C++"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2020-12-09"
+  - name: "TinyORM"
+    title: "TinyORM"
+    description: null
+    language: "C++"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2021-03-04"
+  - name: "rust-practice"
+    title: "rust-practice"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2023-01-22"
 ---
 
 # Phoenix500526
 
-108 pushes across 9 repositories on 47 active days in the last 90 days of public GitHub push activity.
+111 pushes across 9 repositories on 49 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Phoenix500526

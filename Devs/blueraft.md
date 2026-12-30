@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [0, 6, 2, 9, 2, 3, 1, 2, 1, 1, 1, 0, 0]
+pushes_per_week: [0, 7, 2, 9, 1, 3, 1, 2, 1, 1, 1, 0, 0]
 windows:
   "7d":
     pushes: 0

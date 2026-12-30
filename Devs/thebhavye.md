@@ -8,16 +8,16 @@ provenance_repos:
   - "abhigyanpatwari/GitNexus"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [7, 24, 0, 17, 0, 0, 0, 5, 5, 7, 15, 2, 1]
+pushes_per_week: [6, 23, 0, 17, 0, 0, 0, 5, 5, 7, 15, 3, 0]
 windows:
   "7d":
-    pushes: 2
-    distinct_repos: 2
-    active_days: 2
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 83
+    pushes: 81
     distinct_repos: 22
-    active_days: 25
+    active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.3200
-  repo_per_active_day: 0.8800
+  push_per_day: 3.3750
+  repo_per_active_day: 0.9167
   not_owned_ratio: 0.0000
   basename_concentration: 0.0455
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
-    distinct_repos: 2
+    pushes: 1
+    distinct_repos: 1
     pushes_per_repo: 1.0000
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,22 +65,80 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 83
+    pushes: 81
     distinct_repos: 22
-    pushes_per_repo: 3.7727
-    active_days: 25
+    pushes_per_repo: 3.6818
+    active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "citewatch"
+    title: "citewatch"
+    description: "Checks every French tax code citation in a firm's documents against the law on its date. Built on SelfGraph and HydraDB."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "thebhavye"
+    title: "thebhavye"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "exchange-404"
+    title: "exchange-404"
+    description: "Exchange 404: a 1970s switchboard 404 page (haX.baby 404 Hackathon, Old Computer world)"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "flagsweep"
+    title: "flagsweep"
+    description: "Keep your code and your Flagsmith flags in agreement"
+    language: "TypeScript"
+    topics:
+      - "a-b-testing"
+      - "agent-skills"
+      - "claude-code"
+      - "experimentation"
+      - "feature-flags"
+      - "flagsmith"
+      - "hackathon"
+      - "mcp"
+      - "openfeature"
+      - "self-hosted"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "careloop"
+    title: "careloop"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-28"
+  - name: "procurement-desk"
+    title: "procurement-desk"
+    description: "Rule-based negotiation agent for Data Sprint 2.0 - The Procurement Desk"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-24"
 ---
 
 # thebhavye
 
-83 pushes across 22 repositories on 25 active days in the last 90 days of public GitHub push activity.
+81 pushes across 22 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/thebhavye

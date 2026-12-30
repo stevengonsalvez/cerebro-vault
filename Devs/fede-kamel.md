@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [48, 10, 6, 60, 65, 15, 62, 43, 18, 36, 25, 93, 58]
+pushes_per_week: [39, 9, 12, 77, 43, 19, 59, 53, 7, 41, 19, 134, 19]
 windows:
   "7d":
-    pushes: 96
+    pushes: 48
     distinct_repos: 3
     active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "30d":
-    pushes: 215
+    pushes: 217
     distinct_repos: 20
-    active_days: 25
+    active_days: 26
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 3
   "90d":
-    pushes: 539
+    pushes: 531
     distinct_repos: 44
     active_days: 60
     repos_not_owned: 8
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 8.9833
+  push_per_day: 8.8500
   repo_per_active_day: 0.7333
   not_owned_ratio: 0.1818
   basename_concentration: 0.0909
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 96
+    pushes: 48
     distinct_repos: 3
-    pushes_per_repo: 32.0000
+    pushes_per_repo: 16.0000
     active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "30d":
-    pushes: 215
+    pushes: 217
     distinct_repos: 20
-    pushes_per_repo: 10.7500
-    active_days: 25
+    pushes_per_repo: 10.8500
+    active_days: 26
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 3
   "90d":
-    pushes: 539
+    pushes: 531
     distinct_repos: 44
-    pushes_per_repo: 12.2500
+    pushes_per_repo: 12.0682
     active_days: 60
     repos_not_owned: 8
     not_owned_basenames: 6
@@ -129,6 +129,6 @@ repos:
 
 # fede-kamel
 
-539 pushes across 44 repositories on 60 active days in the last 90 days of public GitHub push activity.
+531 pushes across 44 repositories on 60 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/fede-kamel

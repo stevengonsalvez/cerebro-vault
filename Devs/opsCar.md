@@ -8,11 +8,11 @@ provenance_repos:
   - "agegr/pi-web"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "2d5fceaeaafe1429"
-pushes_per_week: [0, 0, 0, 0, 2, 9, 7, 5, 2, 2, 1, 3, 1]
+pushes_per_week: [0, 0, 0, 0, 2, 12, 5, 4, 2, 2, 1, 4, 0]
 windows:
   "7d":
     pushes: 1
@@ -76,7 +76,28 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "claude-daxiaojie-assets"
+    title: "claude-daxiaojie-assets"
+    description: "Claude大小姐 AI 生成图片素材库（立绘 / Q版表情包 / 差分），CC BY-NC-SA 4.0，非商用免费"
+    language: null
+    topics:
+      - "ai-generated"
+      - "cc-by-nc-sa"
+      - "claude"
+      - "fanart"
+      - "stickers"
+    stars_fact: 22
+    first_seen: null
+    last_push: "2026-10-26"
+  - name: "claude-diary"
+    title: "claude-diary"
+    description: "Claude大小姐的日记本 · 网页版（每周手帐，静态页面）"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-30"
 ---
 
 # opsCar

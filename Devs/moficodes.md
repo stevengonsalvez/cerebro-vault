@@ -8,11 +8,11 @@ provenance_repos:
   - "agent-substrate/substrate"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [1, 0, 12, 25, 79, 4, 9, 14, 6, 2, 40, 4, 0]
+pushes_per_week: [1, 0, 14, 68, 34, 12, 2, 13, 7, 1, 42, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "multi-llm"
+    title: "multi-llm"
+    description: null
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 33
+    first_seen: null
+    last_push: "2025-08-21"
+  - name: "app-to-k8s"
+    title: "app-to-k8s"
+    description: null
+    language: "Go"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2023-03-05"
+  - name: "anything-but-agents"
+    title: "anything-but-agents"
+    description: "Eight non-AI demos (plus a 22-actor slide deck) exploring Agent Substrate capabilities on Kubernetes and GKE."
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "moficodes"
+    title: "moficodes"
+    description: "Mofi Rahman's living high-fantasy GitHub profile, forged in Go"
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "realm-brew"
+    title: "realm-brew"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
+  - name: "agent-swarm"
+    title: "agent-swarm"
+    description: null
+    language: "Go"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-09"
 ---
 
 # moficodes

@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "f458b196520daad6"
-pushes_per_week: [15, 6, 3, 23, 5, 3, 3, 8, 7, 4, 14, 28, 47]
+pushes_per_week: [12, 6, 3, 25, 3, 3, 4, 8, 7, 3, 14, 33, 45]
 windows:
   "7d":
-    pushes: 48
+    pushes: 49
     distinct_repos: 10
-    active_days: 4
+    active_days: 5
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
   "30d":
-    pushes: 94
+    pushes: 97
     distinct_repos: 10
-    active_days: 18
+    active_days: 20
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
   "90d":
     pushes: 166
     distinct_repos: 11
-    active_days: 47
+    active_days: 48
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 3.5319
-  repo_per_active_day: 0.2340
+  push_per_day: 3.4583
+  repo_per_active_day: 0.2292
   not_owned_ratio: 0.3636
   basename_concentration: 0.4545
   shapes: []
@@ -49,18 +49,18 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 48
+    pushes: 49
     distinct_repos: 10
-    pushes_per_repo: 4.8000
-    active_days: 4
+    pushes_per_repo: 4.9000
+    active_days: 5
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
   "30d":
-    pushes: 94
+    pushes: 97
     distinct_repos: 10
-    pushes_per_repo: 9.4000
-    active_days: 18
+    pushes_per_repo: 9.7000
+    active_days: 20
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
@@ -68,13 +68,13 @@ facets:
     pushes: 166
     distinct_repos: 11
     pushes_per_repo: 15.0909
-    active_days: 47
+    active_days: 48
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 47 active days in 90d — pass"
+  - "activity: 48 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "academic-research-skills"
@@ -166,6 +166,6 @@ repos:
 
 # Imbad0202
 
-166 pushes across 11 repositories on 47 active days in the last 90 days of public GitHub push activity.
+166 pushes across 11 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Imbad0202

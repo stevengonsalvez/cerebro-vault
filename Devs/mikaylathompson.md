@@ -8,16 +8,16 @@ provenance_repos:
   - "astral-sh/uv"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [39, 27, 32, 22, 49, 10, 21, 16, 16, 5, 2, 2, 1]
+pushes_per_week: [38, 30, 28, 34, 39, 8, 22, 21, 14, 2, 0, 3, 0]
 windows:
   "7d":
-    pushes: 3
+    pushes: 1
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 242
+    pushes: 239
     distinct_repos: 4
-    active_days: 42
+    active_days: 41
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.7619
-  repo_per_active_day: 0.0952
+  push_per_day: 5.8293
+  repo_per_active_day: 0.0976
   not_owned_ratio: 1.0000
   basename_concentration: 0.2500
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
+    pushes: 1
     distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 2
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -65,22 +65,70 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 242
+    pushes: 239
     distinct_repos: 4
-    pushes_per_repo: 60.5000
-    active_days: 42
+    pushes_per_repo: 59.7500
+    active_days: 41
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 42 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "vaulter"
+    title: "vaulter"
+    description: "Turn Obsidian Vaults into deeply linked PDF or EPUB documents, compatible with Kindle Scribe or other e-readers"
+    language: "Python"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-07-30"
+  - name: "railway-terminus"
+    title: "railway-terminus"
+    description: "Bringing together Railway & TRMNL"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-02-04"
+  - name: "advent2021"
+    title: "advent2021"
+    description: "Runner code and solutions for Advent of Code 2021"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2021-12-21"
+  - name: "yoto-today-in-history"
+    title: "yoto-today-in-history"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-09-11"
+  - name: "transformation-playground"
+    title: "transformation-playground"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-03-14"
+  - name: "rfs-simulations"
+    title: "rfs-simulations"
+    description: null
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2024-10-19"
 ---
 
 # mikaylathompson
 
-242 pushes across 4 repositories on 42 active days in the last 90 days of public GitHub push activity.
+239 pushes across 4 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mikaylathompson

@@ -8,11 +8,11 @@ provenance_repos:
   - "agavra/tuicr"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 1, 0, 0, 5, 0, 4, 0]
+pushes_per_week: [0, 0, 0, 0, 0, 0, 1, 0, 1, 4, 0, 4, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "busybar-us-debt-clock"
+    title: "busybar-us-debt-clock"
+    description: "Published US national debt on BUSY Bar"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-27"
+  - name: "dayline-busybar"
+    title: "dayline-busybar"
+    description: "Live sunlight and world clock for BUSY Bar"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-27"
+  - name: "busybar-marble-decimal"
+    title: "busybar-marble-decimal"
+    description: "A rolling-ball clock for BUSY Bar"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-27"
+  - name: "dialed"
+    title: "dialed"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-07"
+  - name: "badge-beacon"
+    title: "badge-beacon"
+    description: "Local GitHub Universe 2025 badge alerts for Codex and Copilot CLI sessions."
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "dotfiles"
+    title: "dotfiles"
+    description: "Personal macOS environment managed with chezmoi. This repository keeps shell, Neovim, Git, and terminal configuration reproducible across machines using Homebrew for package management."
+    language: "Lua"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-20"
 ---
 
 # RyanJamesCaldwell

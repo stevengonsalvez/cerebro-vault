@@ -8,11 +8,11 @@ provenance_repos:
   - "akitaonrails/ai-memory"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [0, 2, 9, 3, 64, 11, 18, 9, 4, 12, 3, 6, 11]
+pushes_per_week: [0, 2, 9, 10, 57, 17, 12, 9, 4, 12, 4, 5, 11]
 windows:
   "7d":
     pushes: 11
@@ -76,7 +76,59 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "familia"
+    title: "familia"
+    description: "A árvore, os documentos e as histórias da nossa família"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "camara-termica-iot"
+    title: "camara-termica-iot"
+    description: "Camara Termica IoT com controlador PID bare metal (ATmega328P + ESP32 + MQTT) - Sistemas Embarcados I"
+    language: "C"
+    topics:
+      - "atmega328p"
+      - "bare-metal"
+      - "esp32"
+      - "iot"
+      - "kicad"
+      - "mqtt"
+      - "pid-controller"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "triagem-dependabot"
+    title: "triagem-dependabot"
+    description: "Agente que faz sozinho a triagem semanal das PRs do Dependabot: mescla o que é seguro, com piso de supply chain, e deixa numa fila o que pede decisão"
+    language: "Shell"
+    topics:
+      - "automation"
+      - "claude-code"
+      - "dependabot"
+      - "llm-agent"
+      - "supply-chain-security"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-24"
+  - name: "TP-SO-2026-1-1a-Etapa"
+    title: "TP-SO-2026-1-1a-Etapa"
+    description: "Mini-kernel multithread em C com pthreads: escalonamento FCFS, Round-Robin e prioridade preemptiva, com 1 e 2 CPUs (Sistemas Operacionais, Ufes)"
+    language: "C"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-17"
+  - name: "leonardovrezende"
+    title: "leonardovrezende"
+    description: "Perfil"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-17"
 ---
 
 # leonardovrezende

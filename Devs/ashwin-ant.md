@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "01cd6a498d377caf"
   - "0307ec1244417a61"
@@ -123,14 +123,14 @@ provenance:
   - "fdc4cffb6fa79465"
   - "fe9e50bf2d5b21fe"
   - "ff1ca072bf39e471"
-pushes_per_week: [24, 19, 25, 20, 9, 3, 2, 3, 1, 1, 2, 5, 3]
+pushes_per_week: [25, 19, 24, 17, 9, 3, 3, 2, 1, 1, 5, 4, 1]
 windows:
   "7d":
-    pushes: 4
-    distinct_repos: 2
-    active_days: 3
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
     pushes: 12
@@ -140,16 +140,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 117
+    pushes: 114
     distinct_repos: 5
-    active_days: 44
+    active_days: 43
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.6591
-  repo_per_active_day: 0.1136
+  push_per_day: 2.6512
+  repo_per_active_day: 0.1163
   not_owned_ratio: 1.0000
   basename_concentration: 0.2000
   shapes: []
@@ -160,12 +160,12 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 4
-    distinct_repos: 2
-    pushes_per_repo: 2.0000
-    active_days: 3
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
     pushes: 12
@@ -176,16 +176,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 117
+    pushes: 114
     distinct_repos: 5
-    pushes_per_repo: 23.4000
-    active_days: 44
+    pushes_per_repo: 22.8000
+    active_days: 43
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
 reasons:
   - "provenance: 111 vault signal(s) — pass"
-  - "activity: 44 active days in 90d — pass"
+  - "activity: 43 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "action-test-publish"
@@ -200,6 +200,6 @@ repos:
 
 # ashwin-ant
 
-117 pushes across 5 repositories on 44 active days in the last 90 days of public GitHub push activity.
+114 pushes across 5 repositories on 43 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ashwin-ant

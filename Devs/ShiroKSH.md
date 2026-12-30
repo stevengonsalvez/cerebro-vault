@@ -5,44 +5,46 @@ discovered_via: "fanout"
 discovered_via_all:
   - "fanout"
 provenance_repos:
+  - "0x0funky/agent-sprite-forge"
   - "addyosmani/agent-skills"
   - "asgeirtj/system_prompts_leaks"
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
+  - "359808d7ce0b692e"
   - "716cf9e2237ac9db"
   - "dae9f02535f7c22f"
-pushes_per_week: [0, 0, 0, 11, 0, 0, 0, 0, 6, 0, 1, 140, 12]
+pushes_per_week: [0, 0, 11, 0, 0, 0, 0, 4, 2, 0, 3, 138, 23]
 windows:
   "7d":
-    pushes: 13
-    distinct_repos: 9
+    pushes: 23
+    distinct_repos: 17
     active_days: 3
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 1
   "30d":
-    pushes: 155
-    distinct_repos: 15
-    active_days: 10
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 166
+    distinct_repos: 24
+    active_days: 11
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 1
   "90d":
-    pushes: 170
-    distinct_repos: 16
-    active_days: 12
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 181
+    distinct_repos: 25
+    active_days: 13
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 14.1667
-  repo_per_active_day: 1.3333
-  not_owned_ratio: 0.0000
-  basename_concentration: 0.0625
+  push_per_day: 13.9231
+  repo_per_active_day: 1.9231
+  not_owned_ratio: 0.1200
+  basename_concentration: 0.0400
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -51,32 +53,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 13
-    distinct_repos: 9
-    pushes_per_repo: 1.4444
+    pushes: 23
+    distinct_repos: 17
+    pushes_per_repo: 1.3529
     active_days: 3
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 1
   "30d":
-    pushes: 155
-    distinct_repos: 15
-    pushes_per_repo: 10.3333
-    active_days: 10
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 166
+    distinct_repos: 24
+    pushes_per_repo: 6.9167
+    active_days: 11
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 1
   "90d":
-    pushes: 170
-    distinct_repos: 16
-    pushes_per_repo: 10.6250
-    active_days: 12
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 181
+    distinct_repos: 25
+    pushes_per_repo: 7.2400
+    active_days: 13
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 1
 reasons:
-  - "provenance: 2 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "provenance: 3 vault signal(s) — pass"
+  - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "RustDeskForge"
@@ -201,6 +203,6 @@ repos:
 
 # ShiroKSH
 
-170 pushes across 16 repositories on 12 active days in the last 90 days of public GitHub push activity.
+181 pushes across 25 repositories on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ShiroKSH

@@ -9,13 +9,13 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [2, 2, 1, 21, 14, 9, 8, 36, 12, 15, 19, 5, 4]
+pushes_per_week: [2, 3, 0, 21, 14, 10, 12, 34, 9, 20, 16, 6, 2]
 windows:
   "7d":
-    pushes: 4
+    pushes: 5
     distinct_repos: 3
     active_days: 2
     repos_not_owned: 1
@@ -24,12 +24,12 @@ windows:
   "30d":
     pushes: 52
     distinct_repos: 7
-    active_days: 16
+    active_days: 15
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
   "90d":
-    pushes: 148
+    pushes: 149
     distinct_repos: 27
     active_days: 41
     repos_not_owned: 19
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 19
 automation:
   state: "clear"
-  push_per_day: 3.6098
+  push_per_day: 3.6341
   repo_per_active_day: 0.6585
   not_owned_ratio: 0.7037
   basename_concentration: 0.4444
@@ -49,9 +49,9 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 4
+    pushes: 5
     distinct_repos: 3
-    pushes_per_repo: 1.3333
+    pushes_per_repo: 1.6667
     active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -60,14 +60,14 @@ facets:
     pushes: 52
     distinct_repos: 7
     pushes_per_repo: 7.4286
-    active_days: 16
+    active_days: 15
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
   "90d":
-    pushes: 148
+    pushes: 149
     distinct_repos: 27
-    pushes_per_repo: 5.4815
+    pushes_per_repo: 5.5185
     active_days: 41
     repos_not_owned: 19
     not_owned_basenames: 4
@@ -171,6 +171,6 @@ repos:
 
 # BurntSushi
 
-148 pushes across 27 repositories on 41 active days in the last 90 days of public GitHub push activity.
+149 pushes across 27 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/BurntSushi

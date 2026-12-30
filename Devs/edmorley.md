@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [62, 14, 6, 46, 21, 3, 2, 6, 27, 7, 5, 5, 1]
+pushes_per_week: [62, 18, 17, 32, 20, 4, 1, 6, 32, 2, 5, 5, 5]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 5
+    distinct_repos: 5
+    active_days: 2
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 2
   "30d":
-    pushes: 45
-    distinct_repos: 19
-    active_days: 9
-    repos_not_owned: 19
-    not_owned_basenames: 19
+    pushes: 49
+    distinct_repos: 20
+    active_days: 10
+    repos_not_owned: 20
+    not_owned_basenames: 20
     not_owned_owners: 2
   "90d":
-    pushes: 205
+    pushes: 209
     distinct_repos: 33
-    active_days: 30
+    active_days: 31
     repos_not_owned: 33
     not_owned_basenames: 33
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 6.8333
-  repo_per_active_day: 1.1000
+  push_per_day: 6.7419
+  repo_per_active_day: 1.0645
   not_owned_ratio: 1.0000
   basename_concentration: 0.0303
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
+    pushes: 5
+    distinct_repos: 5
     pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    active_days: 2
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 2
   "30d":
-    pushes: 45
-    distinct_repos: 19
-    pushes_per_repo: 2.3684
-    active_days: 9
-    repos_not_owned: 19
-    not_owned_basenames: 19
+    pushes: 49
+    distinct_repos: 20
+    pushes_per_repo: 2.4500
+    active_days: 10
+    repos_not_owned: 20
+    not_owned_basenames: 20
     not_owned_owners: 2
   "90d":
-    pushes: 205
+    pushes: 209
     distinct_repos: 33
-    pushes_per_repo: 6.2121
-    active_days: 30
+    pushes_per_repo: 6.3333
+    active_days: 31
     repos_not_owned: 33
     not_owned_basenames: 33
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 30 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "heroku-buildpack-timestamps"
@@ -121,6 +121,6 @@ repos:
 
 # edmorley
 
-205 pushes across 33 repositories on 30 active days in the last 90 days of public GitHub push activity.
+209 pushes across 33 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/edmorley

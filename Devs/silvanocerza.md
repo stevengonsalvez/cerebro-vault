@@ -8,39 +8,39 @@ provenance_repos:
   - "astral-sh/uv"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [4, 1, 0, 9, 8, 5, 6, 1, 0, 13, 7, 1, 1]
+pushes_per_week: [4, 1, 2, 7, 8, 5, 6, 1, 0, 13, 7, 1, 2]
 windows:
   "7d":
     pushes: 2
     distinct_repos: 2
     active_days: 2
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 22
-    distinct_repos: 5
-    active_days: 6
+    pushes: 23
+    distinct_repos: 6
+    active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 56
-    distinct_repos: 10
-    active_days: 22
+    pushes: 57
+    distinct_repos: 11
+    active_days: 23
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.5455
-  repo_per_active_day: 0.4545
-  not_owned_ratio: 0.7000
-  basename_concentration: 0.1000
+  push_per_day: 2.4783
+  repo_per_active_day: 0.4783
+  not_owned_ratio: 0.6364
+  basename_concentration: 0.0909
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -53,34 +53,91 @@ facets:
     distinct_repos: 2
     pushes_per_repo: 1.0000
     active_days: 2
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 22
-    distinct_repos: 5
-    pushes_per_repo: 4.4000
-    active_days: 6
+    pushes: 23
+    distinct_repos: 6
+    pushes_per_repo: 3.8333
+    active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 56
-    distinct_repos: 10
-    pushes_per_repo: 5.6000
-    active_days: 22
+    pushes: 57
+    distinct_repos: 11
+    pushes_per_repo: 5.1818
+    active_days: 23
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "lupo"
+    title: "lupo"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "light-card-hue-feature"
+    title: "light-card-hue-feature"
+    description: "A small plugin that adds Hue feature to tile card for colored light fixtures"
+    language: "TypeScript"
+    topics:
+      - "card"
+      - "color"
+      - "home-assistant"
+      - "hue"
+      - "hue-lights"
+      - "light"
+      - "tile"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2025-05-29"
+  - name: "github-gitless-sync"
+    title: "github-gitless-sync"
+    description: "Sync a GitHub repository with vaults on different platforms without requiring git installation"
+    language: "TypeScript"
+    topics:
+      - "obsidian"
+      - "obsidian-plugin"
+    stars_fact: 257
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "personal-services"
+    title: "personal-services"
+    description: null
+    language: "Shell"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "silvanocerza"
+    title: "silvanocerza"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-28"
+  - name: "resume"
+    title: "resume"
+    description: "Sources for my resume"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-08-27"
 ---
 
 # silvanocerza
 
-56 pushes across 10 repositories on 22 active days in the last 90 days of public GitHub push activity.
+57 pushes across 11 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/silvanocerza

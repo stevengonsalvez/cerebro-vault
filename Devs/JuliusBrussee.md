@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "bac657e60ae022eb"
-pushes_per_week: [52, 45, 14, 9, 10, 3, 10, 17, 17, 24, 0, 10, 28]
+pushes_per_week: [64, 32, 13, 9, 9, 3, 11, 16, 17, 24, 0, 11, 28]
 windows:
   "7d":
-    pushes: 31
-    distinct_repos: 4
-    active_days: 5
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    pushes: 28
+    distinct_repos: 3
+    active_days: 3
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 68
+    pushes: 65
     distinct_repos: 7
-    active_days: 14
+    active_days: 13
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 239
+    pushes: 237
     distinct_repos: 12
-    active_days: 57
+    active_days: 56
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.1930
-  repo_per_active_day: 0.2105
+  push_per_day: 4.2321
+  repo_per_active_day: 0.2143
   not_owned_ratio: 0.5833
   basename_concentration: 0.0833
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 31
-    distinct_repos: 4
-    pushes_per_repo: 7.7500
-    active_days: 5
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    pushes: 28
+    distinct_repos: 3
+    pushes_per_repo: 9.3333
+    active_days: 3
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 68
+    pushes: 65
     distinct_repos: 7
-    pushes_per_repo: 9.7143
-    active_days: 14
+    pushes_per_repo: 9.2857
+    active_days: 13
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 239
+    pushes: 237
     distinct_repos: 12
-    pushes_per_repo: 19.9167
-    active_days: 57
+    pushes_per_repo: 19.7500
+    active_days: 56
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 57 active days in 90d — pass"
+  - "activity: 56 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "caveman"
@@ -158,6 +158,6 @@ repos:
 
 # JuliusBrussee
 
-239 pushes across 12 repositories on 57 active days in the last 90 days of public GitHub push activity.
+237 pushes across 12 repositories on 56 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/JuliusBrussee

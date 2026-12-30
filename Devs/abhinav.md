@@ -9,13 +9,13 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [3, 23, 16, 30, 16, 2, 14, 1, 5, 1, 7, 5, 4]
+pushes_per_week: [2, 23, 17, 29, 16, 8, 8, 6, 0, 1, 7, 8, 1]
 windows:
   "7d":
-    pushes: 4
+    pushes: 3
     distinct_repos: 1
     active_days: 2
     repos_not_owned: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 127
+    pushes: 126
     distinct_repos: 27
-    active_days: 35
+    active_days: 34
     repos_not_owned: 5
     not_owned_basenames: 3
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 3.6286
-  repo_per_active_day: 0.7714
+  push_per_day: 3.7059
+  repo_per_active_day: 0.7941
   not_owned_ratio: 0.1852
   basename_concentration: 0.1481
   shapes: []
@@ -49,9 +49,9 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 4
+    pushes: 3
     distinct_repos: 1
-    pushes_per_repo: 4.0000
+    pushes_per_repo: 3.0000
     active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 127
+    pushes: 126
     distinct_repos: 27
-    pushes_per_repo: 4.7037
-    active_days: 35
+    pushes_per_repo: 4.6667
+    active_days: 34
     repos_not_owned: 5
     not_owned_basenames: 3
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 35 active days in 90d — pass"
+  - "activity: 34 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dotfiles"
@@ -138,6 +138,6 @@ repos:
 
 # abhinav
 
-127 pushes across 27 repositories on 35 active days in the last 90 days of public GitHub push activity.
+126 pushes across 27 repositories on 34 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/abhinav

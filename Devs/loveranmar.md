@@ -8,11 +8,11 @@ provenance_repos:
   - "anthropics/claude-code-action"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [1, 0, 4, 5, 2, 2, 1, 0, 2, 3, 0, 1, 0]
+pushes_per_week: [1, 0, 5, 4, 2, 2, 1, 0, 2, 3, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,75 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "pokesurvivor-cheat"
+    title: "pokesurvivor-cheat"
+    description: "Cheat menu for pokesurvivor.com — spawn coins, tickets and any Pokémon"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "minemen-mods"
+    title: "minemen-mods"
+    description: "Standalone 1.8.9 Forge PvP & Minemen Club Fireball Fight mods with OneConfig support"
+    language: "Java"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "kanal"
+    title: "kanal"
+    description: "A clean, fast IPTV player for iPhone. M3U and Xtream, built with Expo."
+    language: "TypeScript"
+    topics:
+      - "expo"
+      - "ios"
+      - "iptv"
+      - "m3u"
+      - "react-native"
+      - "video-player"
+      - "xtream"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-28"
+  - name: "deepseek-free-api"
+    title: "deepseek-free-api"
+    description: "Use DeepSeek for free from your terminal: a local OpenAI + Anthropic compatible API on your chat.deepseek.com login. Works with Claude Code."
+    language: "JavaScript"
+    topics:
+      - "anthropic-api"
+      - "claude-code"
+      - "cli"
+      - "deepseek"
+      - "nodejs"
+      - "openai-api"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-07"
+  - name: "kludd"
+    title: "kludd"
+    description: "A dead-fast, cute Markdown notepad for Hyprland (Rust + GTK4)"
+    language: "Rust"
+    topics:
+      - "arch-linux"
+      - "gtk4"
+      - "hyprland"
+      - "markdown"
+      - "notes"
+      - "rust"
+      - "wayland"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "foxshot"
+    title: "foxshot"
+    description: "Firefox's built-in screenshot tool, ported to Chromium browsers."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-13"
 ---
 
 # loveranmar

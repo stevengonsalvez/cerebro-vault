@@ -8,11 +8,11 @@ provenance_repos:
   - "anthropics/claude-code-action"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [0, 10, 24, 9, 14, 1, 0, 4, 4, 11, 9, 1, 6]
+pushes_per_week: [0, 10, 24, 9, 14, 1, 0, 4, 6, 9, 9, 1, 6]
 windows:
   "7d":
     pushes: 6
@@ -76,7 +76,84 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "lime"
+    title: "lime"
+    description: "A calm one-page developer portfolio where the page moves like water: a WebGL ripple bends the text between sections. Next.js, React, TypeScript, Supabase."
+    language: "TypeScript"
+    topics:
+      - "nextjs"
+      - "playwright"
+      - "portfolio"
+      - "react"
+      - "supabase"
+      - "typescript"
+      - "water-simulation"
+      - "webgl"
+      - "webgl2"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "Glass-Rea"
+    title: "Glass-Rea"
+    description: "Free, private data usage monitor and network monitor for Windows: data use per app, live traffic, connections, an app firewall, devices on your network and alerts. Also on the Microsoft Store."
+    language: "C#"
+    topics:
+      - "app-firewall"
+      - "bandwidth-monitor"
+      - "csharp"
+      - "data-usage"
+      - "dotnet"
+      - "etw"
+      - "firewall"
+      - "internet-usage"
+      - "microsoft-store"
+      - "network-monitor"
+      - "network-traffic"
+      - "windows"
+      - "winui3"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "t-sec"
+    title: "t-sec"
+    description: "Age-encrypted developer secrets CLI with a terminal UI and per-device trust"
+    language: "TypeScript"
+    topics:
+      - "age"
+      - "cli"
+      - "secrets-management"
+      - "terminal-ui"
+      - "typescript"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-04"
+  - name: "IDM-Rea"
+    title: "IDM-Rea"
+    description: null
+    language: "C#"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-05"
+  - name: "revil"
+    title: "revil"
+    description: "Portfolio ✨"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-12-11"
+  - name: "TemRevil"
+    title: "TemRevil"
+    description: "Config files for my GitHub profile."
+    language: null
+    topics:
+      - "config"
+      - "github-config"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-30"
 ---
 
 # TemRevil

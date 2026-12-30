@@ -8,23 +8,23 @@ provenance_repos:
   - "alirezarezvani/claude-skills"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [4, 0, 0, 2, 0, 0, 0, 0, 6, 46, 9, 3, 2]
+pushes_per_week: [4, 0, 0, 2, 0, 0, 0, 0, 12, 43, 6, 3, 2]
 windows:
   "7d":
-    pushes: 4
+    pushes: 2
     distinct_repos: 1
-    active_days: 3
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 66
+    pushes: 65
     distinct_repos: 5
-    active_days: 19
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,18 +49,18 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 4
+    pushes: 2
     distinct_repos: 1
-    pushes_per_repo: 4.0000
-    active_days: 3
+    pushes_per_repo: 2.0000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 66
+    pushes: 65
     distinct_repos: 5
-    pushes_per_repo: 13.2000
-    active_days: 19
+    pushes_per_repo: 13.0000
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -76,7 +76,93 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "housewise"
+    title: "housewise"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-28"
+  - name: "ai-built-to-last"
+    title: "ai-built-to-last"
+    description: "AI built it. Make it last. A Claude Code skill: crowd test, fake AI model, AI cost vs budget, pull-the-plug test, honest speed numbers."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "prompt-zipper"
+    title: "prompt-zipper"
+    description: "Chrome extension and Claude skill that shortens prompts for AI chat tools without changing their meaning. English and Persian; runs locally."
+    language: "JavaScript"
+    topics:
+      - "agent-skills"
+      - "chatgpt"
+      - "chrome-extension"
+      - "claude"
+      - "claude-skills"
+      - "farsi"
+      - "gemini"
+      - "llm"
+      - "persian"
+      - "prompt-compression"
+      - "prompt-engineering"
+      - "token-optimization"
+      - "typescript"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "data-broker-removal-skill"
+    title: "data-broker-removal-skill"
+    description: "Claude skill that finds your own listings on data broker and people-search sites and writes removal requests under US/California, UK, EU and Swedish rules."
+    language: "JavaScript"
+    topics:
+      - "agent-skills"
+      - "ccpa"
+      - "claude-code"
+      - "claude-skills"
+      - "data-brokers"
+      - "gdpr"
+      - "opt-out"
+      - "people-search"
+      - "personal-data"
+      - "privacy"
+      - "sweden"
+      - "uk-gdpr"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-07"
+  - name: "AIProjectArchitecture"
+    title: "AIProjectArchitecture"
+    description: "Agent Skills that help you plan and build projects with AI coding agents: the simplest option per part, fewer agents, fewer tokens."
+    language: "Python"
+    topics:
+      - "agent-skills"
+      - "ai-agents"
+      - "claude-code"
+      - "claude-skills"
+      - "github-copilot"
+      - "llm"
+      - "software-architecture"
+      - "token-optimization"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "brainstorm-skill"
+    title: "brainstorm-skill"
+    description: "A planning-only skill for Claude Code. The model switch is unconfirmed: test it yourself."
+    language: null
+    topics:
+      - "agent-skills"
+      - "claude"
+      - "claude-code"
+      - "claude-skill"
+      - "planning"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-14"
 ---
 
 # mh-mansouri

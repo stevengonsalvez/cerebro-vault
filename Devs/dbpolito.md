@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [7, 7, 7, 1, 3, 5, 21, 2, 0, 5, 11, 0, 4]
+pushes_per_week: [8, 10, 1, 2, 2, 6, 20, 2, 0, 5, 11, 0, 9]
 windows:
   "7d":
-    pushes: 4
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
-  "30d":
-    pushes: 20
-    distinct_repos: 7
-    active_days: 6
+    pushes: 9
+    distinct_repos: 2
+    active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
+    not_owned_owners: 1
+  "30d":
+    pushes: 25
+    distinct_repos: 8
+    active_days: 8
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 73
-    distinct_repos: 19
-    active_days: 30
-    repos_not_owned: 10
-    not_owned_basenames: 9
+    pushes: 76
+    distinct_repos: 20
+    active_days: 31
+    repos_not_owned: 11
+    not_owned_basenames: 10
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.4333
-  repo_per_active_day: 0.6333
-  not_owned_ratio: 0.5263
-  basename_concentration: 0.1053
+  push_per_day: 2.4516
+  repo_per_active_day: 0.6452
+  not_owned_ratio: 0.5500
+  basename_concentration: 0.1000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 4
-    distinct_repos: 1
-    pushes_per_repo: 4.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
-  "30d":
-    pushes: 20
-    distinct_repos: 7
-    pushes_per_repo: 2.8571
-    active_days: 6
+    pushes: 9
+    distinct_repos: 2
+    pushes_per_repo: 4.5000
+    active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
+    not_owned_owners: 1
+  "30d":
+    pushes: 25
+    distinct_repos: 8
+    pushes_per_repo: 3.1250
+    active_days: 8
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 73
-    distinct_repos: 19
-    pushes_per_repo: 3.8421
-    active_days: 30
-    repos_not_owned: 10
-    not_owned_basenames: 9
+    pushes: 76
+    distinct_repos: 20
+    pushes_per_repo: 3.8000
+    active_days: 31
+    repos_not_owned: 11
+    not_owned_basenames: 10
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 30 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "skills"
@@ -129,6 +129,6 @@ repos:
 
 # dbpolito
 
-73 pushes across 19 repositories on 30 active days in the last 90 days of public GitHub push activity.
+76 pushes across 20 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/dbpolito

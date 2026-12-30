@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "716cf9e2237ac9db"
-pushes_per_week: [17, 14, 6, 5, 10, 5, 4, 13, 0, 14, 19, 13, 1]
+pushes_per_week: [16, 11, 3, 6, 9, 5, 7, 10, 6, 8, 19, 13, 1]
 windows:
   "7d":
     pushes: 1
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 121
+    pushes: 114
     distinct_repos: 6
-    active_days: 43
+    active_days: 41
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.8140
-  repo_per_active_day: 0.1395
+  push_per_day: 2.7805
+  repo_per_active_day: 0.1463
   not_owned_ratio: 0.0000
   basename_concentration: 0.1667
   shapes: []
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 121
+    pushes: 114
     distinct_repos: 6
-    pushes_per_repo: 20.1667
-    active_days: 43
+    pushes_per_repo: 19.0000
+    active_days: 41
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "system_prompts_leaks"
@@ -110,6 +110,6 @@ repos:
 
 # asgeirtj
 
-121 pushes across 6 repositories on 43 active days in the last 90 days of public GitHub push activity.
+114 pushes across 6 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/asgeirtj

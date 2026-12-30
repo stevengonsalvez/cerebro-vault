@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "0388a4f55f4206c8"
   - "04567b42b2d69636"
@@ -71,33 +71,33 @@ provenance:
   - "f810fa430d585988"
   - "f8edf485bd740dbb"
   - "fdbc306787800d20"
-pushes_per_week: [0, 16, 81, 11, 7, 21, 0, 0, 13, 24, 33, 16, 142]
+pushes_per_week: [1, 27, 69, 13, 6, 20, 0, 1, 20, 16, 34, 40, 121]
 windows:
   "7d":
-    pushes: 151
+    pushes: 138
     distinct_repos: 9
     active_days: 6
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 1
   "30d":
-    pushes: 225
-    distinct_repos: 13
+    pushes: 227
+    distinct_repos: 12
     active_days: 23
     repos_not_owned: 7
     not_owned_basenames: 6
     not_owned_owners: 2
   "90d":
-    pushes: 364
+    pushes: 368
     distinct_repos: 20
-    active_days: 51
+    active_days: 52
     repos_not_owned: 8
     not_owned_basenames: 7
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 7.1373
-  repo_per_active_day: 0.3922
+  push_per_day: 7.0769
+  repo_per_active_day: 0.3846
   not_owned_ratio: 0.4000
   basename_concentration: 0.1000
   shapes: []
@@ -108,32 +108,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 151
+    pushes: 138
     distinct_repos: 9
-    pushes_per_repo: 16.7778
+    pushes_per_repo: 15.3333
     active_days: 6
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 1
   "30d":
-    pushes: 225
-    distinct_repos: 13
-    pushes_per_repo: 17.3077
+    pushes: 227
+    distinct_repos: 12
+    pushes_per_repo: 18.9167
     active_days: 23
     repos_not_owned: 7
     not_owned_basenames: 6
     not_owned_owners: 2
   "90d":
-    pushes: 364
+    pushes: 368
     distinct_repos: 20
-    pushes_per_repo: 18.2000
-    active_days: 51
+    pushes_per_repo: 18.4000
+    active_days: 52
     repos_not_owned: 8
     not_owned_basenames: 7
     not_owned_owners: 3
 reasons:
   - "provenance: 60 vault signal(s) — pass"
-  - "activity: 51 active days in 90d — pass"
+  - "activity: 52 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "red-blood-libs"
@@ -193,6 +193,6 @@ repos:
 
 # fcoury
 
-364 pushes across 20 repositories on 51 active days in the last 90 days of public GitHub push activity.
+368 pushes across 20 repositories on 52 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/fcoury

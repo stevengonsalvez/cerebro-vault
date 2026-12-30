@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [8, 17, 13, 11, 6, 11, 11, 16, 6, 19, 3, 9, 12]
+pushes_per_week: [10, 17, 10, 11, 6, 12, 9, 17, 8, 15, 3, 19, 5]
 windows:
   "7d":
-    pushes: 15
+    pushes: 13
     distinct_repos: 2
-    active_days: 4
+    active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 47
+    pushes: 49
     distinct_repos: 13
-    active_days: 17
+    active_days: 16
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 3
   "90d":
     pushes: 142
     distinct_repos: 28
-    active_days: 54
+    active_days: 53
     repos_not_owned: 17
     not_owned_basenames: 11
     not_owned_owners: 11
 automation:
   state: "clear"
-  push_per_day: 2.6296
-  repo_per_active_day: 0.5185
+  push_per_day: 2.6792
+  repo_per_active_day: 0.5283
   not_owned_ratio: 0.6071
   basename_concentration: 0.2143
   shapes: []
@@ -49,18 +49,18 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 15
+    pushes: 13
     distinct_repos: 2
-    pushes_per_repo: 7.5000
-    active_days: 4
+    pushes_per_repo: 6.5000
+    active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 47
+    pushes: 49
     distinct_repos: 13
-    pushes_per_repo: 3.6154
-    active_days: 17
+    pushes_per_repo: 3.7692
+    active_days: 16
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 3
@@ -68,13 +68,13 @@ facets:
     pushes: 142
     distinct_repos: 28
     pushes_per_repo: 5.0714
-    active_days: 54
+    active_days: 53
     repos_not_owned: 17
     not_owned_basenames: 11
     not_owned_owners: 11
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 54 active days in 90d — pass"
+  - "activity: 53 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "tox-min-req"
@@ -129,6 +129,6 @@ repos:
 
 # Czaki
 
-142 pushes across 28 repositories on 54 active days in the last 90 days of public GitHub push activity.
+142 pushes across 28 repositories on 53 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Czaki

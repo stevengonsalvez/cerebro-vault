@@ -8,8 +8,8 @@ provenance_repos:
   - "anthropics/claude-code-action"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "0b22ca37fd3884c9"
 pushes_per_week: [0, 2, 0, 0, 0, 1, 0, 2, 2, 0, 2, 0, 0]
@@ -22,9 +22,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 4
+    pushes: 2
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -57,10 +57,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 4
+    pushes: 2
     distinct_repos: 1
-    pushes_per_repo: 4.0000
-    active_days: 2
+    pushes_per_repo: 2.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -76,7 +76,67 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "admin-template"
+    title: "admin-template"
+    description: "Back-end Management System Template, Tech Stack based on Vue.js + Rails, Key Features: RBAC Permission Authentication, I18n Multilingual Support, Containerized Development and Deployment, CI/CD"
+    language: "TypeScript"
+    topics:
+      - "cicd"
+      - "container"
+      - "docker"
+      - "i18n"
+      - "management"
+      - "rails"
+      - "rbac"
+      - "vuejs"
+    stars_fact: 63
+    first_seen: null
+    last_push: "2026-10-13"
+  - name: "devcontainer"
+    title: "devcontainer"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "dpm"
+    title: "dpm"
+    description: "Docker Package Manager, makes using your Docker as easy as package managers (apt, yum, brew)."
+    language: "Ruby"
+    topics:
+      - "docker"
+      - "package-manager"
+      - "rubygems"
+      - "shell"
+    stars_fact: 12
+    first_seen: null
+    last_push: "2022-10-25"
+  - name: "devcontainer-deprecated"
+    title: "devcontainer-deprecated"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-04-20"
+  - name: "opencode-test"
+    title: "opencode-test"
+    description: null
+    language: "Vue"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-04-13"
+  - name: "gitlab-my"
+    title: "gitlab-my"
+    description: null
+    language: "Makefile"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-05-26"
 ---
 
 # songhuangcn

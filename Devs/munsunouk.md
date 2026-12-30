@@ -8,11 +8,11 @@ provenance_repos:
   - "alibaba/open-code-review"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [0, 0, 0, 0, 7, 0, 0, 0, 19, 26, 9, 0, 0]
+pushes_per_week: [0, 0, 0, 0, 7, 0, 0, 0, 27, 18, 9, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,11 +22,11 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 53
-    distinct_repos: 4
-    active_days: 9
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    pushes: 52
+    distinct_repos: 3
+    active_days: 8
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
     pushes: 61
@@ -57,12 +57,12 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 53
-    distinct_repos: 4
-    pushes_per_repo: 13.2500
-    active_days: 9
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    pushes: 52
+    distinct_repos: 3
+    pushes_per_repo: 17.3333
+    active_days: 8
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
     pushes: 61
@@ -76,7 +76,67 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "Vitacrew"
+    title: "Vitacrew"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "I-mage-not-AI"
+    title: "I-mage-not-AI"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-03"
+  - name: "ccdxt"
+    title: "ccdxt"
+    description: "Python DEX trading API"
+    language: "Python"
+    topics:
+      - "api"
+      - "arbitrage"
+      - "blockchain"
+      - "crypto"
+      - "cryptocurrency"
+      - "decentralized"
+      - "dex"
+      - "library"
+      - "python"
+      - "swap"
+      - "trade"
+      - "web3py"
+    stars_fact: 11
+    first_seen: null
+    last_push: "2023-12-13"
+  - name: "watchtower-rs"
+    title: "watchtower-rs"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-07-08"
+  - name: "Munsunouk"
+    title: "Munsunouk"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-01-05"
+  - name: "test_drift_cpi"
+    title: "test_drift_cpi"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2024-04-06"
 ---
 
 # munsunouk

@@ -8,16 +8,16 @@ provenance_repos:
   - "forcedotcom/sf-skills"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "8ca8ef399e3a6d5d"
-pushes_per_week: [18, 17, 15, 11, 14, 7, 5, 13, 6, 30, 17, 16, 10]
+pushes_per_week: [22, 16, 14, 12, 12, 7, 5, 15, 10, 28, 15, 16, 7]
 windows:
   "7d":
-    pushes: 10
+    pushes: 7
     distinct_repos: 3
-    active_days: 4
+    active_days: 3
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 10
+    pushes: 7
     distinct_repos: 3
-    pushes_per_repo: 3.3333
-    active_days: 4
+    pushes_per_repo: 2.3333
+    active_days: 3
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1

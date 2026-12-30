@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [51, 101, 12, 13, 9, 3, 2, 12, 6, 56, 53, 38, 22]
+pushes_per_week: [102, 53, 10, 14, 7, 3, 3, 13, 4, 59, 53, 48, 15]
 windows:
   "7d":
-    pushes: 25
+    pushes: 24
     distinct_repos: 3
     active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 173
+    pushes: 179
     distinct_repos: 10
-    active_days: 23
+    active_days: 24
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
   "90d":
-    pushes: 378
+    pushes: 384
     distinct_repos: 17
-    active_days: 54
+    active_days: 55
     repos_not_owned: 4
     not_owned_basenames: 2
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 7.0000
-  repo_per_active_day: 0.3148
+  push_per_day: 6.9818
+  repo_per_active_day: 0.3091
   not_owned_ratio: 0.2353
   basename_concentration: 0.2353
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 25
+    pushes: 24
     distinct_repos: 3
-    pushes_per_repo: 8.3333
+    pushes_per_repo: 8.0000
     active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 173
+    pushes: 179
     distinct_repos: 10
-    pushes_per_repo: 17.3000
-    active_days: 23
+    pushes_per_repo: 17.9000
+    active_days: 24
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
   "90d":
-    pushes: 378
+    pushes: 384
     distinct_repos: 17
-    pushes_per_repo: 22.2353
-    active_days: 54
+    pushes_per_repo: 22.5882
+    active_days: 55
     repos_not_owned: 4
     not_owned_basenames: 2
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 54 active days in 90d — pass"
+  - "activity: 55 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "xcross"
@@ -171,6 +171,6 @@ repos:
 
 # arxdeus
 
-378 pushes across 17 repositories on 54 active days in the last 90 days of public GitHub push activity.
+384 pushes across 17 repositories on 55 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/arxdeus

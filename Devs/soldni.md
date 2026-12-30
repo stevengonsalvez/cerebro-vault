@@ -8,8 +8,8 @@ provenance_repos:
   - "allenai/olmocr"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "ae05babd8ff3098f"
 pushes_per_week: [3, 1, 3, 1, 0, 0, 2, 0, 1, 1, 0, 2, 0]
@@ -76,7 +76,56 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "trouting"
+    title: "trouting"
+    description: "Type Routing (trouting) is a decorator that selects the right method in a class based on the input data type"
+    language: "Python"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2023-01-17"
+  - name: "dotfiles"
+    title: "dotfiles"
+    description: "my dot files"
+    language: "Python"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-28"
+  - name: "personal-website"
+    title: "personal-website"
+    description: "My personal website"
+    language: "TeX"
+    topics:
+      - "personal-website"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-19"
+  - name: "paperpile-database"
+    title: "paperpile-database"
+    description: "A sync of my paperpile database."
+    language: "TeX"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-19"
+  - name: "keio"
+    title: "keio"
+    description: "Google Keep I/O: Python tool to synchronize Google Keep with a directory of MarkDown files."
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-08-01"
+  - name: "monokai-filtersun-spectrum"
+    title: "monokai-filtersun-spectrum"
+    description: null
+    language: "CSS"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-02-17"
 ---
 
 # soldni

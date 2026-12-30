@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "2d6ba8fc0269fd52"
-pushes_per_week: [0, 0, 0, 2, 5, 0, 0, 1, 0, 65, 94, 69, 2]
+pushes_per_week: [0, 0, 0, 2, 5, 0, 0, 1, 1, 64, 94, 69, 3]
 windows:
   "7d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 2
-    active_days: 2
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 230
+    pushes: 231
     distinct_repos: 2
-    active_days: 14
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 238
+    pushes: 239
     distinct_repos: 2
-    active_days: 19
+    active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 12.5263
-  repo_per_active_day: 0.1053
+  push_per_day: 11.9500
+  repo_per_active_day: 0.1000
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 2
-    pushes_per_repo: 1.0000
-    active_days: 2
+    pushes_per_repo: 1.5000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 230
+    pushes: 231
     distinct_repos: 2
-    pushes_per_repo: 115.0000
-    active_days: 14
+    pushes_per_repo: 115.5000
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 238
+    pushes: 239
     distinct_repos: 2
-    pushes_per_repo: 119.0000
-    active_days: 19
+    pushes_per_repo: 119.5000
+    active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "vibbit"
@@ -113,6 +113,6 @@ repos:
 
 # bartschneider
 
-238 pushes across 2 repositories on 19 active days in the last 90 days of public GitHub push activity.
+239 pushes across 2 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/bartschneider

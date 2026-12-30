@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [35, 74, 96, 52, 118, 68, 56, 24, 3, 0, 0, 4, 5]
+pushes_per_week: [29, 77, 104, 63, 96, 73, 60, 16, 2, 0, 0, 4, 7]
 windows:
   "7d":
-    pushes: 5
-    distinct_repos: 2
-    active_days: 4
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 9
+    pushes: 7
     distinct_repos: 2
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
+  "30d":
+    pushes: 11
+    distinct_repos: 2
+    active_days: 6
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 535
+    pushes: 531
     distinct_repos: 28
     active_days: 57
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 9.3860
+  push_per_day: 9.3158
   repo_per_active_day: 0.4912
   not_owned_ratio: 0.0000
   basename_concentration: 0.0357
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
+    pushes: 7
     distinct_repos: 2
-    pushes_per_repo: 2.5000
-    active_days: 4
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 9
-    distinct_repos: 2
-    pushes_per_repo: 4.5000
+    pushes_per_repo: 3.5000
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
+  "30d":
+    pushes: 11
+    distinct_repos: 2
+    pushes_per_repo: 5.5000
+    active_days: 6
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 535
+    pushes: 531
     distinct_repos: 28
-    pushes_per_repo: 19.1071
+    pushes_per_repo: 18.9643
     active_days: 57
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -197,6 +197,6 @@ repos:
 
 # everton-dgn
 
-535 pushes across 28 repositories on 57 active days in the last 90 days of public GitHub push activity.
+531 pushes across 28 repositories on 57 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/everton-dgn

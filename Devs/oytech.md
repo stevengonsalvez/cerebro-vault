@@ -8,11 +8,11 @@ provenance_repos:
   - "AlexsJones/llmfit"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [6, 6, 6, 5, 3, 3, 0, 1, 2, 6, 5, 6, 4]
+pushes_per_week: [6, 5, 6, 5, 2, 3, 0, 2, 3, 4, 5, 6, 4]
 windows:
   "7d":
     pushes: 4
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 53
+    pushes: 51
     distinct_repos: 1
-    active_days: 42
+    active_days: 41
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.2619
-  repo_per_active_day: 0.0238
+  push_per_day: 1.2439
+  repo_per_active_day: 0.0244
   not_owned_ratio: 0.0000
   basename_concentration: 1.0000
   shapes: []
@@ -65,22 +65,62 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 53
+    pushes: 51
     distinct_repos: 1
-    pushes_per_repo: 53.0000
-    active_days: 42
+    pushes_per_repo: 51.0000
+    active_days: 41
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 42 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "oytech"
+    title: "oytech"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "simplecv"
+    title: "simplecv"
+    description: "Minimalistic template for creating CV with Markdown and LaTeX"
+    language: "TeX"
+    topics:
+      - "cv"
+      - "latex"
+      - "markdown"
+      - "resume"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-07-07"
+  - name: "github-contributions"
+    title: "github-contributions"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-06-26"
+  - name: "PortStatus"
+    title: "PortStatus"
+    description: "PoC macOS menu bar app showing status of installed MacPorts packages (ports)"
+    language: "Swift"
+    topics:
+      - "macos"
+      - "macports"
+      - "swift"
+      - "swiftui"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-09-09"
 ---
 
 # oytech
 
-53 pushes across 1 repository on 42 active days in the last 90 days of public GitHub push activity.
+51 pushes across 1 repository on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/oytech

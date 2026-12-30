@@ -8,8 +8,8 @@ provenance_repos:
   - "agegr/pi-web"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "2d5fceaeaafe1429"
 pushes_per_week: [0, 2, 2, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -76,7 +76,47 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "pi-web-alive"
+    title: "pi-web-alive"
+    description: "Agent skill: keep pi-web running in tmux on Linux, WSL2 or macOS, with remote access via Tailscale or Cloudflare Tunnel + Access."
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-28"
+  - name: "Tigerrr07"
+    title: "Tigerrr07"
+    description: null
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-14"
+  - name: "SpaFlow"
+    title: "SpaFlow"
+    description: "A spatial CCC tool to infer ligand-receptor interaction"
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-04-07"
+  - name: "HFAGNN"
+    title: "HFAGNN"
+    description: "Source code for PCQM4Mv2 | OGB-LSC @ NeurIPS 2022"
+    language: "Python"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2022-10-31"
+  - name: "tiger-website"
+    title: "tiger-website"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-07-14"
 ---
 
 # Tigerrr07

@@ -8,11 +8,11 @@ provenance_repos:
   - "alirezarezvani/claude-skills"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [17, 47, 2, 14, 6, 2, 1, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [26, 35, 2, 17, 2, 2, 1, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 90
+    pushes: 86
     distinct_repos: 14
-    active_days: 23
+    active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.9130
-  repo_per_active_day: 0.6087
+  push_per_day: 3.9091
+  repo_per_active_day: 0.6364
   not_owned_ratio: 0.0000
   basename_concentration: 0.0714
   shapes: []
@@ -65,22 +65,70 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 90
+    pushes: 86
     distinct_repos: 14
-    pushes_per_repo: 6.4286
-    active_days: 23
+    pushes_per_repo: 6.1429
+    active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "log-analyzer"
+    title: "log-analyzer"
+    description: "Bash tool that analyzes Linux auth logs and summarizes failed SSH logins by IP, username and day."
+    language: "Shell"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-11"
+  - name: "downgrab"
+    title: "downgrab"
+    description: "Gestor de downloads pessoal em Python, ao estilo do IDM"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-26"
+  - name: "ai-support-assistant"
+    title: "ai-support-assistant"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "BudsMouse"
+    title: "BudsMouse"
+    description: "Turn the Samsung Galaxy Buds3 Pro case into a wireless air mouse for Windows 11 - software only (Python, Bluetooth)."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-09"
+  - name: "local-ai-coding-assistant"
+    title: "local-ai-coding-assistant"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-28"
+  - name: "Porta-seguro"
+    title: "Porta-seguro"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-03"
 ---
 
 # TMseabra
 
-90 pushes across 14 repositories on 23 active days in the last 90 days of public GitHub push activity.
+86 pushes across 14 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/TMseabra

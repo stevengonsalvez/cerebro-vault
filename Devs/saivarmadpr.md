@@ -8,39 +8,39 @@ provenance_repos:
   - "Asymptote-Labs/agent-beacon"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
-pushes_per_week: [5, 0, 0, 7, 4, 1, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [2, 0, 0, 9, 2, 1, 0, 0, 0, 0, 0, 0, 3]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 17
+    pushes: 3
     distinct_repos: 1
-    active_days: 9
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
+  "30d":
+    pushes: 3
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "90d":
+    pushes: 17
+    distinct_repos: 2
+    active_days: 9
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
 automation:
   state: "clear"
   push_per_day: 1.8889
-  repo_per_active_day: 0.1111
+  repo_per_active_day: 0.2222
   not_owned_ratio: 1.0000
-  basename_concentration: 1.0000
+  basename_concentration: 0.5000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,38 +49,106 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 17
+    pushes: 3
     distinct_repos: 1
-    pushes_per_repo: 17.0000
-    active_days: 9
+    pushes_per_repo: 3.0000
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
+  "30d":
+    pushes: 3
+    distinct_repos: 1
+    pushes_per_repo: 3.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "90d":
+    pushes: 17
+    distinct_repos: 2
+    pushes_per_repo: 8.5000
+    active_days: 9
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "sandbox-agentic-ai-test-suite"
+    title: "sandbox-agentic-ai-test-suite"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-09"
+  - name: "meridian-mcp"
+    title: "meridian-mcp"
+    description: "Meridian Bank — production-grade fintech MCP server (OAuth 2.1 resource server + co-located authorization server, Streamable HTTP, Postgres). Customer artifact for validating LLM Shield guardrails + agentic IDP."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-07-30"
+  - name: "Cloud_Security_Posture_-_Deception_Platform"
+    title: "Cloud_Security_Posture_-_Deception_Platform"
+    description: "AI-driven cloud security: deploys honeypots to study attacker TTPs and scans cloud environments for misconfigurations (CSPM)."
+    language: "Python"
+    topics:
+      - "ai-security"
+      - "aws"
+      - "cloud-security"
+      - "cspm"
+      - "deception"
+      - "honeypot"
+      - "threat-detection"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-02-10"
+  - name: "saivarmadpr"
+    title: "saivarmadpr"
+    description: "Personal GitHub Profile showcasing my journey as a cybersecurity enthusiast, API developer, and CTF competitor. Explore my projects, writeups, and achievements in cybersecurity, along with tools and techniques I use in various challenges."
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-06-20"
+  - name: "CTF-Showcase"
+    title: "CTF-Showcase"
+    description: "CTF writeups — web exploitation, cryptography, and network forensics, with custom scripts and tooling."
+    language: null
+    topics:
+      - "cryptography"
+      - "ctf"
+      - "ctf-writeups"
+      - "cybersecurity"
+      - "forensics"
+      - "web-exploitation"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-01-15"
+  - name: "AWS-Cloud-Security-Project"
+    title: "AWS-Cloud-Security-Project"
+    description: "Secure AWS reference architecture — VPC, IAM, WAF, GuardDuty, Security Hub, and CloudFormation automation following AWS best practices."
+    language: null
+    topics:
+      - "aws"
+      - "cloud-security"
+      - "cloudformation"
+      - "devsecops"
+      - "guardduty"
+      - "iam"
+      - "security-hub"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-01-09"
 ---
 
 # saivarmadpr
 
-17 pushes across 1 repository on 9 active days in the last 90 days of public GitHub push activity.
+17 pushes across 2 repositories on 9 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/saivarmadpr

@@ -9,14 +9,14 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "1be978947e68d1f2"
   - "98a2deac3e2f9725"
   - "9a8fde6cfa9ab68c"
   - "b949a65ff91f9791"
   - "e9879ff70aa53e1e"
-pushes_per_week: [14, 0, 11, 3, 0, 0, 4, 1, 13, 4, 0, 5, 11]
+pushes_per_week: [8, 0, 11, 3, 0, 3, 1, 1, 13, 4, 0, 5, 11]
 windows:
   "7d":
     pushes: 11
@@ -26,23 +26,23 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 2
   "30d":
-    pushes: 25
-    distinct_repos: 4
-    active_days: 12
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    pushes: 22
+    distinct_repos: 3
+    active_days: 11
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 66
+    pushes: 60
     distinct_repos: 8
-    active_days: 25
+    active_days: 24
     repos_not_owned: 8
     not_owned_basenames: 6
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.6400
-  repo_per_active_day: 0.3200
+  push_per_day: 2.5000
+  repo_per_active_day: 0.3333
   not_owned_ratio: 1.0000
   basename_concentration: 0.2500
   shapes: []
@@ -61,24 +61,24 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 2
   "30d":
-    pushes: 25
-    distinct_repos: 4
-    pushes_per_repo: 6.2500
-    active_days: 12
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    pushes: 22
+    distinct_repos: 3
+    pushes_per_repo: 7.3333
+    active_days: 11
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 66
+    pushes: 60
     distinct_repos: 8
-    pushes_per_repo: 8.2500
-    active_days: 25
+    pushes_per_repo: 7.5000
+    active_days: 24
     repos_not_owned: 8
     not_owned_basenames: 6
     not_owned_owners: 2
 reasons:
   - "provenance: 5 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "modal-project-skill"
@@ -138,6 +138,6 @@ repos:
 
 # jvmncs
 
-66 pushes across 8 repositories on 25 active days in the last 90 days of public GitHub push activity.
+60 pushes across 8 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jvmncs

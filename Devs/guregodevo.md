@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "6725a773cbcfd0fd"
-pushes_per_week: [45, 32, 6, 85, 93, 64, 45, 24, 66, 118, 110, 127, 125]
+pushes_per_week: [49, 28, 9, 90, 89, 74, 32, 25, 104, 82, 107, 169, 87]
 windows:
   "7d":
-    pushes: 167
+    pushes: 104
     distinct_repos: 2
-    active_days: 6
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 514
+    pushes: 517
     distinct_repos: 5
-    active_days: 28
+    active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 940
+    pushes: 945
     distinct_repos: 11
     active_days: 75
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 12.5333
+  push_per_day: 12.6000
   repo_per_active_day: 0.1467
   not_owned_ratio: 0.0000
   basename_concentration: 0.0909
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 167
+    pushes: 104
     distinct_repos: 2
-    pushes_per_repo: 83.5000
-    active_days: 6
+    pushes_per_repo: 52.0000
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 514
+    pushes: 517
     distinct_repos: 5
-    pushes_per_repo: 102.8000
-    active_days: 28
+    pushes_per_repo: 103.4000
+    active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 940
+    pushes: 945
     distinct_repos: 11
-    pushes_per_repo: 85.4545
+    pushes_per_repo: 85.9091
     active_days: 75
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -153,6 +153,6 @@ repos:
 
 # guregodevo
 
-940 pushes across 11 repositories on 75 active days in the last 90 days of public GitHub push activity.
+945 pushes across 11 repositories on 75 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/guregodevo

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [30, 29, 17, 28, 9, 4, 10, 11, 9, 9, 19, 4, 0]
+pushes_per_week: [35, 33, 7, 35, 2, 6, 12, 10, 7, 8, 20, 3, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 34
+    pushes: 32
     distinct_repos: 4
-    active_days: 11
+    active_days: 10
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 179
+    pushes: 178
     distinct_repos: 7
-    active_days: 42
+    active_days: 41
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.2619
-  repo_per_active_day: 0.1667
+  push_per_day: 4.3415
+  repo_per_active_day: 0.1707
   not_owned_ratio: 0.7143
   basename_concentration: 0.1429
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 34
+    pushes: 32
     distinct_repos: 4
-    pushes_per_repo: 8.5000
-    active_days: 11
+    pushes_per_repo: 8.0000
+    active_days: 10
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 179
+    pushes: 178
     distinct_repos: 7
-    pushes_per_repo: 25.5714
-    active_days: 42
+    pushes_per_repo: 25.4286
+    active_days: 41
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 42 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "annox"
@@ -132,6 +132,6 @@ repos:
 
 # gaardhus
 
-179 pushes across 7 repositories on 42 active days in the last 90 days of public GitHub push activity.
+178 pushes across 7 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/gaardhus

@@ -8,11 +8,11 @@ provenance_repos:
   - "Tencent-Hunyuan/FlashTopK"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "09eeff563c884fd5"
-pushes_per_week: [1, 1, 0, 1, 1, 1, 0, 3, 0, 4, 11, 5, 0]
+pushes_per_week: [2, 0, 1, 0, 1, 1, 0, 3, 0, 4, 11, 5, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,59 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "tutorial-any-repo"
+    title: "tutorial-any-repo"
+    description: "Claude Code skill: Generate file-by-file code tutorial websites for any repository with parallel agent teams"
+    language: null
+    topics: []
+    stars_fact: 31
+    first_seen: null
+    last_push: "2026-03-13"
+  - name: "sliding-window-protocols"
+    title: "sliding-window-protocols"
+    description: "北京邮电大学计网实验，模拟数据链路层的滑动窗口协议。"
+    language: "C"
+    topics:
+      - "bupt"
+      - "c"
+      - "datalinklayer"
+      - "sliding-window-protocol"
+    stars_fact: 42
+    first_seen: null
+    last_push: "2021-11-30"
+  - name: "hybrid-world-models"
+    title: "hybrid-world-models"
+    description: "三个开源混合世界模型的可交互中文讲解：代码管规则，视频模型管画面"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-13"
+  - name: "infrabench"
+    title: "infrabench"
+    description: "InfraBench: can AI agents land real pull requests in AI-infrastructure code? Results website by Tencent Hy."
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "obsidian-pica"
+    title: "obsidian-pica"
+    description: "A minimal, focused Obsidian theme with a typewriter aesthetic — warm paper palette, Cutive Mono type, focus dimming, and angular icons."
+    language: "CSS"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-05-29"
+  - name: "notes-site"
+    title: "notes-site"
+    description: "个人笔记库 · a cool offline notes site, maintained with Claude"
+    language: "CSS"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-05-28"
 ---
 
 # TKONIY

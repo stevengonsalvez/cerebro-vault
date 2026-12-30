@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "d1946b21c02e5fa5"
-pushes_per_week: [17, 10, 52, 30, 40, 10, 10, 5, 0, 8, 80, 101, 67]
+pushes_per_week: [17, 12, 56, 41, 24, 12, 7, 5, 0, 8, 83, 118, 57]
 windows:
   "7d":
-    pushes: 90
+    pushes: 66
     distinct_repos: 3
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 256
+    pushes: 266
     distinct_repos: 6
     active_days: 23
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 430
+    pushes: 440
     distinct_repos: 10
     active_days: 58
     repos_not_owned: 1
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 7.4138
+  push_per_day: 7.5862
   repo_per_active_day: 0.1724
   not_owned_ratio: 0.1000
   basename_concentration: 0.1000
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 90
+    pushes: 66
     distinct_repos: 3
-    pushes_per_repo: 30.0000
+    pushes_per_repo: 22.0000
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 256
+    pushes: 266
     distinct_repos: 6
-    pushes_per_repo: 42.6667
+    pushes_per_repo: 44.3333
     active_days: 23
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 430
+    pushes: 440
     distinct_repos: 10
-    pushes_per_repo: 43.0000
+    pushes_per_repo: 44.0000
     active_days: 58
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -141,6 +141,6 @@ repos:
 
 # ErwannRobin
 
-430 pushes across 10 repositories on 58 active days in the last 90 days of public GitHub push activity.
+440 pushes across 10 repositories on 58 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ErwannRobin

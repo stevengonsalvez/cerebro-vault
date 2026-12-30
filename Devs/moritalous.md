@@ -8,11 +8,11 @@ provenance_repos:
   - "anthropics/anthropic-sdk-python"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [1, 0, 3, 1, 2, 0, 0, 8, 2, 10, 3, 0, 0]
+pushes_per_week: [1, 0, 3, 2, 1, 0, 0, 8, 2, 10, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,59 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "kiro-factory-on-agentcore"
+    title: "kiro-factory-on-agentcore"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "mastra-factory-sandbox"
+    title: "mastra-factory-sandbox"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "mastra-factory-server"
+    title: "mastra-factory-server"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "core2-m220-printer"
+    title: "core2-m220-printer"
+    description: "Print Markdown content to a Bluetooth thermal printer from an M5Stack Core2 for AWS"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-07-15"
+  - name: "lwa-fastapi-middleware-bedrock-agent"
+    title: "lwa-fastapi-middleware-bedrock-agent"
+    description: "FastAPI Middleware for \"Agents for Amazon Bedrock\""
+    language: "Python"
+    topics:
+      - "aws"
+      - "bedrock"
+      - "fastapi"
+      - "lambda"
+    stars_fact: 8
+    first_seen: null
+    last_push: "2024-01-26"
+  - name: "claude-code-factory-manual-sample"
+    title: "claude-code-factory-manual-sample"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-07"
 ---
 
 # moritalous

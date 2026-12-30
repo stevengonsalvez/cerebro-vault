@@ -8,23 +8,23 @@ provenance_repos:
   - "volcengine/OpenViking"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "876fe6c1edb8596c"
-pushes_per_week: [3, 16, 48, 32, 34, 21, 17, 24, 26, 40, 51, 50, 20]
+pushes_per_week: [0, 27, 39, 40, 25, 24, 16, 27, 29, 37, 49, 58, 11]
 windows:
   "7d":
-    pushes: 25
+    pushes: 19
     distinct_repos: 2
     active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 167
+    pushes: 170
     distinct_repos: 9
-    active_days: 21
+    active_days: 22
     repos_not_owned: 8
     not_owned_basenames: 1
     not_owned_owners: 8
@@ -65,18 +65,18 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 25
+    pushes: 19
     distinct_repos: 2
-    pushes_per_repo: 12.5000
+    pushes_per_repo: 9.5000
     active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 167
+    pushes: 170
     distinct_repos: 9
-    pushes_per_repo: 18.5556
-    active_days: 21
+    pushes_per_repo: 18.8889
+    active_days: 22
     repos_not_owned: 8
     not_owned_basenames: 1
     not_owned_owners: 8
@@ -92,7 +92,39 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 55 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "openviking-browser-extension"
+    title: "openviking-browser-extension"
+    description: "Browser extension for saving the current page URL to OpenViking resources"
+    language: "HTML"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-07-03"
+  - name: "qin-ctx"
+    title: "qin-ctx"
+    description: "Profile README"
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-27"
+  - name: "openviking-blog"
+    title: "openviking-blog"
+    description: "Standalone OpenViking blog site"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-06-15"
+  - name: "github-feishu-topic-sync"
+    title: "github-feishu-topic-sync"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-03-25"
 ---
 
 # qin-ctx

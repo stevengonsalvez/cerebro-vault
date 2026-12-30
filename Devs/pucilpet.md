@@ -8,8 +8,8 @@ provenance_repos:
   - "AgriciDaniel/claude-seo"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4f795faf4eede06c"
 pushes_per_week: [1, 1, 0, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0]
@@ -76,7 +76,75 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "crawlgraph-mcp"
+    title: "crawlgraph-mcp"
+    description: "MCP server for the CrawlGraph backlink-intelligence API (Common Crawl webgraph). Backlink lookups + competitor gap analysis for Claude, Cursor, Cline, and any MCP client."
+    language: "JavaScript"
+    topics:
+      - "agent-skills"
+      - "ahrefs-alternative"
+      - "backlink-analysis"
+      - "backlinks"
+      - "claude"
+      - "claude-code-plugin"
+      - "common-crawl"
+      - "cursor"
+      - "cursor-plugin"
+      - "gap-analysis"
+      - "gemini-cli-extension"
+      - "hyperlink-graph"
+      - "mcp"
+      - "mcp-server"
+      - "model-context-protocol"
+      - "seo"
+      - "webgraph"
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-11-19"
+  - name: "verifiedpricing-agent-clients"
+    title: "verifiedpricing-agent-clients"
+    description: "Source-cited SaaS pricing for AI agents: REST, CLI, hosted MCP and competitor price comparisons."
+    language: "Python"
+    topics:
+      - "ai-agents"
+      - "cli"
+      - "mcp"
+      - "model-context-protocol"
+      - "price-comparison"
+      - "pricing"
+      - "saas"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-14"
+  - name: "linkcensus-agent-clients"
+    title: "linkcensus-agent-clients"
+    description: "Python CLI and local MCP clients for LinkCensus - release candidate"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-14"
+  - name: "crawlgraph-datasets"
+    title: "crawlgraph-datasets"
+    description: "Open datasets from Common Crawl's hyperlink graph: which domains link to every major tool in a category. By crawlgraph.com"
+    language: null
+    topics:
+      - "ahrefs-alternative"
+      - "backlink-analysis"
+      - "backlinks"
+      - "common-crawl"
+      - "crm"
+      - "dataset"
+      - "hyperlink-graph"
+      - "link-building"
+      - "open-data"
+      - "seo"
+      - "seo-tools"
+      - "webgraph"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
 ---
 
 # pucilpet

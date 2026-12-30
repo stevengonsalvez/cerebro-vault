@@ -8,11 +8,11 @@ provenance_repos:
   - "AstrBotDevs/AstrBot"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [5, 0, 1, 13, 10, 2, 1, 0, 0, 0, 2, 0, 0]
+pushes_per_week: [1, 0, 3, 13, 8, 2, 1, 0, 0, 2, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 34
+    pushes: 30
     distinct_repos: 6
-    active_days: 15
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.2667
-  repo_per_active_day: 0.4000
+  push_per_day: 2.1429
+  repo_per_active_day: 0.4286
   not_owned_ratio: 0.0000
   basename_concentration: 0.1667
   shapes: []
@@ -65,22 +65,70 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 34
+    pushes: 30
     distinct_repos: 6
-    pushes_per_repo: 5.6667
-    active_days: 15
+    pushes_per_repo: 5.0000
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "astrbot_plugin_Favour_Ultra"
+    title: "astrbot_plugin_Favour_Ultra"
+    description: "好感度/亲密关系插件。比目前所有好感度插件都要更加完善，具备自然衰减、主动搭话、查询权限配置等功能，使用数据库存储，读取速度更快"
+    language: "Python"
+    topics: []
+    stars_fact: 48
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "astrbot_plugin_splitter"
+    title: "astrbot_plugin_splitter"
+    description: "优化消息分段体验，方便小白操作，并添加更多分段配置（如图片跟随等）"
+    language: "Python"
+    topics: []
+    stars_fact: 54
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "nuomicici"
+    title: "nuomicici"
+    description: "无营养的自我介绍仓库"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-03"
+  - name: "astrbot_plugin_AtTool"
+    title: "astrbot_plugin_AtTool"
+    description: "[仅aiocqhttp]@工具，提供给LLM在兼顾上下文的同时可以@用户"
+    language: "Python"
+    topics: []
+    stars_fact: 19
+    first_seen: null
+    last_push: "2026-10-24"
+  - name: "astrbot_plugin_auto_ban_new"
+    title: "astrbot_plugin_auto_ban_new"
+    description: "去，把那些进群不看公告群规就开始叽叽喳喳的的嘴巴捂上！"
+    language: "Python"
+    topics: []
+    stars_fact: 12
+    first_seen: null
+    last_push: "2026-10-18"
+  - name: "astrbot-plugin-choulaopo"
+    title: "astrbot-plugin-choulaopo"
+    description: "一个简单的 AstrBot 插件，允许群友抽取另一个群友作为自己的老婆，可自定义次数限制。"
+    language: "Python"
+    topics: []
+    stars_fact: 13
+    first_seen: null
+    last_push: "2026-02-02"
 ---
 
 # nuomicici
 
-34 pushes across 6 repositories on 15 active days in the last 90 days of public GitHub push activity.
+30 pushes across 6 repositories on 14 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nuomicici

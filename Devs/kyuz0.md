@@ -9,14 +9,14 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [12, 8, 10, 11, 29, 18, 7, 33, 49, 73, 26, 25, 19]
+pushes_per_week: [9, 12, 6, 11, 29, 19, 8, 35, 57, 62, 26, 24, 20]
 windows:
   "7d":
-    pushes: 29
-    distinct_repos: 8
+    pushes: 20
+    distinct_repos: 7
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 320
+    pushes: 318
     distinct_repos: 24
     active_days: 68
     repos_not_owned: 3
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.7059
+  push_per_day: 4.6765
   repo_per_active_day: 0.3529
   not_owned_ratio: 0.1250
   basename_concentration: 0.0833
@@ -49,9 +49,9 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 29
-    distinct_repos: 8
-    pushes_per_repo: 3.6250
+    pushes: 20
+    distinct_repos: 7
+    pushes_per_repo: 2.8571
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 320
+    pushes: 318
     distinct_repos: 24
-    pushes_per_repo: 13.3333
+    pushes_per_repo: 13.2500
     active_days: 68
     repos_not_owned: 3
     not_owned_basenames: 3
@@ -129,6 +129,6 @@ repos:
 
 # kyuz0
 
-320 pushes across 24 repositories on 68 active days in the last 90 days of public GitHub push activity.
+318 pushes across 24 repositories on 68 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kyuz0

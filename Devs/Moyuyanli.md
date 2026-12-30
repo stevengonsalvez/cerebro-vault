@@ -8,11 +8,11 @@ provenance_repos:
   - "AstrBotDevs/AstrBot"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [0, 4, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 4, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "HuYanEconomy"
+    title: "HuYanEconomy"
+    description: "壶言经济"
+    language: "Kotlin"
+    topics: []
+    stars_fact: 11
+    first_seen: null
+    last_push: "2026-11-06"
+  - name: "Overflow-platform-official"
+    title: "Overflow-platform-official"
+    description: null
+    language: "Kotlin"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-08-18"
+  - name: "HuYanSession"
+    title: "HuYanSession"
+    description: "简单的基于mirai-console的插件"
+    language: "Java"
+    topics: []
+    stars_fact: 36
+    first_seen: null
+    last_push: "2026-07-16"
+  - name: "HuYanAuthorize"
+    title: "HuYanAuthorize"
+    description: "壶言权限管理"
+    language: "Kotlin"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2025-12-27"
+  - name: "Ethereal"
+    title: "Ethereal"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-12-17"
+  - name: "NaturalBreath"
+    title: "NaturalBreath"
+    description: null
+    language: "Java"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-12-16"
 ---
 
 # Moyuyanli

@@ -8,28 +8,28 @@ provenance_repos:
   - "apache/maka"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [12, 8, 6, 7, 18, 2, 0, 2, 0, 0, 0, 29, 13]
+pushes_per_week: [9, 8, 6, 7, 19, 1, 0, 2, 0, 0, 0, 29, 15]
 windows:
   "7d":
-    pushes: 16
-    distinct_repos: 2
+    pushes: 15
+    distinct_repos: 1
     active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 42
+    pushes: 44
     distinct_repos: 2
-    active_days: 8
+    active_days: 9
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 97
+    pushes: 96
     distinct_repos: 4
     active_days: 30
     repos_not_owned: 2
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.2333
+  push_per_day: 3.2000
   repo_per_active_day: 0.1333
   not_owned_ratio: 0.5000
   basename_concentration: 0.5000
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 16
-    distinct_repos: 2
-    pushes_per_repo: 8.0000
+    pushes: 15
+    distinct_repos: 1
+    pushes_per_repo: 15.0000
     active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 42
+    pushes: 44
     distinct_repos: 2
-    pushes_per_repo: 21.0000
-    active_days: 8
+    pushes_per_repo: 22.0000
+    active_days: 9
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 97
+    pushes: 96
     distinct_repos: 4
-    pushes_per_repo: 24.2500
+    pushes_per_repo: 24.0000
     active_days: 30
     repos_not_owned: 2
     not_owned_basenames: 1
@@ -76,11 +76,64 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "awesome_llm_benchmark"
+    title: "awesome_llm_benchmark"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-06-15"
+  - name: "info_collect"
+    title: "info_collect"
+    description: "一个基于 Python 和 Flask 构建的信息收集工具，用于自动聚合来自多个主流网站的文章。该工具支持关键词检索、查看文章来源、每日推荐最热文章，并提供友好的用户界面。通过插件化设计，您可以轻松扩展和集成更多的数据源。"
+    language: "Python"
+    topics:
+      - "collection"
+      - "news"
+      - "wiki"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2024-12-26"
+  - name: "local_code_agent"
+    title: "local_code_agent"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-07-09"
+  - name: "llm-demo"
+    title: "llm-demo"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2025-02-07"
+  - name: "gpu_resource_calculator"
+    title: "gpu_resource_calculator"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2024-10-02"
+  - name: "liugddx"
+    title: "liugddx"
+    description: "Config files for my GitHub profile."
+    language: null
+    topics:
+      - "config"
+      - "github-config"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2024-11-10"
 ---
 
 # liugddx
 
-97 pushes across 4 repositories on 30 active days in the last 90 days of public GitHub push activity.
+96 pushes across 4 repositories on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/liugddx

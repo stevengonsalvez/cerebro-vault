@@ -8,16 +8,16 @@ provenance_repos:
   - "agavra/tuicr"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [4, 7, 52, 47, 11, 4, 0, 6, 3, 19, 4, 3, 4]
+pushes_per_week: [9, 1, 58, 41, 12, 3, 3, 4, 2, 19, 5, 3, 3]
 windows:
   "7d":
-    pushes: 6
+    pushes: 4
     distinct_repos: 3
-    active_days: 3
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 164
+    pushes: 163
     distinct_repos: 18
-    active_days: 33
+    active_days: 32
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.9697
-  repo_per_active_day: 0.5455
+  push_per_day: 5.0938
+  repo_per_active_day: 0.5625
   not_owned_ratio: 0.0000
   basename_concentration: 0.0556
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 6
+    pushes: 4
     distinct_repos: 3
-    pushes_per_repo: 2.0000
-    active_days: 3
+    pushes_per_repo: 1.3333
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,22 +65,93 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 164
+    pushes: 163
     distinct_repos: 18
-    pushes_per_repo: 9.1111
-    active_days: 33
+    pushes_per_repo: 9.0556
+    active_days: 32
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 33 active days in 90d — pass"
+  - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "RxGithub"
+    title: "RxGithub"
+    description: "An example of MVVM using RxSwift and Swinject (DI)"
+    language: "Swift"
+    topics:
+      - "dependency-injection"
+      - "firebase"
+      - "github-api"
+      - "ios"
+      - "mvvm"
+      - "rxswift"
+      - "swift"
+      - "swinject"
+    stars_fact: 121
+    first_seen: null
+    last_push: "2019-09-16"
+  - name: "dotfiles"
+    title: "dotfiles"
+    description: "macOS terminal setup: zsh + oh-my-zsh, ghostty, herdr, LazyVim — stow-managed"
+    language: "Lua"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-28"
+  - name: "visor"
+    title: "visor"
+    description: "A terminal dashboard your coding agent sets up: PRs, Jira, calendar and anything else, with Plugins in any language."
+    language: "Go"
+    topics:
+      - "ai-agents"
+      - "bubbletea"
+      - "claude-code"
+      - "cli"
+      - "dashboard"
+      - "developer-tools"
+      - "go"
+      - "golang"
+      - "herdr"
+      - "herdr-plugin"
+      - "macos"
+      - "productivity"
+      - "terminal"
+      - "terminal-dashboard"
+      - "tui"
+    stars_fact: 15
+    first_seen: null
+    last_push: "2026-12-11"
+  - name: "pullfather"
+    title: "pullfather"
+    description: "macOS menu bar app for GitHub pull requests. It's not personal. It's just business logic."
+    language: "Swift"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-27"
+  - name: "homebrew-tap"
+    title: "homebrew-tap"
+    description: "Homebrew tap for personal tools"
+    language: "Ruby"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-27"
+  - name: "shepherd"
+    title: "shepherd"
+    description: "A cute macOS desktop companion for coding agents in Herdr."
+    language: "Swift"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-08"
 ---
 
 # oronbz
 
-164 pushes across 18 repositories on 33 active days in the last 90 days of public GitHub push activity.
+163 pushes across 18 repositories on 32 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/oronbz

@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [2, 0, 0, 4, 8, 153, 24, 207, 6, 86, 24, 5, 4]
+pushes_per_week: [0, 0, 0, 6, 13, 146, 52, 183, 2, 87, 24, 8, 0]
 windows:
   "7d":
     pushes: 4
@@ -23,23 +23,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 121
+    pushes: 119
     distinct_repos: 24
-    active_days: 17
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 523
+    pushes: 521
     distinct_repos: 28
-    active_days: 41
+    active_days: 40
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 12.7561
-  repo_per_active_day: 0.6829
+  push_per_day: 13.0250
+  repo_per_active_day: 0.7000
   not_owned_ratio: 0.0357
   basename_concentration: 0.0357
   shapes: []
@@ -58,24 +58,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 121
+    pushes: 119
     distinct_repos: 24
-    pushes_per_repo: 5.0417
-    active_days: 17
+    pushes_per_repo: 4.9583
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 523
+    pushes: 521
     distinct_repos: 28
-    pushes_per_repo: 18.6786
-    active_days: 41
+    pushes_per_repo: 18.6071
+    active_days: 40
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "herdr-adam"
@@ -171,6 +171,6 @@ repos:
 
 # adembilge
 
-523 pushes across 28 repositories on 41 active days in the last 90 days of public GitHub push activity.
+521 pushes across 28 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/adembilge

@@ -8,11 +8,11 @@ provenance_repos:
   - "abhigyanpatwari/GitNexus"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [22, 5, 15, 26, 1, 1, 0, 0, 2, 1, 0, 0, 6]
+pushes_per_week: [24, 11, 7, 27, 0, 1, 0, 0, 2, 1, 0, 0, 6]
 windows:
   "7d":
     pushes: 6
@@ -76,7 +76,76 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "Enterprise-Financial-Knowledge-RAG-System"
+    title: "Enterprise-Financial-Knowledge-RAG-System"
+    description: "Financial research API for SEC 10-Ks with BM25 and BGE hybrid search, inline XBRL calculations, direct source citations and a local review dashboard."
+    language: "Python"
+    topics:
+      - "bm25"
+      - "docker"
+      - "fastapi"
+      - "generative-ai"
+      - "hybrid-search"
+      - "nlp"
+      - "qdrant"
+      - "rag"
+      - "redis"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-22"
+  - name: "vavetek-navigation-agent"
+    title: "vavetek-navigation-agent"
+    description: "Simulated 3D navigation agent with model-selected planning tools, continuous path validation, session replanning and offline tests."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "opsreplay"
+    title: "opsreplay"
+    description: "Evaluate asynchronous AI agents against CRM state and outbox effects. LangGraph, MCP, fault injection and a live Cloudflare demo."
+    language: "Python"
+    topics:
+      - "agent-evaluation"
+      - "ai-agents"
+      - "asyncio"
+      - "cloudflare-pages"
+      - "fastapi"
+      - "fault-injection"
+      - "langgraph"
+      - "model-context-protocol"
+      - "multi-agent-systems"
+      - "openrouter"
+      - "python"
+      - "sqlite"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "viscan-opg"
+    title: "viscan-opg"
+    description: "Dental OPG finding detector and CBCT segmentation assistant for dentist review - Faster R-CNN on DENTEX, per-finding FDI tooth numbers, CPU FastAPI service, 4-page technical report. Not a diagnosis."
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-28"
+  - name: "obsidian-vault-rag-assistant"
+    title: "obsidian-vault-rag-assistant"
+    description: "Obsidian Vault RAG Knowledge Assistant: local MiniLM embeddings + numpy retrieval, measured eval harness (recall@5 0.960), Claude or any OpenAI-compatible model, agentic tool loop"
+    language: "Python"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-09-16"
+  - name: "viscan-opg-public"
+    title: "viscan-opg-public"
+    description: "Public review copy of the Viscan OPG submission (source: surendra902/viscan-opg)"
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-26"
 ---
 
 # surendra902

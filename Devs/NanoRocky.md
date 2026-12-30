@@ -8,37 +8,37 @@ provenance_repos:
   - "AstrBotDevs/AstrBot"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [0, 4, 16, 4, 0, 4, 2, 6, 1, 0, 0, 6, 2]
+pushes_per_week: [0, 6, 15, 3, 0, 4, 2, 6, 1, 0, 0, 8, 2]
 windows:
   "7d":
-    pushes: 2
-    distinct_repos: 2
-    active_days: 1
+    pushes: 4
+    distinct_repos: 3
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 8
-    distinct_repos: 2
-    active_days: 3
+    pushes: 10
+    distinct_repos: 3
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 45
+    pushes: 47
     distinct_repos: 8
-    active_days: 19
+    active_days: 20
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.3684
-  repo_per_active_day: 0.4211
+  push_per_day: 2.3500
+  repo_per_active_day: 0.4000
   not_owned_ratio: 0.1250
   basename_concentration: 0.2500
   shapes: []
@@ -49,38 +49,86 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
-    distinct_repos: 2
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 4
+    distinct_repos: 3
+    pushes_per_repo: 1.3333
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 8
-    distinct_repos: 2
-    pushes_per_repo: 4.0000
-    active_days: 3
+    pushes: 10
+    distinct_repos: 3
+    pushes_per_repo: 3.3333
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 45
+    pushes: 47
     distinct_repos: 8
-    pushes_per_repo: 5.6250
-    active_days: 19
+    pushes_per_repo: 5.8750
+    active_days: 20
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "meow_bili_selection"
+    title: "meow_bili_selection"
+    description: null
+    language: "Vue"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "random-fursuit-friday"
+    title: "random-fursuit-friday"
+    description: "随机毛五 API"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-01-27"
+  - name: "NanoRocky"
+    title: "NanoRocky"
+    description: "啊吧啊吧啊吧~"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-30"
+  - name: "DG-Agent"
+    title: "DG-Agent"
+    description: "Web-based AI agent for DG-Lab Coyote device."
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-07-24"
+  - name: "QMusicCookieRefresh"
+    title: "QMusicCookieRefresh"
+    description: "企鹅音乐的 Cookie 刷新示例方案"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2025-10-09"
+  - name: "AzureSpeechAPI-by-PHP"
+    title: "AzureSpeechAPI-by-PHP"
+    description: "以 php 实现的 Azure 文本转语音 api 示例"
+    language: "PHP"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2024-11-12"
 ---
 
 # NanoRocky
 
-45 pushes across 8 repositories on 19 active days in the last 90 days of public GitHub push activity.
+47 pushes across 8 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/NanoRocky

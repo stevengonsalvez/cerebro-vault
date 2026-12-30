@@ -8,11 +8,11 @@ provenance_repos:
   - "AgriciDaniel/claude-seo"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4f795faf4eede06c"
-pushes_per_week: [0, 7, 0, 5, 1, 4, 3, 0, 2, 0, 2, 5, 1]
+pushes_per_week: [0, 7, 0, 5, 1, 6, 1, 0, 2, 0, 5, 2, 1]
 windows:
   "7d":
     pushes: 1
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "attachment-os-mcp"
+    title: "attachment-os-mcp"
+    description: "Attachment OS MCP server (Next.js on Vercel, Neon Postgres + Neon Auth, guest sessions)"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-19"
+  - name: "brand-kit-os-plugin"
+    title: "brand-kit-os-plugin"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-12"
+  - name: "brand-kit-os-plugin-leafpad"
+    title: "brand-kit-os-plugin-leafpad"
+    description: "This is the plugin that we are using for generating content with Brand Kit OS and Leafpad within Claude using both MCP servers"
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
+  - name: "brand-kit-os-mcp"
+    title: "brand-kit-os-mcp"
+    description: "Brand Kit OS MCP — 76 tools that give ChatGPT, Claude, and Cursor structured, governed access to your brand voice, audience, personas, and guidelines so AI output stays on-brand. Remote server, OAuth, free plan available."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "gtm-os"
+    title: "gtm-os"
+    description: "An AI-native go-to-market engine as an installable Claude Code plugin. Signal-based sourcing, tiered enrichment, research-grounded personalization, and a quality gate before anything sends — configurable to your own CRM, Airtable, and Apify instances. Noncommercial license."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "yuno-testNic"
+    title: "yuno-testNic"
+    description: "The test use case for Yuno"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-08-06"
 ---
 
 # NicT89

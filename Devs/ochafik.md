@@ -8,11 +8,11 @@ provenance_repos:
   - "anthropics/knowledge-work-plugins"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "2d6ba8fc0269fd52"
-pushes_per_week: [10, 1, 0, 12, 25, 2, 0, 0, 0, 1, 2, 4, 0]
+pushes_per_week: [9, 1, 0, 12, 26, 1, 0, 0, 1, 1, 5, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 57
+    pushes: 56
     distinct_repos: 8
-    active_days: 15
+    active_days: 14
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.8000
-  repo_per_active_day: 0.5333
+  push_per_day: 4.0000
+  repo_per_active_day: 0.5714
   not_owned_ratio: 0.3750
   basename_concentration: 0.2500
   shapes: []
@@ -65,22 +65,62 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 57
+    pushes: 56
     distinct_repos: 8
-    pushes_per_repo: 7.1250
-    active_days: 15
+    pushes_per_repo: 7.0000
+    active_days: 14
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "nabab"
+    title: "nabab"
+    description: "Bayesian network engine that supports arbitrary networks (reads XMLBIF files) and exact inference (with or without evidence)"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-02"
+  - name: "LibCL"
+    title: "LibCL"
+    description: "Library of shared OpenCL code that can be reused between different binding libraries. Uses StringTemplate templates."
+    language: null
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2011-02-05"
+  - name: "homebrew-llama.cpp"
+    title: "homebrew-llama.cpp"
+    description: "Homebrew Tap for llama.cpp"
+    language: "Ruby"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-03-02"
+  - name: "talk"
+    title: "talk"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-02-11"
+  - name: "webtop-mcp"
+    title: "webtop-mcp"
+    description: "MCP for (webtop) dockerized desktop environments (chrome devtools + debugger + computer use)"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-02-06"
 ---
 
 # ochafik
 
-57 pushes across 8 repositories on 15 active days in the last 90 days of public GitHub push activity.
+56 pushes across 8 repositories on 14 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ochafik

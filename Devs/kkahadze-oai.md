@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "0388a4f55f4206c8"
   - "04567b42b2d69636"
@@ -71,7 +71,7 @@ provenance:
   - "f810fa430d585988"
   - "f8edf485bd740dbb"
   - "fdbc306787800d20"
-pushes_per_week: [2, 1, 5, 0, 6, 0, 0, 0, 3, 1, 0, 0, 0]
+pushes_per_week: [0, 1, 5, 0, 6, 0, 0, 0, 3, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -88,18 +88,18 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 18
-    distinct_repos: 6
-    active_days: 7
-    repos_not_owned: 6
-    not_owned_basenames: 4
-    not_owned_owners: 4
+    pushes: 16
+    distinct_repos: 5
+    active_days: 6
+    repos_not_owned: 5
+    not_owned_basenames: 3
+    not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.5714
-  repo_per_active_day: 0.8571
+  push_per_day: 2.6667
+  repo_per_active_day: 0.8333
   not_owned_ratio: 1.0000
-  basename_concentration: 0.5000
+  basename_concentration: 0.6000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -124,16 +124,16 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 18
-    distinct_repos: 6
-    pushes_per_repo: 3.0000
-    active_days: 7
-    repos_not_owned: 6
-    not_owned_basenames: 4
-    not_owned_owners: 4
+    pushes: 16
+    distinct_repos: 5
+    pushes_per_repo: 3.2000
+    active_days: 6
+    repos_not_owned: 5
+    not_owned_basenames: 3
+    not_owned_owners: 3
 reasons:
   - "provenance: 60 vault signal(s) — pass"
-  - "activity: 7 active days in 90d — pass"
+  - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "argo"
@@ -156,6 +156,6 @@ repos:
 
 # kkahadze-oai
 
-18 pushes across 6 repositories on 7 active days in the last 90 days of public GitHub push activity.
+16 pushes across 5 repositories on 6 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kkahadze-oai

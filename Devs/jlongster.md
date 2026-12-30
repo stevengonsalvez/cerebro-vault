@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [26, 42, 156, 80, 165, 30, 23, 31, 18, 126, 71, 133, 46]
+pushes_per_week: [26, 50, 164, 133, 93, 39, 19, 33, 33, 104, 114, 97, 56]
 windows:
   "7d":
-    pushes: 52
+    pushes: 63
     distinct_repos: 5
     active_days: 7
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
   "30d":
-    pushes: 380
+    pushes: 397
     distinct_repos: 12
-    active_days: 25
+    active_days: 26
     repos_not_owned: 10
     not_owned_basenames: 7
     not_owned_owners: 4
   "90d":
-    pushes: 947
+    pushes: 961
     distinct_repos: 24
     active_days: 72
     repos_not_owned: 16
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 13.1528
+  push_per_day: 13.3472
   repo_per_active_day: 0.3333
   not_owned_ratio: 0.6667
   basename_concentration: 0.1667
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 52
+    pushes: 63
     distinct_repos: 5
-    pushes_per_repo: 10.4000
+    pushes_per_repo: 12.6000
     active_days: 7
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
   "30d":
-    pushes: 380
+    pushes: 397
     distinct_repos: 12
-    pushes_per_repo: 31.6667
-    active_days: 25
+    pushes_per_repo: 33.0833
+    active_days: 26
     repos_not_owned: 10
     not_owned_basenames: 7
     not_owned_owners: 4
   "90d":
-    pushes: 947
+    pushes: 961
     distinct_repos: 24
-    pushes_per_repo: 39.4583
+    pushes_per_repo: 40.0417
     active_days: 72
     repos_not_owned: 16
     not_owned_basenames: 10
@@ -129,6 +129,6 @@ repos:
 
 # jlongster
 
-947 pushes across 24 repositories on 72 active days in the last 90 days of public GitHub push activity.
+961 pushes across 24 repositories on 72 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jlongster

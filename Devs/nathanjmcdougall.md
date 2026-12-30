@@ -8,8 +8,8 @@ provenance_repos:
   - "astral-sh/uv"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "30e283a9b3f70e35"
 pushes_per_week: [0, 0, 0, 20, 9, 1, 0, 0, 0, 0, 6, 0, 0]
@@ -76,7 +76,63 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "geospatial-wheels-index"
+    title: "geospatial-wheels-index"
+    description: "A PEP503 compliant package index for cgohlke/geospatial-wheels Windows GIS wheel files"
+    language: "Python"
+    topics:
+      - "gis"
+      - "index"
+      - "pep503"
+      - "pip"
+      - "python"
+      - "uv"
+      - "wheels"
+      - "windows"
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-11-19"
+  - name: "nathanjmcdougall"
+    title: "nathanjmcdougall"
+    description: "ego"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-08-10"
+  - name: "uoa-med-personal-timetable"
+    title: "uoa-med-personal-timetable"
+    description: "A utility for creating personalized iCalendar files for UoA Med students."
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-06-09"
+  - name: "rust-learning"
+    title: "rust-learning"
+    description: "Toy examples of Rust code, following the book \"The Rust Programming Language\" by Klabnik et al."
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-03-24"
+  - name: "pinsight"
+    title: "pinsight"
+    description: "A CLI for summarizing a pins board using the Posit pins framework."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-07-28"
+  - name: "uv-precommit-deptry-test"
+    title: "uv-precommit-deptry-test"
+    description: "Trying to configure `deptry` as a pre-commit hook to run on pre-commit.ci using uv"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2024-09-15"
 ---
 
 # nathanjmcdougall

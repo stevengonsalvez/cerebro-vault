@@ -8,11 +8,11 @@ provenance_repos:
   - "agentscope-ai/QwenPaw"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [0, 24, 2, 1, 4, 0, 0, 2, 0, 2, 0, 0, 1]
+pushes_per_week: [0, 24, 2, 3, 2, 0, 0, 2, 0, 2, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -76,7 +76,57 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "dsh-openviking-plugin"
+    title: "dsh-openviking-plugin"
+    description: "Unified OpenViking DSH plugin with settings status page, /ov command, auto-capture, and task recovery."
+    language: "JavaScript"
+    topics:
+      - "dsh-plugin"
+      - "openviking"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-28"
+  - name: "dsh-visualizer"
+    title: "dsh-visualizer"
+    description: "DSH 插件：把 ```viz 代码围栏渲染成对话内、跟随主题的 HTML/SVG 可视化。"
+    language: "JavaScript"
+    topics:
+      - "dsh-plugin"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-28"
+  - name: "blockcache"
+    title: "blockcache"
+    description: "机械盘加速（BlockCache）：Windows 块级只读缓存驱动 + 整盘缓存管理界面（PowerShell/WPF，测试签名预览版 v1.0.2）"
+    language: "PowerShell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-22"
+  - name: "qwenpaw-plugin-channel-status-notifier"
+    title: "qwenpaw-plugin-channel-status-notifier"
+    description: "QwenPaw plugin: IM online/offline notifications when the app starts, stops, or the channel drops"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "dsh-desktop-linux"
+    title: "dsh-desktop-linux"
+    description: "Linux desktop shell for DeepSeek Harness — standalone window, tray LED (done/ask/fail), 60fps breathing bar, self-signed cookie auth, autostart, GitHub auto-update"
+    language: "JavaScript"
+    topics:
+      - "deepseek"
+      - "desktop-app"
+      - "dsh"
+      - "dsh-plugin"
+      - "electron"
+      - "linux"
+      - "system-tray"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-18"
 ---
 
 # TerebiSAMA

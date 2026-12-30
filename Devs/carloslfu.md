@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "fb0827c68cc0b5d0"
-pushes_per_week: [105, 7, 10, 99, 74, 1, 18, 24, 27, 8, 1, 0, 0]
+pushes_per_week: [93, 8, 11, 123, 47, 0, 21, 28, 25, 3, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 15
-    distinct_repos: 4
-    active_days: 5
+    pushes: 14
+    distinct_repos: 3
+    active_days: 4
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
+  "90d":
+    pushes: 360
+    distinct_repos: 7
+    active_days: 42
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
-  "90d":
-    pushes: 374
-    distinct_repos: 8
-    active_days: 44
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 8.5000
-  repo_per_active_day: 0.1818
-  not_owned_ratio: 0.2500
-  basename_concentration: 0.2500
+  push_per_day: 8.5714
+  repo_per_active_day: 0.1667
+  not_owned_ratio: 0.1429
+  basename_concentration: 0.2857
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 15
-    distinct_repos: 4
-    pushes_per_repo: 3.7500
-    active_days: 5
+    pushes: 14
+    distinct_repos: 3
+    pushes_per_repo: 4.6667
+    active_days: 4
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
+  "90d":
+    pushes: 360
+    distinct_repos: 7
+    pushes_per_repo: 51.4286
+    active_days: 42
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
-  "90d":
-    pushes: 374
-    distinct_repos: 8
-    pushes_per_repo: 46.7500
-    active_days: 44
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 44 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "slotstream"
@@ -163,6 +163,6 @@ repos:
 
 # carloslfu
 
-374 pushes across 8 repositories on 44 active days in the last 90 days of public GitHub push activity.
+360 pushes across 7 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/carloslfu

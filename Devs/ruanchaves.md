@@ -8,8 +8,8 @@ provenance_repos:
   - "AlexsJones/llmfit"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "234088bc43763aa2"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 1, 5, 0, 0, 2]
@@ -76,7 +76,94 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "ruanchaves.github.io"
+    title: "ruanchaves.github.io"
+    description: "Ruan Chaves · Senior Software Engineer, AI/ML. My portfolio, interactive case studies, open-source projects and technical writing."
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "ruanchaves"
+    title: "ruanchaves"
+    description: "Ruan Chaves · Senior Software Engineer, AI/ML. Selected projects, open-source contributions and writing."
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-27"
+  - name: "hashformers"
+    title: "hashformers"
+    description: "Transformer-powered hashtag segmentation with beam search, RRF ensembles, and agent-ready MCP workflows. A scalable alternative to heuristic splitters and massive LLMs."
+    language: "Python"
+    topics:
+      - "deep-learning"
+      - "hashtag-segmentor"
+      - "large-language-models"
+      - "llms"
+      - "natural-language-processing"
+      - "nlp"
+      - "paper"
+      - "segmentation"
+      - "sentiment-analysis"
+      - "sentiment-classification"
+      - "sentiment-polarity"
+      - "spacy"
+      - "spacy-extension"
+      - "spacy-extensions"
+      - "transformers"
+      - "tweet-analysis"
+      - "tweets-classification"
+      - "twitter"
+      - "twitter-sentiment-analysis"
+      - "word-segmentation"
+    stars_fact: 79
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "napolab"
+    title: "napolab"
+    description: "The Natural Portuguese Language Benchmark (Napolab). Stay up to date with the latest advancements in Portuguese language models and their performance across carefully curated Portuguese language tasks."
+    language: "Python"
+    topics:
+      - "benchmarks"
+      - "catalan"
+      - "datasets"
+      - "english"
+      - "galician"
+      - "hate-speech"
+      - "huggingface"
+      - "huggingface-transformers"
+      - "large-language-models"
+      - "nlp"
+      - "portuguese"
+      - "python"
+      - "question-answering"
+      - "semantic-similarity"
+      - "spanish"
+      - "text-simplification"
+      - "textual-entailment"
+      - "transformers"
+    stars_fact: 71
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "elmo"
+    title: "elmo"
+    description: "Supporting code for the paper \"Portuguese Language Models and Word Embeddings: Evaluating on Semantic Similarity Tasks\"."
+    language: "Jupyter Notebook"
+    topics:
+      - "elmo"
+      - "embeddings"
+      - "natural-language-processing"
+      - "natural-language-understanding"
+      - "nlp"
+      - "portuguese"
+      - "portuguese-language"
+      - "semantic-similarity"
+      - "textual-entailment"
+    stars_fact: 11
+    first_seen: null
+    last_push: "2022-12-08"
 ---
 
 # ruanchaves

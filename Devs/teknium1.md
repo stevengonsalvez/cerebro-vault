@@ -11,45 +11,45 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
   - "ec2b8bd43eefd65f"
-pushes_per_week: [689, 549, 654, 850, 534, 689, 678, 290, 557, 956, 1180, 1369, 708]
+pushes_per_week: [779, 515, 658, 956, 382, 857, 504, 307, 781, 734, 1258, 1425, 839]
 windows:
   "7d":
-    pushes: 842
-    distinct_repos: 53
+    pushes: 957
+    distinct_repos: 69
     active_days: 7
-    repos_not_owned: 53
-    not_owned_basenames: 4
-    not_owned_owners: 50
+    repos_not_owned: 69
+    not_owned_basenames: 5
+    not_owned_owners: 66
   "30d":
-    pushes: 4544
-    distinct_repos: 391
+    pushes: 4829
+    distinct_repos: 404
     active_days: 30
-    repos_not_owned: 390
+    repos_not_owned: 403
     not_owned_basenames: 14
-    not_owned_owners: 385
+    not_owned_owners: 398
   "90d":
-    pushes: 9703
-    distinct_repos: 974
+    pushes: 9995
+    distinct_repos: 986
     active_days: 90
-    repos_not_owned: 973
+    repos_not_owned: 985
     not_owned_basenames: 33
-    not_owned_owners: 949
+    not_owned_owners: 961
 automation:
   state: "clear"
-  push_per_day: 107.8111
-  repo_per_active_day: 10.8222
+  push_per_day: 111.0556
+  repo_per_active_day: 10.9556
   not_owned_ratio: 0.9990
-  basename_concentration: 0.8963
+  basename_concentration: 0.8966
   shapes:
     - "high_push_rate"
     - "fork_farm_third_party"
   shape_evidence:
-    - "107.81 pushes per active day over 90d (9703 pushes / 90 active days), above the 15 review line"
-    - "basename concentration 0.8963 (873 of 974 repos share one basename), 973 not owned across 33 basenames — 5 of 5 sampled repos resolved; 5 fork somebody else's repo; upstreams: NousResearch/hermes-agent"
+    - "111.06 pushes per active day over 90d (9995 pushes / 90 active days), above the 15 review line"
+    - "basename concentration 0.8966 (884 of 986 repos share one basename), 985 not owned across 33 basenames — 5 of 5 sampled repos resolved; 5 fork somebody else's repo; upstreams: NousResearch/hermes-agent"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance:
@@ -60,39 +60,39 @@ automation:
     unresolved: 0
     truncated: false
     sampled:
-      - "Adolanium/hermes-agent"
-      - "AllenRobinHubert/hermes-agent"
-      - "AlphaPerseii3000/hermes-agent"
-      - "asmodaydoescoding/hermes-agent"
-      - "axiom-agent-ai/hermes-agent"
+      - "aedelgod/hermes-agent"
+      - "akimonlet/hermes-agent"
+      - "degin/hermes-agent"
+      - "geniok1980/hermes-agent"
+      - "gptnius/hermes-agent"
     upstreams:
       - "NousResearch/hermes-agent"
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 842
-    distinct_repos: 53
-    pushes_per_repo: 15.8868
+    pushes: 957
+    distinct_repos: 69
+    pushes_per_repo: 13.8696
     active_days: 7
-    repos_not_owned: 53
-    not_owned_basenames: 4
-    not_owned_owners: 50
+    repos_not_owned: 69
+    not_owned_basenames: 5
+    not_owned_owners: 66
   "30d":
-    pushes: 4544
-    distinct_repos: 391
-    pushes_per_repo: 11.6215
+    pushes: 4829
+    distinct_repos: 404
+    pushes_per_repo: 11.9530
     active_days: 30
-    repos_not_owned: 390
+    repos_not_owned: 403
     not_owned_basenames: 14
-    not_owned_owners: 385
+    not_owned_owners: 398
   "90d":
-    pushes: 9703
-    distinct_repos: 974
-    pushes_per_repo: 9.9620
+    pushes: 9995
+    distinct_repos: 986
+    pushes_per_repo: 10.1369
     active_days: 90
-    repos_not_owned: 973
+    repos_not_owned: 985
     not_owned_basenames: 33
-    not_owned_owners: 949
+    not_owned_owners: 961
 reasons:
   - "provenance: 2 vault signal(s) — pass"
   - "activity: 90 active days in 90d — pass"
@@ -155,6 +155,6 @@ repos:
 
 # teknium1
 
-9703 pushes across 974 repositories on 90 active days in the last 90 days of public GitHub push activity.
+9995 pushes across 986 repositories on 90 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/teknium1

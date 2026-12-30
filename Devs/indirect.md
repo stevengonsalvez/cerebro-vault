@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,33 +17,33 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [2, 4, 4, 3, 3, 0, 0, 12, 4, 1, 12, 2, 5]
+pushes_per_week: [3, 5, 2, 3, 3, 0, 0, 12, 5, 0, 13, 1, 11]
 windows:
   "7d":
-    pushes: 5
-    distinct_repos: 2
-    active_days: 2
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    pushes: 11
+    distinct_repos: 3
+    active_days: 4
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 20
+    pushes: 26
     distinct_repos: 8
-    active_days: 8
+    active_days: 10
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 3
   "90d":
-    pushes: 52
+    pushes: 58
     distinct_repos: 19
-    active_days: 25
+    active_days: 27
     repos_not_owned: 12
     not_owned_basenames: 10
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 2.0800
-  repo_per_active_day: 0.7600
+  push_per_day: 2.1481
+  repo_per_active_day: 0.7037
   not_owned_ratio: 0.6316
   basename_concentration: 0.1053
   shapes: []
@@ -54,32 +54,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
-    distinct_repos: 2
-    pushes_per_repo: 2.5000
-    active_days: 2
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    pushes: 11
+    distinct_repos: 3
+    pushes_per_repo: 3.6667
+    active_days: 4
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 20
+    pushes: 26
     distinct_repos: 8
-    pushes_per_repo: 2.5000
-    active_days: 8
+    pushes_per_repo: 3.2500
+    active_days: 10
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 3
   "90d":
-    pushes: 52
+    pushes: 58
     distinct_repos: 19
-    pushes_per_repo: 2.7368
-    active_days: 25
+    pushes_per_repo: 3.0526
+    active_days: 27
     repos_not_owned: 12
     not_owned_basenames: 10
     not_owned_owners: 6
 reasons:
   - "provenance: 6 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "feedyour.email"
@@ -135,6 +135,6 @@ repos:
 
 # indirect
 
-52 pushes across 19 repositories on 25 active days in the last 90 days of public GitHub push activity.
+58 pushes across 19 repositories on 27 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/indirect

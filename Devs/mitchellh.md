@@ -8,11 +8,11 @@ provenance_repos:
   - "ghostty-org/ghostty"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "03dc7a9cfb878de8"
-pushes_per_week: [21, 26, 12, 26, 15, 11, 1, 11, 1, 10, 5, 6, 0]
+pushes_per_week: [20, 27, 13, 24, 13, 12, 0, 12, 0, 11, 4, 6, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 3
   "90d":
-    pushes: 145
+    pushes: 142
     distinct_repos: 9
-    active_days: 40
+    active_days: 39
     repos_not_owned: 5
     not_owned_basenames: 2
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 3.6250
-  repo_per_active_day: 0.2250
+  push_per_day: 3.6410
+  repo_per_active_day: 0.2308
   not_owned_ratio: 0.5556
   basename_concentration: 0.4444
   shapes: []
@@ -65,22 +65,80 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 3
   "90d":
-    pushes: 145
+    pushes: 142
     distinct_repos: 9
-    pushes_per_repo: 16.1111
-    active_days: 40
+    pushes_per_repo: 15.7778
+    active_days: 39
     repos_not_owned: 5
     not_owned_basenames: 2
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 40 active days in 90d — pass"
+  - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "vouch"
+    title: "vouch"
+    description: "A community trust management system based on explicit vouches to participate."
+    language: "Nushell"
+    topics: []
+    stars_fact: 5258
+    first_seen: null
+    last_push: "2026-10-11"
+  - name: "nixos-config"
+    title: "nixos-config"
+    description: "My NixOS configurations."
+    language: "Nix"
+    topics: []
+    stars_fact: 3159
+    first_seen: null
+    last_push: "2026-12-11"
+  - name: "libxev"
+    title: "libxev"
+    description: "libxev is a cross-platform, high-performance event loop that provides abstractions for non-blocking IO, timers, events, and more and works on Linux (io_uring or epoll), macOS (kqueue), and Wasm + WASI. Available as both a Zig and C API."
+    language: "Zig"
+    topics:
+      - "async"
+      - "c"
+      - "epoll"
+      - "io-uring"
+      - "kqueue"
+      - "wasi"
+      - "webassembly"
+      - "zig"
+    stars_fact: 3637
+    first_seen: null
+    last_push: "2026-10-20"
+  - name: "zig-graph"
+    title: "zig-graph"
+    description: "Directed graph data structure for Zig"
+    language: "Zig"
+    topics: []
+    stars_fact: 123
+    first_seen: null
+    last_push: "2022-09-13"
+  - name: "zig-overlay"
+    title: "zig-overlay"
+    description: "Nix flake for the Zig compiler."
+    language: "Nix"
+    topics: []
+    stars_fact: 567
+    first_seen: null
+    last_push: "2026-12-25"
+  - name: "go-libghostty"
+    title: "go-libghostty"
+    description: "[Mirror] Go bindings for libghostty-vt. Source of truth: https://tangled.org/mitchellh.com/go-libghostty"
+    language: "Go"
+    topics:
+      - "ghostty"
+      - "libghostty"
+    stars_fact: 172
+    first_seen: null
+    last_push: "2026-12-10"
 ---
 
 # mitchellh
 
-145 pushes across 9 repositories on 40 active days in the last 90 days of public GitHub push activity.
+142 pushes across 9 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mitchellh

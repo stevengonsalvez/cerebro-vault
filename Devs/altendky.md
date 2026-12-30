@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [32, 105, 133, 27, 77, 13, 0, 13, 32, 103, 103, 31, 20]
+pushes_per_week: [37, 114, 115, 34, 70, 12, 1, 13, 45, 99, 93, 33, 18]
 windows:
   "7d":
-    pushes: 22
+    pushes: 18
     distinct_repos: 5
-    active_days: 6
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 271
+    pushes: 268
     distinct_repos: 14
-    active_days: 28
+    active_days: 27
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "90d":
-    pushes: 689
-    distinct_repos: 26
-    active_days: 69
-    repos_not_owned: 6
-    not_owned_basenames: 5
-    not_owned_owners: 4
+    pushes: 684
+    distinct_repos: 25
+    active_days: 68
+    repos_not_owned: 5
+    not_owned_basenames: 4
+    not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 9.9855
-  repo_per_active_day: 0.3768
-  not_owned_ratio: 0.2308
-  basename_concentration: 0.0769
+  push_per_day: 10.0588
+  repo_per_active_day: 0.3676
+  not_owned_ratio: 0.2000
+  basename_concentration: 0.0800
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 22
+    pushes: 18
     distinct_repos: 5
-    pushes_per_repo: 4.4000
-    active_days: 6
+    pushes_per_repo: 3.6000
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 271
+    pushes: 268
     distinct_repos: 14
-    pushes_per_repo: 19.3571
-    active_days: 28
+    pushes_per_repo: 19.1429
+    active_days: 27
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "90d":
-    pushes: 689
-    distinct_repos: 26
-    pushes_per_repo: 26.5000
-    active_days: 69
-    repos_not_owned: 6
-    not_owned_basenames: 5
-    not_owned_owners: 4
+    pushes: 684
+    distinct_repos: 25
+    pushes_per_repo: 27.3600
+    active_days: 68
+    repos_not_owned: 5
+    not_owned_basenames: 4
+    not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 69 active days in 90d — pass"
+  - "activity: 68 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "hamster-mcp"
@@ -154,6 +154,6 @@ repos:
 
 # altendky
 
-689 pushes across 26 repositories on 69 active days in the last 90 days of public GitHub push activity.
+684 pushes across 25 repositories on 68 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/altendky

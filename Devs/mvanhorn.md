@@ -6,6 +6,7 @@ discovered_via_all:
   - "fanout"
   - "vault"
 provenance_repos:
+  - "0x0funky/agent-sprite-forge"
   - "addyosmani/agent-skills"
   - "affaan-m/ECC"
   - "agavra/tuicr"
@@ -17,10 +18,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "234088bc43763aa2"
+  - "359808d7ce0b692e"
   - "4a45ac7a449df20e"
   - "541318303a272608"
   - "b88590c43555a909"
@@ -28,72 +30,72 @@ provenance:
   - "d1946b21c02e5fa5"
   - "dae9f02535f7c22f"
   - "edb3a626875732de"
-pushes_per_week: [375, 2063, 236, 307, 563, 184, 215, 235, 207, 534, 230, 278, 173]
+pushes_per_week: [378, 2082, 213, 362, 480, 200, 211, 256, 255, 481, 207, 288, 193]
 windows:
   "7d":
-    pushes: 178
-    distinct_repos: 99
+    pushes: 206
+    distinct_repos: 116
     active_days: 7
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 1258
-    distinct_repos: 309
+    pushes: 1287
+    distinct_repos: 317
     active_days: 30
-    repos_not_owned: 5
-    not_owned_basenames: 5
-    not_owned_owners: 5
-  "90d":
-    pushes: 5600
-    distinct_repos: 872
-    active_days: 90
-    repos_not_owned: 14
+    repos_not_owned: 6
     not_owned_basenames: 6
-    not_owned_owners: 13
+    not_owned_owners: 6
+  "90d":
+    pushes: 5606
+    distinct_repos: 871
+    active_days: 90
+    repos_not_owned: 15
+    not_owned_basenames: 7
+    not_owned_owners: 14
 automation:
   state: "clear"
-  push_per_day: 62.2222
-  repo_per_active_day: 9.6889
-  not_owned_ratio: 0.0161
+  push_per_day: 62.2889
+  repo_per_active_day: 9.6778
+  not_owned_ratio: 0.0172
   basename_concentration: 0.0069
   shapes:
     - "high_push_rate"
     - "mass_self_repo"
   shape_evidence:
-    - "62.22 pushes per active day over 90d (5600 pushes / 90 active days), above the 15 review line"
-    - "872 distinct repos, 14 not owned (ratio 0.0161), 62.22 pushes per active day"
+    - "62.29 pushes per active day over 90d (5606 pushes / 90 active days), above the 15 review line"
+    - "871 distinct repos, 15 not owned (ratio 0.0172), 62.29 pushes per active day"
   cleared_by: "e01-fixer"
   cleared_on: "2026-08-26"
   fork_provenance: null
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 178
-    distinct_repos: 99
-    pushes_per_repo: 1.7980
+    pushes: 206
+    distinct_repos: 116
+    pushes_per_repo: 1.7759
     active_days: 7
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 1258
-    distinct_repos: 309
-    pushes_per_repo: 4.0712
+    pushes: 1287
+    distinct_repos: 317
+    pushes_per_repo: 4.0599
     active_days: 30
-    repos_not_owned: 5
-    not_owned_basenames: 5
-    not_owned_owners: 5
-  "90d":
-    pushes: 5600
-    distinct_repos: 872
-    pushes_per_repo: 6.4220
-    active_days: 90
-    repos_not_owned: 14
+    repos_not_owned: 6
     not_owned_basenames: 6
-    not_owned_owners: 13
+    not_owned_owners: 6
+  "90d":
+    pushes: 5606
+    distinct_repos: 871
+    pushes_per_repo: 6.4363
+    active_days: 90
+    repos_not_owned: 15
+    not_owned_basenames: 7
+    not_owned_owners: 14
 reasons:
-  - "provenance: 9 vault signal(s) — pass"
+  - "provenance: 10 vault signal(s) — pass"
   - "activity: 90 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
@@ -196,6 +198,6 @@ repos:
 
 # mvanhorn
 
-5600 pushes across 872 repositories on 90 active days in the last 90 days of public GitHub push activity.
+5606 pushes across 871 repositories on 90 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mvanhorn

@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 2, 8, 33, 7, 7]
+pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 2, 20, 25, 3, 9]
 windows:
   "7d":
-    pushes: 8
-    distinct_repos: 4
+    pushes: 9
+    distinct_repos: 3
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 56
-    distinct_repos: 7
-    active_days: 15
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 57
+    pushes: 58
     distinct_repos: 7
     active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
+  "90d":
+    pushes: 59
+    distinct_repos: 7
+    active_days: 17
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.5625
-  repo_per_active_day: 0.4375
+  push_per_day: 3.4706
+  repo_per_active_day: 0.4118
   not_owned_ratio: 0.0000
   basename_concentration: 0.1429
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 8
-    distinct_repos: 4
-    pushes_per_repo: 2.0000
+    pushes: 9
+    distinct_repos: 3
+    pushes_per_repo: 3.0000
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 56
+    pushes: 58
     distinct_repos: 7
-    pushes_per_repo: 8.0000
-    active_days: 15
+    pushes_per_repo: 8.2857
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 57
+    pushes: 59
     distinct_repos: 7
-    pushes_per_repo: 8.1429
-    active_days: 16
+    pushes_per_repo: 8.4286
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "llm-interceptor"
@@ -132,6 +132,6 @@ repos:
 
 # chouzz
 
-57 pushes across 7 repositories on 16 active days in the last 90 days of public GitHub push activity.
+59 pushes across 7 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/chouzz

@@ -8,16 +8,16 @@ provenance_repos:
   - "anthropics/claude-plugins-official"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "02eab667df448997"
-pushes_per_week: [0, 0, 40, 3, 2, 0, 0, 0, 0, 0, 0, 1, 1]
+pushes_per_week: [0, 0, 40, 3, 2, 0, 0, 0, 0, 0, 0, 2, 0]
 windows:
   "7d":
-    pushes: 2
-    distinct_repos: 1
-    active_days: 2
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
-    distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 2
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "weather"
+    title: "weather"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "dotfiles"
+    title: "dotfiles"
+    description: "My dotfiles"
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-07-28"
+  - name: "codeformat"
+    title: "codeformat"
+    description: "A Chrome extension for highlighting blocks of code."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2014-06-25"
+  - name: "facescrape"
+    title: "facescrape"
+    description: "A scraper for the Harvard College Facebook"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2014-08-21"
+  - name: "pebble-bash-completion"
+    title: "pebble-bash-completion"
+    description: "A bash completion script for the Pebble SDK command line tool."
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2015-02-23"
+  - name: "comp-site"
+    title: "comp-site"
+    description: "Crimson Comp Website"
+    language: "CSS"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2014-09-15"
 ---
 
 # samfishman

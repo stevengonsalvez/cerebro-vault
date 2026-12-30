@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [2, 0, 0, 5, 36, 31, 0, 5, 12, 3, 12, 11, 7]
+pushes_per_week: [2, 0, 0, 5, 36, 31, 1, 5, 13, 1, 22, 3, 11]
 windows:
   "7d":
-    pushes: 7
+    pushes: 13
     distinct_repos: 1
-    active_days: 3
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 37
-    distinct_repos: 5
+    pushes: 42
+    distinct_repos: 4
     active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 124
+    pushes: 130
     distinct_repos: 11
-    active_days: 31
+    active_days: 32
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.0000
-  repo_per_active_day: 0.3548
+  push_per_day: 4.0625
+  repo_per_active_day: 0.3438
   not_owned_ratio: 0.0909
   basename_concentration: 0.0909
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 7
+    pushes: 13
     distinct_repos: 1
-    pushes_per_repo: 7.0000
-    active_days: 3
+    pushes_per_repo: 13.0000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 37
-    distinct_repos: 5
-    pushes_per_repo: 7.4000
+    pushes: 42
+    distinct_repos: 4
+    pushes_per_repo: 10.5000
     active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 124
+    pushes: 130
     distinct_repos: 11
-    pushes_per_repo: 11.2727
-    active_days: 31
+    pushes_per_repo: 11.8182
+    active_days: 32
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 31 active days in 90d — pass"
+  - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "promise-list"
@@ -137,6 +137,6 @@ repos:
 
 # edespino
 
-124 pushes across 11 repositories on 31 active days in the last 90 days of public GitHub push activity.
+130 pushes across 11 repositories on 32 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/edespino

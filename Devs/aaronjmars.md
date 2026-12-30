@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [216, 186, 137, 131, 103, 51, 28, 13, 31, 25, 86, 40, 38]
+pushes_per_week: [221, 173, 148, 121, 92, 54, 20, 13, 32, 27, 91, 40, 34]
 windows:
   "7d":
-    pushes: 40
+    pushes: 42
     distinct_repos: 9
     active_days: 7
     repos_not_owned: 8
     not_owned_basenames: 6
     not_owned_owners: 4
   "30d":
-    pushes: 195
-    distinct_repos: 32
+    pushes: 197
+    distinct_repos: 31
     active_days: 27
     repos_not_owned: 21
     not_owned_basenames: 15
     not_owned_owners: 7
   "90d":
-    pushes: 1085
-    distinct_repos: 65
+    pushes: 1066
+    distinct_repos: 64
     active_days: 83
     repos_not_owned: 31
     not_owned_basenames: 19
     not_owned_owners: 14
 automation:
   state: "clear"
-  push_per_day: 13.0723
-  repo_per_active_day: 0.7831
-  not_owned_ratio: 0.4769
-  basename_concentration: 0.1385
+  push_per_day: 12.8434
+  repo_per_active_day: 0.7711
+  not_owned_ratio: 0.4844
+  basename_concentration: 0.1406
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 40
+    pushes: 42
     distinct_repos: 9
-    pushes_per_repo: 4.4444
+    pushes_per_repo: 4.6667
     active_days: 7
     repos_not_owned: 8
     not_owned_basenames: 6
     not_owned_owners: 4
   "30d":
-    pushes: 195
-    distinct_repos: 32
-    pushes_per_repo: 6.0938
+    pushes: 197
+    distinct_repos: 31
+    pushes_per_repo: 6.3548
     active_days: 27
     repos_not_owned: 21
     not_owned_basenames: 15
     not_owned_owners: 7
   "90d":
-    pushes: 1085
-    distinct_repos: 65
-    pushes_per_repo: 16.6923
+    pushes: 1066
+    distinct_repos: 64
+    pushes_per_repo: 16.6562
     active_days: 83
     repos_not_owned: 31
     not_owned_basenames: 19
@@ -191,6 +191,6 @@ repos:
 
 # aaronjmars
 
-1085 pushes across 65 repositories on 83 active days in the last 90 days of public GitHub push activity.
+1066 pushes across 64 repositories on 83 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/aaronjmars

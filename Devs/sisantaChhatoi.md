@@ -8,37 +8,37 @@ provenance_repos:
   - "alibaba/open-code-review"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [0, 0, 1, 0, 0, 0, 0, 1, 7, 8, 45, 22, 12]
+pushes_per_week: [0, 0, 1, 0, 0, 0, 0, 4, 8, 4, 51, 19, 14]
 windows:
   "7d":
-    pushes: 16
+    pushes: 14
     distinct_repos: 2
-    active_days: 6
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 87
+    pushes: 92
     distinct_repos: 3
-    active_days: 19
+    active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 96
+    pushes: 101
     distinct_repos: 3
-    active_days: 23
+    active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.1739
-  repo_per_active_day: 0.1304
+  push_per_day: 4.2083
+  repo_per_active_day: 0.1250
   not_owned_ratio: 0.0000
   basename_concentration: 0.3333
   shapes: []
@@ -49,38 +49,86 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 16
+    pushes: 14
     distinct_repos: 2
-    pushes_per_repo: 8.0000
-    active_days: 6
+    pushes_per_repo: 7.0000
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 87
+    pushes: 92
     distinct_repos: 3
-    pushes_per_repo: 29.0000
-    active_days: 19
+    pushes_per_repo: 30.6667
+    active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 96
+    pushes: 101
     distinct_repos: 3
-    pushes_per_repo: 32.0000
-    active_days: 23
+    pushes_per_repo: 33.6667
+    active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "hoichoi-hackathon-sisanta"
+    title: "hoichoi-hackathon-sisanta"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-23"
+  - name: "TrustMate"
+    title: "TrustMate"
+    description: "A real time cybersecurity agent."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "nvimconfig"
+    title: "nvimconfig"
+    description: "My nvim config for C/ Linux kernel development/ minimal but just enough"
+    language: "Lua"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-05-03"
+  - name: "accountancy_frontend_tauri"
+    title: "accountancy_frontend_tauri"
+    description: "This is the frontend of the accoutancy software desktop app"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-01-22"
+  - name: "accountFriend_backend"
+    title: "accountFriend_backend"
+    description: "This is the backend of the accountFriend desktop application made with django and mysql."
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-04-01"
+  - name: "tuneMasters"
+    title: "tuneMasters"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-02-26"
 ---
 
 # sisantaChhatoi
 
-96 pushes across 3 repositories on 23 active days in the last 90 days of public GitHub push activity.
+101 pushes across 3 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/sisantaChhatoi

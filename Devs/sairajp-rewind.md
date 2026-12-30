@@ -8,11 +8,11 @@ provenance_repos:
   - "agent-substrate/substrate"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [10, 11, 25, 15, 6, 2, 0, 9, 4, 9, 3, 4, 2]
+pushes_per_week: [10, 12, 34, 11, 0, 2, 1, 10, 5, 6, 3, 6, 0]
 windows:
   "7d":
     pushes: 2

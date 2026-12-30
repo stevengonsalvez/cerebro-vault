@@ -10,28 +10,28 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "0b22ca37fd3884c9"
   - "c489e6fb5febf2ab"
-pushes_per_week: [125, 25, 167, 183, 60, 7, 0, 36, 1, 33, 41, 62, 68]
+pushes_per_week: [120, 49, 182, 159, 45, 6, 0, 36, 4, 47, 25, 82, 63]
 windows:
   "7d":
-    pushes: 68
-    distinct_repos: 3
-    active_days: 6
+    pushes: 77
+    distinct_repos: 2
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 204
+    pushes: 220
     distinct_repos: 6
-    active_days: 22
+    active_days: 23
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 808
+    pushes: 818
     distinct_repos: 24
     active_days: 63
     repos_not_owned: 22
@@ -39,7 +39,7 @@ windows:
     not_owned_owners: 10
 automation:
   state: "clear"
-  push_per_day: 12.8254
+  push_per_day: 12.9841
   repo_per_active_day: 0.3810
   not_owned_ratio: 0.9167
   basename_concentration: 0.2917
@@ -51,25 +51,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 68
-    distinct_repos: 3
-    pushes_per_repo: 22.6667
-    active_days: 6
+    pushes: 77
+    distinct_repos: 2
+    pushes_per_repo: 38.5000
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 204
+    pushes: 220
     distinct_repos: 6
-    pushes_per_repo: 34.0000
-    active_days: 22
+    pushes_per_repo: 36.6667
+    active_days: 23
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 808
+    pushes: 818
     distinct_repos: 24
-    pushes_per_repo: 33.6667
+    pushes_per_repo: 34.0833
     active_days: 63
     repos_not_owned: 22
     not_owned_basenames: 16
@@ -140,6 +140,6 @@ repos:
 
 # amondnet
 
-808 pushes across 24 repositories on 63 active days in the last 90 days of public GitHub push activity.
+818 pushes across 24 repositories on 63 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/amondnet

@@ -11,40 +11,40 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4138778ebbc75ba6"
   - "c489e6fb5febf2ab"
   - "dae9f02535f7c22f"
-pushes_per_week: [9, 5, 12, 1, 17, 7, 4, 5, 21, 35, 3, 3, 12]
+pushes_per_week: [6, 9, 6, 8, 10, 7, 4, 5, 30, 26, 3, 4, 14]
 windows:
   "7d":
-    pushes: 12
+    pushes: 15
     distinct_repos: 6
-    active_days: 5
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 71
-    distinct_repos: 15
+    pushes: 72
+    distinct_repos: 13
     active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 134
-    distinct_repos: 26
+    pushes: 132
+    distinct_repos: 25
     active_days: 31
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.3226
-  repo_per_active_day: 0.8387
+  push_per_day: 4.2581
+  repo_per_active_day: 0.8065
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0385
+  basename_concentration: 0.0400
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -53,25 +53,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 12
+    pushes: 15
     distinct_repos: 6
-    pushes_per_repo: 2.0000
-    active_days: 5
+    pushes_per_repo: 2.5000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 71
-    distinct_repos: 15
-    pushes_per_repo: 4.7333
+    pushes: 72
+    distinct_repos: 13
+    pushes_per_repo: 5.5385
     active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 134
-    distinct_repos: 26
-    pushes_per_repo: 5.1538
+    pushes: 132
+    distinct_repos: 25
+    pushes_per_repo: 5.2800
     active_days: 31
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -160,6 +160,6 @@ repos:
 
 # abhisheksharma2411
 
-134 pushes across 26 repositories on 31 active days in the last 90 days of public GitHub push activity.
+132 pushes across 25 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/abhisheksharma2411

@@ -8,14 +8,14 @@ provenance_repos:
   - "agentskills/agentskills"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [25, 29, 27, 13, 8, 7, 2, 13, 8, 12, 45, 9, 14]
+pushes_per_week: [26, 25, 28, 11, 8, 8, 3, 11, 13, 7, 45, 9, 15]
 windows:
   "7d":
-    pushes: 14
+    pushes: 15
     distinct_repos: 2
     active_days: 4
     repos_not_owned: 0
@@ -24,21 +24,21 @@ windows:
   "30d":
     pushes: 85
     distinct_repos: 2
-    active_days: 19
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 212
+    pushes: 209
     distinct_repos: 10
-    active_days: 56
+    active_days: 55
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.7857
-  repo_per_active_day: 0.1786
+  push_per_day: 3.8000
+  repo_per_active_day: 0.1818
   not_owned_ratio: 0.0000
   basename_concentration: 0.1000
   shapes: []
@@ -49,9 +49,9 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 14
+    pushes: 15
     distinct_repos: 2
-    pushes_per_repo: 7.0000
+    pushes_per_repo: 7.5000
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -60,27 +60,115 @@ facets:
     pushes: 85
     distinct_repos: 2
     pushes_per_repo: 42.5000
-    active_days: 19
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 212
+    pushes: 209
     distinct_repos: 10
-    pushes_per_repo: 21.2000
-    active_days: 56
+    pushes_per_repo: 20.9000
+    active_days: 55
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 56 active days in 90d — pass"
+  - "activity: 55 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "VTCode"
+    title: "VTCode"
+    description: "VT Code is an open-source agent harness."
+    language: "Rust"
+    topics:
+      - "acp"
+      - "coding-agents"
+      - "desktop"
+      - "gpui"
+      - "gpui-kit"
+      - "macos"
+      - "mcp"
+      - "rust"
+      - "tui"
+      - "webmcp"
+    stars_fact: 936
+    first_seen: null
+    last_push: "2026-12-25"
+  - name: "Clendar"
+    title: "Clendar"
+    description: "Clendar - Minimal Calendar app. Written in SwiftUI."
+    language: "Swift"
+    topics:
+      - "apple"
+      - "calendar"
+      - "catalyst"
+      - "eventkit"
+      - "fastlane"
+      - "github-actions"
+      - "ios"
+      - "ipad"
+      - "iphone"
+      - "macos"
+      - "siri"
+      - "swift"
+      - "swift-package-manager"
+      - "swiftformat"
+      - "swiftlint"
+      - "swiftui"
+      - "watchos"
+      - "widget"
+    stars_fact: 749
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "homebrew-tap"
+    title: "homebrew-tap"
+    description: "My homebrew tap formula"
+    language: "Ruby"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "tui-shimmer"
+    title: "tui-shimmer"
+    description: "Shimmer text effect for Ratatui"
+    language: "Rust"
+    topics:
+      - "ratatui"
+      - "shimmer"
+      - "terminal"
+      - "tui"
+    stars_fact: 31
+    first_seen: null
+    last_push: "2026-10-23"
+  - name: "codemods"
+    title: "codemods"
+    description: "My Codemods"
+    language: "Rust"
+    topics:
+      - "codemod"
+      - "registry"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-13"
+  - name: "vtcode-battery-pack"
+    title: "vtcode-battery-pack"
+    description: "Curated battery pack of VT Code crates for building Rust coding agents with OS-native sandboxing, multi-provider LLM support, and extensible skills."
+    language: "Rust"
+    topics:
+      - "battery-pack"
+      - "coding-agent"
+      - "llm"
+      - "rust"
+      - "tui"
+      - "vtcode"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-07-17"
 ---
 
 # vinhnx
 
-212 pushes across 10 repositories on 56 active days in the last 90 days of public GitHub push activity.
+209 pushes across 10 repositories on 55 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/vinhnx

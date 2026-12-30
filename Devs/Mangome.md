@@ -8,11 +8,11 @@ provenance_repos:
   - "agegr/pi-web"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "2d5fceaeaafe1429"
-pushes_per_week: [3, 20, 0, 0, 0, 0, 0, 0, 4, 0, 0, 3, 6]
+pushes_per_week: [14, 9, 0, 0, 0, 0, 0, 2, 2, 0, 0, 3, 6]
 windows:
   "7d":
     pushes: 6
@@ -76,7 +76,47 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "opencode-sessions-sidebar"
+    title: "opencode-sessions-sidebar"
+    description: "OpenCode TUI plugin that displays the current project's active sessions list in the sidebar."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-10-08"
+  - name: "camftp"
+    title: "camftp"
+    description: "Android 相机 FTP 接收端：手机当 FTP 服务器，尼康相机推图直入相册"
+    language: "Kotlin"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "qa-skill-creator"
+    title: "qa-skill-creator"
+    description: "一个可复用的 QA 测试 skill 生成器。"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "cybird-watching"
+    title: "cybird-watching"
+    description: "一个基于 ESP32 的智能观鸟显示设备"
+    language: "C"
+    topics: []
+    stars_fact: 52
+    first_seen: null
+    last_push: "2025-12-26"
+  - name: "bulbul"
+    title: "bulbul"
+    description: "A fast image culling app designed for bird photographers. Instant preview, rapid selection."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-27"
 ---
 
 # Mangome

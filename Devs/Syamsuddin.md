@@ -8,16 +8,16 @@ provenance_repos:
   - "addyosmani/agent-skills"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [6, 20, 36, 24, 7, 0, 1, 0, 0, 10, 27, 13, 2]
+pushes_per_week: [3, 27, 31, 22, 7, 0, 1, 0, 1, 9, 31, 11, 0]
 windows:
   "7d":
-    pushes: 6
-    distinct_repos: 1
-    active_days: 2
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 146
+    pushes: 143
     distinct_repos: 18
-    active_days: 37
+    active_days: 36
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.9459
-  repo_per_active_day: 0.4865
+  push_per_day: 3.9722
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.0000
   basename_concentration: 0.0556
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 6
-    distinct_repos: 1
-    pushes_per_repo: 6.0000
-    active_days: 2
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,22 +65,80 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 146
+    pushes: 143
     distinct_repos: 18
-    pushes_per_repo: 8.1111
-    active_days: 37
+    pushes_per_repo: 7.9444
+    active_days: 36
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 37 active days in 90d — pass"
+  - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "SmartHaul"
+    title: "SmartHaul"
+    description: null
+    language: "Dart"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "SAKIPRO"
+    title: "SAKIPRO"
+    description: "SAKIPRO adalah AI CLI Agent untuk Kasubbag Perencanaan OPD yang membantu membaca folder dokumen SAKIP, mengecek indikator, cascading, PK, LKjIP, evidence, lalu menyusun rekomendasi dan laporan perbaikan secara cepat di laptop kantor."
+    language: "HTML"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-05-30"
+  - name: "siwanita"
+    title: "siwanita"
+    description: "SIWANITA — buku tamu digital & survei Indeks Kepuasan Masyarakat (IKM) BKPSDM Kab. Hulu Sungai Selatan. PHP 8.1+ native, MySQL/MariaDB, tanpa dependensi."
+    language: "PHP"
+    topics:
+      - "bootstrap5"
+      - "buku-tamu"
+      - "chartjs"
+      - "guestbook"
+      - "indeks-kepuasan-masyarakat"
+      - "mysql"
+      - "pelayanan-publik"
+      - "pemerintah-daerah"
+      - "php"
+      - "survei-ikm"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "unifisika"
+    title: "unifisika"
+    description: null
+    language: "PHP"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "Teori-Idris-I"
+    title: "Teori-Idris-I"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "Mellow-Admin"
+    title: "Mellow-Admin"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-12"
 ---
 
 # Syamsuddin
 
-146 pushes across 18 repositories on 37 active days in the last 90 days of public GitHub push activity.
+143 pushes across 18 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Syamsuddin

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [40, 1, 13, 38, 71, 25, 7, 22, 0, 2, 37, 0, 8]
+pushes_per_week: [31, 0, 14, 47, 61, 29, 3, 22, 1, 1, 37, 0, 8]
 windows:
   "7d":
     pushes: 8
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 264
+    pushes: 254
     distinct_repos: 21
-    active_days: 43
+    active_days: 42
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 6.1395
-  repo_per_active_day: 0.4884
+  push_per_day: 6.0476
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.1429
   basename_concentration: 0.0952
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 264
+    pushes: 254
     distinct_repos: 21
-    pushes_per_repo: 12.5714
-    active_days: 43
+    pushes_per_repo: 12.0952
+    active_days: 42
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "website2markdown"
@@ -177,6 +177,6 @@ repos:
 
 # Digidai
 
-264 pushes across 21 repositories on 43 active days in the last 90 days of public GitHub push activity.
+254 pushes across 21 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Digidai

@@ -8,37 +8,37 @@ provenance_repos:
   - "Alishahryar1/free-claude-code"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [0, 3, 1, 0, 1, 3, 1, 7, 0, 8, 0, 13, 2]
+pushes_per_week: [3, 0, 1, 0, 1, 3, 1, 7, 1, 7, 0, 13, 3]
 windows:
   "7d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 1
-    active_days: 2
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 23
+    pushes: 24
     distinct_repos: 5
-    active_days: 8
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 39
+    pushes: 40
     distinct_repos: 11
-    active_days: 16
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.4375
-  repo_per_active_day: 0.6875
+  push_per_day: 2.3529
+  repo_per_active_day: 0.6471
   not_owned_ratio: 0.0000
   basename_concentration: 0.0909
   shapes: []
@@ -49,38 +49,106 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 2
+    pushes_per_repo: 3.0000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 23
+    pushes: 24
     distinct_repos: 5
-    pushes_per_repo: 4.6000
-    active_days: 8
+    pushes_per_repo: 4.8000
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 39
+    pushes: 40
     distinct_repos: 11
-    pushes_per_repo: 3.5455
-    active_days: 16
+    pushes_per_repo: 3.6364
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "parrot"
+    title: "parrot"
+    description: "Free, offline text-to-speech app for Mac, Windows and Linux. Select any text, press a shortcut, and hear it read aloud 🦜"
+    language: "Rust"
+    topics:
+      - "accessibility"
+      - "desktop-app"
+      - "kokoro"
+      - "kokoro-tts"
+      - "linux"
+      - "local-ai"
+      - "macos"
+      - "offline"
+      - "onnx"
+      - "privacy"
+      - "read-aloud"
+      - "rust"
+      - "speech-synthesis"
+      - "speechify-alternative"
+      - "tauri"
+      - "text-to-speech"
+      - "tts"
+      - "tts-app"
+      - "voice-ai"
+      - "windows"
+    stars_fact: 216
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "tiktok-miner"
+    title: "tiktok-miner"
+    description: "for @theandrewshoe"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-09-01"
+  - name: "yc-office-hours"
+    title: "yc-office-hours"
+    description: "Self-updating index of YC's videos and technical content for your coding agent"
+    language: "Python"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-10-16"
+  - name: "find-github-repos"
+    title: "find-github-repos"
+    description: "Finds live GitHub repositories for a use case."
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-17"
+  - name: "CacheFuse"
+    title: "CacheFuse"
+    description: "COLM 2026 Efficient Reasoning Workshop: Training-free cross-model KV cache fusion"
+    language: "Python"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-04"
+  - name: "awesome-notes"
+    title: "awesome-notes"
+    description: "My (growing) personal collection of technical content refreshers :)"
+    language: null
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-23"
 ---
 
 # rishiskhare
 
-39 pushes across 11 repositories on 16 active days in the last 90 days of public GitHub push activity.
+40 pushes across 11 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rishiskhare

@@ -8,11 +8,11 @@ provenance_repos:
   - "akitaonrails/ai-memory"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [0, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0]
+pushes_per_week: [1, 0, 1, 0, 0, 0, 1, 0, 1, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,47 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "dotfiles"
+    title: "dotfiles"
+    description: "Dotfiles and general scripts"
+    language: "QML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "metamedical"
+    title: "metamedical"
+    description: "MetaMedical - Medical equipment and supplies website"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-03-06"
+  - name: "rpncalc"
+    title: "rpncalc"
+    description: "Reverse Polish Notation Calculator"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2020-07-31"
+  - name: "controlify"
+    title: "controlify"
+    description: "Simple scripts to control Spotify linux app playback"
+    language: "Shell"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2014-11-07"
+  - name: "Sublime-config"
+    title: "Sublime-config"
+    description: "Minha configuração do Sublime Text, incluindo padronização PHP, snippets, etc..."
+    language: null
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2012-05-14"
 ---
 
 # rthiago

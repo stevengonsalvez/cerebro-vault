@@ -8,11 +8,11 @@ provenance_repos:
   - "abi/screenshot-to-code"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "ef17663e884139a8"
-pushes_per_week: [0, 6, 6, 0, 0, 0, 1, 0, 0, 0, 0, 0, 14]
+pushes_per_week: [0, 6, 6, 0, 0, 1, 0, 0, 0, 0, 0, 0, 14]
 windows:
   "7d":
     pushes: 14
@@ -76,7 +76,61 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "skills"
+    title: "skills"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "pstack"
+    title: "pstack"
+    description: "Cursor plugin specification and official plugins"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "koa-proxies"
+    title: "koa-proxies"
+    description: "a koa@2.x+ proxy middleware"
+    language: "JavaScript"
+    topics:
+      - "koa"
+      - "koa-middleware"
+      - "koa-proxies"
+      - "koa2"
+      - "node-http-proxy"
+      - "proxy"
+    stars_fact: 163
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "cclog"
+    title: "cclog"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-05-20"
+  - name: "open-plan"
+    title: "open-plan"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-04-23"
+  - name: "homebrew-tap"
+    title: "homebrew-tap"
+    description: "Homebrew tap for vagusX projects"
+    language: "Ruby"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-04-15"
 ---
 
 # vagusX

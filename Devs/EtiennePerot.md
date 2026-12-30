@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [5, 61, 36, 35, 1, 0, 3, 35, 24, 31, 23, 10, 5]
+pushes_per_week: [5, 76, 21, 36, 0, 0, 4, 40, 25, 32, 17, 8, 6]
 windows:
   "7d":
-    pushes: 5
+    pushes: 6
     distinct_repos: 2
-    active_days: 2
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 269
+    pushes: 270
     distinct_repos: 5
-    active_days: 49
+    active_days: 50
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 5.4898
-  repo_per_active_day: 0.1020
+  push_per_day: 5.4000
+  repo_per_active_day: 0.1000
   not_owned_ratio: 0.6000
   basename_concentration: 0.6000
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
+    pushes: 6
     distinct_repos: 2
-    pushes_per_repo: 2.5000
-    active_days: 2
+    pushes_per_repo: 3.0000
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 269
+    pushes: 270
     distinct_repos: 5
-    pushes_per_repo: 53.8000
-    active_days: 49
+    pushes_per_repo: 54.0000
+    active_days: 50
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 49 active days in 90d — pass"
+  - "activity: 50 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "gladosvoicegen"
@@ -132,6 +132,6 @@ repos:
 
 # EtiennePerot
 
-269 pushes across 5 repositories on 49 active days in the last 90 days of public GitHub push activity.
+270 pushes across 5 repositories on 50 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/EtiennePerot

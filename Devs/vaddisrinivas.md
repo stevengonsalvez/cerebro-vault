@@ -8,37 +8,37 @@ provenance_repos:
   - "alirezarezvani/claude-skills"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 1, 0, 31, 18, 8, 11]
+pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 1, 0, 36, 14, 8, 12]
 windows:
   "7d":
-    pushes: 11
+    pushes: 13
     distinct_repos: 2
-    active_days: 5
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 68
-    distinct_repos: 11
-    active_days: 20
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 69
+    pushes: 70
     distinct_repos: 11
     active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
+  "90d":
+    pushes: 71
+    distinct_repos: 11
+    active_days: 22
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.2857
-  repo_per_active_day: 0.5238
+  push_per_day: 3.2273
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.0000
   basename_concentration: 0.0909
   shapes: []
@@ -49,38 +49,143 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 11
+    pushes: 13
     distinct_repos: 2
-    pushes_per_repo: 5.5000
-    active_days: 5
+    pushes_per_repo: 6.5000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 68
+    pushes: 70
     distinct_repos: 11
-    pushes_per_repo: 6.1818
-    active_days: 20
+    pushes_per_repo: 6.3636
+    active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 69
+    pushes: 71
     distinct_repos: 11
-    pushes_per_repo: 6.2727
-    active_days: 21
+    pushes_per_repo: 6.4545
+    active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "drime-toolkit"
+    title: "drime-toolkit"
+    description: "Unofficial config-driven toolkit for Drime Cloud: one YAML registry → CLI, MCP server, web UI & browser extension, plus a GitHub Action and Cloudflare Worker. Official API only."
+    language: "TypeScript"
+    topics:
+      - "browser-extension"
+      - "cli"
+      - "cloudflare-worker"
+      - "drime"
+      - "drime-cloud"
+      - "file-storage"
+      - "github-action"
+      - "mcp"
+      - "mcp-server"
+      - "openapi"
+      - "typescript"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "tab-council"
+    title: "tab-council"
+    description: "Chrome MV3 extension that turns AI tabs into a structured model council"
+    language: "JavaScript"
+    topics:
+      - "ai"
+      - "browser-extension"
+      - "chrome-extension"
+      - "llm"
+      - "mv3"
+      - "productivity"
+      - "tab-management"
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "gtabs"
+    title: "gtabs"
+    description: "AI-Powered Tab Organizer for Chrome — groups your tabs using any LLM"
+    language: "TypeScript"
+    topics:
+      - "ai-tools"
+      - "browser-extension"
+      - "chrome-ai"
+      - "chrome-extension"
+      - "claude-code"
+      - "extensions-chrome"
+      - "free"
+      - "gemini"
+      - "llm"
+      - "ollama"
+      - "productivity"
+      - "tab-management"
+      - "tab-manager"
+      - "tab-organizer"
+    stars_fact: 20
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "utopia"
+    title: "utopia"
+    description: "Describe an app, get it on phone, web and Mac. A2UI-native app OS with 1,115 offline tools and a 1,000+ app catalog."
+    language: "TypeScript"
+    topics:
+      - "a2ui"
+      - "ai-agents"
+      - "app-factory"
+      - "app-platform"
+      - "cross-platform"
+      - "expo"
+      - "fair-code"
+      - "json-renderer"
+      - "local-first"
+      - "low-code"
+      - "mobile-app"
+      - "no-code"
+      - "offline-first"
+      - "personal-os"
+      - "personal-software"
+      - "react-native"
+      - "self-hosted"
+      - "typescript"
+      - "workflow-automation"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "drime-notion"
+    title: "drime-notion"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "dockergunicornflasktemplate"
+    title: "dockergunicornflasktemplate"
+    description: "Minimal Docker + Gunicorn + Flask starter template."
+    language: "Python"
+    topics:
+      - "boilerplate"
+      - "docker"
+      - "flask"
+      - "gunicorn"
+      - "python"
+      - "template"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-06"
 ---
 
 # vaddisrinivas
 
-69 pushes across 11 repositories on 21 active days in the last 90 days of public GitHub push activity.
+71 pushes across 11 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/vaddisrinivas

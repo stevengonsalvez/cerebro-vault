@@ -8,37 +8,37 @@ provenance_repos:
   - "AstrBotDevs/AstrBot"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [7, 9, 9, 7, 4, 0, 2, 3, 2, 27, 3, 8, 11]
+pushes_per_week: [11, 6, 9, 9, 1, 0, 2, 4, 1, 27, 4, 9, 12]
 windows:
   "7d":
     pushes: 13
     distinct_repos: 3
-    active_days: 4
+    active_days: 5
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 49
+    pushes: 52
     distinct_repos: 6
-    active_days: 15
+    active_days: 17
     repos_not_owned: 5
     not_owned_basenames: 2
     not_owned_owners: 5
   "90d":
-    pushes: 92
+    pushes: 95
     distinct_repos: 10
-    active_days: 39
+    active_days: 41
     repos_not_owned: 5
     not_owned_basenames: 2
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 2.3590
-  repo_per_active_day: 0.2564
+  push_per_day: 2.3171
+  repo_per_active_day: 0.2439
   not_owned_ratio: 0.5000
   basename_concentration: 0.5000
   shapes: []
@@ -52,35 +52,99 @@ facets:
     pushes: 13
     distinct_repos: 3
     pushes_per_repo: 4.3333
-    active_days: 4
+    active_days: 5
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 49
+    pushes: 52
     distinct_repos: 6
-    pushes_per_repo: 8.1667
-    active_days: 15
+    pushes_per_repo: 8.6667
+    active_days: 17
     repos_not_owned: 5
     not_owned_basenames: 2
     not_owned_owners: 5
   "90d":
-    pushes: 92
+    pushes: 95
     distinct_repos: 10
-    pushes_per_repo: 9.2000
-    active_days: 39
+    pushes_per_repo: 9.5000
+    active_days: 41
     repos_not_owned: 5
     not_owned_basenames: 2
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 39 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "CCTVVideoDownloader"
+    title: "CCTVVideoDownloader"
+    description: "一款适用于央视网的网络视频流解析处理工具"
+    language: "C++"
+    topics:
+      - "cctv"
+      - "cpp"
+      - "downloader"
+      - "ffmpeg"
+      - "mulithreading"
+      - "qt6"
+      - "web-scraping"
+      - "windows"
+    stars_fact: 815
+    first_seen: null
+    last_push: "2026-11-13"
+  - name: "letcode"
+    title: "letcode"
+    description: "A Coding Agent written in Rust."
+    language: "Rust"
+    topics:
+      - "agent"
+      - "coding-agent"
+      - "ratatui"
+      - "rust"
+    stars_fact: 11
+    first_seen: null
+    last_push: "2026-12-30"
+  - name: "SleepDown"
+    title: "SleepDown"
+    description: "本地课程表 · Android · Kotlin Multiplatform, Jetpack Compose"
+    language: "Kotlin"
+    topics: []
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-11-05"
+  - name: "letr007.github.io"
+    title: "letr007.github.io"
+    description: "个人博客Pages托管页"
+    language: "HTML"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-28"
+  - name: "letr007"
+    title: "letr007"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-08-24"
+  - name: "cctv_api"
+    title: "cctv_api"
+    description: "央视网API整理"
+    language: null
+    topics:
+      - "api"
+      - "cctv"
+      - "json"
+      - "markdown"
+    stars_fact: 9
+    first_seen: null
+    last_push: "2024-06-22"
 ---
 
 # letr007
 
-92 pushes across 10 repositories on 39 active days in the last 90 days of public GitHub push activity.
+95 pushes across 10 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/letr007

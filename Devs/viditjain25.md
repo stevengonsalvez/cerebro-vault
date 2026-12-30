@@ -8,8 +8,8 @@ provenance_repos:
   - "Asymptote-Labs/agent-beacon"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 19, 2, 2, 2]
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "cronprobe"
+    title: "cronprobe"
+    description: "Repo-wide Cron, Queue & IANA Timezone DST-Disaster Simulator across Vercel, GitHub Actions, Kubernetes, BullMQ & pg_cron"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "depdelta"
+    title: "depdelta"
+    description: "Zero-API-fee lockfile PR guard: diff package-lock, pnpm-lock, yarn.lock & bun.lock for off-registry URLs, new install scripts, license flips & dependency bloat."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "dotflight"
+    title: "dotflight"
+    description: "Zero-SaaS .env guard: catches client-bundle secret leaks, missing env vars, CI workflow secrets drift, generates env.d.ts/.env.example, and syncs git worktrees."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "launchflight"
+    title: "launchflight"
+    description: "All-in-one website launch pre-flight auditor: SEO/OG/JSON-LD, sitemap/robots leaks, 375px overflow & broken links"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "mrrbox"
+    title: "mrrbox"
+    description: "Zero-cloud Stripe, Razorpay, Lemon Squeezy & Gumroad billing CSV-to-MRR, ARR, NRR/GRR & cohort analyzer"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "schemaprobe"
+    title: "schemaprobe"
+    description: "Zero-Docker SQL, Prisma, Drizzle & Supabase RLS migration lock guard, SARIF reporter & Expand-Contract planner"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-06"
 ---
 
 # viditjain25

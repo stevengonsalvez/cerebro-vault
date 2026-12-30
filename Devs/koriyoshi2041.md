@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [6, 16, 4, 19, 12, 4, 0, 0, 0, 0, 2, 1, 4]
+pushes_per_week: [13, 9, 6, 23, 5, 4, 0, 0, 0, 0, 2, 2, 3]
 windows:
   "7d":
     pushes: 4
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 68
+    pushes: 67
     distinct_repos: 18
-    active_days: 26
+    active_days: 25
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.6154
-  repo_per_active_day: 0.6923
+  push_per_day: 2.6800
+  repo_per_active_day: 0.7200
   not_owned_ratio: 0.1667
   basename_concentration: 0.0556
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 68
+    pushes: 67
     distinct_repos: 18
-    pushes_per_repo: 3.7778
-    active_days: 26
+    pushes_per_repo: 3.7222
+    active_days: 25
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "bigdata-review"
@@ -164,6 +164,6 @@ repos:
 
 # koriyoshi2041
 
-68 pushes across 18 repositories on 26 active days in the last 90 days of public GitHub push activity.
+67 pushes across 18 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/koriyoshi2041

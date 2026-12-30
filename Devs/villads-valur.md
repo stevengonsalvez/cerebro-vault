@@ -8,16 +8,16 @@ provenance_repos:
   - "agavra/tuicr"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [8, 5, 8, 3, 2, 44, 3, 2, 6, 2, 50, 9, 0]
+pushes_per_week: [12, 1, 9, 3, 1, 44, 3, 2, 6, 2, 50, 9, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "bork"
+    title: "bork"
+    description: "A kanban board to manage your agents 🤖"
+    language: "Rust"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-12-22"
+  - name: "vanluren"
+    title: "vanluren"
+    description: "My own, my precious."
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "orb-tui"
+    title: "orb-tui"
+    description: "A nice terminal UI for Orbstack"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-07"
+  - name: "ek-workshop"
+    title: "ek-workshop"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-03-20"
+  - name: "forecast-pr-action"
+    title: "forecast-pr-action"
+    description: "A Github Action for updating pull request title and description with relevant forecast information."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2025-08-19"
+  - name: "neovim-onehalf"
+    title: "neovim-onehalf"
+    description: "One Half Dark colorscheme for neovim"
+    language: "Lua"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2023-11-01"
 ---
 
 # villads-valur

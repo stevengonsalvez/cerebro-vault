@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [30, 7, 6, 26, 7, 5, 6, 2, 1, 5, 1, 13, 3]
+pushes_per_week: [28, 7, 5, 27, 5, 7, 4, 3, 2, 3, 1, 13, 3]
 windows:
   "7d":
     pushes: 3
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 112
+    pushes: 108
     distinct_repos: 23
-    active_days: 40
+    active_days: 39
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.8000
-  repo_per_active_day: 0.5750
+  push_per_day: 2.7692
+  repo_per_active_day: 0.5897
   not_owned_ratio: 0.0000
   basename_concentration: 0.0435
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 112
+    pushes: 108
     distinct_repos: 23
-    pushes_per_repo: 4.8696
-    active_days: 40
+    pushes_per_repo: 4.6957
+    active_days: 39
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 40 active days in 90d — pass"
+  - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Batianxieshen1"
@@ -147,6 +147,6 @@ repos:
 
 # Batianxieshen1
 
-112 pushes across 23 repositories on 40 active days in the last 90 days of public GitHub push activity.
+108 pushes across 23 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Batianxieshen1

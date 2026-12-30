@@ -8,11 +8,11 @@ provenance_repos:
   - "asamassekou10/ship-safe"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "9e2ff10d772b1e71"
-pushes_per_week: [2, 4, 58, 3, 1, 1, 0, 0, 0, 0, 5, 1, 1]
+pushes_per_week: [2, 35, 28, 3, 0, 1, 0, 0, 0, 2, 4, 0, 1]
 windows:
   "7d":
     pushes: 1

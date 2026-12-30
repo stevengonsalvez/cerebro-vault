@@ -8,11 +8,11 @@ provenance_repos:
   - "agavra/tuicr"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [3, 2, 1, 0, 0, 2, 1, 11, 5, 1, 1, 1, 2]
+pushes_per_week: [3, 2, 1, 0, 0, 2, 1, 13, 4, 0, 1, 1, 2]
 windows:
   "7d":
     pushes: 2
@@ -76,7 +76,74 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "App-Icon-Template"
+    title: "App-Icon-Template"
+    description: "This is an App Icon Template and script for making iOS 7 and precomposed icons using Inkscape. Created by Kodira."
+    language: "Shell"
+    topics: []
+    stars_fact: 57
+    first_seen: null
+    last_push: "2015-04-15"
+  - name: "zop"
+    title: "zop"
+    description: "Every project, ranked by use."
+    language: "Rust"
+    topics:
+      - "git"
+      - "jujutsu"
+      - "projects"
+      - "switching"
+      - "zoxide"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-23"
+  - name: "homebrew-tap"
+    title: "homebrew-tap"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-23"
+  - name: "commons"
+    title: "commons"
+    description: "System configuration inspired by many; bespoke to me."
+    language: "Lua"
+    topics:
+      - "bruce-lee"
+      - "delta"
+      - "emacs"
+      - "eza"
+      - "fd"
+      - "helix"
+      - "lazygit"
+      - "navi"
+      - "neovim"
+      - "ripgrep"
+      - "starship"
+      - "tokyonight"
+      - "wezterm"
+      - "zoxide"
+    stars_fact: 16
+    first_seen: null
+    last_push: "2026-12-18"
+  - name: "macos-process-exporter"
+    title: "macos-process-exporter"
+    description: "A lightweight Prometheus exporter for tracking per-process CPU and memory on macOS"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-09"
+  - name: "skills"
+    title: "skills"
+    description: "Custom skills for Claude Code that extend its capabilities with specialized functionality."
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-25"
 ---
 
 # theherk

@@ -9,28 +9,28 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [0, 0, 0, 0, 24, 3, 6, 21, 10, 24, 2, 49, 55]
+pushes_per_week: [0, 0, 0, 1, 23, 3, 7, 24, 13, 17, 5, 53, 51]
 windows:
   "7d":
-    pushes: 75
-    distinct_repos: 3
-    active_days: 7
+    pushes: 56
+    distinct_repos: 2
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 132
+    pushes: 135
     distinct_repos: 3
     active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 194
+    pushes: 197
     distinct_repos: 7
     active_days: 38
     repos_not_owned: 0
@@ -38,7 +38,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 5.1053
+  push_per_day: 5.1842
   repo_per_active_day: 0.1842
   not_owned_ratio: 0.0000
   basename_concentration: 0.1429
@@ -50,25 +50,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 75
-    distinct_repos: 3
-    pushes_per_repo: 25.0000
-    active_days: 7
+    pushes: 56
+    distinct_repos: 2
+    pushes_per_repo: 28.0000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 132
+    pushes: 135
     distinct_repos: 3
-    pushes_per_repo: 44.0000
+    pushes_per_repo: 45.0000
     active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 194
+    pushes: 197
     distinct_repos: 7
-    pushes_per_repo: 27.7143
+    pushes_per_repo: 28.1429
     active_days: 38
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -130,6 +130,6 @@ repos:
 
 # manuel-albanesee
 
-194 pushes across 7 repositories on 38 active days in the last 90 days of public GitHub push activity.
+197 pushes across 7 repositories on 38 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/manuel-albanesee

@@ -8,11 +8,11 @@ provenance_repos:
   - "apache/maka"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [1, 6, 2, 34, 2, 2, 1, 2, 0, 4, 0, 2, 0]
+pushes_per_week: [1, 7, 6, 29, 2, 2, 1, 2, 0, 4, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,62 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "FakeYibanAccess"
+    title: "FakeYibanAccess"
+    description: "生成易班出入凭证"
+    language: "HTML"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2022-04-05"
+  - name: "ai-agent-handbook"
+    title: "ai-agent-handbook"
+    description: "AI Agent HandBook：企业级 Agent 架构、构建、运行、治理与调优实践"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-05"
+  - name: "XmindMcp"
+    title: "XmindMcp"
+    description: "For AI to generate Xmind file without error."
+    language: "Python"
+    topics: []
+    stars_fact: 16
+    first_seen: null
+    last_push: "2026-10-17"
+  - name: "ulp"
+    title: "ulp"
+    description: null
+    language: "Java"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-09-04"
+  - name: "arcana-releases"
+    title: "arcana-releases"
+    description: "Arcana（玄览）官方应用安装包与版本发布"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-08-10"
+  - name: "midscene-java"
+    title: "midscene-java"
+    description: "midscene-java"
+    language: "Java"
+    topics:
+      - "android"
+      - "automation"
+      - "ios"
+      - "midscene"
+      - "midscene-java"
+      - "ui"
+      - "web"
+    stars_fact: 15
+    first_seen: null
+    last_push: "2025-10-14"
 ---
 
 # Master-Frank

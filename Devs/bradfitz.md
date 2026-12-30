@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "e2f800cf55605b30"
-pushes_per_week: [22, 85, 85, 23, 49, 12, 17, 32, 16, 35, 51, 17, 28]
+pushes_per_week: [12, 108, 58, 41, 34, 12, 22, 32, 13, 31, 55, 14, 31]
 windows:
   "7d":
-    pushes: 30
-    distinct_repos: 6
+    pushes: 32
+    distinct_repos: 7
     active_days: 7
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 1
   "30d":
-    pushes: 137
-    distinct_repos: 28
+    pushes: 140
+    distinct_repos: 29
     active_days: 28
     repos_not_owned: 23
     not_owned_basenames: 14
     not_owned_owners: 10
   "90d":
-    pushes: 472
-    distinct_repos: 48
+    pushes: 463
+    distinct_repos: 47
     active_days: 76
     repos_not_owned: 35
     not_owned_basenames: 19
     not_owned_owners: 19
 automation:
   state: "clear"
-  push_per_day: 6.2105
-  repo_per_active_day: 0.6316
-  not_owned_ratio: 0.7292
-  basename_concentration: 0.2292
+  push_per_day: 6.0921
+  repo_per_active_day: 0.6184
+  not_owned_ratio: 0.7447
+  basename_concentration: 0.2340
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 30
-    distinct_repos: 6
-    pushes_per_repo: 5.0000
+    pushes: 32
+    distinct_repos: 7
+    pushes_per_repo: 4.5714
     active_days: 7
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 1
   "30d":
-    pushes: 137
-    distinct_repos: 28
-    pushes_per_repo: 4.8929
+    pushes: 140
+    distinct_repos: 29
+    pushes_per_repo: 4.8276
     active_days: 28
     repos_not_owned: 23
     not_owned_basenames: 14
     not_owned_owners: 10
   "90d":
-    pushes: 472
-    distinct_repos: 48
-    pushes_per_repo: 9.8333
+    pushes: 463
+    distinct_repos: 47
+    pushes_per_repo: 9.8511
     active_days: 76
     repos_not_owned: 35
     not_owned_basenames: 19
@@ -132,6 +132,6 @@ repos:
 
 # bradfitz
 
-472 pushes across 48 repositories on 76 active days in the last 90 days of public GitHub push activity.
+463 pushes across 47 repositories on 76 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/bradfitz

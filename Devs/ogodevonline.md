@@ -8,11 +8,11 @@ provenance_repos:
   - "1jehuang/jcode"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [5, 9, 2, 0, 2, 2, 0, 0, 0, 2, 3, 2, 2]
+pushes_per_week: [6, 8, 2, 0, 2, 2, 0, 0, 0, 3, 2, 2, 2]
 windows:
   "7d":
     pushes: 2
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "hermes-skills"
+    title: "hermes-skills"
+    description: "Hermes Agent skills collection"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-30"
+  - name: "obzvon-pages"
+    title: "obzvon-pages"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-10"
+  - name: "web-tools"
+    title: "web-tools"
+    description: "CLI для поиска (Яндекс XML / Google XML / DuckDuckGo) и извлечения страниц в markdown"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-11"
+  - name: "browser-tools"
+    title: "browser-tools"
+    description: "Headless browser extraction via Playwright + system Chrome. CLI: browser-extract"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-11"
+  - name: "ogobot"
+    title: "ogobot"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-05-02"
+  - name: "lms_skill"
+    title: "lms_skill"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-04-11"
 ---
 
 # ogodevonline

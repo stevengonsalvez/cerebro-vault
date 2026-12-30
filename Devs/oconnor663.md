@@ -8,19 +8,19 @@ provenance_repos:
   - "astral-sh/uv"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [1, 21, 97, 0, 2, 0, 1, 0, 4, 3, 3, 5, 0]
+pushes_per_week: [1, 68, 50, 0, 2, 0, 1, 3, 1, 3, 4, 4, 0]
 windows:
   "7d":
-    pushes: 3
-    distinct_repos: 2
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 12
     distinct_repos: 6
@@ -49,13 +49,13 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
-    distinct_repos: 2
-    pushes_per_repo: 1.5000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 12
     distinct_repos: 6
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "bao"
+    title: "bao"
+    description: "an implementation of BLAKE3 verified streaming"
+    language: "Rust"
+    topics: []
+    stars_fact: 599
+    first_seen: null
+    last_push: "2025-05-07"
+  - name: "blake3-py"
+    title: "blake3-py"
+    description: "Python bindings for the BLAKE3 cryptographic hash function"
+    language: "Python"
+    topics: []
+    stars_fact: 211
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "blake2_simd"
+    title: "blake2_simd"
+    description: "high-performance implementations of BLAKE2b/s/bp/sp in pure Rust with dynamic SIMD"
+    language: "C"
+    topics: []
+    stars_fact: 147
+    first_seen: null
+    last_push: "2026-08-20"
+  - name: "blake3_aead"
+    title: "blake3_aead"
+    description: "an experimental authenticated cipher built entirely on top of the BLAKE3 hash function"
+    language: "Rust"
+    topics: []
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-06-21"
+  - name: "clinacl"
+    title: "clinacl"
+    description: "a command line tool for playing with NaCl"
+    language: "Python"
+    topics: []
+    stars_fact: 270
+    first_seen: null
+    last_push: "2020-02-24"
+  - name: "sha256_project"
+    title: "sha256_project"
+    description: "The SHA-256 Project, developed for NYU Tandon's Applied Cryptography course"
+    language: "Python"
+    topics: []
+    stars_fact: 562
+    first_seen: null
+    last_push: "2025-07-09"
 ---
 
 # oconnor663

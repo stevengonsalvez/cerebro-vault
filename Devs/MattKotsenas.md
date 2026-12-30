@@ -8,23 +8,23 @@ provenance_repos:
   - "agavra/tuicr"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [3, 15, 12, 6, 9, 2, 4, 14, 22, 47, 17, 6, 6]
+pushes_per_week: [9, 13, 8, 9, 6, 2, 5, 13, 33, 39, 15, 5, 6]
 windows:
   "7d":
-    pushes: 8
+    pushes: 6
     distinct_repos: 2
-    active_days: 3
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 91
+    pushes: 88
     distinct_repos: 5
-    active_days: 21
+    active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,18 +49,18 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 8
+    pushes: 6
     distinct_repos: 2
-    pushes_per_repo: 4.0000
-    active_days: 3
+    pushes_per_repo: 3.0000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 91
+    pushes: 88
     distinct_repos: 5
-    pushes_per_repo: 18.2000
-    active_days: 21
+    pushes_per_repo: 17.6000
+    active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -76,7 +76,61 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 53 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "dotfiles"
+    title: "dotfiles"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "uplink"
+    title: "uplink"
+    description: "GitHub Copilot CLI remote control using ACP and devtunnels"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 47
+    first_seen: null
+    last_push: "2026-03-17"
+  - name: "agent-plugins"
+    title: "agent-plugins"
+    description: null
+    language: "PowerShell"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "desknav"
+    title: "desknav"
+    description: "Keyboard-first Windows desktop navigation with Kanata, Komorebi, UI Automation, and .NET."
+    language: "C#"
+    topics:
+      - "dotnet"
+      - "kanata"
+      - "keyboard-navigation"
+      - "komorebi"
+      - "ui-automation"
+      - "windows"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-27"
+  - name: "MattKotsenas"
+    title: "MattKotsenas"
+    description: "My personal site"
+    language: "C#"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "SymbolFilterServer"
+    title: "SymbolFilterServer"
+    description: "A small SymSrv symbol server proxy to download just the symbols you want. From https://blogs.msdn.microsoft.com/ricom/2017/02/03/symbol-filter-redux/"
+    language: "C#"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2022-06-01"
 ---
 
 # MattKotsenas

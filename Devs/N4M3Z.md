@@ -8,11 +8,11 @@ provenance_repos:
   - "agavra/tuicr"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [1, 3, 29, 34, 12, 12, 0, 9, 9, 3, 1, 0, 10]
+pushes_per_week: [2, 3, 35, 28, 11, 12, 0, 11, 8, 2, 1, 0, 10]
 windows:
   "7d":
     pushes: 10
@@ -22,12 +22,12 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
-    pushes: 16
-    distinct_repos: 7
-    active_days: 8
-    repos_not_owned: 4
+    pushes: 15
+    distinct_repos: 6
+    active_days: 7
+    repos_not_owned: 3
     not_owned_basenames: 3
-    not_owned_owners: 2
+    not_owned_owners: 1
   "90d":
     pushes: 123
     distinct_repos: 16
@@ -57,13 +57,13 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
-    pushes: 16
-    distinct_repos: 7
-    pushes_per_repo: 2.2857
-    active_days: 8
-    repos_not_owned: 4
+    pushes: 15
+    distinct_repos: 6
+    pushes_per_repo: 2.5000
+    active_days: 7
+    repos_not_owned: 3
     not_owned_basenames: 3
-    not_owned_owners: 2
+    not_owned_owners: 1
   "90d":
     pushes: 123
     distinct_repos: 16
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "forge-cli"
+    title: "forge-cli"
+    description: "Assemble, validate, and deploy markdown content across AI coding providers"
+    language: "Rust"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-07-13"
+  - name: "forge-obsidian"
+    title: "forge-obsidian"
+    description: "Obsidian vault conventions for AI sessions. Forge Framework module."
+    language: "Rust"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-06-17"
+  - name: "forge-core"
+    title: "forge-core"
+    description: "Module-building skills for your AI ecosystem — build skills, build agents, architect repositories into modules and plugins in a scaffolding of your choice"
+    language: "Python"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-08-19"
+  - name: "obisidian-web-clipper"
+    title: "obisidian-web-clipper"
+    description: "Obsidian Web Clipper Bookmarklet to save articles and pages from the web (for Safari, Chrome, Firefox, and mobile browsers)"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 9
+    first_seen: null
+    last_push: "2022-01-07"
+  - name: "html-tools"
+    title: "html-tools"
+    description: "Browser runtime and Python tooling for HTML pages: annotations, high contrast, frame fit, bundling, hash-checked export"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-19"
+  - name: "lsrules"
+    title: "lsrules"
+    description: "Little Snitch policy references and offline validators."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-12"
 ---
 
 # N4M3Z

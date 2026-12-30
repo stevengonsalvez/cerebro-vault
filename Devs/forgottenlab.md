@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [1, 4, 0, 0, 0, 0, 2, 12, 12, 18, 13, 6, 5]
+pushes_per_week: [5, 0, 0, 0, 0, 0, 2, 12, 15, 16, 13, 8, 3]
 windows:
   "7d":
-    pushes: 8
-    distinct_repos: 2
+    pushes: 6
+    distinct_repos: 3
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 52
+    pushes: 53
     distinct_repos: 10
-    active_days: 19
+    active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 73
+    pushes: 74
     distinct_repos: 11
-    active_days: 29
+    active_days: 30
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.5172
-  repo_per_active_day: 0.3793
+  push_per_day: 2.4667
+  repo_per_active_day: 0.3667
   not_owned_ratio: 0.0000
   basename_concentration: 0.0909
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 8
-    distinct_repos: 2
-    pushes_per_repo: 4.0000
+    pushes: 6
+    distinct_repos: 3
+    pushes_per_repo: 2.0000
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 52
+    pushes: 53
     distinct_repos: 10
-    pushes_per_repo: 5.2000
-    active_days: 19
+    pushes_per_repo: 5.3000
+    active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 73
+    pushes: 74
     distinct_repos: 11
-    pushes_per_repo: 6.6364
-    active_days: 29
+    pushes_per_repo: 6.7273
+    active_days: 30
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 29 active days in 90d — pass"
+  - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "codex-agents-playbook"
@@ -167,6 +167,6 @@ repos:
 
 # forgottenlab
 
-73 pushes across 11 repositories on 29 active days in the last 90 days of public GitHub push activity.
+74 pushes across 11 repositories on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/forgottenlab

@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "5fce3c914fe93bcc"
-pushes_per_week: [280, 260, 469, 358, 460, 179, 242, 171, 277, 562, 345, 208, 120]
+pushes_per_week: [345, 179, 523, 433, 327, 208, 255, 183, 289, 521, 325, 203, 126]
 windows:
   "7d":
-    pushes: 120
+    pushes: 136
     distinct_repos: 3
-    active_days: 6
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "30d":
-    pushes: 1352
-    distinct_repos: 18
+    pushes: 1340
+    distinct_repos: 17
     active_days: 30
-    repos_not_owned: 14
+    repos_not_owned: 13
     not_owned_basenames: 1
-    not_owned_owners: 14
+    not_owned_owners: 13
   "90d":
-    pushes: 3931
+    pushes: 3917
     distinct_repos: 34
     active_days: 90
     repos_not_owned: 25
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 25
 automation:
   state: "clear"
-  push_per_day: 43.6778
+  push_per_day: 43.5222
   repo_per_active_day: 0.3778
   not_owned_ratio: 0.7353
   basename_concentration: 0.7647
@@ -45,7 +45,7 @@ automation:
     - "high_push_rate"
     - "fork_farm_own_upstream"
   shape_evidence:
-    - "43.68 pushes per active day over 90d (3931 pushes / 90 active days), above the 15 review line"
+    - "43.52 pushes per active day over 90d (3917 pushes / 90 active days), above the 15 review line"
     - "basename concentration 0.7647 (26 of 34 repos share one basename), 25 not owned across 1 basenames — 5 of 5 sampled repos resolved; 5 fork an upstream this account owns; upstreams: koala73/worldmonitor"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
@@ -67,25 +67,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 120
+    pushes: 136
     distinct_repos: 3
-    pushes_per_repo: 40.0000
-    active_days: 6
+    pushes_per_repo: 45.3333
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "30d":
-    pushes: 1352
-    distinct_repos: 18
-    pushes_per_repo: 75.1111
+    pushes: 1340
+    distinct_repos: 17
+    pushes_per_repo: 78.8235
     active_days: 30
-    repos_not_owned: 14
+    repos_not_owned: 13
     not_owned_basenames: 1
-    not_owned_owners: 14
+    not_owned_owners: 13
   "90d":
-    pushes: 3931
+    pushes: 3917
     distinct_repos: 34
-    pushes_per_repo: 115.6176
+    pushes_per_repo: 115.2059
     active_days: 90
     repos_not_owned: 25
     not_owned_basenames: 1
@@ -160,6 +160,6 @@ repos:
 
 # koala73
 
-3931 pushes across 34 repositories on 90 active days in the last 90 days of public GitHub push activity.
+3917 pushes across 34 repositories on 90 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/koala73

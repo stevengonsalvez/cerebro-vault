@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [0, 0, 26, 13, 13, 7, 7, 8, 13, 11, 12, 17, 27]
+pushes_per_week: [0, 0, 27, 15, 11, 8, 5, 12, 12, 8, 13, 18, 42]
 windows:
   "7d":
-    pushes: 29
-    distinct_repos: 14
+    pushes: 43
+    distinct_repos: 19
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 70
-    distinct_repos: 14
-    active_days: 24
+    pushes: 87
+    distinct_repos: 19
+    active_days: 25
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 154
-    distinct_repos: 16
-    active_days: 59
+    pushes: 171
+    distinct_repos: 21
+    active_days: 60
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.6102
-  repo_per_active_day: 0.2712
-  not_owned_ratio: 0.0625
-  basename_concentration: 0.0625
+  push_per_day: 2.8500
+  repo_per_active_day: 0.3500
+  not_owned_ratio: 0.0476
+  basename_concentration: 0.0476
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 29
-    distinct_repos: 14
-    pushes_per_repo: 2.0714
+    pushes: 43
+    distinct_repos: 19
+    pushes_per_repo: 2.2632
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 70
-    distinct_repos: 14
-    pushes_per_repo: 5.0000
-    active_days: 24
+    pushes: 87
+    distinct_repos: 19
+    pushes_per_repo: 4.5789
+    active_days: 25
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 154
-    distinct_repos: 16
-    pushes_per_repo: 9.6250
-    active_days: 59
+    pushes: 171
+    distinct_repos: 21
+    pushes_per_repo: 8.1429
+    active_days: 60
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 59 active days in 90d — pass"
+  - "activity: 60 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "talati"
@@ -131,6 +131,6 @@ repos:
 
 # dholakashyap
 
-154 pushes across 16 repositories on 59 active days in the last 90 days of public GitHub push activity.
+171 pushes across 21 repositories on 60 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/dholakashyap

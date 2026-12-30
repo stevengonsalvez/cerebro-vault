@@ -8,11 +8,11 @@ provenance_repos:
   - "alibaba/open-code-review"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [1, 4, 1, 3, 3, 0, 1, 1, 1, 1, 5, 2, 2]
+pushes_per_week: [0, 5, 0, 3, 3, 0, 2, 1, 0, 1, 6, 1, 2]
 windows:
   "7d":
     pushes: 2
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 25
+    pushes: 24
     distinct_repos: 8
-    active_days: 20
+    active_days: 19
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.2500
-  repo_per_active_day: 0.4000
+  push_per_day: 1.2632
+  repo_per_active_day: 0.4211
   not_owned_ratio: 0.0000
   basename_concentration: 0.1250
   shapes: []
@@ -65,22 +65,46 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 25
+    pushes: 24
     distinct_repos: 8
-    pushes_per_repo: 3.1250
-    active_days: 20
+    pushes_per_repo: 3.0000
+    active_days: 19
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "nolanchic.github.io"
+    title: "nolanchic.github.io"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2020-11-28"
+  - name: "Technology-stack"
+    title: "Technology-stack"
+    description: null
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2018-07-18"
+  - name: "yii2-swoole"
+    title: "yii2-swoole"
+    description: "Yii2 Swoole extension, highly integrated asynchronous task processing, websocket communication, server real-time push and other services"
+    language: "PHP"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2018-07-08"
 ---
 
 # nolanchic
 
-25 pushes across 8 repositories on 20 active days in the last 90 days of public GitHub push activity.
+24 pushes across 8 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nolanchic

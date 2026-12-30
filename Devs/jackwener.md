@@ -11,28 +11,28 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "3113b966f9473d7b"
   - "4d1450729e6ff44d"
-pushes_per_week: [1, 15, 42, 14, 46, 13, 1, 1, 2, 28, 94, 96, 19]
+pushes_per_week: [0, 17, 40, 37, 23, 14, 0, 1, 6, 26, 118, 74, 21]
 windows:
   "7d":
     pushes: 21
-    distinct_repos: 7
-    active_days: 5
-    repos_not_owned: 5
-    not_owned_basenames: 3
-    not_owned_owners: 4
+    distinct_repos: 5
+    active_days: 4
+    repos_not_owned: 3
+    not_owned_basenames: 2
+    not_owned_owners: 3
   "30d":
-    pushes: 237
+    pushes: 243
     distinct_repos: 63
-    active_days: 22
+    active_days: 23
     repos_not_owned: 54
     not_owned_basenames: 6
     not_owned_owners: 53
   "90d":
-    pushes: 372
+    pushes: 377
     distinct_repos: 78
     active_days: 46
     repos_not_owned: 62
@@ -40,7 +40,7 @@ windows:
     not_owned_owners: 61
 automation:
   state: "clear"
-  push_per_day: 8.0870
+  push_per_day: 8.1957
   repo_per_active_day: 1.6957
   not_owned_ratio: 0.7949
   basename_concentration: 0.6923
@@ -59,34 +59,34 @@ automation:
     truncated: false
     sampled:
       - "Aojianlong/OpenCLI"
+      - "asimovVong/OpenCLI"
+      - "asts-top/OpenCLI"
       - "AyhamJo7/OpenCLI"
       - "beingDurgesh/OpenCLI"
-      - "Chen17-sq/OpenCLI"
-      - "Daily-AC/OpenCLI"
     upstreams:
       - "jackwener/OpenCLI"
   prefilter: "rest_verified"
 facets:
   "7d":
     pushes: 21
-    distinct_repos: 7
-    pushes_per_repo: 3.0000
-    active_days: 5
-    repos_not_owned: 5
-    not_owned_basenames: 3
-    not_owned_owners: 4
+    distinct_repos: 5
+    pushes_per_repo: 4.2000
+    active_days: 4
+    repos_not_owned: 3
+    not_owned_basenames: 2
+    not_owned_owners: 3
   "30d":
-    pushes: 237
+    pushes: 243
     distinct_repos: 63
-    pushes_per_repo: 3.7619
-    active_days: 22
+    pushes_per_repo: 3.8571
+    active_days: 23
     repos_not_owned: 54
     not_owned_basenames: 6
     not_owned_owners: 53
   "90d":
-    pushes: 372
+    pushes: 377
     distinct_repos: 78
-    pushes_per_repo: 4.7692
+    pushes_per_repo: 4.8333
     active_days: 46
     repos_not_owned: 62
     not_owned_basenames: 7
@@ -195,6 +195,6 @@ repos:
 
 # jackwener
 
-372 pushes across 78 repositories on 46 active days in the last 90 days of public GitHub push activity.
+377 pushes across 78 repositories on 46 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jackwener

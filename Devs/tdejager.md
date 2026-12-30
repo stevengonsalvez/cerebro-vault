@@ -8,11 +8,11 @@ provenance_repos:
   - "astral-sh/uv"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [4, 7, 1, 1, 2, 0, 1, 0, 0, 0, 0, 0, 3]
+pushes_per_week: [7, 5, 0, 2, 1, 1, 0, 0, 0, 0, 0, 1, 2]
 windows:
   "7d":
     pushes: 3
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "tim-package"
+    title: "tim-package"
+    description: "Small Mojo library built with pixi-build-mojo for the beta Mojo Forge channel"
+    language: "Mojo"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "are-we-recipe-v1-yet"
+    title: "are-we-recipe-v1-yet"
+    description: "Website: Tracking the progress of migrating conda-forge recipes from the legacy meta.yaml format to the new recipe.yaml format"
+    language: "Rust"
+    topics: []
+    stars_fact: 11
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "community-channel-publish-test"
+    title: "community-channel-publish-test"
+    description: "Scratch repo for testing prefix.dev community channel trusted publishing (preview-pr-2910)"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
+  - name: "sepia"
+    title: "sepia"
+    description: "Sepia, add video's of your website to your PR"
+    language: "Rust"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-11"
+  - name: "pixi-fervor"
+    title: "pixi-fervor"
+    description: "pixi extension: build and run Firecracker microVM images from conda environments"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-28"
+  - name: "next-on-demand-unstable-cache-bailout-repro"
+    title: "next-on-demand-unstable-cache-bailout-repro"
+    description: null
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-08"
 ---
 
 # tdejager

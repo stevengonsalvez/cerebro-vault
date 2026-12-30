@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [5, 9, 5, 22, 54, 3, 1, 20, 15, 12, 16, 17, 7]
+pushes_per_week: [1, 13, 1, 36, 40, 3, 1, 22, 16, 14, 12, 16, 9]
 windows:
   "7d":
-    pushes: 7
+    pushes: 9
     distinct_repos: 3
-    active_days: 2
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 55
-    distinct_repos: 11
-    active_days: 20
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 54
+    distinct_repos: 10
+    active_days: 19
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 186
+    pushes: 184
     distinct_repos: 18
-    active_days: 50
+    active_days: 49
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.7200
-  repo_per_active_day: 0.3600
+  push_per_day: 3.7551
+  repo_per_active_day: 0.3673
   not_owned_ratio: 0.1667
   basename_concentration: 0.1111
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 7
+    pushes: 9
     distinct_repos: 3
-    pushes_per_repo: 2.3333
-    active_days: 2
+    pushes_per_repo: 3.0000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 55
-    distinct_repos: 11
-    pushes_per_repo: 5.0000
-    active_days: 20
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 54
+    distinct_repos: 10
+    pushes_per_repo: 5.4000
+    active_days: 19
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 186
+    pushes: 184
     distinct_repos: 18
-    pushes_per_repo: 10.3333
-    active_days: 50
+    pushes_per_repo: 10.2222
+    active_days: 49
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 50 active days in 90d — pass"
+  - "activity: 49 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "rhythm_battle"
@@ -142,6 +142,6 @@ repos:
 
 # kawayiYokami
 
-186 pushes across 18 repositories on 50 active days in the last 90 days of public GitHub push activity.
+184 pushes across 18 repositories on 49 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kawayiYokami

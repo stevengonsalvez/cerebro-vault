@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [0, 0, 0, 0, 1, 3, 1, 0, 0, 1, 16, 12, 13]
+pushes_per_week: [0, 0, 0, 0, 1, 4, 0, 0, 0, 1, 17, 11, 14]
 windows:
   "7d":
-    pushes: 15
-    distinct_repos: 7
+    pushes: 14
+    distinct_repos: 8
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 42
-    distinct_repos: 8
-    active_days: 13
+    pushes: 43
+    distinct_repos: 9
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 47
-    distinct_repos: 8
-    active_days: 17
+    pushes: 48
+    distinct_repos: 9
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.7647
-  repo_per_active_day: 0.4706
+  push_per_day: 2.6667
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1250
+  basename_concentration: 0.1111
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 15
-    distinct_repos: 7
-    pushes_per_repo: 2.1429
+    pushes: 14
+    distinct_repos: 8
+    pushes_per_repo: 1.7500
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 42
-    distinct_repos: 8
-    pushes_per_repo: 5.2500
-    active_days: 13
+    pushes: 43
+    distinct_repos: 9
+    pushes_per_repo: 4.7778
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 47
-    distinct_repos: 8
-    pushes_per_repo: 5.8750
-    active_days: 17
+    pushes: 48
+    distinct_repos: 9
+    pushes_per_repo: 5.3333
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 17 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "grabbit"
@@ -124,6 +124,6 @@ repos:
 
 # aryanaim
 
-47 pushes across 8 repositories on 17 active days in the last 90 days of public GitHub push activity.
+48 pushes across 9 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/aryanaim

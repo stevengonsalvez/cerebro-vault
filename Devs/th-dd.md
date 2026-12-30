@@ -8,23 +8,23 @@ provenance_repos:
   - "AstrBotDevs/AstrBot"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [4, 7, 7, 2, 6, 5, 2, 9, 10, 6, 11, 13, 13]
+pushes_per_week: [4, 11, 3, 3, 5, 5, 2, 10, 10, 5, 12, 16, 9]
 windows:
   "7d":
-    pushes: 15
-    distinct_repos: 6
-    active_days: 5
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    pushes: 10
+    distinct_repos: 4
+    active_days: 4
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 44
+    pushes: 43
     distinct_repos: 14
-    active_days: 17
+    active_days: 16
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
@@ -49,18 +49,18 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 15
-    distinct_repos: 6
+    pushes: 10
+    distinct_repos: 4
     pushes_per_repo: 2.5000
-    active_days: 5
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    active_days: 4
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 44
+    pushes: 43
     distinct_repos: 14
-    pushes_per_repo: 3.1429
-    active_days: 17
+    pushes_per_repo: 3.0714
+    active_days: 16
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
@@ -76,7 +76,56 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "dsh-dhdm"
+    title: "dsh-dhdm"
+    description: "DHDM · DSH 桌面端管理：重启宿主、DevTools、体积与清理、重启日志"
+    language: "JavaScript"
+    topics:
+      - "dsh-plugin"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-30"
+  - name: "raw-gate"
+    title: "raw-gate"
+    description: "个人自用的 GitHub 资源出口（Workers + D1）"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "th-dd"
+    title: "th-dd"
+    description: "叹号大帝の个人主页"
+    language: "Astro"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "npmjs-chinese"
+    title: "npmjs-chinese"
+    description: "将 npmjs.com 网页翻译为中文"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-11"
+  - name: "Fuck_ets100"
+    title: "Fuck_ets100"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-06-13"
+  - name: "th-dd.github.io"
+    title: "th-dd.github.io"
+    description: "404 page"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-05-06"
 ---
 
 # th-dd

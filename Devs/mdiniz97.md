@@ -8,11 +8,11 @@ provenance_repos:
   - "akitaonrails/ai-memory"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [10, 9, 0, 0, 0, 0, 0, 0, 0, 19, 5, 0, 0]
+pushes_per_week: [9, 8, 0, 0, 0, 0, 0, 0, 2, 17, 5, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 43
+    pushes: 41
     distinct_repos: 10
-    active_days: 16
+    active_days: 15
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.6875
-  repo_per_active_day: 0.6250
+  push_per_day: 2.7333
+  repo_per_active_day: 0.6667
   not_owned_ratio: 0.2000
   basename_concentration: 0.1000
   shapes: []
@@ -65,22 +65,82 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 43
+    pushes: 41
     distinct_repos: 10
-    pushes_per_repo: 4.3000
-    active_days: 16
+    pushes_per_repo: 4.1000
+    active_days: 15
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "govbr-sign"
+    title: "govbr-sign"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-05"
+  - name: "opencode-ocx"
+    title: "opencode-ocx"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-05"
+  - name: "govbr-auth"
+    title: "govbr-auth"
+    description: "Biblioteca de autenticação GOV.BR para aplicações Node.js | GOV.BR authentication library for Node.js applications"
+    language: "TypeScript"
+    topics:
+      - "auth"
+      - "authentication"
+      - "govbr"
+      - "govbr-auth"
+      - "node"
+      - "nodejs"
+      - "npm-package"
+      - "typescript"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-05"
+  - name: "rag-factory"
+    title: "rag-factory"
+    description: "RAG system featuring microservices architecture (FastAPI + NestJS), hybrid search, and async ingestion."
+    language: "Python"
+    topics:
+      - "fastapi"
+      - "llm"
+      - "nestjs"
+      - "rag"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-11-29"
+  - name: "mdiniz97"
+    title: "mdiniz97"
+    description: "Hi, welcome to my github!"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2024-08-11"
+  - name: "NewsArticles_LDA-ptbr"
+    title: "NewsArticles_LDA-ptbr"
+    description: null
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2019-02-05"
 ---
 
 # mdiniz97
 
-43 pushes across 10 repositories on 16 active days in the last 90 days of public GitHub push activity.
+41 pushes across 10 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mdiniz97

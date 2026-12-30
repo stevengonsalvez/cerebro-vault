@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [16, 7, 4, 4, 5, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [14, 7, 4, 4, 4, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 36
+    pushes: 33
     distinct_repos: 4
-    active_days: 25
+    active_days: 24
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.4400
-  repo_per_active_day: 0.1600
+  push_per_day: 1.3750
+  repo_per_active_day: 0.1667
   not_owned_ratio: 0.2500
   basename_concentration: 0.2500
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 36
+    pushes: 33
     distinct_repos: 4
-    pushes_per_repo: 9.0000
-    active_days: 25
+    pushes_per_repo: 8.2500
+    active_days: 24
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ryecharm"
@@ -141,6 +141,6 @@ repos:
 
 # InSyncWithFoo
 
-36 pushes across 4 repositories on 25 active days in the last 90 days of public GitHub push activity.
+33 pushes across 4 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/InSyncWithFoo

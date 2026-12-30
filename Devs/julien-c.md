@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "2d5fceaeaafe1429"
-pushes_per_week: [2, 5, 2, 1, 2, 4, 4, 4, 4, 8, 3, 2, 0]
+pushes_per_week: [1, 6, 1, 1, 2, 4, 4, 4, 5, 8, 2, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 41
+    pushes: 40
     distinct_repos: 11
-    active_days: 23
+    active_days: 22
     repos_not_owned: 9
     not_owned_basenames: 8
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 1.7826
-  repo_per_active_day: 0.4783
+  push_per_day: 1.8182
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.8182
   basename_concentration: 0.1818
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 41
+    pushes: 40
     distinct_repos: 11
-    pushes_per_repo: 3.7273
-    active_days: 23
+    pushes_per_repo: 3.6364
+    active_days: 22
     repos_not_owned: 9
     not_owned_basenames: 8
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "synthtraces"
@@ -130,6 +130,6 @@ repos:
 
 # julien-c
 
-41 pushes across 11 repositories on 23 active days in the last 90 days of public GitHub push activity.
+40 pushes across 11 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/julien-c

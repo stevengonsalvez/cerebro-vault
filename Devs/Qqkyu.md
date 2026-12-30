@@ -8,11 +8,11 @@ provenance_repos:
   - "agent-substrate/substrate"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [0, 3, 1, 0, 3, 13, 0, 0, 15, 28, 22, 2, 0]
+pushes_per_week: [0, 3, 1, 0, 3, 13, 0, 2, 18, 25, 21, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,68 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "repo-guard"
+    title: "repo-guard"
+    description: "Zero-dependency repository hygiene checks (comments, dated files, personal leaks, thin AGENTS.md)"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "dota2-trivia"
+    title: "dota2-trivia"
+    description: "Dota 2 trivia and minigames for the wait between Find Match and Accept. 15-second rounds in one shared room."
+    language: "JavaScript"
+    topics:
+      - "browser-game"
+      - "dota2"
+      - "nextjs"
+      - "quiz"
+      - "trivia"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-28"
+  - name: "bleep"
+    title: "bleep"
+    description: "Bleep! — the forbidden-words party game (marketing site)"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
+  - name: "stream-mixer"
+    title: "stream-mixer"
+    description: "Free multistream viewer for Twitch, YouTube, and Kick with draggable video and chat layouts."
+    language: "TypeScript"
+    topics:
+      - "astro"
+      - "kick"
+      - "live-streaming"
+      - "multistream"
+      - "multistream-viewer"
+      - "react"
+      - "twitch"
+      - "youtube"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "agent-dotfiles"
+    title: "agent-dotfiles"
+    description: "Portable WSL tmux notifications for Codex CLI and Claude Code"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-08-13"
+  - name: "bleep-privacy"
+    title: "bleep-privacy"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-07-30"
 ---
 
 # Qqkyu

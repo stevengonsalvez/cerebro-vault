@@ -8,26 +8,26 @@ provenance_repos:
   - "AstrBotDevs/AstrBot"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [0, 2, 2, 1, 1, 0, 0, 8, 79, 71, 75, 36, 33]
+pushes_per_week: [1, 1, 2, 1, 1, 0, 0, 25, 108, 26, 76, 35, 32]
 windows:
   "7d":
-    pushes: 38
+    pushes: 33
     distinct_repos: 9
-    active_days: 5
+    active_days: 4
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 3
   "30d":
-    pushes: 254
-    distinct_repos: 17
-    active_days: 27
-    repos_not_owned: 16
-    not_owned_basenames: 14
-    not_owned_owners: 9
+    pushes: 250
+    distinct_repos: 16
+    active_days: 26
+    repos_not_owned: 15
+    not_owned_basenames: 13
+    not_owned_owners: 8
   "90d":
     pushes: 308
     distinct_repos: 20
@@ -49,21 +49,21 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 38
+    pushes: 33
     distinct_repos: 9
-    pushes_per_repo: 4.2222
-    active_days: 5
+    pushes_per_repo: 3.6667
+    active_days: 4
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 3
   "30d":
-    pushes: 254
-    distinct_repos: 17
-    pushes_per_repo: 14.9412
-    active_days: 27
-    repos_not_owned: 16
-    not_owned_basenames: 14
-    not_owned_owners: 9
+    pushes: 250
+    distinct_repos: 16
+    pushes_per_repo: 15.6250
+    active_days: 26
+    repos_not_owned: 15
+    not_owned_basenames: 13
+    not_owned_owners: 8
   "90d":
     pushes: 308
     distinct_repos: 20
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 37 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "dsh-aurabot-qq-market-dev-plugins"
+    title: "dsh-aurabot-qq-market-dev-plugins"
+    description: "AuraBot 插件市场示例仓库"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-30"
+  - name: "dsh-aurabot-qq-market-dev"
+    title: "dsh-aurabot-qq-market-dev"
+    description: "AuraBot 插件市场：索引与镜像构建（fork 自 aureth-labs/dsh-aurabot-qq-market-dev）"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "moreduomoreduogreen"
+    title: "moreduomoreduogreen"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "TRSSLauncher-Setup"
+    title: "TRSSLauncher-Setup"
+    description: "在Windows上可以直接使用的TRSS-yunzai安装器，无需linux指令"
+    language: "Go"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2025-09-16"
+  - name: "iirose-stock-monitor"
+    title: "iirose-stock-monitor"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-11-08"
+  - name: "koishi-plugin-iirose-welcome"
+    title: "koishi-plugin-iirose-welcome"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-11-06"
 ---
 
 # shangxueink

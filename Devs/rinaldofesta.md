@@ -8,8 +8,8 @@ provenance_repos:
   - "antirez/ds4"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "3eacb4655aba2497"
 pushes_per_week: [0, 0, 1, 6, 0, 0, 0, 1, 0, 0, 59, 0, 0]
@@ -76,7 +76,64 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "evalogy"
+    title: "evalogy"
+    description: "Open-source, MCP-native evaluation of AI agents on enterprise knowledge, with the suite derived from the organisation's ontology: accuracy, provenance, correct refusal, with and without the ontology."
+    language: "Python"
+    topics:
+      - "ai-agents"
+      - "benchmark"
+      - "evals"
+      - "inspect-ai"
+      - "llm-evaluation"
+      - "mcp"
+      - "ontology"
+      - "provenance"
+      - "reliability"
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "cto-os-skills"
+    title: "cto-os-skills"
+    description: "**Transform Claude into your expert CTO advisor** with 4 professional skills covering architecture decisions, engineering metrics, technology roadmaps, and risk management."
+    language: null
+    topics: []
+    stars_fact: 30
+    first_seen: null
+    last_push: "2025-10-18"
+  - name: "rinaldofesta"
+    title: "rinaldofesta"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-30"
+  - name: "cosmodrome"
+    title: "cosmodrome"
+    description: null
+    language: "Swift"
+    topics: []
+    stars_fact: 24
+    first_seen: null
+    last_push: "2026-04-13"
+  - name: "RagusIA"
+    title: "RagusIA"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-08-18"
+  - name: "qwen-3-8-metal-slug-evals"
+    title: "qwen-3-8-metal-slug-evals"
+    description: "One task, two coding agents: a single-file Metal Slug style game. Qwen3.8 27B local vs Codex, artifacts and server-log numbers."
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-08-17"
 ---
 
 # rinaldofesta

@@ -8,11 +8,11 @@ provenance_repos:
   - "agent-substrate/substrate"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [15, 22, 19, 4, 4, 4, 1, 5, 4, 0, 2, 1, 0]
+pushes_per_week: [16, 31, 8, 5, 3, 4, 1, 6, 3, 0, 2, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 81
+    pushes: 80
     distinct_repos: 9
-    active_days: 32
+    active_days: 31
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.5312
-  repo_per_active_day: 0.2812
+  push_per_day: 2.5806
+  repo_per_active_day: 0.2903
   not_owned_ratio: 0.3333
   basename_concentration: 0.1111
   shapes: []
@@ -65,22 +65,70 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 81
+    pushes: 80
     distinct_repos: 9
-    pushes_per_repo: 9.0000
-    active_days: 32
+    pushes_per_repo: 8.8889
+    active_days: 31
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 32 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "dotfiles"
+    title: "dotfiles"
+    description: "My dotfiles"
+    language: "Shell"
+    topics: []
+    stars_fact: 12
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "go-build-template"
+    title: "go-build-template"
+    description: "A Makefile/Dockerfile example for Go projects."
+    language: "Makefile"
+    topics: []
+    stars_fact: 3334
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "micro-demos"
+    title: "micro-demos"
+    description: "Scripted automation for live CLI demos"
+    language: "Shell"
+    topics: []
+    stars_fact: 192
+    first_seen: null
+    last_push: "2024-08-01"
+  - name: "exploding-clusters-online"
+    title: "exploding-clusters-online"
+    description: "exploding-clusters-online"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-09-25"
+  - name: "homebins"
+    title: "homebins"
+    description: "Accumulated stuff I keep in $HOME/bin"
+    language: "Perl"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-06-23"
+  - name: "work-in-progress"
+    title: "work-in-progress"
+    description: "Random stuff I don't want to lose"
+    language: "Dockerfile"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2023-07-25"
 ---
 
 # thockin
 
-81 pushes across 9 repositories on 32 active days in the last 90 days of public GitHub push activity.
+80 pushes across 9 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/thockin

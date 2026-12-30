@@ -8,8 +8,8 @@ provenance_repos:
   - "Asymptote-Labs/agent-beacon"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
 pushes_per_week: [0, 0, 2, 0, 0, 2, 0, 3, 0, 6, 11, 2, 0]
@@ -76,7 +76,59 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "log-sprint-analyzer"
+    title: "log-sprint-analyzer"
+    description: "Fast Python log analyzer for make.fun Log Sprint bounty: per-service record counts, error counts and latency sums ranked by errors."
+    language: "Python"
+    topics:
+      - "ai-agents"
+      - "bounties"
+      - "code"
+      - "makefun"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-20"
+  - name: "omp-oauth-pages"
+    title: "omp-oauth-pages"
+    description: "Personal OAuth app homepage and privacy policy for omp"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "cs690-a4-agent"
+    title: "cs690-a4-agent"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "cs690-a4-pushtest"
+    title: "cs690-a4-pushtest"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "cs690-a2-ask-the-code"
+    title: "cs690-a2-ask-the-code"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "cs690-a5-roombook"
+    title: "cs690-a5-roombook"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
 ---
 
 # Tactile-Taco

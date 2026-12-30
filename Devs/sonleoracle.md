@@ -8,8 +8,8 @@ provenance_repos:
   - "ag-ui-protocol/ag-ui"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "10a12acb9645adcc"
 pushes_per_week: [9, 10, 0, 1, 2, 0, 0, 0, 1, 0, 0, 0, 0]

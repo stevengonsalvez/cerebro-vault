@@ -8,37 +8,37 @@ provenance_repos:
   - "anthropics/sandbox-runtime"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "deec1081721e2a55"
-pushes_per_week: [17, 25, 32, 26, 22, 4, 6, 6, 25, 52, 169, 231, 42]
+pushes_per_week: [17, 29, 41, 22, 13, 7, 3, 9, 26, 61, 171, 224, 52]
 windows:
   "7d":
-    pushes: 52
-    distinct_repos: 3
+    pushes: 54
+    distinct_repos: 4
     active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 495
+    pushes: 512
     distinct_repos: 5
-    active_days: 28
+    active_days: 29
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 657
+    pushes: 675
     distinct_repos: 5
-    active_days: 64
+    active_days: 66
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 10.2656
-  repo_per_active_day: 0.0781
+  push_per_day: 10.2273
+  repo_per_active_day: 0.0758
   not_owned_ratio: 0.6000
   basename_concentration: 0.4000
   shapes: []
@@ -49,38 +49,90 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 52
-    distinct_repos: 3
-    pushes_per_repo: 17.3333
+    pushes: 54
+    distinct_repos: 4
+    pushes_per_repo: 13.5000
     active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 495
+    pushes: 512
     distinct_repos: 5
-    pushes_per_repo: 99.0000
-    active_days: 28
+    pushes_per_repo: 102.4000
+    active_days: 29
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 657
+    pushes: 675
     distinct_repos: 5
-    pushes_per_repo: 131.4000
-    active_days: 64
+    pushes_per_repo: 135.0000
+    active_days: 66
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 64 active days in 90d — pass"
+  - "activity: 66 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "sosuke.dev"
+    title: "sosuke.dev"
+    description: "my website"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "wds"
+    title: "wds"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-07-05"
+  - name: "sosukesuzuki"
+    title: "sosukesuzuki"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-01-05"
+  - name: "ghq-worktree"
+    title: "ghq-worktree"
+    description: "A CLI tool for managing git worktrees with ghq repository organization"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 11
+    first_seen: null
+    last_push: "2025-06-12"
+  - name: "eslint-plugin-ast-grep"
+    title: "eslint-plugin-ast-grep"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 47
+    first_seen: null
+    last_push: "2024-11-15"
+  - name: "node-actionlint"
+    title: "node-actionlint"
+    description: "Run actionlint from Node.js"
+    language: "TypeScript"
+    topics:
+      - "ci"
+      - "javascript"
+      - "lint"
+      - "webassembly"
+    stars_fact: 21
+    first_seen: null
+    last_push: "2023-07-22"
 ---
 
 # sosukesuzuki
 
-657 pushes across 5 repositories on 64 active days in the last 90 days of public GitHub push activity.
+675 pushes across 5 repositories on 66 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/sosukesuzuki

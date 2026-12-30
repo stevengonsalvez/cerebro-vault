@@ -8,8 +8,8 @@ provenance_repos:
   - "agentscope-ai/QwenPaw"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "541318303a272608"
 pushes_per_week: [0, 1, 2, 7, 6, 0, 0, 4, 0, 3, 0, 0, 0]
@@ -76,7 +76,64 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "qwenpaw-whale-pet"
+    title: "qwenpaw-whale-pet"
+    description: "QwenPaw desktop pet port of dsh-whale-musume"
+    language: "Rust"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-06"
+  - name: "session2session"
+    title: "session2session"
+    description: "Delegate tasks between sessions of the same QwenPaw agent: task cards, state machine, one-line summaries back to the initiator, durable event log."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-23"
+  - name: "Sound2Target"
+    title: "Sound2Target"
+    description: "🎙️ Local-first speech transcription + AI summarization. Record → Transcribe → Summarize → Act. Zero data leaks."
+    language: "Python"
+    topics:
+      - "ai"
+      - "below-12gb-gpu"
+      - "funasr"
+      - "llm"
+      - "local-first"
+      - "meeting-notes"
+      - "speech-to-text"
+      - "summarization"
+      - "transcription"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-07-12"
+  - name: "encrypt_with_gpu"
+    title: "encrypt_with_gpu"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-05-07"
+  - name: "WindowsComputerAgent"
+    title: "WindowsComputerAgent"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-03-28"
+  - name: "TooMuchCustomers"
+    title: "TooMuchCustomers"
+    description: "i need agent to help me check and manage my managers"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-03-22"
 ---
 
 # sdxwmlyl

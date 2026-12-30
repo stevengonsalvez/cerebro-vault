@@ -8,11 +8,11 @@ provenance_repos:
   - "agent-substrate/substrate"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [0, 0, 4, 0, 4, 0, 0, 6, 4, 2, 0, 1, 0]
+pushes_per_week: [0, 1, 3, 3, 1, 0, 0, 10, 0, 2, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "demo-blank"
+    title: "demo-blank"
+    description: "blank repo used for demo"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-01-31"
+  - name: "fetchbot"
+    title: "fetchbot"
+    description: null
+    language: "Ruby"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2017-07-28"
+  - name: "Gradebook"
+    title: "Gradebook"
+    description: "Entity Relationships pratice"
+    language: "Ruby"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2016-10-05"
+  - name: "Vciper"
+    title: "Vciper"
+    description: null
+    language: "Ruby"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2016-09-27"
+  - name: "cipher"
+    title: "cipher"
+    description: null
+    language: "Ruby"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2016-09-27"
+  - name: "mayawang.github.io"
+    title: "mayawang.github.io"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2016-10-02"
 ---
 
 # mayawang

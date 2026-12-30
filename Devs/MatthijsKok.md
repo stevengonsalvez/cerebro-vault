@@ -8,11 +8,11 @@ provenance_repos:
   - "astral-sh/uv"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [0, 0, 0, 0, 0, 1, 0, 0, 1, 7, 1, 0, 8]
+pushes_per_week: [0, 0, 0, 0, 0, 1, 0, 0, 4, 4, 1, 0, 8]
 windows:
   "7d":
     pushes: 8
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "preset-jailbreaker"
+    title: "preset-jailbreaker"
+    description: "Escape the preset matrix. Compatible with Serum2."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "Advent-of-Code"
+    title: "Advent-of-Code"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "f2l-pathfinder"
+    title: "f2l-pathfinder"
+    description: "Find the lowest-cost F2L solution for a cross-solved 3×3 scramble using a given set of algorithms."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "matthijskok.com"
+    title: "matthijskok.com"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-01"
+  - name: "clubfortuna.nl"
+    title: "clubfortuna.nl"
+    description: null
+    language: "CSS"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-05-15"
+  - name: "traianus"
+    title: "traianus"
+    description: "Converts Roman numerals to Arabic numerals and vice versa."
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-12-22"
 ---
 
 # MatthijsKok

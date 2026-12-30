@@ -8,28 +8,28 @@ provenance_repos:
   - "agentscope-ai/QwenPaw"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [0, 0, 0, 5, 37, 11, 80, 58, 28, 33, 12, 10, 3]
+pushes_per_week: [0, 0, 0, 8, 36, 22, 67, 62, 26, 31, 12, 11, 3]
 windows:
   "7d":
-    pushes: 9
-    distinct_repos: 4
-    active_days: 4
+    pushes: 3
+    distinct_repos: 2
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 59
+    pushes: 60
     distinct_repos: 9
     active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 277
+    pushes: 278
     distinct_repos: 16
     active_days: 46
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.0217
+  push_per_day: 6.0435
   repo_per_active_day: 0.3478
   not_owned_ratio: 0.0000
   basename_concentration: 0.0625
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 9
-    distinct_repos: 4
-    pushes_per_repo: 2.2500
-    active_days: 4
+    pushes: 3
+    distinct_repos: 2
+    pushes_per_repo: 1.5000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 59
+    pushes: 60
     distinct_repos: 9
-    pushes_per_repo: 6.5556
+    pushes_per_repo: 6.6667
     active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 277
+    pushes: 278
     distinct_repos: 16
-    pushes_per_repo: 17.3125
+    pushes_per_repo: 17.3750
     active_days: 46
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -76,11 +76,74 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 46 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "my-zwrt-build"
+    title: "my-zwrt-build"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-22"
+  - name: "sing-box-zte"
+    title: "sing-box-zte"
+    description: null
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "dsh-qq-hub"
+    title: "dsh-qq-hub"
+    description: "把 QQ 接入 DeepSeek Harness：经 SnowLuma / OneBot v11 接私聊与群聊，支持按会话隔离的记忆、多平台链接解析与网页管理面板。"
+    language: "JavaScript"
+    topics:
+      - "deepseek-harness"
+      - "dsh-agent"
+      - "dsh-plugin"
+      - "napcat"
+      - "onebot"
+      - "qq"
+      - "snowluma"
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-12-28"
+  - name: "luci-theme-falcon-public"
+    title: "luci-theme-falcon-public"
+    description: "Falcon — 现代卡片式 OpenWrt LuCI 主题：侧边栏布局、光纤/PON 实时光链路、在线设备与限速、全动态接口发现"
+    language: "JavaScript"
+    topics:
+      - "gpon"
+      - "luci"
+      - "luci-theme"
+      - "openwrt"
+      - "openwrt-theme"
+      - "router"
+      - "theme"
+      - "xgpon"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-21"
+  - name: "dsh-qq-hub-mods"
+    title: "dsh-qq-hub-mods"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
+  - name: "adblock-rules"
+    title: "adblock-rules"
+    description: "自动更新的广告过滤规则（dnsmasq格式），供OpenWrt定时拉取"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-29"
 ---
 
 # lecheng2018
 
-277 pushes across 16 repositories on 46 active days in the last 90 days of public GitHub push activity.
+278 pushes across 16 repositories on 46 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/lecheng2018

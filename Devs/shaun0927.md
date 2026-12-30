@@ -8,11 +8,11 @@ provenance_repos:
   - "addyosmani/agent-skills"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [5, 8, 6, 35, 9, 3, 2, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [5, 9, 31, 10, 7, 4, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 68
+    pushes: 67
     distinct_repos: 11
-    active_days: 30
+    active_days: 29
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.2667
-  repo_per_active_day: 0.3667
+  push_per_day: 2.3103
+  repo_per_active_day: 0.3793
   not_owned_ratio: 0.2727
   basename_concentration: 0.3636
   shapes: []
@@ -65,22 +65,70 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 68
+    pushes: 67
     distinct_repos: 11
-    pushes_per_repo: 6.1818
-    active_days: 30
+    pushes_per_repo: 6.0909
+    active_days: 29
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 30 active days in 90d — pass"
+  - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "opensafari"
+    title: "opensafari"
+    description: "Smart. Fast. Parallel. iOS Safari automation MCP server via Xcode Simulator."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 19
+    first_seen: null
+    last_push: "2026-07-28"
+  - name: "openchrome"
+    title: "openchrome"
+    description: "Open-source browser automation MCP server. Control your real Chrome from any AI agent."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 238
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "shaun0927"
+    title: "shaun0927"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-30"
+  - name: "alphaview-uptime"
+    title: "alphaview-uptime"
+    description: "External availability probe for www.alphaview.kr (GitHub Actions, every 5 min, no secrets)"
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-30"
+  - name: "suwon"
+    title: "suwon"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-25"
+  - name: "thyroid-cancer-classification"
+    title: "thyroid-cancer-classification"
+    description: null
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-25"
 ---
 
 # shaun0927
 
-68 pushes across 11 repositories on 30 active days in the last 90 days of public GitHub push activity.
+67 pushes across 11 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/shaun0927

@@ -8,11 +8,11 @@ provenance_repos:
   - "agentskills/agentskills"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [0, 0, 9, 2, 0, 0, 2, 4, 0, 0, 0, 1, 0]
+pushes_per_week: [0, 3, 6, 2, 0, 0, 2, 4, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "gemini-shader-test-carbon"
+    title: "gemini-shader-test-carbon"
+    description: "Five-scene video film generated with gemini-api and recreated as a single procedural Shadertoy GLSL shader by Gemini 4 Carbon (high) using shader-art-coding (gokayfem/shader-skills)."
+    language: "GLSL"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-17"
+  - name: "object-detection-library"
+    title: "object-detection-library"
+    description: "South Florida dashcam detection and tracking prototype with synthetic datasets and benchmarks"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "twilight-mojave-3d"
+    title: "twilight-mojave-3d"
+    description: "Real-time Three.js twilight Mojave gas station & VW T3 showcase replicating a viral comparison clip for real"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "GemmaDesktop"
+    title: "GemmaDesktop"
+    description: "An experiment, what if Gemma had a Desktop app tuned for the model and offline scenarios?"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 128
+    first_seen: null
+    last_push: "2026-10-14"
+  - name: "stop-fire-game"
+    title: "stop-fire-game"
+    description: "EMBER FRONT — Stylized retro-3D aerial firefighting game with 100-player zero-login Firebase RTDB multiplayer"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-20"
+  - name: "gemini-anything-agent"
+    title: "gemini-anything-agent"
+    description: "Sample of using a Gemini Managed Agent to do anything"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 11
+    first_seen: null
+    last_push: "2026-10-15"
 ---
 
 # LyalinDotCom

@@ -10,16 +10,16 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
   - "8baedcc9c29d068b"
-pushes_per_week: [9, 4, 16, 15, 18, 2, 1, 1, 8, 4, 4, 6, 0]
+pushes_per_week: [9, 4, 15, 17, 16, 2, 1, 1, 12, 0, 4, 6, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -31,16 +31,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 88
+    pushes: 87
     distinct_repos: 16
-    active_days: 29
+    active_days: 28
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.0345
-  repo_per_active_day: 0.5517
+  push_per_day: 3.1071
+  repo_per_active_day: 0.5714
   not_owned_ratio: 0.3750
   basename_concentration: 0.1250
   shapes: []
@@ -51,10 +51,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 88
+    pushes: 87
     distinct_repos: 16
-    pushes_per_repo: 5.5000
-    active_days: 29
+    pushes_per_repo: 5.4375
+    active_days: 28
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 3
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 29 active days in 90d — pass"
+  - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "saltbound-rpg"
@@ -139,6 +139,6 @@ repos:
 
 # digitarald
 
-88 pushes across 16 repositories on 29 active days in the last 90 days of public GitHub push activity.
+87 pushes across 16 repositories on 28 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/digitarald

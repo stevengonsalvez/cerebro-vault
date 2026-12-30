@@ -8,23 +8,23 @@ provenance_repos:
   - "agentscope-ai/QwenPaw"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [0, 1, 2, 226, 119, 25, 0, 0, 9, 76, 12, 54, 10]
+pushes_per_week: [0, 1, 3, 225, 131, 13, 0, 0, 11, 76, 10, 60, 4]
 windows:
   "7d":
-    pushes: 32
+    pushes: 6
     distinct_repos: 3
-    active_days: 5
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 153
-    distinct_repos: 13
-    active_days: 20
+    pushes: 152
+    distinct_repos: 12
+    active_days: 19
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
@@ -49,18 +49,18 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 32
+    pushes: 6
     distinct_repos: 3
-    pushes_per_repo: 10.6667
-    active_days: 5
+    pushes_per_repo: 2.0000
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 153
-    distinct_repos: 13
-    pushes_per_repo: 11.7692
-    active_days: 20
+    pushes: 152
+    distinct_repos: 12
+    pushes_per_repo: 12.6667
+    active_days: 19
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
@@ -76,7 +76,68 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "invite-opener"
+    title: "invite-opener"
+    description: "Chrome side-panel opener for Roblox private-server invitations."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-22"
+  - name: "to-he-craft"
+    title: "to-he-craft"
+    description: "Tò He Craft — 3D Clay Studio & 7-Language Vietnamese Folk Clay Web Game: Three.js 10 mascots, 217 neural voices, 60s Festival Rush, Daily Mystery, MediaPipe AR & 5-Star Feedback (AGPL-3.0-only)"
+    language: "TypeScript"
+    topics:
+      - "agpl-3"
+      - "cloudflare-pages"
+      - "folk-art"
+      - "language-learning"
+      - "mediapipe"
+      - "nextjs"
+      - "open-source"
+      - "to-he"
+      - "to-he-craft"
+      - "vietnam"
+      - "vietnamese-culture"
+      - "web-audio"
+      - "web-game"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "webot"
+    title: "webot"
+    description: "Wolvesville custom-game XP farming bot - runs headless on Android as a background service"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-14"
+  - name: "open-arm-5dof"
+    title: "open-arm-5dof"
+    description: "5-DOF 3D-printed robotic arm with MIT Techniccontroller parallel gripper, A03s vision stand, MuJoCo sim, WebSerial control & 3D manual"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-27"
+  - name: "gia-pha-vn"
+    title: "gia-pha-vn"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-13"
+  - name: "Micromouse"
+    title: "Micromouse"
+    description: "Autonomous STM32F411 Micromouse Robot (VNU-UET ELT3240) — Top 2 Achievement: 4.28s (after Top 1: 3.88s) | Firmware Frozen v1.0"
+    language: "C"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-04"
 ---
 
 # nguyenthanhthe

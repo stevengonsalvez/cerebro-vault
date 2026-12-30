@@ -8,8 +8,8 @@ provenance_repos:
   - "bytedance/deer-flow"
 admitted: true
 low_n: true
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "16389f32495280ea"
 pushes_per_week: [0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -76,7 +76,82 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 1 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "helixent"
+    title: "helixent"
+    description: "Helixent is a small library for building ReAct-style AI agent loops based on the Bun stack."
+    language: "TypeScript"
+    topics:
+      - "agent"
+      - "agent-loop"
+      - "ai"
+      - "bun"
+      - "cli"
+      - "coding"
+      - "skills"
+    stars_fact: 690
+    first_seen: null
+    last_push: "2026-05-21"
+  - name: "tensorflow-rex-run"
+    title: "tensorflow-rex-run"
+    description: "A TensorFlow.js based AI player platform for T-Rex Runner. T-Rex Runner is originally an easter egg game inside chrome."
+    language: "JavaScript"
+    topics:
+      - "ai"
+      - "chrome"
+      - "easter-egg"
+      - "es6"
+      - "es7"
+      - "javascript"
+      - "neural-network"
+      - "t-rex-runner"
+      - "tensorflow"
+      - "tensorflow-js"
+    stars_fact: 671
+    first_seen: null
+    last_push: "2023-03-07"
+  - name: "g3d"
+    title: "g3d"
+    description: "Realtime WebGL rendering maps and big data visualizations based on MXFramework and Three.js."
+    language: "JavaScript"
+    topics:
+      - "3d-gis"
+      - "blue-3d-glasses"
+      - "gis"
+      - "threejs"
+      - "webgl"
+    stars_fact: 54
+    first_seen: null
+    last_push: "2017-06-02"
+  - name: "dayring-mono"
+    title: "dayring-mono"
+    description: "PaperMono application platform"
+    language: "C++"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-09-22"
+  - name: "cli-gpt"
+    title: "cli-gpt"
+    description: "Translate human language to command line using ChatGPT."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 117
+    first_seen: null
+    last_push: "2023-03-15"
+  - name: "movie-board"
+    title: "movie-board"
+    description: "Re-design and implement Douban Movie with React and Redux."
+    language: "JavaScript"
+    topics:
+      - "douban"
+      - "lolomo"
+      - "movie"
+      - "react"
+      - "redux"
+    stars_fact: 135
+    first_seen: null
+    last_push: "2022-02-12"
 ---
 
 # MagicCube

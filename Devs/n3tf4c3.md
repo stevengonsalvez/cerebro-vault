@@ -8,23 +8,23 @@ provenance_repos:
   - "akitaonrails/ai-memory"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [9, 19, 34, 22, 7, 7, 4, 12, 32, 38, 12, 16, 11]
+pushes_per_week: [9, 35, 22, 18, 8, 6, 6, 13, 29, 41, 12, 13, 11]
 windows:
   "7d":
-    pushes: 12
+    pushes: 11
     distinct_repos: 6
-    active_days: 4
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 90
+    pushes: 89
     distinct_repos: 10
-    active_days: 22
+    active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,18 +49,18 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 12
+    pushes: 11
     distinct_repos: 6
-    pushes_per_repo: 2.0000
-    active_days: 4
+    pushes_per_repo: 1.8333
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 90
+    pushes: 89
     distinct_repos: 10
-    pushes_per_repo: 9.0000
-    active_days: 22
+    pushes_per_repo: 8.9000
+    active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -76,7 +76,86 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 51 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "riscote"
+    title: "riscote"
+    description: "Browser-based drawing and sketching game"
+    language: "HTML"
+    topics:
+      - "browser-game"
+      - "game"
+      - "html"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "trukenza"
+    title: "trukenza"
+    description: "Browser-based 3D multiplayer Truco card game"
+    language: "TypeScript"
+    topics:
+      - "3d"
+      - "card-game"
+      - "docker"
+      - "multiplayer"
+      - "typescript"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-25"
+  - name: "afetilu"
+    title: "afetilu"
+    description: "Local-first daily routine tracker for families of autistic individuals"
+    language: "TypeScript"
+    topics:
+      - "accessibility"
+      - "autism"
+      - "local-first"
+      - "routine-tracker"
+      - "typescript"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-25"
+  - name: "datfrag"
+    title: "datfrag"
+    description: "Windows storage analyzer with folder maps, daily volume snapshots, build-spike tracking, and NTFS rollback"
+    language: "PowerShell"
+    topics:
+      - "csharp"
+      - "disk-usage"
+      - "ntfs"
+      - "powershell"
+      - "storage"
+      - "windows"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-20"
+  - name: "bytehalt"
+    title: "bytehalt"
+    description: "Automatic BitLocker drive locker and folder security utility for Windows"
+    language: "Rust"
+    topics:
+      - "bitlocker"
+      - "encryption"
+      - "powershell"
+      - "rust"
+      - "security"
+      - "windows"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-20"
+  - name: "netlane"
+    title: "netlane"
+    description: "AI-assisted network diagnostics and packet inspection tool for Windows"
+    language: "Rust"
+    topics:
+      - "ai"
+      - "diagnostics"
+      - "networking"
+      - "pcap"
+      - "rust"
+      - "windows"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-25"
 ---
 
 # n3tf4c3

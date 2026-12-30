@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [62, 83, 37, 32, 51, 25, 34, 25, 57, 77, 95, 73, 14]
+pushes_per_week: [61, 93, 26, 47, 30, 28, 46, 24, 63, 61, 104, 60, 18]
 windows:
   "7d":
-    pushes: 27
-    distinct_repos: 19
+    pushes: 18
+    distinct_repos: 12
     active_days: 5
-    repos_not_owned: 11
-    not_owned_basenames: 11
-    not_owned_owners: 7
+    repos_not_owned: 7
+    not_owned_basenames: 7
+    not_owned_owners: 5
   "30d":
-    pushes: 272
-    distinct_repos: 98
+    pushes: 274
+    distinct_repos: 99
     active_days: 27
     repos_not_owned: 30
     not_owned_basenames: 30
     not_owned_owners: 13
   "90d":
-    pushes: 665
-    distinct_repos: 185
+    pushes: 661
+    distinct_repos: 186
     active_days: 79
     repos_not_owned: 52
     not_owned_basenames: 45
     not_owned_owners: 21
 automation:
   state: "clear"
-  push_per_day: 8.4177
-  repo_per_active_day: 2.3418
-  not_owned_ratio: 0.2811
-  basename_concentration: 0.0378
+  push_per_day: 8.3671
+  repo_per_active_day: 2.3544
+  not_owned_ratio: 0.2796
+  basename_concentration: 0.0376
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 27
-    distinct_repos: 19
-    pushes_per_repo: 1.4211
+    pushes: 18
+    distinct_repos: 12
+    pushes_per_repo: 1.5000
     active_days: 5
-    repos_not_owned: 11
-    not_owned_basenames: 11
-    not_owned_owners: 7
+    repos_not_owned: 7
+    not_owned_basenames: 7
+    not_owned_owners: 5
   "30d":
-    pushes: 272
-    distinct_repos: 98
-    pushes_per_repo: 2.7755
+    pushes: 274
+    distinct_repos: 99
+    pushes_per_repo: 2.7677
     active_days: 27
     repos_not_owned: 30
     not_owned_basenames: 30
     not_owned_owners: 13
   "90d":
-    pushes: 665
-    distinct_repos: 185
-    pushes_per_repo: 3.5946
+    pushes: 661
+    distinct_repos: 186
+    pushes_per_repo: 3.5538
     active_days: 79
     repos_not_owned: 52
     not_owned_basenames: 45
@@ -169,6 +169,6 @@ repos:
 
 # jedisct1
 
-665 pushes across 185 repositories on 79 active days in the last 90 days of public GitHub push activity.
+661 pushes across 186 repositories on 79 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jedisct1

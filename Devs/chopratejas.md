@@ -10,37 +10,37 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "668711a6e1072822"
   - "73468cde177ddae6"
-pushes_per_week: [52, 225, 43, 57, 37, 0, 34, 30, 39, 115, 75, 152, 39]
+pushes_per_week: [60, 220, 41, 80, 13, 0, 36, 36, 68, 84, 83, 153, 30]
 windows:
   "7d":
-    pushes: 43
+    pushes: 45
     distinct_repos: 3
-    active_days: 5
+    active_days: 6
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 407
+    pushes: 412
     distinct_repos: 5
-    active_days: 27
+    active_days: 29
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 898
+    pushes: 904
     distinct_repos: 10
-    active_days: 71
+    active_days: 73
     repos_not_owned: 5
     not_owned_basenames: 2
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 12.6479
-  repo_per_active_day: 0.1408
+  push_per_day: 12.3836
+  repo_per_active_day: 0.1370
   not_owned_ratio: 0.5000
   basename_concentration: 0.4000
   shapes: []
@@ -51,32 +51,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 43
+    pushes: 45
     distinct_repos: 3
-    pushes_per_repo: 14.3333
-    active_days: 5
+    pushes_per_repo: 15.0000
+    active_days: 6
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 407
+    pushes: 412
     distinct_repos: 5
-    pushes_per_repo: 81.4000
-    active_days: 27
+    pushes_per_repo: 82.4000
+    active_days: 29
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 898
+    pushes: 904
     distinct_repos: 10
-    pushes_per_repo: 89.8000
-    active_days: 71
+    pushes_per_repo: 90.4000
+    active_days: 73
     repos_not_owned: 5
     not_owned_basenames: 2
     not_owned_owners: 4
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 71 active days in 90d — pass"
+  - "activity: 73 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "headroom-zed"
@@ -141,6 +141,6 @@ repos:
 
 # chopratejas
 
-898 pushes across 10 repositories on 71 active days in the last 90 days of public GitHub push activity.
+904 pushes across 10 repositories on 73 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/chopratejas

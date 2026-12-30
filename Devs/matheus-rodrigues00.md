@@ -8,11 +8,11 @@ provenance_repos:
   - "akitaonrails/ai-memory"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [2, 0, 0, 1, 4, 0, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [2, 0, 0, 4, 1, 0, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,23 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "utils"
+    title: "utils"
+    description: "✨ Zero-dependency library of commonly used cross-project utility methods ✨"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 24
+    first_seen: null
+    last_push: "2026-10-06"
+  - name: "matheus-rodrigues00"
+    title: "matheus-rodrigues00"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-08-29"
 ---
 
 # matheus-rodrigues00

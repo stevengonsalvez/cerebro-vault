@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [10, 1, 0, 0, 2, 1, 1, 0, 0, 0, 0, 15, 3]
+pushes_per_week: [5, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 18, 0]
 windows:
   "7d":
-    pushes: 18
+    pushes: 3
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 33
+    pushes: 27
     distinct_repos: 4
-    active_days: 8
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.1250
-  repo_per_active_day: 0.5000
+  push_per_day: 3.8571
+  repo_per_active_day: 0.5714
   not_owned_ratio: 0.5000
   basename_concentration: 0.5000
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 18
+    pushes: 3
     distinct_repos: 1
-    pushes_per_repo: 18.0000
-    active_days: 2
+    pushes_per_repo: 3.0000
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 33
+    pushes: 27
     distinct_repos: 4
-    pushes_per_repo: 8.2500
-    active_days: 8
+    pushes_per_repo: 6.7500
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dice"
@@ -89,6 +89,6 @@ repos:
 
 # jjamroga
 
-33 pushes across 4 repositories on 8 active days in the last 90 days of public GitHub push activity.
+27 pushes across 4 repositories on 7 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jjamroga

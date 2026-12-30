@@ -10,39 +10,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4f795faf4eede06c"
   - "635453fe3b6ecc12"
-pushes_per_week: [245, 123, 174, 134, 153, 37, 21, 44, 47, 93, 71, 63, 73]
+pushes_per_week: [139, 138, 159, 172, 110, 37, 25, 42, 58, 81, 73, 76, 65]
 windows:
   "7d":
-    pushes: 89
-    distinct_repos: 9
+    pushes: 76
+    distinct_repos: 10
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 326
+    pushes: 332
     distinct_repos: 15
     active_days: 30
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 1278
-    distinct_repos: 57
+    pushes: 1175
+    distinct_repos: 54
     active_days: 89
     repos_not_owned: 4
     not_owned_basenames: 2
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 14.3596
-  repo_per_active_day: 0.6404
-  not_owned_ratio: 0.0702
-  basename_concentration: 0.0702
+  push_per_day: 13.2022
+  repo_per_active_day: 0.6067
+  not_owned_ratio: 0.0741
+  basename_concentration: 0.0741
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -51,25 +51,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 89
-    distinct_repos: 9
-    pushes_per_repo: 9.8889
+    pushes: 76
+    distinct_repos: 10
+    pushes_per_repo: 7.6000
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 326
+    pushes: 332
     distinct_repos: 15
-    pushes_per_repo: 21.7333
+    pushes_per_repo: 22.1333
     active_days: 30
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 1278
-    distinct_repos: 57
-    pushes_per_repo: 22.4211
+    pushes: 1175
+    distinct_repos: 54
+    pushes_per_repo: 21.7593
     active_days: 89
     repos_not_owned: 4
     not_owned_basenames: 2
@@ -131,6 +131,6 @@ repos:
 
 # xiaolai
 
-1278 pushes across 57 repositories on 89 active days in the last 90 days of public GitHub push activity.
+1175 pushes across 54 repositories on 89 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/xiaolai

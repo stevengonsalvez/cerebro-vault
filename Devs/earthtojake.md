@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "05a74004d0aa7653"
-pushes_per_week: [149, 91, 112, 117, 96, 70, 30, 72, 105, 202, 65, 30, 0]
+pushes_per_week: [151, 70, 112, 155, 63, 76, 27, 96, 96, 186, 65, 23, 10]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
+    pushes: 10
+    distinct_repos: 6
     active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 315
-    distinct_repos: 12
-    active_days: 21
     repos_not_owned: 5
-    not_owned_basenames: 2
+    not_owned_basenames: 1
     not_owned_owners: 5
-  "90d":
-    pushes: 1139
+  "30d":
+    pushes: 322
     distinct_repos: 16
-    active_days: 77
-    repos_not_owned: 7
+    active_days: 20
+    repos_not_owned: 9
     not_owned_basenames: 2
-    not_owned_owners: 7
+    not_owned_owners: 9
+  "90d":
+    pushes: 1130
+    distinct_repos: 20
+    active_days: 77
+    repos_not_owned: 11
+    not_owned_basenames: 2
+    not_owned_owners: 11
 automation:
   state: "clear"
-  push_per_day: 14.7922
-  repo_per_active_day: 0.2078
-  not_owned_ratio: 0.4375
-  basename_concentration: 0.4375
+  push_per_day: 14.6753
+  repo_per_active_day: 0.2597
+  not_owned_ratio: 0.5500
+  basename_concentration: 0.5500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,29 +49,29 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
+    pushes: 10
+    distinct_repos: 6
+    pushes_per_repo: 1.6667
     active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 315
-    distinct_repos: 12
-    pushes_per_repo: 26.2500
-    active_days: 21
     repos_not_owned: 5
-    not_owned_basenames: 2
+    not_owned_basenames: 1
     not_owned_owners: 5
-  "90d":
-    pushes: 1139
+  "30d":
+    pushes: 322
     distinct_repos: 16
-    pushes_per_repo: 71.1875
-    active_days: 77
-    repos_not_owned: 7
+    pushes_per_repo: 20.1250
+    active_days: 20
+    repos_not_owned: 9
     not_owned_basenames: 2
-    not_owned_owners: 7
+    not_owned_owners: 9
+  "90d":
+    pushes: 1130
+    distinct_repos: 20
+    pushes_per_repo: 56.5000
+    active_days: 77
+    repos_not_owned: 11
+    not_owned_basenames: 2
+    not_owned_owners: 11
 reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 77 active days in 90d — pass"
@@ -147,6 +147,6 @@ repos:
 
 # earthtojake
 
-1139 pushes across 16 repositories on 77 active days in the last 90 days of public GitHub push activity.
+1130 pushes across 20 repositories on 77 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/earthtojake

@@ -9,39 +9,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [59, 34, 29, 54, 24, 18, 15, 16, 2, 3, 0, 40, 80]
+pushes_per_week: [42, 31, 31, 53, 22, 21, 12, 18, 0, 3, 0, 52, 73]
 windows:
   "7d":
-    pushes: 100
-    distinct_repos: 8
+    pushes: 82
+    distinct_repos: 7
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 123
+    pushes: 128
     distinct_repos: 11
-    active_days: 13
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 374
-    distinct_repos: 23
+    pushes: 358
+    distinct_repos: 22
     active_days: 56
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.6786
-  repo_per_active_day: 0.4107
+  push_per_day: 6.3929
+  repo_per_active_day: 0.3929
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0435
+  basename_concentration: 0.0455
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -50,25 +50,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 100
-    distinct_repos: 8
-    pushes_per_repo: 12.5000
+    pushes: 82
+    distinct_repos: 7
+    pushes_per_repo: 11.7143
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 123
+    pushes: 128
     distinct_repos: 11
-    pushes_per_repo: 11.1818
-    active_days: 13
+    pushes_per_repo: 11.6364
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 374
-    distinct_repos: 23
-    pushes_per_repo: 16.2609
+    pushes: 358
+    distinct_repos: 22
+    pushes_per_repo: 16.2727
     active_days: 56
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -136,6 +136,6 @@ repos:
 
 # eneekoruiz
 
-374 pushes across 23 repositories on 56 active days in the last 90 days of public GitHub push activity.
+358 pushes across 22 repositories on 56 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/eneekoruiz

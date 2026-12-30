@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4f795faf4eede06c"
-pushes_per_week: [24, 20, 142, 280, 80, 33, 18, 39, 27, 96, 121, 26, 93]
+pushes_per_week: [24, 34, 171, 266, 52, 35, 27, 26, 39, 111, 98, 25, 103]
 windows:
   "7d":
-    pushes: 94
+    pushes: 106
     distinct_repos: 7
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 355
+    pushes: 364
     distinct_repos: 9
     active_days: 30
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 999
+    pushes: 1011
     distinct_repos: 14
-    active_days: 84
+    active_days: 85
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 11.8929
-  repo_per_active_day: 0.1667
+  push_per_day: 11.8941
+  repo_per_active_day: 0.1647
   not_owned_ratio: 0.0000
   basename_concentration: 0.0714
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 94
+    pushes: 106
     distinct_repos: 7
-    pushes_per_repo: 13.4286
+    pushes_per_repo: 15.1429
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 355
+    pushes: 364
     distinct_repos: 9
-    pushes_per_repo: 39.4444
+    pushes_per_repo: 40.4444
     active_days: 30
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 999
+    pushes: 1011
     distinct_repos: 14
-    pushes_per_repo: 71.3571
-    active_days: 84
+    pushes_per_repo: 72.2143
+    active_days: 85
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 84 active days in 90d — pass"
+  - "activity: 85 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "poteto-wish-coding"
@@ -173,6 +173,6 @@ repos:
 
 # CrepuscularIRIS
 
-999 pushes across 14 repositories on 84 active days in the last 90 days of public GitHub push activity.
+1011 pushes across 14 repositories on 85 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/CrepuscularIRIS

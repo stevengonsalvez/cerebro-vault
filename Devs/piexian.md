@@ -8,37 +8,37 @@ provenance_repos:
   - "AstrBotDevs/AstrBot"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [28, 62, 17, 51, 18, 11, 4, 40, 23, 48, 76, 56, 63]
+pushes_per_week: [49, 38, 13, 55, 14, 11, 4, 41, 34, 39, 97, 47, 57]
 windows:
   "7d":
     pushes: 65
-    distinct_repos: 9
+    distinct_repos: 11
     active_days: 7
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    repos_not_owned: 4
+    not_owned_basenames: 4
     not_owned_owners: 1
   "30d":
-    pushes: 245
+    pushes: 255
     distinct_repos: 27
     active_days: 28
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 1
   "90d":
-    pushes: 497
+    pushes: 499
     distinct_repos: 37
-    active_days: 78
+    active_days: 77
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.3718
-  repo_per_active_day: 0.4744
+  push_per_day: 6.4805
+  repo_per_active_day: 0.4805
   not_owned_ratio: 0.2162
   basename_concentration: 0.0541
   shapes: []
@@ -50,37 +50,103 @@ automation:
 facets:
   "7d":
     pushes: 65
-    distinct_repos: 9
-    pushes_per_repo: 7.2222
+    distinct_repos: 11
+    pushes_per_repo: 5.9091
     active_days: 7
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    repos_not_owned: 4
+    not_owned_basenames: 4
     not_owned_owners: 1
   "30d":
-    pushes: 245
+    pushes: 255
     distinct_repos: 27
-    pushes_per_repo: 9.0741
+    pushes_per_repo: 9.4444
     active_days: 28
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 1
   "90d":
-    pushes: 497
+    pushes: 499
     distinct_repos: 37
-    pushes_per_repo: 13.4324
-    active_days: 78
+    pushes_per_repo: 13.4865
+    active_days: 77
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 78 active days in 90d — pass"
+  - "activity: 77 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "astrbot_plugin_simple_long_memory"
+    title: "astrbot_plugin_simple_long_memory"
+    description: "为 AstrBot 提供简易的长期记忆能力，基于内置知识库实现用户偏好、历史交互和重要事实的记忆存储与召回。"
+    language: "Python"
+    topics:
+      - "astrbot-plugin"
+      - "long-term-memory"
+      - "memory"
+    stars_fact: 25
+    first_seen: null
+    last_push: "2026-12-18"
+  - name: "astrbot_plugin_ctx"
+    title: "astrbot_plugin_ctx"
+    description: "在 AstrBot /stats 中显示当前上下文窗口占用"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "astrbot_plugin_gemini_image_generation"
+    title: "astrbot_plugin_gemini_image_generation"
+    description: "图像生成插件，支持生图和改图，可以自动获取头像作为参考等。"
+    language: "Python"
+    topics:
+      - "astrbot-plugin"
+      - "doubao"
+      - "gemimi"
+      - "grok"
+      - "image-generation"
+      - "openai"
+      - "vertex-ai"
+      - "xai-api"
+    stars_fact: 54
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "astrbot_plugin_mmx_cli_tool"
+    title: "astrbot_plugin_mmx_cli_tool"
+    description: "把MiniMax变为AstrBot的多功能工具！"
+    language: "Python"
+    topics:
+      - "astrbot-plugin"
+      - "minimax"
+      - "minimax-agent"
+      - "minimax-code"
+      - "minimax-search"
+    stars_fact: 10
+    first_seen: null
+    last_push: "2026-12-22"
+  - name: "astrbot_plugin_tencent_channel_community"
+    title: "astrbot_plugin_tencent_channel_community"
+    description: "通过腾讯频道官方接口管理 QQ 频道。"
+    language: "Python"
+    topics:
+      - "astrbot-plugin"
+      - "tencent-ai"
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "newapi-app"
+    title: "newapi-app"
+    description: "newapi手机端"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-10"
 ---
 
 # piexian
 
-497 pushes across 37 repositories on 78 active days in the last 90 days of public GitHub push activity.
+499 pushes across 37 repositories on 77 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/piexian

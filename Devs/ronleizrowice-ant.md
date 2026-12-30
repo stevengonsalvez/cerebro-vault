@@ -8,11 +8,11 @@ provenance_repos:
   - "anthropics/sandbox-runtime"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "deec1081721e2a55"
-pushes_per_week: [15, 40, 44, 6, 0, 3, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [16, 40, 49, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0

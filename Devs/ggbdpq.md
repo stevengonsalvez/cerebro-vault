@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [86, 150, 61, 115, 162, 63, 62, 33, 24, 4, 0, 23, 27]
+pushes_per_week: [84, 127, 54, 149, 126, 75, 51, 34, 22, 4, 0, 40, 15]
 windows:
   "7d":
-    pushes: 32
-    distinct_repos: 6
+    pushes: 26
+    distinct_repos: 9
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 61
-    distinct_repos: 9
-    active_days: 9
+    pushes: 66
+    distinct_repos: 12
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 810
-    distinct_repos: 24
+    pushes: 781
+    distinct_repos: 25
     active_days: 62
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 13.0645
-  repo_per_active_day: 0.3871
+  push_per_day: 12.5968
+  repo_per_active_day: 0.4032
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0417
+  basename_concentration: 0.0400
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 32
-    distinct_repos: 6
-    pushes_per_repo: 5.3333
+    pushes: 26
+    distinct_repos: 9
+    pushes_per_repo: 2.8889
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 61
-    distinct_repos: 9
-    pushes_per_repo: 6.7778
-    active_days: 9
+    pushes: 66
+    distinct_repos: 12
+    pushes_per_repo: 5.5000
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 810
-    distinct_repos: 24
-    pushes_per_repo: 33.7500
+    pushes: 781
+    distinct_repos: 25
+    pushes_per_repo: 31.2400
     active_days: 62
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -151,6 +151,6 @@ repos:
 
 # ggbdpq
 
-810 pushes across 24 repositories on 62 active days in the last 90 days of public GitHub push activity.
+781 pushes across 25 repositories on 62 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ggbdpq

@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "2d5fceaeaafe1429"
-pushes_per_week: [0, 3, 5, 7, 1, 0, 1, 1, 14, 47, 29, 4, 5]
+pushes_per_week: [0, 3, 8, 4, 1, 0, 1, 2, 28, 39, 22, 7, 4]
 windows:
   "7d":
-    pushes: 5
+    pushes: 4
     distinct_repos: 1
     active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 98
+    pushes: 100
     distinct_repos: 7
-    active_days: 18
+    active_days: 19
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
   "90d":
-    pushes: 117
+    pushes: 119
     distinct_repos: 8
-    active_days: 29
+    active_days: 30
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 4.0345
-  repo_per_active_day: 0.2759
+  push_per_day: 3.9667
+  repo_per_active_day: 0.2667
   not_owned_ratio: 0.3750
   basename_concentration: 0.5000
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
+    pushes: 4
     distinct_repos: 1
-    pushes_per_repo: 5.0000
+    pushes_per_repo: 4.0000
     active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 98
+    pushes: 100
     distinct_repos: 7
-    pushes_per_repo: 14.0000
-    active_days: 18
+    pushes_per_repo: 14.2857
+    active_days: 19
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
   "90d":
-    pushes: 117
+    pushes: 119
     distinct_repos: 8
-    pushes_per_repo: 14.6250
-    active_days: 29
+    pushes_per_repo: 14.8750
+    active_days: 30
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 29 active days in 90d — pass"
+  - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Google-Material-Icon-CN"
@@ -129,6 +129,6 @@ repos:
 
 # dingxiaobo
 
-117 pushes across 8 repositories on 29 active days in the last 90 days of public GitHub push activity.
+119 pushes across 8 repositories on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/dingxiaobo

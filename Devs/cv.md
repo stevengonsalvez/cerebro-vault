@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [96, 220, 176, 57, 71, 63, 72, 141, 28, 58, 19, 17, 6]
+pushes_per_week: [97, 226, 144, 64, 61, 88, 57, 152, 3, 62, 18, 20, 0]
 windows:
   "7d":
-    pushes: 7
-    distinct_repos: 3
-    active_days: 2
+    pushes: 5
+    distinct_repos: 2
+    active_days: 1
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 7
   "90d":
-    pushes: 1024
+    pushes: 992
     distinct_repos: 30
-    active_days: 70
+    active_days: 69
     repos_not_owned: 13
     not_owned_basenames: 3
     not_owned_owners: 11
 automation:
   state: "clear"
-  push_per_day: 14.6286
-  repo_per_active_day: 0.4286
+  push_per_day: 14.3768
+  repo_per_active_day: 0.4348
   not_owned_ratio: 0.4333
   basename_concentration: 0.3667
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 7
-    distinct_repos: 3
-    pushes_per_repo: 2.3333
-    active_days: 2
+    pushes: 5
+    distinct_repos: 2
+    pushes_per_repo: 2.5000
+    active_days: 1
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 7
   "90d":
-    pushes: 1024
+    pushes: 992
     distinct_repos: 30
-    pushes_per_repo: 34.1333
-    active_days: 70
+    pushes_per_repo: 33.0667
+    active_days: 69
     repos_not_owned: 13
     not_owned_basenames: 3
     not_owned_owners: 11
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 70 active days in 90d — pass"
+  - "activity: 69 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pit"
@@ -139,6 +139,6 @@ repos:
 
 # cv
 
-1024 pushes across 30 repositories on 70 active days in the last 90 days of public GitHub push activity.
+992 pushes across 30 repositories on 69 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cv

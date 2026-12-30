@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "f89f85bb9b2da748"
-pushes_per_week: [63, 78, 80, 77, 101, 25, 15, 44, 80, 290, 128, 105, 77]
+pushes_per_week: [73, 79, 76, 69, 96, 24, 21, 50, 96, 293, 107, 107, 89]
 windows:
   "7d":
-    pushes: 93
+    pushes: 96
     distinct_repos: 5
     active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 623
+    pushes: 648
     distinct_repos: 12
-    active_days: 29
+    active_days: 30
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 1163
+    pushes: 1180
     distinct_repos: 30
-    active_days: 87
+    active_days: 88
     repos_not_owned: 9
     not_owned_basenames: 9
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 13.3678
-  repo_per_active_day: 0.3448
+  push_per_day: 13.4091
+  repo_per_active_day: 0.3409
   not_owned_ratio: 0.3000
   basename_concentration: 0.0333
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 93
+    pushes: 96
     distinct_repos: 5
-    pushes_per_repo: 18.6000
+    pushes_per_repo: 19.2000
     active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 623
+    pushes: 648
     distinct_repos: 12
-    pushes_per_repo: 51.9167
-    active_days: 29
+    pushes_per_repo: 54.0000
+    active_days: 30
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 1163
+    pushes: 1180
     distinct_repos: 30
-    pushes_per_repo: 38.7667
-    active_days: 87
+    pushes_per_repo: 39.3333
+    active_days: 88
     repos_not_owned: 9
     not_owned_basenames: 9
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 87 active days in 90d — pass"
+  - "activity: 88 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "BOOTSTRA.386"
@@ -136,6 +136,6 @@ repos:
 
 # kristopolous
 
-1163 pushes across 30 repositories on 87 active days in the last 90 days of public GitHub push activity.
+1180 pushes across 30 repositories on 88 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kristopolous

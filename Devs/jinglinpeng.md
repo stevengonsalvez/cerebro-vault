@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [0, 12, 10, 14, 13, 1, 5, 5, 7, 10, 39, 104, 13]
+pushes_per_week: [0, 16, 12, 15, 6, 1, 8, 4, 7, 10, 65, 83, 8]
 windows:
   "7d":
-    pushes: 14
+    pushes: 13
     distinct_repos: 1
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 167
+    pushes: 169
     distinct_repos: 3
-    active_days: 20
+    active_days: 21
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "90d":
-    pushes: 233
+    pushes: 235
     distinct_repos: 6
-    active_days: 41
+    active_days: 42
     repos_not_owned: 5
     not_owned_basenames: 1
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 5.6829
-  repo_per_active_day: 0.1463
+  push_per_day: 5.5952
+  repo_per_active_day: 0.1429
   not_owned_ratio: 0.8333
   basename_concentration: 0.8333
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 14
+    pushes: 13
     distinct_repos: 1
-    pushes_per_repo: 14.0000
+    pushes_per_repo: 13.0000
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 167
+    pushes: 169
     distinct_repos: 3
-    pushes_per_repo: 55.6667
-    active_days: 20
+    pushes_per_repo: 56.3333
+    active_days: 21
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "90d":
-    pushes: 233
+    pushes: 235
     distinct_repos: 6
-    pushes_per_repo: 38.8333
-    active_days: 41
+    pushes_per_repo: 39.1667
+    active_days: 42
     repos_not_owned: 5
     not_owned_basenames: 1
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "simple-repo"
@@ -89,6 +89,6 @@ repos:
 
 # jinglinpeng
 
-233 pushes across 6 repositories on 41 active days in the last 90 days of public GitHub push activity.
+235 pushes across 6 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jinglinpeng

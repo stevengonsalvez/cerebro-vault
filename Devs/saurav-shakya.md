@@ -8,16 +8,16 @@ provenance_repos:
   - "Asymptote-Labs/agent-beacon"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
-pushes_per_week: [0, 9, 4, 6, 6, 0, 2, 4, 2, 27, 17, 5, 4]
+pushes_per_week: [0, 9, 4, 8, 4, 0, 2, 4, 3, 27, 16, 5, 4]
 windows:
   "7d":
-    pushes: 5
-    distinct_repos: 4
-    active_days: 3
+    pushes: 4
+    distinct_repos: 3
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
-    distinct_repos: 4
-    pushes_per_repo: 1.2500
-    active_days: 3
+    pushes: 4
+    distinct_repos: 3
+    pushes_per_repo: 1.3333
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "Kantha"
+    title: "Kantha"
+    description: "Voice model preview"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-12-20"
+  - name: "pilot"
+    title: "pilot"
+    description: "Say it in Hindi or your own language and Pilot does it on your Android phone. Built with Sarvam AI."
+    language: "Kotlin"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-25"
+  - name: "fresh-name-mcp"
+    title: "fresh-name-mcp"
+    description: "Invents app names and checks if they are really free. MCP server for Claude, ChatGPT and Cursor."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "Voice-model"
+    title: "Voice-model"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-07"
+  - name: "hydradb-hack"
+    title: "hydradb-hack"
+    description: "Hydradb RAG hackathon"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "Savinexa"
+    title: "Savinexa"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-11"
 ---
 
 # saurav-shakya

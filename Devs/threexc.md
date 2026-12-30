@@ -8,16 +8,16 @@ provenance_repos:
   - "AlexsJones/llmfit"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [4, 1, 19, 43, 21, 17, 7, 6, 9, 28, 5, 19, 1]
+pushes_per_week: [1, 5, 27, 39, 13, 23, 2, 7, 11, 24, 6, 19, 0]
 windows:
   "7d":
-    pushes: 6
-    distinct_repos: 3
-    active_days: 2
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 180
+    pushes: 177
     distinct_repos: 16
-    active_days: 48
+    active_days: 47
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.7500
-  repo_per_active_day: 0.3333
+  push_per_day: 3.7660
+  repo_per_active_day: 0.3404
   not_owned_ratio: 0.0625
   basename_concentration: 0.0625
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 6
-    distinct_repos: 3
-    pushes_per_repo: 2.0000
-    active_days: 2
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,22 +65,70 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 180
+    pushes: 177
     distinct_repos: 16
-    pushes_per_repo: 11.2500
-    active_days: 48
+    pushes_per_repo: 11.0625
+    active_days: 47
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 48 active days in 90d — pass"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "typst-ttrpg-template"
+    title: "typst-ttrpg-template"
+    description: "A Typst template for creating TTRPG documents"
+    language: "Typst"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "oss-tools"
+    title: "oss-tools"
+    description: "A mix of tooling and test harnesses used in various projects"
+    language: "Assembly"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-22"
+  - name: "grottos-and-ghouls"
+    title: "grottos-and-ghouls"
+    description: null
+    language: "Typst"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "testmaturin"
+    title: "testmaturin"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-15"
+  - name: "labgrid-boardkit"
+    title: "labgrid-boardkit"
+    description: "A collection of board fixtures, strategies, and test suites for use with Labgrid"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-17"
+  - name: "boardgarden"
+    title: "boardgarden"
+    description: "tgamblin's boardfarm repo, built for testing RISC-V development boards with Labgrid and Forgejo Actions"
+    language: "Python"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-17"
 ---
 
 # threexc
 
-180 pushes across 16 repositories on 48 active days in the last 90 days of public GitHub push activity.
+177 pushes across 16 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/threexc

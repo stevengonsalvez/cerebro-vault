@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [2, 8, 10, 3, 6, 5, 2, 2, 5, 6, 5, 13, 24]
+pushes_per_week: [0, 10, 8, 5, 4, 5, 2, 2, 6, 6, 8, 14, 22]
 windows:
   "7d":
-    pushes: 24
+    pushes: 23
     distinct_repos: 3
-    active_days: 6
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 48
+    pushes: 51
     distinct_repos: 5
-    active_days: 21
+    active_days: 22
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 91
+    pushes: 92
     distinct_repos: 9
     active_days: 48
     repos_not_owned: 4
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.8958
+  push_per_day: 1.9167
   repo_per_active_day: 0.1875
   not_owned_ratio: 0.4444
   basename_concentration: 0.1111
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 24
+    pushes: 23
     distinct_repos: 3
-    pushes_per_repo: 8.0000
-    active_days: 6
+    pushes_per_repo: 7.6667
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 48
+    pushes: 51
     distinct_repos: 5
-    pushes_per_repo: 9.6000
-    active_days: 21
+    pushes_per_repo: 10.2000
+    active_days: 22
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 91
+    pushes: 92
     distinct_repos: 9
-    pushes_per_repo: 10.1111
+    pushes_per_repo: 10.2222
     active_days: 48
     repos_not_owned: 4
     not_owned_basenames: 4
@@ -129,6 +129,6 @@ repos:
 
 # hellomypastor
 
-91 pushes across 9 repositories on 48 active days in the last 90 days of public GitHub push activity.
+92 pushes across 9 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/hellomypastor

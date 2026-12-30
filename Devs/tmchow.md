@@ -8,37 +8,37 @@ provenance_repos:
   - "EveryInc/compound-engineering-plugin"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "47dca59f5e85d3b9"
-pushes_per_week: [58, 63, 38, 81, 98, 24, 20, 5, 21, 77, 97, 13, 43]
+pushes_per_week: [74, 54, 52, 99, 59, 36, 10, 5, 33, 78, 82, 16, 48]
 windows:
   "7d":
-    pushes: 46
+    pushes: 51
     distinct_repos: 4
     active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
   "30d":
-    pushes: 242
+    pushes: 250
     distinct_repos: 11
-    active_days: 28
+    active_days: 29
     repos_not_owned: 9
     not_owned_basenames: 4
     not_owned_owners: 7
   "90d":
-    pushes: 638
+    pushes: 646
     distinct_repos: 30
-    active_days: 79
+    active_days: 80
     repos_not_owned: 25
     not_owned_basenames: 4
     not_owned_owners: 23
 automation:
   state: "clear"
-  push_per_day: 8.0759
-  repo_per_active_day: 0.3797
+  push_per_day: 8.0750
+  repo_per_active_day: 0.3750
   not_owned_ratio: 0.8333
   basename_concentration: 0.4000
   shapes: []
@@ -49,38 +49,101 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 46
+    pushes: 51
     distinct_repos: 4
-    pushes_per_repo: 11.5000
+    pushes_per_repo: 12.7500
     active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
   "30d":
-    pushes: 242
+    pushes: 250
     distinct_repos: 11
-    pushes_per_repo: 22.0000
-    active_days: 28
+    pushes_per_repo: 22.7273
+    active_days: 29
     repos_not_owned: 9
     not_owned_basenames: 4
     not_owned_owners: 7
   "90d":
-    pushes: 638
+    pushes: 646
     distinct_repos: 30
-    pushes_per_repo: 21.2667
-    active_days: 79
+    pushes_per_repo: 21.5333
+    active_days: 80
     repos_not_owned: 25
     not_owned_basenames: 4
     not_owned_owners: 23
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 79 active days in 90d — pass"
+  - "activity: 80 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "illo-skill"
+    title: "illo-skill"
+    description: "illo skill — an AI agent skill that turns ideas and articles into original print-style editorial illustrations, starring a recurring mascot. 30+ characters packs, with ability to create your own."
+    language: "Python"
+    topics:
+      - "agent-skills"
+      - "claude-code"
+      - "illustration"
+      - "image-generation"
+      - "skill"
+    stars_fact: 456
+    first_seen: null
+    last_push: "2026-10-28"
+  - name: "hermes-kids-profile-blueprint"
+    title: "hermes-kids-profile-blueprint"
+    description: "Parent-operated starter kit for designing a private, child-facing Hermes Agent profile"
+    language: "Python"
+    topics:
+      - "ai-agents"
+      - "ai-safety"
+      - "child-safety"
+      - "education"
+      - "hermes-agent"
+      - "parenting"
+    stars_fact: 35
+    first_seen: null
+    last_push: "2026-09-11"
+  - name: "illo-characters"
+    title: "illo-characters"
+    description: "Community character packs for the illo editorial-illustration agent skill"
+    language: null
+    topics: []
+    stars_fact: 38
+    first_seen: null
+    last_push: "2026-09-21"
+  - name: "image-sprout"
+    title: "image-sprout"
+    description: "A local web app and CLI for generating consistent images from reusable project context, not one-off prompts."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-05-02"
+  - name: "gh-smart-clone"
+    title: "gh-smart-clone"
+    description: "GitHub CLI extension for fork-aware owner/repo clone paths"
+    language: "Shell"
+    topics:
+      - "gh-cli"
+      - "gh-extension"
+      - "git"
+      - "github-cli"
+    stars_fact: 13
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "unraid-ups-notification-delay"
+    title: "unraid-ups-notification-delay"
+    description: "Persistent notification delay for Unraid built-in APC UPS monitoring"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
 ---
 
 # tmchow
 
-638 pushes across 30 repositories on 79 active days in the last 90 days of public GitHub push activity.
+646 pushes across 30 repositories on 80 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tmchow

@@ -8,11 +8,11 @@ provenance_repos:
   - "AlexsJones/llmfit"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [3, 27, 12, 18, 2, 5, 0, 12, 20, 12, 1, 8, 3]
+pushes_per_week: [3, 27, 13, 17, 3, 4, 0, 13, 21, 10, 1, 9, 2]
 windows:
   "7d":
     pushes: 3

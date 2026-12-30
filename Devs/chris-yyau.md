@@ -9,39 +9,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [29, 54, 68, 69, 29, 10, 18, 28, 33, 119, 103, 95, 73]
+pushes_per_week: [23, 67, 49, 72, 24, 10, 22, 25, 32, 144, 84, 103, 84]
 windows:
   "7d":
-    pushes: 83
+    pushes: 98
     distinct_repos: 1
-    active_days: 6
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 404
-    distinct_repos: 4
-    active_days: 26
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    pushes: 426
+    distinct_repos: 2
+    active_days: 27
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 728
-    distinct_repos: 10
-    active_days: 76
+    pushes: 739
+    distinct_repos: 9
+    active_days: 77
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 9.5789
-  repo_per_active_day: 0.1316
-  not_owned_ratio: 0.3000
-  basename_concentration: 0.1000
+  push_per_day: 9.5974
+  repo_per_active_day: 0.1169
+  not_owned_ratio: 0.3333
+  basename_concentration: 0.1111
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -50,32 +50,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 83
+    pushes: 98
     distinct_repos: 1
-    pushes_per_repo: 83.0000
-    active_days: 6
+    pushes_per_repo: 98.0000
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 404
-    distinct_repos: 4
-    pushes_per_repo: 101.0000
-    active_days: 26
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    pushes: 426
+    distinct_repos: 2
+    pushes_per_repo: 213.0000
+    active_days: 27
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 728
-    distinct_repos: 10
-    pushes_per_repo: 72.8000
-    active_days: 76
+    pushes: 739
+    distinct_repos: 9
+    pushes_per_repo: 82.1111
+    active_days: 77
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 76 active days in 90d — pass"
+  - "activity: 77 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "busdriver"
@@ -114,6 +114,6 @@ repos:
 
 # chris-yyau
 
-728 pushes across 10 repositories on 76 active days in the last 90 days of public GitHub push activity.
+739 pushes across 9 repositories on 77 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/chris-yyau

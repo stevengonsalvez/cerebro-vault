@@ -8,39 +8,39 @@ provenance_repos:
   - "stemdeckapp/stemdeck"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "f067a4ae268cdf65"
-pushes_per_week: [45, 7, 10, 17, 14, 9, 7, 6, 10, 11, 26, 11, 17]
+pushes_per_week: [31, 8, 20, 6, 17, 6, 7, 7, 12, 11, 25, 12, 15]
 windows:
   "7d":
-    pushes: 23
+    pushes: 18
     distinct_repos: 1
     active_days: 6
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 67
+    pushes: 68
     distinct_repos: 1
-    active_days: 21
+    active_days: 22
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 190
-    distinct_repos: 6
+    pushes: 177
+    distinct_repos: 5
     active_days: 57
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.3333
-  repo_per_active_day: 0.1053
-  not_owned_ratio: 0.1667
-  basename_concentration: 0.1667
+  push_per_day: 3.1053
+  repo_per_active_day: 0.0877
+  not_owned_ratio: 0.2000
+  basename_concentration: 0.2000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 23
+    pushes: 18
     distinct_repos: 1
-    pushes_per_repo: 23.0000
+    pushes_per_repo: 18.0000
     active_days: 6
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 67
+    pushes: 68
     distinct_repos: 1
-    pushes_per_repo: 67.0000
-    active_days: 21
+    pushes_per_repo: 68.0000
+    active_days: 22
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 190
-    distinct_repos: 6
-    pushes_per_repo: 31.6667
+    pushes: 177
+    distinct_repos: 5
+    pushes_per_repo: 35.4000
     active_days: 57
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -76,11 +76,59 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 57 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "my-awesome-list"
+    title: "my-awesome-list"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-30"
+  - name: "phloem"
+    title: "phloem"
+    description: "Watch a git repository's history grow as a glowing, branching vein network in 3D."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 15
+    first_seen: null
+    last_push: "2026-10-21"
+  - name: "PedalBoardManager"
+    title: "PedalBoardManager"
+    description: "Create, organize, and manage pedalboard profiles and signal chains."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-08-08"
+  - name: "vault-tv"
+    title: "vault-tv"
+    description: "Home page and privacy policy for the Vault Android TV app"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-12"
+  - name: "netbattle"
+    title: "netbattle"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-10"
+  - name: "dockerclaw"
+    title: "dockerclaw"
+    description: "OpenClaw On Docker"
+    language: "Shell"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-03-29"
 ---
 
 # thcp
 
-190 pushes across 6 repositories on 57 active days in the last 90 days of public GitHub push activity.
+177 pushes across 5 repositories on 57 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/thcp

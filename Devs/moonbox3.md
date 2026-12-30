@@ -8,16 +8,16 @@ provenance_repos:
   - "ag-ui-protocol/ag-ui"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 1, 2, 0, 2, 1, 4, 1]
+pushes_per_week: [0, 0, 0, 0, 0, 0, 3, 0, 0, 2, 2, 4, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -76,7 +76,68 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "seo-kingdom"
+    title: "seo-kingdom"
+    description: "Claude Code and Codex plugin for a weekly SEO and AI-visibility loop: mines Google Search Console, checks whether ChatGPT and Claude recommend your site, and picks one page to improve each week."
+    language: "Python"
+    topics:
+      - "agent-skills"
+      - "ai-visibility"
+      - "answer-engine-optimization"
+      - "antigravity"
+      - "antigravity-plugin"
+      - "chatgpt"
+      - "claude"
+      - "claude-code"
+      - "claude-code-plugin"
+      - "codex"
+      - "codex-plugin"
+      - "generative-engine-optimization"
+      - "google"
+      - "google-search-console"
+      - "llm-seo"
+      - "seo"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "same-sesh"
+    title: "same-sesh"
+    description: null
+    language: "PowerShell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-19"
+  - name: "evan-cv"
+    title: "evan-cv"
+    description: "Personal CV / portfolio site — evanm.me"
+    language: "HTML"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "maf-python-workflows-cookbook"
+    title: "maf-python-workflows-cookbook"
+    description: "Workflows and orchestrations built on top of Microsoft Agent Framework Python"
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2025-12-01"
+  - name: "claudecode-statusbar"
+    title: "claudecode-statusbar"
+    description: "Single-file, stdlib-only status line for Claude Code — git, context %, and rate-limit usage at a glance."
+    language: "Python"
+    topics:
+      - "claude"
+      - "claude-code"
+      - "developer-tools"
+      - "python"
+      - "statusline"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-06-12"
 ---
 
 # moonbox3

@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [31, 59, 76, 27, 23, 8, 50, 16, 37, 48, 37, 46, 18]
+pushes_per_week: [30, 78, 59, 26, 21, 15, 43, 17, 40, 46, 36, 53, 14]
 windows:
   "7d":
-    pushes: 20
-    distinct_repos: 6
-    active_days: 5
-    repos_not_owned: 2
+    pushes: 22
+    distinct_repos: 7
+    active_days: 6
+    repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 165
-    distinct_repos: 16
-    active_days: 27
-    repos_not_owned: 4
+    pushes: 169
+    distinct_repos: 17
+    active_days: 29
+    repos_not_owned: 5
     not_owned_basenames: 4
-    not_owned_owners: 2
+    not_owned_owners: 3
   "90d":
-    pushes: 476
-    distinct_repos: 24
-    active_days: 78
-    repos_not_owned: 8
+    pushes: 478
+    distinct_repos: 25
+    active_days: 79
+    repos_not_owned: 9
     not_owned_basenames: 7
-    not_owned_owners: 5
+    not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 6.1026
-  repo_per_active_day: 0.3077
-  not_owned_ratio: 0.3333
-  basename_concentration: 0.1250
+  push_per_day: 6.0506
+  repo_per_active_day: 0.3165
+  not_owned_ratio: 0.3600
+  basename_concentration: 0.1200
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 20
-    distinct_repos: 6
-    pushes_per_repo: 3.3333
-    active_days: 5
-    repos_not_owned: 2
+    pushes: 22
+    distinct_repos: 7
+    pushes_per_repo: 3.1429
+    active_days: 6
+    repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 165
-    distinct_repos: 16
-    pushes_per_repo: 10.3125
-    active_days: 27
-    repos_not_owned: 4
+    pushes: 169
+    distinct_repos: 17
+    pushes_per_repo: 9.9412
+    active_days: 29
+    repos_not_owned: 5
     not_owned_basenames: 4
-    not_owned_owners: 2
+    not_owned_owners: 3
   "90d":
-    pushes: 476
-    distinct_repos: 24
-    pushes_per_repo: 19.8333
-    active_days: 78
-    repos_not_owned: 8
+    pushes: 478
+    distinct_repos: 25
+    pushes_per_repo: 19.1200
+    active_days: 79
+    repos_not_owned: 9
     not_owned_basenames: 7
-    not_owned_owners: 5
+    not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 78 active days in 90d — pass"
+  - "activity: 79 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "awesome-go"
@@ -156,6 +156,6 @@ repos:
 
 # avelino
 
-476 pushes across 24 repositories on 78 active days in the last 90 days of public GitHub push activity.
+478 pushes across 25 repositories on 79 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/avelino

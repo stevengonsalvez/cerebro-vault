@@ -8,11 +8,11 @@ provenance_repos:
   - "Asymptote-Labs/agent-beacon"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
-pushes_per_week: [7, 11, 2, 7, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [8, 10, 2, 7, 0, 0, 1, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "my-portfolio"
+    title: "my-portfolio"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-30"
+  - name: "saleor-playwright"
+    title: "saleor-playwright"
+    description: "Tested Saleor’s e-commerce flows, identified a production bug"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-06-01"
+  - name: "samirasidd"
+    title: "samirasidd"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-17"
+  - name: "shipped"
+    title: "shipped"
+    description: "Automated QA: PR-gated tests, live monitoring."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-13"
+  - name: "manual-testing-project"
+    title: "manual-testing-project"
+    description: "Tested core truck-booking flows, designed 106 test cases, and reported 19 defects."
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-01-14"
+  - name: "saucedemo-playwright"
+    title: "saucedemo-playwright"
+    description: "Playwright E2E automation for the SauceDemo checkout workflow using JavaScript and POM."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-01"
 ---
 
 # samirasidd

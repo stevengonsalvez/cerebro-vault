@@ -8,11 +8,11 @@ provenance_repos:
   - "abhigyanpatwari/GitNexus"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 16, 2, 11, 1, 0, 0, 0]
+pushes_per_week: [0, 0, 0, 0, 0, 10, 7, 1, 12, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,61 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "prospector"
+    title: "prospector"
+    description: "Low-thrust mission design for asteroid mining and beyond: which targets a spacecraft can reach, sizing the spacecraft to get there, and planning the trajectory to fly."
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-15"
+  - name: "gitnexus-bechmark"
+    title: "gitnexus-bechmark"
+    description: "GitNexus code review benchmark report"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "dotgenv"
+    title: "dotgenv"
+    description: "Universal .env Package Manager to help create .env files at will"
+    language: "TypeScript"
+    topics:
+      - "cli"
+      - "env"
+      - "environment-variables"
+      - "typescript"
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-10-12"
+  - name: "Sweetdevil144"
+    title: "Sweetdevil144"
+    description: "Config files for my GitHub profile."
+    language: null
+    topics:
+      - "config"
+      - "github-config"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-08-01"
+  - name: "EA6D"
+    title: "EA6D"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-04-17"
+  - name: "financial-tracker-agent"
+    title: "financial-tracker-agent"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-01-28"
 ---
 
 # Sweetdevil144

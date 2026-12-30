@@ -8,11 +8,11 @@ provenance_repos:
   - "anthropics/claude-code-action"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [0, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0, 10]
+pushes_per_week: [0, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 1, 9]
 windows:
   "7d":
     pushes: 10
@@ -76,7 +76,66 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "ansiplot"
+    title: "ansiplot"
+    description: "Observable Plot–inspired Grammar of Graphics, streaming JSX, and Yoga Flexbox for terminals — standalone library & Pi package."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "context-zero"
+    title: "context-zero"
+    description: "Every MCP server and agent skill behind one Unix CLI (coz), at near-zero context cost."
+    language: "TypeScript"
+    topics:
+      - "agent-skills"
+      - "ai-agents"
+      - "cli"
+      - "mcp"
+      - "model-context-protocol"
+      - "pi"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "muesli"
+    title: "muesli"
+    description: "Local AI meeting notes for Linux: detects Zoom/Discord calls, records, transcribes and writes notes via OpenRouter"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-11"
+  - name: "opentempo"
+    title: "opentempo"
+    description: "A pocket metronome for the browser: installable, offline, no accounts."
+    language: "TypeScript"
+    topics:
+      - "metronome"
+      - "music"
+      - "pwa"
+      - "solidjs"
+      - "web-audio"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-08"
+  - name: "llm-roundtable"
+    title: "llm-roundtable"
+    description: "Use LLMs to solve your biggest problems"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2025-12-28"
+  - name: "pilore"
+    title: "pilore"
+    description: "Browse, search and back up your pi / oh-my-pi coding-agent sessions — a TUI that ranks by how much each session mattered"
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
 ---
 
 # sepehr500

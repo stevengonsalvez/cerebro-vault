@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [1, 19, 15, 34, 20, 17, 23, 8, 9, 24, 14, 3, 22]
+pushes_per_week: [10, 16, 18, 29, 18, 18, 20, 10, 12, 23, 10, 19, 7]
 windows:
   "7d":
-    pushes: 22
+    pushes: 10
     distinct_repos: 1
-    active_days: 4
+    active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 64
+    pushes: 65
     distinct_repos: 11
-    active_days: 16
+    active_days: 17
     repos_not_owned: 11
     not_owned_basenames: 11
     not_owned_owners: 1
   "90d":
-    pushes: 209
+    pushes: 210
     distinct_repos: 23
-    active_days: 50
+    active_days: 51
     repos_not_owned: 22
     not_owned_basenames: 22
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.1800
-  repo_per_active_day: 0.4600
+  push_per_day: 4.1176
+  repo_per_active_day: 0.4510
   not_owned_ratio: 0.9565
   basename_concentration: 0.0435
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 22
+    pushes: 10
     distinct_repos: 1
-    pushes_per_repo: 22.0000
-    active_days: 4
+    pushes_per_repo: 10.0000
+    active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 64
+    pushes: 65
     distinct_repos: 11
-    pushes_per_repo: 5.8182
-    active_days: 16
+    pushes_per_repo: 5.9091
+    active_days: 17
     repos_not_owned: 11
     not_owned_basenames: 11
     not_owned_owners: 1
   "90d":
-    pushes: 209
+    pushes: 210
     distinct_repos: 23
-    pushes_per_repo: 9.0870
-    active_days: 50
+    pushes_per_repo: 9.1304
+    active_days: 51
     repos_not_owned: 22
     not_owned_basenames: 22
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 50 active days in 90d — pass"
+  - "activity: 51 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "flex-maps"
@@ -113,6 +113,6 @@ repos:
 
 # igorcosta
 
-209 pushes across 23 repositories on 50 active days in the last 90 days of public GitHub push activity.
+210 pushes across 23 repositories on 51 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/igorcosta

@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [1, 12, 24, 15, 8, 2, 6, 10, 3, 2, 3, 0, 1]
+pushes_per_week: [0, 20, 19, 12, 8, 3, 8, 7, 4, 1, 3, 1, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 87
+    pushes: 86
     distinct_repos: 3
-    active_days: 34
+    active_days: 33
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.5588
-  repo_per_active_day: 0.0882
+  push_per_day: 2.6061
+  repo_per_active_day: 0.0909
   not_owned_ratio: 0.6667
   basename_concentration: 1.0000
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 87
+    pushes: 86
     distinct_repos: 3
-    pushes_per_repo: 29.0000
-    active_days: 34
+    pushes_per_repo: 28.6667
+    active_days: 33
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 34 active days in 90d — pass"
+  - "activity: 33 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "VFL_CE"
@@ -129,6 +129,6 @@ repos:
 
 # cuiyuebing
 
-87 pushes across 3 repositories on 34 active days in the last 90 days of public GitHub push activity.
+86 pushes across 3 repositories on 33 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cuiyuebing

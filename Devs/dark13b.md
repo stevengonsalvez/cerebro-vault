@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [0, 0, 0, 15, 22, 5, 5, 4, 1, 0, 10, 70, 41]
+pushes_per_week: [0, 0, 0, 17, 20, 6, 4, 4, 1, 0, 10, 74, 46]
 windows:
   "7d":
-    pushes: 43
+    pushes: 50
     distinct_repos: 12
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 122
+    pushes: 131
     distinct_repos: 13
-    active_days: 15
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 173
+    pushes: 182
     distinct_repos: 15
-    active_days: 36
+    active_days: 37
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.8056
-  repo_per_active_day: 0.4167
+  push_per_day: 4.9189
+  repo_per_active_day: 0.4054
   not_owned_ratio: 0.0000
   basename_concentration: 0.0667
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 43
+    pushes: 50
     distinct_repos: 12
-    pushes_per_repo: 3.5833
+    pushes_per_repo: 4.1667
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 122
+    pushes: 131
     distinct_repos: 13
-    pushes_per_repo: 9.3846
-    active_days: 15
+    pushes_per_repo: 10.0769
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 173
+    pushes: 182
     distinct_repos: 15
-    pushes_per_repo: 11.5333
-    active_days: 36
+    pushes_per_repo: 12.1333
+    active_days: 37
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 36 active days in 90d — pass"
+  - "activity: 37 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "felis-engine"
@@ -158,6 +158,6 @@ repos:
 
 # dark13b
 
-173 pushes across 15 repositories on 36 active days in the last 90 days of public GitHub push activity.
+182 pushes across 15 repositories on 37 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/dark13b

@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [12, 25, 2, 15, 12, 11, 4, 6, 14, 25, 6, 20, 15]
+pushes_per_week: [11, 24, 2, 18, 9, 11, 5, 5, 18, 21, 7, 21, 13]
 windows:
   "7d":
-    pushes: 19
+    pushes: 15
     distinct_repos: 6
-    active_days: 6
+    active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 74
+    pushes: 73
     distinct_repos: 10
-    active_days: 22
+    active_days: 21
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 167
+    pushes: 165
     distinct_repos: 12
-    active_days: 52
+    active_days: 51
     repos_not_owned: 5
     not_owned_basenames: 3
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 3.2115
-  repo_per_active_day: 0.2308
+  push_per_day: 3.2353
+  repo_per_active_day: 0.2353
   not_owned_ratio: 0.4167
   basename_concentration: 0.1667
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 19
+    pushes: 15
     distinct_repos: 6
-    pushes_per_repo: 3.1667
-    active_days: 6
+    pushes_per_repo: 2.5000
+    active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 74
+    pushes: 73
     distinct_repos: 10
-    pushes_per_repo: 7.4000
-    active_days: 22
+    pushes_per_repo: 7.3000
+    active_days: 21
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 167
+    pushes: 165
     distinct_repos: 12
-    pushes_per_repo: 13.9167
-    active_days: 52
+    pushes_per_repo: 13.7500
+    active_days: 51
     repos_not_owned: 5
     not_owned_basenames: 3
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 52 active days in 90d — pass"
+  - "activity: 51 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pytest-language-server"
@@ -143,6 +143,6 @@ repos:
 
 # bellini666
 
-167 pushes across 12 repositories on 52 active days in the last 90 days of public GitHub push activity.
+165 pushes across 12 repositories on 51 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/bellini666

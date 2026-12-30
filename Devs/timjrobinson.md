@@ -8,11 +8,11 @@ provenance_repos:
   - "anthropics/claude-agent-sdk-demos"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "2cba76a7008307cd"
-pushes_per_week: [0, 0, 7, 0, 0, 0, 0, 0, 0, 1, 7, 0, 0]
+pushes_per_week: [0, 0, 7, 0, 0, 0, 0, 0, 0, 3, 5, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "Claude-Code-Construction-Manager"
+    title: "Claude-Code-Construction-Manager"
+    description: "A full team to manage your real world construction project"
+    language: "Shell"
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-03-27"
+  - name: "redesigner"
+    title: "redesigner"
+    description: "Redesign your website with different AI's"
+    language: "HTML"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-11"
+  - name: "tincan"
+    title: "tincan"
+    description: "Private peer to peer group chats"
+    language: "Rust"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "LocalKanban"
+    title: "LocalKanban"
+    description: "A local, offline, Kanban organizational tool"
+    language: "Rust"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "UsageTime"
+    title: "UsageTime"
+    description: "Automatic application tracking to see where you spend your time"
+    language: "Rust"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "FreesoundMCPServer"
+    title: "FreesoundMCPServer"
+    description: "NodeJS MCP Server to access Freesound API"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2025-07-06"
 ---
 
 # timjrobinson

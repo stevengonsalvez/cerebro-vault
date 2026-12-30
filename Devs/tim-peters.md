@@ -8,8 +8,8 @@ provenance_repos:
   - "AgriciDaniel/claude-seo"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4f795faf4eede06c"
 pushes_per_week: [0, 1, 3, 1, 0, 0, 0, 0, 3, 0, 0, 0, 0]
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "sessionplan"
+    title: "sessionplan"
+    description: "Sessionplan is a free, browser-based Progressive Web App for visually planning workshops, trainings, meetings, and events using an interactive timeline."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "WLED-Midi-Keyboard"
+    title: "WLED-Midi-Keyboard"
+    description: "Control your WLED Led Strip via a compatible Midi Keyboard (tested with: Donner DMK 25 Pro)"
+    language: "HTML"
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-11-11"
+  - name: "sessionplan-claude-plugin"
+    title: "sessionplan-claude-plugin"
+    description: "Public Claude plugin marketplace for creating and revising visual agendas with Sessionplan."
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "matomo-event-icons-plugin"
+    title: "matomo-event-icons-plugin"
+    description: "Event Icons Plugin for Matomo"
+    language: "PHP"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "structured-data-crawler"
+    title: "structured-data-crawler"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-02-15"
+  - name: "Spot-the-Capital.js"
+    title: "Spot-the-Capital.js"
+    description: "A javascript based mini game which aims to combine aspects of knowledge and reaction time to help learning the captial cities in a joyful way."
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2015-05-13"
 ---
 
 # tim-peters

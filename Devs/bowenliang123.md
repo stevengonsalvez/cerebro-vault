@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [16, 76, 36, 57, 36, 19, 13, 10, 8, 31, 27, 21, 32]
+pushes_per_week: [25, 77, 31, 58, 27, 23, 10, 11, 16, 23, 25, 35, 22]
 windows:
   "7d":
-    pushes: 37
+    pushes: 28
     distinct_repos: 1
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 113
+    pushes: 117
     distinct_repos: 3
-    active_days: 26
+    active_days: 27
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 382
+    pushes: 383
     distinct_repos: 7
     active_days: 80
     repos_not_owned: 4
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 4.7750
+  push_per_day: 4.7875
   repo_per_active_day: 0.0875
   not_owned_ratio: 0.5714
   basename_concentration: 0.5714
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 37
+    pushes: 28
     distinct_repos: 1
-    pushes_per_repo: 37.0000
+    pushes_per_repo: 28.0000
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 113
+    pushes: 117
     distinct_repos: 3
-    pushes_per_repo: 37.6667
-    active_days: 26
+    pushes_per_repo: 39.0000
+    active_days: 27
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 382
+    pushes: 383
     distinct_repos: 7
-    pushes_per_repo: 54.5714
+    pushes_per_repo: 54.7143
     active_days: 80
     repos_not_owned: 4
     not_owned_basenames: 2
@@ -142,6 +142,6 @@ repos:
 
 # bowenliang123
 
-382 pushes across 7 repositories on 80 active days in the last 90 days of public GitHub push activity.
+383 pushes across 7 repositories on 80 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/bowenliang123

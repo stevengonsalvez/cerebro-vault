@@ -9,37 +9,37 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "50b9cd6dfa9f75d1"
   - "939f60d749009d51"
-pushes_per_week: [23, 4, 6, 1, 1, 0, 0, 0, 0, 0, 3, 0, 16]
+pushes_per_week: [21, 7, 4, 0, 1, 0, 0, 0, 0, 0, 3, 5, 12]
 windows:
   "7d":
-    pushes: 16
-    distinct_repos: 5
+    pushes: 15
+    distinct_repos: 4
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 19
+    pushes: 20
     distinct_repos: 5
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 54
+    pushes: 53
     distinct_repos: 10
-    active_days: 20
+    active_days: 19
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.7000
-  repo_per_active_day: 0.5000
+  push_per_day: 2.7895
+  repo_per_active_day: 0.5263
   not_owned_ratio: 0.0000
   basename_concentration: 0.1000
   shapes: []
@@ -50,32 +50,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 16
-    distinct_repos: 5
-    pushes_per_repo: 3.2000
+    pushes: 15
+    distinct_repos: 4
+    pushes_per_repo: 3.7500
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 19
+    pushes: 20
     distinct_repos: 5
-    pushes_per_repo: 3.8000
+    pushes_per_repo: 4.0000
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 54
+    pushes: 53
     distinct_repos: 10
-    pushes_per_repo: 5.4000
-    active_days: 20
+    pushes_per_repo: 5.3000
+    active_days: 19
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "mini-verl"
@@ -205,6 +205,6 @@ repos:
 
 # DaoyuanLi2816
 
-54 pushes across 10 repositories on 20 active days in the last 90 days of public GitHub push activity.
+53 pushes across 10 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/DaoyuanLi2816

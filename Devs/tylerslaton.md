@@ -8,28 +8,28 @@ provenance_repos:
   - "ag-ui-protocol/ag-ui"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [36, 20, 15, 18, 18, 8, 20, 12, 44, 82, 43, 0, 2]
+pushes_per_week: [44, 10, 11, 20, 17, 17, 15, 14, 57, 85, 20, 0, 4]
 windows:
   "7d":
-    pushes: 2
+    pushes: 4
     distinct_repos: 1
-    active_days: 1
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 148
+    pushes: 147
     distinct_repos: 3
-    active_days: 11
+    active_days: 12
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 318
+    pushes: 314
     distinct_repos: 5
     active_days: 48
     repos_not_owned: 5
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 6.6250
+  push_per_day: 6.5417
   repo_per_active_day: 0.1042
   not_owned_ratio: 1.0000
   basename_concentration: 0.6000
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
+    pushes: 4
     distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 1
+    pushes_per_repo: 4.0000
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 148
+    pushes: 147
     distinct_repos: 3
-    pushes_per_repo: 49.3333
-    active_days: 11
+    pushes_per_repo: 49.0000
+    active_days: 12
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 318
+    pushes: 314
     distinct_repos: 5
-    pushes_per_repo: 63.6000
+    pushes_per_repo: 62.8000
     active_days: 48
     repos_not_owned: 5
     not_owned_basenames: 3
@@ -76,11 +76,59 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 48 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "jevkit"
+    title: "jevkit"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-23"
+  - name: "oversight-test-repo"
+    title: "oversight-test-repo"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-14"
+  - name: "minimal-channel"
+    title: "minimal-channel"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-09-10"
+  - name: "kite-sandbox"
+    title: "kite-sandbox"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-06-24"
+  - name: "dual-agent-ui"
+    title: "dual-agent-ui"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2025-12-23"
+  - name: "copilotkit-v2-basic-agent"
+    title: "copilotkit-v2-basic-agent"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-11-11"
 ---
 
 # tylerslaton
 
-318 pushes across 5 repositories on 48 active days in the last 90 days of public GitHub push activity.
+314 pushes across 5 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tylerslaton

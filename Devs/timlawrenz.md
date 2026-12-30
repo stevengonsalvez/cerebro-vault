@@ -8,19 +8,19 @@ provenance_repos:
   - "antirez/ds4"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [4, 1, 46, 25, 4, 3, 0, 12, 1, 1, 0, 1, 0]
+pushes_per_week: [2, 2, 50, 20, 4, 3, 1, 11, 1, 1, 0, 1, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 3
     distinct_repos: 2
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 98
+    pushes: 96
     distinct_repos: 11
-    active_days: 33
+    active_days: 31
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.9697
-  repo_per_active_day: 0.3333
+  push_per_day: 3.0968
+  repo_per_active_day: 0.3548
   not_owned_ratio: 0.5455
   basename_concentration: 0.1818
   shapes: []
@@ -49,13 +49,13 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 3
     distinct_repos: 2
@@ -65,22 +65,70 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 98
+    pushes: 96
     distinct_repos: 11
-    pushes_per_repo: 8.9091
-    active_days: 33
+    pushes_per_repo: 8.7273
+    active_days: 31
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 33 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "ratiocinator"
+    title: "ratiocinator"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-07"
+  - name: "jubilant-palm-tree"
+    title: "jubilant-palm-tree"
+    description: "A research initiative pivoting from human-readable code generation to pure, topological execution matrices."
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-08-25"
+  - name: "leica-look"
+    title: "leica-look"
+    description: "Quantifying and transferring the Leica lens rendering look via deep learning"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-08-09"
+  - name: "image_embed"
+    title: "image_embed"
+    description: "Simple FastAPI service that creates embeddings for images"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-09-05"
+  - name: "stratum-hq"
+    title: "stratum-hq"
+    description: "Stratum-HQ is a high-fidelity human dataset enrichment engine. It transforms raw images into dense, multi-layered training data by integrating T5-Large text embeddings, DINOv3 visual and spatial tokens, and 133-point DWPose keypoints. Optimized for Sapiens and consumer GPUs, it bridges the gap between pixels and anatomical structure."
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-08-14"
+  - name: "Groundwork"
+    title: "Groundwork"
+    description: null
+    language: "C#"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-07-26"
 ---
 
 # timlawrenz
 
-98 pushes across 11 repositories on 33 active days in the last 90 days of public GitHub push activity.
+96 pushes across 11 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/timlawrenz

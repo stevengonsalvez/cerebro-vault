@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [38, 77, 60, 1, 0, 0, 0, 0, 0, 0, 2, 0, 0]
+pushes_per_week: [38, 74, 60, 1, 0, 0, 0, 0, 0, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -34,7 +34,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 178
+    pushes: 175
     distinct_repos: 5
     active_days: 19
     repos_not_owned: 0
@@ -42,7 +42,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 9.3684
+  push_per_day: 9.2105
   repo_per_active_day: 0.2632
   not_owned_ratio: 0.0000
   basename_concentration: 0.2000
@@ -70,9 +70,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 178
+    pushes: 175
     distinct_repos: 5
-    pushes_per_repo: 35.6000
+    pushes_per_repo: 35.0000
     active_days: 19
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -134,6 +134,6 @@ repos:
 
 # benjamin-kirkbride
 
-178 pushes across 5 repositories on 19 active days in the last 90 days of public GitHub push activity.
+175 pushes across 5 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/benjamin-kirkbride

@@ -8,11 +8,11 @@ provenance_repos:
   - "allenai/olmocr"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "ae05babd8ff3098f"
-pushes_per_week: [1, 0, 3, 17, 2, 1, 9, 1, 3, 2, 1, 0, 0]
+pushes_per_week: [1, 0, 3, 18, 1, 1, 9, 2, 2, 2, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,62 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "libgen_to_txt"
+    title: "libgen_to_txt"
+    description: "Convert all of libgen to high quality markdown"
+    language: "Python"
+    topics: []
+    stars_fact: 252
+    first_seen: null
+    last_push: "2023-12-13"
+  - name: "zero_to_gpt"
+    title: "zero_to_gpt"
+    description: "Go from no deep learning knowledge to implementing GPT."
+    language: "Jupyter Notebook"
+    topics:
+      - "deep-learning"
+      - "python"
+      - "pytorch"
+      - "tutorial"
+    stars_fact: 1312
+    first_seen: null
+    last_push: "2024-05-30"
+  - name: "triton_tutorial"
+    title: "triton_tutorial"
+    description: "Tutorials for Triton, a language for writing gpu kernels"
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 89
+    first_seen: null
+    last_push: "2023-08-23"
+  - name: "textbook_quality"
+    title: "textbook_quality"
+    description: "Generate textbook-quality synthetic LLM pretraining data"
+    language: "Python"
+    topics:
+      - "ai"
+      - "dataset"
+      - "llm"
+    stars_fact: 506
+    first_seen: null
+    last_push: "2023-10-19"
+  - name: "algorithms"
+    title: "algorithms"
+    description: "Pure python implementations of various algorithms, including a matrix class."
+    language: "Python"
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2017-05-02"
+  - name: "ml-math"
+    title: "ml-math"
+    description: null
+    language: "Svelte"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2023-08-17"
 ---
 
 # VikParuchuri

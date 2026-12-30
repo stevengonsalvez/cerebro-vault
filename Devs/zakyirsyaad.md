@@ -9,39 +9,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [27, 16, 90, 49, 24, 48, 25, 82, 44, 9, 22, 12, 17]
+pushes_per_week: [30, 13, 98, 41, 24, 49, 27, 89, 37, 6, 24, 10, 19]
 windows:
   "7d":
-    pushes: 22
-    distinct_repos: 3
+    pushes: 19
+    distinct_repos: 4
     active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
     pushes: 63
-    distinct_repos: 5
+    distinct_repos: 6
     active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 465
-    distinct_repos: 23
-    active_days: 61
+    pushes: 467
+    distinct_repos: 24
+    active_days: 62
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 7.6230
-  repo_per_active_day: 0.3770
-  not_owned_ratio: 0.0435
-  basename_concentration: 0.0870
+  push_per_day: 7.5323
+  repo_per_active_day: 0.3871
+  not_owned_ratio: 0.0417
+  basename_concentration: 0.0833
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -50,32 +50,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 22
-    distinct_repos: 3
-    pushes_per_repo: 7.3333
+    pushes: 19
+    distinct_repos: 4
+    pushes_per_repo: 4.7500
     active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
     pushes: 63
-    distinct_repos: 5
-    pushes_per_repo: 12.6000
+    distinct_repos: 6
+    pushes_per_repo: 10.5000
     active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 465
-    distinct_repos: 23
-    pushes_per_repo: 20.2174
-    active_days: 61
+    pushes: 467
+    distinct_repos: 24
+    pushes_per_repo: 19.4583
+    active_days: 62
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 61 active days in 90d — pass"
+  - "activity: 62 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "cypherbounty"
@@ -140,6 +140,6 @@ repos:
 
 # zakyirsyaad
 
-465 pushes across 23 repositories on 61 active days in the last 90 days of public GitHub push activity.
+467 pushes across 24 repositories on 62 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/zakyirsyaad

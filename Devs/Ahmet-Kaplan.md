@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [26, 2, 0, 7, 1, 1, 3, 1, 0, 0, 0, 1, 1]
+pushes_per_week: [25, 0, 1, 6, 1, 1, 3, 1, 0, 0, 0, 1, 1]
 windows:
   "7d":
-    pushes: 2
-    distinct_repos: 2
-    active_days: 2
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 43
+    pushes: 40
     distinct_repos: 11
-    active_days: 17
+    active_days: 16
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.5294
-  repo_per_active_day: 0.6471
+  push_per_day: 2.5000
+  repo_per_active_day: 0.6875
   not_owned_ratio: 0.2727
   basename_concentration: 0.0909
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
-    distinct_repos: 2
+    pushes: 1
+    distinct_repos: 1
     pushes_per_repo: 1.0000
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 43
+    pushes: 40
     distinct_repos: 11
-    pushes_per_repo: 3.9091
-    active_days: 17
+    pushes_per_repo: 3.6364
+    active_days: 16
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 17 active days in 90d — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "wmmse-class-optimum-code"
@@ -138,6 +138,6 @@ repos:
 
 # Ahmet-Kaplan
 
-43 pushes across 11 repositories on 17 active days in the last 90 days of public GitHub push activity.
+40 pushes across 11 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Ahmet-Kaplan

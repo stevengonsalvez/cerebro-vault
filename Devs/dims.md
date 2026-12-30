@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [25, 70, 155, 128, 86, 16, 4, 10, 103, 31, 15, 15, 5]
+pushes_per_week: [31, 91, 144, 136, 61, 12, 5, 12, 104, 29, 17, 13, 4]
 windows:
   "7d":
-    pushes: 7
+    pushes: 6
     distinct_repos: 3
-    active_days: 4
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 115
+    pushes: 104
     distinct_repos: 17
-    active_days: 26
+    active_days: 25
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 663
+    pushes: 659
     distinct_repos: 37
-    active_days: 77
+    active_days: 76
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 8.6104
-  repo_per_active_day: 0.4805
+  push_per_day: 8.6711
+  repo_per_active_day: 0.4868
   not_owned_ratio: 0.1892
   basename_concentration: 0.0541
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 7
+    pushes: 6
     distinct_repos: 3
-    pushes_per_repo: 2.3333
-    active_days: 4
+    pushes_per_repo: 2.0000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 115
+    pushes: 104
     distinct_repos: 17
-    pushes_per_repo: 6.7647
-    active_days: 26
+    pushes_per_repo: 6.1176
+    active_days: 25
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 663
+    pushes: 659
     distinct_repos: 37
-    pushes_per_repo: 17.9189
-    active_days: 77
+    pushes_per_repo: 17.8108
+    active_days: 76
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 77 active days in 90d — pass"
+  - "activity: 76 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "openshell-driver-substrate"
@@ -133,6 +133,6 @@ repos:
 
 # dims
 
-663 pushes across 37 repositories on 77 active days in the last 90 days of public GitHub push activity.
+659 pushes across 37 repositories on 76 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/dims

@@ -8,16 +8,16 @@ provenance_repos:
   - "AstrBotDevs/AstrBot"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [2, 0, 2, 0, 0, 0, 0, 0, 1, 8, 2, 1, 2]
+pushes_per_week: [2, 0, 2, 0, 0, 0, 0, 0, 3, 6, 2, 1, 2]
 windows:
   "7d":
-    pushes: 3
+    pushes: 2
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
+    pushes: 2
     distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 2
+    pushes_per_repo: 2.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -76,7 +76,59 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "MemeManager"
+    title: "MemeManager"
+    description: "一个表情包管理器 , 基于dotnet10 + WinUI3开发"
+    language: "C#"
+    topics:
+      - "emoji-manager"
+      - "image-manager"
+      - "meme"
+      - "memes"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "OhMyGoChore"
+    title: "OhMyGoChore"
+    description: null
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "OhMyGoUI"
+    title: "OhMyGoUI"
+    description: "A UI controls wrapper for the MyGo GUI framework."
+    language: "Go"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-12"
+  - name: "openwrt-system-monitor"
+    title: "openwrt-system-monitor"
+    description: "一个由 golang+ebpf+vue3+TailwindCSS4 编写的OpenWrt监控仪表板"
+    language: "Go"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-04"
+  - name: "shuiping233-blog"
+    title: "shuiping233-blog"
+    description: null
+    language: "Vue"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-30"
+  - name: "map-storage-cnb"
+    title: "map-storage-cnb"
+    description: "Storage RA2 Map file to cnb.cool repository , just like OSS"
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-12-12"
 ---
 
 # shuiping233

@@ -8,11 +8,11 @@ provenance_repos:
   - "apache/maka"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [0, 0, 0, 15, 4, 0, 0, 2, 2, 3, 0, 0, 4]
+pushes_per_week: [0, 0, 2, 13, 4, 0, 2, 0, 2, 3, 0, 2, 2]
 windows:
   "7d":
     pushes: 4
@@ -76,7 +76,64 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "open-source-licenses-in-depth"
+    title: "open-source-licenses-in-depth"
+    description: "深入理解开源许可证（Open Source Licenses In Depth）试图用通俗的语言辅以专业化的表述，带领读者深入理解几个主流开源许可证之间的区别，并强调了 copyleft 协议与其他协议之间的兼容性。"
+    language: null
+    topics: []
+    stars_fact: 206
+    first_seen: null
+    last_push: "2024-07-11"
+  - name: "dsh-plugin-product-subagents"
+    title: "dsh-plugin-product-subagents"
+    description: "Role-based Codex / Claude Code / ACP subagent providers for the DeepSeek Harness — continuable children, durable session recovery, per-role product permissions, and delegation with a permission ceiling."
+    language: "JavaScript"
+    topics:
+      - "acp"
+      - "claude-code"
+      - "codex"
+      - "cursor"
+      - "dsh-plugin"
+    stars_fact: 24
+    first_seen: null
+    last_push: "2026-11-28"
+  - name: "argon-theme-featured"
+    title: "argon-theme-featured"
+    description: "现代的、更多功能的 Argon Theme"
+    language: "PHP"
+    topics:
+      - "argon"
+      - "theme"
+      - "wordpress"
+      - "wordpress-theme"
+    stars_fact: 17
+    first_seen: null
+    last_push: "2026-12-25"
+  - name: "live2d-forge"
+    title: "live2d-forge"
+    description: "Live2D toolbox for AI agents: tune models, fix mouths, record performances"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "mcserver_player_uuid_modifier"
+    title: "mcserver_player_uuid_modifier"
+    description: "Minecraft Server Player UUID Modifier 可帮助您在正版和离线账户之间转换玩家 UUID"
+    language: "Rust"
+    topics: []
+    stars_fact: 35
+    first_seen: null
+    last_push: "2024-12-17"
+  - name: "PaperclipPatcher"
+    title: "PaperclipPatcher"
+    description: "帮助你更改 Paperclip 的 Vanilla 服务端下载地址到国内友好的镜像站点"
+    language: "Kotlin"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2022-01-31"
 ---
 
 # shaokeyibb

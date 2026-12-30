@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [3, 23, 11, 0, 1, 1, 0, 0, 0, 6, 32, 1, 0]
+pushes_per_week: [3, 28, 6, 0, 1, 1, 0, 0, 3, 4, 32, 0, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 39
+    pushes: 40
     distinct_repos: 8
-    active_days: 11
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 78
+    pushes: 79
     distinct_repos: 21
-    active_days: 24
+    active_days: 25
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.2500
-  repo_per_active_day: 0.8750
+  push_per_day: 3.1600
+  repo_per_active_day: 0.8400
   not_owned_ratio: 0.0000
   basename_concentration: 0.0476
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 39
+    pushes: 40
     distinct_repos: 8
-    pushes_per_repo: 4.8750
-    active_days: 11
+    pushes_per_repo: 5.0000
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 78
+    pushes: 79
     distinct_repos: 21
-    pushes_per_repo: 3.7143
-    active_days: 24
+    pushes_per_repo: 3.7619
+    active_days: 25
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 24 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Prompt-Recon"
@@ -138,6 +138,6 @@ repos:
 
 # Ha1baraA11
 
-78 pushes across 21 repositories on 24 active days in the last 90 days of public GitHub push activity.
+79 pushes across 21 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Ha1baraA11

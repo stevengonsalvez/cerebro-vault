@@ -8,11 +8,11 @@ provenance_repos:
   - "antirez/ds4"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [2, 0, 1, 6, 1, 0, 0, 3, 0, 4, 1, 0, 0]
+pushes_per_week: [2, 1, 0, 6, 1, 0, 0, 3, 0, 4, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "php-spider"
+    title: "php-spider"
+    description: "A configurable and extensible PHP web spider"
+    language: "PHP"
+    topics: []
+    stars_fact: 1340
+    first_seen: null
+    last_push: "2026-12-07"
+  - name: "meeloop"
+    title: "meeloop"
+    description: "Meeloop – interactieve gids voor creatieve mbo-opleidingen in Utrecht"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-29"
+  - name: "docker-compose-consul-nginx-haproxy-php-fpm"
+    title: "docker-compose-consul-nginx-haproxy-php-fpm"
+    description: "A Docker Compose setup that dynamically loadbalances php-fpm through HAProxy to Nginx. Uses Consul, Consul-Template and Registrator"
+    language: "PHP"
+    topics: []
+    stars_fact: 12
+    first_seen: null
+    last_push: "2016-08-03"
+  - name: "dotfiles"
+    title: "dotfiles"
+    description: "My dotfiles"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-04"
+  - name: "llm-internals"
+    title: "llm-internals"
+    description: "A practical course on LLM tensors, layers, and quantization — built for making smarter local model decisions."
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-07-18"
+  - name: "vdb-uri"
+    title: "vdb-uri"
+    description: "A set of URI classes and a URI parser, based on RFC 3986, inspired by java.net.URI"
+    language: "PHP"
+    topics: []
+    stars_fact: 11
+    first_seen: null
+    last_push: "2025-03-15"
 ---
 
 # mvdbos

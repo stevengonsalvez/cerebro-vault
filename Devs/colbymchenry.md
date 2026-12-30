@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "5ae8aede20b52732"
-pushes_per_week: [139, 86, 93, 90, 98, 0, 17, 98, 17, 22, 12, 1, 16]
+pushes_per_week: [135, 39, 91, 89, 88, 0, 101, 14, 19, 24, 8, 1, 22]
 windows:
   "7d":
-    pushes: 16
+    pushes: 22
     distinct_repos: 1
-    active_days: 4
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 66
+    pushes: 68
     distinct_repos: 2
     active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 689
+    pushes: 631
     distinct_repos: 6
     active_days: 52
     repos_not_owned: 3
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 13.2500
+  push_per_day: 12.1346
   repo_per_active_day: 0.1154
   not_owned_ratio: 0.5000
   basename_concentration: 0.6667
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 16
+    pushes: 22
     distinct_repos: 1
-    pushes_per_repo: 16.0000
-    active_days: 4
+    pushes_per_repo: 22.0000
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 66
+    pushes: 68
     distinct_repos: 2
-    pushes_per_repo: 33.0000
+    pushes_per_repo: 34.0000
     active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 689
+    pushes: 631
     distinct_repos: 6
-    pushes_per_repo: 114.8333
+    pushes_per_repo: 105.1667
     active_days: 52
     repos_not_owned: 3
     not_owned_basenames: 1
@@ -129,6 +129,6 @@ repos:
 
 # colbymchenry
 
-689 pushes across 6 repositories on 52 active days in the last 90 days of public GitHub push activity.
+631 pushes across 6 repositories on 52 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/colbymchenry

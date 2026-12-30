@@ -8,39 +8,39 @@ provenance_repos:
   - "addyosmani/agent-skills"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [6, 4, 17, 4, 8, 20, 12, 18, 23, 41, 45, 50, 28]
+pushes_per_week: [10, 6, 11, 8, 4, 20, 13, 20, 30, 36, 48, 52, 24]
 windows:
   "7d":
-    pushes: 30
-    distinct_repos: 12
+    pushes: 31
+    distinct_repos: 13
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 172
-    distinct_repos: 32
+    pushes: 176
+    distinct_repos: 33
     active_days: 30
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 276
-    distinct_repos: 43
-    active_days: 64
+    pushes: 282
+    distinct_repos: 44
+    active_days: 66
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.3125
-  repo_per_active_day: 0.6719
-  not_owned_ratio: 0.1395
-  basename_concentration: 0.0465
+  push_per_day: 4.2727
+  repo_per_active_day: 0.6667
+  not_owned_ratio: 0.1364
+  basename_concentration: 0.0455
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,38 +49,117 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 30
-    distinct_repos: 12
-    pushes_per_repo: 2.5000
+    pushes: 31
+    distinct_repos: 13
+    pushes_per_repo: 2.3846
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 172
-    distinct_repos: 32
-    pushes_per_repo: 5.3750
+    pushes: 176
+    distinct_repos: 33
+    pushes_per_repo: 5.3333
     active_days: 30
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 276
-    distinct_repos: 43
-    pushes_per_repo: 6.4186
-    active_days: 64
+    pushes: 282
+    distinct_repos: 44
+    pushes_per_repo: 6.4091
+    active_days: 66
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 64 active days in 90d — pass"
+  - "activity: 66 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "awesome-robot-use-agents"
+    title: "awesome-robot-use-agents"
+    description: "A curated list of work on Robot-Use Agents."
+    language: "Python"
+    topics:
+      - "awesome"
+      - "awesome-list"
+      - "robot-use-agents"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-30"
+  - name: "awesome-weight-space-programming"
+    title: "awesome-weight-space-programming"
+    description: "A curated list of weight-space programming: LLMs that read, edit and write the weights of other neural networks directly. Updated daily."
+    language: "Python"
+    topics:
+      - "activation-steering"
+      - "awesome"
+      - "awesome-list"
+      - "llm"
+      - "mechanistic-interpretability"
+      - "model-editing"
+      - "neural-network-weights"
+      - "robotics"
+      - "weight-space-programming"
+    stars_fact: 16
+    first_seen: null
+    last_push: "2026-12-30"
+  - name: "awesome-wsp"
+    title: "awesome-wsp"
+    description: "Awesome WSP: a curated list of weight-space programming (mirror of SajjadPSavoji/awesome-weight-space-programming). Updated daily."
+    language: null
+    topics:
+      - "activation-steering"
+      - "awesome"
+      - "awesome-list"
+      - "llm"
+      - "mechanistic-interpretability"
+      - "model-editing"
+      - "neural-network-weights"
+      - "robotics"
+      - "weight-space-programming"
+      - "wsp"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-30"
+  - name: "awesome-coding-agents-for-robot-control"
+    title: "awesome-coding-agents-for-robot-control"
+    description: "Mirror of SajjadPSavoji/awesome-agentic-robotics: Agentic Robotics."
+    language: null
+    topics:
+      - "agentic-robotics"
+      - "awesome"
+      - "awesome-list"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-30"
+  - name: "awesome-agentic-robotics"
+    title: "awesome-agentic-robotics"
+    description: "A curated list of work on Agentic Robotics."
+    language: "Python"
+    topics:
+      - "agentic-robotics"
+      - "awesome"
+      - "awesome-list"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-30"
+  - name: "awesome-looped-transformers"
+    title: "awesome-looped-transformers"
+    description: "A curated list of work on Looped Transformers."
+    language: "Python"
+    topics:
+      - "awesome"
+      - "awesome-list"
+      - "looped-transformers"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-30"
 ---
 
 # SajjadPSavoji
 
-276 pushes across 43 repositories on 64 active days in the last 90 days of public GitHub push activity.
+282 pushes across 44 repositories on 66 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/SajjadPSavoji

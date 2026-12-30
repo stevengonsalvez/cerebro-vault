@@ -8,11 +8,11 @@ provenance_repos:
   - "addyosmani/agent-skills"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [1, 0, 2, 0, 0, 1, 6, 8, 0, 5, 1, 0, 0]
+pushes_per_week: [1, 0, 2, 0, 0, 1, 13, 1, 0, 6, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "certifications"
+    title: "certifications"
+    description: "claude, certification, study-guide"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "claudecodemod"
+    title: "claudecodemod"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-17"
+  - name: "ai-showdown"
+    title: "ai-showdown"
+    description: "Same prompt, different Claude models: interactive 3D builds compared"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-14"
+  - name: "Ollama_API_On_Google_Colab"
+    title: "Ollama_API_On_Google_Colab"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-01-13"
+  - name: "module-federation-react-angular"
+    title: "module-federation-react-angular"
+    description: "React Host and Angular Remote"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-13"
+  - name: "angular-overlay"
+    title: "angular-overlay"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-13"
 ---
 
 # monraza

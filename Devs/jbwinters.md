@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "322930b634f9932d"
-pushes_per_week: [22, 1, 6, 28, 9, 10, 7, 17, 6, 5, 8, 4, 3]
+pushes_per_week: [20, 0, 6, 32, 5, 10, 11, 13, 7, 5, 7, 4, 4]
 windows:
   "7d":
     pushes: 4
@@ -22,14 +22,14 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 23
+    pushes: 21
     distinct_repos: 2
     active_days: 13
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 126
+    pushes: 124
     distinct_repos: 7
     active_days: 44
     repos_not_owned: 3
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.8636
+  push_per_day: 2.8182
   repo_per_active_day: 0.1591
   not_owned_ratio: 0.4286
   basename_concentration: 0.2857
@@ -57,17 +57,17 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 23
+    pushes: 21
     distinct_repos: 2
-    pushes_per_repo: 11.5000
+    pushes_per_repo: 10.5000
     active_days: 13
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 126
+    pushes: 124
     distinct_repos: 7
-    pushes_per_repo: 18.0000
+    pushes_per_repo: 17.7143
     active_days: 44
     repos_not_owned: 3
     not_owned_basenames: 3
@@ -151,6 +151,6 @@ repos:
 
 # jbwinters
 
-126 pushes across 7 repositories on 44 active days in the last 90 days of public GitHub push activity.
+124 pushes across 7 repositories on 44 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jbwinters

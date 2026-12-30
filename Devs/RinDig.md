@@ -8,8 +8,8 @@ provenance_repos:
   - "RinDig/icm-architect"
 admitted: true
 low_n: true
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "16afb8cfe07ef24b"
 pushes_per_week: [0, 1, 2, 2, 0, 0, 1, 0, 0, 0, 0, 0, 0]
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 4 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "icm-architect"
+    title: "icm-architect"
+    description: "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
+    language: "Python"
+    topics: []
+    stars_fact: 16200
+    first_seen: "2026-12-07T07:00:57.984401+00:00"
+    last_push: "2026-10-24"
+  - name: "Interpretable-Context-Methodology"
+    title: "Interpretable-Context-Methodology"
+    description: "Folder structure as agent architecture. ICM replaces framework-level orchestration with filesystem structure."
+    language: "Python"
+    topics: []
+    stars_fact: 1923
+    first_seen: null
+    last_push: "2026-10-06"
+  - name: "GPTmetrics"
+    title: "GPTmetrics"
+    description: "Modular pipeline for conducting Psychometric Tests on LLMs"
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 33
+    first_seen: null
+    last_push: "2025-10-10"
+  - name: "pricing-and-clients"
+    title: "pricing-and-clients"
+    description: "Lyceum Session 7: open with an AI and go from a build to a booked call. Offer, ladder, price, outreach drafts, call card. Built on ICM."
+    language: "Python"
+    topics: []
+    stars_fact: 42
+    first_seen: null
+    last_push: "2026-11-02"
+  - name: "Ai-Resume-Parser"
+    title: "Ai-Resume-Parser"
+    description: "have 1000 resumes or info docs that you need to turn into an excel sheet with the names, locations or emails and but they are all different ? Just run this script"
+    language: "Python"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2025-05-16"
+  - name: "agentless"
+    title: "agentless"
+    description: "A friendly reply to Agentlas OS: build an agent or a team as a folder of markdown. One Claude Code skill, built on ICM™."
+    language: null
+    topics: []
+    stars_fact: 47
+    first_seen: null
+    last_push: "2026-10-21"
 ---
 
 # RinDig

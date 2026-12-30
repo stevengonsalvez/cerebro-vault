@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [5, 2, 7, 23, 4, 9, 2, 1, 5, 9, 5, 0, 3]
+pushes_per_week: [0, 2, 7, 23, 4, 10, 1, 1, 7, 7, 5, 3, 0]
 windows:
   "7d":
     pushes: 3
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 75
+    pushes: 70
     distinct_repos: 7
-    active_days: 23
+    active_days: 22
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.2609
-  repo_per_active_day: 0.3043
+  push_per_day: 3.1818
+  repo_per_active_day: 0.3182
   not_owned_ratio: 0.4286
   basename_concentration: 0.4286
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 75
+    pushes: 70
     distinct_repos: 7
-    pushes_per_repo: 10.7143
-    active_days: 23
+    pushes_per_repo: 10.0000
+    active_days: 22
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "A10_KnowledgeGraph"
@@ -129,6 +129,6 @@ repos:
 
 # EterUltimate
 
-75 pushes across 7 repositories on 23 active days in the last 90 days of public GitHub push activity.
+70 pushes across 7 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/EterUltimate

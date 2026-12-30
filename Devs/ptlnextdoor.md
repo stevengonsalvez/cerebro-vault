@@ -8,16 +8,16 @@ provenance_repos:
   - "1jehuang/jcode"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [0, 5, 49, 147, 165, 61, 66, 116, 10, 12, 35, 23, 12]
+pushes_per_week: [0, 5, 52, 144, 167, 73, 87, 82, 13, 8, 36, 24, 10]
 windows:
   "7d":
-    pushes: 17
+    pushes: 11
     distinct_repos: 5
-    active_days: 6
+    active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 17
+    pushes: 11
     distinct_repos: 5
-    pushes_per_repo: 3.4000
-    active_days: 6
+    pushes_per_repo: 2.2000
+    active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -76,7 +76,61 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 62 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "fpi-builders"
+    title: "fpi-builders"
+    description: "Small tools that help New York animal-policy advocates find allies in the State Legislature. Built on fpi-lab public records."
+    language: null
+    topics:
+      - "animal-policy"
+      - "animal-welfare"
+      - "civic-tech"
+      - "new-york"
+      - "public-records"
+      - "state-legislature"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-20"
+  - name: "unskippable"
+    title: "unskippable"
+    description: "An agent skill for pitch decks people read to the end."
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "ptlnextdoor"
+    title: "ptlnextdoor"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "stemrankings"
+    title: "stemrankings"
+    description: "Science & engineering rankings across all of STEM. CSRankings-style UI over OpenAlex data."
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-05"
+  - name: "reflex"
+    title: "reflex"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-16"
+  - name: "mato"
+    title: "mato"
+    description: "mato: agent to improve other agents :)"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-17"
 ---
 
 # ptlnextdoor

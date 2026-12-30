@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "5cf3a28e1bfde5ac"
-pushes_per_week: [25, 37, 21, 35, 16, 6, 1, 1, 12, 35, 12, 12, 0]
+pushes_per_week: [13, 37, 28, 36, 9, 5, 1, 6, 25, 17, 13, 11, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 213
+    pushes: 201
     distinct_repos: 1
-    active_days: 43
+    active_days: 42
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.9535
-  repo_per_active_day: 0.0233
+  push_per_day: 4.7857
+  repo_per_active_day: 0.0238
   not_owned_ratio: 1.0000
   basename_concentration: 1.0000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 213
+    pushes: 201
     distinct_repos: 1
-    pushes_per_repo: 213.0000
-    active_days: 43
+    pushes_per_repo: 201.0000
+    active_days: 42
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "RemoteTesting"
@@ -97,6 +97,6 @@ repos:
 
 # AbhitejJohn
 
-213 pushes across 1 repository on 43 active days in the last 90 days of public GitHub push activity.
+201 pushes across 1 repository on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AbhitejJohn

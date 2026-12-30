@@ -8,16 +8,16 @@ provenance_repos:
   - "agentscope-ai/QwenPaw"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [0, 1, 7, 1, 0, 0, 4, 5, 4, 0, 2, 4, 3]
+pushes_per_week: [0, 3, 5, 1, 0, 0, 4, 8, 1, 0, 2, 5, 2]
 windows:
   "7d":
-    pushes: 5
+    pushes: 2
     distinct_repos: 2
-    active_days: 4
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
+    pushes: 2
     distinct_repos: 2
-    pushes_per_repo: 2.5000
-    active_days: 4
+    pushes_per_repo: 1.0000
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "TGRB"
+    title: "TGRB"
+    description: "Repo for \"Robustness in Text-Attributed Graph Learning: Insights, Trade-offs, and New Defenses\""
+    language: "Python"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2025-10-19"
+  - name: "leirunlin.github.io"
+    title: "leirunlin.github.io"
+    description: null
+    language: "CSS"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-19"
+  - name: "EvenNet"
+    title: "EvenNet"
+    description: "Pytorch implementation of EvenNet."
+    language: "Gherkin"
+    topics: []
+    stars_fact: 21
+    first_seen: null
+    last_push: "2022-10-25"
+  - name: "Text-level-Graph-Attack"
+    title: "Text-level-Graph-Attack"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 8
+    first_seen: null
+    last_push: "2024-10-28"
+  - name: "DatasetLoader"
+    title: "DatasetLoader"
+    description: "DatasetLoader based on PyG2.0 (NodeClassfication)"
+    language: "Python"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2023-09-26"
+  - name: "DeepGeneration"
+    title: "DeepGeneration"
+    description: "God Lu saves my homework"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2023-06-25"
 ---
 
 # Leirunlin

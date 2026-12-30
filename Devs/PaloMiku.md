@@ -8,11 +8,11 @@ provenance_repos:
   - "AstrBotDevs/AstrBot"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [47, 6, 9, 0, 0, 0, 0, 0, 2, 9, 2, 16, 0]
+pushes_per_week: [47, 9, 6, 0, 0, 0, 0, 0, 7, 6, 0, 16, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "Miuno"
+    title: "Miuno"
+    description: "Self-hosted federated social server with a Go backend and a Vue web client."
+    language: "Go"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-27"
+  - name: "Rimuno"
+    title: "Rimuno"
+    description: "一个简单的无服务器 API，用于展示你自己的 Steam 用户信息。"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-10-04"
+  - name: "PaloMiku-AUR-Action"
+    title: "PaloMiku-AUR-Action"
+    description: null
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "astrbot_plugin_searxng"
+    title: "astrbot_plugin_searxng"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2025-09-30"
+  - name: "blog-public"
+    title: "blog-public"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-10"
+  - name: "profile-api"
+    title: "profile-api"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-05-07"
 ---
 
 # PaloMiku

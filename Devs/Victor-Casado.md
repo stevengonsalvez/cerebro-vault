@@ -9,28 +9,28 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [31, 2, 1, 1, 0, 0, 2, 3, 4, 28, 13, 16, 48]
+pushes_per_week: [27, 2, 1, 1, 0, 0, 2, 3, 11, 22, 12, 21, 49]
 windows:
   "7d":
-    pushes: 61
+    pushes: 54
     distinct_repos: 2
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 109
+    pushes: 115
     distinct_repos: 8
-    active_days: 17
+    active_days: 18
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 149
+    pushes: 151
     distinct_repos: 8
     active_days: 26
     repos_not_owned: 1
@@ -38,7 +38,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.7308
+  push_per_day: 5.8077
   repo_per_active_day: 0.3077
   not_owned_ratio: 0.1250
   basename_concentration: 0.1250
@@ -50,25 +50,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 61
+    pushes: 54
     distinct_repos: 2
-    pushes_per_repo: 30.5000
+    pushes_per_repo: 27.0000
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 109
+    pushes: 115
     distinct_repos: 8
-    pushes_per_repo: 13.6250
-    active_days: 17
+    pushes_per_repo: 14.3750
+    active_days: 18
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 149
+    pushes: 151
     distinct_repos: 8
-    pushes_per_repo: 18.6250
+    pushes_per_repo: 18.8750
     active_days: 26
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -145,6 +145,6 @@ repos:
 
 # Victor-Casado
 
-149 pushes across 8 repositories on 26 active days in the last 90 days of public GitHub push activity.
+151 pushes across 8 repositories on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Victor-Casado

@@ -8,11 +8,11 @@ provenance_repos:
   - "alibaba/page-agent"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "d1946b21c02e5fa5"
-pushes_per_week: [0, 0, 0, 0, 0, 1, 5, 5, 0, 1, 1, 0, 1]
+pushes_per_week: [0, 0, 0, 0, 0, 2, 7, 2, 1, 0, 1, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "ChatGPT-iOS"
+    title: "ChatGPT-iOS"
+    description: null
+    language: "Swift"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2025-12-09"
+  - name: "cups-lpe"
+    title: "cups-lpe"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-08"
+  - name: "CVE-2023-42931"
+    title: "CVE-2023-42931"
+    description: "The exploit targets a LPE works on macOS 14.0-14.1.2, 13.0-13.6.2, 12.0-12.7.1"
+    language: "Shell"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2025-07-31"
+  - name: "MLA"
+    title: "MLA"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-11"
+  - name: "Apple_BSSID_Locator"
+    title: "Apple_BSSID_Locator"
+    description: "Simple Bash script to locate a Wi-Fi Access Point from its BSSID using Apple server."
+    language: "Shell"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2025-10-22"
+  - name: "iOS_profiles"
+    title: "iOS_profiles"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 14
+    first_seen: null
+    last_push: "2023-01-31"
 ---
 
 # tageniu

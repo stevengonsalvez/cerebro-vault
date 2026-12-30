@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [122, 60, 44, 70, 103, 65, 70, 102, 66, 21, 12, 25, 17]
+pushes_per_week: [123, 54, 40, 81, 92, 67, 80, 108, 45, 21, 12, 29, 10]
 windows:
   "7d":
-    pushes: 19
+    pushes: 17
     distinct_repos: 6
-    active_days: 5
+    active_days: 4
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 18
     not_owned_owners: 1
   "90d":
-    pushes: 777
-    distinct_repos: 47
-    active_days: 82
-    repos_not_owned: 41
-    not_owned_basenames: 41
+    pushes: 762
+    distinct_repos: 44
+    active_days: 81
+    repos_not_owned: 39
+    not_owned_basenames: 39
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 9.4756
-  repo_per_active_day: 0.5732
-  not_owned_ratio: 0.8723
-  basename_concentration: 0.0426
+  push_per_day: 9.4074
+  repo_per_active_day: 0.5432
+  not_owned_ratio: 0.8864
+  basename_concentration: 0.0455
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 19
+    pushes: 17
     distinct_repos: 6
-    pushes_per_repo: 3.1667
-    active_days: 5
+    pushes_per_repo: 2.8333
+    active_days: 4
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 18
     not_owned_owners: 1
   "90d":
-    pushes: 777
-    distinct_repos: 47
-    pushes_per_repo: 16.5319
-    active_days: 82
-    repos_not_owned: 41
-    not_owned_basenames: 41
+    pushes: 762
+    distinct_repos: 44
+    pushes_per_repo: 17.3182
+    active_days: 81
+    repos_not_owned: 39
+    not_owned_basenames: 39
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 82 active days in 90d — pass"
+  - "activity: 81 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "loreai"
@@ -132,6 +132,6 @@ repos:
 
 # BYK
 
-777 pushes across 47 repositories on 82 active days in the last 90 days of public GitHub push activity.
+762 pushes across 44 repositories on 81 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/BYK

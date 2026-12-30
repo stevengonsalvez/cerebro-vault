@@ -8,8 +8,8 @@ provenance_repos:
   - "agentscope-ai/QwenPaw"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "541318303a272608"
 pushes_per_week: [3, 0, 8, 2, 1, 0, 0, 3, 2, 6, 3, 4, 19]
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "armilore"
+    title: "armilore"
+    description: "A lightweight, self-hosted control panel for Linux servers."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "armilore-packages"
+    title: "armilore-packages"
+    description: null
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "armilore-appstore"
+    title: "armilore-appstore"
+    description: "Official application packages and build definitions for Armilore."
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "frame-luma"
+    title: "frame-luma"
+    description: "Modular ambient lighting for Android TVs and smart monitors, with device-specific capture adapters and extensible support for LED strips and controllers."
+    language: "Java"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-03"
+  - name: "komari-dash"
+    title: "komari-dash"
+    description: "A modern server monitoring dashboard theme for Komari, ported from NezhaDash"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-19"
+  - name: "rowanchen-com"
+    title: "rowanchen-com"
+    description: "Profile README for @rowanchen-com"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-07"
 ---
 
 # rowanchen-com

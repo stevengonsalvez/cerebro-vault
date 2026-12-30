@@ -8,8 +8,8 @@ provenance_repos:
   - "aws/agent-toolkit-for-aws"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "a50b0e08dbaee74a"
 pushes_per_week: [0, 0, 0, 0, 0, 8, 1, 1, 0, 0, 5, 0, 0]
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "argus-ci"
+    title: "argus-ci"
+    description: "Tempest integration gate for CloudbaseInit"
+    language: "Python"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2015-11-11"
+  - name: "newspaper"
+    title: "newspaper"
+    description: "Fork of newspaper with our own improvements"
+    language: "Python"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2018-12-10"
+  - name: "pdfx-fork"
+    title: "pdfx-fork"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2017-11-22"
+  - name: "foo_rpc"
+    title: "foo_rpc"
+    description: "foobar2000 audio player RPC automation"
+    language: "C++"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2016-11-05"
+  - name: "pylint-talks"
+    title: "pylint-talks"
+    description: "List of Pylint talks given at various conferences"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2015-07-22"
+  - name: "cloud-init"
+    title: "cloud-init"
+    description: "cloud-init"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2015-01-21"
 ---
 
 # PCManticore

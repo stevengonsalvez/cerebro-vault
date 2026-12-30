@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [88, 27, 59, 75, 50, 13, 27, 35, 32, 40, 40, 56, 15]
+pushes_per_week: [83, 33, 88, 45, 38, 22, 23, 30, 48, 31, 42, 53, 9]
 windows:
   "7d":
-    pushes: 23
+    pushes: 10
     distinct_repos: 4
-    active_days: 6
+    active_days: 5
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 9
     not_owned_owners: 5
   "90d":
-    pushes: 557
+    pushes: 545
     distinct_repos: 41
-    active_days: 79
+    active_days: 78
     repos_not_owned: 30
     not_owned_basenames: 27
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 7.0506
-  repo_per_active_day: 0.5190
+  push_per_day: 6.9872
+  repo_per_active_day: 0.5256
   not_owned_ratio: 0.7317
   basename_concentration: 0.0732
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 23
+    pushes: 10
     distinct_repos: 4
-    pushes_per_repo: 5.7500
-    active_days: 6
+    pushes_per_repo: 2.5000
+    active_days: 5
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 9
     not_owned_owners: 5
   "90d":
-    pushes: 557
+    pushes: 545
     distinct_repos: 41
-    pushes_per_repo: 13.5854
-    active_days: 79
+    pushes_per_repo: 13.2927
+    active_days: 78
     repos_not_owned: 30
     not_owned_basenames: 27
     not_owned_owners: 7
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 79 active days in 90d — pass"
+  - "activity: 78 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "aoc2026"
@@ -133,6 +133,6 @@ repos:
 
 # AlexWaygood
 
-557 pushes across 41 repositories on 79 active days in the last 90 days of public GitHub push activity.
+545 pushes across 41 repositories on 78 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AlexWaygood

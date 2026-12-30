@@ -12,12 +12,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "10a12acb9645adcc"
   - "229b322ed982d40b"
   - "c4281af03270173b"
-pushes_per_week: [164, 12, 44, 19, 15, 16, 5, 26, 1, 0, 0, 0, 0]
+pushes_per_week: [162, 26, 29, 19, 16, 15, 6, 26, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -34,16 +34,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 302
+    pushes: 299
     distinct_repos: 37
-    active_days: 39
+    active_days: 38
     repos_not_owned: 22
     not_owned_basenames: 8
     not_owned_owners: 16
 automation:
   state: "clear"
-  push_per_day: 7.7436
-  repo_per_active_day: 0.9487
+  push_per_day: 7.8684
+  repo_per_active_day: 0.9737
   not_owned_ratio: 0.5946
   basename_concentration: 0.2973
   shapes: []
@@ -70,16 +70,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 302
+    pushes: 299
     distinct_repos: 37
-    pushes_per_repo: 8.1622
-    active_days: 39
+    pushes_per_repo: 8.0811
+    active_days: 38
     repos_not_owned: 22
     not_owned_basenames: 8
     not_owned_owners: 16
 reasons:
   - "provenance: 3 vault signal(s) — pass"
-  - "activity: 39 active days in 90d — pass"
+  - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "awesome-style-refs"
@@ -134,6 +134,6 @@ repos:
 
 # jerelvelarde
 
-302 pushes across 37 repositories on 39 active days in the last 90 days of public GitHub push activity.
+299 pushes across 37 repositories on 38 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jerelvelarde

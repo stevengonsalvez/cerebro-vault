@@ -8,11 +8,11 @@ provenance_repos:
   - "agegr/pi-web"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "2d5fceaeaafe1429"
-pushes_per_week: [4, 1, 7, 22, 11, 5, 6, 3, 1, 0, 2, 12, 2]
+pushes_per_week: [4, 1, 7, 23, 10, 8, 4, 2, 1, 0, 3, 11, 2]
 windows:
   "7d":
     pushes: 2
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 33 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "davkit"
+    title: "davkit"
+    description: "Independent TypeScript DAV, iCalendar and vCard library"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-28"
+  - name: "caddy-extras"
+    title: "caddy-extras"
+    description: "Caddy v2 插件集"
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-28"
+  - name: "pi-roam-tsgw"
+    title: "pi-roam-tsgw"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-25"
+  - name: "pi-tsgw"
+    title: "pi-tsgw"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-28"
+  - name: "compiler"
+    title: "compiler"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-10"
+  - name: "opencode-tsgw"
+    title: "opencode-tsgw"
+    description: "依赖 TSGW 网关模型的 OpenCode 插件扩展包"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-28"
 ---
 
 # tossp

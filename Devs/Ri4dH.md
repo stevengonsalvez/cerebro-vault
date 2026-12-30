@@ -8,11 +8,11 @@ provenance_repos:
   - "Ri4dH/failtrace"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "8a80ff7a1f732ff5"
-pushes_per_week: [0, 0, 0, 0, 0, 1, 1, 4, 8, 0, 7, 1, 1]
+pushes_per_week: [0, 0, 0, 0, 0, 1, 2, 4, 7, 0, 7, 1, 1]
 windows:
   "7d":
     pushes: 1
@@ -76,7 +76,84 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "ramgod"
+    title: "ramgod"
+    description: "Run Mixture-of-Experts LLMs bigger than your RAM on a Mac, 3–5× faster than llama.cpp"
+    language: "C++"
+    topics:
+      - "apple-silicon"
+      - "gpt-oss"
+      - "inference"
+      - "llama-cpp"
+      - "llm"
+      - "local-llm"
+      - "macos"
+      - "mixture-of-experts"
+      - "qwen3"
+    stars_fact: 9
+    first_seen: null
+    last_push: "2026-11-27"
+  - name: "dudcheck"
+    title: "dudcheck"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-25"
+  - name: "GcodeGuard"
+    title: "GcodeGuard"
+    description: "A safety firewall for 3D printers: checks every G-code command against the machine's physical limits before it runs."
+    language: "Python"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-11-06"
+  - name: "budget-locker"
+    title: "budget-locker"
+    description: "Private personal finance tracker for iPhone, iPad and Mac. Your data stays on your devices."
+    language: "Swift"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "patchborn-example"
+    title: "patchborn-example"
+    description: "INTENTIONALLY VULNERABLE Express app: target for Patchborn's AI fix pull requests. Never deploy it."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-10"
+  - name: "Patchborn"
+    title: "Patchborn"
+    description: "Self-defending Node.js apps: an in-process SDK blocks SQL injection, shell injection, path traversal and SSRF at the dangerous call, then a Claude fix agent proposes a verified pull request with a test that replays the real attack. Experimental, MIT. One-command demo: docker compose up."
+    language: "TypeScript"
+    topics:
+      - "ai-agents"
+      - "anthropic"
+      - "application-security"
+      - "appsec"
+      - "claude"
+      - "command-injection"
+      - "express"
+      - "fastify"
+      - "llm-security"
+      - "nextjs"
+      - "nodejs"
+      - "path-traversal"
+      - "rasp"
+      - "runtime-protection"
+      - "security-tools"
+      - "self-healing"
+      - "sql-injection"
+      - "ssrf"
+      - "typescript"
+      - "virtual-patching"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-24"
 ---
 
 # Ri4dH

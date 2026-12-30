@@ -8,11 +8,11 @@ provenance_repos:
   - "Apakottur/unref"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "e1f0381c8cfc61e3"
-pushes_per_week: [16, 5, 2, 3, 0, 1, 2, 1, 2, 0, 1, 0, 0]
+pushes_per_week: [18, 3, 2, 3, 0, 1, 2, 1, 2, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "otoscope"
+    title: "otoscope"
+    description: "Wi-Fi otoscope companion app"
+    language: "Kotlin"
+    topics: []
+    stars_fact: 30
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "rbeilvert.github.io"
+    title: "rbeilvert.github.io"
+    description: null
+    language: "Astro"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "rust-atelier"
+    title: "rust-atelier"
+    description: "Mirroir de framagit https://framagit.org/darnuria/rust-initiation/"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2022-11-19"
+  - name: "Projects"
+    title: "Projects"
+    description: "Personal projects"
+    language: "C++"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2021-03-10"
+  - name: "LedStrip"
+    title: "LedStrip"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2018-09-20"
+  - name: "FlyPy"
+    title: "FlyPy"
+    description: "Simple pygame UAV simulator"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2018-08-30"
 ---
 
 # rbeilvert

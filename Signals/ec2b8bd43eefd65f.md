@@ -1,26 +1,31 @@
 ---
 title: "NousResearch/hermes-agent: The agent that grows with you"
 category: vibe-coding
-tags: [cerebro/signal, repo/trending, vibe-coding]
-topic_tags: [vibe-coding, repo/trending]
+tags: [cerebro/signal, repo/trending]
+topic_tags: [repo/trending]
 source_tags: []
 entity_tags: []
 artifact_tags: [cerebro/signal]
 workflow_tags: []
 source: github
 url: https://github.com/NousResearch/hermes-agent
-score: 0.65
-reason: "Viral open-source agent framework repo."
+score: 0.55
+reason: "Rising open-source agent repo, generic rather than coding-specific"
 repo: "NousResearch/hermes-agent"
-stars: "384"
+stars: "390"
 captured: 2026-08-24T06:00:06.401801+00:00
 rating:
 ---
 # NousResearch/hermes-agent: The agent that grows with you
 
-> Viral open-source agent framework repo.
+> Rising open-source agent repo, generic rather than coding-specific
 
-The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions. Run it on a $5 VPS, a GPU cluster, or serverless infrastructure that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM.
-Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch with hermes m
+The self-improving AI agent from Nous Research
+hermesagent.com · Docs · Discord · MIT
+English · Español · 简体中文 · اردو
+Hermes remembers your preferences, searches past conversations, and turns complex tasks into reusable skills. Run it on your laptop or a server and pick up the conversation from your phone.
+What can Hermes do?
+Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch with hermes model — no code changes, no lock-in.
+| A real terminal interface | Full TUI with multiline editing, slash-command autocomplete, conversation history, interrupt
 
 [Open ↗](https://github.com/NousResearch/hermes-agent)

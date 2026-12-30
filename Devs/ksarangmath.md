@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "a1ee33a52509d445"
-pushes_per_week: [17, 51, 37, 26, 7, 32, 25, 3, 18, 35, 43, 14, 7]
+pushes_per_week: [12, 55, 35, 24, 4, 46, 10, 13, 12, 43, 33, 14, 7]
 windows:
   "7d":
-    pushes: 7
+    pushes: 9
     distinct_repos: 1
-    active_days: 2
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 106
+    pushes: 107
     distinct_repos: 2
-    active_days: 18
+    active_days: 19
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 315
+    pushes: 308
     distinct_repos: 3
     active_days: 57
     repos_not_owned: 2
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 5.5263
+  push_per_day: 5.4035
   repo_per_active_day: 0.0526
   not_owned_ratio: 0.6667
   basename_concentration: 0.6667
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 7
+    pushes: 9
     distinct_repos: 1
-    pushes_per_repo: 7.0000
-    active_days: 2
+    pushes_per_repo: 9.0000
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 106
+    pushes: 107
     distinct_repos: 2
-    pushes_per_repo: 53.0000
-    active_days: 18
+    pushes_per_repo: 53.5000
+    active_days: 19
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 315
+    pushes: 308
     distinct_repos: 3
-    pushes_per_repo: 105.0000
+    pushes_per_repo: 102.6667
     active_days: 57
     repos_not_owned: 2
     not_owned_basenames: 1
@@ -121,6 +121,6 @@ repos:
 
 # ksarangmath
 
-315 pushes across 3 repositories on 57 active days in the last 90 days of public GitHub push activity.
+308 pushes across 3 repositories on 57 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ksarangmath

@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "6d723d617fd4ba14"
-pushes_per_week: [6, 0, 1, 0, 1, 0, 0, 0, 0, 77, 22, 8, 47]
+pushes_per_week: [6, 0, 1, 0, 1, 0, 0, 0, 12, 67, 22, 41, 18]
 windows:
   "7d":
-    pushes: 52
-    distinct_repos: 14
+    pushes: 23
+    distinct_repos: 9
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 154
+    pushes: 160
     distinct_repos: 20
-    active_days: 17
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 162
+    pushes: 168
     distinct_repos: 20
-    active_days: 21
+    active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 7.7143
-  repo_per_active_day: 0.9524
+  push_per_day: 7.6364
+  repo_per_active_day: 0.9091
   not_owned_ratio: 0.0000
   basename_concentration: 0.0500
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 52
-    distinct_repos: 14
-    pushes_per_repo: 3.7143
+    pushes: 23
+    distinct_repos: 9
+    pushes_per_repo: 2.5556
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 154
+    pushes: 160
     distinct_repos: 20
-    pushes_per_repo: 7.7000
-    active_days: 17
+    pushes_per_repo: 8.0000
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 162
+    pushes: 168
     distinct_repos: 20
-    pushes_per_repo: 8.1000
-    active_days: 21
+    pushes_per_repo: 8.4000
+    active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dotnet10-production-observability-starter"
@@ -223,6 +223,6 @@ repos:
 
 # csa7mdm
 
-162 pushes across 20 repositories on 21 active days in the last 90 days of public GitHub push activity.
+168 pushes across 20 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/csa7mdm

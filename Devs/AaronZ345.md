@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [5, 13, 9, 6, 21, 29, 13, 2, 21, 16, 21, 8, 9]
+pushes_per_week: [5, 17, 5, 6, 21, 38, 4, 4, 19, 16, 21, 15, 3]
 windows:
   "7d":
     pushes: 9
     distinct_repos: 5
-    active_days: 3
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 56
-    distinct_repos: 9
+    pushes: 55
+    distinct_repos: 8
     active_days: 19
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 173
+    pushes: 174
     distinct_repos: 27
-    active_days: 47
+    active_days: 48
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.6809
-  repo_per_active_day: 0.5745
+  push_per_day: 3.6250
+  repo_per_active_day: 0.5625
   not_owned_ratio: 0.0741
   basename_concentration: 0.0370
   shapes: []
@@ -52,29 +52,29 @@ facets:
     pushes: 9
     distinct_repos: 5
     pushes_per_repo: 1.8000
-    active_days: 3
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 56
-    distinct_repos: 9
-    pushes_per_repo: 6.2222
+    pushes: 55
+    distinct_repos: 8
+    pushes_per_repo: 6.8750
     active_days: 19
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 173
+    pushes: 174
     distinct_repos: 27
-    pushes_per_repo: 6.4074
-    active_days: 47
+    pushes_per_repo: 6.4444
+    active_days: 48
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 47 active days in 90d — pass"
+  - "activity: 48 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "douban-cli"
@@ -164,6 +164,6 @@ repos:
 
 # AaronZ345
 
-173 pushes across 27 repositories on 47 active days in the last 90 days of public GitHub push activity.
+174 pushes across 27 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AaronZ345

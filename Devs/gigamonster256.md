@@ -9,13 +9,13 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [9, 21, 11, 18, 16, 15, 2, 17, 6, 24, 12, 6, 4]
+pushes_per_week: [13, 16, 15, 19, 13, 13, 2, 18, 6, 25, 10, 8, 2]
 windows:
   "7d":
-    pushes: 4
+    pushes: 3
     distinct_repos: 1
     active_days: 3
     repos_not_owned: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 161
+    pushes: 160
     distinct_repos: 13
-    active_days: 54
+    active_days: 53
     repos_not_owned: 9
     not_owned_basenames: 7
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.9815
-  repo_per_active_day: 0.2407
+  push_per_day: 3.0189
+  repo_per_active_day: 0.2453
   not_owned_ratio: 0.6923
   basename_concentration: 0.1538
   shapes: []
@@ -49,9 +49,9 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 4
+    pushes: 3
     distinct_repos: 1
-    pushes_per_repo: 4.0000
+    pushes_per_repo: 3.0000
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 161
+    pushes: 160
     distinct_repos: 13
-    pushes_per_repo: 12.3846
-    active_days: 54
+    pushes_per_repo: 12.3077
+    active_days: 53
     repos_not_owned: 9
     not_owned_basenames: 7
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 54 active days in 90d — pass"
+  - "activity: 53 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "nix-config"
@@ -129,6 +129,6 @@ repos:
 
 # gigamonster256
 
-161 pushes across 13 repositories on 54 active days in the last 90 days of public GitHub push activity.
+160 pushes across 13 repositories on 53 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/gigamonster256

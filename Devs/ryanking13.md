@@ -8,19 +8,19 @@ provenance_repos:
   - "astral-sh/uv"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [8, 5, 12, 37, 18, 7, 20, 32, 12, 26, 12, 14, 4]
+pushes_per_week: [6, 7, 11, 46, 9, 12, 22, 35, 12, 19, 9, 17, 0]
 windows:
   "7d":
-    pushes: 4
-    distinct_repos: 3
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 56
     distinct_repos: 10
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 6
     not_owned_owners: 2
   "90d":
-    pushes: 207
-    distinct_repos: 33
-    active_days: 51
-    repos_not_owned: 23
-    not_owned_basenames: 19
+    pushes: 205
+    distinct_repos: 32
+    active_days: 50
+    repos_not_owned: 22
+    not_owned_basenames: 18
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 4.0588
-  repo_per_active_day: 0.6471
-  not_owned_ratio: 0.6970
-  basename_concentration: 0.1212
+  push_per_day: 4.1000
+  repo_per_active_day: 0.6400
+  not_owned_ratio: 0.6875
+  basename_concentration: 0.1250
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,13 +49,13 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 4
-    distinct_repos: 3
-    pushes_per_repo: 1.3333
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 56
     distinct_repos: 10
@@ -65,22 +65,78 @@ facets:
     not_owned_basenames: 6
     not_owned_owners: 2
   "90d":
-    pushes: 207
-    distinct_repos: 33
-    pushes_per_repo: 6.2727
-    active_days: 51
-    repos_not_owned: 23
-    not_owned_basenames: 19
+    pushes: 205
+    distinct_repos: 32
+    pushes_per_repo: 6.4062
+    active_days: 50
+    repos_not_owned: 22
+    not_owned_basenames: 18
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 51 active days in 90d — pass"
+  - "activity: 50 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "python-workers-subdirectory"
+    title: "python-workers-subdirectory"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "awesome-korean-newsletters"
+    title: "awesome-korean-newsletters"
+    description: "한국어 뉴스레터 모음 / A curated list of awesome korean newsletters"
+    language: null
+    topics:
+      - "awesome"
+      - "korean"
+      - "newsletter"
+    stars_fact: 53
+    first_seen: null
+    last_push: "2026-11-09"
+  - name: "micropip-uv-resolver"
+    title: "micropip-uv-resolver"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-02"
+  - name: "uv-emscripten"
+    title: "uv-emscripten"
+    description: "Experimental uv resolver running on web browser"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-20"
+  - name: "android-SSL-unpinning"
+    title: "android-SSL-unpinning"
+    description: "Bypass android application SSL-pinning"
+    language: "Python"
+    topics:
+      - "android"
+      - "apk"
+      - "https"
+      - "reverse-engineering"
+      - "ssl"
+    stars_fact: 210
+    first_seen: null
+    last_push: "2023-02-27"
+  - name: "ctf-cheatsheet"
+    title: "ctf-cheatsheet"
+    description: "CTF, wargame cheatsheet"
+    language: "Python"
+    topics: []
+    stars_fact: 33
+    first_seen: null
+    last_push: "2018-11-29"
 ---
 
 # ryanking13
 
-207 pushes across 33 repositories on 51 active days in the last 90 days of public GitHub push activity.
+205 pushes across 32 repositories on 50 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ryanking13

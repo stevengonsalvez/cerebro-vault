@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [17, 62, 32, 23, 30, 15, 11, 30, 49, 49, 37, 44, 32]
+pushes_per_week: [22, 58, 35, 28, 18, 16, 19, 30, 54, 37, 42, 45, 28]
 windows:
   "7d":
-    pushes: 33
+    pushes: 37
     distinct_repos: 4
     active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "30d":
-    pushes: 168
+    pushes: 173
     distinct_repos: 16
-    active_days: 29
+    active_days: 30
     repos_not_owned: 12
     not_owned_basenames: 9
     not_owned_owners: 8
   "90d":
-    pushes: 431
+    pushes: 432
     distinct_repos: 25
     active_days: 76
     repos_not_owned: 18
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 13
 automation:
   state: "clear"
-  push_per_day: 5.6711
+  push_per_day: 5.6842
   repo_per_active_day: 0.3289
   not_owned_ratio: 0.7200
   basename_concentration: 0.2800
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 33
+    pushes: 37
     distinct_repos: 4
-    pushes_per_repo: 8.2500
+    pushes_per_repo: 9.2500
     active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "30d":
-    pushes: 168
+    pushes: 173
     distinct_repos: 16
-    pushes_per_repo: 10.5000
-    active_days: 29
+    pushes_per_repo: 10.8125
+    active_days: 30
     repos_not_owned: 12
     not_owned_basenames: 9
     not_owned_owners: 8
   "90d":
-    pushes: 431
+    pushes: 432
     distinct_repos: 25
-    pushes_per_repo: 17.2400
+    pushes_per_repo: 17.2800
     active_days: 76
     repos_not_owned: 18
     not_owned_basenames: 9
@@ -141,6 +141,6 @@ repos:
 
 # evalstate
 
-431 pushes across 25 repositories on 76 active days in the last 90 days of public GitHub push activity.
+432 pushes across 25 repositories on 76 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/evalstate

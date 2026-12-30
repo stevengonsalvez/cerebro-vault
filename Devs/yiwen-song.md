@@ -8,11 +8,11 @@ provenance_repos:
   - "google-research/paper-orchestra"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "16db77652cb13e5e"
-pushes_per_week: [2, 0, 0, 2, 0, 0, 1, 0, 0, 1, 1, 0, 0]
+pushes_per_week: [2, 0, 0, 2, 0, 0, 1, 0, 1, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,47 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "paper_orchestra"
+    title: "paper_orchestra"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-05-16"
+  - name: "yiwen-song.github.io"
+    title: "yiwen-song.github.io"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "vqqa"
+    title: "vqqa"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-03-17"
+  - name: "sallysyw"
+    title: "sallysyw"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2021-12-07"
+  - name: "Classification-Explanation-Framework"
+    title: "Classification-Explanation-Framework"
+    description: "Text Classification DEMO"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2022-12-03"
 ---
 
 # yiwen-song

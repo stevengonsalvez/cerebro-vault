@@ -8,11 +8,11 @@ provenance_repos:
   - "agentscope-ai/QwenPaw"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [0, 1, 5, 24, 26, 5, 8, 7, 1, 5, 1, 1, 0]
+pushes_per_week: [0, 3, 8, 29, 16, 5, 10, 5, 1, 5, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,39 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "Chain-of-Exemplar"
+    title: "Chain-of-Exemplar"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2025-04-07"
+  - name: "WebExperT"
+    title: "WebExperT"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2025-01-27"
+  - name: "palm-netlify-proxy"
+    title: "palm-netlify-proxy"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2024-05-24"
+  - name: "UniMMQA"
+    title: "UniMMQA"
+    description: "Unifying Text, Tables, and Images for Multimodal Question Answering"
+    language: null
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2024-03-26"
 ---
 
 # Luohh5

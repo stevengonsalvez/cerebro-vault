@@ -8,14 +8,14 @@ provenance_repos:
   - "agavra/tuicr"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [2, 1, 0, 2, 8, 1, 5, 0, 0, 0, 28, 31, 23]
+pushes_per_week: [2, 1, 0, 2, 8, 1, 5, 0, 0, 0, 39, 23, 20]
 windows:
   "7d":
-    pushes: 23
+    pushes: 22
     distinct_repos: 2
     active_days: 5
     repos_not_owned: 0
@@ -49,9 +49,9 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 23
+    pushes: 22
     distinct_repos: 2
-    pushes_per_repo: 11.5000
+    pushes_per_repo: 11.0000
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "cursive-syntax-view"
+    title: "cursive-syntax-view"
+    description: "View for Cursive with Syntax Highlighting"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-26"
+  - name: "dvdocs"
+    title: "dvdocs"
+    description: "A documentation CLI/GUI with cloning, wiki, & index support."
+    language: "Rust"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-28"
+  - name: "httrack-sys"
+    title: "httrack-sys"
+    description: "httrack bindings for rust"
+    language: "C"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "mele-hui"
+    title: "mele-hui"
+    description: "A simple sheet music reading program"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-17"
+  - name: "dotfiles"
+    title: "dotfiles"
+    description: "New clean dotfiles for personal use :)"
+    language: "Lua"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "MacNut"
+    title: "MacNut"
+    description: "MacNut Macro Library"
+    language: "C++"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-26"
 ---
 
 # mward25

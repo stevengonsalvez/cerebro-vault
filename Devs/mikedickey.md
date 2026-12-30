@@ -8,11 +8,11 @@ provenance_repos:
   - "agent-substrate/substrate"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [0, 7, 0, 0, 5, 0, 1, 12, 9, 4, 0, 0, 5]
+pushes_per_week: [0, 7, 0, 0, 5, 0, 1, 13, 8, 4, 0, 0, 5]
 windows:
   "7d":
     pushes: 5
@@ -76,7 +76,47 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "webtrip"
+    title: "webtrip"
+    description: "SDK for lossless, low-latency audio collaboration over the Internet"
+    language: "Rust"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "go-s2s"
+    title: "go-s2s"
+    description: "Splunk-to-Splunk Protocol Library"
+    language: "Go"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2025-04-04"
+  - name: "RoonServer"
+    title: "RoonServer"
+    description: "Dockerfile for RoonServer on Linux x86_64"
+    language: "Dockerfile"
+    topics: []
+    stars_fact: 24
+    first_seen: null
+    last_push: "2024-03-26"
+  - name: "RoonBridge"
+    title: "RoonBridge"
+    description: "Dockerfile for RoonBridge on Linux x86_64"
+    language: "Shell"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2016-11-28"
+  - name: "tivobridge"
+    title: "tivobridge"
+    description: "From http://www.smittyware.com/linux/tivobridge/doc.php"
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2014-07-10"
 ---
 
 # mikedickey

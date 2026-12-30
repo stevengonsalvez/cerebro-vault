@@ -8,18 +8,18 @@ provenance_repos:
   - "tinyhumansai/openhuman"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "8ed2cce02536b2fa"
-pushes_per_week: [800, 2165, 1621, 1114, 87, 27, 142, 89, 133, 1, 215, 382, 21]
+pushes_per_week: [793, 2138, 1783, 794, 76, 54, 122, 91, 122, 1, 223, 381, 14]
 windows:
   "7d":
-    pushes: 29
-    distinct_repos: 6
-    active_days: 6
-    repos_not_owned: 6
-    not_owned_basenames: 6
+    pushes: 21
+    distinct_repos: 5
+    active_days: 5
+    repos_not_owned: 5
+    not_owned_basenames: 5
     not_owned_owners: 2
   "30d":
     pushes: 619
@@ -29,34 +29,34 @@ windows:
     not_owned_basenames: 12
     not_owned_owners: 5
   "90d":
-    pushes: 6797
+    pushes: 6592
     distinct_repos: 137
-    active_days: 76
+    active_days: 75
     repos_not_owned: 88
     not_owned_basenames: 60
     not_owned_owners: 25
 automation:
   state: "clear"
-  push_per_day: 89.4342
-  repo_per_active_day: 1.8026
+  push_per_day: 87.8933
+  repo_per_active_day: 1.8267
   not_owned_ratio: 0.6423
   basename_concentration: 0.1022
   shapes:
     - "high_push_rate"
   shape_evidence:
-    - "89.43 pushes per active day over 90d (6797 pushes / 76 active days), above the 15 review line"
+    - "87.89 pushes per active day over 90d (6592 pushes / 75 active days), above the 15 review line"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance: null
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 29
-    distinct_repos: 6
-    pushes_per_repo: 4.8333
-    active_days: 6
-    repos_not_owned: 6
-    not_owned_basenames: 6
+    pushes: 21
+    distinct_repos: 5
+    pushes_per_repo: 4.2000
+    active_days: 5
+    repos_not_owned: 5
+    not_owned_basenames: 5
     not_owned_owners: 2
   "30d":
     pushes: 619
@@ -67,22 +67,70 @@ facets:
     not_owned_basenames: 12
     not_owned_owners: 5
   "90d":
-    pushes: 6797
+    pushes: 6592
     distinct_repos: 137
-    pushes_per_repo: 49.6131
-    active_days: 76
+    pushes_per_repo: 48.1168
+    active_days: 75
     repos_not_owned: 88
     not_owned_basenames: 60
     not_owned_owners: 25
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 76 active days in 90d — pass"
+  - "activity: 75 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "key-problems"
+    title: "key-problems"
+    description: "Ginzburg's Key Problems of Physics and Astrophysics, settled with Totum proofs"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-20"
+  - name: "three-body-problem"
+    title: "three-body-problem"
+    description: "A solution to the three body problem. Sorry Netflix"
+    language: "Python"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-18"
+  - name: "lls-grh"
+    title: "lls-grh"
+    description: "Lean 4: explicit least-prime and L(1,chi) bounds under GRH (Lamzouri–Li–Soundararajan 2015). Work in progress."
+    language: "Lean"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "abelian-erh"
+    title: "abelian-erh"
+    description: "The extended Riemann hypothesis for abelian number fields from GRH for Dirichlet L-functions, in Lean (in progress)."
+    language: "Lean"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "erdos-770"
+    title: "erdos-770"
+    description: "GRH implies Erdős 770(iii), with an explicit bound h(n) ≤ max{P(n), C log² n}, in Lean (RH-consequence; not a resolution of Erdős 770)"
+    language: "Lean"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "erdos-233"
+    title: "erdos-233"
+    description: "Lean 4: the sum of squared prime gaps under RH (Erdős problem 233, upper bound). Work in progress."
+    language: "Lean"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-25"
 ---
 
 # senamakel
 
-6797 pushes across 137 repositories on 76 active days in the last 90 days of public GitHub push activity.
+6592 pushes across 137 repositories on 75 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/senamakel

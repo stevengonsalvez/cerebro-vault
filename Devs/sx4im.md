@@ -9,39 +9,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [19, 40, 33, 22, 32, 43, 46, 52, 35, 82, 35, 241, 188]
+pushes_per_week: [18, 39, 34, 18, 30, 50, 43, 52, 56, 61, 33, 290, 210]
 windows:
   "7d":
-    pushes: 217
-    distinct_repos: 55
+    pushes: 240
+    distinct_repos: 58
     active_days: 7
-    repos_not_owned: 25
+    repos_not_owned: 29
     not_owned_basenames: 10
-    not_owned_owners: 16
+    not_owned_owners: 20
   "30d":
-    pushes: 566
-    distinct_repos: 108
+    pushes: 636
+    distinct_repos: 116
     active_days: 30
-    repos_not_owned: 28
+    repos_not_owned: 35
     not_owned_basenames: 12
-    not_owned_owners: 19
+    not_owned_owners: 26
   "90d":
-    pushes: 868
-    distinct_repos: 126
+    pushes: 934
+    distinct_repos: 134
     active_days: 86
-    repos_not_owned: 28
+    repos_not_owned: 35
     not_owned_basenames: 12
-    not_owned_owners: 19
+    not_owned_owners: 26
 automation:
   state: "clear"
-  push_per_day: 10.0930
-  repo_per_active_day: 1.4651
-  not_owned_ratio: 0.2222
-  basename_concentration: 0.1349
+  push_per_day: 10.8605
+  repo_per_active_day: 1.5581
+  not_owned_ratio: 0.2612
+  basename_concentration: 0.1791
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -50,29 +50,29 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 217
-    distinct_repos: 55
-    pushes_per_repo: 3.9455
+    pushes: 240
+    distinct_repos: 58
+    pushes_per_repo: 4.1379
     active_days: 7
-    repos_not_owned: 25
+    repos_not_owned: 29
     not_owned_basenames: 10
-    not_owned_owners: 16
+    not_owned_owners: 20
   "30d":
-    pushes: 566
-    distinct_repos: 108
-    pushes_per_repo: 5.2407
+    pushes: 636
+    distinct_repos: 116
+    pushes_per_repo: 5.4828
     active_days: 30
-    repos_not_owned: 28
+    repos_not_owned: 35
     not_owned_basenames: 12
-    not_owned_owners: 19
+    not_owned_owners: 26
   "90d":
-    pushes: 868
-    distinct_repos: 126
-    pushes_per_repo: 6.8889
+    pushes: 934
+    distinct_repos: 134
+    pushes_per_repo: 6.9701
     active_days: 86
-    repos_not_owned: 28
+    repos_not_owned: 35
     not_owned_basenames: 12
-    not_owned_owners: 19
+    not_owned_owners: 26
 reasons:
   - "provenance: 2 vault signal(s) — pass"
   - "activity: 86 active days in 90d — pass"
@@ -230,6 +230,6 @@ repos:
 
 # sx4im
 
-868 pushes across 126 repositories on 86 active days in the last 90 days of public GitHub push activity.
+934 pushes across 134 repositories on 86 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/sx4im

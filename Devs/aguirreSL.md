@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [29, 9, 0, 5, 14, 0, 0, 0, 0, 0, 0, 0, 11]
+pushes_per_week: [17, 9, 3, 2, 14, 0, 0, 0, 0, 0, 0, 0, 19]
 windows:
   "7d":
-    pushes: 11
-    distinct_repos: 2
-    active_days: 1
+    pushes: 19
+    distinct_repos: 3
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 11
-    distinct_repos: 2
-    active_days: 1
+    pushes: 19
+    distinct_repos: 3
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 68
+    pushes: 64
     distinct_repos: 4
     active_days: 13
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 5.2308
+  push_per_day: 4.9231
   repo_per_active_day: 0.3077
   not_owned_ratio: 0.0000
   basename_concentration: 0.2500
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 11
-    distinct_repos: 2
-    pushes_per_repo: 5.5000
-    active_days: 1
+    pushes: 19
+    distinct_repos: 3
+    pushes_per_repo: 6.3333
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 11
-    distinct_repos: 2
-    pushes_per_repo: 5.5000
-    active_days: 1
+    pushes: 19
+    distinct_repos: 3
+    pushes_per_repo: 6.3333
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 68
+    pushes: 64
     distinct_repos: 4
-    pushes_per_repo: 17.0000
+    pushes_per_repo: 16.0000
     active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -143,6 +143,6 @@ repos:
 
 # aguirreSL
 
-68 pushes across 4 repositories on 13 active days in the last 90 days of public GitHub push activity.
+64 pushes across 4 repositories on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/aguirreSL

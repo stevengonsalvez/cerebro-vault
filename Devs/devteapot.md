@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [1, 0, 5, 1, 2, 50, 189, 156, 52, 86, 11, 120, 45]
+pushes_per_week: [1, 1, 4, 1, 2, 134, 113, 148, 55, 83, 13, 135, 35]
 windows:
   "7d":
-    pushes: 74
+    pushes: 49
     distinct_repos: 4
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 263
+    pushes: 270
     distinct_repos: 7
-    active_days: 26
+    active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 718
+    pushes: 725
     distinct_repos: 10
-    active_days: 50
+    active_days: 51
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 14.3600
-  repo_per_active_day: 0.2000
+  push_per_day: 14.2157
+  repo_per_active_day: 0.1961
   not_owned_ratio: 0.0000
   basename_concentration: 0.1000
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 74
+    pushes: 49
     distinct_repos: 4
-    pushes_per_repo: 18.5000
+    pushes_per_repo: 12.2500
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 263
+    pushes: 270
     distinct_repos: 7
-    pushes_per_repo: 37.5714
-    active_days: 26
+    pushes_per_repo: 38.5714
+    active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 718
+    pushes: 725
     distinct_repos: 10
-    pushes_per_repo: 71.8000
-    active_days: 50
+    pushes_per_repo: 72.5000
+    active_days: 51
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 50 active days in 90d — pass"
+  - "activity: 51 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "bloody"
@@ -129,6 +129,6 @@ repos:
 
 # devteapot
 
-718 pushes across 10 repositories on 50 active days in the last 90 days of public GitHub push activity.
+725 pushes across 10 repositories on 51 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/devteapot

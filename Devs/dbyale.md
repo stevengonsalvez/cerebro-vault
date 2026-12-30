@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "716cf9e2237ac9db"
-pushes_per_week: [6, 13, 2, 3, 1, 1, 0, 1, 0, 0, 0, 2, 1]
+pushes_per_week: [3, 13, 4, 1, 1, 1, 0, 1, 0, 0, 0, 2, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 30
+    pushes: 27
     distinct_repos: 1
-    active_days: 16
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.8750
-  repo_per_active_day: 0.0625
+  push_per_day: 1.8000
+  repo_per_active_day: 0.0667
   not_owned_ratio: 0.0000
   basename_concentration: 1.0000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 30
+    pushes: 27
     distinct_repos: 1
-    pushes_per_repo: 30.0000
-    active_days: 16
+    pushes_per_repo: 27.0000
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Synapse"
@@ -129,6 +129,6 @@ repos:
 
 # dbyale
 
-30 pushes across 1 repository on 16 active days in the last 90 days of public GitHub push activity.
+27 pushes across 1 repository on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/dbyale

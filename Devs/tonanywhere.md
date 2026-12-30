@@ -8,11 +8,11 @@ provenance_repos:
   - "akitaonrails/ai-memory"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 5, 10, 15, 7, 3, 0]
+pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 6, 12, 15, 5, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,9 +22,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 34
+    pushes: 33
     distinct_repos: 4
-    active_days: 14
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -57,10 +57,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 34
+    pushes: 33
     distinct_repos: 4
-    pushes_per_repo: 8.5000
-    active_days: 14
+    pushes_per_repo: 8.2500
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -76,7 +76,82 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "pisolino"
+    title: "pisolino"
+    description: "let your coding agents take a little nap 😴. Idle-timeout screensaver for your bash/zsh and Herdr that hibernates Codex, Claude Code, OMP, Pi and OpenCode sessions and resumes them on a keystroke."
+    language: "Rust"
+    topics:
+      - "ai-agents"
+      - "bash"
+      - "claude-code"
+      - "cli"
+      - "codex"
+      - "developer-tools"
+      - "herdr"
+      - "herdr-plugin"
+      - "hibernate"
+      - "hibernation"
+      - "idle"
+      - "oh-my-pi"
+      - "omp"
+      - "opencode"
+      - "pi-agent"
+      - "pi-coding-agent"
+      - "rust"
+      - "screensaver"
+      - "terminal"
+      - "zsh"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-09"
+  - name: "my-favorite-prompts"
+    title: "my-favorite-prompts"
+    description: "personal AI workspace for prompts, agents, skills, etc."
+    language: "Python"
+    topics: []
+    stars_fact: 11
+    first_seen: null
+    last_push: "2026-12-18"
+  - name: "omp-handoff-switch"
+    title: "omp-handoff-switch"
+    description: "OMP plugin to configure which model role will process handoff compactions."
+    language: "TypeScript"
+    topics:
+      - "ai-agents"
+      - "llm"
+      - "oh-my-pi"
+      - "oh-my-pi-extension"
+      - "omp"
+      - "omp-extension"
+      - "omp-plugin"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-22"
+  - name: "scripts"
+    title: "scripts"
+    description: "some personal scripts"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-22"
+  - name: "tonanywhere"
+    title: "tonanywhere"
+    description: "public readme"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "bruna-mvp"
+    title: "bruna-mvp"
+    description: "Bruna UI: High-performance AI design critique tool. Get instant UX/UI audits from screenshots powered by Gemma 4 on Cerebras."
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-22"
 ---
 
 # tonanywhere

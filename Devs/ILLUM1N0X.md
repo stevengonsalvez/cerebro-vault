@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [15, 13, 30, 16, 0, 0, 0, 2, 2, 5, 0, 2, 0]
+pushes_per_week: [12, 23, 24, 10, 0, 0, 0, 2, 4, 3, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 85
+    pushes: 80
     distinct_repos: 1
-    active_days: 27
+    active_days: 26
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.1481
-  repo_per_active_day: 0.0370
+  push_per_day: 3.0769
+  repo_per_active_day: 0.0385
   not_owned_ratio: 0.0000
   basename_concentration: 1.0000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 85
+    pushes: 80
     distinct_repos: 1
-    pushes_per_repo: 85.0000
-    active_days: 27
+    pushes_per_repo: 80.0000
+    active_days: 26
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 27 active days in 90d — pass"
+  - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "home"
@@ -89,6 +89,6 @@ repos:
 
 # ILLUM1N0X
 
-85 pushes across 1 repository on 27 active days in the last 90 days of public GitHub push activity.
+80 pushes across 1 repository on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ILLUM1N0X

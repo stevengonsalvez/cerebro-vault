@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,33 +17,33 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [0, 0, 0, 0, 48, 35, 49, 40, 51, 86, 79, 64, 53]
+pushes_per_week: [0, 0, 0, 0, 50, 41, 51, 43, 56, 74, 77, 74, 50]
 windows:
   "7d":
-    pushes: 60
+    pushes: 59
     distinct_repos: 1
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 296
+    pushes: 304
     distinct_repos: 2
     active_days: 30
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 505
+    pushes: 516
     distinct_repos: 2
-    active_days: 60
+    active_days: 62
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 8.4167
-  repo_per_active_day: 0.0333
+  push_per_day: 8.3226
+  repo_per_active_day: 0.0323
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
   shapes: []
@@ -54,32 +54,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 60
+    pushes: 59
     distinct_repos: 1
-    pushes_per_repo: 60.0000
+    pushes_per_repo: 59.0000
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 296
+    pushes: 304
     distinct_repos: 2
-    pushes_per_repo: 148.0000
+    pushes_per_repo: 152.0000
     active_days: 30
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 505
+    pushes: 516
     distinct_repos: 2
-    pushes_per_repo: 252.5000
-    active_days: 60
+    pushes_per_repo: 258.0000
+    active_days: 62
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 6 vault signal(s) — pass"
-  - "activity: 60 active days in 90d — pass"
+  - "activity: 62 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "trend-indicator"
@@ -110,6 +110,6 @@ repos:
 
 # adaitche
 
-505 pushes across 2 repositories on 60 active days in the last 90 days of public GitHub push activity.
+516 pushes across 2 repositories on 62 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/adaitche

@@ -8,16 +8,16 @@ provenance_repos:
   - "anthropics/knowledge-work-plugins"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "2d6ba8fc0269fd52"
-pushes_per_week: [6, 46, 1, 0, 16, 0, 0, 2, 1, 0, 5, 23, 13]
+pushes_per_week: [6, 46, 1, 0, 16, 0, 0, 2, 1, 0, 5, 25, 11]
 windows:
   "7d":
-    pushes: 36
+    pushes: 13
     distinct_repos: 1
-    active_days: 5
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 36
+    pushes: 13
     distinct_repos: 1
-    pushes_per_repo: 36.0000
-    active_days: 5
+    pushes_per_repo: 13.0000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -76,7 +76,62 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "visawhen"
+    title: "visawhen"
+    description: "Data on US visa wait times at the National Visa Center and at US consulates."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 34
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "stage-timer"
+    title: "stage-timer"
+    description: null
+    language: "Swift"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-25"
+  - name: "flask-redis"
+    title: "flask-redis"
+    description: "A Flask extension for using Redis"
+    language: "Python"
+    topics:
+      - "flask"
+      - "python"
+      - "redis"
+    stars_fact: 438
+    first_seen: null
+    last_push: "2024-03-04"
+  - name: "bence.dev"
+    title: "bence.dev"
+    description: "The thingies behind underyx.me"
+    language: "Astro"
+    topics:
+      - "blog"
+      - "gatsby"
+      - "html"
+      - "personal-website"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-10-31"
+  - name: "ponpong"
+    title: "ponpong"
+    description: null
+    language: "GDScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-10"
+  - name: "getmatter-mcp-server"
+    title: "getmatter-mcp-server"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-08-23"
 ---
 
 # underyx

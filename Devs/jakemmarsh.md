@@ -10,37 +10,37 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "02eab667df448997"
   - "2d6ba8fc0269fd52"
-pushes_per_week: [0, 7, 20, 9, 4, 5, 1, 2, 3, 7, 2, 10, 11]
+pushes_per_week: [0, 8, 20, 8, 5, 4, 1, 4, 2, 7, 2, 11, 10]
 windows:
   "7d":
-    pushes: 12
+    pushes: 11
     distinct_repos: 1
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 30
+    pushes: 31
     distinct_repos: 2
-    active_days: 18
+    active_days: 19
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 81
+    pushes: 82
     distinct_repos: 2
-    active_days: 45
+    active_days: 46
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.8000
-  repo_per_active_day: 0.0444
+  push_per_day: 1.7826
+  repo_per_active_day: 0.0435
   not_owned_ratio: 0.5000
   basename_concentration: 0.5000
   shapes: []
@@ -51,32 +51,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 12
+    pushes: 11
     distinct_repos: 1
-    pushes_per_repo: 12.0000
+    pushes_per_repo: 11.0000
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 30
+    pushes: 31
     distinct_repos: 2
-    pushes_per_repo: 15.0000
-    active_days: 18
+    pushes_per_repo: 15.5000
+    active_days: 19
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 81
+    pushes: 82
     distinct_repos: 2
-    pushes_per_repo: 40.5000
-    active_days: 45
+    pushes_per_repo: 41.0000
+    active_days: 46
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 45 active days in 90d — pass"
+  - "activity: 46 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "neural-network-stock-predictor"
@@ -137,6 +137,6 @@ repos:
 
 # jakemmarsh
 
-81 pushes across 2 repositories on 45 active days in the last 90 days of public GitHub push activity.
+82 pushes across 2 repositories on 46 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jakemmarsh

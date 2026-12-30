@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "301e50a5ca3d0c34"
-pushes_per_week: [70, 69, 270, 93, 14, 54, 99, 82, 6, 6, 0, 1, 0]
+pushes_per_week: [70, 182, 203, 50, 12, 58, 149, 26, 8, 3, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 764
+    pushes: 762
     distinct_repos: 3
-    active_days: 54
+    active_days: 53
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 14.1481
-  repo_per_active_day: 0.0556
+  push_per_day: 14.3774
+  repo_per_active_day: 0.0566
   not_owned_ratio: 1.0000
   basename_concentration: 0.3333
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 764
+    pushes: 762
     distinct_repos: 3
-    pushes_per_repo: 254.6667
-    active_days: 54
+    pushes_per_repo: 254.0000
+    active_days: 53
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 54 active days in 90d — pass"
+  - "activity: 53 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "guidelines"
@@ -105,6 +105,6 @@ repos:
 
 # jelveh
 
-764 pushes across 3 repositories on 54 active days in the last 90 days of public GitHub push activity.
+762 pushes across 3 repositories on 53 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jelveh

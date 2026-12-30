@@ -8,11 +8,11 @@ provenance_repos:
   - "ag-ui-protocol/ag-ui"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [0, 0, 15, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 1, 14, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,60 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "podcast-engine-groq"
+    title: "podcast-engine-groq"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 165
+    first_seen: null
+    last_push: "2024-10-31"
+  - name: "plex-search"
+    title: "plex-search"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 18
+    first_seen: null
+    last_push: "2025-02-27"
+  - name: "ambition-ml2"
+    title: "ambition-ml2"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-28"
+  - name: "open-intelligence"
+    title: "open-intelligence"
+    description: "The full stack for owning intelligence: ingestion, retrieval, memory, routing and agent swarms for your whole company."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-27"
+  - name: "Mustafa-Esoofally.github.io"
+    title: "Mustafa-Esoofally.github.io"
+    description: "Personal site - applied AI engineer building agents for real work"
+    language: "Astro"
+    topics:
+      - "ai-agents"
+      - "applied-ai"
+      - "astro"
+      - "personal-website"
+      - "portfolio"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-19"
+  - name: "Mustafa-Esoofally"
+    title: "Mustafa-Esoofally"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-15"
 ---
 
 # Mustafa-Esoofally

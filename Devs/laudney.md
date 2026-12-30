@@ -8,11 +8,11 @@ provenance_repos:
   - "antirez/ds4"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [3, 5, 5, 14, 32, 31, 9, 5, 1, 0, 0, 0, 0]
+pushes_per_week: [3, 7, 3, 15, 34, 31, 6, 5, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,40 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 35 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "maki-essential-plugins"
+    title: "maki-essential-plugins"
+    description: "Essential Lua plugins for Maki"
+    language: "Lua"
+    topics:
+      - "lua"
+      - "maki"
+      - "plugin"
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-11-08"
+  - name: "awesome-maki"
+    title: "awesome-maki"
+    description: "A curation of useful Maki plugins and resources, with setup and compatibility notes"
+    language: null
+    topics:
+      - "awesome"
+      - "awesome-list"
+      - "coding-agent"
+      - "lua"
+      - "maki"
+      - "plugins"
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-11-08"
+  - name: "gh-dash-claude"
+    title: "gh-dash-claude"
+    description: "Route an instruction for a GitHub PR or issue from gh-dash to the Claude Code session that owns it"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-06"
 ---
 
 # laudney

@@ -8,11 +8,11 @@ provenance_repos:
   - "aws/agent-toolkit-for-aws"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "a50b0e08dbaee74a"
-pushes_per_week: [0, 1, 0, 0, 0, 0, 0, 0, 0, 69, 40, 0, 0]
+pushes_per_week: [0, 1, 0, 0, 0, 0, 0, 0, 0, 85, 24, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "rr-on-gh.github.io"
+    title: "rr-on-gh.github.io"
+    description: "https://rao.sh"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-06-03"
+  - name: "better-cloudscape"
+    title: "better-cloudscape"
+    description: "Make AWS Console and related pages look nicer again!"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2025-10-30"
+  - name: "go-acousticid"
+    title: "go-acousticid"
+    description: "A golang library to add ID3 tags to mp3 files using audio fingerprints sent to acousticid.org"
+    language: "Go"
+    topics: []
+    stars_fact: 11
+    first_seen: null
+    last_push: "2015-12-28"
+  - name: "rally-cli"
+    title: "rally-cli"
+    description: "Basic cli for Rally to ease day-to-day rally activities"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2016-05-16"
+  - name: "CloudFrontUpload"
+    title: "CloudFrontUpload"
+    description: null
+    language: "Java"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2021-11-09"
+  - name: "S3UploadsFromCloudFront"
+    title: "S3UploadsFromCloudFront"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2021-11-02"
 ---
 
 # rr-on-gh

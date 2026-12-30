@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [24, 16, 13, 19, 15, 4, 5, 13, 6, 16, 8, 7, 10]
+pushes_per_week: [18, 14, 13, 21, 11, 4, 6, 12, 9, 14, 8, 8, 9]
 windows:
   "7d":
-    pushes: 13
+    pushes: 11
     distinct_repos: 1
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 44
+    pushes: 45
     distinct_repos: 1
-    active_days: 20
+    active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 156
-    distinct_repos: 3
+    pushes: 147
+    distinct_repos: 2
     active_days: 60
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.6000
-  repo_per_active_day: 0.0500
+  push_per_day: 2.4500
+  repo_per_active_day: 0.0333
   not_owned_ratio: 0.0000
-  basename_concentration: 0.3333
+  basename_concentration: 0.5000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 13
+    pushes: 11
     distinct_repos: 1
-    pushes_per_repo: 13.0000
+    pushes_per_repo: 11.0000
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 44
+    pushes: 45
     distinct_repos: 1
-    pushes_per_repo: 44.0000
-    active_days: 20
+    pushes_per_repo: 45.0000
+    active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 156
-    distinct_repos: 3
-    pushes_per_repo: 52.0000
+    pushes: 147
+    distinct_repos: 2
+    pushes_per_repo: 73.5000
     active_days: 60
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -89,6 +89,6 @@ repos:
 
 # caminhar-deus
 
-156 pushes across 3 repositories on 60 active days in the last 90 days of public GitHub push activity.
+147 pushes across 2 repositories on 60 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/caminhar-deus

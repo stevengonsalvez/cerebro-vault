@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
-pushes_per_week: [0, 23, 6, 3, 18, 0, 2, 0, 0, 3, 8, 19, 17]
+pushes_per_week: [0, 25, 4, 3, 18, 0, 2, 0, 0, 4, 7, 32, 6]
 windows:
   "7d":
-    pushes: 35
-    distinct_repos: 7
+    pushes: 15
+    distinct_repos: 5
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 47
+    pushes: 49
     distinct_repos: 11
-    active_days: 14
+    active_days: 15
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 99
+    pushes: 101
     distinct_repos: 17
-    active_days: 28
+    active_days: 29
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.5357
-  repo_per_active_day: 0.6071
+  push_per_day: 3.4828
+  repo_per_active_day: 0.5862
   not_owned_ratio: 0.1765
   basename_concentration: 0.0588
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 35
-    distinct_repos: 7
-    pushes_per_repo: 5.0000
+    pushes: 15
+    distinct_repos: 5
+    pushes_per_repo: 3.0000
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 47
+    pushes: 49
     distinct_repos: 11
-    pushes_per_repo: 4.2727
-    active_days: 14
+    pushes_per_repo: 4.4545
+    active_days: 15
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 99
+    pushes: 101
     distinct_repos: 17
-    pushes_per_repo: 5.8235
-    active_days: 28
+    pushes_per_repo: 5.9412
+    active_days: 29
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 28 active days in 90d — pass"
+  - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "esc50-ast-linear-probe"
@@ -129,6 +129,6 @@ repos:
 
 # AbhikRao
 
-99 pushes across 17 repositories on 28 active days in the last 90 days of public GitHub push activity.
+101 pushes across 17 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AbhikRao

@@ -8,16 +8,16 @@ provenance_repos:
   - "Saivineeth147/lora-speedrun"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "8cd2b09735411bfb"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 39, 24]
+pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 52, 11]
 windows:
   "7d":
-    pushes: 29
+    pushes: 24
     distinct_repos: 2
-    active_days: 4
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 29
+    pushes: 24
     distinct_repos: 2
-    pushes_per_repo: 14.5000
-    active_days: 4
+    pushes_per_repo: 12.0000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -76,7 +76,83 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 6 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "kryptcode"
+    title: "kryptcode"
+    description: "The secrets and permissions gateway for AI coding agents: one local gateway for everything your agents do on the network."
+    language: "Go"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "Saivineeth147"
+    title: "Saivineeth147"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "lora-speedrun"
+    title: "lora-speedrun"
+    description: "Speedrunning LoRA fine-tuning: frozen task, frozen hardware, public wall-clock leaderboard. modded-nanogpt for fine-tuning."
+    language: "Python"
+    topics:
+      - "benchmark"
+      - "fine-tuning"
+      - "leaderboard"
+      - "llm"
+      - "lora"
+      - "peft"
+      - "qlora"
+      - "speedrun"
+    stars_fact: 153
+    first_seen: "2026-07-20T06:00:02.127739+00:00"
+    last_push: "2026-12-25"
+  - name: "cognivox-record"
+    title: "cognivox-record"
+    description: "Record a running app into a test suite, replay it with no database. HTTP, HTTPS, Postgres, Redis, MongoDB at the wire level — no eBPF, no root, any OS. MIT."
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-18"
+  - name: "skeptic"
+    title: "skeptic"
+    description: "A coding agent in 5 files, plus a skeptic that catches it faking the fix — verify AI code with a check the agent never saw. Runs on any model (OpenRouter/OpenAI/Ollama)."
+    language: "Python"
+    topics:
+      - "agent"
+      - "agentic-ai"
+      - "ai"
+      - "ai-agents"
+      - "autonomous-agents"
+      - "claude"
+      - "code-generation"
+      - "code-review"
+      - "coding-agent"
+      - "developer-tools"
+      - "from-scratch"
+      - "harness-engineering"
+      - "llm"
+      - "llm-agents"
+      - "machine-learning"
+      - "ollama"
+      - "openai"
+      - "openrouter"
+      - "python"
+      - "tutorial"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-07-23"
+  - name: "glovebox"
+    title: "glovebox"
+    description: "Computer-use automation for legacy back-office applications"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-15"
 ---
 
 # Saivineeth147

@@ -8,38 +8,38 @@ provenance_repos:
   - "ag-ui-protocol/ag-ui"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [77, 22, 34, 109, 59, 25, 172, 54, 6, 223, 93, 48, 7]
+pushes_per_week: [40, 24, 43, 111, 47, 39, 172, 41, 45, 193, 82, 48, 10]
 windows:
   "7d":
-    pushes: 7
-    distinct_repos: 2
-    active_days: 2
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 10
+    distinct_repos: 3
+    active_days: 3
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
-    pushes: 375
-    distinct_repos: 19
-    active_days: 21
-    repos_not_owned: 11
-    not_owned_basenames: 11
+    pushes: 378
+    distinct_repos: 20
+    active_days: 22
+    repos_not_owned: 12
+    not_owned_basenames: 12
     not_owned_owners: 4
   "90d":
-    pushes: 929
+    pushes: 895
     distinct_repos: 45
     active_days: 73
-    repos_not_owned: 11
-    not_owned_basenames: 11
+    repos_not_owned: 12
+    not_owned_basenames: 12
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 12.7260
+  push_per_day: 12.2603
   repo_per_active_day: 0.6164
-  not_owned_ratio: 0.2444
+  not_owned_ratio: 0.2667
   basename_concentration: 0.0444
   shapes: []
   shape_evidence: []
@@ -49,38 +49,86 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 7
-    distinct_repos: 2
-    pushes_per_repo: 3.5000
-    active_days: 2
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 10
+    distinct_repos: 3
+    pushes_per_repo: 3.3333
+    active_days: 3
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
-    pushes: 375
-    distinct_repos: 19
-    pushes_per_repo: 19.7368
-    active_days: 21
-    repos_not_owned: 11
-    not_owned_basenames: 11
+    pushes: 378
+    distinct_repos: 20
+    pushes_per_repo: 18.9000
+    active_days: 22
+    repos_not_owned: 12
+    not_owned_basenames: 12
     not_owned_owners: 4
   "90d":
-    pushes: 929
+    pushes: 895
     distinct_repos: 45
-    pushes_per_repo: 20.6444
+    pushes_per_repo: 19.8889
     active_days: 73
-    repos_not_owned: 11
-    not_owned_basenames: 11
+    repos_not_owned: 12
+    not_owned_basenames: 12
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 73 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "Acid-Generator"
+    title: "Acid-Generator"
+    description: "Deterministic TB-303 style pattern sequencer with seeded random generation for Daisy Patch"
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-03-03"
+  - name: "spur-ranch-play"
+    title: "spur-ranch-play"
+    description: "Spur Ranch: cozy western slots, web play builds (no ads, no real money)"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "mpcboy"
+    title: "mpcboy"
+    description: "Gameboy VST for Akai MPCs"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-18"
+  - name: "pi-control"
+    title: "pi-control"
+    description: "An app for managing raspi4s in a specific configuration"
+    language: "C++"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-24"
+  - name: "deskhand"
+    title: "deskhand"
+    description: "Like magic hand but for your mac desktop and the caster is some agent somewhere."
+    language: "Swift"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-18"
+  - name: "lotel"
+    title: "lotel"
+    description: null
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-12"
 ---
 
 # mattsp1290
 
-929 pushes across 45 repositories on 73 active days in the last 90 days of public GitHub push activity.
+895 pushes across 45 repositories on 73 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mattsp1290

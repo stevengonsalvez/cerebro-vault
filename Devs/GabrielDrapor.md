@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [75, 11, 87, 18, 4, 7, 3, 1, 1, 36, 15, 2, 29]
+pushes_per_week: [73, 62, 37, 21, 0, 7, 4, 0, 11, 26, 15, 2, 45]
 windows:
   "7d":
-    pushes: 30
-    distinct_repos: 11
+    pushes: 45
+    distinct_repos: 10
     active_days: 5
-    repos_not_owned: 9
-    not_owned_basenames: 9
+    repos_not_owned: 8
+    not_owned_basenames: 8
     not_owned_owners: 1
   "30d":
-    pushes: 83
+    pushes: 99
     distinct_repos: 15
-    active_days: 17
+    active_days: 18
     repos_not_owned: 13
     not_owned_basenames: 13
     not_owned_owners: 1
   "90d":
-    pushes: 289
+    pushes: 303
     distinct_repos: 21
     active_days: 45
     repos_not_owned: 17
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 6.4222
+  push_per_day: 6.7333
   repo_per_active_day: 0.4667
   not_owned_ratio: 0.8095
   basename_concentration: 0.0952
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 30
-    distinct_repos: 11
-    pushes_per_repo: 2.7273
+    pushes: 45
+    distinct_repos: 10
+    pushes_per_repo: 4.5000
     active_days: 5
-    repos_not_owned: 9
-    not_owned_basenames: 9
+    repos_not_owned: 8
+    not_owned_basenames: 8
     not_owned_owners: 1
   "30d":
-    pushes: 83
+    pushes: 99
     distinct_repos: 15
-    pushes_per_repo: 5.5333
-    active_days: 17
+    pushes_per_repo: 6.6000
+    active_days: 18
     repos_not_owned: 13
     not_owned_basenames: 13
     not_owned_owners: 1
   "90d":
-    pushes: 289
+    pushes: 303
     distinct_repos: 21
-    pushes_per_repo: 13.7619
+    pushes_per_repo: 14.4286
     active_days: 45
     repos_not_owned: 17
     not_owned_basenames: 16
@@ -132,6 +132,6 @@ repos:
 
 # GabrielDrapor
 
-289 pushes across 21 repositories on 45 active days in the last 90 days of public GitHub push activity.
+303 pushes across 21 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/GabrielDrapor

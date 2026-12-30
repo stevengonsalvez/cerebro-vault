@@ -8,23 +8,23 @@ provenance_repos:
   - "apache/maka"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [9, 3, 9, 9, 32, 15, 6, 14, 10, 39, 7, 14, 2]
+pushes_per_week: [8, 3, 9, 12, 30, 18, 5, 11, 11, 38, 7, 16, 1]
 windows:
   "7d":
     pushes: 2
     distinct_repos: 1
-    active_days: 1
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 66
+    pushes: 65
     distinct_repos: 4
-    active_days: 20
+    active_days: 19
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -52,15 +52,15 @@ facets:
     pushes: 2
     distinct_repos: 1
     pushes_per_repo: 2.0000
-    active_days: 1
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 66
+    pushes: 65
     distinct_repos: 4
-    pushes_per_repo: 16.5000
-    active_days: 20
+    pushes_per_repo: 16.2500
+    active_days: 19
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 56 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "semantic-router-pr-7268-full-ci"
+    title: "semantic-router-pr-7268-full-ci"
+    description: "Reproduction of the PR 7268 merge queue checks"
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-24"
+  - name: "semantic-router-pr-7268-ci"
+    title: "semantic-router-pr-7268-ci"
+    description: "CLI packaging diagnostic for Semantic Router PR 7268"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-23"
+  - name: "HGSparkConnectorExample"
+    title: "HGSparkConnectorExample"
+    description: null
+    language: "Scala"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2023-10-08"
+  - name: "rtd-tutorial"
+    title: "rtd-tutorial"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2023-09-30"
+  - name: "aliyunpan-autosignin"
+    title: "aliyunpan-autosignin"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2023-08-16"
+  - name: "HugeGraphSpark"
+    title: "HugeGraphSpark"
+    description: "Spark 3.2.2 + HugeGraph Client 1.0.0"
+    language: "Java"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2023-07-29"
 ---
 
 # liuxiaocs7

@@ -10,29 +10,29 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "06b6387dd3484f1c"
   - "c133b93b912dffd6"
-pushes_per_week: [37, 20, 22, 30, 104, 33, 24, 12, 49, 119, 198, 180, 105]
+pushes_per_week: [35, 21, 21, 74, 61, 36, 17, 12, 66, 135, 211, 190, 54]
 windows:
   "7d":
-    pushes: 107
-    distinct_repos: 11
+    pushes: 84
+    distinct_repos: 12
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 620
-    distinct_repos: 14
-    active_days: 28
+    pushes: 623
+    distinct_repos: 16
+    active_days: 29
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
     pushes: 933
-    distinct_repos: 21
+    distinct_repos: 23
     active_days: 79
     repos_not_owned: 7
     not_owned_basenames: 6
@@ -40,9 +40,9 @@ windows:
 automation:
   state: "clear"
   push_per_day: 11.8101
-  repo_per_active_day: 0.2658
-  not_owned_ratio: 0.3333
-  basename_concentration: 0.0952
+  repo_per_active_day: 0.2911
+  not_owned_ratio: 0.3043
+  basename_concentration: 0.0870
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -51,25 +51,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 107
-    distinct_repos: 11
-    pushes_per_repo: 9.7273
+    pushes: 84
+    distinct_repos: 12
+    pushes_per_repo: 7.0000
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 620
-    distinct_repos: 14
-    pushes_per_repo: 44.2857
-    active_days: 28
+    pushes: 623
+    distinct_repos: 16
+    pushes_per_repo: 38.9375
+    active_days: 29
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
     pushes: 933
-    distinct_repos: 21
-    pushes_per_repo: 44.4286
+    distinct_repos: 23
+    pushes_per_repo: 40.5652
     active_days: 79
     repos_not_owned: 7
     not_owned_basenames: 6
@@ -133,6 +133,6 @@ repos:
 
 # badlogic
 
-933 pushes across 21 repositories on 79 active days in the last 90 days of public GitHub push activity.
+933 pushes across 23 repositories on 79 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/badlogic

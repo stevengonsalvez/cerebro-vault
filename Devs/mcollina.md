@@ -8,39 +8,39 @@ provenance_repos:
   - "antirez/ds4"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [34, 98, 99, 45, 21, 20, 17, 50, 37, 99, 59, 78, 22]
+pushes_per_week: [46, 125, 59, 45, 23, 18, 25, 54, 89, 44, 53, 84, 20]
 windows:
   "7d":
-    pushes: 33
-    distinct_repos: 18
+    pushes: 29
+    distinct_repos: 16
     active_days: 7
     repos_not_owned: 15
-    not_owned_basenames: 13
-    not_owned_owners: 8
+    not_owned_basenames: 14
+    not_owned_owners: 7
   "30d":
-    pushes: 264
-    distinct_repos: 102
-    active_days: 27
-    repos_not_owned: 94
-    not_owned_basenames: 92
+    pushes: 271
+    distinct_repos: 104
+    active_days: 28
+    repos_not_owned: 96
+    not_owned_basenames: 94
     not_owned_owners: 11
   "90d":
-    pushes: 679
-    distinct_repos: 137
+    pushes: 685
+    distinct_repos: 138
     active_days: 78
-    repos_not_owned: 117
-    not_owned_basenames: 111
+    repos_not_owned: 118
+    not_owned_basenames: 112
     not_owned_owners: 15
 automation:
   state: "clear"
-  push_per_day: 8.7051
-  repo_per_active_day: 1.7564
-  not_owned_ratio: 0.8540
-  basename_concentration: 0.0292
+  push_per_day: 8.7821
+  repo_per_active_day: 1.7692
+  not_owned_ratio: 0.8551
+  basename_concentration: 0.0290
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,38 +49,86 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 33
-    distinct_repos: 18
-    pushes_per_repo: 1.8333
+    pushes: 29
+    distinct_repos: 16
+    pushes_per_repo: 1.8125
     active_days: 7
     repos_not_owned: 15
-    not_owned_basenames: 13
-    not_owned_owners: 8
+    not_owned_basenames: 14
+    not_owned_owners: 7
   "30d":
-    pushes: 264
-    distinct_repos: 102
-    pushes_per_repo: 2.5882
-    active_days: 27
-    repos_not_owned: 94
-    not_owned_basenames: 92
+    pushes: 271
+    distinct_repos: 104
+    pushes_per_repo: 2.6058
+    active_days: 28
+    repos_not_owned: 96
+    not_owned_basenames: 94
     not_owned_owners: 11
   "90d":
-    pushes: 679
-    distinct_repos: 137
-    pushes_per_repo: 4.9562
+    pushes: 685
+    distinct_repos: 138
+    pushes_per_repo: 4.9638
     active_days: 78
-    repos_not_owned: 117
-    not_owned_basenames: 111
+    repos_not_owned: 118
+    not_owned_basenames: 112
     not_owned_owners: 15
 reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 78 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "autocannon"
+    title: "autocannon"
+    description: "fast HTTP/1.1 benchmarking tool written in Node.js"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 8560
+    first_seen: null
+    last_push: "2026-11-16"
+  - name: "close-with-grace"
+    title: "close-with-grace"
+    description: "Exit your process, gracefully (if possible) - for Node.js"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 306
+    first_seen: null
+    last_push: "2026-05-13"
+  - name: "modular_monolith"
+    title: "modular_monolith"
+    description: "Example of the \"Building a Modular Monolith with Fastify\" talk"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 70
+    first_seen: null
+    last_push: "2024-11-02"
+  - name: "streams-training"
+    title: "streams-training"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 71
+    first_seen: null
+    last_push: "2024-04-17"
+  - name: "skills"
+    title: "skills"
+    description: "My own collection of skills for modern Node.js development"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 2008
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "hyperid"
+    title: "hyperid"
+    description: "Uber-fast unique id generation, for Node.js and the browser"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 752
+    first_seen: null
+    last_push: "2026-07-17"
 ---
 
 # mcollina
 
-679 pushes across 137 repositories on 78 active days in the last 90 days of public GitHub push activity.
+685 pushes across 138 repositories on 78 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mcollina

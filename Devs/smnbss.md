@@ -8,11 +8,11 @@ provenance_repos:
   - "anthropics/knowledge-work-plugins"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "2d6ba8fc0269fd52"
-pushes_per_week: [0, 0, 0, 0, 9, 0, 0, 1, 0, 11, 3, 0, 0]
+pushes_per_week: [0, 0, 0, 9, 0, 0, 0, 1, 0, 13, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "smnbss.github.io"
+    title: "smnbss.github.io"
+    description: "Context Window — monthly AI & engineering field notes by Simone Basso"
+    language: "CSS"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-28"
+  - name: "pulse-trail-prototype"
+    title: "pulse-trail-prototype"
+    description: "Interactive Pulse Trail training design prototype with fictional data"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "kitchen-london"
+    title: "kitchen-london"
+    description: "IKEA FAKTUM replacement fronts, London — elevations and supplier price comparison"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-24"
+  - name: "london-tables-2026"
+    title: "london-tables-2026"
+    description: "47 round dining tables with photos, live prices and direct links, grouped by how much floor the circle actually eats"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-08-29"
+  - name: "okinawa-2026"
+    title: "okinawa-2026"
+    description: "Five Okinawa stays for 28 Sep - 10 Oct 2026, mapped and ranked against the island's best beaches, food areas and top-ten sights"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-08-29"
+  - name: "jQuery.Buttonify"
+    title: "jQuery.Buttonify"
+    description: "Buttonify turns hyperlinks into styled buttons"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2010-08-24"
 ---
 
 # smnbss

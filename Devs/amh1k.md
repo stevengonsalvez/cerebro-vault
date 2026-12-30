@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [12, 20, 17, 4, 5, 2, 6, 8, 4, 1, 7, 3, 20]
+pushes_per_week: [10, 23, 14, 7, 2, 4, 4, 9, 3, 3, 7, 3, 18]
 windows:
   "7d":
     pushes: 20
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 109
+    pushes: 107
     distinct_repos: 7
-    active_days: 45
+    active_days: 44
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.4222
-  repo_per_active_day: 0.1556
+  push_per_day: 2.4318
+  repo_per_active_day: 0.1591
   not_owned_ratio: 0.1429
   basename_concentration: 0.1429
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 109
+    pushes: 107
     distinct_repos: 7
-    pushes_per_repo: 15.5714
-    active_days: 45
+    pushes_per_repo: 15.2857
+    active_days: 44
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 45 active days in 90d — pass"
+  - "activity: 44 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "montecarlo"
@@ -129,6 +129,6 @@ repos:
 
 # amh1k
 
-109 pushes across 7 repositories on 45 active days in the last 90 days of public GitHub push activity.
+107 pushes across 7 repositories on 44 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/amh1k

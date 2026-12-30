@@ -8,39 +8,39 @@ provenance_repos:
   - "moritzwilksch/diffle"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "61c0da3a99e7cb28"
-pushes_per_week: [27, 14, 38, 13, 8, 7, 16, 0, 1, 2, 2, 12, 1]
+pushes_per_week: [26, 5, 38, 14, 7, 7, 16, 0, 1, 2, 9, 5, 3]
 windows:
   "7d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 2
     active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 18
+    pushes: 20
     distinct_repos: 5
-    active_days: 9
+    active_days: 10
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 141
-    distinct_repos: 22
+    pushes: 133
+    distinct_repos: 21
     active_days: 33
     repos_not_owned: 12
     not_owned_basenames: 12
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 4.2727
-  repo_per_active_day: 0.6667
-  not_owned_ratio: 0.5455
-  basename_concentration: 0.0909
+  push_per_day: 4.0303
+  repo_per_active_day: 0.6364
+  not_owned_ratio: 0.5714
+  basename_concentration: 0.0952
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 2
-    pushes_per_repo: 1.0000
+    pushes_per_repo: 1.5000
     active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 18
+    pushes: 20
     distinct_repos: 5
-    pushes_per_repo: 3.6000
-    active_days: 9
+    pushes_per_repo: 4.0000
+    active_days: 10
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 141
-    distinct_repos: 22
-    pushes_per_repo: 6.4091
+    pushes: 133
+    distinct_repos: 21
+    pushes_per_repo: 6.3333
     active_days: 33
     repos_not_owned: 12
     not_owned_basenames: 12
@@ -76,11 +76,64 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 33 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "diffle"
+    title: "diffle"
+    description: "A keyboard-first diff viewer with LSP support and GitHub integration."
+    language: "TypeScript"
+    topics:
+      - "agentic-coding"
+      - "agents"
+      - "code-review"
+      - "diff"
+      - "pr-review"
+    stars_fact: 218
+    first_seen: "2026-10-11T06:01:22.164753+00:00"
+    last_push: "2026-12-22"
+  - name: "pi-inlineskill"
+    title: "pi-inlineskill"
+    description: "A pi-extension that enables inline /skill usage"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-06"
+  - name: "pydantic-ai-trace"
+    title: "pydantic-ai-trace"
+    description: null
+    language: "TypeScript"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-13"
+  - name: "moritzwilksch.github.io"
+    title: "moritzwilksch.github.io"
+    description: null
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-08"
+  - name: "DataScienceEducation"
+    title: "DataScienceEducation"
+    description: "Educational content from books and various online courses"
+    language: "Jupyter Notebook"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2022-09-16"
+  - name: "building-agents-workshop"
+    title: "building-agents-workshop"
+    description: null
+    language: "Typst"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-09-24"
 ---
 
 # moritzwilksch
 
-141 pushes across 22 repositories on 33 active days in the last 90 days of public GitHub push activity.
+133 pushes across 21 repositories on 33 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/moritzwilksch

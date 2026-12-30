@@ -8,23 +8,23 @@ provenance_repos:
   - "AlexsJones/llmfit"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [2, 2, 6, 11, 11, 8, 8, 16, 6, 22, 24, 22, 16]
+pushes_per_week: [2, 2, 8, 12, 8, 12, 6, 15, 6, 24, 24, 26, 9]
 windows:
   "7d":
-    pushes: 22
-    distinct_repos: 7
-    active_days: 4
-    repos_not_owned: 6
-    not_owned_basenames: 6
+    pushes: 16
+    distinct_repos: 6
+    active_days: 3
+    repos_not_owned: 5
+    not_owned_basenames: 5
     not_owned_owners: 2
   "30d":
-    pushes: 86
-    distinct_repos: 18
-    active_days: 22
+    pushes: 85
+    distinct_repos: 17
+    active_days: 21
     repos_not_owned: 14
     not_owned_basenames: 14
     not_owned_owners: 3
@@ -49,18 +49,18 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 22
-    distinct_repos: 7
-    pushes_per_repo: 3.1429
-    active_days: 4
-    repos_not_owned: 6
-    not_owned_basenames: 6
+    pushes: 16
+    distinct_repos: 6
+    pushes_per_repo: 2.6667
+    active_days: 3
+    repos_not_owned: 5
+    not_owned_basenames: 5
     not_owned_owners: 2
   "30d":
-    pushes: 86
-    distinct_repos: 18
-    pushes_per_repo: 4.7778
-    active_days: 22
+    pushes: 85
+    distinct_repos: 17
+    pushes_per_repo: 5.0000
+    active_days: 21
     repos_not_owned: 14
     not_owned_basenames: 14
     not_owned_owners: 3
@@ -76,7 +76,74 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 52 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "rustypdf"
+    title: "rustypdf"
+    description: "Lightweight and Efficient PDF Management written in Rust 🦀"
+    language: "Rust"
+    topics:
+      - "file-manager"
+      - "gtk"
+      - "gtk-rs"
+      - "linux"
+      - "pdf"
+      - "pdf-compression"
+      - "pdf-formatter"
+      - "pdf-generation"
+      - "pdf-merger"
+      - "pdf-rotate"
+      - "pdf-splitter"
+      - "ppt-to-pdf"
+      - "rust"
+      - "rust-ocr"
+      - "windows"
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-04-15"
+  - name: "konnecx"
+    title: "konnecx"
+    description: "Internet Speed Test App"
+    language: "JavaScript"
+    topics:
+      - "flask"
+      - "internetspeedtest"
+      - "python3"
+      - "uv"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "fengo"
+    title: "fengo"
+    description: "fengo is a lightweight, customizable ASCII art font rendering engine written in Go"
+    language: "Go"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-02-09"
+  - name: "aoc-2026"
+    title: "aoc-2026"
+    description: "Advent of Code 2026 solutions"
+    language: "Java"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-01"
+  - name: "dotscout"
+    title: "dotscout"
+    description: "Discover available domains."
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-25"
+  - name: "writestuff"
+    title: "writestuff"
+    description: "write whatever."
+    language: "Dart"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-25"
 ---
 
 # maskedsyntax

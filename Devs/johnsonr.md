@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "406a85b388590eb0"
-pushes_per_week: [129, 50, 58, 68, 123, 15, 35, 97, 68, 64, 55, 52, 24]
+pushes_per_week: [133, 41, 59, 117, 73, 20, 34, 134, 52, 42, 54, 59, 16]
 windows:
   "7d":
-    pushes: 35
+    pushes: 21
     distinct_repos: 3
     active_days: 4
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
-    pushes: 204
+    pushes: 205
     distinct_repos: 25
     active_days: 27
     repos_not_owned: 25
     not_owned_basenames: 25
     not_owned_owners: 2
   "90d":
-    pushes: 838
+    pushes: 834
     distinct_repos: 67
     active_days: 84
     repos_not_owned: 65
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 9.9762
+  push_per_day: 9.9286
   repo_per_active_day: 0.7976
   not_owned_ratio: 0.9701
   basename_concentration: 0.0149
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 35
+    pushes: 21
     distinct_repos: 3
-    pushes_per_repo: 11.6667
+    pushes_per_repo: 7.0000
     active_days: 4
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
-    pushes: 204
+    pushes: 205
     distinct_repos: 25
-    pushes_per_repo: 8.1600
+    pushes_per_repo: 8.2000
     active_days: 27
     repos_not_owned: 25
     not_owned_basenames: 25
     not_owned_owners: 2
   "90d":
-    pushes: 838
+    pushes: 834
     distinct_repos: 67
-    pushes_per_repo: 12.5075
+    pushes_per_repo: 12.4478
     active_days: 84
     repos_not_owned: 65
     not_owned_basenames: 65
@@ -129,6 +129,6 @@ repos:
 
 # johnsonr
 
-838 pushes across 67 repositories on 84 active days in the last 90 days of public GitHub push activity.
+834 pushes across 67 repositories on 84 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/johnsonr

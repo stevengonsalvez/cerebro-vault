@@ -10,12 +10,12 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "4d1450729e6ff44d"
   - "edb3a626875732de"
-pushes_per_week: [131, 44, 72, 44, 11, 4, 8, 1, 7, 0, 0, 0, 0]
+pushes_per_week: [113, 59, 56, 48, 6, 3, 8, 1, 7, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -32,16 +32,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 322
+    pushes: 301
     distinct_repos: 22
-    active_days: 40
+    active_days: 39
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 8.0500
-  repo_per_active_day: 0.5500
+  push_per_day: 7.7179
+  repo_per_active_day: 0.5641
   not_owned_ratio: 0.0000
   basename_concentration: 0.0455
   shapes: []
@@ -68,16 +68,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 322
+    pushes: 301
     distinct_repos: 22
-    pushes_per_repo: 14.6364
-    active_days: 40
+    pushes_per_repo: 13.6818
+    active_days: 39
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 3 vault signal(s) — pass"
-  - "activity: 40 active days in 90d — pass"
+  - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pi-agent-book"
@@ -132,6 +132,6 @@ repos:
 
 # Dante-dan
 
-322 pushes across 22 repositories on 40 active days in the last 90 days of public GitHub push activity.
+301 pushes across 22 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Dante-dan

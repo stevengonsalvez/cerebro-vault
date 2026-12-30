@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [8, 6, 7, 335, 179, 12, 2, 4, 5, 12, 2, 5, 9]
+pushes_per_week: [8, 6, 96, 378, 48, 11, 2, 4, 9, 8, 4, 3, 13]
 windows:
   "7d":
-    pushes: 9
-    distinct_repos: 4
-    active_days: 3
+    pushes: 13
+    distinct_repos: 5
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 30
-    distinct_repos: 12
+    pushes: 33
+    distinct_repos: 13
     active_days: 14
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 586
-    distinct_repos: 24
-    active_days: 42
+    pushes: 590
+    distinct_repos: 25
+    active_days: 43
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 13.9524
-  repo_per_active_day: 0.5714
-  not_owned_ratio: 0.0417
-  basename_concentration: 0.0833
+  push_per_day: 13.7209
+  repo_per_active_day: 0.5814
+  not_owned_ratio: 0.0400
+  basename_concentration: 0.0800
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 9
-    distinct_repos: 4
-    pushes_per_repo: 2.2500
-    active_days: 3
+    pushes: 13
+    distinct_repos: 5
+    pushes_per_repo: 2.6000
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 30
-    distinct_repos: 12
-    pushes_per_repo: 2.5000
+    pushes: 33
+    distinct_repos: 13
+    pushes_per_repo: 2.5385
     active_days: 14
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 586
-    distinct_repos: 24
-    pushes_per_repo: 24.4167
-    active_days: 42
+    pushes: 590
+    distinct_repos: 25
+    pushes_per_repo: 23.6000
+    active_days: 43
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 42 active days in 90d — pass"
+  - "activity: 43 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "CPyMO-Ports"
@@ -129,6 +129,6 @@ repos:
 
 # Blueteemo
 
-586 pushes across 24 repositories on 42 active days in the last 90 days of public GitHub push activity.
+590 pushes across 25 repositories on 43 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Blueteemo

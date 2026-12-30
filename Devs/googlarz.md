@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [69, 37, 33, 21, 88, 6, 11, 11, 9, 31, 51, 53, 18]
+pushes_per_week: [69, 26, 40, 10, 88, 12, 7, 12, 25, 13, 54, 57, 22]
 windows:
   "7d":
-    pushes: 33
+    pushes: 30
     distinct_repos: 10
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 157
-    distinct_repos: 21
-    active_days: 26
+    pushes: 169
+    distinct_repos: 24
+    active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 438
-    distinct_repos: 24
+    pushes: 435
+    distinct_repos: 27
     active_days: 67
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.5373
-  repo_per_active_day: 0.3582
-  not_owned_ratio: 0.0417
-  basename_concentration: 0.0833
+  push_per_day: 6.4925
+  repo_per_active_day: 0.4030
+  not_owned_ratio: 0.0370
+  basename_concentration: 0.0741
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 33
+    pushes: 30
     distinct_repos: 10
-    pushes_per_repo: 3.3000
+    pushes_per_repo: 3.0000
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 157
-    distinct_repos: 21
-    pushes_per_repo: 7.4762
-    active_days: 26
+    pushes: 169
+    distinct_repos: 24
+    pushes_per_repo: 7.0417
+    active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 438
-    distinct_repos: 24
-    pushes_per_repo: 18.2500
+    pushes: 435
+    distinct_repos: 27
+    pushes_per_repo: 16.1111
     active_days: 67
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -172,6 +172,6 @@ repos:
 
 # googlarz
 
-438 pushes across 24 repositories on 67 active days in the last 90 days of public GitHub push activity.
+435 pushes across 27 repositories on 67 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/googlarz

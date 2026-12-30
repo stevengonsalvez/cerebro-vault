@@ -8,37 +8,37 @@ provenance_repos:
   - "agentscope-ai/QwenPaw"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [5, 1, 2, 2, 1, 1, 0, 1, 0, 0, 1, 1, 3]
+pushes_per_week: [5, 1, 2, 2, 1, 1, 0, 1, 0, 0, 1, 2, 3]
 windows:
   "7d":
     pushes: 3
-    distinct_repos: 3
+    distinct_repos: 2
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
+    pushes: 6
     distinct_repos: 4
-    active_days: 5
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 18
+    pushes: 19
     distinct_repos: 4
-    active_days: 15
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.2000
-  repo_per_active_day: 0.2667
+  push_per_day: 1.1875
+  repo_per_active_day: 0.2500
   not_owned_ratio: 0.0000
   basename_concentration: 0.2500
   shapes: []
@@ -50,37 +50,106 @@ automation:
 facets:
   "7d":
     pushes: 3
-    distinct_repos: 3
-    pushes_per_repo: 1.0000
+    distinct_repos: 2
+    pushes_per_repo: 1.5000
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
+    pushes: 6
     distinct_repos: 4
-    pushes_per_repo: 1.2500
-    active_days: 5
+    pushes_per_repo: 1.5000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 18
+    pushes: 19
     distinct_repos: 4
-    pushes_per_repo: 4.5000
-    active_days: 15
+    pushes_per_repo: 4.7500
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "awesome-a2a-research"
+    title: "awesome-a2a-research"
+    description: "A bilingual reading list of Agent2Agent (A2A) research, interoperability tests and protocol tools."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-27"
+  - name: "agentscope-rust"
+    title: "agentscope-rust"
+    description: "A community-driven Rust implementation inspired by AgentScope"
+    language: "Rust"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "awesome-lifelong-agents"
+    title: "awesome-lifelong-agents"
+    description: "A curated reading map of lifelong LLM agents: experience, memory, skills, and evaluation. 中英文论文与资源精选。"
+    language: "Python"
+    topics:
+      - "agent-memory"
+      - "awesome"
+      - "awesome-list"
+      - "continual-learning"
+      - "lifelong-learning"
+      - "llm-agents"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-23"
+  - name: "AgentFoundry"
+    title: "AgentFoundry"
+    description: "Reusable agent algorithms. Reproducible results. Early-stage Python toolkit."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-18"
+  - name: "mini-saga"
+    title: "mini-saga"
+    description: "从零手写分布式事务框架：复刻注解式 Saga，亲手打破它，再重建成持久化执行引擎 —— 最后你会明白 Temporal 为什么长这样。Spring Boot 3 + JDK 21，每章可运行。"
+    language: "Java"
+    topics:
+      - "distributed-transaction"
+      - "distributed-transactions"
+      - "durable-execution"
+      - "from-scratch"
+      - "java"
+      - "learning-by-doing"
+      - "microservices"
+      - "saga"
+      - "saga-pattern"
+      - "seata"
+      - "spring-boot"
+      - "tcc"
+      - "temporal"
+      - "tutorial"
+      - "workflow-engine"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-07-21"
+  - name: "agent-playground"
+    title: "agent-playground"
+    description: "A step-by-step LLM agent built on the DeepSeek (OpenAI-compatible) API, in plain Java."
+    language: "Java"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-07-14"
 ---
 
 # logicwu0
 
-18 pushes across 4 repositories on 15 active days in the last 90 days of public GitHub push activity.
+19 pushes across 4 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/logicwu0

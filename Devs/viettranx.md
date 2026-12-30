@@ -8,8 +8,8 @@ provenance_repos:
   - "nextlevelbuilder/ui-ux-pro-max-skill"
 admitted: true
 low_n: true
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "845dff761b2978ce"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5]
@@ -76,7 +76,98 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 3 active days in 90d — below the 5-day line, LABELLED low-n (never suppressed)"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "emree-app"
+    title: "emree-app"
+    description: "Local AI for everyone: chat, translation, meeting minutes, reports and workflows that run on your own computer. Free and open source."
+    language: "Go"
+    topics:
+      - "ai-assistant"
+      - "desktop-app"
+      - "gemma"
+      - "gguf"
+      - "golang"
+      - "image-generation"
+      - "llama-cpp"
+      - "local-ai"
+      - "local-llm"
+      - "meeting-minutes"
+      - "ocr"
+      - "offline-ai"
+      - "private-ai"
+      - "speech-to-text"
+      - "text-to-speech"
+      - "translation"
+      - "vietnamese"
+      - "wails"
+      - "whisper"
+      - "workflow-automation"
+    stars_fact: 41
+    first_seen: null
+    last_push: "2026-12-28"
+  - name: "3dviz-pro-max"
+    title: "3dviz-pro-max"
+    description: "Agent skill for creative 3D visualization: turn an idea into a Three.js/Blender scene worth exploring. Claude Code + Codex plugin, 223 recipes, 440 knowledge records, 22 proved kits, 37 runnable studies."
+    language: "JavaScript"
+    topics:
+      - "3d"
+      - "agent-skill"
+      - "blender"
+      - "claude-code"
+      - "codex"
+      - "gltf"
+      - "threejs"
+      - "visualization"
+    stars_fact: 1942
+    first_seen: null
+    last_push: "2026-09-11"
+  - name: "tracking-location-socketio"
+    title: "tracking-location-socketio"
+    description: "Demo Broadcast/Tracking location with SocketIO (like Uber/Grab) for Web/Mobile Apps"
+    language: "Swift"
+    topics:
+      - "kotlin"
+      - "nodejs"
+      - "react-native"
+      - "socketio"
+      - "swift"
+    stars_fact: 182
+    first_seen: null
+    last_push: "2017-07-31"
+  - name: "micro-clean-architecture-service-demo"
+    title: "micro-clean-architecture-service-demo"
+    description: "A demo microservice with Clean Architecture in practice"
+    language: "Go"
+    topics:
+      - "clean-architecture"
+      - "go"
+      - "golang"
+      - "grpc"
+      - "grpc-go"
+      - "microservices"
+      - "rest-api"
+    stars_fact: 296
+    first_seen: null
+    last_push: "2023-03-27"
+  - name: "simple-clean-architecture-demo"
+    title: "simple-clean-architecture-demo"
+    description: "A very simple CRUD API with Clean Architecture"
+    language: "Go"
+    topics: []
+    stars_fact: 17
+    first_seen: null
+    last_push: "2023-03-24"
+  - name: "service-context"
+    title: "service-context"
+    description: "Service Context manages components (such as Consumers, DB Connections, Configuration)"
+    language: "Go"
+    topics:
+      - "go"
+      - "golang"
+      - "golang-library"
+    stars_fact: 17
+    first_seen: null
+    last_push: "2024-04-18"
 ---
 
 # viettranx

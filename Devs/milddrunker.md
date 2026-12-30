@@ -8,37 +8,37 @@ provenance_repos:
   - "alirezarezvani/claude-skills"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [0, 0, 0, 0, 0, 4, 0, 0, 0, 1, 5, 2, 4]
+pushes_per_week: [0, 0, 0, 0, 0, 4, 0, 0, 0, 1, 5, 2, 5]
 windows:
   "7d":
-    pushes: 4
+    pushes: 5
     distinct_repos: 1
-    active_days: 2
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 12
+    pushes: 13
     distinct_repos: 7
-    active_days: 7
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 16
+    pushes: 17
     distinct_repos: 9
-    active_days: 8
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.0000
-  repo_per_active_day: 1.1250
+  push_per_day: 1.8889
+  repo_per_active_day: 1.0000
   not_owned_ratio: 0.0000
   basename_concentration: 0.1111
   shapes: []
@@ -49,38 +49,148 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 4
+    pushes: 5
     distinct_repos: 1
-    pushes_per_repo: 4.0000
-    active_days: 2
+    pushes_per_repo: 5.0000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 12
+    pushes: 13
     distinct_repos: 7
-    pushes_per_repo: 1.7143
-    active_days: 7
+    pushes_per_repo: 1.8571
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 16
+    pushes: 17
     distinct_repos: 9
-    pushes_per_repo: 1.7778
-    active_days: 8
+    pushes_per_repo: 1.8889
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 8 active days in 90d — pass"
+  - "activity: 9 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "recontact-ledger"
+    title: "recontact-ledger"
+    description: "Find repeat contacts after AI support resolutions using two local CSV exports. Compare 72 hours with 7 days and review follow-up work by customer or order. Free CLI and Agent Skill with a Zendesk example."
+    language: "JavaScript"
+    topics:
+      - "agent-skills"
+      - "ai-agents"
+      - "cli"
+      - "codex-skill"
+      - "conversational-ai"
+      - "cost-analysis"
+      - "csv"
+      - "customer-experience"
+      - "customer-support"
+      - "local-first"
+      - "repeat-contact"
+      - "support-operations"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "inscryption-mcp"
+    title: "inscryption-mcp"
+    description: "MCP server for Inscryption Kaycee's Mod. Connect Neuro Inscryption over local WebSocket, inspect legal decisions and submit validated actions."
+    language: "Python"
+    topics:
+      - "card-game"
+      - "inscryption"
+      - "kaycees-mod"
+      - "mcp"
+      - "mcp-server"
+      - "model-context-protocol"
+      - "neuro-sdk"
+      - "python"
+      - "single-player"
+      - "websocket"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "total-war-three-kingdoms-mcp"
+    title: "total-war-three-kingdoms-mcp"
+    description: "MCP server and Lua campaign mod for Total War: THREE KINGDOMS. Read faction state, focus cities or armies, request research and end turns in single-player."
+    language: "Python"
+    topics:
+      - "lua"
+      - "mcp"
+      - "mcp-server"
+      - "model-context-protocol"
+      - "python"
+      - "single-player"
+      - "three-kingdoms"
+      - "total-war"
+      - "total-war-three-kingdoms"
+      - "tw3k"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-18"
+  - name: "eu5-mcp"
+    title: "eu5-mcp"
+    description: "Europa Universalis V | EU5 MCP server for Windows single-player. Read local country and economy snapshots, then navigate the live game with guarded keyboard and mouse controls."
+    language: "Python"
+    topics:
+      - "eu5"
+      - "europa-universalis-5"
+      - "europa-universalis-v"
+      - "grand-strategy"
+      - "mcp"
+      - "mcp-server"
+      - "model-context-protocol"
+      - "python"
+      - "savegame"
+      - "single-player"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "aoe2-mcp"
+    title: "aoe2-mcp"
+    description: "Age of Empires II: Definitive Edition | AoE2 DE MCP server for Windows single-player. Control your own town with screenshots, named commands and clicks. Includes an optional EcoPartner .per AI ally."
+    language: "Python"
+    topics:
+      - "age-of-empires-2"
+      - "age-of-empires-ii"
+      - "aoe2"
+      - "aoe2de"
+      - "mcp"
+      - "mcp-server"
+      - "model-context-protocol"
+      - "python"
+      - "rts"
+      - "single-player"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
+  - name: "aoe4-mcp"
+    title: "aoe4-mcp"
+    description: "Age of Empires IV | AoE4 MCP server for Windows single-player. Use grid commands, screenshots and clicks, with optional SCAR game-mode telemetry for economy and population."
+    language: "Python"
+    topics:
+      - "age-of-empires-4"
+      - "age-of-empires-iv"
+      - "aoe4"
+      - "mcp"
+      - "mcp-server"
+      - "model-context-protocol"
+      - "python"
+      - "rts"
+      - "scar"
+      - "single-player"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-14"
 ---
 
 # milddrunker
 
-16 pushes across 9 repositories on 8 active days in the last 90 days of public GitHub push activity.
+17 pushes across 9 repositories on 9 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/milddrunker

@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [47, 86, 162, 71, 48, 26, 37, 18, 14, 4, 26, 5, 5]
+pushes_per_week: [33, 105, 158, 61, 42, 36, 27, 19, 15, 1, 27, 4, 8]
 windows:
   "7d":
-    pushes: 6
+    pushes: 8
     distinct_repos: 2
-    active_days: 4
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 45
+    pushes: 48
     distinct_repos: 12
     active_days: 16
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
   "90d":
-    pushes: 549
+    pushes: 536
     distinct_repos: 20
-    active_days: 61
+    active_days: 60
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 9.0000
-  repo_per_active_day: 0.3279
+  push_per_day: 8.9333
+  repo_per_active_day: 0.3333
   not_owned_ratio: 0.3000
   basename_concentration: 0.1000
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 6
+    pushes: 8
     distinct_repos: 2
-    pushes_per_repo: 3.0000
-    active_days: 4
+    pushes_per_repo: 4.0000
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 45
+    pushes: 48
     distinct_repos: 12
-    pushes_per_repo: 3.7500
+    pushes_per_repo: 4.0000
     active_days: 16
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
   "90d":
-    pushes: 549
+    pushes: 536
     distinct_repos: 20
-    pushes_per_repo: 27.4500
-    active_days: 61
+    pushes_per_repo: 26.8000
+    active_days: 60
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 61 active days in 90d — pass"
+  - "activity: 60 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "github-wikidata-bot"
@@ -134,6 +134,6 @@ repos:
 
 # konstin
 
-549 pushes across 20 repositories on 61 active days in the last 90 days of public GitHub push activity.
+536 pushes across 20 repositories on 60 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/konstin

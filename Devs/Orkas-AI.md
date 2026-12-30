@@ -8,16 +8,16 @@ provenance_repos:
   - "Orkas-AI/Orkas"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "c876a536f70a15e7"
-pushes_per_week: [6, 9, 6, 5, 13, 3, 6, 8, 12, 11, 10, 9, 7]
+pushes_per_week: [8, 7, 5, 6, 14, 1, 9, 7, 14, 8, 9, 11, 5]
 windows:
   "7d":
-    pushes: 10
+    pushes: 7
     distinct_repos: 2
-    active_days: 6
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 105
+    pushes: 104
     distinct_repos: 5
     active_days: 59
     repos_not_owned: 2
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.7797
+  push_per_day: 1.7627
   repo_per_active_day: 0.0847
   not_owned_ratio: 0.4000
   basename_concentration: 0.6000
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 10
+    pushes: 7
     distinct_repos: 2
-    pushes_per_repo: 5.0000
-    active_days: 6
+    pushes_per_repo: 3.5000
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 105
+    pushes: 104
     distinct_repos: 5
-    pushes_per_repo: 21.0000
+    pushes_per_repo: 20.8000
     active_days: 59
     repos_not_owned: 2
     not_owned_basenames: 1
@@ -76,11 +76,111 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 59 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "Orkas"
+    title: "Orkas"
+    description: "Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, OpenCode, OpenClaw and Hermes, with projects, scheduled automations and connectors. Free app for macOS & Windows; built-in models or your own keys."
+    language: "JavaScript"
+    topics:
+      - "agent-collaboration"
+      - "agent-harness"
+      - "agent-orchestration"
+      - "agent-team"
+      - "agent-workflow"
+      - "ai-assistant"
+      - "ai-automation"
+      - "ai-employee"
+      - "ai-productivity"
+      - "ai-team"
+      - "ai-workflow"
+      - "autonomous-agents"
+      - "claude-code-gui"
+      - "claude-cowork"
+      - "desktop-agent"
+      - "local-first"
+      - "multi-agent"
+      - "multi-agent-system"
+      - "self-evolving-agents"
+      - "task-automation"
+    stars_fact: 5472
+    first_seen: "2026-11-01T07:00:37.933063+00:00"
+    last_push: "2026-12-26"
+  - name: "Orkas-VideoStudio"
+    title: "Orkas-VideoStudio"
+    description: "AI video editor for coding agents: Claude Code, Codex or Cursor edits your footage, makes motion graphics, adds narration and captions, and renders a checked MP4. Open-source alternative to Claude Motion, CapCut and Higgsfield. Also built into the Orkas desktop app."
+    language: "TypeScript"
+    topics:
+      - "ai-agents"
+      - "ai-video"
+      - "ai-video-editor"
+      - "capcut-alternative"
+      - "claude-code"
+      - "claude-code-skill"
+      - "claude-motion"
+      - "coding-agents"
+      - "explainer-video"
+      - "ffmpeg"
+      - "higgsfield-alternative"
+      - "hyperframes"
+      - "mcp-server"
+      - "motion-graphics"
+      - "subtitles"
+      - "text-to-video"
+      - "video-automation"
+      - "video-editing"
+      - "video-editor"
+      - "video-generation"
+    stars_fact: 798
+    first_seen: null
+    last_push: "2026-12-25"
+  - name: "Orkas-Awesome-AgentSkills"
+    title: "Orkas-Awesome-AgentSkills"
+    description: "Curated Orkas agents and skills for education, product development, content creation, data analysis, office automation, and e-commerce workflows."
+    language: "Python"
+    topics:
+      - "agent-framework"
+      - "agent-skills"
+      - "ai-agents"
+      - "ai-tools"
+      - "automation"
+      - "awesome-list"
+      - "content-creation"
+      - "data-analysis"
+      - "ecommerce"
+      - "education"
+      - "generative-ai"
+      - "llm-agents"
+      - "office-automation"
+      - "open-source"
+      - "orkas"
+      - "product-management"
+      - "prompt-engineering"
+      - "prompt-library"
+      - "software-development"
+      - "workflow-automation"
+    stars_fact: 24
+    first_seen: null
+    last_push: "2026-07-08"
+  - name: "Orkas-Docs"
+    title: "Orkas-Docs"
+    description: "Official Orkas guides for AI agents, multi-agent workflows, use cases, and practical automation playbooks."
+    language: null
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-10-29"
+  - name: "Orkas-AI"
+    title: "Orkas-AI"
+    description: null
+    language: null
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-17"
 ---
 
 # Orkas-AI
 
-105 pushes across 5 repositories on 59 active days in the last 90 days of public GitHub push activity.
+104 pushes across 5 repositories on 59 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Orkas-AI

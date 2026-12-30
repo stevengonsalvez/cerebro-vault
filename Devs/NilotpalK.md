@@ -8,11 +8,11 @@ provenance_repos:
   - "abhigyanpatwari/GitNexus"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [0, 0, 8, 6, 4, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 0, 8, 7, 3, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,55 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 7 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "tride-practice-apps"
+    title: "tride-practice-apps"
+    description: "Practice apps for Tride workspaces, published as container images"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-25"
+  - name: "deskill"
+    title: "deskill"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-08-19"
+  - name: "HazardLens"
+    title: "HazardLens"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-05-01"
+  - name: "Variantree"
+    title: "Variantree"
+    description: "Protecting your conversation timeline"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-05-07"
+  - name: "colanode-railway-deployer"
+    title: "colanode-railway-deployer"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-06-05"
+  - name: "ContextGuard"
+    title: "ContextGuard"
+    description: "A middle layer between context layer and LLM"
+    language: "Python"
+    topics: []
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-03-09"
 ---
 
 # NilotpalK

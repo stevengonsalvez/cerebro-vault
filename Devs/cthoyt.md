@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [53, 118, 72, 26, 72, 18, 12, 12, 31, 51, 53, 8, 0]
+pushes_per_week: [59, 124, 56, 31, 66, 17, 13, 13, 36, 44, 59, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 16
     not_owned_owners: 9
   "90d":
-    pushes: 526
+    pushes: 520
     distinct_repos: 78
-    active_days: 60
+    active_days: 59
     repos_not_owned: 35
     not_owned_basenames: 28
     not_owned_owners: 20
 automation:
   state: "clear"
-  push_per_day: 8.7667
-  repo_per_active_day: 1.3000
+  push_per_day: 8.8136
+  repo_per_active_day: 1.3220
   not_owned_ratio: 0.4487
   basename_concentration: 0.0385
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 16
     not_owned_owners: 9
   "90d":
-    pushes: 526
+    pushes: 520
     distinct_repos: 78
-    pushes_per_repo: 6.7436
-    active_days: 60
+    pushes_per_repo: 6.6667
+    active_days: 59
     repos_not_owned: 35
     not_owned_basenames: 28
     not_owned_owners: 20
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 60 active days in 90d — pass"
+  - "activity: 59 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "snekpack-demo"
@@ -129,6 +129,6 @@ repos:
 
 # cthoyt
 
-526 pushes across 78 repositories on 60 active days in the last 90 days of public GitHub push activity.
+520 pushes across 78 repositories on 59 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cthoyt

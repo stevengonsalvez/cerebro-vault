@@ -8,37 +8,37 @@ provenance_repos:
   - "agentscope-ai/QwenPaw"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [3, 0, 1, 59, 84, 2, 1, 0, 4, 0, 3, 1, 0]
+pushes_per_week: [3, 1, 0, 124, 20, 1, 1, 1, 3, 2, 1, 1, 2]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 2
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 4
+    pushes: 6
     distinct_repos: 2
-    active_days: 3
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 158
+    pushes: 160
     distinct_repos: 6
-    active_days: 17
+    active_days: 18
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 9.2941
-  repo_per_active_day: 0.3529
+  push_per_day: 8.8889
+  repo_per_active_day: 0.3333
   not_owned_ratio: 0.1667
   basename_concentration: 0.1667
   shapes: []
@@ -49,38 +49,86 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 2
+    distinct_repos: 1
+    pushes_per_repo: 2.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 4
+    pushes: 6
     distinct_repos: 2
-    pushes_per_repo: 2.0000
-    active_days: 3
+    pushes_per_repo: 3.0000
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 158
+    pushes: 160
     distinct_repos: 6
-    pushes_per_repo: 26.3333
-    active_days: 17
+    pushes_per_repo: 26.6667
+    active_days: 18
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 17 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "dsh-better-auto-review"
+    title: "dsh-better-auto-review"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-11-26"
+  - name: "bilibili-xml"
+    title: "bilibili-xml"
+    description: "弹幕数量可视化，方便切片man知道录播时弹幕热点（路灯）"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-01-31"
+  - name: "personal-work"
+    title: "personal-work"
+    description: "自学的html，css和JS，学校举办的网页大赛作品"
+    language: "HTML"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-06-23"
+  - name: "bilive-win"
+    title: "bilive-win"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "PR-Auto-Subtitles"
+    title: "PR-Auto-Subtitles"
+    description: "自动把PR音频转为SRT字幕"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-01-31"
+  - name: "moss"
+    title: "moss"
+    description: null
+    language: "GDScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-08"
 ---
 
 # ltzu929
 
-158 pushes across 6 repositories on 17 active days in the last 90 days of public GitHub push activity.
+160 pushes across 6 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ltzu929

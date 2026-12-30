@@ -9,13 +9,13 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "623376f479d42fb7"
-pushes_per_week: [133, 22, 66, 3, 3, 22, 2, 9, 10, 79, 70, 25, 49]
+pushes_per_week: [133, 35, 49, 3, 3, 22, 3, 8, 12, 84, 63, 32, 44]
 windows:
   "7d":
-    pushes: 65
+    pushes: 49
     distinct_repos: 2
     active_days: 7
     repos_not_owned: 2
@@ -23,24 +23,24 @@ windows:
     not_owned_owners: 1
   "30d":
     pushes: 229
-    distinct_repos: 7
+    distinct_repos: 6
     active_days: 25
-    repos_not_owned: 6
+    repos_not_owned: 5
     not_owned_basenames: 3
-    not_owned_owners: 5
+    not_owned_owners: 4
   "90d":
-    pushes: 493
-    distinct_repos: 10
+    pushes: 491
+    distinct_repos: 9
     active_days: 56
-    repos_not_owned: 9
-    not_owned_basenames: 5
+    repos_not_owned: 8
+    not_owned_basenames: 4
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 8.8036
-  repo_per_active_day: 0.1786
-  not_owned_ratio: 0.9000
-  basename_concentration: 0.5000
+  push_per_day: 8.7679
+  repo_per_active_day: 0.1607
+  not_owned_ratio: 0.8889
+  basename_concentration: 0.5556
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,28 +49,28 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 65
+    pushes: 49
     distinct_repos: 2
-    pushes_per_repo: 32.5000
+    pushes_per_repo: 24.5000
     active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
     pushes: 229
-    distinct_repos: 7
-    pushes_per_repo: 32.7143
+    distinct_repos: 6
+    pushes_per_repo: 38.1667
     active_days: 25
-    repos_not_owned: 6
+    repos_not_owned: 5
     not_owned_basenames: 3
-    not_owned_owners: 5
+    not_owned_owners: 4
   "90d":
-    pushes: 493
-    distinct_repos: 10
-    pushes_per_repo: 49.3000
+    pushes: 491
+    distinct_repos: 9
+    pushes_per_repo: 54.5556
     active_days: 56
-    repos_not_owned: 9
-    not_owned_basenames: 5
+    repos_not_owned: 8
+    not_owned_basenames: 4
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
@@ -129,6 +129,6 @@ repos:
 
 # krisztian-gajdar
 
-493 pushes across 10 repositories on 56 active days in the last 90 days of public GitHub push activity.
+491 pushes across 9 repositories on 56 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/krisztian-gajdar

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "ca6e9330cc1b2a53"
-pushes_per_week: [0, 2, 18, 22, 101, 65, 54, 94, 13, 43, 11, 7, 1]
+pushes_per_week: [0, 2, 27, 66, 51, 69, 53, 93, 10, 52, 0, 7, 2]
 windows:
   "7d":
     pushes: 2
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 65
+    pushes: 66
     distinct_repos: 7
-    active_days: 12
+    active_days: 13
     repos_not_owned: 6
     not_owned_basenames: 5
     not_owned_owners: 2
   "90d":
-    pushes: 431
+    pushes: 432
     distinct_repos: 9
-    active_days: 49
+    active_days: 50
     repos_not_owned: 8
     not_owned_basenames: 7
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 8.7959
-  repo_per_active_day: 0.1837
+  push_per_day: 8.6400
+  repo_per_active_day: 0.1800
   not_owned_ratio: 0.8889
   basename_concentration: 0.2222
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 65
+    pushes: 66
     distinct_repos: 7
-    pushes_per_repo: 9.2857
-    active_days: 12
+    pushes_per_repo: 9.4286
+    active_days: 13
     repos_not_owned: 6
     not_owned_basenames: 5
     not_owned_owners: 2
   "90d":
-    pushes: 431
+    pushes: 432
     distinct_repos: 9
-    pushes_per_repo: 47.8889
-    active_days: 49
+    pushes_per_repo: 48.0000
+    active_days: 50
     repos_not_owned: 8
     not_owned_basenames: 7
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 49 active days in 90d — pass"
+  - "activity: 50 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "beanmic"
@@ -136,6 +136,6 @@ repos:
 
 # forrestchang
 
-431 pushes across 9 repositories on 49 active days in the last 90 days of public GitHub push activity.
+432 pushes across 9 repositories on 50 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/forrestchang

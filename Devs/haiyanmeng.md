@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-30T07:12:48.375297+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [19, 39, 35, 22, 15, 4, 6, 10, 4, 7, 1, 1, 0]
+pushes_per_week: [19, 44, 23, 23, 14, 6, 4, 10, 7, 4, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 163
+    pushes: 156
     distinct_repos: 1
-    active_days: 39
+    active_days: 38
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.1795
-  repo_per_active_day: 0.0256
+  push_per_day: 4.1053
+  repo_per_active_day: 0.0263
   not_owned_ratio: 0.0000
   basename_concentration: 1.0000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 163
+    pushes: 156
     distinct_repos: 1
-    pushes_per_repo: 163.0000
-    active_days: 39
+    pushes_per_repo: 156.0000
+    active_days: 38
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 39 active days in 90d — pass"
+  - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "agent-gateway"
@@ -129,6 +129,6 @@ repos:
 
 # haiyanmeng
 
-163 pushes across 1 repository on 39 active days in the last 90 days of public GitHub push activity.
+156 pushes across 1 repository on 38 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/haiyanmeng
