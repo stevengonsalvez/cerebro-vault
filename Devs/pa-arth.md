@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [12, 0, 22, 33, 12, 3, 4, 16, 8, 0, 12, 0, 0]
+pushes_per_week: [9, 0, 22, 39, 6, 3, 4, 16, 8, 10, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 122
+    pushes: 119
     distinct_repos: 10
-    active_days: 33
+    active_days: 31
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.6970
-  repo_per_active_day: 0.3030
+  push_per_day: 3.8387
+  repo_per_active_day: 0.3226
   not_owned_ratio: 0.3000
   basename_concentration: 0.2000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 122
+    pushes: 119
     distinct_repos: 10
-    pushes_per_repo: 12.2000
-    active_days: 33
+    pushes_per_repo: 11.9000
+    active_days: 31
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 33 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "cc-audit"
@@ -139,6 +139,6 @@ repos:
 
 # pa-arth
 
-122 pushes across 10 repositories on 33 active days in the last 90 days of public GitHub push activity.
+119 pushes across 10 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/pa-arth

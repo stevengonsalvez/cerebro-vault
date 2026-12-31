@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [0, 3, 0, 2, 35, 10, 9, 9, 4, 36, 10, 2, 3]
+pushes_per_week: [0, 3, 0, 2, 39, 6, 10, 10, 14, 26, 8, 2, 4]
 windows:
   "7d":
     pushes: 4
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 52
+    pushes: 53
     distinct_repos: 11
-    active_days: 15
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 123
+    pushes: 124
     distinct_repos: 14
-    active_days: 36
+    active_days: 37
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.4167
-  repo_per_active_day: 0.3889
+  push_per_day: 3.3514
+  repo_per_active_day: 0.3784
   not_owned_ratio: 0.0000
   basename_concentration: 0.0714
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 52
+    pushes: 53
     distinct_repos: 11
-    pushes_per_repo: 4.7273
-    active_days: 15
+    pushes_per_repo: 4.8182
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 123
+    pushes: 124
     distinct_repos: 14
-    pushes_per_repo: 8.7857
-    active_days: 36
+    pushes_per_repo: 8.8571
+    active_days: 37
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 36 active days in 90d — pass"
+  - "activity: 37 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "chanyang721"
@@ -97,6 +97,6 @@ repos:
 
 # chanyang721
 
-123 pushes across 14 repositories on 36 active days in the last 90 days of public GitHub push activity.
+124 pushes across 14 repositories on 37 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/chanyang721

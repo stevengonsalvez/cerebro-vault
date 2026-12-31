@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [29, 77, 104, 63, 96, 73, 60, 16, 2, 0, 0, 4, 7]
+pushes_per_week: [27, 84, 101, 75, 78, 75, 57, 16, 2, 0, 0, 4, 10]
 windows:
   "7d":
-    pushes: 7
-    distinct_repos: 2
-    active_days: 5
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 11
+    pushes: 10
     distinct_repos: 2
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
+  "30d":
+    pushes: 14
+    distinct_repos: 2
+    active_days: 7
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 531
-    distinct_repos: 28
+    pushes: 529
+    distinct_repos: 27
     active_days: 57
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 9.3158
-  repo_per_active_day: 0.4912
+  push_per_day: 9.2807
+  repo_per_active_day: 0.4737
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0357
+  basename_concentration: 0.0370
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 7
+    pushes: 10
     distinct_repos: 2
-    pushes_per_repo: 3.5000
-    active_days: 5
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 11
-    distinct_repos: 2
-    pushes_per_repo: 5.5000
+    pushes_per_repo: 5.0000
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
+  "30d":
+    pushes: 14
+    distinct_repos: 2
+    pushes_per_repo: 7.0000
+    active_days: 7
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 531
-    distinct_repos: 28
-    pushes_per_repo: 18.9643
+    pushes: 529
+    distinct_repos: 27
+    pushes_per_repo: 19.5926
     active_days: 57
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -197,6 +197,6 @@ repos:
 
 # everton-dgn
 
-531 pushes across 28 repositories on 57 active days in the last 90 days of public GitHub push activity.
+529 pushes across 27 repositories on 57 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/everton-dgn

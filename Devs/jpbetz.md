@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [28, 19, 32, 11, 8, 7, 1, 0, 0, 19, 13, 35, 1]
+pushes_per_week: [25, 21, 27, 13, 6, 7, 1, 0, 0, 19, 27, 22, 0]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 174
+    pushes: 168
     distinct_repos: 4
-    active_days: 32
+    active_days: 31
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 5.4375
-  repo_per_active_day: 0.1250
+  push_per_day: 5.4194
+  repo_per_active_day: 0.1290
   not_owned_ratio: 0.0000
   basename_concentration: 0.2500
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 174
+    pushes: 168
     distinct_repos: 4
-    pushes_per_repo: 43.5000
-    active_days: 32
+    pushes_per_repo: 42.0000
+    active_days: 31
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 32 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "validation-admission-policy-examples"
@@ -129,6 +129,6 @@ repos:
 
 # jpbetz
 
-174 pushes across 4 repositories on 32 active days in the last 90 days of public GitHub push activity.
+168 pushes across 4 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jpbetz

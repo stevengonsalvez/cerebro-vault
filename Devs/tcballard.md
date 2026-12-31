@@ -10,39 +10,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "c954be1eb1223fa4"
   - "eb166180687b6629"
-pushes_per_week: [122, 109, 65, 34, 41, 14, 3, 8, 9, 10, 23, 5, 12]
+pushes_per_week: [120, 105, 62, 61, 14, 14, 5, 6, 10, 10, 24, 3, 14]
 windows:
   "7d":
-    pushes: 13
-    distinct_repos: 8
+    pushes: 14
+    distinct_repos: 9
     active_days: 3
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 59
-    distinct_repos: 15
+    pushes: 58
+    distinct_repos: 17
     active_days: 18
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 455
-    distinct_repos: 62
+    pushes: 448
+    distinct_repos: 61
     active_days: 59
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 7.7119
-  repo_per_active_day: 1.0508
-  not_owned_ratio: 0.0645
-  basename_concentration: 0.0484
+  push_per_day: 7.5932
+  repo_per_active_day: 1.0339
+  not_owned_ratio: 0.0656
+  basename_concentration: 0.0492
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -51,25 +51,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 13
-    distinct_repos: 8
-    pushes_per_repo: 1.6250
+    pushes: 14
+    distinct_repos: 9
+    pushes_per_repo: 1.5556
     active_days: 3
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 59
-    distinct_repos: 15
-    pushes_per_repo: 3.9333
+    pushes: 58
+    distinct_repos: 17
+    pushes_per_repo: 3.4118
     active_days: 18
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
-    pushes: 455
-    distinct_repos: 62
-    pushes_per_repo: 7.3387
+    pushes: 448
+    distinct_repos: 61
+    pushes_per_repo: 7.3443
     active_days: 59
     repos_not_owned: 4
     not_owned_basenames: 3
@@ -131,6 +131,6 @@ repos:
 
 # tcballard
 
-455 pushes across 62 repositories on 59 active days in the last 90 days of public GitHub push activity.
+448 pushes across 61 repositories on 59 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tcballard

@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [53, 73, 0, 45, 64, 51, 28, 51, 23, 14, 5, 55, 137]
+pushes_per_week: [33, 69, 0, 48, 63, 68, 13, 49, 25, 10, 5, 55, 151]
 windows:
   "7d":
-    pushes: 187
-    distinct_repos: 10
+    pushes: 151
+    distinct_repos: 9
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 226
+    pushes: 238
     distinct_repos: 12
     active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 599
-    distinct_repos: 16
+    pushes: 589
+    distinct_repos: 15
     active_days: 50
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 11.9800
-  repo_per_active_day: 0.3200
+  push_per_day: 11.7800
+  repo_per_active_day: 0.3000
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0625
+  basename_concentration: 0.0667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 187
-    distinct_repos: 10
-    pushes_per_repo: 18.7000
+    pushes: 151
+    distinct_repos: 9
+    pushes_per_repo: 16.7778
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 226
+    pushes: 238
     distinct_repos: 12
-    pushes_per_repo: 18.8333
+    pushes_per_repo: 19.8333
     active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 599
-    distinct_repos: 16
-    pushes_per_repo: 37.4375
+    pushes: 589
+    distinct_repos: 15
+    pushes_per_repo: 39.2667
     active_days: 50
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -191,6 +191,6 @@ repos:
 
 # Renakoni
 
-599 pushes across 16 repositories on 50 active days in the last 90 days of public GitHub push activity.
+589 pushes across 15 repositories on 50 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Renakoni

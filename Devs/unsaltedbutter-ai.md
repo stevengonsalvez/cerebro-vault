@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [0, 0, 13, 1, 12, 3, 0, 0, 1, 0, 24, 15, 61]
+pushes_per_week: [0, 1, 12, 1, 12, 3, 0, 1, 0, 0, 25, 14, 74]
 windows:
   "7d":
-    pushes: 61
+    pushes: 74
     distinct_repos: 2
-    active_days: 4
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 100
+    pushes: 113
     distinct_repos: 5
-    active_days: 14
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 130
+    pushes: 143
     distinct_repos: 8
-    active_days: 24
+    active_days: 25
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 5.4167
-  repo_per_active_day: 0.3333
+  push_per_day: 5.7200
+  repo_per_active_day: 0.3200
   not_owned_ratio: 0.0000
   basename_concentration: 0.1250
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 61
+    pushes: 74
     distinct_repos: 2
-    pushes_per_repo: 30.5000
-    active_days: 4
+    pushes_per_repo: 37.0000
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 100
+    pushes: 113
     distinct_repos: 5
-    pushes_per_repo: 20.0000
-    active_days: 14
+    pushes_per_repo: 22.6000
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 130
+    pushes: 143
     distinct_repos: 8
-    pushes_per_repo: 16.2500
-    active_days: 24
+    pushes_per_repo: 17.8750
+    active_days: 25
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 24 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "nostrbot-sdk"
@@ -129,6 +129,6 @@ repos:
 
 # unsaltedbutter-ai
 
-130 pushes across 8 repositories on 24 active days in the last 90 days of public GitHub push activity.
+143 pushes across 8 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/unsaltedbutter-ai

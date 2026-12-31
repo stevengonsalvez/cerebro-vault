@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [18, 33, 2, 6, 6, 1, 0, 3, 3, 10, 16, 6, 1]
+pushes_per_week: [34, 13, 1, 12, 1, 0, 0, 3, 6, 10, 16, 3, 3]
 windows:
   "7d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
     pushes: 36
     distinct_repos: 3
-    active_days: 13
+    active_days: 12
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 105
+    pushes: 102
     distinct_repos: 3
-    active_days: 31
+    active_days: 30
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.3871
-  repo_per_active_day: 0.0968
+  push_per_day: 3.4000
+  repo_per_active_day: 0.1000
   not_owned_ratio: 0.6667
   basename_concentration: 0.6667
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 2
+    pushes_per_repo: 3.0000
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -60,21 +60,21 @@ facets:
     pushes: 36
     distinct_repos: 3
     pushes_per_repo: 12.0000
-    active_days: 13
+    active_days: 12
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 105
+    pushes: 102
     distinct_repos: 3
-    pushes_per_repo: 35.0000
-    active_days: 31
+    pushes_per_repo: 34.0000
+    active_days: 30
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 31 active days in 90d — pass"
+  - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "my-recipe-library"
@@ -129,6 +129,6 @@ repos:
 
 # iplay88keys
 
-105 pushes across 3 repositories on 31 active days in the last 90 days of public GitHub push activity.
+102 pushes across 3 repositories on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/iplay88keys

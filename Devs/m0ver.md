@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [17, 2, 4, 14, 1, 1, 0, 2, 5, 13, 15, 3, 6]
+pushes_per_week: [14, 2, 4, 15, 0, 1, 1, 1, 5, 14, 16, 3, 4]
 windows:
   "7d":
     pushes: 6
@@ -30,7 +30,7 @@ windows:
     not_owned_basenames: 7
     not_owned_owners: 1
   "90d":
-    pushes: 83
+    pushes: 80
     distinct_repos: 13
     active_days: 31
     repos_not_owned: 10
@@ -38,7 +38,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.6774
+  push_per_day: 2.5806
   repo_per_active_day: 0.4194
   not_owned_ratio: 0.7692
   basename_concentration: 0.0769
@@ -66,9 +66,9 @@ facets:
     not_owned_basenames: 7
     not_owned_owners: 1
   "90d":
-    pushes: 83
+    pushes: 80
     distinct_repos: 13
-    pushes_per_repo: 6.3846
+    pushes_per_repo: 6.1538
     active_days: 31
     repos_not_owned: 10
     not_owned_basenames: 10
@@ -130,6 +130,6 @@ repos:
 
 # m0ver
 
-83 pushes across 13 repositories on 31 active days in the last 90 days of public GitHub push activity.
+80 pushes across 13 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/m0ver

@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [7, 4, 4, 9, 5, 0, 9, 3, 14, 3, 0, 15, 23]
+pushes_per_week: [11, 0, 10, 3, 5, 5, 5, 2, 14, 3, 0, 23, 21]
 windows:
   "7d":
-    pushes: 23
+    pushes: 29
     distinct_repos: 4
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 47
-    distinct_repos: 5
-    active_days: 10
+    pushes: 49
+    distinct_repos: 4
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 96
+    pushes: 102
     distinct_repos: 10
     active_days: 29
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.3103
+  push_per_day: 3.5172
   repo_per_active_day: 0.3448
   not_owned_ratio: 0.0000
   basename_concentration: 0.1000
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 23
+    pushes: 29
     distinct_repos: 4
-    pushes_per_repo: 5.7500
+    pushes_per_repo: 7.2500
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 47
-    distinct_repos: 5
-    pushes_per_repo: 9.4000
-    active_days: 10
+    pushes: 49
+    distinct_repos: 4
+    pushes_per_repo: 12.2500
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 96
+    pushes: 102
     distinct_repos: 10
-    pushes_per_repo: 9.6000
+    pushes_per_repo: 10.2000
     active_days: 29
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -138,6 +138,6 @@ repos:
 
 # carl0sfelipe
 
-96 pushes across 10 repositories on 29 active days in the last 90 days of public GitHub push activity.
+102 pushes across 10 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/carl0sfelipe

@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [8, 34, 148, 151, 2, 58, 55, 32, 0, 0, 26, 32, 12]
+pushes_per_week: [1, 59, 144, 131, 2, 58, 76, 10, 0, 0, 34, 24, 13]
 windows:
   "7d":
-    pushes: 12
+    pushes: 13
     distinct_repos: 3
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 70
+    pushes: 71
     distinct_repos: 9
     active_days: 13
     repos_not_owned: 4
     not_owned_basenames: 2
     not_owned_owners: 4
   "90d":
-    pushes: 558
+    pushes: 552
     distinct_repos: 17
-    active_days: 52
+    active_days: 51
     repos_not_owned: 5
     not_owned_basenames: 3
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 10.7308
-  repo_per_active_day: 0.3269
+  push_per_day: 10.8235
+  repo_per_active_day: 0.3333
   not_owned_ratio: 0.2941
   basename_concentration: 0.2353
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 12
+    pushes: 13
     distinct_repos: 3
-    pushes_per_repo: 4.0000
+    pushes_per_repo: 4.3333
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 70
+    pushes: 71
     distinct_repos: 9
-    pushes_per_repo: 7.7778
+    pushes_per_repo: 7.8889
     active_days: 13
     repos_not_owned: 4
     not_owned_basenames: 2
     not_owned_owners: 4
   "90d":
-    pushes: 558
+    pushes: 552
     distinct_repos: 17
-    pushes_per_repo: 32.8235
-    active_days: 52
+    pushes_per_repo: 32.4706
+    active_days: 51
     repos_not_owned: 5
     not_owned_basenames: 3
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 52 active days in 90d — pass"
+  - "activity: 51 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "background-agents"
@@ -142,6 +142,6 @@ repos:
 
 # jamesmurdza
 
-558 pushes across 17 repositories on 52 active days in the last 90 days of public GitHub push activity.
+552 pushes across 17 repositories on 51 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jamesmurdza

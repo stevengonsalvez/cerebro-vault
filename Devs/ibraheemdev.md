@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [14, 13, 1, 8, 13, 8, 25, 9, 2, 6, 1, 5, 0]
+pushes_per_week: [15, 10, 0, 15, 8, 21, 12, 7, 4, 4, 5, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 14
+    pushes: 13
     distinct_repos: 1
-    active_days: 8
+    active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 105
+    pushes: 102
     distinct_repos: 1
-    active_days: 34
+    active_days: 33
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.0882
-  repo_per_active_day: 0.0294
+  push_per_day: 3.0909
+  repo_per_active_day: 0.0303
   not_owned_ratio: 1.0000
   basename_concentration: 1.0000
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 14
+    pushes: 13
     distinct_repos: 1
-    pushes_per_repo: 14.0000
-    active_days: 8
+    pushes_per_repo: 13.0000
+    active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 105
+    pushes: 102
     distinct_repos: 1
-    pushes_per_repo: 105.0000
-    active_days: 34
+    pushes_per_repo: 102.0000
+    active_days: 33
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 34 active days in 90d — pass"
+  - "activity: 33 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "modern-unix"
@@ -153,6 +153,6 @@ repos:
 
 # ibraheemdev
 
-105 pushes across 1 repository on 34 active days in the last 90 days of public GitHub push activity.
+102 pushes across 1 repository on 33 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ibraheemdev

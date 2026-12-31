@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
-pushes_per_week: [11, 24, 5, 13, 7, 11, 2, 4, 4, 38, 10, 17, 2]
+pushes_per_week: [11, 25, 3, 14, 4, 13, 1, 3, 9, 37, 12, 11, 3]
 windows:
   "7d":
     pushes: 3
-    distinct_repos: 2
+    distinct_repos: 3
     active_days: 2
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 71
+    pushes: 70
     distinct_repos: 16
     active_days: 19
     repos_not_owned: 14
     not_owned_basenames: 14
     not_owned_owners: 2
   "90d":
-    pushes: 148
+    pushes: 146
     distinct_repos: 21
     active_days: 51
     repos_not_owned: 17
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 2.9020
+  push_per_day: 2.8627
   repo_per_active_day: 0.4118
   not_owned_ratio: 0.8095
   basename_concentration: 0.0476
@@ -50,24 +50,24 @@ automation:
 facets:
   "7d":
     pushes: 3
-    distinct_repos: 2
-    pushes_per_repo: 1.5000
+    distinct_repos: 3
+    pushes_per_repo: 1.0000
     active_days: 2
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 71
+    pushes: 70
     distinct_repos: 16
-    pushes_per_repo: 4.4375
+    pushes_per_repo: 4.3750
     active_days: 19
     repos_not_owned: 14
     not_owned_basenames: 14
     not_owned_owners: 2
   "90d":
-    pushes: 148
+    pushes: 146
     distinct_repos: 21
-    pushes_per_repo: 7.0476
+    pushes_per_repo: 6.9524
     active_days: 51
     repos_not_owned: 17
     not_owned_basenames: 17
@@ -129,6 +129,6 @@ repos:
 
 # alesanchezr
 
-148 pushes across 21 repositories on 51 active days in the last 90 days of public GitHub push activity.
+146 pushes across 21 repositories on 51 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/alesanchezr

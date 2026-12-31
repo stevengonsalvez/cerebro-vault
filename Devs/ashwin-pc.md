@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "a50b0e08dbaee74a"
-pushes_per_week: [47, 13, 1, 43, 28, 1, 3, 3, 11, 19, 8, 9, 34]
+pushes_per_week: [35, 13, 0, 43, 29, 0, 3, 3, 19, 11, 11, 7, 40]
 windows:
   "7d":
-    pushes: 35
+    pushes: 41
     distinct_repos: 1
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 81
+    pushes: 88
     distinct_repos: 1
     active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 220
+    pushes: 214
     distinct_repos: 2
-    active_days: 46
+    active_days: 45
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.7826
-  repo_per_active_day: 0.0435
+  push_per_day: 4.7556
+  repo_per_active_day: 0.0444
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 35
+    pushes: 41
     distinct_repos: 1
-    pushes_per_repo: 35.0000
+    pushes_per_repo: 41.0000
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 81
+    pushes: 88
     distinct_repos: 1
-    pushes_per_repo: 81.0000
+    pushes_per_repo: 88.0000
     active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 220
+    pushes: 214
     distinct_repos: 2
-    pushes_per_repo: 110.0000
-    active_days: 46
+    pushes_per_repo: 107.0000
+    active_days: 45
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 46 active days in 90d — pass"
+  - "activity: 45 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "hiccup"
@@ -129,6 +129,6 @@ repos:
 
 # ashwin-pc
 
-220 pushes across 2 repositories on 46 active days in the last 90 days of public GitHub push activity.
+214 pushes across 2 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ashwin-pc

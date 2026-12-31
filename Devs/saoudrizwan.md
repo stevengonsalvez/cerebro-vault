@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "533d51d9d3dea76f"
-pushes_per_week: [12, 18, 22, 32, 3, 0, 1, 4, 2, 5, 0, 0, 0]
+pushes_per_week: [15, 16, 23, 29, 2, 0, 1, 6, 0, 5, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 99
+    pushes: 97
     distinct_repos: 3
-    active_days: 30
+    active_days: 29
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.3000
-  repo_per_active_day: 0.1000
+  push_per_day: 3.3448
+  repo_per_active_day: 0.1034
   not_owned_ratio: 1.0000
   basename_concentration: 0.3333
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 99
+    pushes: 97
     distinct_repos: 3
-    pushes_per_repo: 33.0000
-    active_days: 30
+    pushes_per_repo: 32.3333
+    active_days: 29
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 30 active days in 90d — pass"
+  - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "CardSlider"
@@ -159,6 +159,6 @@ repos:
 
 # saoudrizwan
 
-99 pushes across 3 repositories on 30 active days in the last 90 days of public GitHub push activity.
+97 pushes across 3 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/saoudrizwan

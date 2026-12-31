@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [66, 39, 34, 24, 5, 11, 33, 19, 20, 10, 4, 0, 0]
+pushes_per_week: [62, 50, 24, 17, 3, 18, 28, 18, 24, 6, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 33
-    distinct_repos: 6
-    active_days: 8
+    pushes: 31
+    distinct_repos: 5
+    active_days: 7
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 265
-    distinct_repos: 11
-    active_days: 47
-    repos_not_owned: 9
+    pushes: 253
+    distinct_repos: 10
+    active_days: 46
+    repos_not_owned: 8
     not_owned_basenames: 7
-    not_owned_owners: 4
+    not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 5.6383
-  repo_per_active_day: 0.2340
-  not_owned_ratio: 0.8182
-  basename_concentration: 0.2727
+  push_per_day: 5.5000
+  repo_per_active_day: 0.2174
+  not_owned_ratio: 0.8000
+  basename_concentration: 0.2000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 33
-    distinct_repos: 6
-    pushes_per_repo: 5.5000
-    active_days: 8
+    pushes: 31
+    distinct_repos: 5
+    pushes_per_repo: 6.2000
+    active_days: 7
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 265
-    distinct_repos: 11
-    pushes_per_repo: 24.0909
-    active_days: 47
-    repos_not_owned: 9
+    pushes: 253
+    distinct_repos: 10
+    pushes_per_repo: 25.3000
+    active_days: 46
+    repos_not_owned: 8
     not_owned_basenames: 7
-    not_owned_owners: 4
+    not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 47 active days in 90d — pass"
+  - "activity: 46 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "yabai3"
@@ -135,6 +135,6 @@ repos:
 
 # sebastianst
 
-265 pushes across 11 repositories on 47 active days in the last 90 days of public GitHub push activity.
+253 pushes across 10 repositories on 46 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/sebastianst

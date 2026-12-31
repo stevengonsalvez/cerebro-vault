@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "5b508e513b9bcb98"
-pushes_per_week: [9, 12, 12, 12, 4, 8, 9, 14, 7, 6, 14, 8, 10]
+pushes_per_week: [7, 16, 9, 10, 5, 7, 9, 17, 4, 6, 14, 8, 16]
 windows:
   "7d":
-    pushes: 10
-    distinct_repos: 2
-    active_days: 3
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 16
+    distinct_repos: 3
+    active_days: 5
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
   "30d":
-    pushes: 40
+    pushes: 44
     distinct_repos: 6
-    active_days: 14
+    active_days: 15
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 125
-    distinct_repos: 9
-    active_days: 54
+    pushes: 128
+    distinct_repos: 8
+    active_days: 55
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.3148
-  repo_per_active_day: 0.1667
-  not_owned_ratio: 0.3333
-  basename_concentration: 0.1111
+  push_per_day: 2.3273
+  repo_per_active_day: 0.1455
+  not_owned_ratio: 0.3750
+  basename_concentration: 0.1250
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 10
-    distinct_repos: 2
-    pushes_per_repo: 5.0000
-    active_days: 3
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 16
+    distinct_repos: 3
+    pushes_per_repo: 5.3333
+    active_days: 5
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
   "30d":
-    pushes: 40
+    pushes: 44
     distinct_repos: 6
-    pushes_per_repo: 6.6667
-    active_days: 14
+    pushes_per_repo: 7.3333
+    active_days: 15
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 125
-    distinct_repos: 9
-    pushes_per_repo: 13.8889
-    active_days: 54
+    pushes: 128
+    distinct_repos: 8
+    pushes_per_repo: 16.0000
+    active_days: 55
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 54 active days in 90d — pass"
+  - "activity: 55 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "opentartarus"
@@ -170,6 +170,6 @@ repos:
 
 # PikkonMG
 
-125 pushes across 9 repositories on 54 active days in the last 90 days of public GitHub push activity.
+128 pushes across 8 repositories on 55 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/PikkonMG

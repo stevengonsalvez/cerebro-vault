@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "bac657e60ae022eb"
-pushes_per_week: [64, 32, 13, 9, 9, 3, 11, 16, 17, 24, 0, 11, 28]
+pushes_per_week: [70, 24, 14, 12, 5, 3, 11, 21, 12, 24, 0, 11, 28]
 windows:
   "7d":
     pushes: 28
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 237
+    pushes: 235
     distinct_repos: 12
-    active_days: 56
+    active_days: 55
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.2321
-  repo_per_active_day: 0.2143
+  push_per_day: 4.2727
+  repo_per_active_day: 0.2182
   not_owned_ratio: 0.5833
   basename_concentration: 0.0833
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 237
+    pushes: 235
     distinct_repos: 12
-    pushes_per_repo: 19.7500
-    active_days: 56
+    pushes_per_repo: 19.5833
+    active_days: 55
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 56 active days in 90d — pass"
+  - "activity: 55 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "caveman"
@@ -158,6 +158,6 @@ repos:
 
 # JuliusBrussee
 
-237 pushes across 12 repositories on 56 active days in the last 90 days of public GitHub push activity.
+235 pushes across 12 repositories on 55 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/JuliusBrussee

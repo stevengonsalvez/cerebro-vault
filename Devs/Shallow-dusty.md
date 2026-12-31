@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [0, 1, 1, 0, 0, 0, 0, 4, 16, 15, 13, 1, 8]
+pushes_per_week: [0, 1, 1, 0, 0, 0, 0, 4, 18, 15, 12, 0, 11]
 windows:
   "7d":
-    pushes: 8
+    pushes: 11
     distinct_repos: 6
-    active_days: 4
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 45
+    pushes: 47
     distinct_repos: 10
-    active_days: 18
+    active_days: 19
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 59
+    pushes: 62
     distinct_repos: 14
-    active_days: 25
+    active_days: 26
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.3600
-  repo_per_active_day: 0.5600
+  push_per_day: 2.3846
+  repo_per_active_day: 0.5385
   not_owned_ratio: 0.0000
   basename_concentration: 0.0714
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 8
+    pushes: 11
     distinct_repos: 6
-    pushes_per_repo: 1.3333
-    active_days: 4
+    pushes_per_repo: 1.8333
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 45
+    pushes: 47
     distinct_repos: 10
-    pushes_per_repo: 4.5000
-    active_days: 18
+    pushes_per_repo: 4.7000
+    active_days: 19
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 59
+    pushes: 62
     distinct_repos: 14
-    pushes_per_repo: 4.2143
-    active_days: 25
+    pushes_per_repo: 4.4286
+    active_days: 26
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "oh-my-clipboard"
@@ -154,6 +154,6 @@ repos:
 
 # Shallow-dusty
 
-59 pushes across 14 repositories on 25 active days in the last 90 days of public GitHub push activity.
+62 pushes across 14 repositories on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Shallow-dusty

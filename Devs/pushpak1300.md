@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [106, 91, 39, 30, 27, 13, 30, 41, 45, 45, 54, 41, 18]
+pushes_per_week: [108, 90, 35, 48, 7, 15, 33, 45, 43, 41, 58, 37, 21]
 windows:
   "7d":
     pushes: 24
-    distinct_repos: 11
+    distinct_repos: 10
     active_days: 7
-    repos_not_owned: 11
-    not_owned_basenames: 7
-    not_owned_owners: 7
+    repos_not_owned: 10
+    not_owned_basenames: 8
+    not_owned_owners: 5
   "30d":
-    pushes: 184
-    distinct_repos: 42
+    pushes: 187
+    distinct_repos: 43
     active_days: 28
-    repos_not_owned: 37
-    not_owned_basenames: 22
+    repos_not_owned: 38
+    not_owned_basenames: 23
     not_owned_owners: 18
   "90d":
-    pushes: 580
-    distinct_repos: 126
-    active_days: 79
-    repos_not_owned: 111
-    not_owned_basenames: 66
+    pushes: 581
+    distinct_repos: 127
+    active_days: 78
+    repos_not_owned: 112
+    not_owned_basenames: 67
     not_owned_owners: 50
 automation:
   state: "clear"
-  push_per_day: 7.3418
-  repo_per_active_day: 1.5949
-  not_owned_ratio: 0.8810
-  basename_concentration: 0.1984
+  push_per_day: 7.4487
+  repo_per_active_day: 1.6282
+  not_owned_ratio: 0.8819
+  basename_concentration: 0.1969
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -50,31 +50,31 @@ automation:
 facets:
   "7d":
     pushes: 24
-    distinct_repos: 11
-    pushes_per_repo: 2.1818
+    distinct_repos: 10
+    pushes_per_repo: 2.4000
     active_days: 7
-    repos_not_owned: 11
-    not_owned_basenames: 7
-    not_owned_owners: 7
+    repos_not_owned: 10
+    not_owned_basenames: 8
+    not_owned_owners: 5
   "30d":
-    pushes: 184
-    distinct_repos: 42
-    pushes_per_repo: 4.3810
+    pushes: 187
+    distinct_repos: 43
+    pushes_per_repo: 4.3488
     active_days: 28
-    repos_not_owned: 37
-    not_owned_basenames: 22
+    repos_not_owned: 38
+    not_owned_basenames: 23
     not_owned_owners: 18
   "90d":
-    pushes: 580
-    distinct_repos: 126
-    pushes_per_repo: 4.6032
-    active_days: 79
-    repos_not_owned: 111
-    not_owned_basenames: 66
+    pushes: 581
+    distinct_repos: 127
+    pushes_per_repo: 4.5748
+    active_days: 78
+    repos_not_owned: 112
+    not_owned_basenames: 67
     not_owned_owners: 50
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 79 active days in 90d — pass"
+  - "activity: 78 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ai-chat"
@@ -118,6 +118,6 @@ repos:
 
 # pushpak1300
 
-580 pushes across 126 repositories on 79 active days in the last 90 days of public GitHub push activity.
+581 pushes across 127 repositories on 78 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/pushpak1300

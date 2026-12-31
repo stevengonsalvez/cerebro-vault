@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "a50b0e08dbaee74a"
-pushes_per_week: [20, 152, 131, 82, 17, 14, 13, 17, 8, 7, 52, 25, 6]
+pushes_per_week: [37, 157, 108, 84, 16, 14, 14, 17, 7, 16, 43, 26, 4]
 windows:
   "7d":
-    pushes: 17
+    pushes: 6
     distinct_repos: 3
-    active_days: 4
+    active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 544
+    pushes: 543
     distinct_repos: 11
-    active_days: 67
+    active_days: 66
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 8.1194
-  repo_per_active_day: 0.1642
+  push_per_day: 8.2273
+  repo_per_active_day: 0.1667
   not_owned_ratio: 0.4545
   basename_concentration: 0.1818
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 17
+    pushes: 6
     distinct_repos: 3
-    pushes_per_repo: 5.6667
-    active_days: 4
+    pushes_per_repo: 2.0000
+    active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 544
+    pushes: 543
     distinct_repos: 11
-    pushes_per_repo: 49.4545
-    active_days: 67
+    pushes_per_repo: 49.3636
+    active_days: 66
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 67 active days in 90d — pass"
+  - "activity: 66 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "atif-sql"
@@ -173,6 +173,6 @@ repos:
 
 # laithalsaadoon
 
-544 pushes across 11 repositories on 67 active days in the last 90 days of public GitHub push activity.
+543 pushes across 11 repositories on 66 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/laithalsaadoon

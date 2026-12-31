@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [0, 0, 0, 0, 6, 6, 3, 1, 2, 48, 15, 31, 17]
+pushes_per_week: [0, 0, 0, 1, 5, 7, 2, 1, 7, 46, 15, 28, 18]
 windows:
   "7d":
-    pushes: 33
+    pushes: 18
     distinct_repos: 8
     active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 113
+    pushes: 114
     distinct_repos: 11
-    active_days: 20
+    active_days: 21
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 129
+    pushes: 130
     distinct_repos: 14
-    active_days: 29
+    active_days: 30
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.4483
-  repo_per_active_day: 0.4828
+  push_per_day: 4.3333
+  repo_per_active_day: 0.4667
   not_owned_ratio: 0.1429
   basename_concentration: 0.0714
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 33
+    pushes: 18
     distinct_repos: 8
-    pushes_per_repo: 4.1250
+    pushes_per_repo: 2.2500
     active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 113
+    pushes: 114
     distinct_repos: 11
-    pushes_per_repo: 10.2727
-    active_days: 20
+    pushes_per_repo: 10.3636
+    active_days: 21
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 129
+    pushes: 130
     distinct_repos: 14
-    pushes_per_repo: 9.2143
-    active_days: 29
+    pushes_per_repo: 9.2857
+    active_days: 30
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 29 active days in 90d — pass"
+  - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "bengaluru-food-pulse"
@@ -129,6 +129,6 @@ repos:
 
 # SyedMoin-lab
 
-129 pushes across 14 repositories on 29 active days in the last 90 days of public GitHub push activity.
+130 pushes across 14 repositories on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/SyedMoin-lab

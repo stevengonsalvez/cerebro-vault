@@ -11,43 +11,43 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "3113b966f9473d7b"
   - "4d1450729e6ff44d"
-pushes_per_week: [0, 17, 40, 37, 23, 14, 0, 1, 6, 26, 118, 74, 21]
+pushes_per_week: [0, 17, 45, 40, 24, 5, 0, 1, 9, 23, 119, 73, 25]
 windows:
   "7d":
-    pushes: 21
-    distinct_repos: 5
-    active_days: 4
+    pushes: 25
+    distinct_repos: 6
+    active_days: 5
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
   "30d":
-    pushes: 243
-    distinct_repos: 63
-    active_days: 23
+    pushes: 247
+    distinct_repos: 64
+    active_days: 24
     repos_not_owned: 54
     not_owned_basenames: 6
     not_owned_owners: 53
   "90d":
-    pushes: 377
-    distinct_repos: 78
-    active_days: 46
+    pushes: 381
+    distinct_repos: 79
+    active_days: 47
     repos_not_owned: 62
     not_owned_basenames: 7
     not_owned_owners: 61
 automation:
   state: "clear"
-  push_per_day: 8.1957
-  repo_per_active_day: 1.6957
-  not_owned_ratio: 0.7949
-  basename_concentration: 0.6923
+  push_per_day: 8.1064
+  repo_per_active_day: 1.6809
+  not_owned_ratio: 0.7848
+  basename_concentration: 0.6835
   shapes:
     - "fork_farm_own_upstream"
   shape_evidence:
-    - "basename concentration 0.6923 (54 of 78 repos share one basename), 62 not owned across 7 basenames — 5 of 5 sampled repos resolved; 5 fork an upstream this account owns; upstreams: jackwener/OpenCLI"
+    - "basename concentration 0.6835 (54 of 79 repos share one basename), 62 not owned across 7 basenames — 5 of 5 sampled repos resolved; 5 fork an upstream this account owns; upstreams: jackwener/OpenCLI"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance:
@@ -62,38 +62,38 @@ automation:
       - "asimovVong/OpenCLI"
       - "asts-top/OpenCLI"
       - "AyhamJo7/OpenCLI"
-      - "beingDurgesh/OpenCLI"
+      - "Chen17-sq/OpenCLI"
     upstreams:
       - "jackwener/OpenCLI"
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 21
-    distinct_repos: 5
-    pushes_per_repo: 4.2000
-    active_days: 4
+    pushes: 25
+    distinct_repos: 6
+    pushes_per_repo: 4.1667
+    active_days: 5
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
   "30d":
-    pushes: 243
-    distinct_repos: 63
-    pushes_per_repo: 3.8571
-    active_days: 23
+    pushes: 247
+    distinct_repos: 64
+    pushes_per_repo: 3.8594
+    active_days: 24
     repos_not_owned: 54
     not_owned_basenames: 6
     not_owned_owners: 53
   "90d":
-    pushes: 377
-    distinct_repos: 78
-    pushes_per_repo: 4.8333
-    active_days: 46
+    pushes: 381
+    distinct_repos: 79
+    pushes_per_repo: 4.8228
+    active_days: 47
     repos_not_owned: 62
     not_owned_basenames: 7
     not_owned_owners: 61
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 46 active days in 90d — pass"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "OpenCLI"
@@ -195,6 +195,6 @@ repos:
 
 # jackwener
 
-377 pushes across 78 repositories on 46 active days in the last 90 days of public GitHub push activity.
+381 pushes across 79 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jackwener

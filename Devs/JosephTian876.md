@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [4, 1, 2, 17, 53, 7, 0, 12, 57, 83, 44, 32, 33]
+pushes_per_week: [5, 0, 2, 35, 38, 4, 2, 10, 57, 83, 69, 22, 21]
 windows:
   "7d":
     pushes: 33
-    distinct_repos: 13
-    active_days: 5
+    distinct_repos: 11
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 229
+    pushes: 220
     distinct_repos: 17
     active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 345
+    pushes: 348
     distinct_repos: 23
-    active_days: 36
+    active_days: 37
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 9.5833
-  repo_per_active_day: 0.6389
+  push_per_day: 9.4054
+  repo_per_active_day: 0.6216
   not_owned_ratio: 0.0435
   basename_concentration: 0.0870
   shapes: []
@@ -50,31 +50,31 @@ automation:
 facets:
   "7d":
     pushes: 33
-    distinct_repos: 13
-    pushes_per_repo: 2.5385
-    active_days: 5
+    distinct_repos: 11
+    pushes_per_repo: 3.0000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 229
+    pushes: 220
     distinct_repos: 17
-    pushes_per_repo: 13.4706
+    pushes_per_repo: 12.9412
     active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 345
+    pushes: 348
     distinct_repos: 23
-    pushes_per_repo: 15.0000
-    active_days: 36
+    pushes_per_repo: 15.1304
+    active_days: 37
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 36 active days in 90d — pass"
+  - "activity: 37 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "astrbot_plugin_asmr_companion"
@@ -134,6 +134,6 @@ repos:
 
 # JosephTian876
 
-345 pushes across 23 repositories on 36 active days in the last 90 days of public GitHub push activity.
+348 pushes across 23 repositories on 37 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/JosephTian876

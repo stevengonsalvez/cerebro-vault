@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [41, 3, 16, 5, 2, 0, 0, 18, 7, 4, 3, 3, 0]
+pushes_per_week: [42, 1, 17, 6, 0, 0, 0, 24, 1, 4, 4, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -23,25 +23,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 11
-    distinct_repos: 6
-    active_days: 6
+    pushes: 10
+    distinct_repos: 5
+    active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 102
-    distinct_repos: 29
-    active_days: 23
+    pushes: 101
+    distinct_repos: 28
+    active_days: 22
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.4348
-  repo_per_active_day: 1.2609
-  not_owned_ratio: 0.0345
-  basename_concentration: 0.0345
+  push_per_day: 4.5909
+  repo_per_active_day: 1.2727
+  not_owned_ratio: 0.0357
+  basename_concentration: 0.0357
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -58,24 +58,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 11
-    distinct_repos: 6
-    pushes_per_repo: 1.8333
-    active_days: 6
+    pushes: 10
+    distinct_repos: 5
+    pushes_per_repo: 2.0000
+    active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 102
-    distinct_repos: 29
-    pushes_per_repo: 3.5172
-    active_days: 23
+    pushes: 101
+    distinct_repos: 28
+    pushes_per_repo: 3.6071
+    active_days: 22
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "taskbar-meter"
@@ -130,6 +130,6 @@ repos:
 
 # pasmud
 
-102 pushes across 29 repositories on 23 active days in the last 90 days of public GitHub push activity.
+101 pushes across 28 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/pasmud

@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "91ad171deae90329"
-pushes_per_week: [24, 14, 18, 6, 0, 0, 6, 1, 28, 1, 6, 1, 2]
+pushes_per_week: [20, 17, 15, 6, 0, 0, 6, 22, 7, 1, 6, 1, 3]
 windows:
   "7d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 1
-    active_days: 1
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 14
+    pushes: 13
     distinct_repos: 3
     active_days: 8
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 107
+    pushes: 104
     distinct_repos: 13
     active_days: 31
     repos_not_owned: 1
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.4516
+  push_per_day: 3.3548
   repo_per_active_day: 0.4194
   not_owned_ratio: 0.0769
   basename_concentration: 0.0769
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 1
+    pushes_per_repo: 3.0000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 14
+    pushes: 13
     distinct_repos: 3
-    pushes_per_repo: 4.6667
+    pushes_per_repo: 4.3333
     active_days: 8
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 107
+    pushes: 104
     distinct_repos: 13
-    pushes_per_repo: 8.2308
+    pushes_per_repo: 8.0000
     active_days: 31
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -133,6 +133,6 @@ repos:
 
 # unclebob
 
-107 pushes across 13 repositories on 31 active days in the last 90 days of public GitHub push activity.
+104 pushes across 13 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/unclebob

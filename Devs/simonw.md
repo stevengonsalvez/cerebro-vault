@@ -28,7 +28,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "0726bc457d4dcf89"
   - "0eec722f11509f67"
@@ -56,24 +56,24 @@ provenance:
   - "f37003b32e1952f4"
   - "f5034dade94eb802"
   - "f6f7966ea3fd3875"
-pushes_per_week: [34, 65, 52, 10, 17, 43, 69, 60, 75, 66, 53, 46, 3]
+pushes_per_week: [34, 75, 33, 9, 18, 46, 66, 62, 84, 66, 48, 41, 2]
 windows:
   "7d":
-    pushes: 4
-    distinct_repos: 4
+    pushes: 3
+    distinct_repos: 3
     active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 220
-    distinct_repos: 38
+    pushes: 204
+    distinct_repos: 36
     active_days: 26
-    repos_not_owned: 17
-    not_owned_basenames: 15
-    not_owned_owners: 6
+    repos_not_owned: 15
+    not_owned_basenames: 13
+    not_owned_owners: 5
   "90d":
-    pushes: 593
+    pushes: 584
     distinct_repos: 86
     active_days: 81
     repos_not_owned: 34
@@ -81,7 +81,7 @@ windows:
     not_owned_owners: 15
 automation:
   state: "clear"
-  push_per_day: 7.3210
+  push_per_day: 7.2099
   repo_per_active_day: 1.0617
   not_owned_ratio: 0.3953
   basename_concentration: 0.0698
@@ -93,25 +93,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 4
-    distinct_repos: 4
+    pushes: 3
+    distinct_repos: 3
     pushes_per_repo: 1.0000
     active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 220
-    distinct_repos: 38
-    pushes_per_repo: 5.7895
+    pushes: 204
+    distinct_repos: 36
+    pushes_per_repo: 5.6667
     active_days: 26
-    repos_not_owned: 17
-    not_owned_basenames: 15
-    not_owned_owners: 6
+    repos_not_owned: 15
+    not_owned_basenames: 13
+    not_owned_owners: 5
   "90d":
-    pushes: 593
+    pushes: 584
     distinct_repos: 86
-    pushes_per_repo: 6.8953
+    pushes_per_repo: 6.7907
     active_days: 81
     repos_not_owned: 34
     not_owned_basenames: 25
@@ -190,6 +190,6 @@ repos:
 
 # simonw
 
-593 pushes across 86 repositories on 81 active days in the last 90 days of public GitHub push activity.
+584 pushes across 86 repositories on 81 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/simonw

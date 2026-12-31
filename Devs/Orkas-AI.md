@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "c876a536f70a15e7"
-pushes_per_week: [8, 7, 5, 6, 14, 1, 9, 7, 14, 8, 9, 11, 5]
+pushes_per_week: [5, 6, 8, 6, 11, 3, 8, 8, 13, 9, 9, 10, 5]
 windows:
   "7d":
-    pushes: 7
-    distinct_repos: 2
-    active_days: 5
+    pushes: 5
+    distinct_repos: 1
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 104
+    pushes: 101
     distinct_repos: 5
-    active_days: 59
+    active_days: 58
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.7627
-  repo_per_active_day: 0.0847
+  push_per_day: 1.7414
+  repo_per_active_day: 0.0862
   not_owned_ratio: 0.4000
   basename_concentration: 0.6000
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 7
-    distinct_repos: 2
-    pushes_per_repo: 3.5000
-    active_days: 5
+    pushes: 5
+    distinct_repos: 1
+    pushes_per_repo: 5.0000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 104
+    pushes: 101
     distinct_repos: 5
-    pushes_per_repo: 20.8000
-    active_days: 59
+    pushes_per_repo: 20.2000
+    active_days: 58
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 59 active days in 90d — pass"
+  - "activity: 58 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Orkas"
@@ -181,6 +181,6 @@ repos:
 
 # Orkas-AI
 
-104 pushes across 5 repositories on 59 active days in the last 90 days of public GitHub push activity.
+101 pushes across 5 repositories on 58 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Orkas-AI

@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [83, 87, 97, 39, 51, 65, 124, 186, 10, 10, 18, 25, 23]
+pushes_per_week: [79, 97, 83, 59, 33, 87, 161, 131, 5, 8, 16, 32, 18]
 windows:
   "7d":
-    pushes: 27
+    pushes: 21
     distinct_repos: 1
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 76
+    pushes: 78
     distinct_repos: 1
-    active_days: 21
+    active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 818
+    pushes: 809
     distinct_repos: 2
     active_days: 78
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 10.4872
+  push_per_day: 10.3718
   repo_per_active_day: 0.0256
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 27
+    pushes: 21
     distinct_repos: 1
-    pushes_per_repo: 27.0000
+    pushes_per_repo: 21.0000
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 76
+    pushes: 78
     distinct_repos: 1
-    pushes_per_repo: 76.0000
-    active_days: 21
+    pushes_per_repo: 78.0000
+    active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 818
+    pushes: 809
     distinct_repos: 2
-    pushes_per_repo: 409.0000
+    pushes_per_repo: 404.5000
     active_days: 78
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -129,6 +129,6 @@ repos:
 
 # rmorenko
 
-818 pushes across 2 repositories on 78 active days in the last 90 days of public GitHub push activity.
+809 pushes across 2 repositories on 78 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rmorenko

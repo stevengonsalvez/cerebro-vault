@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "d148e3d2c2843c2b"
-pushes_per_week: [4, 20, 17, 16, 14, 24, 8, 24, 42, 23, 37, 10, 42]
+pushes_per_week: [3, 25, 13, 20, 13, 20, 11, 30, 36, 24, 38, 14, 40]
 windows:
   "7d":
-    pushes: 43
-    distinct_repos: 6
-    active_days: 7
+    pushes: 46
+    distinct_repos: 5
+    active_days: 6
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
-    pushes: 125
+    pushes: 128
     distinct_repos: 9
-    active_days: 25
+    active_days: 24
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 281
+    pushes: 287
     distinct_repos: 12
-    active_days: 63
+    active_days: 62
     repos_not_owned: 6
     not_owned_basenames: 5
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.4603
-  repo_per_active_day: 0.1905
+  push_per_day: 4.6290
+  repo_per_active_day: 0.1935
   not_owned_ratio: 0.5000
   basename_concentration: 0.1667
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 43
-    distinct_repos: 6
-    pushes_per_repo: 7.1667
-    active_days: 7
+    pushes: 46
+    distinct_repos: 5
+    pushes_per_repo: 9.2000
+    active_days: 6
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
-    pushes: 125
+    pushes: 128
     distinct_repos: 9
-    pushes_per_repo: 13.8889
-    active_days: 25
+    pushes_per_repo: 14.2222
+    active_days: 24
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 281
+    pushes: 287
     distinct_repos: 12
-    pushes_per_repo: 23.4167
-    active_days: 63
+    pushes_per_repo: 23.9167
+    active_days: 62
     repos_not_owned: 6
     not_owned_basenames: 5
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 63 active days in 90d — pass"
+  - "activity: 62 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "riviera-zh"
@@ -131,6 +131,6 @@ repos:
 
 # jikkai
 
-281 pushes across 12 repositories on 63 active days in the last 90 days of public GitHub push activity.
+287 pushes across 12 repositories on 62 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jikkai

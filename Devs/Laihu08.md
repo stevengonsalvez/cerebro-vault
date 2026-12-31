@@ -10,29 +10,29 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "dae9f02535f7c22f"
   - "edb3a626875732de"
-pushes_per_week: [0, 1, 0, 3, 14, 26, 37, 53, 39, 70, 31, 50, 43]
+pushes_per_week: [1, 0, 0, 5, 13, 30, 36, 55, 44, 63, 41, 42, 40]
 windows:
   "7d":
-    pushes: 47
+    pushes: 45
     distinct_repos: 7
-    active_days: 7
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 208
+    pushes: 206
     distinct_repos: 26
-    active_days: 28
+    active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 367
+    pushes: 370
     distinct_repos: 29
     active_days: 56
     repos_not_owned: 0
@@ -40,7 +40,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.5536
+  push_per_day: 6.6071
   repo_per_active_day: 0.5179
   not_owned_ratio: 0.0000
   basename_concentration: 0.0345
@@ -52,25 +52,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 47
+    pushes: 45
     distinct_repos: 7
-    pushes_per_repo: 6.7143
-    active_days: 7
+    pushes_per_repo: 6.4286
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 208
+    pushes: 206
     distinct_repos: 26
-    pushes_per_repo: 8.0000
-    active_days: 28
+    pushes_per_repo: 7.9231
+    active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 367
+    pushes: 370
     distinct_repos: 29
-    pushes_per_repo: 12.6552
+    pushes_per_repo: 12.7586
     active_days: 56
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -132,6 +132,6 @@ repos:
 
 # Laihu08
 
-367 pushes across 29 repositories on 56 active days in the last 90 days of public GitHub push activity.
+370 pushes across 29 repositories on 56 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Laihu08

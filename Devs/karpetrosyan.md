@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [17, 10, 13, 16, 10, 5, 0, 5, 3, 3, 11, 12, 7]
+pushes_per_week: [15, 10, 16, 15, 11, 2, 2, 3, 3, 3, 11, 12, 9]
 windows:
   "7d":
-    pushes: 8
-    distinct_repos: 3
-    active_days: 3
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 9
+    distinct_repos: 2
+    active_days: 4
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 36
+    pushes: 38
     distinct_repos: 4
-    active_days: 17
+    active_days: 19
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
     pushes: 112
     distinct_repos: 6
-    active_days: 48
+    active_days: 49
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.3333
-  repo_per_active_day: 0.1250
+  push_per_day: 2.2857
+  repo_per_active_day: 0.1224
   not_owned_ratio: 0.5000
   basename_concentration: 0.1667
   shapes: []
@@ -49,18 +49,18 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 8
-    distinct_repos: 3
-    pushes_per_repo: 2.6667
-    active_days: 3
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    pushes: 9
+    distinct_repos: 2
+    pushes_per_repo: 4.5000
+    active_days: 4
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 36
+    pushes: 38
     distinct_repos: 4
-    pushes_per_repo: 9.0000
-    active_days: 17
+    pushes_per_repo: 9.5000
+    active_days: 19
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
@@ -68,13 +68,13 @@ facets:
     pushes: 112
     distinct_repos: 6
     pushes_per_repo: 18.6667
-    active_days: 48
+    active_days: 49
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 48 active days in 90d — pass"
+  - "activity: 49 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "http-snapshot"
@@ -150,6 +150,6 @@ repos:
 
 # karpetrosyan
 
-112 pushes across 6 repositories on 48 active days in the last 90 days of public GitHub push activity.
+112 pushes across 6 repositories on 49 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/karpetrosyan

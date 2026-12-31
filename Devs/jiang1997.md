@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [26, 16, 2, 3, 0, 0, 1, 3, 0, 0, 0, 4, 1]
+pushes_per_week: [25, 15, 1, 2, 0, 0, 2, 2, 0, 0, 0, 4, 2]
 windows:
   "7d":
-    pushes: 1
+    pushes: 2
     distinct_repos: 1
-    active_days: 1
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
+    pushes: 6
     distinct_repos: 2
-    active_days: 4
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 56
+    pushes: 53
     distinct_repos: 10
     active_days: 24
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.3333
+  push_per_day: 2.2083
   repo_per_active_day: 0.4167
   not_owned_ratio: 0.0000
   basename_concentration: 0.1000
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
+    pushes: 2
     distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes_per_repo: 2.0000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 5
+    pushes: 6
     distinct_repos: 2
-    pushes_per_repo: 2.5000
-    active_days: 4
+    pushes_per_repo: 3.0000
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 56
+    pushes: 53
     distinct_repos: 10
-    pushes_per_repo: 5.6000
+    pushes_per_repo: 5.3000
     active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -147,6 +147,6 @@ repos:
 
 # jiang1997
 
-56 pushes across 10 repositories on 24 active days in the last 90 days of public GitHub push activity.
+53 pushes across 10 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jiang1997

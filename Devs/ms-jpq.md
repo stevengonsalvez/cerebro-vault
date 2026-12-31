@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [83, 30, 40, 48, 19, 19, 8, 10, 10, 22, 17, 123, 53]
+pushes_per_week: [65, 30, 49, 39, 18, 19, 9, 10, 9, 23, 26, 121, 65]
 windows:
   "7d":
-    pushes: 63
+    pushes: 68
     distinct_repos: 2
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 217
+    pushes: 237
     distinct_repos: 7
-    active_days: 25
+    active_days: 26
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 482
+    pushes: 483
     distinct_repos: 10
     active_days: 71
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.7887
+  push_per_day: 6.8028
   repo_per_active_day: 0.1408
   not_owned_ratio: 0.0000
   basename_concentration: 0.1000
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 63
+    pushes: 68
     distinct_repos: 2
-    pushes_per_repo: 31.5000
+    pushes_per_repo: 34.0000
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 217
+    pushes: 237
     distinct_repos: 7
-    pushes_per_repo: 31.0000
-    active_days: 25
+    pushes_per_repo: 33.8571
+    active_days: 26
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 482
+    pushes: 483
     distinct_repos: 10
-    pushes_per_repo: 48.2000
+    pushes_per_repo: 48.3000
     active_days: 71
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -163,6 +163,6 @@ repos:
 
 # ms-jpq
 
-482 pushes across 10 repositories on 71 active days in the last 90 days of public GitHub push activity.
+483 pushes across 10 repositories on 71 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ms-jpq

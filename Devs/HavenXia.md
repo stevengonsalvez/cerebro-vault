@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [5, 14, 9, 16, 13, 0, 1, 3, 5, 11, 0, 4, 1]
+pushes_per_week: [6, 12, 7, 21, 8, 0, 1, 3, 7, 9, 0, 5, 0]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 82
+    pushes: 79
     distinct_repos: 7
-    active_days: 37
+    active_days: 36
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.2162
-  repo_per_active_day: 0.1892
+  push_per_day: 2.1944
+  repo_per_active_day: 0.1944
   not_owned_ratio: 0.4286
   basename_concentration: 0.4286
   shapes: []
@@ -65,22 +65,22 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 82
+    pushes: 79
     distinct_repos: 7
-    pushes_per_repo: 11.7143
-    active_days: 37
+    pushes_per_repo: 11.2857
+    active_days: 36
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 37 active days in 90d — pass"
+  - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
 repos: []
 ---
 
 # HavenXia
 
-82 pushes across 7 repositories on 37 active days in the last 90 days of public GitHub push activity.
+79 pushes across 7 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/HavenXia

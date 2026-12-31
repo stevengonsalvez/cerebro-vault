@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "1f49d0119cedbc84"
-pushes_per_week: [0, 0, 3, 83, 11, 16, 3, 24, 12, 23, 30, 46, 109]
+pushes_per_week: [0, 1, 2, 86, 8, 18, 2, 30, 7, 22, 30, 47, 121]
 windows:
   "7d":
-    pushes: 110
-    distinct_repos: 6
-    active_days: 7
-    repos_not_owned: 6
-    not_owned_basenames: 5
+    pushes: 121
+    distinct_repos: 8
+    active_days: 6
+    repos_not_owned: 7
+    not_owned_basenames: 6
     not_owned_owners: 3
   "30d":
-    pushes: 209
-    distinct_repos: 12
+    pushes: 223
+    distinct_repos: 13
     active_days: 26
     repos_not_owned: 12
     not_owned_basenames: 11
     not_owned_owners: 4
   "90d":
-    pushes: 360
-    distinct_repos: 17
+    pushes: 374
+    distinct_repos: 18
     active_days: 47
     repos_not_owned: 14
     not_owned_basenames: 13
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 7.6596
-  repo_per_active_day: 0.3617
-  not_owned_ratio: 0.8235
-  basename_concentration: 0.1176
+  push_per_day: 7.9574
+  repo_per_active_day: 0.3830
+  not_owned_ratio: 0.7778
+  basename_concentration: 0.1111
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 110
-    distinct_repos: 6
-    pushes_per_repo: 18.3333
-    active_days: 7
-    repos_not_owned: 6
-    not_owned_basenames: 5
+    pushes: 121
+    distinct_repos: 8
+    pushes_per_repo: 15.1250
+    active_days: 6
+    repos_not_owned: 7
+    not_owned_basenames: 6
     not_owned_owners: 3
   "30d":
-    pushes: 209
-    distinct_repos: 12
-    pushes_per_repo: 17.4167
+    pushes: 223
+    distinct_repos: 13
+    pushes_per_repo: 17.1538
     active_days: 26
     repos_not_owned: 12
     not_owned_basenames: 11
     not_owned_owners: 4
   "90d":
-    pushes: 360
-    distinct_repos: 17
-    pushes_per_repo: 21.1765
+    pushes: 374
+    distinct_repos: 18
+    pushes_per_repo: 20.7778
     active_days: 47
     repos_not_owned: 14
     not_owned_basenames: 13
@@ -198,6 +198,6 @@ repos:
 
 # pH-7
 
-360 pushes across 17 repositories on 47 active days in the last 90 days of public GitHub push activity.
+374 pushes across 18 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/pH-7

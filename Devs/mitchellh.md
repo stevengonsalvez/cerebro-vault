@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "03dc7a9cfb878de8"
-pushes_per_week: [20, 27, 13, 24, 13, 12, 0, 12, 0, 11, 4, 6, 0]
+pushes_per_week: [15, 28, 16, 21, 14, 10, 0, 12, 0, 14, 1, 6, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 3
   "90d":
-    pushes: 142
+    pushes: 137
     distinct_repos: 9
-    active_days: 39
+    active_days: 38
     repos_not_owned: 5
     not_owned_basenames: 2
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 3.6410
-  repo_per_active_day: 0.2308
+  push_per_day: 3.6053
+  repo_per_active_day: 0.2368
   not_owned_ratio: 0.5556
   basename_concentration: 0.4444
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 3
   "90d":
-    pushes: 142
+    pushes: 137
     distinct_repos: 9
-    pushes_per_repo: 15.7778
-    active_days: 39
+    pushes_per_repo: 15.2222
+    active_days: 38
     repos_not_owned: 5
     not_owned_basenames: 2
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 39 active days in 90d — pass"
+  - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "vouch"
@@ -139,6 +139,6 @@ repos:
 
 # mitchellh
 
-142 pushes across 9 repositories on 39 active days in the last 90 days of public GitHub push activity.
+137 pushes across 9 repositories on 38 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mitchellh

@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [78, 40, 33, 53, 34, 42, 21, 9, 58, 54, 13, 29, 48]
+pushes_per_week: [83, 44, 33, 51, 27, 53, 12, 16, 57, 46, 31, 13, 55]
 windows:
   "7d":
-    pushes: 51
+    pushes: 57
     distinct_repos: 9
     active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 188
+    pushes: 194
     distinct_repos: 18
     active_days: 23
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
   "90d":
-    pushes: 512
+    pushes: 521
     distinct_repos: 30
-    active_days: 65
+    active_days: 66
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 7.8769
-  repo_per_active_day: 0.4615
+  push_per_day: 7.8939
+  repo_per_active_day: 0.4545
   not_owned_ratio: 0.2667
   basename_concentration: 0.0333
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 51
+    pushes: 57
     distinct_repos: 9
-    pushes_per_repo: 5.6667
+    pushes_per_repo: 6.3333
     active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 188
+    pushes: 194
     distinct_repos: 18
-    pushes_per_repo: 10.4444
+    pushes_per_repo: 10.7778
     active_days: 23
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
   "90d":
-    pushes: 512
+    pushes: 521
     distinct_repos: 30
-    pushes_per_repo: 17.0667
-    active_days: 65
+    pushes_per_repo: 17.3667
+    active_days: 66
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 65 active days in 90d — pass"
+  - "activity: 66 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "vibing-video"
@@ -144,6 +144,6 @@ repos:
 
 # JasonYeYuhe
 
-512 pushes across 30 repositories on 65 active days in the last 90 days of public GitHub push activity.
+521 pushes across 30 repositories on 66 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/JasonYeYuhe

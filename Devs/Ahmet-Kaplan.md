@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [25, 0, 1, 6, 1, 1, 3, 1, 0, 0, 0, 1, 1]
+pushes_per_week: [23, 0, 1, 6, 1, 2, 2, 1, 0, 0, 0, 2, 0]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 40
+    pushes: 38
     distinct_repos: 11
-    active_days: 16
+    active_days: 15
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.5000
-  repo_per_active_day: 0.6875
+  push_per_day: 2.5333
+  repo_per_active_day: 0.7333
   not_owned_ratio: 0.2727
   basename_concentration: 0.0909
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 40
+    pushes: 38
     distinct_repos: 11
-    pushes_per_repo: 3.6364
-    active_days: 16
+    pushes_per_repo: 3.4545
+    active_days: 15
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 16 active days in 90d — pass"
+  - "activity: 15 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "wmmse-class-optimum-code"
@@ -138,6 +138,6 @@ repos:
 
 # Ahmet-Kaplan
 
-40 pushes across 11 repositories on 16 active days in the last 90 days of public GitHub push activity.
+38 pushes across 11 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Ahmet-Kaplan

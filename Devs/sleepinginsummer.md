@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "2d5fceaeaafe1429"
-pushes_per_week: [7, 8, 18, 10, 2, 7, 12, 20, 3, 22, 35, 8, 3]
+pushes_per_week: [5, 6, 19, 9, 3, 5, 12, 20, 4, 26, 33, 5, 14]
 windows:
   "7d":
-    pushes: 3
-    distinct_repos: 2
-    active_days: 2
+    pushes: 14
+    distinct_repos: 5
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 71
-    distinct_repos: 11
-    active_days: 19
+    pushes: 82
+    distinct_repos: 13
+    active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 155
+    pushes: 161
     distinct_repos: 18
-    active_days: 50
+    active_days: 49
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.1000
-  repo_per_active_day: 0.3600
+  push_per_day: 3.2857
+  repo_per_active_day: 0.3673
   not_owned_ratio: 0.0000
   basename_concentration: 0.0556
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
-    distinct_repos: 2
-    pushes_per_repo: 1.5000
-    active_days: 2
+    pushes: 14
+    distinct_repos: 5
+    pushes_per_repo: 2.8000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 71
-    distinct_repos: 11
-    pushes_per_repo: 6.4545
-    active_days: 19
+    pushes: 82
+    distinct_repos: 13
+    pushes_per_repo: 6.3077
+    active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 155
+    pushes: 161
     distinct_repos: 18
-    pushes_per_repo: 8.6111
-    active_days: 50
+    pushes_per_repo: 8.9444
+    active_days: 49
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 50 active days in 90d — pass"
+  - "activity: 49 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "agent-browser-cli"
@@ -163,6 +163,6 @@ repos:
 
 # sleepinginsummer
 
-155 pushes across 18 repositories on 50 active days in the last 90 days of public GitHub push activity.
+161 pushes across 18 repositories on 49 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/sleepinginsummer

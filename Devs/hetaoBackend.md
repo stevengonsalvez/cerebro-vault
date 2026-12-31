@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "006c7eeb54ff362f"
-pushes_per_week: [8, 10, 6, 6, 10, 0, 2, 1, 1, 7, 1, 0, 0]
+pushes_per_week: [12, 6, 4, 11, 5, 0, 2, 1, 1, 7, 1, 0, 3]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 3
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 8
+    pushes: 11
     distinct_repos: 2
-    active_days: 3
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 52
+    pushes: 53
     distinct_repos: 8
     active_days: 20
     repos_not_owned: 5
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.6000
+  push_per_day: 2.6500
   repo_per_active_day: 0.4000
   not_owned_ratio: 0.6250
   basename_concentration: 0.1250
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 3
+    distinct_repos: 1
+    pushes_per_repo: 3.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 8
+    pushes: 11
     distinct_repos: 2
-    pushes_per_repo: 4.0000
-    active_days: 3
+    pushes_per_repo: 5.5000
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 52
+    pushes: 53
     distinct_repos: 8
-    pushes_per_repo: 6.5000
+    pushes_per_repo: 6.6250
     active_days: 20
     repos_not_owned: 5
     not_owned_basenames: 5
@@ -136,6 +136,6 @@ repos:
 
 # hetaoBackend
 
-52 pushes across 8 repositories on 20 active days in the last 90 days of public GitHub push activity.
+53 pushes across 8 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/hetaoBackend

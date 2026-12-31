@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [9, 42, 11, 31, 40, 3, 16, 11, 68, 39, 42, 61, 0]
+pushes_per_week: [6, 47, 7, 49, 21, 3, 19, 44, 32, 42, 48, 52, 0]
 windows:
   "7d":
-    pushes: 9
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 373
+    pushes: 370
     distinct_repos: 16
-    active_days: 55
+    active_days: 54
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.7818
-  repo_per_active_day: 0.2909
+  push_per_day: 6.8519
+  repo_per_active_day: 0.2963
   not_owned_ratio: 0.0000
   basename_concentration: 0.0625
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 9
-    distinct_repos: 1
-    pushes_per_repo: 9.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 373
+    pushes: 370
     distinct_repos: 16
-    pushes_per_repo: 23.3125
-    active_days: 55
+    pushes_per_repo: 23.1250
+    active_days: 54
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 55 active days in 90d — pass"
+  - "activity: 54 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "now-spinning"
@@ -184,6 +184,6 @@ repos:
 
 # TomerAberbach
 
-373 pushes across 16 repositories on 55 active days in the last 90 days of public GitHub push activity.
+370 pushes across 16 repositories on 54 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/TomerAberbach

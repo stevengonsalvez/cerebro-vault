@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [34, 37, 37, 8, 1, 16, 9, 15, 3, 0, 16, 53, 9]
+pushes_per_week: [47, 41, 20, 8, 1, 16, 14, 10, 3, 5, 14, 50, 10]
 windows:
   "7d":
-    pushes: 9
+    pushes: 10
     distinct_repos: 1
-    active_days: 2
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 78
+    pushes: 79
     distinct_repos: 2
-    active_days: 12
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 238
+    pushes: 239
     distinct_repos: 2
-    active_days: 30
+    active_days: 31
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 7.9333
-  repo_per_active_day: 0.0667
+  push_per_day: 7.7097
+  repo_per_active_day: 0.0645
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 9
+    pushes: 10
     distinct_repos: 1
-    pushes_per_repo: 9.0000
-    active_days: 2
+    pushes_per_repo: 10.0000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 78
+    pushes: 79
     distinct_repos: 2
-    pushes_per_repo: 39.0000
-    active_days: 12
+    pushes_per_repo: 39.5000
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 238
+    pushes: 239
     distinct_repos: 2
-    pushes_per_repo: 119.0000
-    active_days: 30
+    pushes_per_repo: 119.5000
+    active_days: 31
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 30 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "nfc_risc_zero"
@@ -129,6 +129,6 @@ repos:
 
 # mvid
 
-238 pushes across 2 repositories on 30 active days in the last 90 days of public GitHub push activity.
+239 pushes across 2 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mvid

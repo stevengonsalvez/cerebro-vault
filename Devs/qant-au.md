@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4f795faf4eede06c"
-pushes_per_week: [33, 32, 45, 34, 24, 20, 9, 11, 1, 21, 6, 25, 1]
+pushes_per_week: [44, 23, 43, 35, 26, 17, 11, 9, 12, 10, 16, 15, 6]
 windows:
   "7d":
-    pushes: 1
+    pushes: 6
     distinct_repos: 1
-    active_days: 1
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 54
+    pushes: 59
     distinct_repos: 5
-    active_days: 13
+    active_days: 14
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 262
+    pushes: 267
     distinct_repos: 11
-    active_days: 43
+    active_days: 44
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.0930
-  repo_per_active_day: 0.2558
+  push_per_day: 6.0682
+  repo_per_active_day: 0.2500
   not_owned_ratio: 0.0909
   basename_concentration: 0.0909
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
+    pushes: 6
     distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes_per_repo: 6.0000
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 54
+    pushes: 59
     distinct_repos: 5
-    pushes_per_repo: 10.8000
-    active_days: 13
+    pushes_per_repo: 11.8000
+    active_days: 14
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 262
+    pushes: 267
     distinct_repos: 11
-    pushes_per_repo: 23.8182
-    active_days: 43
+    pushes_per_repo: 24.2727
+    active_days: 44
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 44 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "lifesilo"
@@ -107,6 +107,6 @@ repos:
 
 # qant-au
 
-262 pushes across 11 repositories on 43 active days in the last 90 days of public GitHub push activity.
+267 pushes across 11 repositories on 44 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/qant-au

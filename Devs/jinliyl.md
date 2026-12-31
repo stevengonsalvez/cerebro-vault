@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [59, 62, 49, 39, 22, 18, 10, 26, 23, 33, 26, 51, 97]
+pushes_per_week: [60, 72, 38, 54, 11, 14, 15, 25, 32, 21, 28, 54, 94]
 windows:
   "7d":
-    pushes: 105
-    distinct_repos: 6
+    pushes: 100
+    distinct_repos: 7
     active_days: 7
-    repos_not_owned: 5
-    not_owned_basenames: 4
-    not_owned_owners: 3
-  "30d":
-    pushes: 220
-    distinct_repos: 8
-    active_days: 26
     repos_not_owned: 6
     not_owned_basenames: 5
     not_owned_owners: 3
+  "30d":
+    pushes: 221
+    distinct_repos: 9
+    active_days: 26
+    repos_not_owned: 7
+    not_owned_basenames: 6
+    not_owned_owners: 3
   "90d":
-    pushes: 515
+    pushes: 518
     distinct_repos: 20
-    active_days: 74
+    active_days: 75
     repos_not_owned: 15
     not_owned_basenames: 7
     not_owned_owners: 9
 automation:
   state: "clear"
-  push_per_day: 6.9595
-  repo_per_active_day: 0.2703
+  push_per_day: 6.9067
+  repo_per_active_day: 0.2667
   not_owned_ratio: 0.7500
   basename_concentration: 0.4000
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 105
-    distinct_repos: 6
-    pushes_per_repo: 17.5000
+    pushes: 100
+    distinct_repos: 7
+    pushes_per_repo: 14.2857
     active_days: 7
-    repos_not_owned: 5
-    not_owned_basenames: 4
-    not_owned_owners: 3
-  "30d":
-    pushes: 220
-    distinct_repos: 8
-    pushes_per_repo: 27.5000
-    active_days: 26
     repos_not_owned: 6
     not_owned_basenames: 5
     not_owned_owners: 3
+  "30d":
+    pushes: 221
+    distinct_repos: 9
+    pushes_per_repo: 24.5556
+    active_days: 26
+    repos_not_owned: 7
+    not_owned_basenames: 6
+    not_owned_owners: 3
   "90d":
-    pushes: 515
+    pushes: 518
     distinct_repos: 20
-    pushes_per_repo: 25.7500
-    active_days: 74
+    pushes_per_repo: 25.9000
+    active_days: 75
     repos_not_owned: 15
     not_owned_basenames: 7
     not_owned_owners: 9
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 74 active days in 90d — pass"
+  - "activity: 75 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "YahooCrawler"
@@ -129,6 +129,6 @@ repos:
 
 # jinliyl
 
-515 pushes across 20 repositories on 74 active days in the last 90 days of public GitHub push activity.
+518 pushes across 20 repositories on 75 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jinliyl

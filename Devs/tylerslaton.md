@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [44, 10, 11, 20, 17, 17, 15, 14, 57, 85, 20, 0, 4]
+pushes_per_week: [39, 11, 17, 15, 16, 17, 19, 14, 73, 73, 11, 0, 4]
 windows:
   "7d":
     pushes: 4
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 147
+    pushes: 137
     distinct_repos: 3
-    active_days: 12
+    active_days: 11
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 314
+    pushes: 309
     distinct_repos: 5
-    active_days: 48
+    active_days: 47
     repos_not_owned: 5
     not_owned_basenames: 3
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 6.5417
-  repo_per_active_day: 0.1042
+  push_per_day: 6.5745
+  repo_per_active_day: 0.1064
   not_owned_ratio: 1.0000
   basename_concentration: 0.6000
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 147
+    pushes: 137
     distinct_repos: 3
-    pushes_per_repo: 49.0000
-    active_days: 12
+    pushes_per_repo: 45.6667
+    active_days: 11
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 314
+    pushes: 309
     distinct_repos: 5
-    pushes_per_repo: 62.8000
-    active_days: 48
+    pushes_per_repo: 61.8000
+    active_days: 47
     repos_not_owned: 5
     not_owned_basenames: 3
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 48 active days in 90d — pass"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "jevkit"
@@ -129,6 +129,6 @@ repos:
 
 # tylerslaton
 
-314 pushes across 5 repositories on 48 active days in the last 90 days of public GitHub push activity.
+309 pushes across 5 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tylerslaton

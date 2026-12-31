@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "0b6244279772ea4c"
-pushes_per_week: [32, 10, 15, 8, 8, 9, 2, 6, 29, 37, 45, 5, 46]
+pushes_per_week: [27, 10, 13, 11, 7, 7, 4, 11, 30, 38, 36, 10, 42]
 windows:
   "7d":
-    pushes: 46
+    pushes: 44
     distinct_repos: 8
-    active_days: 6
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 141
-    distinct_repos: 10
+    pushes: 139
+    distinct_repos: 9
     active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 252
-    distinct_repos: 22
-    active_days: 61
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 246
+    distinct_repos: 21
+    active_days: 60
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.1311
-  repo_per_active_day: 0.3607
-  not_owned_ratio: 0.0455
-  basename_concentration: 0.0909
+  push_per_day: 4.1000
+  repo_per_active_day: 0.3500
+  not_owned_ratio: 0.0000
+  basename_concentration: 0.0476
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 46
+    pushes: 44
     distinct_repos: 8
-    pushes_per_repo: 5.7500
-    active_days: 6
+    pushes_per_repo: 5.5000
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 141
-    distinct_repos: 10
-    pushes_per_repo: 14.1000
+    pushes: 139
+    distinct_repos: 9
+    pushes_per_repo: 15.4444
     active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 252
-    distinct_repos: 22
-    pushes_per_repo: 11.4545
-    active_days: 61
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 246
+    distinct_repos: 21
+    pushes_per_repo: 11.7143
+    active_days: 60
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 61 active days in 90d — pass"
+  - "activity: 60 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "agency-agents"
@@ -129,6 +129,6 @@ repos:
 
 # msitarzewski
 
-252 pushes across 22 repositories on 61 active days in the last 90 days of public GitHub push activity.
+246 pushes across 21 repositories on 60 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/msitarzewski

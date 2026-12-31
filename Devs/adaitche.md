@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,24 +17,24 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [0, 0, 0, 0, 50, 41, 51, 43, 56, 74, 77, 74, 50]
+pushes_per_week: [0, 0, 0, 13, 40, 50, 45, 47, 58, 71, 81, 68, 49]
 windows:
   "7d":
-    pushes: 59
+    pushes: 54
     distinct_repos: 1
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 304
+    pushes: 305
     distinct_repos: 2
     active_days: 30
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 516
+    pushes: 522
     distinct_repos: 2
     active_days: 62
     repos_not_owned: 0
@@ -42,7 +42,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 8.3226
+  push_per_day: 8.4194
   repo_per_active_day: 0.0323
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
@@ -54,25 +54,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 59
+    pushes: 54
     distinct_repos: 1
-    pushes_per_repo: 59.0000
+    pushes_per_repo: 54.0000
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 304
+    pushes: 305
     distinct_repos: 2
-    pushes_per_repo: 152.0000
+    pushes_per_repo: 152.5000
     active_days: 30
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 516
+    pushes: 522
     distinct_repos: 2
-    pushes_per_repo: 258.0000
+    pushes_per_repo: 261.0000
     active_days: 62
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -110,6 +110,6 @@ repos:
 
 # adaitche
 
-516 pushes across 2 repositories on 62 active days in the last 90 days of public GitHub push activity.
+522 pushes across 2 repositories on 62 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/adaitche

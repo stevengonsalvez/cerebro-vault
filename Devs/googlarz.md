@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [69, 26, 40, 10, 88, 12, 7, 12, 25, 13, 54, 57, 22]
+pushes_per_week: [67, 26, 41, 28, 63, 12, 6, 12, 25, 26, 43, 56, 27]
 windows:
   "7d":
-    pushes: 30
+    pushes: 28
     distinct_repos: 10
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 169
-    distinct_repos: 24
+    pushes: 172
+    distinct_repos: 25
     active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 435
+    pushes: 432
     distinct_repos: 27
     active_days: 67
     repos_not_owned: 1
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.4925
+  push_per_day: 6.4478
   repo_per_active_day: 0.4030
   not_owned_ratio: 0.0370
   basename_concentration: 0.0741
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 30
+    pushes: 28
     distinct_repos: 10
-    pushes_per_repo: 3.0000
+    pushes_per_repo: 2.8000
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 169
-    distinct_repos: 24
-    pushes_per_repo: 7.0417
+    pushes: 172
+    distinct_repos: 25
+    pushes_per_repo: 6.8800
     active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 435
+    pushes: 432
     distinct_repos: 27
-    pushes_per_repo: 16.1111
+    pushes_per_repo: 16.0000
     active_days: 67
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -172,6 +172,6 @@ repos:
 
 # googlarz
 
-435 pushes across 27 repositories on 67 active days in the last 90 days of public GitHub push activity.
+432 pushes across 27 repositories on 67 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/googlarz

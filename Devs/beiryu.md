@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [2, 10, 128, 274, 55, 4, 21, 6, 0, 1, 6, 3, 2]
+pushes_per_week: [1, 13, 164, 256, 35, 5, 19, 6, 1, 0, 6, 3, 2]
 windows:
   "7d":
-    pushes: 3
-    distinct_repos: 3
-    active_days: 2
+    pushes: 2
+    distinct_repos: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 512
+    pushes: 511
     distinct_repos: 16
-    active_days: 45
+    active_days: 44
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 11.3778
-  repo_per_active_day: 0.3556
+  push_per_day: 11.6136
+  repo_per_active_day: 0.3636
   not_owned_ratio: 0.0000
   basename_concentration: 0.0625
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
-    distinct_repos: 3
+    pushes: 2
+    distinct_repos: 2
     pushes_per_repo: 1.0000
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 512
+    pushes: 511
     distinct_repos: 16
-    pushes_per_repo: 32.0000
-    active_days: 45
+    pushes_per_repo: 31.9375
+    active_days: 44
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 45 active days in 90d — pass"
+  - "activity: 44 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "beiryu"
@@ -135,6 +135,6 @@ repos:
 
 # beiryu
 
-512 pushes across 16 repositories on 45 active days in the last 90 days of public GitHub push activity.
+511 pushes across 16 repositories on 44 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/beiryu

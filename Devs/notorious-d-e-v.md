@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [8, 25, 1, 24, 5, 1, 0, 14, 3, 3, 2, 0, 0]
+pushes_per_week: [26, 5, 1, 24, 5, 1, 0, 14, 6, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 86
+    pushes: 84
     distinct_repos: 10
-    active_days: 20
+    active_days: 19
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.3000
-  repo_per_active_day: 0.5000
+  push_per_day: 4.4211
+  repo_per_active_day: 0.5263
   not_owned_ratio: 0.4000
   basename_concentration: 0.1000
   shapes: []
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 86
+    pushes: 84
     distinct_repos: 10
-    pushes_per_repo: 8.6000
-    active_days: 20
+    pushes_per_repo: 8.4000
+    active_days: 19
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "agent-skills"
@@ -140,6 +140,6 @@ repos:
 
 # notorious-d-e-v
 
-86 pushes across 10 repositories on 20 active days in the last 90 days of public GitHub push activity.
+84 pushes across 10 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/notorious-d-e-v

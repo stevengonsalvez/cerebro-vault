@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [16, 31, 11, 32, 18, 11, 2, 14, 3, 7, 21, 20, 7]
+pushes_per_week: [16, 33, 8, 35, 15, 11, 4, 12, 4, 6, 25, 18, 5]
 windows:
   "7d":
     pushes: 7
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 193
-    distinct_repos: 38
-    active_days: 56
-    repos_not_owned: 7
+    pushes: 192
+    distinct_repos: 37
+    active_days: 55
+    repos_not_owned: 6
     not_owned_basenames: 6
-    not_owned_owners: 6
+    not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 3.4464
-  repo_per_active_day: 0.6786
-  not_owned_ratio: 0.1842
-  basename_concentration: 0.0789
+  push_per_day: 3.4909
+  repo_per_active_day: 0.6727
+  not_owned_ratio: 0.1622
+  basename_concentration: 0.0541
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 193
-    distinct_repos: 38
-    pushes_per_repo: 5.0789
-    active_days: 56
-    repos_not_owned: 7
+    pushes: 192
+    distinct_repos: 37
+    pushes_per_repo: 5.1892
+    active_days: 55
+    repos_not_owned: 6
     not_owned_basenames: 6
-    not_owned_owners: 6
+    not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 56 active days in 90d — pass"
+  - "activity: 55 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "kimaki"
@@ -142,6 +142,6 @@ repos:
 
 # remorses
 
-193 pushes across 38 repositories on 56 active days in the last 90 days of public GitHub push activity.
+192 pushes across 37 repositories on 55 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/remorses

@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "541318303a272608"
   - "c489e6fb5febf2ab"
-pushes_per_week: [15, 19, 10, 49, 32, 8, 14, 11, 0, 1, 0, 13, 1]
+pushes_per_week: [18, 20, 4, 69, 12, 8, 14, 11, 0, 1, 0, 14, 0]
 windows:
   "7d":
     pushes: 1
@@ -31,16 +31,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 173
+    pushes: 171
     distinct_repos: 27
-    active_days: 32
+    active_days: 31
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 5.4062
-  repo_per_active_day: 0.8438
+  push_per_day: 5.5161
+  repo_per_active_day: 0.8710
   not_owned_ratio: 0.0000
   basename_concentration: 0.0370
   shapes: []
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 173
+    pushes: 171
     distinct_repos: 27
-    pushes_per_repo: 6.4074
-    active_days: 32
+    pushes_per_repo: 6.3333
+    active_days: 31
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 32 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "RerankerGuo"
@@ -99,6 +99,6 @@ repos:
 
 # RerankerGuo
 
-173 pushes across 27 repositories on 32 active days in the last 90 days of public GitHub push activity.
+171 pushes across 27 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/RerankerGuo

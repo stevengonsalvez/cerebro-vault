@@ -9,13 +9,13 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "e5d5ae888a47e4c2"
-pushes_per_week: [12, 51, 8, 13, 12, 23, 5, 18, 19, 5, 12, 3, 13]
+pushes_per_week: [39, 24, 8, 15, 11, 24, 4, 17, 20, 4, 14, 2, 15]
 windows:
   "7d":
-    pushes: 13
+    pushes: 16
     distinct_repos: 2
     active_days: 5
     repos_not_owned: 0
@@ -24,12 +24,12 @@ windows:
   "30d":
     pushes: 49
     distinct_repos: 3
-    active_days: 19
+    active_days: 18
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 194
+    pushes: 197
     distinct_repos: 8
     active_days: 54
     repos_not_owned: 1
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.5926
+  push_per_day: 3.6481
   repo_per_active_day: 0.1481
   not_owned_ratio: 0.1250
   basename_concentration: 0.2500
@@ -49,9 +49,9 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 13
+    pushes: 16
     distinct_repos: 2
-    pushes_per_repo: 6.5000
+    pushes_per_repo: 8.0000
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -60,14 +60,14 @@ facets:
     pushes: 49
     distinct_repos: 3
     pushes_per_repo: 16.3333
-    active_days: 19
+    active_days: 18
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 194
+    pushes: 197
     distinct_repos: 8
-    pushes_per_repo: 24.2500
+    pushes_per_repo: 24.6250
     active_days: 54
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -162,6 +162,6 @@ repos:
 
 # EvanBacon
 
-194 pushes across 8 repositories on 54 active days in the last 90 days of public GitHub push activity.
+197 pushes across 8 repositories on 54 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/EvanBacon

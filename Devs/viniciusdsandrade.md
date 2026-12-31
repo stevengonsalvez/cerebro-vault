@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [31, 57, 78, 57, 48, 39, 21, 32, 13, 47, 21, 51, 28]
+pushes_per_week: [35, 60, 85, 43, 50, 41, 22, 28, 39, 28, 13, 72, 16]
 windows:
   "7d":
-    pushes: 42
+    pushes: 30
     distinct_repos: 6
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 151
+    pushes: 160
     distinct_repos: 9
-    active_days: 19
+    active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 523
+    pushes: 532
     distinct_repos: 23
-    active_days: 69
+    active_days: 70
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 7.5797
-  repo_per_active_day: 0.3333
+  push_per_day: 7.6000
+  repo_per_active_day: 0.3286
   not_owned_ratio: 0.0000
   basename_concentration: 0.0435
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 42
+    pushes: 30
     distinct_repos: 6
-    pushes_per_repo: 7.0000
+    pushes_per_repo: 5.0000
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 151
+    pushes: 160
     distinct_repos: 9
-    pushes_per_repo: 16.7778
-    active_days: 19
+    pushes_per_repo: 17.7778
+    active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 523
+    pushes: 532
     distinct_repos: 23
-    pushes_per_repo: 22.7391
-    active_days: 69
+    pushes_per_repo: 23.1304
+    active_days: 70
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 69 active days in 90d — pass"
+  - "activity: 70 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "lan-cameras-android"
@@ -133,6 +133,6 @@ repos:
 
 # viniciusdsandrade
 
-523 pushes across 23 repositories on 69 active days in the last 90 days of public GitHub push activity.
+532 pushes across 23 repositories on 70 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/viniciusdsandrade

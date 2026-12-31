@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "1320ae46b426dee5"
-pushes_per_week: [1, 2, 31, 29, 32, 19, 3, 2, 12, 13, 42, 2, 17]
+pushes_per_week: [3, 1, 30, 31, 30, 19, 4, 1, 14, 11, 42, 2, 23]
 windows:
   "7d":
-    pushes: 18
+    pushes: 23
     distinct_repos: 1
     active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 80
+    pushes: 83
     distinct_repos: 4
-    active_days: 19
+    active_days: 18
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 205
+    pushes: 211
     distinct_repos: 13
-    active_days: 51
+    active_days: 52
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.0196
-  repo_per_active_day: 0.2549
+  push_per_day: 4.0577
+  repo_per_active_day: 0.2500
   not_owned_ratio: 0.3846
   basename_concentration: 0.1538
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 18
+    pushes: 23
     distinct_repos: 1
-    pushes_per_repo: 18.0000
+    pushes_per_repo: 23.0000
     active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 80
+    pushes: 83
     distinct_repos: 4
-    pushes_per_repo: 20.0000
-    active_days: 19
+    pushes_per_repo: 20.7500
+    active_days: 18
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 205
+    pushes: 211
     distinct_repos: 13
-    pushes_per_repo: 15.7692
-    active_days: 51
+    pushes_per_repo: 16.2308
+    active_days: 52
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 51 active days in 90d — pass"
+  - "activity: 52 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pxpipe"
@@ -130,6 +130,6 @@ repos:
 
 # teamchong
 
-205 pushes across 13 repositories on 51 active days in the last 90 days of public GitHub push activity.
+211 pushes across 13 repositories on 52 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/teamchong

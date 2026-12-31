@@ -10,37 +10,37 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "06b6387dd3484f1c"
   - "c133b93b912dffd6"
-pushes_per_week: [35, 21, 21, 74, 61, 36, 17, 12, 66, 135, 211, 190, 54]
+pushes_per_week: [32, 23, 19, 91, 49, 32, 16, 23, 66, 145, 218, 170, 51]
 windows:
   "7d":
-    pushes: 84
+    pushes: 59
     distinct_repos: 12
-    active_days: 7
+    active_days: 6
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 623
+    pushes: 622
     distinct_repos: 16
-    active_days: 29
+    active_days: 28
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 933
+    pushes: 935
     distinct_repos: 23
-    active_days: 79
+    active_days: 78
     repos_not_owned: 7
     not_owned_basenames: 6
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 11.8101
-  repo_per_active_day: 0.2911
+  push_per_day: 11.9872
+  repo_per_active_day: 0.2949
   not_owned_ratio: 0.3043
   basename_concentration: 0.0870
   shapes: []
@@ -51,32 +51,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 84
+    pushes: 59
     distinct_repos: 12
-    pushes_per_repo: 7.0000
-    active_days: 7
+    pushes_per_repo: 4.9167
+    active_days: 6
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 623
+    pushes: 622
     distinct_repos: 16
-    pushes_per_repo: 38.9375
-    active_days: 29
+    pushes_per_repo: 38.8750
+    active_days: 28
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 933
+    pushes: 935
     distinct_repos: 23
-    pushes_per_repo: 40.5652
-    active_days: 79
+    pushes_per_repo: 40.6522
+    active_days: 78
     repos_not_owned: 7
     not_owned_basenames: 6
     not_owned_owners: 5
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 79 active days in 90d — pass"
+  - "activity: 78 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pi-roam-automation"
@@ -133,6 +133,6 @@ repos:
 
 # badlogic
 
-933 pushes across 23 repositories on 79 active days in the last 90 days of public GitHub push activity.
+935 pushes across 23 repositories on 78 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/badlogic

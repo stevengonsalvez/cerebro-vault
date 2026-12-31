@@ -11,29 +11,29 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4138778ebbc75ba6"
   - "c489e6fb5febf2ab"
   - "dae9f02535f7c22f"
-pushes_per_week: [6, 9, 6, 8, 10, 7, 4, 5, 30, 26, 3, 4, 14]
+pushes_per_week: [6, 13, 2, 12, 6, 7, 4, 5, 35, 21, 6, 7, 10]
 windows:
   "7d":
-    pushes: 15
-    distinct_repos: 6
-    active_days: 6
+    pushes: 14
+    distinct_repos: 4
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 72
-    distinct_repos: 13
-    active_days: 15
+    pushes: 66
+    distinct_repos: 12
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 132
+    pushes: 134
     distinct_repos: 25
     active_days: 31
     repos_not_owned: 0
@@ -41,7 +41,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.2581
+  push_per_day: 4.3226
   repo_per_active_day: 0.8065
   not_owned_ratio: 0.0000
   basename_concentration: 0.0400
@@ -53,25 +53,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 15
-    distinct_repos: 6
-    pushes_per_repo: 2.5000
-    active_days: 6
+    pushes: 14
+    distinct_repos: 4
+    pushes_per_repo: 3.5000
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 72
-    distinct_repos: 13
-    pushes_per_repo: 5.5385
-    active_days: 15
+    pushes: 66
+    distinct_repos: 12
+    pushes_per_repo: 5.5000
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 132
+    pushes: 134
     distinct_repos: 25
-    pushes_per_repo: 5.2800
+    pushes_per_repo: 5.3600
     active_days: 31
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -160,6 +160,6 @@ repos:
 
 # abhisheksharma2411
 
-132 pushes across 25 repositories on 31 active days in the last 90 days of public GitHub push activity.
+134 pushes across 25 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/abhisheksharma2411

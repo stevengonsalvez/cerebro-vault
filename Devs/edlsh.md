@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [5, 0, 4, 0, 14, 0, 2, 3, 2, 4, 9, 6, 12]
+pushes_per_week: [5, 0, 4, 2, 12, 0, 2, 3, 2, 4, 9, 7, 75]
 windows:
   "7d":
-    pushes: 12
-    distinct_repos: 7
-    active_days: 5
+    pushes: 75
+    distinct_repos: 6
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 31
+    pushes: 95
     distinct_repos: 9
     active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 61
+    pushes: 125
     distinct_repos: 10
     active_days: 22
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.7727
+  push_per_day: 5.6818
   repo_per_active_day: 0.4545
   not_owned_ratio: 0.0000
   basename_concentration: 0.1000
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 12
-    distinct_repos: 7
-    pushes_per_repo: 1.7143
-    active_days: 5
+    pushes: 75
+    distinct_repos: 6
+    pushes_per_repo: 12.5000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 31
+    pushes: 95
     distinct_repos: 9
-    pushes_per_repo: 3.4444
+    pushes_per_repo: 10.5556
     active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 61
+    pushes: 125
     distinct_repos: 10
-    pushes_per_repo: 6.1000
+    pushes_per_repo: 12.5000
     active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -147,6 +147,6 @@ repos:
 
 # edlsh
 
-61 pushes across 10 repositories on 22 active days in the last 90 days of public GitHub push activity.
+125 pushes across 10 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/edlsh

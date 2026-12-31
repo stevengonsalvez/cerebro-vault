@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [43, 45, 160, 120, 18, 42, 22, 17, 19, 3, 50, 67, 42]
+pushes_per_week: [34, 74, 138, 118, 18, 48, 13, 20, 14, 5, 48, 74, 68]
 windows:
   "7d":
-    pushes: 42
+    pushes: 74
     distinct_repos: 10
     active_days: 7
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "30d":
-    pushes: 164
+    pushes: 196
     distinct_repos: 14
-    active_days: 24
+    active_days: 23
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
   "90d":
-    pushes: 648
+    pushes: 672
     distinct_repos: 20
-    active_days: 72
+    active_days: 70
     repos_not_owned: 8
     not_owned_basenames: 6
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 9.0000
-  repo_per_active_day: 0.2778
+  push_per_day: 9.6000
+  repo_per_active_day: 0.2857
   not_owned_ratio: 0.4000
   basename_concentration: 0.1500
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 42
+    pushes: 74
     distinct_repos: 10
-    pushes_per_repo: 4.2000
+    pushes_per_repo: 7.4000
     active_days: 7
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "30d":
-    pushes: 164
+    pushes: 196
     distinct_repos: 14
-    pushes_per_repo: 11.7143
-    active_days: 24
+    pushes_per_repo: 14.0000
+    active_days: 23
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
   "90d":
-    pushes: 648
+    pushes: 672
     distinct_repos: 20
-    pushes_per_repo: 32.4000
-    active_days: 72
+    pushes_per_repo: 33.6000
+    active_days: 70
     repos_not_owned: 8
     not_owned_basenames: 6
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 72 active days in 90d — pass"
+  - "activity: 70 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "cwnu-fps"
@@ -129,6 +129,6 @@ repos:
 
 # Qiyuanqiii
 
-648 pushes across 20 repositories on 72 active days in the last 90 days of public GitHub push activity.
+672 pushes across 20 repositories on 70 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Qiyuanqiii

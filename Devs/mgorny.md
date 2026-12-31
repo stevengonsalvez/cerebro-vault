@@ -9,35 +9,35 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [40, 25, 26, 35, 14, 11, 11, 8, 19, 22, 19, 46, 9]
+pushes_per_week: [46, 22, 26, 32, 15, 12, 6, 10, 19, 21, 29, 36, 13]
 windows:
   "7d":
-    pushes: 13
-    distinct_repos: 8
+    pushes: 14
+    distinct_repos: 11
     active_days: 6
-    repos_not_owned: 5
-    not_owned_basenames: 5
-    not_owned_owners: 3
+    repos_not_owned: 8
+    not_owned_basenames: 8
+    not_owned_owners: 5
   "30d":
     pushes: 112
-    distinct_repos: 24
+    distinct_repos: 27
     active_days: 25
-    repos_not_owned: 18
-    not_owned_basenames: 17
-    not_owned_owners: 7
+    repos_not_owned: 21
+    not_owned_basenames: 20
+    not_owned_owners: 8
   "90d":
-    pushes: 285
+    pushes: 287
     distinct_repos: 66
     active_days: 72
     repos_not_owned: 48
-    not_owned_basenames: 43
-    not_owned_owners: 8
+    not_owned_basenames: 42
+    not_owned_owners: 9
 automation:
   state: "clear"
-  push_per_day: 3.9583
+  push_per_day: 3.9861
   repo_per_active_day: 0.9167
   not_owned_ratio: 0.7273
   basename_concentration: 0.0455
@@ -49,29 +49,29 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 13
-    distinct_repos: 8
-    pushes_per_repo: 1.6250
+    pushes: 14
+    distinct_repos: 11
+    pushes_per_repo: 1.2727
     active_days: 6
-    repos_not_owned: 5
-    not_owned_basenames: 5
-    not_owned_owners: 3
+    repos_not_owned: 8
+    not_owned_basenames: 8
+    not_owned_owners: 5
   "30d":
     pushes: 112
-    distinct_repos: 24
-    pushes_per_repo: 4.6667
+    distinct_repos: 27
+    pushes_per_repo: 4.1481
     active_days: 25
-    repos_not_owned: 18
-    not_owned_basenames: 17
-    not_owned_owners: 7
+    repos_not_owned: 21
+    not_owned_basenames: 20
+    not_owned_owners: 8
   "90d":
-    pushes: 285
+    pushes: 287
     distinct_repos: 66
-    pushes_per_repo: 4.3182
+    pushes_per_repo: 4.3485
     active_days: 72
     repos_not_owned: 48
-    not_owned_basenames: 43
-    not_owned_owners: 8
+    not_owned_basenames: 42
+    not_owned_owners: 9
 reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 72 active days in 90d — pass"
@@ -97,6 +97,6 @@ repos:
 
 # mgorny
 
-285 pushes across 66 repositories on 72 active days in the last 90 days of public GitHub push activity.
+287 pushes across 66 repositories on 72 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mgorny

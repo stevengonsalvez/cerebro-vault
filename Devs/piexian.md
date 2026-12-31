@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [49, 38, 13, 55, 14, 11, 4, 41, 34, 39, 97, 47, 57]
+pushes_per_week: [51, 39, 13, 52, 14, 9, 10, 43, 34, 45, 90, 44, 66]
 windows:
   "7d":
-    pushes: 65
-    distinct_repos: 11
+    pushes: 69
+    distinct_repos: 12
     active_days: 7
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "30d":
-    pushes: 255
+    pushes: 268
     distinct_repos: 27
-    active_days: 28
+    active_days: 29
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 1
   "90d":
-    pushes: 499
+    pushes: 510
     distinct_repos: 37
-    active_days: 77
+    active_days: 78
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.4805
-  repo_per_active_day: 0.4805
+  push_per_day: 6.5385
+  repo_per_active_day: 0.4744
   not_owned_ratio: 0.2162
   basename_concentration: 0.0541
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 65
-    distinct_repos: 11
-    pushes_per_repo: 5.9091
+    pushes: 69
+    distinct_repos: 12
+    pushes_per_repo: 5.7500
     active_days: 7
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "30d":
-    pushes: 255
+    pushes: 268
     distinct_repos: 27
-    pushes_per_repo: 9.4444
-    active_days: 28
+    pushes_per_repo: 9.9259
+    active_days: 29
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 1
   "90d":
-    pushes: 499
+    pushes: 510
     distinct_repos: 37
-    pushes_per_repo: 13.4865
-    active_days: 77
+    pushes_per_repo: 13.7838
+    active_days: 78
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 77 active days in 90d — pass"
+  - "activity: 78 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "astrbot_plugin_simple_long_memory"
@@ -147,6 +147,6 @@ repos:
 
 # piexian
 
-499 pushes across 37 repositories on 77 active days in the last 90 days of public GitHub push activity.
+510 pushes across 37 repositories on 78 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/piexian

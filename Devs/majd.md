@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "a48647989fcde575"
-pushes_per_week: [10, 1, 4, 1, 0, 7, 4, 0, 0, 0, 11, 3, 3]
+pushes_per_week: [5, 2, 3, 1, 0, 9, 2, 0, 0, 0, 11, 3, 4]
 windows:
   "7d":
-    pushes: 3
+    pushes: 4
     distinct_repos: 2
-    active_days: 1
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 17
+    pushes: 18
     distinct_repos: 2
-    active_days: 6
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 44
+    pushes: 40
     distinct_repos: 5
     active_days: 20
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.2000
+  push_per_day: 2.0000
   repo_per_active_day: 0.2500
   not_owned_ratio: 0.0000
   basename_concentration: 0.2000
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
+    pushes: 4
     distinct_repos: 2
-    pushes_per_repo: 1.5000
-    active_days: 1
+    pushes_per_repo: 2.0000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 17
+    pushes: 18
     distinct_repos: 2
-    pushes_per_repo: 8.5000
-    active_days: 6
+    pushes_per_repo: 9.0000
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 44
+    pushes: 40
     distinct_repos: 5
-    pushes_per_repo: 8.8000
+    pushes_per_repo: 8.0000
     active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -165,6 +165,6 @@ repos:
 
 # majd
 
-44 pushes across 5 repositories on 20 active days in the last 90 days of public GitHub push activity.
+40 pushes across 5 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/majd

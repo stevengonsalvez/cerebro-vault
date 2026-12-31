@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [22, 58, 35, 28, 18, 16, 19, 30, 54, 37, 42, 45, 28]
+pushes_per_week: [20, 53, 38, 30, 17, 16, 22, 32, 47, 48, 30, 48, 26]
 windows:
   "7d":
-    pushes: 37
-    distinct_repos: 4
-    active_days: 7
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 2
+    pushes: 30
+    distinct_repos: 3
+    active_days: 6
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
   "30d":
-    pushes: 173
+    pushes: 174
     distinct_repos: 16
-    active_days: 30
+    active_days: 29
     repos_not_owned: 12
     not_owned_basenames: 9
     not_owned_owners: 8
   "90d":
-    pushes: 432
-    distinct_repos: 25
-    active_days: 76
-    repos_not_owned: 18
+    pushes: 427
+    distinct_repos: 24
+    active_days: 75
+    repos_not_owned: 17
     not_owned_basenames: 9
-    not_owned_owners: 13
+    not_owned_owners: 12
 automation:
   state: "clear"
-  push_per_day: 5.6842
-  repo_per_active_day: 0.3289
-  not_owned_ratio: 0.7200
-  basename_concentration: 0.2800
+  push_per_day: 5.6933
+  repo_per_active_day: 0.3200
+  not_owned_ratio: 0.7083
+  basename_concentration: 0.2917
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 37
-    distinct_repos: 4
-    pushes_per_repo: 9.2500
-    active_days: 7
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 2
+    pushes: 30
+    distinct_repos: 3
+    pushes_per_repo: 10.0000
+    active_days: 6
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
   "30d":
-    pushes: 173
+    pushes: 174
     distinct_repos: 16
-    pushes_per_repo: 10.8125
-    active_days: 30
+    pushes_per_repo: 10.8750
+    active_days: 29
     repos_not_owned: 12
     not_owned_basenames: 9
     not_owned_owners: 8
   "90d":
-    pushes: 432
-    distinct_repos: 25
-    pushes_per_repo: 17.2800
-    active_days: 76
-    repos_not_owned: 18
+    pushes: 427
+    distinct_repos: 24
+    pushes_per_repo: 17.7917
+    active_days: 75
+    repos_not_owned: 17
     not_owned_basenames: 9
-    not_owned_owners: 13
+    not_owned_owners: 12
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 76 active days in 90d — pass"
+  - "activity: 75 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "fast-agent"
@@ -141,6 +141,6 @@ repos:
 
 # evalstate
 
-432 pushes across 25 repositories on 76 active days in the last 90 days of public GitHub push activity.
+427 pushes across 24 repositories on 75 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/evalstate

@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "406a85b388590eb0"
-pushes_per_week: [133, 41, 59, 117, 73, 20, 34, 134, 52, 42, 54, 59, 16]
+pushes_per_week: [126, 46, 62, 122, 57, 28, 35, 127, 54, 41, 63, 47, 17]
 windows:
   "7d":
-    pushes: 21
-    distinct_repos: 3
-    active_days: 4
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    pushes: 17
+    distinct_repos: 2
+    active_days: 3
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 205
+    pushes: 204
     distinct_repos: 25
-    active_days: 27
+    active_days: 26
     repos_not_owned: 25
     not_owned_basenames: 25
     not_owned_owners: 2
   "90d":
-    pushes: 834
+    pushes: 825
     distinct_repos: 67
-    active_days: 84
+    active_days: 83
     repos_not_owned: 65
     not_owned_basenames: 65
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 9.9286
-  repo_per_active_day: 0.7976
+  push_per_day: 9.9398
+  repo_per_active_day: 0.8072
   not_owned_ratio: 0.9701
   basename_concentration: 0.0149
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 21
-    distinct_repos: 3
-    pushes_per_repo: 7.0000
-    active_days: 4
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    pushes: 17
+    distinct_repos: 2
+    pushes_per_repo: 8.5000
+    active_days: 3
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 205
+    pushes: 204
     distinct_repos: 25
-    pushes_per_repo: 8.2000
-    active_days: 27
+    pushes_per_repo: 8.1600
+    active_days: 26
     repos_not_owned: 25
     not_owned_basenames: 25
     not_owned_owners: 2
   "90d":
-    pushes: 834
+    pushes: 825
     distinct_repos: 67
-    pushes_per_repo: 12.4478
-    active_days: 84
+    pushes_per_repo: 12.3134
+    active_days: 83
     repos_not_owned: 65
     not_owned_basenames: 65
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 84 active days in 90d — pass"
+  - "activity: 83 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "devoxx-demo"
@@ -129,6 +129,6 @@ repos:
 
 # johnsonr
 
-834 pushes across 67 repositories on 84 active days in the last 90 days of public GitHub push activity.
+825 pushes across 67 repositories on 83 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/johnsonr

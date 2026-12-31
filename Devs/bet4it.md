@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [27, 28, 30, 26, 9, 0, 8, 7, 0, 16, 14, 10, 12]
+pushes_per_week: [38, 21, 24, 27, 8, 3, 5, 7, 0, 16, 16, 8, 12]
 windows:
   "7d":
     pushes: 12
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 187
+    pushes: 185
     distinct_repos: 15
     active_days: 41
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.5610
+  push_per_day: 4.5122
   repo_per_active_day: 0.3659
   not_owned_ratio: 0.0000
   basename_concentration: 0.0667
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 187
+    pushes: 185
     distinct_repos: 15
-    pushes_per_repo: 12.4667
+    pushes_per_repo: 12.3333
     active_days: 41
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -166,6 +166,6 @@ repos:
 
 # bet4it
 
-187 pushes across 15 repositories on 41 active days in the last 90 days of public GitHub push activity.
+185 pushes across 15 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/bet4it

@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [30, 1, 4, 71, 102, 12, 14, 10, 42, 104, 55, 54, 1]
+pushes_per_week: [28, 2, 3, 88, 92, 11, 8, 22, 38, 117, 34, 54, 5]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 5
+    distinct_repos: 2
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 234
+    pushes: 238
     distinct_repos: 7
-    active_days: 15
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 500
-    distinct_repos: 13
+    pushes: 502
+    distinct_repos: 12
     active_days: 44
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 11.3636
-  repo_per_active_day: 0.2955
-  not_owned_ratio: 0.0769
-  basename_concentration: 0.0769
+  push_per_day: 11.4091
+  repo_per_active_day: 0.2727
+  not_owned_ratio: 0.0833
+  basename_concentration: 0.0833
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 5
+    distinct_repos: 2
+    pushes_per_repo: 2.5000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 234
+    pushes: 238
     distinct_repos: 7
-    pushes_per_repo: 33.4286
-    active_days: 15
+    pushes_per_repo: 34.0000
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 500
-    distinct_repos: 13
-    pushes_per_repo: 38.4615
+    pushes: 502
+    distinct_repos: 12
+    pushes_per_repo: 41.8333
     active_days: 44
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -129,6 +129,6 @@ repos:
 
 # maxeinstein-dev
 
-500 pushes across 13 repositories on 44 active days in the last 90 days of public GitHub push activity.
+502 pushes across 12 repositories on 44 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/maxeinstein-dev

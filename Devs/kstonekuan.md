@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "c5d31b731e2b133d"
-pushes_per_week: [22, 4, 6, 27, 9, 9, 29, 116, 57, 126, 307, 80, 71]
+pushes_per_week: [18, 4, 6, 35, 1, 9, 34, 124, 50, 157, 295, 56, 80]
 windows:
   "7d":
-    pushes: 76
+    pushes: 80
     distinct_repos: 7
-    active_days: 7
+    active_days: 6
     repos_not_owned: 7
     not_owned_basenames: 6
     not_owned_owners: 2
   "30d":
-    pushes: 601
+    pushes: 611
     distinct_repos: 18
-    active_days: 25
+    active_days: 26
     repos_not_owned: 15
     not_owned_basenames: 12
     not_owned_owners: 4
   "90d":
-    pushes: 863
+    pushes: 869
     distinct_repos: 19
     active_days: 63
     repos_not_owned: 16
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 13.6984
+  push_per_day: 13.7937
   repo_per_active_day: 0.3016
   not_owned_ratio: 0.8421
   basename_concentration: 0.1579
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 76
+    pushes: 80
     distinct_repos: 7
-    pushes_per_repo: 10.8571
-    active_days: 7
+    pushes_per_repo: 11.4286
+    active_days: 6
     repos_not_owned: 7
     not_owned_basenames: 6
     not_owned_owners: 2
   "30d":
-    pushes: 601
+    pushes: 611
     distinct_repos: 18
-    pushes_per_repo: 33.3889
-    active_days: 25
+    pushes_per_repo: 33.9444
+    active_days: 26
     repos_not_owned: 15
     not_owned_basenames: 12
     not_owned_owners: 4
   "90d":
-    pushes: 863
+    pushes: 869
     distinct_repos: 19
-    pushes_per_repo: 45.4211
+    pushes_per_repo: 45.7368
     active_days: 63
     repos_not_owned: 16
     not_owned_basenames: 13
@@ -151,6 +151,6 @@ repos:
 
 # kstonekuan
 
-863 pushes across 19 repositories on 63 active days in the last 90 days of public GitHub push activity.
+869 pushes across 19 repositories on 63 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kstonekuan

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "1c2c00360e1569ed"
-pushes_per_week: [38, 36, 56, 13, 15, 24, 2, 10, 12, 17, 9, 6, 4]
+pushes_per_week: [28, 48, 46, 14, 12, 24, 2, 12, 12, 16, 11, 3, 4]
 windows:
   "7d":
     pushes: 4
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 242
-    distinct_repos: 14
-    active_days: 59
+    pushes: 232
+    distinct_repos: 13
+    active_days: 58
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.1017
-  repo_per_active_day: 0.2373
-  not_owned_ratio: 0.0714
-  basename_concentration: 0.1429
+  push_per_day: 4.0000
+  repo_per_active_day: 0.2241
+  not_owned_ratio: 0.0769
+  basename_concentration: 0.1538
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 242
-    distinct_repos: 14
-    pushes_per_repo: 17.2857
-    active_days: 59
+    pushes: 232
+    distinct_repos: 13
+    pushes_per_repo: 17.8462
+    active_days: 58
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 59 active days in 90d — pass"
+  - "activity: 58 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "omnidiff"
@@ -158,6 +158,6 @@ repos:
 
 # ivankovic
 
-242 pushes across 14 repositories on 59 active days in the last 90 days of public GitHub push activity.
+232 pushes across 13 repositories on 58 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ivankovic

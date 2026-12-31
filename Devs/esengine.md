@@ -9,43 +9,43 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "b5590ec052a4f771"
-pushes_per_week: [413, 751, 681, 402, 189, 147, 128, 130, 483, 444, 314, 93, 4]
+pushes_per_week: [423, 813, 599, 428, 135, 148, 139, 168, 482, 424, 304, 64, 2]
 windows:
   "7d":
-    pushes: 6
+    pushes: 2
     distinct_repos: 1
-    active_days: 4
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 966
+    pushes: 944
     distinct_repos: 4
-    active_days: 26
+    active_days: 25
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 4179
+    pushes: 4129
     distinct_repos: 23
-    active_days: 86
+    active_days: 85
     repos_not_owned: 15
     not_owned_basenames: 3
     not_owned_owners: 15
 automation:
   state: "clear"
-  push_per_day: 48.5930
-  repo_per_active_day: 0.2674
+  push_per_day: 48.5765
+  repo_per_active_day: 0.2706
   not_owned_ratio: 0.6522
   basename_concentration: 0.6087
   shapes:
     - "high_push_rate"
     - "fork_farm"
   shape_evidence:
-    - "48.59 pushes per active day over 90d (4179 pushes / 86 active days), above the 15 review line"
+    - "48.58 pushes per active day over 90d (4129 pushes / 85 active days), above the 15 review line"
     - "basename concentration 0.6087 (14 of 23 repos share one basename), 15 not owned across 3 basenames"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
@@ -67,32 +67,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 6
+    pushes: 2
     distinct_repos: 1
-    pushes_per_repo: 6.0000
-    active_days: 4
+    pushes_per_repo: 2.0000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 966
+    pushes: 944
     distinct_repos: 4
-    pushes_per_repo: 241.5000
-    active_days: 26
+    pushes_per_repo: 236.0000
+    active_days: 25
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 4179
+    pushes: 4129
     distinct_repos: 23
-    pushes_per_repo: 181.6957
-    active_days: 86
+    pushes_per_repo: 179.5217
+    active_days: 85
     repos_not_owned: 15
     not_owned_basenames: 3
     not_owned_owners: 15
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 86 active days in 90d — pass"
+  - "activity: 85 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "estella"
@@ -165,6 +165,6 @@ repos:
 
 # esengine
 
-4179 pushes across 23 repositories on 86 active days in the last 90 days of public GitHub push activity.
+4129 pushes across 23 repositories on 85 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/esengine

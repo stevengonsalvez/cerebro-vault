@@ -10,40 +10,40 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "c489e6fb5febf2ab"
   - "edb3a626875732de"
-pushes_per_week: [24, 46, 14, 12, 11, 15, 6, 22, 11, 19, 33, 42, 28]
+pushes_per_week: [22, 41, 15, 10, 10, 15, 6, 26, 9, 24, 32, 37, 49]
 windows:
   "7d":
-    pushes: 34
-    distinct_repos: 7
-    active_days: 7
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
+    pushes: 49
+    distinct_repos: 12
+    active_days: 6
+    repos_not_owned: 6
+    not_owned_basenames: 3
+    not_owned_owners: 5
   "30d":
-    pushes: 128
-    distinct_repos: 20
-    active_days: 30
-    repos_not_owned: 5
-    not_owned_basenames: 5
-    not_owned_owners: 2
+    pushes: 147
+    distinct_repos: 25
+    active_days: 29
+    repos_not_owned: 9
+    not_owned_basenames: 6
+    not_owned_owners: 5
   "90d":
-    pushes: 283
-    distinct_repos: 51
-    active_days: 72
-    repos_not_owned: 11
+    pushes: 296
+    distinct_repos: 50
+    active_days: 71
+    repos_not_owned: 14
     not_owned_basenames: 11
-    not_owned_owners: 2
+    not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 3.9306
-  repo_per_active_day: 0.7083
-  not_owned_ratio: 0.2157
-  basename_concentration: 0.0392
+  push_per_day: 4.1690
+  repo_per_active_day: 0.7042
+  not_owned_ratio: 0.2800
+  basename_concentration: 0.1000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -52,32 +52,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 34
-    distinct_repos: 7
-    pushes_per_repo: 4.8571
-    active_days: 7
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
+    pushes: 49
+    distinct_repos: 12
+    pushes_per_repo: 4.0833
+    active_days: 6
+    repos_not_owned: 6
+    not_owned_basenames: 3
+    not_owned_owners: 5
   "30d":
-    pushes: 128
-    distinct_repos: 20
-    pushes_per_repo: 6.4000
-    active_days: 30
-    repos_not_owned: 5
-    not_owned_basenames: 5
-    not_owned_owners: 2
+    pushes: 147
+    distinct_repos: 25
+    pushes_per_repo: 5.8800
+    active_days: 29
+    repos_not_owned: 9
+    not_owned_basenames: 6
+    not_owned_owners: 5
   "90d":
-    pushes: 283
-    distinct_repos: 51
-    pushes_per_repo: 5.5490
-    active_days: 72
-    repos_not_owned: 11
+    pushes: 296
+    distinct_repos: 50
+    pushes_per_repo: 5.9200
+    active_days: 71
+    repos_not_owned: 14
     not_owned_basenames: 11
-    not_owned_owners: 2
+    not_owned_owners: 5
 reasons:
   - "provenance: 3 vault signal(s) — pass"
-  - "activity: 72 active days in 90d — pass"
+  - "activity: 71 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Awesome-Astron-Workflow"
@@ -139,6 +139,6 @@ repos:
 
 # FenjuFu
 
-283 pushes across 51 repositories on 72 active days in the last 90 days of public GitHub push activity.
+296 pushes across 50 repositories on 71 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/FenjuFu

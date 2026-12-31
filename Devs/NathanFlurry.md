@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "335e94a0914635a1"
-pushes_per_week: [52, 85, 37, 69, 48, 30, 20, 24, 6, 50, 1, 5, 1]
+pushes_per_week: [59, 70, 37, 77, 55, 31, 7, 23, 13, 41, 1, 6, 0]
 windows:
   "7d":
-    pushes: 6
-    distinct_repos: 1
-    active_days: 2
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 60
-    distinct_repos: 7
-    active_days: 11
-    repos_not_owned: 7
-    not_owned_basenames: 7
+    pushes: 59
+    distinct_repos: 6
+    active_days: 10
+    repos_not_owned: 6
+    not_owned_basenames: 6
     not_owned_owners: 1
   "90d":
-    pushes: 428
+    pushes: 420
     distinct_repos: 20
-    active_days: 54
+    active_days: 53
     repos_not_owned: 19
     not_owned_basenames: 19
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 7.9259
-  repo_per_active_day: 0.3704
+  push_per_day: 7.9245
+  repo_per_active_day: 0.3774
   not_owned_ratio: 0.9500
   basename_concentration: 0.0500
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 6
-    distinct_repos: 1
-    pushes_per_repo: 6.0000
-    active_days: 2
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 60
-    distinct_repos: 7
-    pushes_per_repo: 8.5714
-    active_days: 11
-    repos_not_owned: 7
-    not_owned_basenames: 7
+    pushes: 59
+    distinct_repos: 6
+    pushes_per_repo: 9.8333
+    active_days: 10
+    repos_not_owned: 6
+    not_owned_basenames: 6
     not_owned_owners: 1
   "90d":
-    pushes: 428
+    pushes: 420
     distinct_repos: 20
-    pushes_per_repo: 21.4000
-    active_days: 54
+    pushes_per_repo: 21.0000
+    active_days: 53
     repos_not_owned: 19
     not_owned_basenames: 19
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 54 active days in 90d — pass"
+  - "activity: 53 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "VisualProgrammingLanguage"
@@ -137,6 +137,6 @@ repos:
 
 # NathanFlurry
 
-428 pushes across 20 repositories on 54 active days in the last 90 days of public GitHub push activity.
+420 pushes across 20 repositories on 53 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/NathanFlurry

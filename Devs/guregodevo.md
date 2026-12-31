@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "6725a773cbcfd0fd"
-pushes_per_week: [49, 28, 9, 90, 89, 74, 32, 25, 104, 82, 107, 169, 87]
+pushes_per_week: [41, 27, 9, 140, 48, 84, 14, 34, 124, 60, 99, 174, 82]
 windows:
   "7d":
-    pushes: 104
+    pushes: 87
     distinct_repos: 2
-    active_days: 5
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 517
+    pushes: 513
     distinct_repos: 5
-    active_days: 27
+    active_days: 26
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 945
+    pushes: 936
     distinct_repos: 11
-    active_days: 75
+    active_days: 74
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 12.6000
-  repo_per_active_day: 0.1467
+  push_per_day: 12.6486
+  repo_per_active_day: 0.1486
   not_owned_ratio: 0.0000
   basename_concentration: 0.0909
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 104
+    pushes: 87
     distinct_repos: 2
-    pushes_per_repo: 52.0000
-    active_days: 5
+    pushes_per_repo: 43.5000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 517
+    pushes: 513
     distinct_repos: 5
-    pushes_per_repo: 103.4000
-    active_days: 27
+    pushes_per_repo: 102.6000
+    active_days: 26
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 945
+    pushes: 936
     distinct_repos: 11
-    pushes_per_repo: 85.9091
-    active_days: 75
+    pushes_per_repo: 85.0909
+    active_days: 74
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 75 active days in 90d — pass"
+  - "activity: 74 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "memdoor"
@@ -153,6 +153,6 @@ repos:
 
 # guregodevo
 
-945 pushes across 11 repositories on 75 active days in the last 90 days of public GitHub push activity.
+936 pushes across 11 repositories on 74 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/guregodevo

@@ -9,14 +9,14 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "deec1081721e2a55"
-pushes_per_week: [4, 12, 15, 4, 0, 4, 13, 4, 7, 6, 36, 16, 3]
+pushes_per_week: [6, 9, 16, 1, 0, 5, 14, 4, 5, 9, 40, 9, 4]
 windows:
   "7d":
     pushes: 4
-    distinct_repos: 3
+    distinct_repos: 2
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 124
+    pushes: 122
     distinct_repos: 17
     active_days: 44
     repos_not_owned: 7
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.8182
+  push_per_day: 2.7727
   repo_per_active_day: 0.3864
   not_owned_ratio: 0.4118
   basename_concentration: 0.1176
@@ -50,8 +50,8 @@ automation:
 facets:
   "7d":
     pushes: 4
-    distinct_repos: 3
-    pushes_per_repo: 1.3333
+    distinct_repos: 2
+    pushes_per_repo: 2.0000
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 124
+    pushes: 122
     distinct_repos: 17
-    pushes_per_repo: 7.2941
+    pushes_per_repo: 7.1765
     active_days: 44
     repos_not_owned: 7
     not_owned_basenames: 5
@@ -140,6 +140,6 @@ repos:
 
 # goncalossilva
 
-124 pushes across 17 repositories on 44 active days in the last 90 days of public GitHub push activity.
+122 pushes across 17 repositories on 44 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/goncalossilva

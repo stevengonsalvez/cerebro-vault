@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [2, 30, 28, 9, 15, 22, 14, 12, 13, 34, 4, 7, 0]
+pushes_per_week: [2, 32, 27, 8, 16, 22, 15, 15, 8, 34, 4, 7, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 45
-    distinct_repos: 9
-    active_days: 9
+    pushes: 46
+    distinct_repos: 10
+    active_days: 10
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 190
-    distinct_repos: 30
-    active_days: 48
+    pushes: 191
+    distinct_repos: 31
+    active_days: 49
     repos_not_owned: 11
     not_owned_basenames: 11
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.9583
-  repo_per_active_day: 0.6250
-  not_owned_ratio: 0.3667
-  basename_concentration: 0.0667
+  push_per_day: 3.8980
+  repo_per_active_day: 0.6327
+  not_owned_ratio: 0.3548
+  basename_concentration: 0.0645
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 45
-    distinct_repos: 9
-    pushes_per_repo: 5.0000
-    active_days: 9
+    pushes: 46
+    distinct_repos: 10
+    pushes_per_repo: 4.6000
+    active_days: 10
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 190
-    distinct_repos: 30
-    pushes_per_repo: 6.3333
-    active_days: 48
+    pushes: 191
+    distinct_repos: 31
+    pushes_per_repo: 6.1613
+    active_days: 49
     repos_not_owned: 11
     not_owned_basenames: 11
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 48 active days in 90d — pass"
+  - "activity: 49 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "herdr-sbx-plugin"
@@ -133,6 +133,6 @@ repos:
 
 # dirien
 
-190 pushes across 30 repositories on 48 active days in the last 90 days of public GitHub push activity.
+191 pushes across 31 repositories on 49 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/dirien

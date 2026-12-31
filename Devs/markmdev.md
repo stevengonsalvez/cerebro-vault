@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [0, 0, 1, 0, 0, 0, 0, 2, 25, 2, 2, 21, 10]
+pushes_per_week: [0, 0, 1, 0, 0, 0, 0, 2, 25, 2, 3, 20, 15]
 windows:
   "7d":
-    pushes: 10
+    pushes: 15
     distinct_repos: 2
     active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 59
+    pushes: 64
     distinct_repos: 11
     active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 63
+    pushes: 68
     distinct_repos: 13
     active_days: 15
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.2000
+  push_per_day: 4.5333
   repo_per_active_day: 0.8667
   not_owned_ratio: 0.0000
   basename_concentration: 0.0769
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 10
+    pushes: 15
     distinct_repos: 2
-    pushes_per_repo: 5.0000
+    pushes_per_repo: 7.5000
     active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 59
+    pushes: 64
     distinct_repos: 11
-    pushes_per_repo: 5.3636
+    pushes_per_repo: 5.8182
     active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 63
+    pushes: 68
     distinct_repos: 13
-    pushes_per_repo: 4.8462
+    pushes_per_repo: 5.2308
     active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -134,6 +134,6 @@ repos:
 
 # markmdev
 
-63 pushes across 13 repositories on 15 active days in the last 90 days of public GitHub push activity.
+68 pushes across 13 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/markmdev

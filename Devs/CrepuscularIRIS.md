@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4f795faf4eede06c"
-pushes_per_week: [24, 34, 171, 266, 52, 35, 27, 26, 39, 111, 98, 25, 103]
+pushes_per_week: [24, 46, 206, 232, 36, 34, 29, 21, 60, 101, 91, 30, 96]
 windows:
   "7d":
-    pushes: 106
+    pushes: 105
     distinct_repos: 7
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 364
+    pushes: 359
     distinct_repos: 9
     active_days: 30
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 1011
+    pushes: 1006
     distinct_repos: 14
     active_days: 85
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 11.8941
+  push_per_day: 11.8353
   repo_per_active_day: 0.1647
   not_owned_ratio: 0.0000
   basename_concentration: 0.0714
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 106
+    pushes: 105
     distinct_repos: 7
-    pushes_per_repo: 15.1429
+    pushes_per_repo: 15.0000
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 364
+    pushes: 359
     distinct_repos: 9
-    pushes_per_repo: 40.4444
+    pushes_per_repo: 39.8889
     active_days: 30
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 1011
+    pushes: 1006
     distinct_repos: 14
-    pushes_per_repo: 72.2143
+    pushes_per_repo: 71.8571
     active_days: 85
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -173,6 +173,6 @@ repos:
 
 # CrepuscularIRIS
 
-1011 pushes across 14 repositories on 85 active days in the last 90 days of public GitHub push activity.
+1006 pushes across 14 repositories on 85 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/CrepuscularIRIS

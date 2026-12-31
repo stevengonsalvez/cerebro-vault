@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 9, 7]
+pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 11, 7]
 windows:
   "7d":
-    pushes: 14
+    pushes: 9
     distinct_repos: 1
-    active_days: 5
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 19
+    pushes: 21
     distinct_repos: 1
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 19
+    pushes: 21
     distinct_repos: 1
     active_days: 7
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.7143
+  push_per_day: 3.0000
   repo_per_active_day: 0.1429
   not_owned_ratio: 0.0000
   basename_concentration: 1.0000
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 14
+    pushes: 9
     distinct_repos: 1
-    pushes_per_repo: 14.0000
-    active_days: 5
+    pushes_per_repo: 9.0000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 19
+    pushes: 21
     distinct_repos: 1
-    pushes_per_repo: 19.0000
+    pushes_per_repo: 21.0000
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 19
+    pushes: 21
     distinct_repos: 1
-    pushes_per_repo: 19.0000
+    pushes_per_repo: 21.0000
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -112,6 +112,6 @@ repos:
 
 # AlazBatu
 
-19 pushes across 1 repository on 7 active days in the last 90 days of public GitHub push activity.
+21 pushes across 1 repository on 7 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AlazBatu

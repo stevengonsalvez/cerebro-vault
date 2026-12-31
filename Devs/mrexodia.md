@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [11, 10, 20, 21, 2, 14, 2, 13, 25, 40, 13, 12, 13]
+pushes_per_week: [11, 5, 21, 21, 1, 14, 2, 13, 34, 31, 13, 12, 18]
 windows:
   "7d":
-    pushes: 14
-    distinct_repos: 10
+    pushes: 18
+    distinct_repos: 13
     active_days: 6
-    repos_not_owned: 7
-    not_owned_basenames: 7
-    not_owned_owners: 3
+    repos_not_owned: 9
+    not_owned_basenames: 8
+    not_owned_owners: 4
   "30d":
-    pushes: 81
-    distinct_repos: 33
+    pushes: 84
+    distinct_repos: 35
     active_days: 25
-    repos_not_owned: 19
-    not_owned_basenames: 18
+    repos_not_owned: 21
+    not_owned_basenames: 20
     not_owned_owners: 6
   "90d":
     pushes: 196
-    distinct_repos: 50
+    distinct_repos: 51
     active_days: 56
-    repos_not_owned: 24
-    not_owned_basenames: 22
+    repos_not_owned: 25
+    not_owned_basenames: 23
     not_owned_owners: 8
 automation:
   state: "clear"
   push_per_day: 3.5000
-  repo_per_active_day: 0.8929
-  not_owned_ratio: 0.4800
-  basename_concentration: 0.0600
+  repo_per_active_day: 0.9107
+  not_owned_ratio: 0.4902
+  basename_concentration: 0.0588
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,28 +49,28 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 14
-    distinct_repos: 10
-    pushes_per_repo: 1.4000
+    pushes: 18
+    distinct_repos: 13
+    pushes_per_repo: 1.3846
     active_days: 6
-    repos_not_owned: 7
-    not_owned_basenames: 7
-    not_owned_owners: 3
+    repos_not_owned: 9
+    not_owned_basenames: 8
+    not_owned_owners: 4
   "30d":
-    pushes: 81
-    distinct_repos: 33
-    pushes_per_repo: 2.4545
+    pushes: 84
+    distinct_repos: 35
+    pushes_per_repo: 2.4000
     active_days: 25
-    repos_not_owned: 19
-    not_owned_basenames: 18
+    repos_not_owned: 21
+    not_owned_basenames: 20
     not_owned_owners: 6
   "90d":
     pushes: 196
-    distinct_repos: 50
-    pushes_per_repo: 3.9200
+    distinct_repos: 51
+    pushes_per_repo: 3.8431
     active_days: 56
-    repos_not_owned: 24
-    not_owned_basenames: 22
+    repos_not_owned: 25
+    not_owned_basenames: 23
     not_owned_owners: 8
 reasons:
   - "provenance: 1 vault signal(s) — pass"
@@ -145,6 +145,6 @@ repos:
 
 # mrexodia
 
-196 pushes across 50 repositories on 56 active days in the last 90 days of public GitHub push activity.
+196 pushes across 51 repositories on 56 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mrexodia

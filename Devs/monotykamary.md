@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [106, 153, 219, 105, 81, 25, 39, 43, 30, 24, 133, 92, 47]
+pushes_per_week: [96, 232, 122, 116, 63, 27, 33, 46, 28, 32, 134, 90, 51]
 windows:
   "7d":
-    pushes: 52
-    distinct_repos: 17
+    pushes: 57
+    distinct_repos: 16
     active_days: 7
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 2
   "30d":
-    pushes: 315
+    pushes: 322
     distinct_repos: 56
     active_days: 30
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
   "90d":
-    pushes: 1097
-    distinct_repos: 136
-    active_days: 87
-    repos_not_owned: 20
-    not_owned_basenames: 13
-    not_owned_owners: 10
+    pushes: 1070
+    distinct_repos: 135
+    active_days: 86
+    repos_not_owned: 19
+    not_owned_basenames: 12
+    not_owned_owners: 9
 automation:
   state: "clear"
-  push_per_day: 12.6092
-  repo_per_active_day: 1.5632
-  not_owned_ratio: 0.1471
-  basename_concentration: 0.0441
+  push_per_day: 12.4419
+  repo_per_active_day: 1.5698
+  not_owned_ratio: 0.1407
+  basename_concentration: 0.0444
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 52
-    distinct_repos: 17
-    pushes_per_repo: 3.0588
+    pushes: 57
+    distinct_repos: 16
+    pushes_per_repo: 3.5625
     active_days: 7
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 2
   "30d":
-    pushes: 315
+    pushes: 322
     distinct_repos: 56
-    pushes_per_repo: 5.6250
+    pushes_per_repo: 5.7500
     active_days: 30
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
   "90d":
-    pushes: 1097
-    distinct_repos: 136
-    pushes_per_repo: 8.0662
-    active_days: 87
-    repos_not_owned: 20
-    not_owned_basenames: 13
-    not_owned_owners: 10
+    pushes: 1070
+    distinct_repos: 135
+    pushes_per_repo: 7.9259
+    active_days: 86
+    repos_not_owned: 19
+    not_owned_basenames: 12
+    not_owned_owners: 9
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 87 active days in 90d — pass"
+  - "activity: 86 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "gdp-wired"
@@ -136,6 +136,6 @@ repos:
 
 # monotykamary
 
-1097 pushes across 136 repositories on 87 active days in the last 90 days of public GitHub push activity.
+1070 pushes across 135 repositories on 86 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/monotykamary

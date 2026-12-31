@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [20, 42, 0, 0, 0, 0, 0, 0, 0, 0, 0, 13, 36]
+pushes_per_week: [22, 40, 0, 0, 0, 0, 0, 0, 0, 0, 0, 18, 39]
 windows:
   "7d":
-    pushes: 36
-    distinct_repos: 21
+    pushes: 43
+    distinct_repos: 23
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 49
-    distinct_repos: 22
+    pushes: 57
+    distinct_repos: 25
     active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 111
-    distinct_repos: 26
+    pushes: 119
+    distinct_repos: 29
     active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.1667
-  repo_per_active_day: 1.4444
+  push_per_day: 6.6111
+  repo_per_active_day: 1.6111
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0385
+  basename_concentration: 0.0345
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 36
-    distinct_repos: 21
-    pushes_per_repo: 1.7143
+    pushes: 43
+    distinct_repos: 23
+    pushes_per_repo: 1.8696
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 49
-    distinct_repos: 22
-    pushes_per_repo: 2.2273
+    pushes: 57
+    distinct_repos: 25
+    pushes_per_repo: 2.2800
     active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 111
-    distinct_repos: 26
-    pushes_per_repo: 4.2692
+    pushes: 119
+    distinct_repos: 29
+    pushes_per_repo: 4.1034
     active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -135,6 +135,6 @@ repos:
 
 # mitre88
 
-111 pushes across 26 repositories on 18 active days in the last 90 days of public GitHub push activity.
+119 pushes across 29 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mitre88

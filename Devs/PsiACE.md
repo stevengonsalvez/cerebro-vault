@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [81, 49, 54, 14, 11, 34, 56, 7, 83, 29, 23, 29, 32]
+pushes_per_week: [79, 42, 56, 13, 9, 43, 47, 18, 78, 23, 32, 22, 32]
 windows:
   "7d":
-    pushes: 39
+    pushes: 35
     distinct_repos: 11
-    active_days: 7
+    active_days: 6
     repos_not_owned: 10
     not_owned_basenames: 9
     not_owned_owners: 6
   "30d":
-    pushes: 171
+    pushes: 170
     distinct_repos: 14
-    active_days: 25
+    active_days: 24
     repos_not_owned: 11
     not_owned_basenames: 10
     not_owned_owners: 7
   "90d":
-    pushes: 502
-    distinct_repos: 20
-    active_days: 72
+    pushes: 494
+    distinct_repos: 19
+    active_days: 71
     repos_not_owned: 14
     not_owned_basenames: 13
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 6.9722
-  repo_per_active_day: 0.2778
-  not_owned_ratio: 0.7000
-  basename_concentration: 0.1000
+  push_per_day: 6.9577
+  repo_per_active_day: 0.2676
+  not_owned_ratio: 0.7368
+  basename_concentration: 0.1053
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 39
+    pushes: 35
     distinct_repos: 11
-    pushes_per_repo: 3.5455
-    active_days: 7
+    pushes_per_repo: 3.1818
+    active_days: 6
     repos_not_owned: 10
     not_owned_basenames: 9
     not_owned_owners: 6
   "30d":
-    pushes: 171
+    pushes: 170
     distinct_repos: 14
-    pushes_per_repo: 12.2143
-    active_days: 25
+    pushes_per_repo: 12.1429
+    active_days: 24
     repos_not_owned: 11
     not_owned_basenames: 10
     not_owned_owners: 7
   "90d":
-    pushes: 502
-    distinct_repos: 20
-    pushes_per_repo: 25.1000
-    active_days: 72
+    pushes: 494
+    distinct_repos: 19
+    pushes_per_repo: 26.0000
+    active_days: 71
     repos_not_owned: 14
     not_owned_basenames: 13
     not_owned_owners: 7
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 72 active days in 90d — pass"
+  - "activity: 71 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "databend-internals"
@@ -156,6 +156,6 @@ repos:
 
 # PsiACE
 
-502 pushes across 20 repositories on 72 active days in the last 90 days of public GitHub push activity.
+494 pushes across 19 repositories on 71 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/PsiACE

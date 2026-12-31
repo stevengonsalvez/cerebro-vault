@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [9, 4, 6, 37, 4, 18, 3, 3, 4, 3, 12, 11, 1]
+pushes_per_week: [8, 4, 6, 37, 6, 16, 3, 4, 3, 3, 12, 11, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 115
-    distinct_repos: 10
-    active_days: 41
+    pushes: 114
+    distinct_repos: 9
+    active_days: 40
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.8049
-  repo_per_active_day: 0.2439
-  not_owned_ratio: 0.2000
-  basename_concentration: 0.2000
+  push_per_day: 2.8500
+  repo_per_active_day: 0.2250
+  not_owned_ratio: 0.2222
+  basename_concentration: 0.2222
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 115
-    distinct_repos: 10
-    pushes_per_repo: 11.5000
-    active_days: 41
+    pushes: 114
+    distinct_repos: 9
+    pushes_per_repo: 12.6667
+    active_days: 40
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "argo"
@@ -164,6 +164,6 @@ repos:
 
 # gigioneggiando
 
-115 pushes across 10 repositories on 41 active days in the last 90 days of public GitHub push activity.
+114 pushes across 9 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/gigioneggiando

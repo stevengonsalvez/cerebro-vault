@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [0, 16, 7, 11, 7, 9, 5, 6, 6, 7, 6, 10, 5]
+pushes_per_week: [0, 16, 11, 11, 3, 10, 4, 8, 5, 6, 7, 10, 5]
 windows:
   "7d":
-    pushes: 8
-    distinct_repos: 5
-    active_days: 4
-    repos_not_owned: 4
+    pushes: 6
+    distinct_repos: 3
+    active_days: 3
+    repos_not_owned: 3
     not_owned_basenames: 2
-    not_owned_owners: 4
+    not_owned_owners: 3
   "30d":
-    pushes: 31
+    pushes: 32
     distinct_repos: 8
     active_days: 14
     repos_not_owned: 5
     not_owned_basenames: 3
     not_owned_owners: 4
   "90d":
-    pushes: 95
+    pushes: 96
     distinct_repos: 19
     active_days: 45
     repos_not_owned: 13
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 10
 automation:
   state: "clear"
-  push_per_day: 2.1111
+  push_per_day: 2.1333
   repo_per_active_day: 0.4222
   not_owned_ratio: 0.6842
   basename_concentration: 0.4211
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 8
-    distinct_repos: 5
-    pushes_per_repo: 1.6000
-    active_days: 4
-    repos_not_owned: 4
+    pushes: 6
+    distinct_repos: 3
+    pushes_per_repo: 2.0000
+    active_days: 3
+    repos_not_owned: 3
     not_owned_basenames: 2
-    not_owned_owners: 4
+    not_owned_owners: 3
   "30d":
-    pushes: 31
+    pushes: 32
     distinct_repos: 8
-    pushes_per_repo: 3.8750
+    pushes_per_repo: 4.0000
     active_days: 14
     repos_not_owned: 5
     not_owned_basenames: 3
     not_owned_owners: 4
   "90d":
-    pushes: 95
+    pushes: 96
     distinct_repos: 19
-    pushes_per_repo: 5.0000
+    pushes_per_repo: 5.0526
     active_days: 45
     repos_not_owned: 13
     not_owned_basenames: 7
@@ -129,6 +129,6 @@ repos:
 
 # git-hulk
 
-95 pushes across 19 repositories on 45 active days in the last 90 days of public GitHub push activity.
+96 pushes across 19 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/git-hulk

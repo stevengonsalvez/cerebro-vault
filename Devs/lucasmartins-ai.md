@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
-pushes_per_week: [18, 37, 38, 58, 7, 15, 4, 10, 4, 9, 3, 0, 13]
+pushes_per_week: [15, 36, 38, 61, 5, 14, 5, 9, 5, 8, 3, 0, 14]
 windows:
   "7d":
-    pushes: 13
+    pushes: 14
     distinct_repos: 4
     active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 29
+    pushes: 30
     distinct_repos: 9
     active_days: 9
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 216
+    pushes: 213
     distinct_repos: 22
-    active_days: 46
+    active_days: 45
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 4.6957
-  repo_per_active_day: 0.4783
+  push_per_day: 4.7333
+  repo_per_active_day: 0.4889
   not_owned_ratio: 0.1364
   basename_concentration: 0.1364
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 13
+    pushes: 14
     distinct_repos: 4
-    pushes_per_repo: 3.2500
+    pushes_per_repo: 3.5000
     active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 29
+    pushes: 30
     distinct_repos: 9
-    pushes_per_repo: 3.2222
+    pushes_per_repo: 3.3333
     active_days: 9
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 216
+    pushes: 213
     distinct_repos: 22
-    pushes_per_repo: 9.8182
-    active_days: 46
+    pushes_per_repo: 9.6818
+    active_days: 45
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 46 active days in 90d — pass"
+  - "activity: 45 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "theONEBOT"
@@ -203,6 +203,6 @@ repos:
 
 # lucasmartins-ai
 
-216 pushes across 22 repositories on 46 active days in the last 90 days of public GitHub push activity.
+213 pushes across 22 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/lucasmartins-ai

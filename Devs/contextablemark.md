@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [15, 12, 45, 64, 16, 18, 11, 4, 25, 28, 18, 30, 8]
+pushes_per_week: [15, 14, 49, 53, 18, 18, 10, 6, 30, 21, 19, 29, 10]
 windows:
   "7d":
-    pushes: 8
-    distinct_repos: 4
+    pushes: 10
+    distinct_repos: 5
     active_days: 3
-    repos_not_owned: 4
+    repos_not_owned: 5
     not_owned_basenames: 2
-    not_owned_owners: 4
+    not_owned_owners: 5
   "30d":
     pushes: 98
-    distinct_repos: 21
-    active_days: 24
-    repos_not_owned: 16
+    distinct_repos: 22
+    active_days: 25
+    repos_not_owned: 17
     not_owned_basenames: 3
-    not_owned_owners: 16
+    not_owned_owners: 17
   "90d":
-    pushes: 294
+    pushes: 292
     distinct_repos: 35
     active_days: 67
     repos_not_owned: 29
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 25
 automation:
   state: "clear"
-  push_per_day: 4.3881
+  push_per_day: 4.3582
   repo_per_active_day: 0.5224
   not_owned_ratio: 0.8286
   basename_concentration: 0.5429
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 8
-    distinct_repos: 4
+    pushes: 10
+    distinct_repos: 5
     pushes_per_repo: 2.0000
     active_days: 3
-    repos_not_owned: 4
+    repos_not_owned: 5
     not_owned_basenames: 2
-    not_owned_owners: 4
+    not_owned_owners: 5
   "30d":
     pushes: 98
-    distinct_repos: 21
-    pushes_per_repo: 4.6667
-    active_days: 24
-    repos_not_owned: 16
+    distinct_repos: 22
+    pushes_per_repo: 4.4545
+    active_days: 25
+    repos_not_owned: 17
     not_owned_basenames: 3
-    not_owned_owners: 16
+    not_owned_owners: 17
   "90d":
-    pushes: 294
+    pushes: 292
     distinct_repos: 35
-    pushes_per_repo: 8.4000
+    pushes_per_repo: 8.3429
     active_days: 67
     repos_not_owned: 29
     not_owned_basenames: 8
@@ -132,6 +132,6 @@ repos:
 
 # contextablemark
 
-294 pushes across 35 repositories on 67 active days in the last 90 days of public GitHub push activity.
+292 pushes across 35 repositories on 67 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/contextablemark

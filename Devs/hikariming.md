@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [38, 33, 10, 24, 41, 23, 52, 12, 0, 4, 17, 6, 28]
+pushes_per_week: [13, 34, 7, 26, 39, 30, 50, 7, 2, 2, 17, 14, 21]
 windows:
   "7d":
-    pushes: 28
+    pushes: 29
     distinct_repos: 7
-    active_days: 5
+    active_days: 6
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
   "30d":
-    pushes: 55
+    pushes: 56
     distinct_repos: 10
-    active_days: 10
+    active_days: 11
     repos_not_owned: 7
     not_owned_basenames: 3
     not_owned_owners: 6
   "90d":
-    pushes: 288
-    distinct_repos: 22
+    pushes: 262
+    distinct_repos: 21
     active_days: 50
     repos_not_owned: 14
     not_owned_basenames: 3
     not_owned_owners: 13
 automation:
   state: "clear"
-  push_per_day: 5.7600
-  repo_per_active_day: 0.4400
-  not_owned_ratio: 0.6364
-  basename_concentration: 0.3636
+  push_per_day: 5.2400
+  repo_per_active_day: 0.4200
+  not_owned_ratio: 0.6667
+  basename_concentration: 0.3810
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 28
+    pushes: 29
     distinct_repos: 7
-    pushes_per_repo: 4.0000
-    active_days: 5
+    pushes_per_repo: 4.1429
+    active_days: 6
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
   "30d":
-    pushes: 55
+    pushes: 56
     distinct_repos: 10
-    pushes_per_repo: 5.5000
-    active_days: 10
+    pushes_per_repo: 5.6000
+    active_days: 11
     repos_not_owned: 7
     not_owned_basenames: 3
     not_owned_owners: 6
   "90d":
-    pushes: 288
-    distinct_repos: 22
-    pushes_per_repo: 13.0909
+    pushes: 262
+    distinct_repos: 21
+    pushes_per_repo: 12.4762
     active_days: 50
     repos_not_owned: 14
     not_owned_basenames: 3
@@ -145,6 +145,6 @@ repos:
 
 # hikariming
 
-288 pushes across 22 repositories on 50 active days in the last 90 days of public GitHub push activity.
+262 pushes across 21 repositories on 50 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/hikariming

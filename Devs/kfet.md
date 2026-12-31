@@ -9,31 +9,31 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "1be978947e68d1f2"
   - "98a2deac3e2f9725"
   - "9a8fde6cfa9ab68c"
   - "b949a65ff91f9791"
   - "e9879ff70aa53e1e"
-pushes_per_week: [72, 55, 20, 73, 49, 12, 25, 35, 40, 55, 34, 22, 27]
+pushes_per_week: [60, 42, 28, 85, 30, 25, 18, 32, 41, 53, 32, 28, 21]
 windows:
   "7d":
-    pushes: 28
+    pushes: 26
     distinct_repos: 8
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 158
+    pushes: 157
     distinct_repos: 14
     active_days: 28
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 519
+    pushes: 495
     distinct_repos: 18
     active_days: 78
     repos_not_owned: 0
@@ -41,7 +41,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.6538
+  push_per_day: 6.3462
   repo_per_active_day: 0.2308
   not_owned_ratio: 0.0000
   basename_concentration: 0.0556
@@ -53,25 +53,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 28
+    pushes: 26
     distinct_repos: 8
-    pushes_per_repo: 3.5000
+    pushes_per_repo: 3.2500
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 158
+    pushes: 157
     distinct_repos: 14
-    pushes_per_repo: 11.2857
+    pushes_per_repo: 11.2143
     active_days: 28
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 519
+    pushes: 495
     distinct_repos: 18
-    pushes_per_repo: 28.8333
+    pushes_per_repo: 27.5000
     active_days: 78
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -133,6 +133,6 @@ repos:
 
 # kfet
 
-519 pushes across 18 repositories on 78 active days in the last 90 days of public GitHub push activity.
+495 pushes across 18 repositories on 78 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kfet

@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [54, 82, 33, 137, 40, 25, 33, 12, 18, 49, 24, 36, 37]
+pushes_per_week: [52, 78, 39, 138, 36, 23, 32, 18, 18, 43, 32, 33, 37]
 windows:
   "7d":
-    pushes: 43
-    distinct_repos: 17
+    pushes: 40
+    distinct_repos: 14
     active_days: 7
-    repos_not_owned: 15
-    not_owned_basenames: 13
+    repos_not_owned: 12
+    not_owned_basenames: 10
     not_owned_owners: 7
   "30d":
-    pushes: 154
-    distinct_repos: 30
+    pushes: 159
+    distinct_repos: 31
     active_days: 27
-    repos_not_owned: 28
+    repos_not_owned: 29
     not_owned_basenames: 25
-    not_owned_owners: 11
+    not_owned_owners: 12
   "90d":
-    pushes: 580
-    distinct_repos: 52
+    pushes: 579
+    distinct_repos: 53
     active_days: 79
-    repos_not_owned: 47
+    repos_not_owned: 48
     not_owned_basenames: 35
-    not_owned_owners: 24
+    not_owned_owners: 25
 automation:
   state: "clear"
-  push_per_day: 7.3418
-  repo_per_active_day: 0.6582
-  not_owned_ratio: 0.9038
-  basename_concentration: 0.1346
+  push_per_day: 7.3291
+  repo_per_active_day: 0.6709
+  not_owned_ratio: 0.9057
+  basename_concentration: 0.1321
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,29 +49,29 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 43
-    distinct_repos: 17
-    pushes_per_repo: 2.5294
+    pushes: 40
+    distinct_repos: 14
+    pushes_per_repo: 2.8571
     active_days: 7
-    repos_not_owned: 15
-    not_owned_basenames: 13
+    repos_not_owned: 12
+    not_owned_basenames: 10
     not_owned_owners: 7
   "30d":
-    pushes: 154
-    distinct_repos: 30
-    pushes_per_repo: 5.1333
+    pushes: 159
+    distinct_repos: 31
+    pushes_per_repo: 5.1290
     active_days: 27
-    repos_not_owned: 28
+    repos_not_owned: 29
     not_owned_basenames: 25
-    not_owned_owners: 11
+    not_owned_owners: 12
   "90d":
-    pushes: 580
-    distinct_repos: 52
-    pushes_per_repo: 11.1538
+    pushes: 579
+    distinct_repos: 53
+    pushes_per_repo: 10.9245
     active_days: 79
-    repos_not_owned: 47
+    repos_not_owned: 48
     not_owned_basenames: 35
-    not_owned_owners: 24
+    not_owned_owners: 25
 reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 79 active days in 90d — pass"
@@ -162,6 +162,6 @@ repos:
 
 # sobolevn
 
-580 pushes across 52 repositories on 79 active days in the last 90 days of public GitHub push activity.
+579 pushes across 53 repositories on 79 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/sobolevn

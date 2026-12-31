@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [5, 1, 8, 19, 5, 3, 0, 5, 7, 6, 17, 4, 5]
+pushes_per_week: [2, 2, 12, 14, 5, 3, 0, 5, 9, 5, 19, 1, 5]
 windows:
   "7d":
     pushes: 5
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 38
+    pushes: 35
     distinct_repos: 12
-    active_days: 12
+    active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 85
+    pushes: 82
     distinct_repos: 18
-    active_days: 32
+    active_days: 31
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.6562
-  repo_per_active_day: 0.5625
+  push_per_day: 2.6452
+  repo_per_active_day: 0.5806
   not_owned_ratio: 0.0000
   basename_concentration: 0.0556
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 38
+    pushes: 35
     distinct_repos: 12
-    pushes_per_repo: 3.1667
-    active_days: 12
+    pushes_per_repo: 2.9167
+    active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 85
+    pushes: 82
     distinct_repos: 18
-    pushes_per_repo: 4.7222
-    active_days: 32
+    pushes_per_repo: 4.5556
+    active_days: 31
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 32 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "astrbot_plugin_image_generation"
@@ -129,6 +129,6 @@ repos:
 
 # Railgun19457
 
-85 pushes across 18 repositories on 32 active days in the last 90 days of public GitHub push activity.
+82 pushes across 18 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Railgun19457

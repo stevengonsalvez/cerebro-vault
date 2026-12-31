@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [20, 0, 9, 15, 13, 19, 0, 0, 0, 1, 34, 102, 48]
+pushes_per_week: [20, 4, 7, 14, 19, 12, 0, 0, 0, 2, 41, 122, 67]
 windows:
   "7d":
-    pushes: 53
+    pushes: 89
     distinct_repos: 4
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 185
+    pushes: 232
     distinct_repos: 8
-    active_days: 14
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 261
+    pushes: 308
     distinct_repos: 14
-    active_days: 37
+    active_days: 38
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 7.0541
-  repo_per_active_day: 0.3784
+  push_per_day: 8.1053
+  repo_per_active_day: 0.3684
   not_owned_ratio: 0.0000
   basename_concentration: 0.0714
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 53
+    pushes: 89
     distinct_repos: 4
-    pushes_per_repo: 13.2500
+    pushes_per_repo: 22.2500
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 185
+    pushes: 232
     distinct_repos: 8
-    pushes_per_repo: 23.1250
-    active_days: 14
+    pushes_per_repo: 29.0000
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 261
+    pushes: 308
     distinct_repos: 14
-    pushes_per_repo: 18.6429
-    active_days: 37
+    pushes_per_repo: 22.0000
+    active_days: 38
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 37 active days in 90d — pass"
+  - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "bloodtype"
@@ -129,6 +129,6 @@ repos:
 
 # ryanmiville
 
-261 pushes across 14 repositories on 37 active days in the last 90 days of public GitHub push activity.
+308 pushes across 14 repositories on 38 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ryanmiville

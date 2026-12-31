@@ -9,20 +9,20 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "47dca59f5e85d3b9"
-pushes_per_week: [74, 54, 52, 99, 59, 36, 10, 5, 33, 78, 82, 16, 48]
+pushes_per_week: [77, 43, 45, 114, 48, 36, 7, 6, 43, 85, 64, 20, 58]
 windows:
   "7d":
-    pushes: 51
+    pushes: 61
     distinct_repos: 4
     active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
   "30d":
-    pushes: 250
+    pushes: 260
     distinct_repos: 11
     active_days: 29
     repos_not_owned: 9
@@ -30,7 +30,7 @@ windows:
     not_owned_owners: 7
   "90d":
     pushes: 646
-    distinct_repos: 30
+    distinct_repos: 29
     active_days: 80
     repos_not_owned: 25
     not_owned_basenames: 4
@@ -38,9 +38,9 @@ windows:
 automation:
   state: "clear"
   push_per_day: 8.0750
-  repo_per_active_day: 0.3750
-  not_owned_ratio: 0.8333
-  basename_concentration: 0.4000
+  repo_per_active_day: 0.3625
+  not_owned_ratio: 0.8621
+  basename_concentration: 0.4138
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 51
+    pushes: 61
     distinct_repos: 4
-    pushes_per_repo: 12.7500
+    pushes_per_repo: 15.2500
     active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
   "30d":
-    pushes: 250
+    pushes: 260
     distinct_repos: 11
-    pushes_per_repo: 22.7273
+    pushes_per_repo: 23.6364
     active_days: 29
     repos_not_owned: 9
     not_owned_basenames: 4
     not_owned_owners: 7
   "90d":
     pushes: 646
-    distinct_repos: 30
-    pushes_per_repo: 21.5333
+    distinct_repos: 29
+    pushes_per_repo: 22.2759
     active_days: 80
     repos_not_owned: 25
     not_owned_basenames: 4
@@ -144,6 +144,6 @@ repos:
 
 # tmchow
 
-646 pushes across 30 repositories on 80 active days in the last 90 days of public GitHub push activity.
+646 pushes across 29 repositories on 80 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tmchow

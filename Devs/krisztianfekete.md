@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [11, 19, 0, 0, 8, 5, 2, 7, 4, 22, 11, 1, 6]
+pushes_per_week: [16, 14, 0, 0, 8, 5, 2, 7, 9, 21, 8, 0, 7]
 windows:
   "7d":
-    pushes: 6
-    distinct_repos: 1
-    active_days: 2
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    pushes: 7
+    distinct_repos: 2
+    active_days: 3
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 44
+    pushes: 45
     distinct_repos: 10
-    active_days: 14
+    active_days: 15
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 96
+    pushes: 97
     distinct_repos: 12
-    active_days: 30
+    active_days: 31
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.2000
-  repo_per_active_day: 0.4000
+  push_per_day: 3.1290
+  repo_per_active_day: 0.3871
   not_owned_ratio: 0.3333
   basename_concentration: 0.1667
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 6
-    distinct_repos: 1
-    pushes_per_repo: 6.0000
-    active_days: 2
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    pushes: 7
+    distinct_repos: 2
+    pushes_per_repo: 3.5000
+    active_days: 3
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 44
+    pushes: 45
     distinct_repos: 10
-    pushes_per_repo: 4.4000
-    active_days: 14
+    pushes_per_repo: 4.5000
+    active_days: 15
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 96
+    pushes: 97
     distinct_repos: 12
-    pushes_per_repo: 8.0000
-    active_days: 30
+    pushes_per_repo: 8.0833
+    active_days: 31
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 30 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "clipway"
@@ -134,6 +134,6 @@ repos:
 
 # krisztianfekete
 
-96 pushes across 12 repositories on 30 active days in the last 90 days of public GitHub push activity.
+97 pushes across 12 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/krisztianfekete

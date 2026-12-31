@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [83, 33, 88, 45, 38, 22, 23, 30, 48, 31, 42, 53, 9]
+pushes_per_week: [81, 35, 107, 28, 32, 23, 27, 30, 48, 33, 49, 41, 8]
 windows:
   "7d":
     pushes: 10
     distinct_repos: 4
     active_days: 5
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    repos_not_owned: 4
+    not_owned_basenames: 4
     not_owned_owners: 2
   "30d":
-    pushes: 171
-    distinct_repos: 14
+    pushes: 159
+    distinct_repos: 13
     active_days: 27
-    repos_not_owned: 10
-    not_owned_basenames: 9
+    repos_not_owned: 9
+    not_owned_basenames: 8
     not_owned_owners: 5
   "90d":
-    pushes: 545
-    distinct_repos: 41
+    pushes: 542
+    distinct_repos: 40
     active_days: 78
     repos_not_owned: 30
     not_owned_basenames: 27
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 6.9872
-  repo_per_active_day: 0.5256
-  not_owned_ratio: 0.7317
-  basename_concentration: 0.0732
+  push_per_day: 6.9487
+  repo_per_active_day: 0.5128
+  not_owned_ratio: 0.7500
+  basename_concentration: 0.0750
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -53,21 +53,21 @@ facets:
     distinct_repos: 4
     pushes_per_repo: 2.5000
     active_days: 5
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    repos_not_owned: 4
+    not_owned_basenames: 4
     not_owned_owners: 2
   "30d":
-    pushes: 171
-    distinct_repos: 14
-    pushes_per_repo: 12.2143
+    pushes: 159
+    distinct_repos: 13
+    pushes_per_repo: 12.2308
     active_days: 27
-    repos_not_owned: 10
-    not_owned_basenames: 9
+    repos_not_owned: 9
+    not_owned_basenames: 8
     not_owned_owners: 5
   "90d":
-    pushes: 545
-    distinct_repos: 41
-    pushes_per_repo: 13.2927
+    pushes: 542
+    distinct_repos: 40
+    pushes_per_repo: 13.5500
     active_days: 78
     repos_not_owned: 30
     not_owned_basenames: 27
@@ -133,6 +133,6 @@ repos:
 
 # AlexWaygood
 
-545 pushes across 41 repositories on 78 active days in the last 90 days of public GitHub push activity.
+542 pushes across 40 repositories on 78 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AlexWaygood

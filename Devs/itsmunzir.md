@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [14, 18, 15, 15, 3, 7, 1, 0, 1, 3, 0, 4, 1]
+pushes_per_week: [19, 14, 14, 16, 2, 7, 1, 0, 1, 3, 0, 5, 4]
 windows:
   "7d":
-    pushes: 2
-    distinct_repos: 1
-    active_days: 2
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 9
-    distinct_repos: 4
-    active_days: 5
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 82
-    distinct_repos: 18
-    active_days: 32
-    repos_not_owned: 1
+    pushes: 4
+    distinct_repos: 2
+    active_days: 1
+    repos_not_owned: 2
     not_owned_basenames: 1
-    not_owned_owners: 1
+    not_owned_owners: 2
+  "30d":
+    pushes: 13
+    distinct_repos: 6
+    active_days: 6
+    repos_not_owned: 2
+    not_owned_basenames: 1
+    not_owned_owners: 2
+  "90d":
+    pushes: 86
+    distinct_repos: 20
+    active_days: 33
+    repos_not_owned: 3
+    not_owned_basenames: 2
+    not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.5625
-  repo_per_active_day: 0.5625
-  not_owned_ratio: 0.0556
-  basename_concentration: 0.0556
+  push_per_day: 2.6061
+  repo_per_active_day: 0.6061
+  not_owned_ratio: 0.1500
+  basename_concentration: 0.1500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
-    distinct_repos: 1
+    pushes: 4
+    distinct_repos: 2
     pushes_per_repo: 2.0000
-    active_days: 2
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 9
-    distinct_repos: 4
-    pushes_per_repo: 2.2500
-    active_days: 5
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 82
-    distinct_repos: 18
-    pushes_per_repo: 4.5556
-    active_days: 32
-    repos_not_owned: 1
+    active_days: 1
+    repos_not_owned: 2
     not_owned_basenames: 1
-    not_owned_owners: 1
+    not_owned_owners: 2
+  "30d":
+    pushes: 13
+    distinct_repos: 6
+    pushes_per_repo: 2.1667
+    active_days: 6
+    repos_not_owned: 2
+    not_owned_basenames: 1
+    not_owned_owners: 2
+  "90d":
+    pushes: 86
+    distinct_repos: 20
+    pushes_per_repo: 4.3000
+    active_days: 33
+    repos_not_owned: 3
+    not_owned_basenames: 2
+    not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 32 active days in 90d — pass"
+  - "activity: 33 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "quack"
@@ -126,6 +126,6 @@ repos:
 
 # itsmunzir
 
-82 pushes across 18 repositories on 32 active days in the last 90 days of public GitHub push activity.
+86 pushes across 20 repositories on 33 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/itsmunzir

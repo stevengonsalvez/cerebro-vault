@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [28, 7, 5, 27, 5, 7, 4, 3, 2, 3, 1, 13, 3]
+pushes_per_week: [19, 6, 13, 22, 5, 4, 4, 3, 2, 3, 6, 8, 4]
 windows:
   "7d":
-    pushes: 3
-    distinct_repos: 3
-    active_days: 2
+    pushes: 4
+    distinct_repos: 4
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 22
-    distinct_repos: 10
-    active_days: 11
+    pushes: 23
+    distinct_repos: 11
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 108
-    distinct_repos: 23
+    pushes: 99
+    distinct_repos: 24
     active_days: 39
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.7692
-  repo_per_active_day: 0.5897
+  push_per_day: 2.5385
+  repo_per_active_day: 0.6154
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0435
+  basename_concentration: 0.0417
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
-    distinct_repos: 3
+    pushes: 4
+    distinct_repos: 4
     pushes_per_repo: 1.0000
-    active_days: 2
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 22
-    distinct_repos: 10
-    pushes_per_repo: 2.2000
-    active_days: 11
+    pushes: 23
+    distinct_repos: 11
+    pushes_per_repo: 2.0909
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 108
-    distinct_repos: 23
-    pushes_per_repo: 4.6957
+    pushes: 99
+    distinct_repos: 24
+    pushes_per_repo: 4.1250
     active_days: 39
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -147,6 +147,6 @@ repos:
 
 # Batianxieshen1
 
-108 pushes across 23 repositories on 39 active days in the last 90 days of public GitHub push activity.
+99 pushes across 24 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Batianxieshen1

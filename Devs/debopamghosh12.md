@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [8, 0, 1, 31, 0, 0, 0, 4, 0, 12, 5, 5, 6]
+pushes_per_week: [3, 0, 1, 31, 0, 0, 0, 4, 0, 12, 5, 5, 6]
 windows:
   "7d":
     pushes: 6
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 72
-    distinct_repos: 14
-    active_days: 18
+    pushes: 67
+    distinct_repos: 13
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.0000
-  repo_per_active_day: 0.7778
+  push_per_day: 3.9412
+  repo_per_active_day: 0.7647
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0714
+  basename_concentration: 0.0769
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 72
-    distinct_repos: 14
-    pushes_per_repo: 5.1429
-    active_days: 18
+    pushes: 67
+    distinct_repos: 13
+    pushes_per_repo: 5.1538
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 18 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "krikbuzz"
@@ -137,6 +137,6 @@ repos:
 
 # debopamghosh12
 
-72 pushes across 14 repositories on 18 active days in the last 90 days of public GitHub push activity.
+67 pushes across 13 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/debopamghosh12

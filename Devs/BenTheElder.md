@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [17, 22, 41, 25, 13, 2, 0, 8, 2, 5, 68, 17, 0]
+pushes_per_week: [20, 31, 31, 24, 11, 1, 0, 8, 2, 8, 67, 15, 0]
 windows:
   "7d":
     pushes: 0
@@ -23,23 +23,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 92
+    pushes: 91
     distinct_repos: 17
     active_days: 13
     repos_not_owned: 12
     not_owned_basenames: 7
     not_owned_owners: 3
   "90d":
-    pushes: 220
+    pushes: 218
     distinct_repos: 23
-    active_days: 43
+    active_days: 42
     repos_not_owned: 15
     not_owned_basenames: 10
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 5.1163
-  repo_per_active_day: 0.5349
+  push_per_day: 5.1905
+  repo_per_active_day: 0.5476
   not_owned_ratio: 0.6522
   basename_concentration: 0.1304
   shapes: []
@@ -58,24 +58,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 92
+    pushes: 91
     distinct_repos: 17
-    pushes_per_repo: 5.4118
+    pushes_per_repo: 5.3529
     active_days: 13
     repos_not_owned: 12
     not_owned_basenames: 7
     not_owned_owners: 3
   "90d":
-    pushes: 220
+    pushes: 218
     distinct_repos: 23
-    pushes_per_repo: 9.5652
-    active_days: 43
+    pushes_per_repo: 9.4783
+    active_days: 42
     repos_not_owned: 15
     not_owned_basenames: 10
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "olivaw"
@@ -130,6 +130,6 @@ repos:
 
 # BenTheElder
 
-220 pushes across 23 repositories on 43 active days in the last 90 days of public GitHub push activity.
+218 pushes across 23 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/BenTheElder

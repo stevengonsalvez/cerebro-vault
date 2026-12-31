@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 11, 0, 0, 1, 13, 26]
+pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 11, 0, 0, 1, 21, 20]
 windows:
   "7d":
-    pushes: 30
+    pushes: 24
     distinct_repos: 9
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 40
-    distinct_repos: 10
-    active_days: 9
+    pushes: 42
+    distinct_repos: 11
+    active_days: 10
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 51
-    distinct_repos: 11
-    active_days: 12
+    pushes: 53
+    distinct_repos: 12
+    active_days: 13
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.2500
-  repo_per_active_day: 0.9167
-  not_owned_ratio: 0.0909
-  basename_concentration: 0.0909
+  push_per_day: 4.0769
+  repo_per_active_day: 0.9231
+  not_owned_ratio: 0.0833
+  basename_concentration: 0.0833
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 30
+    pushes: 24
     distinct_repos: 9
-    pushes_per_repo: 3.3333
+    pushes_per_repo: 2.6667
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 40
-    distinct_repos: 10
-    pushes_per_repo: 4.0000
-    active_days: 9
+    pushes: 42
+    distinct_repos: 11
+    pushes_per_repo: 3.8182
+    active_days: 10
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 51
-    distinct_repos: 11
-    pushes_per_repo: 4.6364
-    active_days: 12
+    pushes: 53
+    distinct_repos: 12
+    pushes_per_repo: 4.4167
+    active_days: 13
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "beat-the-handoff-test"
@@ -166,6 +166,6 @@ repos:
 
 # Madhvansh
 
-51 pushes across 11 repositories on 12 active days in the last 90 days of public GitHub push activity.
+53 pushes across 12 repositories on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Madhvansh

@@ -9,20 +9,20 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [5, 8, 11, 10, 0, 34, 13, 2, 12, 11, 5, 11, 26]
+pushes_per_week: [4, 12, 7, 10, 0, 42, 5, 2, 12, 11, 6, 11, 26]
 windows:
   "7d":
-    pushes: 26
+    pushes: 27
     distinct_repos: 3
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 55
+    pushes: 56
     distinct_repos: 9
     active_days: 13
     repos_not_owned: 0
@@ -31,14 +31,14 @@ windows:
   "90d":
     pushes: 148
     distinct_repos: 13
-    active_days: 35
+    active_days: 34
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.2286
-  repo_per_active_day: 0.3714
+  push_per_day: 4.3529
+  repo_per_active_day: 0.3824
   not_owned_ratio: 0.0769
   basename_concentration: 0.0769
   shapes: []
@@ -49,17 +49,17 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 26
+    pushes: 27
     distinct_repos: 3
-    pushes_per_repo: 8.6667
+    pushes_per_repo: 9.0000
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 55
+    pushes: 56
     distinct_repos: 9
-    pushes_per_repo: 6.1111
+    pushes_per_repo: 6.2222
     active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -68,13 +68,13 @@ facets:
     pushes: 148
     distinct_repos: 13
     pushes_per_repo: 11.3846
-    active_days: 35
+    active_days: 34
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 35 active days in 90d — pass"
+  - "activity: 34 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "animesubs"
@@ -143,6 +143,6 @@ repos:
 
 # enrell
 
-148 pushes across 13 repositories on 35 active days in the last 90 days of public GitHub push activity.
+148 pushes across 13 repositories on 34 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/enrell

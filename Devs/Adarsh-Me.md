@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [13, 8, 8, 6, 1, 0, 0, 0, 0, 6, 16, 2, 6]
+pushes_per_week: [13, 9, 6, 6, 1, 0, 0, 0, 0, 6, 16, 4, 5]
 windows:
   "7d":
     pushes: 6
     distinct_repos: 4
-    active_days: 4
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 30
-    distinct_repos: 11
-    active_days: 13
+    pushes: 31
+    distinct_repos: 12
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
     pushes: 66
     distinct_repos: 20
-    active_days: 31
+    active_days: 32
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.1290
-  repo_per_active_day: 0.6452
+  push_per_day: 2.0625
+  repo_per_active_day: 0.6250
   not_owned_ratio: 0.0000
   basename_concentration: 0.0500
   shapes: []
@@ -52,15 +52,15 @@ facets:
     pushes: 6
     distinct_repos: 4
     pushes_per_repo: 1.5000
-    active_days: 4
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 30
-    distinct_repos: 11
-    pushes_per_repo: 2.7273
-    active_days: 13
+    pushes: 31
+    distinct_repos: 12
+    pushes_per_repo: 2.5833
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -68,13 +68,13 @@ facets:
     pushes: 66
     distinct_repos: 20
     pushes_per_repo: 3.3000
-    active_days: 31
+    active_days: 32
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 31 active days in 90d — pass"
+  - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Adarsh-Mishra-Portfolio"
@@ -170,6 +170,6 @@ repos:
 
 # Adarsh-Me
 
-66 pushes across 20 repositories on 31 active days in the last 90 days of public GitHub push activity.
+66 pushes across 20 repositories on 32 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Adarsh-Me

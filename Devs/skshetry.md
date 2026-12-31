@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [2, 0, 1, 1, 0, 10, 1, 0, 3, 5, 0, 4, 11]
+pushes_per_week: [0, 0, 1, 1, 0, 11, 0, 0, 3, 5, 0, 5, 10]
 windows:
   "7d":
-    pushes: 11
-    distinct_repos: 7
-    active_days: 3
-    repos_not_owned: 6
-    not_owned_basenames: 6
+    pushes: 10
+    distinct_repos: 6
+    active_days: 2
+    repos_not_owned: 5
+    not_owned_basenames: 5
     not_owned_owners: 1
   "30d":
-    pushes: 21
-    distinct_repos: 12
-    active_days: 7
-    repos_not_owned: 11
-    not_owned_basenames: 9
+    pushes: 20
+    distinct_repos: 11
+    active_days: 6
+    repos_not_owned: 10
+    not_owned_basenames: 8
     not_owned_owners: 3
   "90d":
-    pushes: 38
+    pushes: 36
     distinct_repos: 17
-    active_days: 13
+    active_days: 12
     repos_not_owned: 14
     not_owned_basenames: 11
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 2.9231
-  repo_per_active_day: 1.3077
+  push_per_day: 3.0000
+  repo_per_active_day: 1.4167
   not_owned_ratio: 0.8235
   basename_concentration: 0.2353
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 11
-    distinct_repos: 7
-    pushes_per_repo: 1.5714
-    active_days: 3
-    repos_not_owned: 6
-    not_owned_basenames: 6
+    pushes: 10
+    distinct_repos: 6
+    pushes_per_repo: 1.6667
+    active_days: 2
+    repos_not_owned: 5
+    not_owned_basenames: 5
     not_owned_owners: 1
   "30d":
-    pushes: 21
-    distinct_repos: 12
-    pushes_per_repo: 1.7500
-    active_days: 7
-    repos_not_owned: 11
-    not_owned_basenames: 9
+    pushes: 20
+    distinct_repos: 11
+    pushes_per_repo: 1.8182
+    active_days: 6
+    repos_not_owned: 10
+    not_owned_basenames: 8
     not_owned_owners: 3
   "90d":
-    pushes: 38
+    pushes: 36
     distinct_repos: 17
-    pushes_per_repo: 2.2353
-    active_days: 13
+    pushes_per_repo: 2.1176
+    active_days: 12
     repos_not_owned: 14
     not_owned_basenames: 11
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 13 active days in 90d — pass"
+  - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "webdav4"
@@ -141,6 +141,6 @@ repos:
 
 # skshetry
 
-38 pushes across 17 repositories on 13 active days in the last 90 days of public GitHub push activity.
+36 pushes across 17 repositories on 12 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/skshetry

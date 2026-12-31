@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "a1ee33a52509d445"
-pushes_per_week: [12, 55, 35, 24, 4, 46, 10, 13, 12, 43, 33, 14, 7]
+pushes_per_week: [36, 45, 30, 15, 8, 49, 5, 12, 17, 38, 38, 8, 8]
 windows:
   "7d":
-    pushes: 9
+    pushes: 8
     distinct_repos: 1
     active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 107
+    pushes: 108
     distinct_repos: 2
-    active_days: 19
+    active_days: 20
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 308
+    pushes: 309
     distinct_repos: 3
-    active_days: 57
+    active_days: 58
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 5.4035
-  repo_per_active_day: 0.0526
+  push_per_day: 5.3276
+  repo_per_active_day: 0.0517
   not_owned_ratio: 0.6667
   basename_concentration: 0.6667
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 9
+    pushes: 8
     distinct_repos: 1
-    pushes_per_repo: 9.0000
+    pushes_per_repo: 8.0000
     active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 107
+    pushes: 108
     distinct_repos: 2
-    pushes_per_repo: 53.5000
-    active_days: 19
+    pushes_per_repo: 54.0000
+    active_days: 20
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 308
+    pushes: 309
     distinct_repos: 3
-    pushes_per_repo: 102.6667
-    active_days: 57
+    pushes_per_repo: 103.0000
+    active_days: 58
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 57 active days in 90d — pass"
+  - "activity: 58 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "agent-world"
@@ -121,6 +121,6 @@ repos:
 
 # ksarangmath
 
-308 pushes across 3 repositories on 57 active days in the last 90 days of public GitHub push activity.
+309 pushes across 3 repositories on 58 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ksarangmath

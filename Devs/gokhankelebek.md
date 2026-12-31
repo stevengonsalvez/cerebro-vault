@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [16, 7, 9, 7, 5, 6, 2, 8, 11, 28, 23, 5, 14]
+pushes_per_week: [14, 7, 9, 7, 6, 5, 2, 8, 18, 25, 21, 7, 11]
 windows:
   "7d":
-    pushes: 14
-    distinct_repos: 1
-    active_days: 3
+    pushes: 13
+    distinct_repos: 2
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 81
-    distinct_repos: 3
+    pushes: 78
+    distinct_repos: 4
     active_days: 19
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 141
+    pushes: 140
     distinct_repos: 11
     active_days: 40
     repos_not_owned: 1
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.5250
+  push_per_day: 3.5000
   repo_per_active_day: 0.2750
   not_owned_ratio: 0.0909
   basename_concentration: 0.0909
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 14
-    distinct_repos: 1
-    pushes_per_repo: 14.0000
-    active_days: 3
+    pushes: 13
+    distinct_repos: 2
+    pushes_per_repo: 6.5000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 81
-    distinct_repos: 3
-    pushes_per_repo: 27.0000
+    pushes: 78
+    distinct_repos: 4
+    pushes_per_repo: 19.5000
     active_days: 19
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 141
+    pushes: 140
     distinct_repos: 11
-    pushes_per_repo: 12.8182
+    pushes_per_repo: 12.7273
     active_days: 40
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -129,6 +129,6 @@ repos:
 
 # gokhankelebek
 
-141 pushes across 11 repositories on 40 active days in the last 90 days of public GitHub push activity.
+140 pushes across 11 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/gokhankelebek

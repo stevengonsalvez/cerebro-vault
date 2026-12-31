@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "5cf3a28e1bfde5ac"
-pushes_per_week: [13, 37, 28, 36, 9, 5, 1, 6, 25, 17, 13, 11, 0]
+pushes_per_week: [7, 37, 30, 33, 11, 4, 0, 6, 41, 2, 19, 4, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 66
+    pushes: 62
     distinct_repos: 1
-    active_days: 14
+    active_days: 13
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 201
+    pushes: 194
     distinct_repos: 1
-    active_days: 42
+    active_days: 40
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.7857
-  repo_per_active_day: 0.0238
+  push_per_day: 4.8500
+  repo_per_active_day: 0.0250
   not_owned_ratio: 1.0000
   basename_concentration: 1.0000
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 66
+    pushes: 62
     distinct_repos: 1
-    pushes_per_repo: 66.0000
-    active_days: 14
+    pushes_per_repo: 62.0000
+    active_days: 13
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 201
+    pushes: 194
     distinct_repos: 1
-    pushes_per_repo: 201.0000
-    active_days: 42
+    pushes_per_repo: 194.0000
+    active_days: 40
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 42 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "RemoteTesting"
@@ -97,6 +97,6 @@ repos:
 
 # AbhitejJohn
 
-201 pushes across 1 repository on 42 active days in the last 90 days of public GitHub push activity.
+194 pushes across 1 repository on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AbhitejJohn

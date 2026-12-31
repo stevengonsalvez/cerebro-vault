@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "05a74004d0aa7653"
-pushes_per_week: [151, 70, 112, 155, 63, 76, 27, 96, 96, 186, 65, 23, 10]
+pushes_per_week: [147, 57, 126, 131, 56, 76, 36, 107, 107, 170, 56, 17, 10]
 windows:
   "7d":
     pushes: 10
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 5
   "30d":
-    pushes: 322
+    pushes: 321
     distinct_repos: 16
     active_days: 20
     repos_not_owned: 9
     not_owned_basenames: 2
     not_owned_owners: 9
   "90d":
-    pushes: 1130
+    pushes: 1096
     distinct_repos: 20
-    active_days: 77
+    active_days: 76
     repos_not_owned: 11
     not_owned_basenames: 2
     not_owned_owners: 11
 automation:
   state: "clear"
-  push_per_day: 14.6753
-  repo_per_active_day: 0.2597
+  push_per_day: 14.4211
+  repo_per_active_day: 0.2632
   not_owned_ratio: 0.5500
   basename_concentration: 0.5500
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 5
   "30d":
-    pushes: 322
+    pushes: 321
     distinct_repos: 16
-    pushes_per_repo: 20.1250
+    pushes_per_repo: 20.0625
     active_days: 20
     repos_not_owned: 9
     not_owned_basenames: 2
     not_owned_owners: 9
   "90d":
-    pushes: 1130
+    pushes: 1096
     distinct_repos: 20
-    pushes_per_repo: 56.5000
-    active_days: 77
+    pushes_per_repo: 54.8000
+    active_days: 76
     repos_not_owned: 11
     not_owned_basenames: 2
     not_owned_owners: 11
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 77 active days in 90d — pass"
+  - "activity: 76 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "text-to-cad"
@@ -147,6 +147,6 @@ repos:
 
 # earthtojake
 
-1130 pushes across 20 repositories on 77 active days in the last 90 days of public GitHub push activity.
+1096 pushes across 20 repositories on 76 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/earthtojake

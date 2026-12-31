@@ -10,27 +10,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [75, 41, 51, 78, 98, 26, 17, 12, 57, 32, 83, 79, 58]
+pushes_per_week: [86, 48, 33, 80, 101, 20, 18, 17, 57, 26, 89, 75, 66]
 windows:
   "7d":
-    pushes: 83
-    distinct_repos: 14
+    pushes: 68
+    distinct_repos: 11
     active_days: 6
-    repos_not_owned: 11
-    not_owned_basenames: 3
-    not_owned_owners: 9
+    repos_not_owned: 8
+    not_owned_basenames: 2
+    not_owned_owners: 6
   "30d":
-    pushes: 287
+    pushes: 294
     distinct_repos: 28
     active_days: 28
     repos_not_owned: 19
     not_owned_basenames: 6
     not_owned_owners: 15
   "90d":
-    pushes: 707
+    pushes: 716
     distinct_repos: 54
     active_days: 78
     repos_not_owned: 42
@@ -38,7 +38,7 @@ windows:
     not_owned_owners: 36
 automation:
   state: "clear"
-  push_per_day: 9.0641
+  push_per_day: 9.1795
   repo_per_active_day: 0.6923
   not_owned_ratio: 0.7778
   basename_concentration: 0.5926
@@ -50,25 +50,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 83
-    distinct_repos: 14
-    pushes_per_repo: 5.9286
+    pushes: 68
+    distinct_repos: 11
+    pushes_per_repo: 6.1818
     active_days: 6
-    repos_not_owned: 11
-    not_owned_basenames: 3
-    not_owned_owners: 9
+    repos_not_owned: 8
+    not_owned_basenames: 2
+    not_owned_owners: 6
   "30d":
-    pushes: 287
+    pushes: 294
     distinct_repos: 28
-    pushes_per_repo: 10.2500
+    pushes_per_repo: 10.5000
     active_days: 28
     repos_not_owned: 19
     not_owned_basenames: 6
     not_owned_owners: 15
   "90d":
-    pushes: 707
+    pushes: 716
     distinct_repos: 54
-    pushes_per_repo: 13.0926
+    pushes_per_repo: 13.2593
     active_days: 78
     repos_not_owned: 42
     not_owned_basenames: 7
@@ -136,6 +136,6 @@ repos:
 
 # AlexsJones
 
-707 pushes across 54 repositories on 78 active days in the last 90 days of public GitHub push activity.
+716 pushes across 54 repositories on 78 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AlexsJones

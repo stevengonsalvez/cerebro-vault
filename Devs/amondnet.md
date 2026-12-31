@@ -10,39 +10,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "0b22ca37fd3884c9"
   - "c489e6fb5febf2ab"
-pushes_per_week: [120, 49, 182, 159, 45, 6, 0, 36, 4, 47, 25, 82, 63]
+pushes_per_week: [93, 58, 232, 108, 38, 3, 1, 36, 3, 49, 46, 63, 63]
 windows:
   "7d":
-    pushes: 77
+    pushes: 66
     distinct_repos: 2
     active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 220
+    pushes: 224
     distinct_repos: 6
-    active_days: 23
+    active_days: 24
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 818
-    distinct_repos: 24
+    pushes: 793
+    distinct_repos: 20
     active_days: 63
-    repos_not_owned: 22
-    not_owned_basenames: 16
-    not_owned_owners: 10
+    repos_not_owned: 18
+    not_owned_basenames: 14
+    not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 12.9841
-  repo_per_active_day: 0.3810
-  not_owned_ratio: 0.9167
-  basename_concentration: 0.2917
+  push_per_day: 12.5873
+  repo_per_active_day: 0.3175
+  not_owned_ratio: 0.9000
+  basename_concentration: 0.2500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -51,29 +51,29 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 77
+    pushes: 66
     distinct_repos: 2
-    pushes_per_repo: 38.5000
+    pushes_per_repo: 33.0000
     active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 220
+    pushes: 224
     distinct_repos: 6
-    pushes_per_repo: 36.6667
-    active_days: 23
+    pushes_per_repo: 37.3333
+    active_days: 24
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 818
-    distinct_repos: 24
-    pushes_per_repo: 34.0833
+    pushes: 793
+    distinct_repos: 20
+    pushes_per_repo: 39.6500
     active_days: 63
-    repos_not_owned: 22
-    not_owned_basenames: 16
-    not_owned_owners: 10
+    repos_not_owned: 18
+    not_owned_basenames: 14
+    not_owned_owners: 8
 reasons:
   - "provenance: 2 vault signal(s) — pass"
   - "activity: 63 active days in 90d — pass"
@@ -140,6 +140,6 @@ repos:
 
 # amondnet
 
-818 pushes across 24 repositories on 63 active days in the last 90 days of public GitHub push activity.
+793 pushes across 20 repositories on 63 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/amondnet

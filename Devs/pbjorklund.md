@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [10, 5, 15, 0, 0, 3, 2, 3, 3, 2, 9, 2, 17]
+pushes_per_week: [7, 5, 15, 0, 1, 3, 1, 3, 4, 1, 11, 0, 17]
 windows:
   "7d":
     pushes: 17
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 33
-    distinct_repos: 6
-    active_days: 13
+    pushes: 32
+    distinct_repos: 5
+    active_days: 12
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 71
+    pushes: 68
     distinct_repos: 12
-    active_days: 27
+    active_days: 26
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.6296
-  repo_per_active_day: 0.4444
+  push_per_day: 2.6154
+  repo_per_active_day: 0.4615
   not_owned_ratio: 0.3333
   basename_concentration: 0.0833
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 33
-    distinct_repos: 6
-    pushes_per_repo: 5.5000
-    active_days: 13
+    pushes: 32
+    distinct_repos: 5
+    pushes_per_repo: 6.4000
+    active_days: 12
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 71
+    pushes: 68
     distinct_repos: 12
-    pushes_per_repo: 5.9167
-    active_days: 27
+    pushes_per_repo: 5.6667
+    active_days: 26
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 27 active days in 90d — pass"
+  - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pi-web-annotator"
@@ -134,6 +134,6 @@ repos:
 
 # pbjorklund
 
-71 pushes across 12 repositories on 27 active days in the last 90 days of public GitHub push activity.
+68 pushes across 12 repositories on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/pbjorklund

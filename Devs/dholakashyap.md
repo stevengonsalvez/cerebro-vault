@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [0, 0, 27, 15, 11, 8, 5, 12, 12, 8, 13, 18, 42]
+pushes_per_week: [0, 2, 26, 17, 9, 7, 5, 14, 12, 6, 18, 14, 44]
 windows:
   "7d":
-    pushes: 43
+    pushes: 45
     distinct_repos: 19
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 87
+    pushes: 90
     distinct_repos: 19
-    active_days: 25
+    active_days: 26
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 171
+    pushes: 174
     distinct_repos: 21
-    active_days: 60
+    active_days: 61
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.8500
-  repo_per_active_day: 0.3500
+  push_per_day: 2.8525
+  repo_per_active_day: 0.3443
   not_owned_ratio: 0.0476
   basename_concentration: 0.0476
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 43
+    pushes: 45
     distinct_repos: 19
-    pushes_per_repo: 2.2632
+    pushes_per_repo: 2.3684
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 87
+    pushes: 90
     distinct_repos: 19
-    pushes_per_repo: 4.5789
-    active_days: 25
+    pushes_per_repo: 4.7368
+    active_days: 26
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 171
+    pushes: 174
     distinct_repos: 21
-    pushes_per_repo: 8.1429
-    active_days: 60
+    pushes_per_repo: 8.2857
+    active_days: 61
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 60 active days in 90d — pass"
+  - "activity: 61 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "talati"
@@ -131,6 +131,6 @@ repos:
 
 # dholakashyap
 
-171 pushes across 21 repositories on 60 active days in the last 90 days of public GitHub push activity.
+174 pushes across 21 repositories on 61 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/dholakashyap

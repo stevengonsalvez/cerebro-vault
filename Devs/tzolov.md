@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [36, 20, 6, 10, 19, 12, 11, 16, 12, 6, 5, 3, 0]
+pushes_per_week: [31, 21, 5, 10, 20, 16, 6, 17, 11, 6, 7, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 3
   "90d":
-    pushes: 156
+    pushes: 151
     distinct_repos: 21
-    active_days: 39
+    active_days: 38
     repos_not_owned: 16
     not_owned_basenames: 10
     not_owned_owners: 10
 automation:
   state: "clear"
-  push_per_day: 4.0000
-  repo_per_active_day: 0.5385
+  push_per_day: 3.9737
+  repo_per_active_day: 0.5526
   not_owned_ratio: 0.7619
   basename_concentration: 0.2381
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 3
   "90d":
-    pushes: 156
+    pushes: 151
     distinct_repos: 21
-    pushes_per_repo: 7.4286
-    active_days: 39
+    pushes_per_repo: 7.1905
+    active_days: 38
     repos_not_owned: 16
     not_owned_basenames: 10
     not_owned_owners: 10
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 39 active days in 90d — pass"
+  - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "spring-ai-chat-memory-to-session-demo"
@@ -136,6 +136,6 @@ repos:
 
 # tzolov
 
-156 pushes across 21 repositories on 39 active days in the last 90 days of public GitHub push activity.
+151 pushes across 21 repositories on 38 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tzolov

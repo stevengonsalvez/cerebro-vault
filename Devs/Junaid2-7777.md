@@ -10,37 +10,37 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "3c90af76cbde0363"
   - "b3a86eabb5b1d17b"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 1, 62, 98, 40, 81, 57]
+pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 6, 65, 93, 40, 81, 55]
 windows:
   "7d":
-    pushes: 61
+    pushes: 56
     distinct_repos: 5
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 313
-    distinct_repos: 24
+    pushes: 308
+    distinct_repos: 23
     active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 339
+    pushes: 340
     distinct_repos: 27
-    active_days: 32
+    active_days: 33
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 10.5938
-  repo_per_active_day: 0.8438
+  push_per_day: 10.3030
+  repo_per_active_day: 0.8182
   not_owned_ratio: 0.0000
   basename_concentration: 0.0370
   shapes: []
@@ -51,32 +51,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 61
+    pushes: 56
     distinct_repos: 5
-    pushes_per_repo: 12.2000
+    pushes_per_repo: 11.2000
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 313
-    distinct_repos: 24
-    pushes_per_repo: 13.0417
+    pushes: 308
+    distinct_repos: 23
+    pushes_per_repo: 13.3913
     active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 339
+    pushes: 340
     distinct_repos: 27
-    pushes_per_repo: 12.5556
-    active_days: 32
+    pushes_per_repo: 12.5926
+    active_days: 33
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 32 active days in 90d — pass"
+  - "activity: 33 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dumroo"
@@ -146,6 +146,6 @@ repos:
 
 # Junaid2-7777
 
-339 pushes across 27 repositories on 32 active days in the last 90 days of public GitHub push activity.
+340 pushes across 27 repositories on 33 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Junaid2-7777

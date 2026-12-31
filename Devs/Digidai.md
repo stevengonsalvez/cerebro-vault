@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [31, 0, 14, 47, 61, 29, 3, 22, 1, 1, 37, 0, 8]
+pushes_per_week: [26, 4, 14, 63, 49, 23, 1, 22, 1, 1, 37, 0, 9]
 windows:
   "7d":
-    pushes: 8
-    distinct_repos: 4
-    active_days: 4
+    pushes: 9
+    distinct_repos: 5
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 47
-    distinct_repos: 7
-    active_days: 8
+    pushes: 48
+    distinct_repos: 8
+    active_days: 9
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 254
-    distinct_repos: 21
+    pushes: 250
+    distinct_repos: 20
     active_days: 42
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 6.0476
-  repo_per_active_day: 0.5000
-  not_owned_ratio: 0.1429
-  basename_concentration: 0.0952
+  push_per_day: 5.9524
+  repo_per_active_day: 0.4762
+  not_owned_ratio: 0.1500
+  basename_concentration: 0.0500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 8
-    distinct_repos: 4
-    pushes_per_repo: 2.0000
-    active_days: 4
+    pushes: 9
+    distinct_repos: 5
+    pushes_per_repo: 1.8000
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 47
-    distinct_repos: 7
-    pushes_per_repo: 6.7143
-    active_days: 8
+    pushes: 48
+    distinct_repos: 8
+    pushes_per_repo: 6.0000
+    active_days: 9
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 254
-    distinct_repos: 21
-    pushes_per_repo: 12.0952
+    pushes: 250
+    distinct_repos: 20
+    pushes_per_repo: 12.5000
     active_days: 42
     repos_not_owned: 3
     not_owned_basenames: 3
@@ -177,6 +177,6 @@ repos:
 
 # Digidai
 
-254 pushes across 21 repositories on 42 active days in the last 90 days of public GitHub push activity.
+250 pushes across 20 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Digidai

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [18, 3, 3, 1, 1, 0, 8, 3, 3, 5, 1, 3, 0]
+pushes_per_week: [12, 2, 3, 0, 1, 0, 9, 2, 4, 4, 4, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 11
+    pushes: 9
     distinct_repos: 2
-    active_days: 6
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 49
+    pushes: 41
     distinct_repos: 5
-    active_days: 26
+    active_days: 25
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 1.8846
-  repo_per_active_day: 0.1923
+  push_per_day: 1.6400
+  repo_per_active_day: 0.2000
   not_owned_ratio: 0.6000
   basename_concentration: 0.6000
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 11
+    pushes: 9
     distinct_repos: 2
-    pushes_per_repo: 5.5000
-    active_days: 6
+    pushes_per_repo: 4.5000
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 49
+    pushes: 41
     distinct_repos: 5
-    pushes_per_repo: 9.8000
-    active_days: 26
+    pushes_per_repo: 8.2000
+    active_days: 25
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "substrate-helm"
@@ -129,6 +129,6 @@ repos:
 
 # LiorLieberman
 
-49 pushes across 5 repositories on 26 active days in the last 90 days of public GitHub push activity.
+41 pushes across 5 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/LiorLieberman

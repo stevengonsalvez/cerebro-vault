@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [6, 3, 2, 1, 0, 0, 0, 2, 0, 2, 0, 0, 0]
+pushes_per_week: [39, 56, 24, 35, 15, 22, 16, 18, 42, 48, 42, 42, 27]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 27
+    distinct_repos: 15
+    active_days: 2
+    repos_not_owned: 15
+    not_owned_basenames: 4
+    not_owned_owners: 14
   "30d":
-    pushes: 2
-    distinct_repos: 2
-    active_days: 1
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
+    pushes: 175
+    distinct_repos: 50
+    active_days: 21
+    repos_not_owned: 50
+    not_owned_basenames: 8
+    not_owned_owners: 45
   "90d":
-    pushes: 16
-    distinct_repos: 5
-    active_days: 13
-    repos_not_owned: 5
-    not_owned_basenames: 3
-    not_owned_owners: 3
+    pushes: 426
+    distinct_repos: 109
+    active_days: 69
+    repos_not_owned: 109
+    not_owned_basenames: 9
+    not_owned_owners: 100
 automation:
   state: "clear"
-  push_per_day: 1.2308
-  repo_per_active_day: 0.3846
+  push_per_day: 6.1739
+  repo_per_active_day: 1.5797
   not_owned_ratio: 1.0000
-  basename_concentration: 0.6000
+  basename_concentration: 0.5963
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 27
+    distinct_repos: 15
+    pushes_per_repo: 1.8000
+    active_days: 2
+    repos_not_owned: 15
+    not_owned_basenames: 4
+    not_owned_owners: 14
   "30d":
-    pushes: 2
-    distinct_repos: 2
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
+    pushes: 175
+    distinct_repos: 50
+    pushes_per_repo: 3.5000
+    active_days: 21
+    repos_not_owned: 50
+    not_owned_basenames: 8
+    not_owned_owners: 45
   "90d":
-    pushes: 16
-    distinct_repos: 5
-    pushes_per_repo: 3.2000
-    active_days: 13
-    repos_not_owned: 5
-    not_owned_basenames: 3
-    not_owned_owners: 3
+    pushes: 426
+    distinct_repos: 109
+    pushes_per_repo: 3.9083
+    active_days: 69
+    repos_not_owned: 109
+    not_owned_basenames: 9
+    not_owned_owners: 100
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 13 active days in 90d — pass"
+  - "activity: 69 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "temp_release"
@@ -89,6 +89,6 @@ repos:
 
 # bl-ue
 
-16 pushes across 5 repositories on 13 active days in the last 90 days of public GitHub push activity.
+426 pushes across 109 repositories on 69 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/bl-ue

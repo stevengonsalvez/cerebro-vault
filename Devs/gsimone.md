@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [3, 1, 0, 0, 0, 0, 0, 0, 11, 13, 75, 66, 85]
+pushes_per_week: [3, 1, 0, 0, 0, 0, 0, 0, 13, 55, 60, 47, 82]
 windows:
   "7d":
-    pushes: 99
-    distinct_repos: 3
+    pushes: 87
+    distinct_repos: 4
     active_days: 7
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    repos_not_owned: 4
+    not_owned_basenames: 4
     not_owned_owners: 1
   "30d":
-    pushes: 250
-    distinct_repos: 10
-    active_days: 23
-    repos_not_owned: 7
-    not_owned_basenames: 7
+    pushes: 257
+    distinct_repos: 11
+    active_days: 24
+    repos_not_owned: 8
+    not_owned_basenames: 8
     not_owned_owners: 1
   "90d":
-    pushes: 254
-    distinct_repos: 11
-    active_days: 26
-    repos_not_owned: 7
-    not_owned_basenames: 7
+    pushes: 261
+    distinct_repos: 12
+    active_days: 27
+    repos_not_owned: 8
+    not_owned_basenames: 8
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 9.7692
-  repo_per_active_day: 0.4231
-  not_owned_ratio: 0.6364
-  basename_concentration: 0.1818
+  push_per_day: 9.6667
+  repo_per_active_day: 0.4444
+  not_owned_ratio: 0.6667
+  basename_concentration: 0.1667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 99
-    distinct_repos: 3
-    pushes_per_repo: 33.0000
+    pushes: 87
+    distinct_repos: 4
+    pushes_per_repo: 21.7500
     active_days: 7
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    repos_not_owned: 4
+    not_owned_basenames: 4
     not_owned_owners: 1
   "30d":
-    pushes: 250
-    distinct_repos: 10
-    pushes_per_repo: 25.0000
-    active_days: 23
-    repos_not_owned: 7
-    not_owned_basenames: 7
+    pushes: 257
+    distinct_repos: 11
+    pushes_per_repo: 23.3636
+    active_days: 24
+    repos_not_owned: 8
+    not_owned_basenames: 8
     not_owned_owners: 1
   "90d":
-    pushes: 254
-    distinct_repos: 11
-    pushes_per_repo: 23.0909
-    active_days: 26
-    repos_not_owned: 7
-    not_owned_basenames: 7
+    pushes: 261
+    distinct_repos: 12
+    pushes_per_repo: 21.7500
+    active_days: 27
+    repos_not_owned: 8
+    not_owned_basenames: 8
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ramka-rune"
@@ -136,6 +136,6 @@ repos:
 
 # gsimone
 
-254 pushes across 11 repositories on 26 active days in the last 90 days of public GitHub push activity.
+261 pushes across 12 repositories on 27 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/gsimone

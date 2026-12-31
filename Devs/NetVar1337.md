@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [12, 14, 22, 54, 38, 20, 13, 6, 4, 10, 6, 46, 36]
+pushes_per_week: [12, 15, 21, 55, 37, 20, 13, 6, 8, 9, 10, 39, 37]
 windows:
   "7d":
     pushes: 37
     distinct_repos: 5
     active_days: 5
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
-    pushes: 102
+    pushes: 100
     distinct_repos: 14
     active_days: 18
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 1
   "90d":
-    pushes: 281
+    pushes: 282
     distinct_repos: 40
-    active_days: 50
+    active_days: 51
     repos_not_owned: 14
     not_owned_basenames: 11
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 5.6200
-  repo_per_active_day: 0.8000
+  push_per_day: 5.5294
+  repo_per_active_day: 0.7843
   not_owned_ratio: 0.3500
   basename_concentration: 0.0750
   shapes: []
@@ -53,28 +53,28 @@ facets:
     distinct_repos: 5
     pushes_per_repo: 7.4000
     active_days: 5
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
-    pushes: 102
+    pushes: 100
     distinct_repos: 14
-    pushes_per_repo: 7.2857
+    pushes_per_repo: 7.1429
     active_days: 18
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 1
   "90d":
-    pushes: 281
+    pushes: 282
     distinct_repos: 40
-    pushes_per_repo: 7.0250
-    active_days: 50
+    pushes_per_repo: 7.0500
+    active_days: 51
     repos_not_owned: 14
     not_owned_basenames: 11
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 50 active days in 90d — pass"
+  - "activity: 51 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Kevlar"
@@ -145,6 +145,6 @@ repos:
 
 # NetVar1337
 
-281 pushes across 40 repositories on 50 active days in the last 90 days of public GitHub push activity.
+282 pushes across 40 repositories on 51 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/NetVar1337

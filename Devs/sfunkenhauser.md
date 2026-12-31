@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [4, 3, 3, 6, 0, 0, 1, 1, 0, 0, 0, 1, 0]
+pushes_per_week: [0, 3, 4, 5, 0, 0, 1, 1, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 19
+    pushes: 15
     distinct_repos: 1
-    active_days: 11
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.7273
-  repo_per_active_day: 0.0909
+  push_per_day: 1.5000
+  repo_per_active_day: 0.1000
   not_owned_ratio: 0.0000
   basename_concentration: 1.0000
   shapes: []
@@ -65,22 +65,22 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 19
+    pushes: 15
     distinct_repos: 1
-    pushes_per_repo: 19.0000
-    active_days: 11
+    pushes_per_repo: 15.0000
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos: []
 ---
 
 # sfunkenhauser
 
-19 pushes across 1 repository on 11 active days in the last 90 days of public GitHub push activity.
+15 pushes across 1 repository on 10 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/sfunkenhauser

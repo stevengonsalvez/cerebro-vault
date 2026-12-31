@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [41, 25, 93, 83, 4, 18, 6, 10, 7, 8, 16, 25, 3]
+pushes_per_week: [33, 40, 86, 76, 4, 17, 6, 12, 5, 9, 23, 17, 3]
 windows:
   "7d":
     pushes: 3
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 55
+    pushes: 53
     distinct_repos: 11
-    active_days: 17
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 339
+    pushes: 331
     distinct_repos: 22
-    active_days: 58
+    active_days: 57
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.8448
-  repo_per_active_day: 0.3793
+  push_per_day: 5.8070
+  repo_per_active_day: 0.3860
   not_owned_ratio: 0.0455
   basename_concentration: 0.0909
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 55
+    pushes: 53
     distinct_repos: 11
-    pushes_per_repo: 5.0000
-    active_days: 17
+    pushes_per_repo: 4.8182
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 339
+    pushes: 331
     distinct_repos: 22
-    pushes_per_repo: 15.4091
-    active_days: 58
+    pushes_per_repo: 15.0455
+    active_days: 57
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 58 active days in 90d — pass"
+  - "activity: 57 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "lingala-voice"
@@ -150,6 +150,6 @@ repos:
 
 # LucasOl1337
 
-339 pushes across 22 repositories on 58 active days in the last 90 days of public GitHub push activity.
+331 pushes across 22 repositories on 57 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/LucasOl1337

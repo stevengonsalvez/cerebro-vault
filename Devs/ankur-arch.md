@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [20, 23, 18, 18, 6, 15, 12, 34, 20, 30, 44, 63, 0]
+pushes_per_week: [27, 18, 15, 18, 6, 15, 12, 42, 19, 26, 71, 33, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 7
     not_owned_owners: 10
   "90d":
-    pushes: 303
+    pushes: 302
     distinct_repos: 47
     active_days: 40
     repos_not_owned: 18
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 11
 automation:
   state: "clear"
-  push_per_day: 7.5750
+  push_per_day: 7.5500
   repo_per_active_day: 1.1750
   not_owned_ratio: 0.3830
   basename_concentration: 0.1489
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 7
     not_owned_owners: 10
   "90d":
-    pushes: 303
+    pushes: 302
     distinct_repos: 47
-    pushes_per_repo: 6.4468
+    pushes_per_repo: 6.4255
     active_days: 40
     repos_not_owned: 18
     not_owned_basenames: 10
@@ -89,6 +89,6 @@ repos:
 
 # ankur-arch
 
-303 pushes across 47 repositories on 40 active days in the last 90 days of public GitHub push activity.
+302 pushes across 47 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ankur-arch

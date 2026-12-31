@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "aca7847db12030b3"
-pushes_per_week: [11, 11, 1, 2, 0, 3, 0, 0, 29, 32, 49, 75, 11]
+pushes_per_week: [20, 2, 3, 0, 1, 2, 0, 0, 45, 30, 40, 77, 5]
 windows:
   "7d":
-    pushes: 30
+    pushes: 11
     distinct_repos: 3
-    active_days: 3
+    active_days: 2
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
-    pushes: 189
+    pushes: 188
     distinct_repos: 10
-    active_days: 24
+    active_days: 23
     repos_not_owned: 9
     not_owned_basenames: 6
     not_owned_owners: 4
   "90d":
-    pushes: 224
+    pushes: 225
     distinct_repos: 10
     active_days: 36
     repos_not_owned: 9
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 6.2222
+  push_per_day: 6.2500
   repo_per_active_day: 0.2778
   not_owned_ratio: 0.9000
   basename_concentration: 0.4000
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 30
+    pushes: 11
     distinct_repos: 3
-    pushes_per_repo: 10.0000
-    active_days: 3
+    pushes_per_repo: 3.6667
+    active_days: 2
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
-    pushes: 189
+    pushes: 188
     distinct_repos: 10
-    pushes_per_repo: 18.9000
-    active_days: 24
+    pushes_per_repo: 18.8000
+    active_days: 23
     repos_not_owned: 9
     not_owned_basenames: 6
     not_owned_owners: 4
   "90d":
-    pushes: 224
+    pushes: 225
     distinct_repos: 10
-    pushes_per_repo: 22.4000
+    pushes_per_repo: 22.5000
     active_days: 36
     repos_not_owned: 9
     not_owned_basenames: 6
@@ -121,6 +121,6 @@ repos:
 
 # guyb1
 
-224 pushes across 10 repositories on 36 active days in the last 90 days of public GitHub push activity.
+225 pushes across 10 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/guyb1

@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [10, 16, 18, 29, 18, 18, 20, 10, 12, 23, 10, 19, 7]
+pushes_per_week: [12, 13, 22, 25, 22, 31, 6, 11, 17, 14, 10, 19, 7]
 windows:
   "7d":
-    pushes: 10
+    pushes: 7
     distinct_repos: 1
-    active_days: 5
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 11
     not_owned_owners: 1
   "90d":
-    pushes: 210
+    pushes: 209
     distinct_repos: 23
-    active_days: 51
+    active_days: 50
     repos_not_owned: 22
     not_owned_basenames: 22
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.1176
-  repo_per_active_day: 0.4510
+  push_per_day: 4.1800
+  repo_per_active_day: 0.4600
   not_owned_ratio: 0.9565
   basename_concentration: 0.0435
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 10
+    pushes: 7
     distinct_repos: 1
-    pushes_per_repo: 10.0000
-    active_days: 5
+    pushes_per_repo: 7.0000
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 11
     not_owned_owners: 1
   "90d":
-    pushes: 210
+    pushes: 209
     distinct_repos: 23
-    pushes_per_repo: 9.1304
-    active_days: 51
+    pushes_per_repo: 9.0870
+    active_days: 50
     repos_not_owned: 22
     not_owned_basenames: 22
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 51 active days in 90d — pass"
+  - "activity: 50 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "flex-maps"
@@ -113,6 +113,6 @@ repos:
 
 # igorcosta
 
-210 pushes across 23 repositories on 51 active days in the last 90 days of public GitHub push activity.
+209 pushes across 23 repositories on 50 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/igorcosta

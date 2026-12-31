@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [179, 52, 3, 42, 2, 1, 2, 2, 5, 9, 28, 12, 14]
+pushes_per_week: [169, 24, 3, 43, 1, 1, 2, 2, 5, 12, 25, 12, 15]
 windows:
   "7d":
-    pushes: 14
-    distinct_repos: 7
+    pushes: 15
+    distinct_repos: 8
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 63
-    distinct_repos: 16
+    pushes: 64
+    distinct_repos: 17
     active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 351
-    distinct_repos: 19
-    active_days: 38
+    pushes: 314
+    distinct_repos: 20
+    active_days: 37
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 9.2368
-  repo_per_active_day: 0.5000
+  push_per_day: 8.4865
+  repo_per_active_day: 0.5405
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0526
+  basename_concentration: 0.0500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 14
-    distinct_repos: 7
-    pushes_per_repo: 2.0000
+    pushes: 15
+    distinct_repos: 8
+    pushes_per_repo: 1.8750
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 63
-    distinct_repos: 16
-    pushes_per_repo: 3.9375
+    pushes: 64
+    distinct_repos: 17
+    pushes_per_repo: 3.7647
     active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 351
-    distinct_repos: 19
-    pushes_per_repo: 18.4737
-    active_days: 38
+    pushes: 314
+    distinct_repos: 20
+    pushes_per_repo: 15.7000
+    active_days: 37
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 38 active days in 90d — pass"
+  - "activity: 37 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pi-hide-token-totals"
@@ -135,6 +135,6 @@ repos:
 
 # pandysp
 
-351 pushes across 19 repositories on 38 active days in the last 90 days of public GitHub push activity.
+314 pushes across 20 repositories on 37 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/pandysp

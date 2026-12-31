@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [26, 40, 13, 41, 55, 12, 2, 18, 13, 19, 21, 20, 13]
+pushes_per_week: [31, 34, 13, 60, 31, 12, 6, 14, 13, 21, 29, 10, 15]
 windows:
   "7d":
-    pushes: 13
+    pushes: 15
     distinct_repos: 2
     active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 81
+    pushes: 83
     distinct_repos: 9
     active_days: 17
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
   "90d":
-    pushes: 293
-    distinct_repos: 31
-    active_days: 58
+    pushes: 289
+    distinct_repos: 30
+    active_days: 57
     repos_not_owned: 21
     not_owned_basenames: 13
     not_owned_owners: 10
 automation:
   state: "clear"
-  push_per_day: 5.0517
-  repo_per_active_day: 0.5345
-  not_owned_ratio: 0.6774
-  basename_concentration: 0.2581
+  push_per_day: 5.0702
+  repo_per_active_day: 0.5263
+  not_owned_ratio: 0.7000
+  basename_concentration: 0.2667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 13
+    pushes: 15
     distinct_repos: 2
-    pushes_per_repo: 6.5000
+    pushes_per_repo: 7.5000
     active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 81
+    pushes: 83
     distinct_repos: 9
-    pushes_per_repo: 9.0000
+    pushes_per_repo: 9.2222
     active_days: 17
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
   "90d":
-    pushes: 293
-    distinct_repos: 31
-    pushes_per_repo: 9.4516
-    active_days: 58
+    pushes: 289
+    distinct_repos: 30
+    pushes_per_repo: 9.6333
+    active_days: 57
     repos_not_owned: 21
     not_owned_basenames: 13
     not_owned_owners: 10
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 58 active days in 90d — pass"
+  - "activity: 57 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Viicos.github.io"
@@ -132,6 +132,6 @@ repos:
 
 # Viicos
 
-293 pushes across 31 repositories on 58 active days in the last 90 days of public GitHub push activity.
+289 pushes across 30 repositories on 57 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Viicos

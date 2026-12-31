@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [4, 9, 9, 18, 4, 1, 2, 4, 7, 20, 7, 4, 0]
+pushes_per_week: [5, 6, 10, 21, 1, 0, 2, 4, 8, 20, 8, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 38
+    pushes: 37
     distinct_repos: 4
-    active_days: 13
+    active_days: 12
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 89
+    pushes: 87
     distinct_repos: 6
-    active_days: 33
+    active_days: 32
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.6970
-  repo_per_active_day: 0.1818
+  push_per_day: 2.7188
+  repo_per_active_day: 0.1875
   not_owned_ratio: 0.6667
   basename_concentration: 0.3333
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 38
+    pushes: 37
     distinct_repos: 4
-    pushes_per_repo: 9.5000
-    active_days: 13
+    pushes_per_repo: 9.2500
+    active_days: 12
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 89
+    pushes: 87
     distinct_repos: 6
-    pushes_per_repo: 14.8333
-    active_days: 33
+    pushes_per_repo: 14.5000
+    active_days: 32
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 33 active days in 90d — pass"
+  - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "nmrglue"
@@ -129,6 +129,6 @@ repos:
 
 # jjhelmus
 
-89 pushes across 6 repositories on 33 active days in the last 90 days of public GitHub push activity.
+87 pushes across 6 repositories on 32 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jjhelmus

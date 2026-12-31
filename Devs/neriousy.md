@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [20, 13, 51, 45, 22, 8, 10, 24, 25, 43, 48, 60, 87]
+pushes_per_week: [17, 35, 31, 57, 10, 7, 17, 25, 20, 42, 57, 51, 107]
 windows:
   "7d":
-    pushes: 105
+    pushes: 110
     distinct_repos: 4
     active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 245
+    pushes: 268
     distinct_repos: 7
-    active_days: 27
+    active_days: 28
     repos_not_owned: 6
     not_owned_basenames: 2
     not_owned_owners: 5
   "90d":
-    pushes: 456
+    pushes: 476
     distinct_repos: 13
     active_days: 61
     repos_not_owned: 9
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 7.4754
+  push_per_day: 7.8033
   repo_per_active_day: 0.2131
   not_owned_ratio: 0.6923
   basename_concentration: 0.5385
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 105
+    pushes: 110
     distinct_repos: 4
-    pushes_per_repo: 26.2500
+    pushes_per_repo: 27.5000
     active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 245
+    pushes: 268
     distinct_repos: 7
-    pushes_per_repo: 35.0000
-    active_days: 27
+    pushes_per_repo: 38.2857
+    active_days: 28
     repos_not_owned: 6
     not_owned_basenames: 2
     not_owned_owners: 5
   "90d":
-    pushes: 456
+    pushes: 476
     distinct_repos: 13
-    pushes_per_repo: 35.0769
+    pushes_per_repo: 36.6154
     active_days: 61
     repos_not_owned: 9
     not_owned_basenames: 4
@@ -140,6 +140,6 @@ repos:
 
 # neriousy
 
-456 pushes across 13 repositories on 61 active days in the last 90 days of public GitHub push activity.
+476 pushes across 13 repositories on 61 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/neriousy

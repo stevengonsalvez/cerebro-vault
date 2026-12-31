@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [35, 29, 11, 44, 21, 6, 11, 14, 6, 30, 38, 35, 23]
+pushes_per_week: [31, 25, 11, 42, 23, 4, 11, 14, 6, 38, 32, 37, 28]
 windows:
   "7d":
-    pushes: 26
-    distinct_repos: 11
-    active_days: 6
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
+    pushes: 28
+    distinct_repos: 15
+    active_days: 4
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 130
-    distinct_repos: 31
-    active_days: 26
+    pushes: 138
+    distinct_repos: 34
+    active_days: 25
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 303
-    distinct_repos: 46
-    active_days: 65
+    pushes: 302
+    distinct_repos: 48
+    active_days: 64
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 4.6615
-  repo_per_active_day: 0.7077
-  not_owned_ratio: 0.1739
-  basename_concentration: 0.0435
+  push_per_day: 4.7188
+  repo_per_active_day: 0.7500
+  not_owned_ratio: 0.1667
+  basename_concentration: 0.0417
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 26
-    distinct_repos: 11
-    pushes_per_repo: 2.3636
-    active_days: 6
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
+    pushes: 28
+    distinct_repos: 15
+    pushes_per_repo: 1.8667
+    active_days: 4
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 130
-    distinct_repos: 31
-    pushes_per_repo: 4.1935
-    active_days: 26
+    pushes: 138
+    distinct_repos: 34
+    pushes_per_repo: 4.0588
+    active_days: 25
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 303
-    distinct_repos: 46
-    pushes_per_repo: 6.5870
-    active_days: 65
+    pushes: 302
+    distinct_repos: 48
+    pushes_per_repo: 6.2917
+    active_days: 64
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 65 active days in 90d — pass"
+  - "activity: 64 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "uncommon-ground"
@@ -129,6 +129,6 @@ repos:
 
 # audreyt
 
-303 pushes across 46 repositories on 65 active days in the last 90 days of public GitHub push activity.
+302 pushes across 48 repositories on 64 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/audreyt

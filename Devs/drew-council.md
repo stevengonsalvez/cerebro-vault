@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [49, 48, 22, 36, 29, 14, 14, 31, 14, 19, 16, 20, 1]
+pushes_per_week: [52, 46, 21, 47, 18, 14, 14, 29, 18, 17, 25, 9, 1]
 windows:
   "7d":
     pushes: 1
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 66
+    pushes: 62
     distinct_repos: 8
-    active_days: 16
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 313
+    pushes: 311
     distinct_repos: 22
-    active_days: 66
+    active_days: 65
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.7424
-  repo_per_active_day: 0.3333
+  push_per_day: 4.7846
+  repo_per_active_day: 0.3385
   not_owned_ratio: 0.0000
   basename_concentration: 0.0455
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 66
+    pushes: 62
     distinct_repos: 8
-    pushes_per_repo: 8.2500
-    active_days: 16
+    pushes_per_repo: 7.7500
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 313
+    pushes: 311
     distinct_repos: 22
-    pushes_per_repo: 14.2273
-    active_days: 66
+    pushes_per_repo: 14.1364
+    active_days: 65
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 66 active days in 90d — pass"
+  - "activity: 65 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "nu-step"
@@ -129,6 +129,6 @@ repos:
 
 # drew-council
 
-313 pushes across 22 repositories on 66 active days in the last 90 days of public GitHub push activity.
+311 pushes across 22 repositories on 65 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/drew-council

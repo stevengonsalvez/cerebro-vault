@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [30, 78, 59, 26, 21, 15, 43, 17, 40, 46, 36, 53, 14]
+pushes_per_week: [37, 80, 55, 21, 20, 32, 31, 21, 39, 39, 56, 32, 18]
 windows:
   "7d":
-    pushes: 22
-    distinct_repos: 7
+    pushes: 18
+    distinct_repos: 6
     active_days: 6
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 169
+    pushes: 163
     distinct_repos: 17
     active_days: 29
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 478
+    pushes: 481
     distinct_repos: 25
     active_days: 79
     repos_not_owned: 9
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 6.0506
+  push_per_day: 6.0886
   repo_per_active_day: 0.3165
   not_owned_ratio: 0.3600
   basename_concentration: 0.1200
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 22
-    distinct_repos: 7
-    pushes_per_repo: 3.1429
+    pushes: 18
+    distinct_repos: 6
+    pushes_per_repo: 3.0000
     active_days: 6
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 169
+    pushes: 163
     distinct_repos: 17
-    pushes_per_repo: 9.9412
+    pushes_per_repo: 9.5882
     active_days: 29
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 478
+    pushes: 481
     distinct_repos: 25
-    pushes_per_repo: 19.1200
+    pushes_per_repo: 19.2400
     active_days: 79
     repos_not_owned: 9
     not_owned_basenames: 7
@@ -156,6 +156,6 @@ repos:
 
 # avelino
 
-478 pushes across 25 repositories on 79 active days in the last 90 days of public GitHub push activity.
+481 pushes across 25 repositories on 79 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/avelino

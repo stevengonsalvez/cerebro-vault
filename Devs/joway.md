@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "dbbcb182b33b2dd8"
-pushes_per_week: [0, 10, 9, 12, 28, 5, 10, 10, 39, 17, 2, 9, 0]
+pushes_per_week: [3, 10, 9, 23, 14, 5, 10, 10, 48, 8, 6, 5, 2]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 2
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 67
+    pushes: 69
     distinct_repos: 4
-    active_days: 11
+    active_days: 12
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 151
+    pushes: 153
     distinct_repos: 4
-    active_days: 34
+    active_days: 35
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.4412
-  repo_per_active_day: 0.1176
+  push_per_day: 4.3714
+  repo_per_active_day: 0.1143
   not_owned_ratio: 0.5000
   basename_concentration: 0.2500
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 2
+    distinct_repos: 1
+    pushes_per_repo: 2.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 67
+    pushes: 69
     distinct_repos: 4
-    pushes_per_repo: 16.7500
-    active_days: 11
+    pushes_per_repo: 17.2500
+    active_days: 12
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 151
+    pushes: 153
     distinct_repos: 4
-    pushes_per_repo: 37.7500
-    active_days: 34
+    pushes_per_repo: 38.2500
+    active_days: 35
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 34 active days in 90d — pass"
+  - "activity: 35 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "web2mcp"
@@ -133,6 +133,6 @@ repos:
 
 # joway
 
-151 pushes across 4 repositories on 34 active days in the last 90 days of public GitHub push activity.
+153 pushes across 4 repositories on 35 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/joway

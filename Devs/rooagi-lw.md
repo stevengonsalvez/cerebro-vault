@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [49, 33, 70, 3, 7, 1, 0, 2, 1, 9, 0, 2, 15]
+pushes_per_week: [45, 37, 64, 4, 7, 0, 1, 2, 0, 9, 0, 2, 15]
 windows:
   "7d":
     pushes: 15
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 192
+    pushes: 186
     distinct_repos: 10
-    active_days: 38
+    active_days: 37
     repos_not_owned: 9
     not_owned_basenames: 9
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.0526
-  repo_per_active_day: 0.2632
+  push_per_day: 5.0270
+  repo_per_active_day: 0.2703
   not_owned_ratio: 0.9000
   basename_concentration: 0.1000
   shapes: []
@@ -65,22 +65,22 @@ facets:
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 192
+    pushes: 186
     distinct_repos: 10
-    pushes_per_repo: 19.2000
-    active_days: 38
+    pushes_per_repo: 18.6000
+    active_days: 37
     repos_not_owned: 9
     not_owned_basenames: 9
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 38 active days in 90d — pass"
+  - "activity: 37 active days in 90d — pass"
   - "automation: clear — pass"
 repos: []
 ---
 
 # rooagi-lw
 
-192 pushes across 10 repositories on 38 active days in the last 90 days of public GitHub push activity.
+186 pushes across 10 repositories on 37 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rooagi-lw

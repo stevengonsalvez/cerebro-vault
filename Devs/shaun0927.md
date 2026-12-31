@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [5, 9, 31, 10, 7, 4, 1, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [4, 10, 32, 10, 5, 5, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 67
+    pushes: 66
     distinct_repos: 11
-    active_days: 29
+    active_days: 28
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.3103
-  repo_per_active_day: 0.3793
+  push_per_day: 2.3571
+  repo_per_active_day: 0.3929
   not_owned_ratio: 0.2727
   basename_concentration: 0.3636
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 67
+    pushes: 66
     distinct_repos: 11
-    pushes_per_repo: 6.0909
-    active_days: 29
+    pushes_per_repo: 6.0000
+    active_days: 28
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 29 active days in 90d — pass"
+  - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "opensafari"
@@ -129,6 +129,6 @@ repos:
 
 # shaun0927
 
-67 pushes across 11 repositories on 29 active days in the last 90 days of public GitHub push activity.
+66 pushes across 11 repositories on 28 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/shaun0927

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [13, 3, 47, 54, 16, 1, 0, 0, 1, 2, 0, 14, 2]
+pushes_per_week: [7, 10, 40, 67, 3, 1, 0, 0, 1, 2, 8, 6, 2]
 windows:
   "7d":
     pushes: 2
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 19
-    distinct_repos: 5
-    active_days: 5
+    pushes: 18
+    distinct_repos: 4
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 153
-    distinct_repos: 9
-    active_days: 25
+    pushes: 147
+    distinct_repos: 8
+    active_days: 24
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.1200
-  repo_per_active_day: 0.3600
-  not_owned_ratio: 0.1111
-  basename_concentration: 0.2222
+  push_per_day: 6.1250
+  repo_per_active_day: 0.3333
+  not_owned_ratio: 0.1250
+  basename_concentration: 0.2500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 19
-    distinct_repos: 5
-    pushes_per_repo: 3.8000
-    active_days: 5
+    pushes: 18
+    distinct_repos: 4
+    pushes_per_repo: 4.5000
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 153
-    distinct_repos: 9
-    pushes_per_repo: 17.0000
-    active_days: 25
+    pushes: 147
+    distinct_repos: 8
+    pushes_per_repo: 18.3750
+    active_days: 24
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "network-policy-benchmarking"
@@ -121,6 +121,6 @@ repos:
 
 # michaelasp
 
-153 pushes across 9 repositories on 25 active days in the last 90 days of public GitHub push activity.
+147 pushes across 8 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/michaelasp

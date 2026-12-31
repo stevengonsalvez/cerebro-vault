@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [0, 0, 0, 0, 0, 7, 8, 13, 17, 36, 41, 34, 22]
+pushes_per_week: [0, 0, 0, 0, 0, 8, 7, 14, 20, 33, 55, 20, 30]
 windows:
   "7d":
-    pushes: 22
+    pushes: 31
     distinct_repos: 2
-    active_days: 6
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 144
+    pushes: 151
     distinct_repos: 2
     active_days: 29
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 178
+    pushes: 187
     distinct_repos: 2
-    active_days: 46
+    active_days: 47
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.8696
-  repo_per_active_day: 0.0435
+  push_per_day: 3.9787
+  repo_per_active_day: 0.0426
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 22
+    pushes: 31
     distinct_repos: 2
-    pushes_per_repo: 11.0000
-    active_days: 6
+    pushes_per_repo: 15.5000
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 144
+    pushes: 151
     distinct_repos: 2
-    pushes_per_repo: 72.0000
+    pushes_per_repo: 75.5000
     active_days: 29
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 178
+    pushes: 187
     distinct_repos: 2
-    pushes_per_repo: 89.0000
-    active_days: 46
+    pushes_per_repo: 93.5000
+    active_days: 47
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 46 active days in 90d — pass"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "math-rl-sandbox"
@@ -129,6 +129,6 @@ repos:
 
 # DreamZhongJu
 
-178 pushes across 2 repositories on 46 active days in the last 90 days of public GitHub push activity.
+187 pushes across 2 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/DreamZhongJu

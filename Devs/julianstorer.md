@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "ffbd582f5e4111de"
-pushes_per_week: [41, 21, 28, 65, 23, 7, 9, 13, 22, 16, 17, 36, 12]
+pushes_per_week: [36, 24, 28, 65, 20, 8, 8, 21, 12, 18, 20, 35, 10]
 windows:
   "7d":
     pushes: 14
@@ -22,14 +22,14 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 87
+    pushes: 83
     distinct_repos: 6
     active_days: 22
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
   "90d":
-    pushes: 310
+    pushes: 305
     distinct_repos: 6
     active_days: 73
     repos_not_owned: 5
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.2466
+  push_per_day: 4.1781
   repo_per_active_day: 0.0822
   not_owned_ratio: 0.8333
   basename_concentration: 0.1667
@@ -57,17 +57,17 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 87
+    pushes: 83
     distinct_repos: 6
-    pushes_per_repo: 14.5000
+    pushes_per_repo: 13.8333
     active_days: 22
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
   "90d":
-    pushes: 310
+    pushes: 305
     distinct_repos: 6
-    pushes_per_repo: 51.6667
+    pushes_per_repo: 50.8333
     active_days: 73
     repos_not_owned: 5
     not_owned_basenames: 5
@@ -97,6 +97,6 @@ repos:
 
 # julianstorer
 
-310 pushes across 6 repositories on 73 active days in the last 90 days of public GitHub push activity.
+305 pushes across 6 repositories on 73 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/julianstorer

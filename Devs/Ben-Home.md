@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [0, 0, 0, 62, 96, 39, 35, 59, 55, 87, 89, 68, 60]
+pushes_per_week: [0, 0, 0, 86, 75, 44, 34, 57, 62, 88, 88, 62, 66]
 windows:
   "7d":
-    pushes: 67
-    distinct_repos: 8
+    pushes: 71
+    distinct_repos: 7
     active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
-    pushes: 342
+    pushes: 347
     distinct_repos: 18
     active_days: 30
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 1
   "90d":
-    pushes: 650
+    pushes: 662
     distinct_repos: 26
     active_days: 66
     repos_not_owned: 7
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 9.8485
+  push_per_day: 10.0303
   repo_per_active_day: 0.3939
   not_owned_ratio: 0.2692
   basename_concentration: 0.0385
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 67
-    distinct_repos: 8
-    pushes_per_repo: 8.3750
+    pushes: 71
+    distinct_repos: 7
+    pushes_per_repo: 10.1429
     active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
-    pushes: 342
+    pushes: 347
     distinct_repos: 18
-    pushes_per_repo: 19.0000
+    pushes_per_repo: 19.2778
     active_days: 30
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 1
   "90d":
-    pushes: 650
+    pushes: 662
     distinct_repos: 26
-    pushes_per_repo: 25.0000
+    pushes_per_repo: 25.4615
     active_days: 66
     repos_not_owned: 7
     not_owned_basenames: 7
@@ -89,6 +89,6 @@ repos:
 
 # Ben-Home
 
-650 pushes across 26 repositories on 66 active days in the last 90 days of public GitHub push activity.
+662 pushes across 26 repositories on 66 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Ben-Home

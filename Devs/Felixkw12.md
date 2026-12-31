@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [17, 28, 5, 15, 9, 12, 5, 0, 6, 1, 3, 0, 0]
+pushes_per_week: [20, 23, 7, 13, 15, 7, 4, 0, 6, 1, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 101
+    pushes: 99
     distinct_repos: 53
-    active_days: 29
+    active_days: 28
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.4828
-  repo_per_active_day: 1.8276
+  push_per_day: 3.5357
+  repo_per_active_day: 1.8929
   not_owned_ratio: 0.1321
   basename_concentration: 0.0189
   shapes: []
@@ -65,22 +65,22 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 101
+    pushes: 99
     distinct_repos: 53
-    pushes_per_repo: 1.9057
-    active_days: 29
+    pushes_per_repo: 1.8679
+    active_days: 28
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 29 active days in 90d — pass"
+  - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
 repos: []
 ---
 
 # Felixkw12
 
-101 pushes across 53 repositories on 29 active days in the last 90 days of public GitHub push activity.
+99 pushes across 53 repositories on 28 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Felixkw12

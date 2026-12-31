@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [55, 24, 26, 0, 0, 0, 0, 15, 58, 18, 3, 5, 0]
+pushes_per_week: [53, 22, 21, 0, 0, 0, 0, 22, 54, 15, 6, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,14 +22,14 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 66
+    pushes: 52
     distinct_repos: 2
-    active_days: 10
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 204
+    pushes: 195
     distinct_repos: 2
     active_days: 30
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.8000
+  push_per_day: 6.5000
   repo_per_active_day: 0.0667
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
@@ -57,17 +57,17 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 66
+    pushes: 52
     distinct_repos: 2
-    pushes_per_repo: 33.0000
-    active_days: 10
+    pushes_per_repo: 26.0000
+    active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 204
+    pushes: 195
     distinct_repos: 2
-    pushes_per_repo: 102.0000
+    pushes_per_repo: 97.5000
     active_days: 30
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -136,6 +136,6 @@ repos:
 
 # 99Gaoxiaoqi
 
-204 pushes across 2 repositories on 30 active days in the last 90 days of public GitHub push activity.
+195 pushes across 2 repositories on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/99Gaoxiaoqi

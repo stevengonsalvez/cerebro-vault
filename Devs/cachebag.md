@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "9612918e3494c974"
-pushes_per_week: [29, 30, 43, 22, 21, 15, 10, 3, 16, 23, 2, 1, 0]
+pushes_per_week: [33, 50, 20, 23, 22, 14, 8, 6, 24, 13, 1, 1, 3]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 3
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 39
+    pushes: 42
     distinct_repos: 9
-    active_days: 10
+    active_days: 11
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 215
+    pushes: 218
     distinct_repos: 16
-    active_days: 47
+    active_days: 48
     repos_not_owned: 6
     not_owned_basenames: 4
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 4.5745
-  repo_per_active_day: 0.3404
+  push_per_day: 4.5417
+  repo_per_active_day: 0.3333
   not_owned_ratio: 0.3750
   basename_concentration: 0.1250
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 3
+    distinct_repos: 1
+    pushes_per_repo: 3.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 39
+    pushes: 42
     distinct_repos: 9
-    pushes_per_repo: 4.3333
-    active_days: 10
+    pushes_per_repo: 4.6667
+    active_days: 11
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 215
+    pushes: 218
     distinct_repos: 16
-    pushes_per_repo: 13.4375
-    active_days: 47
+    pushes_per_repo: 13.6250
+    active_days: 48
     repos_not_owned: 6
     not_owned_basenames: 4
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 47 active days in 90d — pass"
+  - "activity: 48 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "payme"
@@ -129,6 +129,6 @@ repos:
 
 # cachebag
 
-215 pushes across 16 repositories on 47 active days in the last 90 days of public GitHub push activity.
+218 pushes across 16 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cachebag

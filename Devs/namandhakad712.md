@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "1a4e40e8e8763b4b"
-pushes_per_week: [13, 26, 11, 38, 6, 14, 5, 9, 26, 34, 17, 18, 25]
+pushes_per_week: [16, 19, 13, 38, 6, 13, 7, 9, 29, 30, 17, 16, 26]
 windows:
   "7d":
-    pushes: 32
-    distinct_repos: 6
+    pushes: 26
+    distinct_repos: 7
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 113
-    distinct_repos: 12
+    pushes: 112
+    distinct_repos: 13
     active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 242
+    pushes: 239
     distinct_repos: 29
     active_days: 60
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.0333
+  push_per_day: 3.9833
   repo_per_active_day: 0.4833
   not_owned_ratio: 0.0000
   basename_concentration: 0.0345
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 32
-    distinct_repos: 6
-    pushes_per_repo: 5.3333
+    pushes: 26
+    distinct_repos: 7
+    pushes_per_repo: 3.7143
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 113
-    distinct_repos: 12
-    pushes_per_repo: 9.4167
+    pushes: 112
+    distinct_repos: 13
+    pushes_per_repo: 8.6154
     active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 242
+    pushes: 239
     distinct_repos: 29
-    pushes_per_repo: 8.3448
+    pushes_per_repo: 8.2414
     active_days: 60
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -171,6 +171,6 @@ repos:
 
 # namandhakad712
 
-242 pushes across 29 repositories on 60 active days in the last 90 days of public GitHub push activity.
+239 pushes across 29 repositories on 60 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/namandhakad712

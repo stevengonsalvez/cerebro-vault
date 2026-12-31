@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [61, 93, 26, 47, 30, 28, 46, 24, 63, 61, 104, 60, 18]
+pushes_per_week: [69, 77, 32, 46, 26, 35, 38, 53, 41, 92, 95, 33, 17]
 windows:
   "7d":
-    pushes: 18
-    distinct_repos: 12
-    active_days: 5
+    pushes: 20
+    distinct_repos: 13
+    active_days: 6
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 5
   "30d":
-    pushes: 274
+    pushes: 276
     distinct_repos: 99
-    active_days: 27
+    active_days: 28
     repos_not_owned: 30
     not_owned_basenames: 30
     not_owned_owners: 13
   "90d":
-    pushes: 661
+    pushes: 654
     distinct_repos: 186
     active_days: 79
     repos_not_owned: 52
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 21
 automation:
   state: "clear"
-  push_per_day: 8.3671
+  push_per_day: 8.2785
   repo_per_active_day: 2.3544
   not_owned_ratio: 0.2796
   basename_concentration: 0.0376
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 18
-    distinct_repos: 12
-    pushes_per_repo: 1.5000
-    active_days: 5
+    pushes: 20
+    distinct_repos: 13
+    pushes_per_repo: 1.5385
+    active_days: 6
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 5
   "30d":
-    pushes: 274
+    pushes: 276
     distinct_repos: 99
-    pushes_per_repo: 2.7677
-    active_days: 27
+    pushes_per_repo: 2.7879
+    active_days: 28
     repos_not_owned: 30
     not_owned_basenames: 30
     not_owned_owners: 13
   "90d":
-    pushes: 661
+    pushes: 654
     distinct_repos: 186
-    pushes_per_repo: 3.5538
+    pushes_per_repo: 3.5161
     active_days: 79
     repos_not_owned: 52
     not_owned_basenames: 45
@@ -169,6 +169,6 @@ repos:
 
 # jedisct1
 
-661 pushes across 186 repositories on 79 active days in the last 90 days of public GitHub push activity.
+654 pushes across 186 repositories on 79 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jedisct1

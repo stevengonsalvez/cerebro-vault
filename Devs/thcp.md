@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "f067a4ae268cdf65"
-pushes_per_week: [31, 8, 20, 6, 17, 6, 7, 7, 12, 11, 25, 12, 15]
+pushes_per_week: [28, 7, 24, 2, 18, 8, 4, 12, 7, 16, 20, 15, 15]
 windows:
   "7d":
     pushes: 18
@@ -22,14 +22,14 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 68
+    pushes: 70
     distinct_repos: 1
     active_days: 22
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 177
+    pushes: 176
     distinct_repos: 5
     active_days: 57
     repos_not_owned: 1
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.1053
+  push_per_day: 3.0877
   repo_per_active_day: 0.0877
   not_owned_ratio: 0.2000
   basename_concentration: 0.2000
@@ -57,17 +57,17 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 68
+    pushes: 70
     distinct_repos: 1
-    pushes_per_repo: 68.0000
+    pushes_per_repo: 70.0000
     active_days: 22
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 177
+    pushes: 176
     distinct_repos: 5
-    pushes_per_repo: 35.4000
+    pushes_per_repo: 35.2000
     active_days: 57
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -129,6 +129,6 @@ repos:
 
 # thcp
 
-177 pushes across 5 repositories on 57 active days in the last 90 days of public GitHub push activity.
+176 pushes across 5 repositories on 57 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/thcp

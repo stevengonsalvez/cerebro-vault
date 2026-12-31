@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [187, 32, 57, 76, 57, 47, 57, 54, 2, 6, 3, 0, 0]
+pushes_per_week: [175, 26, 62, 87, 22, 53, 55, 52, 0, 6, 3, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 578
+    pushes: 541
     distinct_repos: 19
-    active_days: 57
+    active_days: 56
     repos_not_owned: 17
     not_owned_basenames: 16
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 10.1404
-  repo_per_active_day: 0.3333
+  push_per_day: 9.6607
+  repo_per_active_day: 0.3393
   not_owned_ratio: 0.8947
   basename_concentration: 0.1053
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 578
+    pushes: 541
     distinct_repos: 19
-    pushes_per_repo: 30.4211
-    active_days: 57
+    pushes_per_repo: 28.4737
+    active_days: 56
     repos_not_owned: 17
     not_owned_basenames: 16
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 57 active days in 90d — pass"
+  - "activity: 56 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "constructpro"
@@ -129,6 +129,6 @@ repos:
 
 # chilang
 
-578 pushes across 19 repositories on 57 active days in the last 90 days of public GitHub push activity.
+541 pushes across 19 repositories on 56 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/chilang

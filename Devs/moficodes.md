@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [1, 0, 14, 68, 34, 12, 2, 13, 7, 1, 42, 2, 0]
+pushes_per_week: [0, 0, 19, 92, 6, 11, 4, 14, 4, 1, 42, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 48
+    pushes: 46
     distinct_repos: 5
-    active_days: 10
+    active_days: 9
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
   "90d":
-    pushes: 196
+    pushes: 195
     distinct_repos: 19
-    active_days: 36
+    active_days: 35
     repos_not_owned: 13
     not_owned_basenames: 12
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 5.4444
-  repo_per_active_day: 0.5278
+  push_per_day: 5.5714
+  repo_per_active_day: 0.5429
   not_owned_ratio: 0.6842
   basename_concentration: 0.1053
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 48
+    pushes: 46
     distinct_repos: 5
-    pushes_per_repo: 9.6000
-    active_days: 10
+    pushes_per_repo: 9.2000
+    active_days: 9
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
   "90d":
-    pushes: 196
+    pushes: 195
     distinct_repos: 19
-    pushes_per_repo: 10.3158
-    active_days: 36
+    pushes_per_repo: 10.2632
+    active_days: 35
     repos_not_owned: 13
     not_owned_basenames: 12
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 36 active days in 90d — pass"
+  - "activity: 35 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "multi-llm"
@@ -129,6 +129,6 @@ repos:
 
 # moficodes
 
-196 pushes across 19 repositories on 36 active days in the last 90 days of public GitHub push activity.
+195 pushes across 19 repositories on 35 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/moficodes

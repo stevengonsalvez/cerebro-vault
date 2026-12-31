@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [4, 11, 3, 3, 5, 5, 2, 10, 10, 5, 12, 16, 9]
+pushes_per_week: [3, 11, 3, 3, 5, 5, 2, 10, 10, 5, 12, 16, 11]
 windows:
   "7d":
-    pushes: 10
-    distinct_repos: 4
+    pushes: 11
+    distinct_repos: 5
     active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 43
+    pushes: 45
     distinct_repos: 14
-    active_days: 16
+    active_days: 17
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
   "90d":
-    pushes: 95
+    pushes: 96
     distinct_repos: 19
     active_days: 39
     repos_not_owned: 9
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.4359
+  push_per_day: 2.4615
   repo_per_active_day: 0.4872
   not_owned_ratio: 0.4737
   basename_concentration: 0.1053
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 10
-    distinct_repos: 4
-    pushes_per_repo: 2.5000
+    pushes: 11
+    distinct_repos: 5
+    pushes_per_repo: 2.2000
     active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 43
+    pushes: 45
     distinct_repos: 14
-    pushes_per_repo: 3.0714
-    active_days: 16
+    pushes_per_repo: 3.2143
+    active_days: 17
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
   "90d":
-    pushes: 95
+    pushes: 96
     distinct_repos: 19
-    pushes_per_repo: 5.0000
+    pushes_per_repo: 5.0526
     active_days: 39
     repos_not_owned: 9
     not_owned_basenames: 9
@@ -130,6 +130,6 @@ repos:
 
 # th-dd
 
-95 pushes across 19 repositories on 39 active days in the last 90 days of public GitHub push activity.
+96 pushes across 19 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/th-dd

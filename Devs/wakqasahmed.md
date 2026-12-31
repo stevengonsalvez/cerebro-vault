@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
   - "c489e6fb5febf2ab"
-pushes_per_week: [28, 10, 2, 30, 2, 2, 0, 9, 15, 24, 3, 1, 1]
+pushes_per_week: [20, 12, 0, 32, 0, 2, 0, 18, 6, 24, 4, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -24,25 +24,25 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 35
+    pushes: 29
     distinct_repos: 6
-    active_days: 7
+    active_days: 6
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 127
-    distinct_repos: 27
-    active_days: 25
+    pushes: 119
+    distinct_repos: 26
+    active_days: 24
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 5.0800
-  repo_per_active_day: 1.0800
-  not_owned_ratio: 0.1852
-  basename_concentration: 0.0370
+  push_per_day: 4.9583
+  repo_per_active_day: 1.0833
+  not_owned_ratio: 0.1923
+  basename_concentration: 0.0385
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -59,24 +59,24 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 35
+    pushes: 29
     distinct_repos: 6
-    pushes_per_repo: 5.8333
-    active_days: 7
+    pushes_per_repo: 4.8333
+    active_days: 6
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 127
-    distinct_repos: 27
-    pushes_per_repo: 4.7037
-    active_days: 25
+    pushes: 119
+    distinct_repos: 26
+    pushes_per_repo: 4.5769
+    active_days: 24
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "php-laravel-filament-skills"
@@ -131,6 +131,6 @@ repos:
 
 # wakqasahmed
 
-127 pushes across 27 repositories on 25 active days in the last 90 days of public GitHub push activity.
+119 pushes across 26 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/wakqasahmed

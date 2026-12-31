@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [5, 26, 10, 3, 4, 1, 0, 0, 76, 26, 6, 8, 10]
+pushes_per_week: [5, 28, 8, 3, 4, 1, 0, 0, 83, 19, 6, 8, 19]
 windows:
   "7d":
-    pushes: 11
-    distinct_repos: 6
-    active_days: 5
+    pushes: 19
+    distinct_repos: 5
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 58
-    distinct_repos: 12
-    active_days: 19
+    pushes: 65
+    distinct_repos: 11
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 175
+    pushes: 184
     distinct_repos: 15
     active_days: 33
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 5.3030
+  push_per_day: 5.5758
   repo_per_active_day: 0.4545
   not_owned_ratio: 0.0000
   basename_concentration: 0.0667
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 11
-    distinct_repos: 6
-    pushes_per_repo: 1.8333
-    active_days: 5
+    pushes: 19
+    distinct_repos: 5
+    pushes_per_repo: 3.8000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 58
-    distinct_repos: 12
-    pushes_per_repo: 4.8333
-    active_days: 19
+    pushes: 65
+    distinct_repos: 11
+    pushes_per_repo: 5.9091
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 175
+    pushes: 184
     distinct_repos: 15
-    pushes_per_repo: 11.6667
+    pushes_per_repo: 12.2667
     active_days: 33
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -152,6 +152,6 @@ repos:
 
 # JordiPosthumus
 
-175 pushes across 15 repositories on 33 active days in the last 90 days of public GitHub push activity.
+184 pushes across 15 repositories on 33 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/JordiPosthumus

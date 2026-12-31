@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [84, 91, 39, 74, 219, 78, 38, 72, 75, 89, 58, 39, 28]
+pushes_per_week: [79, 81, 60, 105, 180, 78, 31, 71, 82, 80, 64, 30, 83]
 windows:
   "7d":
-    pushes: 28
-    distinct_repos: 13
-    active_days: 2
-    repos_not_owned: 5
-    not_owned_basenames: 5
+    pushes: 83
+    distinct_repos: 18
+    active_days: 3
+    repos_not_owned: 7
+    not_owned_basenames: 7
     not_owned_owners: 3
   "30d":
-    pushes: 249
+    pushes: 300
     distinct_repos: 33
     active_days: 23
     repos_not_owned: 18
     not_owned_basenames: 17
     not_owned_owners: 4
   "90d":
-    pushes: 984
+    pushes: 1024
     distinct_repos: 45
     active_days: 78
     repos_not_owned: 24
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 12.6154
+  push_per_day: 13.1282
   repo_per_active_day: 0.5769
   not_owned_ratio: 0.5333
   basename_concentration: 0.1111
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 28
-    distinct_repos: 13
-    pushes_per_repo: 2.1538
-    active_days: 2
-    repos_not_owned: 5
-    not_owned_basenames: 5
+    pushes: 83
+    distinct_repos: 18
+    pushes_per_repo: 4.6111
+    active_days: 3
+    repos_not_owned: 7
+    not_owned_basenames: 7
     not_owned_owners: 3
   "30d":
-    pushes: 249
+    pushes: 300
     distinct_repos: 33
-    pushes_per_repo: 7.5455
+    pushes_per_repo: 9.0909
     active_days: 23
     repos_not_owned: 18
     not_owned_basenames: 17
     not_owned_owners: 4
   "90d":
-    pushes: 984
+    pushes: 1024
     distinct_repos: 45
-    pushes_per_repo: 21.8667
+    pushes_per_repo: 22.7556
     active_days: 78
     repos_not_owned: 24
     not_owned_basenames: 20
@@ -129,6 +129,6 @@ repos:
 
 # martintrojer
 
-984 pushes across 45 repositories on 78 active days in the last 90 days of public GitHub push activity.
+1024 pushes across 45 repositories on 78 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/martintrojer

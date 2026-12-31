@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [17, 0, 0, 0, 0, 0, 0, 0, 0, 0, 90, 25, 0]
+pushes_per_week: [16, 0, 0, 0, 0, 0, 0, 0, 0, 0, 93, 22, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 132
+    pushes: 131
     distinct_repos: 2
-    active_days: 11
+    active_days: 10
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 12.0000
-  repo_per_active_day: 0.1818
+  push_per_day: 13.1000
+  repo_per_active_day: 0.2000
   not_owned_ratio: 1.0000
   basename_concentration: 0.5000
   shapes: []
@@ -65,22 +65,22 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 132
+    pushes: 131
     distinct_repos: 2
-    pushes_per_repo: 66.0000
-    active_days: 11
+    pushes_per_repo: 65.5000
+    active_days: 10
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos: []
 ---
 
 # maxisbey
 
-132 pushes across 2 repositories on 11 active days in the last 90 days of public GitHub push activity.
+131 pushes across 2 repositories on 10 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/maxisbey

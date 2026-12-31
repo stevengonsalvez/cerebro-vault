@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [82, 37, 19, 28, 14, 0, 0, 0, 0, 0, 17, 14, 1]
+pushes_per_week: [76, 33, 28, 23, 9, 0, 0, 0, 0, 0, 24, 7, 7]
 windows:
   "7d":
-    pushes: 3
+    pushes: 7
     distinct_repos: 2
     active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 32
+    pushes: 38
     distinct_repos: 2
-    active_days: 10
+    active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 212
+    pushes: 207
     distinct_repos: 6
     active_days: 41
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 5.1707
+  push_per_day: 5.0488
   repo_per_active_day: 0.1463
   not_owned_ratio: 0.0000
   basename_concentration: 0.1667
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
+    pushes: 7
     distinct_repos: 2
-    pushes_per_repo: 1.5000
+    pushes_per_repo: 3.5000
     active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 32
+    pushes: 38
     distinct_repos: 2
-    pushes_per_repo: 16.0000
-    active_days: 10
+    pushes_per_repo: 19.0000
+    active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 212
+    pushes: 207
     distinct_repos: 6
-    pushes_per_repo: 35.3333
+    pushes_per_repo: 34.5000
     active_days: 41
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -190,6 +190,6 @@ repos:
 
 # kozistr
 
-212 pushes across 6 repositories on 41 active days in the last 90 days of public GitHub push activity.
+207 pushes across 6 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kozistr

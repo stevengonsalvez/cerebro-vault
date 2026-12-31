@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "1f49d0119cedbc84"
-pushes_per_week: [47, 30, 140, 48, 24, 40, 9, 6, 12, 22, 42, 22, 22]
+pushes_per_week: [30, 29, 143, 46, 24, 37, 9, 6, 15, 23, 42, 18, 23]
 windows:
   "7d":
     pushes: 24
     distinct_repos: 4
-    active_days: 7
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
     pushes: 114
     distinct_repos: 8
-    active_days: 29
+    active_days: 28
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 464
+    pushes: 445
     distinct_repos: 14
-    active_days: 79
+    active_days: 78
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.8734
-  repo_per_active_day: 0.1772
+  push_per_day: 5.7051
+  repo_per_active_day: 0.1795
   not_owned_ratio: 0.4286
   basename_concentration: 0.0714
   shapes: []
@@ -52,7 +52,7 @@ facets:
     pushes: 24
     distinct_repos: 4
     pushes_per_repo: 6.0000
-    active_days: 7
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -60,21 +60,21 @@ facets:
     pushes: 114
     distinct_repos: 8
     pushes_per_repo: 14.2500
-    active_days: 29
+    active_days: 28
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 464
+    pushes: 445
     distinct_repos: 14
-    pushes_per_repo: 33.1429
-    active_days: 79
+    pushes_per_repo: 31.7857
+    active_days: 78
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 79 active days in 90d — pass"
+  - "activity: 78 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "urxr-one-arm64-unofficial-driver"
@@ -129,6 +129,6 @@ repos:
 
 # salmanmkc
 
-464 pushes across 14 repositories on 79 active days in the last 90 days of public GitHub push activity.
+445 pushes across 14 repositories on 78 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/salmanmkc

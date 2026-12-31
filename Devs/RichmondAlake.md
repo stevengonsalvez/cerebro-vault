@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "1f49d0119cedbc84"
-pushes_per_week: [6, 13, 4, 7, 5, 3, 2, 0, 4, 2, 1, 3, 0]
+pushes_per_week: [12, 6, 8, 3, 5, 3, 2, 0, 4, 2, 1, 3, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 50
+    pushes: 49
     distinct_repos: 9
-    active_days: 26
+    active_days: 25
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.9231
-  repo_per_active_day: 0.3462
+  push_per_day: 1.9600
+  repo_per_active_day: 0.3600
   not_owned_ratio: 0.1111
   basename_concentration: 0.1111
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 50
+    pushes: 49
     distinct_repos: 9
-    pushes_per_repo: 5.5556
-    active_days: 26
+    pushes_per_repo: 5.4444
+    active_days: 25
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "memorizz"
@@ -142,6 +142,6 @@ repos:
 
 # RichmondAlake
 
-50 pushes across 9 repositories on 26 active days in the last 90 days of public GitHub push activity.
+49 pushes across 9 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/RichmondAlake

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [27, 50, 13, 24, 5, 4, 17, 14, 9, 7, 19, 33, 0]
+pushes_per_week: [49, 35, 6, 23, 6, 3, 25, 6, 9, 9, 31, 19, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 68
+    pushes: 67
     distinct_repos: 15
-    active_days: 11
+    active_days: 10
     repos_not_owned: 14
     not_owned_basenames: 14
     not_owned_owners: 4
   "90d":
-    pushes: 222
-    distinct_repos: 27
-    active_days: 40
-    repos_not_owned: 25
-    not_owned_basenames: 24
-    not_owned_owners: 8
+    pushes: 221
+    distinct_repos: 26
+    active_days: 39
+    repos_not_owned: 24
+    not_owned_basenames: 23
+    not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 5.5500
-  repo_per_active_day: 0.6750
-  not_owned_ratio: 0.9259
-  basename_concentration: 0.0741
+  push_per_day: 5.6667
+  repo_per_active_day: 0.6667
+  not_owned_ratio: 0.9231
+  basename_concentration: 0.0769
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 68
+    pushes: 67
     distinct_repos: 15
-    pushes_per_repo: 4.5333
-    active_days: 11
+    pushes_per_repo: 4.4667
+    active_days: 10
     repos_not_owned: 14
     not_owned_basenames: 14
     not_owned_owners: 4
   "90d":
-    pushes: 222
-    distinct_repos: 27
-    pushes_per_repo: 8.2222
-    active_days: 40
-    repos_not_owned: 25
-    not_owned_basenames: 24
-    not_owned_owners: 8
+    pushes: 221
+    distinct_repos: 26
+    pushes_per_repo: 8.5000
+    active_days: 39
+    repos_not_owned: 24
+    not_owned_basenames: 23
+    not_owned_owners: 7
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 40 active days in 90d — pass"
+  - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "sprontz.app"
@@ -129,6 +129,6 @@ repos:
 
 # ewdurbin
 
-222 pushes across 27 repositories on 40 active days in the last 90 days of public GitHub push activity.
+221 pushes across 26 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ewdurbin

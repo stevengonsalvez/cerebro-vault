@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [33, 105, 158, 61, 42, 36, 27, 19, 15, 1, 27, 4, 8]
+pushes_per_week: [15, 129, 150, 42, 48, 33, 25, 19, 14, 4, 26, 3, 7]
 windows:
   "7d":
     pushes: 8
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 48
+    pushes: 46
     distinct_repos: 12
-    active_days: 16
+    active_days: 15
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
   "90d":
-    pushes: 536
+    pushes: 515
     distinct_repos: 20
-    active_days: 60
+    active_days: 59
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 8.9333
-  repo_per_active_day: 0.3333
+  push_per_day: 8.7288
+  repo_per_active_day: 0.3390
   not_owned_ratio: 0.3000
   basename_concentration: 0.1000
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 48
+    pushes: 46
     distinct_repos: 12
-    pushes_per_repo: 4.0000
-    active_days: 16
+    pushes_per_repo: 3.8333
+    active_days: 15
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
   "90d":
-    pushes: 536
+    pushes: 515
     distinct_repos: 20
-    pushes_per_repo: 26.8000
-    active_days: 60
+    pushes_per_repo: 25.7500
+    active_days: 59
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 60 active days in 90d — pass"
+  - "activity: 59 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "github-wikidata-bot"
@@ -134,6 +134,6 @@ repos:
 
 # konstin
 
-536 pushes across 20 repositories on 60 active days in the last 90 days of public GitHub push activity.
+515 pushes across 20 repositories on 59 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/konstin

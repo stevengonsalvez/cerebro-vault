@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [9, 12, 6, 11, 29, 19, 8, 35, 57, 62, 26, 24, 20]
+pushes_per_week: [7, 12, 8, 11, 28, 19, 12, 36, 57, 58, 25, 27, 16]
 windows:
   "7d":
     pushes: 20
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 173
+    pushes: 168
     distinct_repos: 14
-    active_days: 28
+    active_days: 27
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 318
-    distinct_repos: 24
-    active_days: 68
+    pushes: 316
+    distinct_repos: 23
+    active_days: 67
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.6765
-  repo_per_active_day: 0.3529
-  not_owned_ratio: 0.1250
-  basename_concentration: 0.0833
+  push_per_day: 4.7164
+  repo_per_active_day: 0.3433
+  not_owned_ratio: 0.1304
+  basename_concentration: 0.0870
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 173
+    pushes: 168
     distinct_repos: 14
-    pushes_per_repo: 12.3571
-    active_days: 28
+    pushes_per_repo: 12.0000
+    active_days: 27
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 318
-    distinct_repos: 24
-    pushes_per_repo: 13.2500
-    active_days: 68
+    pushes: 316
+    distinct_repos: 23
+    pushes_per_repo: 13.7391
+    active_days: 67
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 68 active days in 90d — pass"
+  - "activity: 67 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "amd-strix-halo-toolboxes"
@@ -129,6 +129,6 @@ repos:
 
 # kyuz0
 
-318 pushes across 24 repositories on 68 active days in the last 90 days of public GitHub push activity.
+316 pushes across 23 repositories on 67 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kyuz0

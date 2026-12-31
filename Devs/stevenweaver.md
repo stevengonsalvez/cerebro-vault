@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,24 +17,24 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [15, 5, 14, 8, 5, 9, 6, 6, 4, 2, 4, 7, 2]
+pushes_per_week: [14, 5, 14, 8, 5, 9, 6, 6, 4, 2, 4, 7, 8]
 windows:
   "7d":
-    pushes: 2
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    pushes: 8
+    distinct_repos: 3
+    active_days: 2
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
-    pushes: 15
+    pushes: 21
     distinct_repos: 6
-    active_days: 8
+    active_days: 9
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 87
+    pushes: 92
     distinct_repos: 16
     active_days: 30
     repos_not_owned: 14
@@ -42,7 +42,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.9000
+  push_per_day: 3.0667
   repo_per_active_day: 0.5333
   not_owned_ratio: 0.8750
   basename_concentration: 0.0625
@@ -54,25 +54,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
-    distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    pushes: 8
+    distinct_repos: 3
+    pushes_per_repo: 2.6667
+    active_days: 2
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
-    pushes: 15
+    pushes: 21
     distinct_repos: 6
-    pushes_per_repo: 2.5000
-    active_days: 8
+    pushes_per_repo: 3.5000
+    active_days: 9
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 87
+    pushes: 92
     distinct_repos: 16
-    pushes_per_repo: 5.4375
+    pushes_per_repo: 5.7500
     active_days: 30
     repos_not_owned: 14
     not_owned_basenames: 14
@@ -144,6 +144,6 @@ repos:
 
 # stevenweaver
 
-87 pushes across 16 repositories on 30 active days in the last 90 days of public GitHub push activity.
+92 pushes across 16 repositories on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/stevenweaver

@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [221, 173, 148, 121, 92, 54, 20, 13, 32, 27, 91, 40, 34]
+pushes_per_week: [202, 154, 149, 127, 81, 50, 12, 10, 42, 19, 95, 41, 31]
 windows:
   "7d":
-    pushes: 42
-    distinct_repos: 9
+    pushes: 36
+    distinct_repos: 6
     active_days: 7
-    repos_not_owned: 8
-    not_owned_basenames: 6
-    not_owned_owners: 4
+    repos_not_owned: 6
+    not_owned_basenames: 5
+    not_owned_owners: 3
   "30d":
-    pushes: 197
+    pushes: 200
     distinct_repos: 31
     active_days: 27
     repos_not_owned: 21
     not_owned_basenames: 15
     not_owned_owners: 7
   "90d":
-    pushes: 1066
+    pushes: 1013
     distinct_repos: 64
     active_days: 83
     repos_not_owned: 31
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 14
 automation:
   state: "clear"
-  push_per_day: 12.8434
+  push_per_day: 12.2048
   repo_per_active_day: 0.7711
   not_owned_ratio: 0.4844
   basename_concentration: 0.1406
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 42
-    distinct_repos: 9
-    pushes_per_repo: 4.6667
+    pushes: 36
+    distinct_repos: 6
+    pushes_per_repo: 6.0000
     active_days: 7
-    repos_not_owned: 8
-    not_owned_basenames: 6
-    not_owned_owners: 4
+    repos_not_owned: 6
+    not_owned_basenames: 5
+    not_owned_owners: 3
   "30d":
-    pushes: 197
+    pushes: 200
     distinct_repos: 31
-    pushes_per_repo: 6.3548
+    pushes_per_repo: 6.4516
     active_days: 27
     repos_not_owned: 21
     not_owned_basenames: 15
     not_owned_owners: 7
   "90d":
-    pushes: 1066
+    pushes: 1013
     distinct_repos: 64
-    pushes_per_repo: 16.6562
+    pushes_per_repo: 15.8281
     active_days: 83
     repos_not_owned: 31
     not_owned_basenames: 19
@@ -191,6 +191,6 @@ repos:
 
 # aaronjmars
 
-1066 pushes across 64 repositories on 83 active days in the last 90 days of public GitHub push activity.
+1013 pushes across 64 repositories on 83 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/aaronjmars

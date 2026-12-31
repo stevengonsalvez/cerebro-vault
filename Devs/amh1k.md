@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [10, 23, 14, 7, 2, 4, 4, 9, 3, 3, 7, 3, 18]
+pushes_per_week: [9, 23, 13, 7, 2, 5, 3, 11, 1, 4, 7, 2, 18]
 windows:
   "7d":
-    pushes: 20
+    pushes: 18
     distinct_repos: 1
-    active_days: 4
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 107
+    pushes: 105
     distinct_repos: 7
-    active_days: 44
+    active_days: 43
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.4318
-  repo_per_active_day: 0.1591
+  push_per_day: 2.4419
+  repo_per_active_day: 0.1628
   not_owned_ratio: 0.1429
   basename_concentration: 0.1429
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 20
+    pushes: 18
     distinct_repos: 1
-    pushes_per_repo: 20.0000
-    active_days: 4
+    pushes_per_repo: 18.0000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 107
+    pushes: 105
     distinct_repos: 7
-    pushes_per_repo: 15.2857
-    active_days: 44
+    pushes_per_repo: 15.0000
+    active_days: 43
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 44 active days in 90d — pass"
+  - "activity: 43 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "montecarlo"
@@ -129,6 +129,6 @@ repos:
 
 # amh1k
 
-107 pushes across 7 repositories on 44 active days in the last 90 days of public GitHub push activity.
+105 pushes across 7 repositories on 43 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/amh1k

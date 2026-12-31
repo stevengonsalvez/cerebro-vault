@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "ef17663e884139a8"
-pushes_per_week: [80, 93, 60, 61, 37, 22, 2, 56, 24, 35, 14, 27, 52]
+pushes_per_week: [59, 97, 64, 62, 28, 19, 10, 58, 25, 23, 18, 23, 75]
 windows:
   "7d":
-    pushes: 52
+    pushes: 75
     distinct_repos: 6
-    active_days: 5
+    active_days: 6
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "30d":
-    pushes: 136
+    pushes: 159
     distinct_repos: 9
-    active_days: 21
+    active_days: 22
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
   "90d":
-    pushes: 563
+    pushes: 561
     distinct_repos: 21
     active_days: 71
     repos_not_owned: 8
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 7.9296
+  push_per_day: 7.9014
   repo_per_active_day: 0.2958
   not_owned_ratio: 0.3810
   basename_concentration: 0.0476
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 52
+    pushes: 75
     distinct_repos: 6
-    pushes_per_repo: 8.6667
-    active_days: 5
+    pushes_per_repo: 12.5000
+    active_days: 6
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "30d":
-    pushes: 136
+    pushes: 159
     distinct_repos: 9
-    pushes_per_repo: 15.1111
-    active_days: 21
+    pushes_per_repo: 17.6667
+    active_days: 22
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
   "90d":
-    pushes: 563
+    pushes: 561
     distinct_repos: 21
-    pushes_per_repo: 26.8095
+    pushes_per_repo: 26.7143
     active_days: 71
     repos_not_owned: 8
     not_owned_basenames: 8
@@ -146,6 +146,6 @@ repos:
 
 # ntsd
 
-563 pushes across 21 repositories on 71 active days in the last 90 days of public GitHub push activity.
+561 pushes across 21 repositories on 71 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ntsd

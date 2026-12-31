@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [14, 8, 9, 10, 6, 10, 2, 2, 4, 30, 26, 11, 0]
+pushes_per_week: [15, 12, 8, 5, 7, 9, 2, 2, 9, 27, 28, 7, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,14 +22,14 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 71
+    pushes: 70
     distinct_repos: 4
-    active_days: 14
+    active_days: 13
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 132
+    pushes: 131
     distinct_repos: 4
     active_days: 36
     repos_not_owned: 2
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.6667
+  push_per_day: 3.6389
   repo_per_active_day: 0.1111
   not_owned_ratio: 0.5000
   basename_concentration: 0.2500
@@ -57,17 +57,17 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 71
+    pushes: 70
     distinct_repos: 4
-    pushes_per_repo: 17.7500
-    active_days: 14
+    pushes_per_repo: 17.5000
+    active_days: 13
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 132
+    pushes: 131
     distinct_repos: 4
-    pushes_per_repo: 33.0000
+    pushes_per_repo: 32.7500
     active_days: 36
     repos_not_owned: 2
     not_owned_basenames: 2
@@ -97,6 +97,6 @@ repos:
 
 # antonio2368
 
-132 pushes across 4 repositories on 36 active days in the last 90 days of public GitHub push activity.
+131 pushes across 4 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/antonio2368

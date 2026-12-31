@@ -9,28 +9,28 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [14, 35, 3, 0, 9, 4, 17, 7, 13, 1, 3, 10, 14]
+pushes_per_week: [14, 35, 2, 1, 9, 4, 17, 6, 13, 1, 5, 9, 13]
 windows:
   "7d":
-    pushes: 15
+    pushes: 14
     distinct_repos: 3
-    active_days: 4
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 37
+    pushes: 36
     distinct_repos: 7
     active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 130
+    pushes: 129
     distinct_repos: 13
     active_days: 47
     repos_not_owned: 0
@@ -38,7 +38,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.7660
+  push_per_day: 2.7447
   repo_per_active_day: 0.2766
   not_owned_ratio: 0.0000
   basename_concentration: 0.0769
@@ -50,25 +50,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 15
+    pushes: 14
     distinct_repos: 3
-    pushes_per_repo: 5.0000
-    active_days: 4
+    pushes_per_repo: 4.6667
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 37
+    pushes: 36
     distinct_repos: 7
-    pushes_per_repo: 5.2857
+    pushes_per_repo: 5.1429
     active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 130
+    pushes: 129
     distinct_repos: 13
-    pushes_per_repo: 10.0000
+    pushes_per_repo: 9.9231
     active_days: 47
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -146,6 +146,6 @@ repos:
 
 # montjeffrey
 
-130 pushes across 13 repositories on 47 active days in the last 90 days of public GitHub push activity.
+129 pushes across 13 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/montjeffrey

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [3, 21, 7, 7, 6, 4, 3, 1, 1, 0, 0, 6, 0]
+pushes_per_week: [3, 21, 6, 9, 5, 3, 3, 2, 0, 0, 0, 6, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 59
+    pushes: 58
     distinct_repos: 9
-    active_days: 30
+    active_days: 29
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.9667
-  repo_per_active_day: 0.3000
+  push_per_day: 2.0000
+  repo_per_active_day: 0.3103
   not_owned_ratio: 0.2222
   basename_concentration: 0.1111
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 59
+    pushes: 58
     distinct_repos: 9
-    pushes_per_repo: 6.5556
-    active_days: 30
+    pushes_per_repo: 6.4444
+    active_days: 29
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 30 active days in 90d — pass"
+  - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "mavericksea-ai"
@@ -89,6 +89,6 @@ repos:
 
 # mavericksea-ai
 
-59 pushes across 9 repositories on 30 active days in the last 90 days of public GitHub push activity.
+58 pushes across 9 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mavericksea-ai

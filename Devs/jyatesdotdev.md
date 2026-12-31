@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [16, 86, 17, 11, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [33, 69, 14, 11, 0, 0, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 131
+    pushes: 128
     distinct_repos: 2
-    active_days: 21
+    active_days: 20
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.2381
-  repo_per_active_day: 0.0952
+  push_per_day: 6.4000
+  repo_per_active_day: 0.1000
   not_owned_ratio: 0.5000
   basename_concentration: 0.5000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 131
+    pushes: 128
     distinct_repos: 2
-    pushes_per_repo: 65.5000
-    active_days: 21
+    pushes_per_repo: 64.0000
+    active_days: 20
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "strix-rdma"
@@ -154,6 +154,6 @@ repos:
 
 # jyatesdotdev
 
-131 pushes across 2 repositories on 21 active days in the last 90 days of public GitHub push activity.
+128 pushes across 2 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jyatesdotdev

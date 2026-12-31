@@ -9,20 +9,20 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [59, 124, 56, 31, 66, 17, 13, 13, 36, 44, 59, 2, 0]
+pushes_per_week: [82, 101, 52, 61, 42, 16, 9, 20, 53, 23, 57, 0, 4]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 4
+    distinct_repos: 2
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 124
+    pushes: 121
     distinct_repos: 49
     active_days: 15
     repos_not_owned: 17
@@ -30,7 +30,7 @@ windows:
     not_owned_owners: 9
   "90d":
     pushes: 520
-    distinct_repos: 78
+    distinct_repos: 79
     active_days: 59
     repos_not_owned: 35
     not_owned_basenames: 28
@@ -38,9 +38,9 @@ windows:
 automation:
   state: "clear"
   push_per_day: 8.8136
-  repo_per_active_day: 1.3220
-  not_owned_ratio: 0.4487
-  basename_concentration: 0.0385
+  repo_per_active_day: 1.3390
+  not_owned_ratio: 0.4430
+  basename_concentration: 0.0380
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 4
+    distinct_repos: 2
+    pushes_per_repo: 2.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 124
+    pushes: 121
     distinct_repos: 49
-    pushes_per_repo: 2.5306
+    pushes_per_repo: 2.4694
     active_days: 15
     repos_not_owned: 17
     not_owned_basenames: 16
     not_owned_owners: 9
   "90d":
     pushes: 520
-    distinct_repos: 78
-    pushes_per_repo: 6.6667
+    distinct_repos: 79
+    pushes_per_repo: 6.5823
     active_days: 59
     repos_not_owned: 35
     not_owned_basenames: 28
@@ -129,6 +129,6 @@ repos:
 
 # cthoyt
 
-520 pushes across 78 repositories on 59 active days in the last 90 days of public GitHub push activity.
+520 pushes across 79 repositories on 59 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cthoyt

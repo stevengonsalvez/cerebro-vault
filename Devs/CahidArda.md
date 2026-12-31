@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [73, 47, 20, 110, 18, 24, 40, 52, 47, 60, 21, 20, 19]
+pushes_per_week: [100, 8, 28, 105, 18, 34, 32, 71, 29, 56, 24, 20, 15]
 windows:
   "7d":
-    pushes: 24
-    distinct_repos: 13
-    active_days: 6
-    repos_not_owned: 13
-    not_owned_basenames: 13
+    pushes: 20
+    distinct_repos: 12
+    active_days: 5
+    repos_not_owned: 12
+    not_owned_basenames: 12
     not_owned_owners: 1
   "30d":
-    pushes: 130
-    distinct_repos: 31
-    active_days: 25
+    pushes: 126
+    distinct_repos: 27
+    active_days: 24
     repos_not_owned: 21
     not_owned_basenames: 21
     not_owned_owners: 2
   "90d":
-    pushes: 551
-    distinct_repos: 53
-    active_days: 67
+    pushes: 540
+    distinct_repos: 52
+    active_days: 66
     repos_not_owned: 30
     not_owned_basenames: 27
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 8.2239
-  repo_per_active_day: 0.7910
-  not_owned_ratio: 0.5660
-  basename_concentration: 0.0377
+  push_per_day: 8.1818
+  repo_per_active_day: 0.7879
+  not_owned_ratio: 0.5769
+  basename_concentration: 0.0385
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 24
-    distinct_repos: 13
-    pushes_per_repo: 1.8462
-    active_days: 6
-    repos_not_owned: 13
-    not_owned_basenames: 13
+    pushes: 20
+    distinct_repos: 12
+    pushes_per_repo: 1.6667
+    active_days: 5
+    repos_not_owned: 12
+    not_owned_basenames: 12
     not_owned_owners: 1
   "30d":
-    pushes: 130
-    distinct_repos: 31
-    pushes_per_repo: 4.1935
-    active_days: 25
+    pushes: 126
+    distinct_repos: 27
+    pushes_per_repo: 4.6667
+    active_days: 24
     repos_not_owned: 21
     not_owned_basenames: 21
     not_owned_owners: 2
   "90d":
-    pushes: 551
-    distinct_repos: 53
-    pushes_per_repo: 10.3962
-    active_days: 67
+    pushes: 540
+    distinct_repos: 52
+    pushes_per_repo: 10.3846
+    active_days: 66
     repos_not_owned: 30
     not_owned_basenames: 27
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 67 active days in 90d — pass"
+  - "activity: 66 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "wormhole"
@@ -132,6 +132,6 @@ repos:
 
 # CahidArda
 
-551 pushes across 53 repositories on 67 active days in the last 90 days of public GitHub push activity.
+540 pushes across 52 repositories on 66 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/CahidArda

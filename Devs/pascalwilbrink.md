@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [20, 40, 25, 106, 49, 21, 0, 0, 75, 27, 15, 48, 39]
+pushes_per_week: [24, 43, 14, 131, 29, 14, 0, 0, 79, 28, 45, 19, 44]
 windows:
   "7d":
-    pushes: 39
+    pushes: 50
     distinct_repos: 1
-    active_days: 6
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 201
+    pushes: 212
     distinct_repos: 6
-    active_days: 20
+    active_days: 21
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 465
+    pushes: 470
     distinct_repos: 18
     active_days: 45
     repos_not_owned: 12
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 10.3333
+  push_per_day: 10.4444
   repo_per_active_day: 0.4000
   not_owned_ratio: 0.6667
   basename_concentration: 0.0556
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 39
+    pushes: 50
     distinct_repos: 1
-    pushes_per_repo: 39.0000
-    active_days: 6
+    pushes_per_repo: 50.0000
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 201
+    pushes: 212
     distinct_repos: 6
-    pushes_per_repo: 33.5000
-    active_days: 20
+    pushes_per_repo: 35.3333
+    active_days: 21
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 465
+    pushes: 470
     distinct_repos: 18
-    pushes_per_repo: 25.8333
+    pushes_per_repo: 26.1111
     active_days: 45
     repos_not_owned: 12
     not_owned_basenames: 12
@@ -129,6 +129,6 @@ repos:
 
 # pascalwilbrink
 
-465 pushes across 18 repositories on 45 active days in the last 90 days of public GitHub push activity.
+470 pushes across 18 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/pascalwilbrink

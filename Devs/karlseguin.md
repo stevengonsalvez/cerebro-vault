@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "3fbb0d0462685f17"
-pushes_per_week: [92, 97, 106, 90, 57, 29, 26, 30, 49, 58, 70, 56, 34]
+pushes_per_week: [96, 91, 109, 96, 37, 37, 21, 39, 43, 54, 75, 53, 39]
 windows:
   "7d":
-    pushes: 36
+    pushes: 40
     distinct_repos: 7
-    active_days: 7
+    active_days: 6
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
   "30d":
-    pushes: 242
+    pushes: 248
     distinct_repos: 20
-    active_days: 30
+    active_days: 29
     repos_not_owned: 13
     not_owned_basenames: 3
     not_owned_owners: 11
   "90d":
-    pushes: 794
+    pushes: 790
     distinct_repos: 47
-    active_days: 89
+    active_days: 88
     repos_not_owned: 32
     not_owned_basenames: 5
     not_owned_owners: 30
 automation:
   state: "clear"
-  push_per_day: 8.9213
-  repo_per_active_day: 0.5281
+  push_per_day: 8.9773
+  repo_per_active_day: 0.5341
   not_owned_ratio: 0.6809
   basename_concentration: 0.5106
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 36
+    pushes: 40
     distinct_repos: 7
-    pushes_per_repo: 5.1429
-    active_days: 7
+    pushes_per_repo: 5.7143
+    active_days: 6
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
   "30d":
-    pushes: 242
+    pushes: 248
     distinct_repos: 20
-    pushes_per_repo: 12.1000
-    active_days: 30
+    pushes_per_repo: 12.4000
+    active_days: 29
     repos_not_owned: 13
     not_owned_basenames: 3
     not_owned_owners: 11
   "90d":
-    pushes: 794
+    pushes: 790
     distinct_repos: 47
-    pushes_per_repo: 16.8936
-    active_days: 89
+    pushes_per_repo: 16.8085
+    active_days: 88
     repos_not_owned: 32
     not_owned_basenames: 5
     not_owned_owners: 30
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 89 active days in 90d — pass"
+  - "activity: 88 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "websocket.zig"
@@ -146,6 +146,6 @@ repos:
 
 # karlseguin
 
-794 pushes across 47 repositories on 89 active days in the last 90 days of public GitHub push activity.
+790 pushes across 47 repositories on 88 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/karlseguin

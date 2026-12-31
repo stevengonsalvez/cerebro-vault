@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [15, 29, 1, 149, 10, 33, 36, 7, 0, 0, 0, 0, 0]
+pushes_per_week: [12, 30, 0, 149, 14, 34, 33, 5, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 280
+    pushes: 277
     distinct_repos: 6
     active_days: 28
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 10.0000
+  push_per_day: 9.8929
   repo_per_active_day: 0.2143
   not_owned_ratio: 0.0000
   basename_concentration: 0.1667
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 280
+    pushes: 277
     distinct_repos: 6
-    pushes_per_repo: 46.6667
+    pushes_per_repo: 46.1667
     active_days: 28
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -137,6 +137,6 @@ repos:
 
 # castorhrio
 
-280 pushes across 6 repositories on 28 active days in the last 90 days of public GitHub push activity.
+277 pushes across 6 repositories on 28 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/castorhrio

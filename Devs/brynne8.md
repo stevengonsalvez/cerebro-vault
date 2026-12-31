@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "2d5fceaeaafe1429"
-pushes_per_week: [7, 33, 28, 19, 6, 9, 5, 18, 7, 28, 16, 14, 3]
+pushes_per_week: [9, 39, 22, 18, 6, 9, 6, 18, 5, 29, 19, 10, 5]
 windows:
   "7d":
-    pushes: 3
-    distinct_repos: 1
-    active_days: 2
+    pushes: 5
+    distinct_repos: 2
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 62
-    distinct_repos: 2
-    active_days: 17
+    pushes: 64
+    distinct_repos: 3
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 193
-    distinct_repos: 6
-    active_days: 60
+    pushes: 195
+    distinct_repos: 7
+    active_days: 61
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.2167
-  repo_per_active_day: 0.1000
+  push_per_day: 3.1967
+  repo_per_active_day: 0.1148
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1667
+  basename_concentration: 0.1429
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
-    distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 2
+    pushes: 5
+    distinct_repos: 2
+    pushes_per_repo: 2.5000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 62
-    distinct_repos: 2
-    pushes_per_repo: 31.0000
-    active_days: 17
+    pushes: 64
+    distinct_repos: 3
+    pushes_per_repo: 21.3333
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 193
-    distinct_repos: 6
-    pushes_per_repo: 32.1667
-    active_days: 60
+    pushes: 195
+    distinct_repos: 7
+    pushes_per_repo: 27.8571
+    active_days: 61
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 60 active days in 90d — pass"
+  - "activity: 61 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pi-goal"
@@ -129,6 +129,6 @@ repos:
 
 # brynne8
 
-193 pushes across 6 repositories on 60 active days in the last 90 days of public GitHub push activity.
+195 pushes across 7 repositories on 61 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/brynne8

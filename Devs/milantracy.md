@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [5, 20, 7, 3, 0, 40, 8, 11, 6, 10, 14, 19, 4]
+pushes_per_week: [4, 21, 7, 2, 0, 42, 6, 13, 6, 9, 17, 16, 5]
 windows:
   "7d":
-    pushes: 5
-    distinct_repos: 2
-    active_days: 5
+    pushes: 6
+    distinct_repos: 4
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 49
-    distinct_repos: 4
+    pushes: 51
+    distinct_repos: 5
     active_days: 24
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 147
-    distinct_repos: 8
-    active_days: 58
+    pushes: 148
+    distinct_repos: 9
+    active_days: 57
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.5345
-  repo_per_active_day: 0.1379
-  not_owned_ratio: 0.1250
-  basename_concentration: 0.2500
+  push_per_day: 2.5965
+  repo_per_active_day: 0.1579
+  not_owned_ratio: 0.1111
+  basename_concentration: 0.2222
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
-    distinct_repos: 2
-    pushes_per_repo: 2.5000
-    active_days: 5
+    pushes: 6
+    distinct_repos: 4
+    pushes_per_repo: 1.5000
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 49
-    distinct_repos: 4
-    pushes_per_repo: 12.2500
+    pushes: 51
+    distinct_repos: 5
+    pushes_per_repo: 10.2000
     active_days: 24
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 147
-    distinct_repos: 8
-    pushes_per_repo: 18.3750
-    active_days: 58
+    pushes: 148
+    distinct_repos: 9
+    pushes_per_repo: 16.4444
+    active_days: 57
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 58 active days in 90d — pass"
+  - "activity: 57 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "containerd-shim-runsc-v2"
@@ -121,6 +121,6 @@ repos:
 
 # milantracy
 
-147 pushes across 8 repositories on 58 active days in the last 90 days of public GitHub push activity.
+148 pushes across 9 repositories on 57 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/milantracy

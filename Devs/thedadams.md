@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [31, 43, 41, 18, 19, 9, 7, 4, 4, 25, 24, 1, 1]
+pushes_per_week: [29, 44, 36, 21, 15, 9, 8, 2, 11, 25, 17, 1, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 227
+    pushes: 219
     distinct_repos: 31
-    active_days: 55
+    active_days: 54
     repos_not_owned: 16
     not_owned_basenames: 15
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 4.1273
-  repo_per_active_day: 0.5636
+  push_per_day: 4.0556
+  repo_per_active_day: 0.5741
   not_owned_ratio: 0.5161
   basename_concentration: 0.0968
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 227
+    pushes: 219
     distinct_repos: 31
-    pushes_per_repo: 7.3226
-    active_days: 55
+    pushes_per_repo: 7.0645
+    active_days: 54
     repos_not_owned: 16
     not_owned_basenames: 15
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 55 active days in 90d — pass"
+  - "activity: 54 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "zed-comment"
@@ -129,6 +129,6 @@ repos:
 
 # thedadams
 
-227 pushes across 31 repositories on 55 active days in the last 90 days of public GitHub push activity.
+219 pushes across 31 repositories on 54 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/thedadams

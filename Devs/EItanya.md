@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [21, 105, 50, 108, 33, 30, 0, 0, 0, 14, 13, 22, 2]
+pushes_per_week: [27, 109, 40, 123, 17, 28, 0, 0, 1, 18, 18, 12, 2]
 windows:
   "7d":
-    pushes: 5
+    pushes: 2
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 3
   "90d":
-    pushes: 398
+    pushes: 395
     distinct_repos: 11
-    active_days: 49
+    active_days: 48
     repos_not_owned: 8
     not_owned_basenames: 5
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 8.1224
-  repo_per_active_day: 0.2245
+  push_per_day: 8.2292
+  repo_per_active_day: 0.2292
   not_owned_ratio: 0.7273
   basename_concentration: 0.3636
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
+    pushes: 2
     distinct_repos: 1
-    pushes_per_repo: 5.0000
-    active_days: 2
+    pushes_per_repo: 2.0000
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 3
   "90d":
-    pushes: 398
+    pushes: 395
     distinct_repos: 11
-    pushes_per_repo: 36.1818
-    active_days: 49
+    pushes_per_repo: 35.9091
+    active_days: 48
     repos_not_owned: 8
     not_owned_basenames: 5
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 49 active days in 90d — pass"
+  - "activity: 48 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "kagent-runtime-benchmark"
@@ -129,6 +129,6 @@ repos:
 
 # EItanya
 
-398 pushes across 11 repositories on 49 active days in the last 90 days of public GitHub push activity.
+395 pushes across 11 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/EItanya

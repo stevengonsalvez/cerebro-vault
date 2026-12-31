@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "01cd6a498d377caf"
   - "0307ec1244417a61"
@@ -123,15 +123,15 @@ provenance:
   - "fdc4cffb6fa79465"
   - "fe9e50bf2d5b21fe"
   - "ff1ca072bf39e471"
-pushes_per_week: [25, 19, 24, 17, 9, 3, 3, 2, 1, 1, 5, 4, 1]
+pushes_per_week: [28, 16, 24, 14, 8, 3, 3, 2, 2, 0, 5, 5, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 12
     distinct_repos: 2
@@ -140,16 +140,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 114
+    pushes: 110
     distinct_repos: 5
-    active_days: 43
+    active_days: 42
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.6512
-  repo_per_active_day: 0.1163
+  push_per_day: 2.6190
+  repo_per_active_day: 0.1190
   not_owned_ratio: 1.0000
   basename_concentration: 0.2000
   shapes: []
@@ -160,13 +160,13 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 12
     distinct_repos: 2
@@ -176,16 +176,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 114
+    pushes: 110
     distinct_repos: 5
-    pushes_per_repo: 22.8000
-    active_days: 43
+    pushes_per_repo: 22.0000
+    active_days: 42
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
 reasons:
   - "provenance: 111 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "action-test-publish"
@@ -200,6 +200,6 @@ repos:
 
 # ashwin-ant
 
-114 pushes across 5 repositories on 43 active days in the last 90 days of public GitHub push activity.
+110 pushes across 5 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ashwin-ant

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "2d6ba8fc0269fd52"
-pushes_per_week: [9, 1, 0, 12, 26, 1, 0, 0, 1, 1, 5, 0, 0]
+pushes_per_week: [2, 1, 1, 11, 26, 1, 0, 0, 1, 1, 5, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 56
+    pushes: 49
     distinct_repos: 8
-    active_days: 14
+    active_days: 13
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.0000
-  repo_per_active_day: 0.5714
+  push_per_day: 3.7692
+  repo_per_active_day: 0.6154
   not_owned_ratio: 0.3750
   basename_concentration: 0.2500
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 56
+    pushes: 49
     distinct_repos: 8
-    pushes_per_repo: 7.0000
-    active_days: 14
+    pushes_per_repo: 6.1250
+    active_days: 13
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 14 active days in 90d — pass"
+  - "activity: 13 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "nabab"
@@ -121,6 +121,6 @@ repos:
 
 # ochafik
 
-56 pushes across 8 repositories on 14 active days in the last 90 days of public GitHub push activity.
+49 pushes across 8 repositories on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ochafik

@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [39, 9, 12, 77, 43, 19, 59, 53, 7, 41, 19, 134, 19]
+pushes_per_week: [32, 14, 21, 94, 18, 13, 67, 48, 7, 40, 39, 116, 15]
 windows:
   "7d":
-    pushes: 48
-    distinct_repos: 3
-    active_days: 7
+    pushes: 16
+    distinct_repos: 2
+    active_days: 6
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "30d":
-    pushes: 217
+    pushes: 215
     distinct_repos: 20
-    active_days: 26
+    active_days: 25
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 3
   "90d":
-    pushes: 531
+    pushes: 524
     distinct_repos: 44
-    active_days: 60
+    active_days: 59
     repos_not_owned: 8
     not_owned_basenames: 6
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 8.8500
-  repo_per_active_day: 0.7333
+  push_per_day: 8.8814
+  repo_per_active_day: 0.7458
   not_owned_ratio: 0.1818
   basename_concentration: 0.0909
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 48
-    distinct_repos: 3
-    pushes_per_repo: 16.0000
-    active_days: 7
+    pushes: 16
+    distinct_repos: 2
+    pushes_per_repo: 8.0000
+    active_days: 6
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "30d":
-    pushes: 217
+    pushes: 215
     distinct_repos: 20
-    pushes_per_repo: 10.8500
-    active_days: 26
+    pushes_per_repo: 10.7500
+    active_days: 25
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 3
   "90d":
-    pushes: 531
+    pushes: 524
     distinct_repos: 44
-    pushes_per_repo: 12.0682
-    active_days: 60
+    pushes_per_repo: 11.9091
+    active_days: 59
     repos_not_owned: 8
     not_owned_basenames: 6
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 60 active days in 90d — pass"
+  - "activity: 59 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "oci-litellm-routing"
@@ -129,6 +129,6 @@ repos:
 
 # fede-kamel
 
-531 pushes across 44 repositories on 60 active days in the last 90 days of public GitHub push activity.
+524 pushes across 44 repositories on 59 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/fede-kamel

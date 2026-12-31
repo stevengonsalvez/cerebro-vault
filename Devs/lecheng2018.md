@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [0, 0, 0, 8, 36, 22, 67, 62, 26, 31, 12, 11, 3]
+pushes_per_week: [0, 0, 0, 8, 39, 23, 68, 61, 42, 11, 12, 11, 5]
 windows:
   "7d":
-    pushes: 3
-    distinct_repos: 2
-    active_days: 2
+    pushes: 5
+    distinct_repos: 3
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 60
-    distinct_repos: 9
+    pushes: 61
+    distinct_repos: 10
     active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 278
-    distinct_repos: 16
-    active_days: 46
+    pushes: 280
+    distinct_repos: 17
+    active_days: 47
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.0435
-  repo_per_active_day: 0.3478
+  push_per_day: 5.9574
+  repo_per_active_day: 0.3617
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0625
+  basename_concentration: 0.0588
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
-    distinct_repos: 2
-    pushes_per_repo: 1.5000
-    active_days: 2
+    pushes: 5
+    distinct_repos: 3
+    pushes_per_repo: 1.6667
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 60
-    distinct_repos: 9
-    pushes_per_repo: 6.6667
+    pushes: 61
+    distinct_repos: 10
+    pushes_per_repo: 6.1000
     active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 278
-    distinct_repos: 16
-    pushes_per_repo: 17.3750
-    active_days: 46
+    pushes: 280
+    distinct_repos: 17
+    pushes_per_repo: 16.4706
+    active_days: 47
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 46 active days in 90d — pass"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "my-zwrt-build"
@@ -144,6 +144,6 @@ repos:
 
 # lecheng2018
 
-278 pushes across 16 repositories on 46 active days in the last 90 days of public GitHub push activity.
+280 pushes across 17 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/lecheng2018

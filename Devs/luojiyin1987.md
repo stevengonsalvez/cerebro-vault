@@ -10,39 +10,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "234088bc43763aa2"
   - "4d1450729e6ff44d"
-pushes_per_week: [36, 85, 31, 31, 22, 9, 9, 4, 8, 9, 19, 43, 13]
+pushes_per_week: [61, 62, 20, 35, 17, 9, 9, 4, 9, 6, 35, 29, 15]
 windows:
   "7d":
     pushes: 16
-    distinct_repos: 6
+    distinct_repos: 7
     active_days: 6
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 86
-    distinct_repos: 19
-    active_days: 21
+    pushes: 90
+    distinct_repos: 20
+    active_days: 22
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 319
-    distinct_repos: 48
+    pushes: 311
+    distinct_repos: 47
     active_days: 64
     repos_not_owned: 9
     not_owned_basenames: 9
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 4.9844
-  repo_per_active_day: 0.7500
-  not_owned_ratio: 0.1875
-  basename_concentration: 0.0417
+  push_per_day: 4.8594
+  repo_per_active_day: 0.7344
+  not_owned_ratio: 0.1915
+  basename_concentration: 0.0426
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -52,24 +52,24 @@ automation:
 facets:
   "7d":
     pushes: 16
-    distinct_repos: 6
-    pushes_per_repo: 2.6667
+    distinct_repos: 7
+    pushes_per_repo: 2.2857
     active_days: 6
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 86
-    distinct_repos: 19
-    pushes_per_repo: 4.5263
-    active_days: 21
+    pushes: 90
+    distinct_repos: 20
+    pushes_per_repo: 4.5000
+    active_days: 22
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 319
-    distinct_repos: 48
-    pushes_per_repo: 6.6458
+    pushes: 311
+    distinct_repos: 47
+    pushes_per_repo: 6.6170
     active_days: 64
     repos_not_owned: 9
     not_owned_basenames: 9
@@ -138,6 +138,6 @@ repos:
 
 # luojiyin1987
 
-319 pushes across 48 repositories on 64 active days in the last 90 days of public GitHub push activity.
+311 pushes across 47 repositories on 64 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/luojiyin1987

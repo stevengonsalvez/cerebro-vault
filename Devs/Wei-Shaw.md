@@ -9,42 +9,42 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "91526b8597b5b63d"
-pushes_per_week: [15, 54, 14, 17, 0, 10, 15, 12, 45, 28, 7, 31, 27]
+pushes_per_week: [38, 28, 10, 16, 0, 10, 15, 20, 48, 18, 17, 21, 30]
 windows:
   "7d":
-    pushes: 29
+    pushes: 30
     distinct_repos: 1
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 115
+    pushes: 119
     distinct_repos: 11
-    active_days: 19
+    active_days: 21
     repos_not_owned: 10
     not_owned_basenames: 1
     not_owned_owners: 10
   "90d":
-    pushes: 275
-    distinct_repos: 18
-    active_days: 45
-    repos_not_owned: 16
+    pushes: 271
+    distinct_repos: 17
+    active_days: 47
+    repos_not_owned: 15
     not_owned_basenames: 1
-    not_owned_owners: 16
+    not_owned_owners: 15
 automation:
   state: "clear"
-  push_per_day: 6.1111
-  repo_per_active_day: 0.4000
-  not_owned_ratio: 0.8889
-  basename_concentration: 0.9444
+  push_per_day: 5.7660
+  repo_per_active_day: 0.3617
+  not_owned_ratio: 0.8824
+  basename_concentration: 0.9412
   shapes:
     - "fork_farm"
   shape_evidence:
-    - "basename concentration 0.9444 (17 of 18 repos share one basename), 16 not owned across 1 basenames"
+    - "basename concentration 0.9412 (16 of 17 repos share one basename), 15 not owned across 1 basenames"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance:
@@ -59,32 +59,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 29
+    pushes: 30
     distinct_repos: 1
-    pushes_per_repo: 29.0000
+    pushes_per_repo: 30.0000
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 115
+    pushes: 119
     distinct_repos: 11
-    pushes_per_repo: 10.4545
-    active_days: 19
+    pushes_per_repo: 10.8182
+    active_days: 21
     repos_not_owned: 10
     not_owned_basenames: 1
     not_owned_owners: 10
   "90d":
-    pushes: 275
-    distinct_repos: 18
-    pushes_per_repo: 15.2778
-    active_days: 45
-    repos_not_owned: 16
+    pushes: 271
+    distinct_repos: 17
+    pushes_per_repo: 15.9412
+    active_days: 47
+    repos_not_owned: 15
     not_owned_basenames: 1
-    not_owned_owners: 16
+    not_owned_owners: 15
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 45 active days in 90d — pass"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "sub2api"
@@ -159,6 +159,6 @@ repos:
 
 # Wei-Shaw
 
-275 pushes across 18 repositories on 45 active days in the last 90 days of public GitHub push activity.
+271 pushes across 17 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Wei-Shaw

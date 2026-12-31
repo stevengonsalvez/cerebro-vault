@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "1f49d0119cedbc84"
-pushes_per_week: [24, 18, 36, 8, 10, 5, 26, 3, 3, 14, 7, 3, 5]
+pushes_per_week: [7, 23, 32, 13, 4, 11, 19, 5, 7, 11, 4, 3, 6]
 windows:
   "7d":
-    pushes: 5
+    pushes: 6
     distinct_repos: 2
-    active_days: 3
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 29
+    pushes: 30
     distinct_repos: 5
-    active_days: 12
+    active_days: 13
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 5
   "90d":
-    pushes: 162
-    distinct_repos: 22
+    pushes: 145
+    distinct_repos: 19
     active_days: 42
-    repos_not_owned: 14
-    not_owned_basenames: 12
+    repos_not_owned: 12
+    not_owned_basenames: 10
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 3.8571
-  repo_per_active_day: 0.5238
-  not_owned_ratio: 0.6364
-  basename_concentration: 0.1364
+  push_per_day: 3.4524
+  repo_per_active_day: 0.4524
+  not_owned_ratio: 0.6316
+  basename_concentration: 0.1579
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,28 +49,28 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
+    pushes: 6
     distinct_repos: 2
-    pushes_per_repo: 2.5000
-    active_days: 3
+    pushes_per_repo: 3.0000
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 29
+    pushes: 30
     distinct_repos: 5
-    pushes_per_repo: 5.8000
-    active_days: 12
+    pushes_per_repo: 6.0000
+    active_days: 13
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 5
   "90d":
-    pushes: 162
-    distinct_repos: 22
-    pushes_per_repo: 7.3636
+    pushes: 145
+    distinct_repos: 19
+    pushes_per_repo: 7.6316
     active_days: 42
-    repos_not_owned: 14
-    not_owned_basenames: 12
+    repos_not_owned: 12
+    not_owned_basenames: 10
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
@@ -148,6 +148,6 @@ repos:
 
 # mre
 
-162 pushes across 22 repositories on 42 active days in the last 90 days of public GitHub push activity.
+145 pushes across 19 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mre

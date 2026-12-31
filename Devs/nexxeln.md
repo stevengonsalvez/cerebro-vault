@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [62, 20, 2, 5, 3, 83, 73, 6, 17, 9, 4, 86, 7]
+pushes_per_week: [44, 16, 2, 5, 3, 89, 67, 6, 18, 8, 4, 87, 7]
 windows:
   "7d":
-    pushes: 38
+    pushes: 7
     distinct_repos: 2
-    active_days: 5
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 118
+    pushes: 119
     distinct_repos: 4
-    active_days: 12
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 377
-    distinct_repos: 12
+    pushes: 356
+    distinct_repos: 11
     active_days: 41
-    repos_not_owned: 3
+    repos_not_owned: 2
     not_owned_basenames: 2
-    not_owned_owners: 2
+    not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 9.1951
-  repo_per_active_day: 0.2927
-  not_owned_ratio: 0.2500
-  basename_concentration: 0.1667
+  push_per_day: 8.6829
+  repo_per_active_day: 0.2683
+  not_owned_ratio: 0.1818
+  basename_concentration: 0.0909
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,29 +49,29 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 38
+    pushes: 7
     distinct_repos: 2
-    pushes_per_repo: 19.0000
-    active_days: 5
+    pushes_per_repo: 3.5000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 118
+    pushes: 119
     distinct_repos: 4
-    pushes_per_repo: 29.5000
-    active_days: 12
+    pushes_per_repo: 29.7500
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 377
-    distinct_repos: 12
-    pushes_per_repo: 31.4167
+    pushes: 356
+    distinct_repos: 11
+    pushes_per_repo: 32.3636
     active_days: 41
-    repos_not_owned: 3
+    repos_not_owned: 2
     not_owned_basenames: 2
-    not_owned_owners: 2
+    not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 41 active days in 90d — pass"
@@ -144,6 +144,6 @@ repos:
 
 # nexxeln
 
-377 pushes across 12 repositories on 41 active days in the last 90 days of public GitHub push activity.
+356 pushes across 11 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nexxeln

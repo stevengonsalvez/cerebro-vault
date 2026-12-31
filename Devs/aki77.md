@@ -9,18 +9,18 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [5, 0, 5, 5, 6, 6, 0, 7, 4, 2, 2, 21, 0]
+pushes_per_week: [1, 0, 6, 7, 3, 6, 1, 6, 6, 0, 5, 18, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 28
     distinct_repos: 11
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 63
+    pushes: 59
     distinct_repos: 19
-    active_days: 24
+    active_days: 23
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.6250
-  repo_per_active_day: 0.7917
+  push_per_day: 2.5652
+  repo_per_active_day: 0.8261
   not_owned_ratio: 0.3684
   basename_concentration: 0.0526
   shapes: []
@@ -49,13 +49,13 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
     pushes: 28
     distinct_repos: 11
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 63
+    pushes: 59
     distinct_repos: 19
-    pushes_per_repo: 3.3158
-    active_days: 24
+    pushes_per_repo: 3.1053
+    active_days: 23
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 24 active days in 90d — pass"
+  - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "activestorage-validator"
@@ -129,6 +129,6 @@ repos:
 
 # aki77
 
-63 pushes across 19 repositories on 24 active days in the last 90 days of public GitHub push activity.
+59 pushes across 19 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/aki77

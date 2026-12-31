@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [6, 3, 4, 2, 1, 9, 4, 5, 0, 7, 5, 0, 0]
+pushes_per_week: [5, 3, 4, 2, 1, 10, 4, 4, 1, 7, 4, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 46
+    pushes: 45
     distinct_repos: 8
-    active_days: 24
+    active_days: 23
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.9167
-  repo_per_active_day: 0.3333
+  push_per_day: 1.9565
+  repo_per_active_day: 0.3478
   not_owned_ratio: 0.3750
   basename_concentration: 0.2500
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 46
+    pushes: 45
     distinct_repos: 8
-    pushes_per_repo: 5.7500
-    active_days: 24
+    pushes_per_repo: 5.6250
+    active_days: 23
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 24 active days in 90d — pass"
+  - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "worker-webgpu"
@@ -129,6 +129,6 @@ repos:
 
 # edevil
 
-46 pushes across 8 repositories on 24 active days in the last 90 days of public GitHub push activity.
+45 pushes across 8 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/edevil

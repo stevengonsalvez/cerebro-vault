@@ -10,36 +10,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [15, 18, 1, 0, 34, 0, 6, 3, 0, 7, 0, 16, 3]
+pushes_per_week: [9, 18, 1, 22, 12, 0, 6, 3, 7, 0, 0, 16, 11]
 windows:
   "7d":
-    pushes: 3
+    pushes: 11
     distinct_repos: 1
     active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 26
+    pushes: 34
     distinct_repos: 1
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 103
+    pushes: 105
     distinct_repos: 7
-    active_days: 15
+    active_days: 14
     repos_not_owned: 5
     not_owned_basenames: 2
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 6.8667
-  repo_per_active_day: 0.4667
+  push_per_day: 7.5000
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.7143
   basename_concentration: 0.7143
   shapes: []
@@ -50,32 +50,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
+    pushes: 11
     distinct_repos: 1
-    pushes_per_repo: 3.0000
+    pushes_per_repo: 11.0000
     active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 26
+    pushes: 34
     distinct_repos: 1
-    pushes_per_repo: 26.0000
+    pushes_per_repo: 34.0000
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 103
+    pushes: 105
     distinct_repos: 7
-    pushes_per_repo: 14.7143
-    active_days: 15
+    pushes_per_repo: 15.0000
+    active_days: 14
     repos_not_owned: 5
     not_owned_basenames: 2
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "agent-skills"
@@ -157,6 +157,6 @@ repos:
 
 # addyosmani
 
-103 pushes across 7 repositories on 15 active days in the last 90 days of public GitHub push activity.
+105 pushes across 7 repositories on 14 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/addyosmani

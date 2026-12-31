@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "59baa2731025f811"
-pushes_per_week: [47, 39, 2, 15, 49, 0, 6, 25, 17, 0, 5, 5, 20]
+pushes_per_week: [47, 41, 4, 32, 28, 2, 4, 27, 15, 0, 5, 7, 21]
 windows:
   "7d":
-    pushes: 21
+    pushes: 22
     distinct_repos: 3
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 30
-    distinct_repos: 3
-    active_days: 9
+    pushes: 33
+    distinct_repos: 4
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 230
+    pushes: 233
     distinct_repos: 7
-    active_days: 39
+    active_days: 40
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 5.8974
-  repo_per_active_day: 0.1795
+  push_per_day: 5.8250
+  repo_per_active_day: 0.1750
   not_owned_ratio: 0.0000
   basename_concentration: 0.1429
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 21
+    pushes: 22
     distinct_repos: 3
-    pushes_per_repo: 7.0000
+    pushes_per_repo: 7.3333
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 30
-    distinct_repos: 3
-    pushes_per_repo: 10.0000
-    active_days: 9
+    pushes: 33
+    distinct_repos: 4
+    pushes_per_repo: 8.2500
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 230
+    pushes: 233
     distinct_repos: 7
-    pushes_per_repo: 32.8571
-    active_days: 39
+    pushes_per_repo: 33.2857
+    active_days: 40
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 39 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "morse"
@@ -154,6 +154,6 @@ repos:
 
 # supanadit
 
-230 pushes across 7 repositories on 39 active days in the last 90 days of public GitHub push activity.
+233 pushes across 7 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/supanadit

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [26, 35, 2, 17, 2, 2, 1, 0, 0, 0, 1, 0, 0]
+pushes_per_week: [25, 35, 4, 15, 2, 3, 0, 0, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 86
+    pushes: 85
     distinct_repos: 14
-    active_days: 22
+    active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.9091
-  repo_per_active_day: 0.6364
+  push_per_day: 4.0476
+  repo_per_active_day: 0.6667
   not_owned_ratio: 0.0000
   basename_concentration: 0.0714
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 86
+    pushes: 85
     distinct_repos: 14
-    pushes_per_repo: 6.1429
-    active_days: 22
+    pushes_per_repo: 6.0714
+    active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "log-analyzer"
@@ -129,6 +129,6 @@ repos:
 
 # TMseabra
 
-86 pushes across 14 repositories on 22 active days in the last 90 days of public GitHub push activity.
+85 pushes across 14 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/TMseabra

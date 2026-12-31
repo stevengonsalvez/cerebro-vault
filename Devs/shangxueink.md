@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [1, 1, 2, 1, 1, 0, 0, 25, 108, 26, 76, 35, 32]
+pushes_per_week: [1, 3, 0, 1, 1, 0, 0, 40, 99, 22, 77, 32, 33]
 windows:
   "7d":
     pushes: 33
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 8
     not_owned_owners: 3
   "30d":
-    pushes: 250
+    pushes: 233
     distinct_repos: 16
     active_days: 26
     repos_not_owned: 15
     not_owned_basenames: 13
     not_owned_owners: 8
   "90d":
-    pushes: 308
+    pushes: 309
     distinct_repos: 20
-    active_days: 37
+    active_days: 38
     repos_not_owned: 17
     not_owned_basenames: 15
     not_owned_owners: 9
 automation:
   state: "clear"
-  push_per_day: 8.3243
-  repo_per_active_day: 0.5405
+  push_per_day: 8.1316
+  repo_per_active_day: 0.5263
   not_owned_ratio: 0.8500
   basename_concentration: 0.1500
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 8
     not_owned_owners: 3
   "30d":
-    pushes: 250
+    pushes: 233
     distinct_repos: 16
-    pushes_per_repo: 15.6250
+    pushes_per_repo: 14.5625
     active_days: 26
     repos_not_owned: 15
     not_owned_basenames: 13
     not_owned_owners: 8
   "90d":
-    pushes: 308
+    pushes: 309
     distinct_repos: 20
-    pushes_per_repo: 15.4000
-    active_days: 37
+    pushes_per_repo: 15.4500
+    active_days: 38
     repos_not_owned: 17
     not_owned_basenames: 15
     not_owned_owners: 9
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 37 active days in 90d — pass"
+  - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dsh-aurabot-qq-market-dev-plugins"
@@ -129,6 +129,6 @@ repos:
 
 # shangxueink
 
-308 pushes across 20 repositories on 37 active days in the last 90 days of public GitHub push activity.
+309 pushes across 20 repositories on 38 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/shangxueink

@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [46, 125, 59, 45, 23, 18, 25, 54, 89, 44, 53, 84, 20]
+pushes_per_week: [62, 126, 48, 36, 29, 11, 28, 58, 97, 35, 48, 85, 20]
 windows:
   "7d":
-    pushes: 29
-    distinct_repos: 16
-    active_days: 7
-    repos_not_owned: 15
-    not_owned_basenames: 14
-    not_owned_owners: 7
+    pushes: 21
+    distinct_repos: 11
+    active_days: 6
+    repos_not_owned: 10
+    not_owned_basenames: 10
+    not_owned_owners: 4
   "30d":
-    pushes: 271
-    distinct_repos: 104
+    pushes: 272
+    distinct_repos: 105
     active_days: 28
-    repos_not_owned: 96
-    not_owned_basenames: 94
+    repos_not_owned: 97
+    not_owned_basenames: 95
     not_owned_owners: 11
   "90d":
-    pushes: 685
-    distinct_repos: 138
-    active_days: 78
-    repos_not_owned: 118
-    not_owned_basenames: 112
+    pushes: 683
+    distinct_repos: 139
+    active_days: 77
+    repos_not_owned: 119
+    not_owned_basenames: 113
     not_owned_owners: 15
 automation:
   state: "clear"
-  push_per_day: 8.7821
-  repo_per_active_day: 1.7692
-  not_owned_ratio: 0.8551
-  basename_concentration: 0.0290
+  push_per_day: 8.8701
+  repo_per_active_day: 1.8052
+  not_owned_ratio: 0.8561
+  basename_concentration: 0.0288
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 29
-    distinct_repos: 16
-    pushes_per_repo: 1.8125
-    active_days: 7
-    repos_not_owned: 15
-    not_owned_basenames: 14
-    not_owned_owners: 7
+    pushes: 21
+    distinct_repos: 11
+    pushes_per_repo: 1.9091
+    active_days: 6
+    repos_not_owned: 10
+    not_owned_basenames: 10
+    not_owned_owners: 4
   "30d":
-    pushes: 271
-    distinct_repos: 104
-    pushes_per_repo: 2.6058
+    pushes: 272
+    distinct_repos: 105
+    pushes_per_repo: 2.5905
     active_days: 28
-    repos_not_owned: 96
-    not_owned_basenames: 94
+    repos_not_owned: 97
+    not_owned_basenames: 95
     not_owned_owners: 11
   "90d":
-    pushes: 685
-    distinct_repos: 138
-    pushes_per_repo: 4.9638
-    active_days: 78
-    repos_not_owned: 118
-    not_owned_basenames: 112
+    pushes: 683
+    distinct_repos: 139
+    pushes_per_repo: 4.9137
+    active_days: 77
+    repos_not_owned: 119
+    not_owned_basenames: 113
     not_owned_owners: 15
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 78 active days in 90d — pass"
+  - "activity: 77 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "autocannon"
@@ -129,6 +129,6 @@ repos:
 
 # mcollina
 
-685 pushes across 138 repositories on 78 active days in the last 90 days of public GitHub push activity.
+683 pushes across 139 repositories on 77 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mcollina

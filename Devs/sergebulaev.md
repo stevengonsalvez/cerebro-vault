@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [16, 10, 17, 16, 0, 0, 10, 0, 17, 6, 1, 9, 0]
+pushes_per_week: [16, 21, 7, 15, 0, 0, 10, 0, 17, 6, 5, 5, 1]
 windows:
   "7d":
-    pushes: 4
-    distinct_repos: 4
+    pushes: 1
+    distinct_repos: 1
     active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 33
-    distinct_repos: 17
+    pushes: 32
+    distinct_repos: 16
     active_days: 9
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 102
+    pushes: 103
     distinct_repos: 22
-    active_days: 18
+    active_days: 19
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 5.6667
-  repo_per_active_day: 1.2222
+  push_per_day: 5.4211
+  repo_per_active_day: 1.1579
   not_owned_ratio: 0.1364
   basename_concentration: 0.0455
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 4
-    distinct_repos: 4
+    pushes: 1
+    distinct_repos: 1
     pushes_per_repo: 1.0000
     active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 33
-    distinct_repos: 17
-    pushes_per_repo: 1.9412
+    pushes: 32
+    distinct_repos: 16
+    pushes_per_repo: 2.0000
     active_days: 9
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 102
+    pushes: 103
     distinct_repos: 22
-    pushes_per_repo: 4.6364
-    active_days: 18
+    pushes_per_repo: 4.6818
+    active_days: 19
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 18 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "linkedin-skills"
@@ -221,6 +221,6 @@ repos:
 
 # sergebulaev
 
-102 pushes across 22 repositories on 18 active days in the last 90 days of public GitHub push activity.
+103 pushes across 22 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/sergebulaev

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [12, 5, 0, 3, 1, 3, 0, 1, 0, 1, 0, 0, 0]
+pushes_per_week: [10, 5, 0, 3, 2, 2, 0, 1, 1, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 26
-    distinct_repos: 10
-    active_days: 12
-    repos_not_owned: 10
-    not_owned_basenames: 9
+    pushes: 24
+    distinct_repos: 9
+    active_days: 11
+    repos_not_owned: 9
+    not_owned_basenames: 8
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 2.1667
-  repo_per_active_day: 0.8333
+  push_per_day: 2.1818
+  repo_per_active_day: 0.8182
   not_owned_ratio: 1.0000
-  basename_concentration: 0.2000
+  basename_concentration: 0.2222
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,22 +65,22 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 26
-    distinct_repos: 10
-    pushes_per_repo: 2.6000
-    active_days: 12
-    repos_not_owned: 10
-    not_owned_basenames: 9
+    pushes: 24
+    distinct_repos: 9
+    pushes_per_repo: 2.6667
+    active_days: 11
+    repos_not_owned: 9
+    not_owned_basenames: 8
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos: []
 ---
 
 # newtonnthiga
 
-26 pushes across 10 repositories on 12 active days in the last 90 days of public GitHub push activity.
+24 pushes across 9 repositories on 11 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/newtonnthiga

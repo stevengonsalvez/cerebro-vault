@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [16, 5, 14, 34, 6, 1, 0, 2, 7, 20, 29, 40, 29]
+pushes_per_week: [14, 7, 20, 29, 3, 1, 0, 4, 13, 15, 33, 35, 33]
 windows:
   "7d":
-    pushes: 37
+    pushes: 35
     distinct_repos: 5
     active_days: 6
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 120
+    pushes: 125
     distinct_repos: 7
     active_days: 23
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 203
+    pushes: 207
     distinct_repos: 10
     active_days: 49
     repos_not_owned: 3
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.1429
+  push_per_day: 4.2245
   repo_per_active_day: 0.2041
   not_owned_ratio: 0.3000
   basename_concentration: 0.2000
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 37
+    pushes: 35
     distinct_repos: 5
-    pushes_per_repo: 7.4000
+    pushes_per_repo: 7.0000
     active_days: 6
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 120
+    pushes: 125
     distinct_repos: 7
-    pushes_per_repo: 17.1429
+    pushes_per_repo: 17.8571
     active_days: 23
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 203
+    pushes: 207
     distinct_repos: 10
-    pushes_per_repo: 20.3000
+    pushes_per_repo: 20.7000
     active_days: 49
     repos_not_owned: 3
     not_owned_basenames: 3
@@ -142,6 +142,6 @@ repos:
 
 # vicentefb
 
-203 pushes across 10 repositories on 49 active days in the last 90 days of public GitHub push activity.
+207 pushes across 10 repositories on 49 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/vicentefb

@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [25, 69, 67, 14, 11, 15, 15, 46, 41, 80, 23, 30, 39]
+pushes_per_week: [45, 49, 63, 13, 12, 20, 10, 52, 38, 77, 23, 31, 40]
 windows:
   "7d":
-    pushes: 39
-    distinct_repos: 25
-    active_days: 6
+    pushes: 42
+    distinct_repos: 26
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 187
+    pushes: 185
     distinct_repos: 30
     active_days: 30
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 475
-    distinct_repos: 46
+    pushes: 473
+    distinct_repos: 47
     active_days: 77
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.1688
-  repo_per_active_day: 0.5974
-  not_owned_ratio: 0.1087
-  basename_concentration: 0.0217
+  push_per_day: 6.1429
+  repo_per_active_day: 0.6104
+  not_owned_ratio: 0.1064
+  basename_concentration: 0.0213
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 39
-    distinct_repos: 25
-    pushes_per_repo: 1.5600
-    active_days: 6
+    pushes: 42
+    distinct_repos: 26
+    pushes_per_repo: 1.6154
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 187
+    pushes: 185
     distinct_repos: 30
-    pushes_per_repo: 6.2333
+    pushes_per_repo: 6.1667
     active_days: 30
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 475
-    distinct_repos: 46
-    pushes_per_repo: 10.3261
+    pushes: 473
+    distinct_repos: 47
+    pushes_per_repo: 10.0638
     active_days: 77
     repos_not_owned: 5
     not_owned_basenames: 5
@@ -129,6 +129,6 @@ repos:
 
 # FabioLeitao
 
-475 pushes across 46 repositories on 77 active days in the last 90 days of public GitHub push activity.
+473 pushes across 47 repositories on 77 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/FabioLeitao

@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4f795faf4eede06c"
-pushes_per_week: [0, 6, 0, 1, 2, 1, 4, 8, 28, 6, 10, 7, 5]
+pushes_per_week: [0, 6, 0, 2, 1, 2, 3, 10, 29, 3, 13, 4, 6]
 windows:
   "7d":
-    pushes: 5
-    distinct_repos: 2
-    active_days: 2
+    pushes: 6
+    distinct_repos: 3
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 36
+    pushes: 30
     distinct_repos: 8
-    active_days: 16
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 78
-    distinct_repos: 14
-    active_days: 34
+    pushes: 79
+    distinct_repos: 15
+    active_days: 35
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.2941
-  repo_per_active_day: 0.4118
+  push_per_day: 2.2571
+  repo_per_active_day: 0.4286
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0714
+  basename_concentration: 0.0667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
-    distinct_repos: 2
-    pushes_per_repo: 2.5000
-    active_days: 2
+    pushes: 6
+    distinct_repos: 3
+    pushes_per_repo: 2.0000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 36
+    pushes: 30
     distinct_repos: 8
-    pushes_per_repo: 4.5000
-    active_days: 16
+    pushes_per_repo: 3.7500
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 78
-    distinct_repos: 14
-    pushes_per_repo: 5.5714
-    active_days: 34
+    pushes: 79
+    distinct_repos: 15
+    pushes_per_repo: 5.2667
+    active_days: 35
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 34 active days in 90d — pass"
+  - "activity: 35 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "tinyABAC"
@@ -129,6 +129,6 @@ repos:
 
 # deosiree
 
-78 pushes across 14 repositories on 34 active days in the last 90 days of public GitHub push activity.
+79 pushes across 15 repositories on 35 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/deosiree

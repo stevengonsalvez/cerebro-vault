@@ -9,28 +9,28 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [42, 31, 31, 53, 22, 21, 12, 18, 0, 3, 0, 52, 73]
+pushes_per_week: [44, 24, 43, 51, 17, 16, 12, 18, 0, 3, 0, 60, 81]
 windows:
   "7d":
-    pushes: 82
+    pushes: 87
     distinct_repos: 7
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 128
+    pushes: 144
     distinct_repos: 11
-    active_days: 14
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 358
+    pushes: 369
     distinct_repos: 22
     active_days: 56
     repos_not_owned: 0
@@ -38,7 +38,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.3929
+  push_per_day: 6.5893
   repo_per_active_day: 0.3929
   not_owned_ratio: 0.0000
   basename_concentration: 0.0455
@@ -50,25 +50,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 82
+    pushes: 87
     distinct_repos: 7
-    pushes_per_repo: 11.7143
+    pushes_per_repo: 12.4286
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 128
+    pushes: 144
     distinct_repos: 11
-    pushes_per_repo: 11.6364
-    active_days: 14
+    pushes_per_repo: 13.0909
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 358
+    pushes: 369
     distinct_repos: 22
-    pushes_per_repo: 16.2727
+    pushes_per_repo: 16.7727
     active_days: 56
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -136,6 +136,6 @@ repos:
 
 # eneekoruiz
 
-358 pushes across 22 repositories on 56 active days in the last 90 days of public GitHub push activity.
+369 pushes across 22 repositories on 56 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/eneekoruiz

@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
   - "8baedcc9c29d068b"
-pushes_per_week: [13, 2, 3, 4, 20, 3, 1, 9, 6, 16, 4, 1, 0]
+pushes_per_week: [13, 0, 4, 6, 17, 3, 3, 7, 9, 14, 3, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -32,16 +32,16 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 82
+    pushes: 80
     distinct_repos: 6
-    active_days: 38
+    active_days: 37
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.1579
-  repo_per_active_day: 0.1579
+  push_per_day: 2.1622
+  repo_per_active_day: 0.1622
   not_owned_ratio: 0.6667
   basename_concentration: 0.3333
   shapes: []
@@ -68,16 +68,16 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 82
+    pushes: 80
     distinct_repos: 6
-    pushes_per_repo: 13.6667
-    active_days: 38
+    pushes_per_repo: 13.3333
+    active_days: 37
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 38 active days in 90d — pass"
+  - "activity: 37 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "mini_sanity"
@@ -152,6 +152,6 @@ repos:
 
 # jonathanhefner
 
-82 pushes across 6 repositories on 38 active days in the last 90 days of public GitHub push activity.
+80 pushes across 6 repositories on 37 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jonathanhefner

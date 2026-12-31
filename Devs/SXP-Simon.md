@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [55, 19, 58, 62, 4, 8, 9, 33, 82, 37, 60, 251, 257]
+pushes_per_week: [40, 33, 45, 61, 4, 9, 9, 37, 88, 32, 140, 186, 258]
 windows:
   "7d":
     pushes: 269
-    distinct_repos: 7
+    distinct_repos: 8
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 658
-    distinct_repos: 21
-    active_days: 29
+    pushes: 678
+    distinct_repos: 22
+    active_days: 28
     repos_not_owned: 6
     not_owned_basenames: 5
     not_owned_owners: 5
   "90d":
-    pushes: 935
-    distinct_repos: 30
-    active_days: 75
+    pushes: 942
+    distinct_repos: 31
+    active_days: 74
     repos_not_owned: 8
     not_owned_basenames: 5
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 12.4667
-  repo_per_active_day: 0.4000
-  not_owned_ratio: 0.2667
-  basename_concentration: 0.1333
+  push_per_day: 12.7297
+  repo_per_active_day: 0.4189
+  not_owned_ratio: 0.2581
+  basename_concentration: 0.1290
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -50,31 +50,31 @@ automation:
 facets:
   "7d":
     pushes: 269
-    distinct_repos: 7
-    pushes_per_repo: 38.4286
+    distinct_repos: 8
+    pushes_per_repo: 33.6250
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 658
-    distinct_repos: 21
-    pushes_per_repo: 31.3333
-    active_days: 29
+    pushes: 678
+    distinct_repos: 22
+    pushes_per_repo: 30.8182
+    active_days: 28
     repos_not_owned: 6
     not_owned_basenames: 5
     not_owned_owners: 5
   "90d":
-    pushes: 935
-    distinct_repos: 30
-    pushes_per_repo: 31.1667
-    active_days: 75
+    pushes: 942
+    distinct_repos: 31
+    pushes_per_repo: 30.3871
+    active_days: 74
     repos_not_owned: 8
     not_owned_basenames: 5
     not_owned_owners: 7
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 75 active days in 90d — pass"
+  - "activity: 74 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "shiori"
@@ -145,6 +145,6 @@ repos:
 
 # SXP-Simon
 
-935 pushes across 30 repositories on 75 active days in the last 90 days of public GitHub push activity.
+942 pushes across 31 repositories on 74 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/SXP-Simon

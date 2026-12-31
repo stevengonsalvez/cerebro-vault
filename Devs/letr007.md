@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [11, 6, 9, 9, 1, 0, 2, 4, 1, 27, 4, 9, 12]
+pushes_per_week: [14, 3, 9, 9, 1, 0, 4, 3, 2, 26, 5, 7, 14]
 windows:
   "7d":
-    pushes: 13
+    pushes: 14
     distinct_repos: 3
     active_days: 5
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 52
+    pushes: 54
     distinct_repos: 6
-    active_days: 17
+    active_days: 18
     repos_not_owned: 5
     not_owned_basenames: 2
     not_owned_owners: 5
   "90d":
-    pushes: 95
+    pushes: 97
     distinct_repos: 10
-    active_days: 41
+    active_days: 42
     repos_not_owned: 5
     not_owned_basenames: 2
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 2.3171
-  repo_per_active_day: 0.2439
+  push_per_day: 2.3095
+  repo_per_active_day: 0.2381
   not_owned_ratio: 0.5000
   basename_concentration: 0.5000
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 13
+    pushes: 14
     distinct_repos: 3
-    pushes_per_repo: 4.3333
+    pushes_per_repo: 4.6667
     active_days: 5
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 52
+    pushes: 54
     distinct_repos: 6
-    pushes_per_repo: 8.6667
-    active_days: 17
+    pushes_per_repo: 9.0000
+    active_days: 18
     repos_not_owned: 5
     not_owned_basenames: 2
     not_owned_owners: 5
   "90d":
-    pushes: 95
+    pushes: 97
     distinct_repos: 10
-    pushes_per_repo: 9.5000
-    active_days: 41
+    pushes_per_repo: 9.7000
+    active_days: 42
     repos_not_owned: 5
     not_owned_basenames: 2
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "CCTVVideoDownloader"
@@ -145,6 +145,6 @@ repos:
 
 # letr007
 
-95 pushes across 10 repositories on 41 active days in the last 90 days of public GitHub push activity.
+97 pushes across 10 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/letr007

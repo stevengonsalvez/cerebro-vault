@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [86, 96, 51, 90, 68, 40, 22, 104, 55, 79, 100, 137, 77]
+pushes_per_week: [90, 101, 53, 85, 73, 29, 22, 112, 49, 84, 131, 110, 77]
 windows:
   "7d":
     pushes: 93
-    distinct_repos: 12
+    distinct_repos: 10
     active_days: 6
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 428
+    pushes: 443
     distinct_repos: 16
     active_days: 29
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 1005
-    distinct_repos: 32
+    pushes: 1016
+    distinct_repos: 31
     active_days: 82
     repos_not_owned: 8
     not_owned_basenames: 6
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 12.2561
-  repo_per_active_day: 0.3902
-  not_owned_ratio: 0.2500
-  basename_concentration: 0.1250
+  push_per_day: 12.3902
+  repo_per_active_day: 0.3780
+  not_owned_ratio: 0.2581
+  basename_concentration: 0.1290
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -50,24 +50,24 @@ automation:
 facets:
   "7d":
     pushes: 93
-    distinct_repos: 12
-    pushes_per_repo: 7.7500
+    distinct_repos: 10
+    pushes_per_repo: 9.3000
     active_days: 6
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 428
+    pushes: 443
     distinct_repos: 16
-    pushes_per_repo: 26.7500
+    pushes_per_repo: 27.6875
     active_days: 29
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 1005
-    distinct_repos: 32
-    pushes_per_repo: 31.4062
+    pushes: 1016
+    distinct_repos: 31
+    pushes_per_repo: 32.7742
     active_days: 82
     repos_not_owned: 8
     not_owned_basenames: 6
@@ -134,6 +134,6 @@ repos:
 
 # nerdCopter
 
-1005 pushes across 32 repositories on 82 active days in the last 90 days of public GitHub push activity.
+1016 pushes across 31 repositories on 82 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nerdCopter

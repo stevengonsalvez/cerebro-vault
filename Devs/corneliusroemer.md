@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,24 +17,24 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [11, 21, 0, 55, 28, 9, 19, 14, 25, 24, 13, 21, 3]
+pushes_per_week: [9, 15, 2, 74, 7, 9, 22, 13, 40, 11, 19, 12, 3]
 windows:
   "7d":
-    pushes: 5
-    distinct_repos: 2
+    pushes: 4
+    distinct_repos: 1
     active_days: 4
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 82
+    pushes: 83
     distinct_repos: 6
-    active_days: 19
+    active_days: 20
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 243
+    pushes: 236
     distinct_repos: 16
     active_days: 45
     repos_not_owned: 13
@@ -42,7 +42,7 @@ windows:
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 5.4000
+  push_per_day: 5.2444
   repo_per_active_day: 0.3556
   not_owned_ratio: 0.8125
   basename_concentration: 0.0625
@@ -54,25 +54,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
-    distinct_repos: 2
-    pushes_per_repo: 2.5000
+    pushes: 4
+    distinct_repos: 1
+    pushes_per_repo: 4.0000
     active_days: 4
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 82
+    pushes: 83
     distinct_repos: 6
-    pushes_per_repo: 13.6667
-    active_days: 19
+    pushes_per_repo: 13.8333
+    active_days: 20
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 243
+    pushes: 236
     distinct_repos: 16
-    pushes_per_repo: 15.1875
+    pushes_per_repo: 14.7500
     active_days: 45
     repos_not_owned: 13
     not_owned_basenames: 13
@@ -140,6 +140,6 @@ repos:
 
 # corneliusroemer
 
-243 pushes across 16 repositories on 45 active days in the last 90 days of public GitHub push activity.
+236 pushes across 16 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/corneliusroemer

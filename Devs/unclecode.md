@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "d46d1480c37c463a"
-pushes_per_week: [23, 24, 32, 21, 20, 9, 20, 2, 13, 4, 1, 30, 17]
+pushes_per_week: [25, 25, 28, 22, 18, 10, 19, 2, 13, 4, 1, 30, 17]
 windows:
   "7d":
-    pushes: 26
+    pushes: 17
     distinct_repos: 1
-    active_days: 5
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 216
+    pushes: 214
     distinct_repos: 4
-    active_days: 57
+    active_days: 56
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.7895
-  repo_per_active_day: 0.0702
+  push_per_day: 3.8214
+  repo_per_active_day: 0.0714
   not_owned_ratio: 0.2500
   basename_concentration: 0.2500
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 26
+    pushes: 17
     distinct_repos: 1
-    pushes_per_repo: 26.0000
-    active_days: 5
+    pushes_per_repo: 17.0000
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 216
+    pushes: 214
     distinct_repos: 4
-    pushes_per_repo: 54.0000
-    active_days: 57
+    pushes_per_repo: 53.5000
+    active_days: 56
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 57 active days in 90d — pass"
+  - "activity: 56 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "crawl4ai"
@@ -156,6 +156,6 @@ repos:
 
 # unclecode
 
-216 pushes across 4 repositories on 57 active days in the last 90 days of public GitHub push activity.
+214 pushes across 4 repositories on 56 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/unclecode

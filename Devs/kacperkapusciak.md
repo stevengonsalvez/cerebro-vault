@@ -9,39 +9,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [14, 22, 22, 19, 6, 28, 20, 14, 18, 33, 10, 4, 10]
+pushes_per_week: [14, 24, 20, 21, 7, 35, 10, 14, 18, 38, 5, 4, 17]
 windows:
   "7d":
-    pushes: 10
-    distinct_repos: 5
-    active_days: 2
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    pushes: 17
+    distinct_repos: 6
+    active_days: 3
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 70
-    distinct_repos: 26
+    pushes: 66
+    distinct_repos: 24
     active_days: 14
-    repos_not_owned: 20
-    not_owned_basenames: 18
+    repos_not_owned: 18
+    not_owned_basenames: 16
     not_owned_owners: 3
   "90d":
-    pushes: 220
-    distinct_repos: 57
-    active_days: 47
-    repos_not_owned: 41
-    not_owned_basenames: 23
+    pushes: 227
+    distinct_repos: 58
+    active_days: 48
+    repos_not_owned: 42
+    not_owned_basenames: 24
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 4.6809
-  repo_per_active_day: 1.2128
-  not_owned_ratio: 0.7193
-  basename_concentration: 0.1053
+  push_per_day: 4.7292
+  repo_per_active_day: 1.2083
+  not_owned_ratio: 0.7241
+  basename_concentration: 0.1034
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -50,32 +50,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 10
-    distinct_repos: 5
-    pushes_per_repo: 2.0000
-    active_days: 2
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    pushes: 17
+    distinct_repos: 6
+    pushes_per_repo: 2.8333
+    active_days: 3
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 70
-    distinct_repos: 26
-    pushes_per_repo: 2.6923
+    pushes: 66
+    distinct_repos: 24
+    pushes_per_repo: 2.7500
     active_days: 14
-    repos_not_owned: 20
-    not_owned_basenames: 18
+    repos_not_owned: 18
+    not_owned_basenames: 16
     not_owned_owners: 3
   "90d":
-    pushes: 220
-    distinct_repos: 57
-    pushes_per_repo: 3.8596
-    active_days: 47
-    repos_not_owned: 41
-    not_owned_basenames: 23
+    pushes: 227
+    distinct_repos: 58
+    pushes_per_repo: 3.9138
+    active_days: 48
+    repos_not_owned: 42
+    not_owned_basenames: 24
     not_owned_owners: 6
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 47 active days in 90d — pass"
+  - "activity: 48 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "gestures-demo"
@@ -130,6 +130,6 @@ repos:
 
 # kacperkapusciak
 
-220 pushes across 57 repositories on 47 active days in the last 90 days of public GitHub push activity.
+227 pushes across 58 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kacperkapusciak

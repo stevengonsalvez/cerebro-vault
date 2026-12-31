@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "e5b23adc376a62a9"
-pushes_per_week: [42, 43, 43, 12, 4, 1, 10, 61, 114, 25, 123, 164, 44]
+pushes_per_week: [38, 55, 32, 11, 3, 6, 11, 70, 113, 13, 183, 106, 61]
 windows:
   "7d":
-    pushes: 44
+    pushes: 65
     distinct_repos: 1
-    active_days: 6
+    active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 413
+    pushes: 432
     distinct_repos: 3
-    active_days: 23
+    active_days: 24
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 686
+    pushes: 702
     distinct_repos: 4
     active_days: 65
     repos_not_owned: 4
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 10.5538
+  push_per_day: 10.8000
   repo_per_active_day: 0.0615
   not_owned_ratio: 1.0000
   basename_concentration: 0.2500
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 44
+    pushes: 65
     distinct_repos: 1
-    pushes_per_repo: 44.0000
-    active_days: 6
+    pushes_per_repo: 65.0000
+    active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 413
+    pushes: 432
     distinct_repos: 3
-    pushes_per_repo: 137.6667
-    active_days: 23
+    pushes_per_repo: 144.0000
+    active_days: 24
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 686
+    pushes: 702
     distinct_repos: 4
-    pushes_per_repo: 171.5000
+    pushes_per_repo: 175.5000
     active_days: 65
     repos_not_owned: 4
     not_owned_basenames: 4
@@ -138,6 +138,6 @@ repos:
 
 # chaitanyagiri
 
-686 pushes across 4 repositories on 65 active days in the last 90 days of public GitHub push activity.
+702 pushes across 4 repositories on 65 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/chaitanyagiri

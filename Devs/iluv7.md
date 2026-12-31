@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "541318303a272608"
   - "c489e6fb5febf2ab"
-pushes_per_week: [5, 8, 9, 3, 9, 3, 12, 8, 8, 6, 0, 8, 0]
+pushes_per_week: [4, 9, 9, 6, 6, 2, 12, 9, 9, 4, 3, 5, 0]
 windows:
   "7d":
     pushes: 0
@@ -24,23 +24,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 19
+    pushes: 17
     distinct_repos: 4
-    active_days: 8
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 79
+    pushes: 78
     distinct_repos: 14
-    active_days: 44
+    active_days: 43
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.7955
-  repo_per_active_day: 0.3182
+  push_per_day: 1.8140
+  repo_per_active_day: 0.3256
   not_owned_ratio: 0.0000
   basename_concentration: 0.0714
   shapes: []
@@ -59,24 +59,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 19
+    pushes: 17
     distinct_repos: 4
-    pushes_per_repo: 4.7500
-    active_days: 8
+    pushes_per_repo: 4.2500
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 79
+    pushes: 78
     distinct_repos: 14
-    pushes_per_repo: 5.6429
-    active_days: 44
+    pushes_per_repo: 5.5714
+    active_days: 43
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 44 active days in 90d — pass"
+  - "activity: 43 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "DiegoC-Harness"
@@ -131,6 +131,6 @@ repos:
 
 # iluv7
 
-79 pushes across 14 repositories on 44 active days in the last 90 days of public GitHub push activity.
+78 pushes across 14 repositories on 43 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/iluv7

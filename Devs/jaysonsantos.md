@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [5, 82, 140, 64, 59, 47, 10, 25, 302, 200, 14, 6, 2]
+pushes_per_week: [22, 111, 118, 66, 50, 33, 7, 82, 322, 130, 9, 5, 4]
 windows:
   "7d":
-    pushes: 4
-    distinct_repos: 3
+    pushes: 5
+    distinct_repos: 2
     active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 356
+    pushes: 332
     distinct_repos: 4
     active_days: 19
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 956
+    pushes: 959
     distinct_repos: 15
-    active_days: 66
+    active_days: 67
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 14.4848
-  repo_per_active_day: 0.2273
+  push_per_day: 14.3134
+  repo_per_active_day: 0.2239
   not_owned_ratio: 0.0667
   basename_concentration: 0.1333
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 4
-    distinct_repos: 3
-    pushes_per_repo: 1.3333
+    pushes: 5
+    distinct_repos: 2
+    pushes_per_repo: 2.5000
     active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 356
+    pushes: 332
     distinct_repos: 4
-    pushes_per_repo: 89.0000
+    pushes_per_repo: 83.0000
     active_days: 19
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 956
+    pushes: 959
     distinct_repos: 15
-    pushes_per_repo: 63.7333
-    active_days: 66
+    pushes_per_repo: 63.9333
+    active_days: 67
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 66 active days in 90d — pass"
+  - "activity: 67 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "thinwire"
@@ -129,6 +129,6 @@ repos:
 
 # jaysonsantos
 
-956 pushes across 15 repositories on 66 active days in the last 90 days of public GitHub push activity.
+959 pushes across 15 repositories on 67 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jaysonsantos

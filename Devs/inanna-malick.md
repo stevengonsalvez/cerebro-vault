@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [50, 48, 132, 55, 3, 41, 1, 7, 10, 51, 0, 34, 15]
+pushes_per_week: [47, 52, 144, 38, 1, 41, 1, 12, 14, 42, 0, 39, 11]
 windows:
   "7d":
-    pushes: 23
+    pushes: 15
     distinct_repos: 4
-    active_days: 6
+    active_days: 5
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
     pushes: 101
     distinct_repos: 6
-    active_days: 17
+    active_days: 16
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 447
+    pushes: 442
     distinct_repos: 17
-    active_days: 53
+    active_days: 52
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 8.4340
-  repo_per_active_day: 0.3208
+  push_per_day: 8.5000
+  repo_per_active_day: 0.3269
   not_owned_ratio: 0.1765
   basename_concentration: 0.0588
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 23
+    pushes: 15
     distinct_repos: 4
-    pushes_per_repo: 5.7500
-    active_days: 6
+    pushes_per_repo: 3.7500
+    active_days: 5
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
@@ -60,21 +60,21 @@ facets:
     pushes: 101
     distinct_repos: 6
     pushes_per_repo: 16.8333
-    active_days: 17
+    active_days: 16
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 447
+    pushes: 442
     distinct_repos: 17
-    pushes_per_repo: 26.2941
-    active_days: 53
+    pushes_per_repo: 26.0000
+    active_days: 52
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 53 active days in 90d — pass"
+  - "activity: 52 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "metacog"
@@ -129,6 +129,6 @@ repos:
 
 # inanna-malick
 
-447 pushes across 17 repositories on 53 active days in the last 90 days of public GitHub push activity.
+442 pushes across 17 repositories on 52 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/inanna-malick

@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
-pushes_per_week: [12, 33, 2, 3, 2, 4, 0, 0, 1, 0, 0, 0, 5]
+pushes_per_week: [20, 25, 2, 3, 4, 2, 0, 0, 1, 0, 0, 0, 15]
 windows:
   "7d":
-    pushes: 5
+    pushes: 15
     distinct_repos: 1
-    active_days: 2
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 6
+    pushes: 16
     distinct_repos: 2
-    active_days: 3
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 62
+    pushes: 72
     distinct_repos: 5
-    active_days: 18
+    active_days: 19
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.4444
-  repo_per_active_day: 0.2778
+  push_per_day: 3.7895
+  repo_per_active_day: 0.2632
   not_owned_ratio: 0.6000
   basename_concentration: 0.2000
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
+    pushes: 15
     distinct_repos: 1
-    pushes_per_repo: 5.0000
-    active_days: 2
+    pushes_per_repo: 15.0000
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 6
+    pushes: 16
     distinct_repos: 2
-    pushes_per_repo: 3.0000
-    active_days: 3
+    pushes_per_repo: 8.0000
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 62
+    pushes: 72
     distinct_repos: 5
-    pushes_per_repo: 12.4000
-    active_days: 18
+    pushes_per_repo: 14.4000
+    active_days: 19
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 18 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "souvik1997.github.io"
@@ -129,6 +129,6 @@ repos:
 
 # souvik1997
 
-62 pushes across 5 repositories on 18 active days in the last 90 days of public GitHub push activity.
+72 pushes across 5 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/souvik1997

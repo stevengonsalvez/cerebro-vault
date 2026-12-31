@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4f795faf4eede06c"
-pushes_per_week: [11, 13, 4, 7, 11, 10, 14, 4, 0, 8, 3, 1, 0]
+pushes_per_week: [10, 12, 6, 7, 9, 16, 8, 4, 0, 8, 3, 1, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 4
   "90d":
-    pushes: 86
+    pushes: 84
     distinct_repos: 17
-    active_days: 38
+    active_days: 37
     repos_not_owned: 13
     not_owned_basenames: 5
     not_owned_owners: 13
 automation:
   state: "clear"
-  push_per_day: 2.2632
-  repo_per_active_day: 0.4474
+  push_per_day: 2.2703
+  repo_per_active_day: 0.4595
   not_owned_ratio: 0.7647
   basename_concentration: 0.5882
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 4
   "90d":
-    pushes: 86
+    pushes: 84
     distinct_repos: 17
-    pushes_per_repo: 5.0588
-    active_days: 38
+    pushes_per_repo: 4.9412
+    active_days: 37
     repos_not_owned: 13
     not_owned_basenames: 5
     not_owned_owners: 13
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 38 active days in 90d — pass"
+  - "activity: 37 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "nextcloud-cli"
@@ -142,6 +142,6 @@ repos:
 
 # AlexMili
 
-86 pushes across 17 repositories on 38 active days in the last 90 days of public GitHub push activity.
+84 pushes across 17 repositories on 37 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AlexMili

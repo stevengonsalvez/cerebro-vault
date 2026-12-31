@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [26, 59, 58, 50, 84, 17, 16, 11, 33, 55, 28, 49, 32]
+pushes_per_week: [25, 69, 50, 72, 63, 14, 16, 20, 50, 31, 34, 48, 29]
 windows:
   "7d":
-    pushes: 37
-    distinct_repos: 9
-    active_days: 5
-    repos_not_owned: 7
-    not_owned_basenames: 7
-    not_owned_owners: 3
+    pushes: 36
+    distinct_repos: 7
+    active_days: 4
+    repos_not_owned: 6
+    not_owned_basenames: 6
+    not_owned_owners: 2
   "30d":
-    pushes: 185
+    pushes: 186
     distinct_repos: 21
-    active_days: 25
+    active_days: 24
     repos_not_owned: 15
     not_owned_basenames: 15
     not_owned_owners: 3
   "90d":
-    pushes: 518
+    pushes: 521
     distinct_repos: 35
-    active_days: 72
+    active_days: 71
     repos_not_owned: 24
     not_owned_basenames: 22
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 7.1944
-  repo_per_active_day: 0.4861
+  push_per_day: 7.3380
+  repo_per_active_day: 0.4930
   not_owned_ratio: 0.6857
   basename_concentration: 0.0571
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 37
-    distinct_repos: 9
-    pushes_per_repo: 4.1111
-    active_days: 5
-    repos_not_owned: 7
-    not_owned_basenames: 7
-    not_owned_owners: 3
+    pushes: 36
+    distinct_repos: 7
+    pushes_per_repo: 5.1429
+    active_days: 4
+    repos_not_owned: 6
+    not_owned_basenames: 6
+    not_owned_owners: 2
   "30d":
-    pushes: 185
+    pushes: 186
     distinct_repos: 21
-    pushes_per_repo: 8.8095
-    active_days: 25
+    pushes_per_repo: 8.8571
+    active_days: 24
     repos_not_owned: 15
     not_owned_basenames: 15
     not_owned_owners: 3
   "90d":
-    pushes: 518
+    pushes: 521
     distinct_repos: 35
-    pushes_per_repo: 14.8000
-    active_days: 72
+    pushes_per_repo: 14.8857
+    active_days: 71
     repos_not_owned: 24
     not_owned_basenames: 22
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 72 active days in 90d — pass"
+  - "activity: 71 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "korean-skills"
@@ -132,6 +132,6 @@ repos:
 
 # DaleSeo
 
-518 pushes across 35 repositories on 72 active days in the last 90 days of public GitHub push activity.
+521 pushes across 35 repositories on 71 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/DaleSeo

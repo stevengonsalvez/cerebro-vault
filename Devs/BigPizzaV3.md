@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "90688bf127241ceb"
-pushes_per_week: [28, 44, 45, 40, 60, 32, 39, 23, 27, 51, 62, 37, 30]
+pushes_per_week: [38, 40, 42, 56, 41, 38, 34, 22, 26, 60, 54, 39, 28]
 windows:
   "7d":
-    pushes: 39
+    pushes: 31
     distinct_repos: 6
-    active_days: 7
+    active_days: 6
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
   "30d":
-    pushes: 197
+    pushes: 195
     distinct_repos: 19
-    active_days: 29
+    active_days: 28
     repos_not_owned: 9
     not_owned_basenames: 1
     not_owned_owners: 9
   "90d":
     pushes: 518
     distinct_repos: 28
-    active_days: 84
+    active_days: 83
     repos_not_owned: 15
     not_owned_basenames: 2
     not_owned_owners: 15
 automation:
   state: "clear"
-  push_per_day: 6.1667
-  repo_per_active_day: 0.3333
+  push_per_day: 6.2410
+  repo_per_active_day: 0.3373
   not_owned_ratio: 0.5357
   basename_concentration: 0.5000
   shapes: []
@@ -49,18 +49,18 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 39
+    pushes: 31
     distinct_repos: 6
-    pushes_per_repo: 6.5000
-    active_days: 7
+    pushes_per_repo: 5.1667
+    active_days: 6
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
   "30d":
-    pushes: 197
+    pushes: 195
     distinct_repos: 19
-    pushes_per_repo: 10.3684
-    active_days: 29
+    pushes_per_repo: 10.2632
+    active_days: 28
     repos_not_owned: 9
     not_owned_basenames: 1
     not_owned_owners: 9
@@ -68,13 +68,13 @@ facets:
     pushes: 518
     distinct_repos: 28
     pushes_per_repo: 18.5000
-    active_days: 84
+    active_days: 83
     repos_not_owned: 15
     not_owned_basenames: 2
     not_owned_owners: 15
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 84 active days in 90d — pass"
+  - "activity: 83 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "CodexPlusPlus"
@@ -134,6 +134,6 @@ repos:
 
 # BigPizzaV3
 
-518 pushes across 28 repositories on 84 active days in the last 90 days of public GitHub push activity.
+518 pushes across 28 repositories on 83 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/BigPizzaV3

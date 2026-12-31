@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [81, 156, 63, 12, 15, 12, 17, 11, 4, 1, 3, 0, 8]
+pushes_per_week: [82, 149, 43, 10, 15, 18, 11, 13, 2, 1, 3, 0, 10]
 windows:
   "7d":
-    pushes: 8
+    pushes: 10
     distinct_repos: 4
-    active_days: 2
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 14
+    pushes: 15
     distinct_repos: 7
-    active_days: 6
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 383
+    pushes: 357
     distinct_repos: 16
-    active_days: 51
+    active_days: 52
     repos_not_owned: 6
     not_owned_basenames: 5
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 7.5098
-  repo_per_active_day: 0.3137
+  push_per_day: 6.8654
+  repo_per_active_day: 0.3077
   not_owned_ratio: 0.3750
   basename_concentration: 0.1875
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 8
+    pushes: 10
     distinct_repos: 4
-    pushes_per_repo: 2.0000
-    active_days: 2
+    pushes_per_repo: 2.5000
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 14
+    pushes: 15
     distinct_repos: 7
-    pushes_per_repo: 2.0000
-    active_days: 6
+    pushes_per_repo: 2.1429
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 383
+    pushes: 357
     distinct_repos: 16
-    pushes_per_repo: 23.9375
-    active_days: 51
+    pushes_per_repo: 22.3125
+    active_days: 52
     repos_not_owned: 6
     not_owned_basenames: 5
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 51 active days in 90d — pass"
+  - "activity: 52 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Gentian"
@@ -129,6 +129,6 @@ repos:
 
 # leafliber
 
-383 pushes across 16 repositories on 51 active days in the last 90 days of public GitHub push activity.
+357 pushes across 16 repositories on 52 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/leafliber

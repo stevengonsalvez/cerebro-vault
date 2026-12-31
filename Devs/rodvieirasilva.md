@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [0, 0, 0, 3, 0, 3, 25, 27, 24, 9, 123, 39, 18]
+pushes_per_week: [0, 0, 0, 3, 0, 4, 27, 24, 24, 32, 118, 23, 25]
 windows:
   "7d":
-    pushes: 19
-    distinct_repos: 9
+    pushes: 27
+    distinct_repos: 11
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 205
-    distinct_repos: 21
-    active_days: 23
+    pushes: 214
+    distinct_repos: 22
+    active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 271
-    distinct_repos: 22
-    active_days: 42
+    pushes: 280
+    distinct_repos: 23
+    active_days: 43
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.4524
-  repo_per_active_day: 0.5238
+  push_per_day: 6.5116
+  repo_per_active_day: 0.5349
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0455
+  basename_concentration: 0.0435
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 19
-    distinct_repos: 9
-    pushes_per_repo: 2.1111
+    pushes: 27
+    distinct_repos: 11
+    pushes_per_repo: 2.4545
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 205
-    distinct_repos: 21
-    pushes_per_repo: 9.7619
-    active_days: 23
+    pushes: 214
+    distinct_repos: 22
+    pushes_per_repo: 9.7273
+    active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 271
-    distinct_repos: 22
-    pushes_per_repo: 12.3182
-    active_days: 42
+    pushes: 280
+    distinct_repos: 23
+    pushes_per_repo: 12.1739
+    active_days: 43
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 42 active days in 90d — pass"
+  - "activity: 43 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "setup-philipstv"
@@ -182,6 +182,6 @@ repos:
 
 # rodvieirasilva
 
-271 pushes across 22 repositories on 42 active days in the last 90 days of public GitHub push activity.
+280 pushes across 23 repositories on 43 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rodvieirasilva

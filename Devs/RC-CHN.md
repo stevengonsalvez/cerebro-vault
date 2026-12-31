@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [13, 26, 16, 49, 79, 34, 6, 7, 17, 18, 29, 22, 10]
+pushes_per_week: [17, 25, 14, 49, 88, 24, 7, 11, 12, 22, 32, 17, 10]
 windows:
   "7d":
     pushes: 10
     distinct_repos: 6
-    active_days: 7
+    active_days: 6
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
   "30d":
-    pushes: 83
+    pushes: 85
     distinct_repos: 30
     active_days: 22
     repos_not_owned: 20
     not_owned_basenames: 2
     not_owned_owners: 19
   "90d":
-    pushes: 326
+    pushes: 328
     distinct_repos: 42
     active_days: 61
     repos_not_owned: 23
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 22
 automation:
   state: "clear"
-  push_per_day: 5.3443
+  push_per_day: 5.3770
   repo_per_active_day: 0.6885
   not_owned_ratio: 0.5476
   basename_concentration: 0.4762
@@ -52,22 +52,22 @@ facets:
     pushes: 10
     distinct_repos: 6
     pushes_per_repo: 1.6667
-    active_days: 7
+    active_days: 6
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
   "30d":
-    pushes: 83
+    pushes: 85
     distinct_repos: 30
-    pushes_per_repo: 2.7667
+    pushes_per_repo: 2.8333
     active_days: 22
     repos_not_owned: 20
     not_owned_basenames: 2
     not_owned_owners: 19
   "90d":
-    pushes: 326
+    pushes: 328
     distinct_repos: 42
-    pushes_per_repo: 7.7619
+    pushes_per_repo: 7.8095
     active_days: 61
     repos_not_owned: 23
     not_owned_basenames: 4
@@ -129,6 +129,6 @@ repos:
 
 # RC-CHN
 
-326 pushes across 42 repositories on 61 active days in the last 90 days of public GitHub push activity.
+328 pushes across 42 repositories on 61 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/RC-CHN

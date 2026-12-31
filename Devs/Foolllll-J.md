@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [6, 2, 8, 9, 4, 2, 2, 5, 4, 9, 7, 18, 17]
+pushes_per_week: [7, 1, 9, 10, 2, 2, 3, 4, 7, 6, 15, 11, 17]
 windows:
   "7d":
-    pushes: 20
-    distinct_repos: 4
+    pushes: 18
+    distinct_repos: 3
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 55
+    pushes: 56
     distinct_repos: 12
-    active_days: 19
+    active_days: 20
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 93
+    pushes: 94
     distinct_repos: 16
-    active_days: 41
+    active_days: 42
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.2683
-  repo_per_active_day: 0.3902
+  push_per_day: 2.2381
+  repo_per_active_day: 0.3810
   not_owned_ratio: 0.1875
   basename_concentration: 0.0625
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 20
-    distinct_repos: 4
-    pushes_per_repo: 5.0000
+    pushes: 18
+    distinct_repos: 3
+    pushes_per_repo: 6.0000
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 55
+    pushes: 56
     distinct_repos: 12
-    pushes_per_repo: 4.5833
-    active_days: 19
+    pushes_per_repo: 4.6667
+    active_days: 20
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 93
+    pushes: 94
     distinct_repos: 16
-    pushes_per_repo: 5.8125
-    active_days: 41
+    pushes_per_repo: 5.8750
+    active_days: 42
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "astrbot_plugin_soushuba"
@@ -129,6 +129,6 @@ repos:
 
 # Foolllll-J
 
-93 pushes across 16 repositories on 41 active days in the last 90 days of public GitHub push activity.
+94 pushes across 16 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Foolllll-J

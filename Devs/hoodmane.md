@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [15, 10, 4, 10, 11, 7, 7, 4, 6, 1, 16, 9, 0]
+pushes_per_week: [16, 9, 7, 6, 11, 7, 7, 4, 7, 0, 19, 6, 3]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 3
+    distinct_repos: 2
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 32
+    pushes: 35
     distinct_repos: 10
-    active_days: 9
+    active_days: 10
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 3
   "90d":
-    pushes: 100
+    pushes: 102
     distinct_repos: 19
     active_days: 32
     repos_not_owned: 5
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 3.1250
+  push_per_day: 3.1875
   repo_per_active_day: 0.5938
   not_owned_ratio: 0.2632
   basename_concentration: 0.1579
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 3
+    distinct_repos: 2
+    pushes_per_repo: 1.5000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 32
+    pushes: 35
     distinct_repos: 10
-    pushes_per_repo: 3.2000
-    active_days: 9
+    pushes_per_repo: 3.5000
+    active_days: 10
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 3
   "90d":
-    pushes: 100
+    pushes: 102
     distinct_repos: 19
-    pushes_per_repo: 5.2632
+    pushes_per_repo: 5.3684
     active_days: 32
     repos_not_owned: 5
     not_owned_basenames: 4
@@ -129,6 +129,6 @@ repos:
 
 # hoodmane
 
-100 pushes across 19 repositories on 32 active days in the last 90 days of public GitHub push activity.
+102 pushes across 19 repositories on 32 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/hoodmane

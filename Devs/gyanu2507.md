@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [1, 1, 31, 6, 27, 5, 1, 3, 3, 8, 34, 33, 21]
+pushes_per_week: [1, 1, 31, 6, 27, 5, 1, 3, 7, 4, 36, 35, 19]
 windows:
   "7d":
-    pushes: 21
+    pushes: 19
     distinct_repos: 8
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 99
-    distinct_repos: 18
+    pushes: 98
+    distinct_repos: 16
     active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 174
+    pushes: 176
     distinct_repos: 24
-    active_days: 35
+    active_days: 36
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.9714
-  repo_per_active_day: 0.6857
+  push_per_day: 4.8889
+  repo_per_active_day: 0.6667
   not_owned_ratio: 0.0000
   basename_concentration: 0.0417
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 21
+    pushes: 19
     distinct_repos: 8
-    pushes_per_repo: 2.6250
+    pushes_per_repo: 2.3750
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 99
-    distinct_repos: 18
-    pushes_per_repo: 5.5000
+    pushes: 98
+    distinct_repos: 16
+    pushes_per_repo: 6.1250
     active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 174
+    pushes: 176
     distinct_repos: 24
-    pushes_per_repo: 7.2500
-    active_days: 35
+    pushes_per_repo: 7.3333
+    active_days: 36
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 35 active days in 90d — pass"
+  - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "agent-grading-channels"
@@ -160,6 +160,6 @@ repos:
 
 # gyanu2507
 
-174 pushes across 24 repositories on 35 active days in the last 90 days of public GitHub push activity.
+176 pushes across 24 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/gyanu2507

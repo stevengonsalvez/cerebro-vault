@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 2, 5, 9, 70, 21, 9]
+pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 2, 5, 11, 68, 22, 21]
 windows:
   "7d":
-    pushes: 28
-    distinct_repos: 4
-    active_days: 6
+    pushes: 21
+    distinct_repos: 5
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 113
-    distinct_repos: 14
+    pushes: 126
+    distinct_repos: 15
     active_days: 18
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 116
-    distinct_repos: 17
+    pushes: 129
+    distinct_repos: 18
     active_days: 21
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.5238
-  repo_per_active_day: 0.8095
-  not_owned_ratio: 0.0588
-  basename_concentration: 0.1176
+  push_per_day: 6.1429
+  repo_per_active_day: 0.8571
+  not_owned_ratio: 0.0556
+  basename_concentration: 0.1111
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 28
-    distinct_repos: 4
-    pushes_per_repo: 7.0000
-    active_days: 6
+    pushes: 21
+    distinct_repos: 5
+    pushes_per_repo: 4.2000
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 113
-    distinct_repos: 14
-    pushes_per_repo: 8.0714
+    pushes: 126
+    distinct_repos: 15
+    pushes_per_repo: 8.4000
     active_days: 18
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 116
-    distinct_repos: 17
-    pushes_per_repo: 6.8235
+    pushes: 129
+    distinct_repos: 18
+    pushes_per_repo: 7.1667
     active_days: 21
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -171,6 +171,6 @@ repos:
 
 # OnurrUgur
 
-116 pushes across 17 repositories on 21 active days in the last 90 days of public GitHub push activity.
+129 pushes across 18 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/OnurrUgur

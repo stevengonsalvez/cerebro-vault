@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [4, 11, 0, 0, 0, 2, 0, 5, 1, 0, 0, 1, 8]
+pushes_per_week: [2, 11, 0, 0, 0, 2, 0, 5, 1, 0, 0, 1, 11]
 windows:
   "7d":
-    pushes: 8
+    pushes: 11
     distinct_repos: 1
-    active_days: 2
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 9
-    distinct_repos: 2
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
+  "30d":
+    pushes: 12
+    distinct_repos: 2
+    active_days: 4
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 32
-    distinct_repos: 8
+    pushes: 33
+    distinct_repos: 7
     active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.2000
-  repo_per_active_day: 0.8000
+  push_per_day: 3.3000
+  repo_per_active_day: 0.7000
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1250
+  basename_concentration: 0.1429
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 8
+    pushes: 11
     distinct_repos: 1
-    pushes_per_repo: 8.0000
-    active_days: 2
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 9
-    distinct_repos: 2
-    pushes_per_repo: 4.5000
+    pushes_per_repo: 11.0000
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
+  "30d":
+    pushes: 12
+    distinct_repos: 2
+    pushes_per_repo: 6.0000
+    active_days: 4
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 32
-    distinct_repos: 8
-    pushes_per_repo: 4.0000
+    pushes: 33
+    distinct_repos: 7
+    pushes_per_repo: 4.7143
     active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -129,6 +129,6 @@ repos:
 
 # iheanyi
 
-32 pushes across 8 repositories on 10 active days in the last 90 days of public GitHub push activity.
+33 pushes across 7 repositories on 10 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/iheanyi

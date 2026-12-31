@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [54, 31, 39, 48, 36, 19, 29, 6, 9, 2, 17, 8, 5]
+pushes_per_week: [45, 36, 41, 54, 24, 22, 25, 8, 7, 3, 16, 7, 5]
 windows:
   "7d":
     pushes: 5
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 303
+    pushes: 293
     distinct_repos: 19
-    active_days: 69
+    active_days: 68
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.3913
-  repo_per_active_day: 0.2754
+  push_per_day: 4.3088
+  repo_per_active_day: 0.2794
   not_owned_ratio: 0.1053
   basename_concentration: 0.0526
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 303
+    pushes: 293
     distinct_repos: 19
-    pushes_per_repo: 15.9474
-    active_days: 69
+    pushes_per_repo: 15.4211
+    active_days: 68
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 69 active days in 90d — pass"
+  - "activity: 68 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "agent-first-perf-audits"
@@ -159,6 +159,6 @@ repos:
 
 # nucliweb
 
-303 pushes across 19 repositories on 69 active days in the last 90 days of public GitHub push activity.
+293 pushes across 19 repositories on 68 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nucliweb

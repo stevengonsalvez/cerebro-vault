@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [123, 54, 40, 81, 92, 67, 80, 108, 45, 21, 12, 29, 10]
+pushes_per_week: [111, 59, 37, 102, 75, 65, 84, 116, 26, 20, 26, 18, 8]
 windows:
   "7d":
-    pushes: 17
-    distinct_repos: 6
-    active_days: 4
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    pushes: 11
+    distinct_repos: 3
+    active_days: 5
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 88
-    distinct_repos: 22
-    active_days: 23
-    repos_not_owned: 18
-    not_owned_basenames: 18
+    pushes: 84
+    distinct_repos: 21
+    active_days: 24
+    repos_not_owned: 16
+    not_owned_basenames: 16
     not_owned_owners: 1
   "90d":
-    pushes: 762
-    distinct_repos: 44
-    active_days: 81
+    pushes: 747
+    distinct_repos: 45
+    active_days: 82
     repos_not_owned: 39
     not_owned_basenames: 39
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 9.4074
-  repo_per_active_day: 0.5432
-  not_owned_ratio: 0.8864
-  basename_concentration: 0.0455
+  push_per_day: 9.1098
+  repo_per_active_day: 0.5488
+  not_owned_ratio: 0.8667
+  basename_concentration: 0.0444
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 17
-    distinct_repos: 6
-    pushes_per_repo: 2.8333
-    active_days: 4
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    pushes: 11
+    distinct_repos: 3
+    pushes_per_repo: 3.6667
+    active_days: 5
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 88
-    distinct_repos: 22
+    pushes: 84
+    distinct_repos: 21
     pushes_per_repo: 4.0000
-    active_days: 23
-    repos_not_owned: 18
-    not_owned_basenames: 18
+    active_days: 24
+    repos_not_owned: 16
+    not_owned_basenames: 16
     not_owned_owners: 1
   "90d":
-    pushes: 762
-    distinct_repos: 44
-    pushes_per_repo: 17.3182
-    active_days: 81
+    pushes: 747
+    distinct_repos: 45
+    pushes_per_repo: 16.6000
+    active_days: 82
     repos_not_owned: 39
     not_owned_basenames: 39
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 81 active days in 90d — pass"
+  - "activity: 82 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "loreai"
@@ -132,6 +132,6 @@ repos:
 
 # BYK
 
-762 pushes across 44 repositories on 81 active days in the last 90 days of public GitHub push activity.
+747 pushes across 45 repositories on 82 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/BYK

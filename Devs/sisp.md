@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [12, 7, 9, 4, 26, 7, 8, 7, 2, 0, 19, 18, 8]
+pushes_per_week: [11, 7, 8, 4, 26, 12, 3, 8, 1, 0, 23, 18, 4]
 windows:
   "7d":
-    pushes: 11
+    pushes: 8
     distinct_repos: 1
-    active_days: 6
+    active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 3
   "90d":
-    pushes: 127
+    pushes: 125
     distinct_repos: 9
-    active_days: 43
+    active_days: 42
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.9535
-  repo_per_active_day: 0.2093
+  push_per_day: 2.9762
+  repo_per_active_day: 0.2143
   not_owned_ratio: 0.5556
   basename_concentration: 0.2222
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 11
+    pushes: 8
     distinct_repos: 1
-    pushes_per_repo: 11.0000
-    active_days: 6
+    pushes_per_repo: 8.0000
+    active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 3
   "90d":
-    pushes: 127
+    pushes: 125
     distinct_repos: 9
-    pushes_per_repo: 14.1111
-    active_days: 43
+    pushes_per_repo: 13.8889
+    active_days: 42
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "test-mise-pypi-pep503-index-minimum-release-age"
@@ -129,6 +129,6 @@ repos:
 
 # sisp
 
-127 pushes across 9 repositories on 43 active days in the last 90 days of public GitHub push activity.
+125 pushes across 9 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/sisp

@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "61c0da3a99e7cb28"
-pushes_per_week: [26, 5, 38, 14, 7, 7, 16, 0, 1, 2, 9, 5, 3]
+pushes_per_week: [25, 5, 37, 18, 2, 10, 13, 0, 1, 2, 10, 4, 9]
 windows:
   "7d":
-    pushes: 3
+    pushes: 9
     distinct_repos: 2
-    active_days: 2
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 20
+    pushes: 26
     distinct_repos: 5
-    active_days: 10
+    active_days: 11
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 133
+    pushes: 136
     distinct_repos: 21
     active_days: 33
     repos_not_owned: 12
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 4.0303
+  push_per_day: 4.1212
   repo_per_active_day: 0.6364
   not_owned_ratio: 0.5714
   basename_concentration: 0.0952
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
+    pushes: 9
     distinct_repos: 2
-    pushes_per_repo: 1.5000
-    active_days: 2
+    pushes_per_repo: 4.5000
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 20
+    pushes: 26
     distinct_repos: 5
-    pushes_per_repo: 4.0000
-    active_days: 10
+    pushes_per_repo: 5.2000
+    active_days: 11
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 133
+    pushes: 136
     distinct_repos: 21
-    pushes_per_repo: 6.3333
+    pushes_per_repo: 6.4762
     active_days: 33
     repos_not_owned: 12
     not_owned_basenames: 12
@@ -134,6 +134,6 @@ repos:
 
 # moritzwilksch
 
-133 pushes across 21 repositories on 33 active days in the last 90 days of public GitHub push activity.
+136 pushes across 21 repositories on 33 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/moritzwilksch

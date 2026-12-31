@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2026-12-31T07:07:24.367357+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [5, 23, 45, 18, 0, 0, 0, 28, 19, 77, 53, 18, 9]
+pushes_per_week: [7, 33, 32, 18, 0, 0, 0, 32, 16, 81, 53, 14, 25]
 windows:
   "7d":
-    pushes: 9
-    distinct_repos: 2
-    active_days: 4
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    pushes: 26
+    distinct_repos: 3
+    active_days: 5
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 171
-    distinct_repos: 9
+    pushes: 184
+    distinct_repos: 10
     active_days: 24
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    repos_not_owned: 5
+    not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 295
-    distinct_repos: 15
+    pushes: 311
+    distinct_repos: 16
     active_days: 50
-    repos_not_owned: 8
-    not_owned_basenames: 7
+    repos_not_owned: 9
+    not_owned_basenames: 8
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 5.9000
-  repo_per_active_day: 0.3000
-  not_owned_ratio: 0.5333
-  basename_concentration: 0.2000
+  push_per_day: 6.2200
+  repo_per_active_day: 0.3200
+  not_owned_ratio: 0.5625
+  basename_concentration: 0.1875
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,28 +49,28 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 9
-    distinct_repos: 2
-    pushes_per_repo: 4.5000
-    active_days: 4
-    repos_not_owned: 1
-    not_owned_basenames: 1
+    pushes: 26
+    distinct_repos: 3
+    pushes_per_repo: 8.6667
+    active_days: 5
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 171
-    distinct_repos: 9
-    pushes_per_repo: 19.0000
+    pushes: 184
+    distinct_repos: 10
+    pushes_per_repo: 18.4000
     active_days: 24
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    repos_not_owned: 5
+    not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 295
-    distinct_repos: 15
-    pushes_per_repo: 19.6667
+    pushes: 311
+    distinct_repos: 16
+    pushes_per_repo: 19.4375
     active_days: 50
-    repos_not_owned: 8
-    not_owned_basenames: 7
+    repos_not_owned: 9
+    not_owned_basenames: 8
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
@@ -131,6 +131,6 @@ repos:
 
 # vimtor
 
-295 pushes across 15 repositories on 50 active days in the last 90 days of public GitHub push activity.
+311 pushes across 16 repositories on 50 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/vimtor

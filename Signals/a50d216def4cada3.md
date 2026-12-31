@@ -1,24 +1,24 @@
 ---
 title: "cursor/plugins: Cursor plugin specification and official plugins"
 category: coding-agents-llm
-tags: [ai/agents, cerebro/signal]
-topic_tags: [ai/agents]
+tags: [ai/agents, cerebro/signal, release-notes]
+topic_tags: [ai/agents, release-notes]
 source_tags: []
 entity_tags: []
 artifact_tags: [cerebro/signal]
 workflow_tags: []
 source: github
 url: https://github.com/cursor/plugins
-score: 0.75
-reason: "Cursor plugin spec, coding-agent extensibility, on-topic"
+score: 0.55
+reason: "Cursor plugin spec, agent extensibility ecosystem"
 repo: "cursor/plugins"
-stars: "287"
+stars: "2,574"
 captured: 2026-08-30T06:00:05.448293+00:00
 rating:
 ---
 # cursor/plugins: Cursor plugin specification and official plugins
 
-> Cursor plugin spec, coding-agent extensibility, on-topic
+> Cursor plugin spec, agent extensibility ecosystem
 
 Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest.
 | name | Plugin | Author | Category | description (from marketplace) | 
