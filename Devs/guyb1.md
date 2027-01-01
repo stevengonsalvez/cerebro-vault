@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "aca7847db12030b3"
-pushes_per_week: [20, 2, 3, 0, 1, 2, 0, 0, 45, 30, 40, 77, 5]
+pushes_per_week: [20, 2, 3, 0, 1, 2, 0, 2, 44, 32, 48, 66, 8]
 windows:
   "7d":
-    pushes: 11
-    distinct_repos: 3
+    pushes: 8
+    distinct_repos: 1
     active_days: 2
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 188
+    pushes: 185
     distinct_repos: 10
     active_days: 23
     repos_not_owned: 9
     not_owned_basenames: 6
     not_owned_owners: 4
   "90d":
-    pushes: 225
+    pushes: 228
     distinct_repos: 10
-    active_days: 36
+    active_days: 37
     repos_not_owned: 9
     not_owned_basenames: 6
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 6.2500
-  repo_per_active_day: 0.2778
+  push_per_day: 6.1622
+  repo_per_active_day: 0.2703
   not_owned_ratio: 0.9000
   basename_concentration: 0.4000
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 11
-    distinct_repos: 3
-    pushes_per_repo: 3.6667
+    pushes: 8
+    distinct_repos: 1
+    pushes_per_repo: 8.0000
     active_days: 2
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 188
+    pushes: 185
     distinct_repos: 10
-    pushes_per_repo: 18.8000
+    pushes_per_repo: 18.5000
     active_days: 23
     repos_not_owned: 9
     not_owned_basenames: 6
     not_owned_owners: 4
   "90d":
-    pushes: 225
+    pushes: 228
     distinct_repos: 10
-    pushes_per_repo: 22.5000
-    active_days: 36
+    pushes_per_repo: 22.8000
+    active_days: 37
     repos_not_owned: 9
     not_owned_basenames: 6
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 36 active days in 90d — pass"
+  - "activity: 37 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "proxy-env"
@@ -121,6 +121,6 @@ repos:
 
 # guyb1
 
-225 pushes across 10 repositories on 36 active days in the last 90 days of public GitHub push activity.
+228 pushes across 10 repositories on 37 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/guyb1

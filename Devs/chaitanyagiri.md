@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "e5b23adc376a62a9"
-pushes_per_week: [38, 55, 32, 11, 3, 6, 11, 70, 113, 13, 183, 106, 61]
+pushes_per_week: [28, 62, 28, 7, 3, 6, 16, 82, 107, 15, 219, 66, 70]
 windows:
   "7d":
-    pushes: 65
+    pushes: 77
     distinct_repos: 1
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 432
+    pushes: 417
     distinct_repos: 3
-    active_days: 24
+    active_days: 25
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 702
+    pushes: 709
     distinct_repos: 4
-    active_days: 65
+    active_days: 66
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 10.8000
-  repo_per_active_day: 0.0615
+  push_per_day: 10.7424
+  repo_per_active_day: 0.0606
   not_owned_ratio: 1.0000
   basename_concentration: 0.2500
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 65
+    pushes: 77
     distinct_repos: 1
-    pushes_per_repo: 65.0000
+    pushes_per_repo: 77.0000
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 432
+    pushes: 417
     distinct_repos: 3
-    pushes_per_repo: 144.0000
-    active_days: 24
+    pushes_per_repo: 139.0000
+    active_days: 25
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 702
+    pushes: 709
     distinct_repos: 4
-    pushes_per_repo: 175.5000
-    active_days: 65
+    pushes_per_repo: 177.2500
+    active_days: 66
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 65 active days in 90d — pass"
+  - "activity: 66 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "launch-video-skill"
@@ -138,6 +138,6 @@ repos:
 
 # chaitanyagiri
 
-702 pushes across 4 repositories on 65 active days in the last 90 days of public GitHub push activity.
+709 pushes across 4 repositories on 66 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/chaitanyagiri

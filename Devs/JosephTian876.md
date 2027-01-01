@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [5, 0, 2, 35, 38, 4, 2, 10, 57, 83, 69, 22, 21]
+pushes_per_week: [5, 0, 2, 35, 41, 1, 3, 24, 44, 113, 37, 27, 28]
 windows:
   "7d":
-    pushes: 33
-    distinct_repos: 11
-    active_days: 6
+    pushes: 28
+    distinct_repos: 12
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 220
-    distinct_repos: 17
-    active_days: 16
+    pushes: 207
+    distinct_repos: 19
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 348
-    distinct_repos: 23
+    pushes: 360
+    distinct_repos: 24
     active_days: 37
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 9.4054
-  repo_per_active_day: 0.6216
-  not_owned_ratio: 0.0435
-  basename_concentration: 0.0870
+  push_per_day: 9.7297
+  repo_per_active_day: 0.6486
+  not_owned_ratio: 0.0417
+  basename_concentration: 0.0833
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 33
-    distinct_repos: 11
-    pushes_per_repo: 3.0000
-    active_days: 6
+    pushes: 28
+    distinct_repos: 12
+    pushes_per_repo: 2.3333
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 220
-    distinct_repos: 17
-    pushes_per_repo: 12.9412
-    active_days: 16
+    pushes: 207
+    distinct_repos: 19
+    pushes_per_repo: 10.8947
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 348
-    distinct_repos: 23
-    pushes_per_repo: 15.1304
+    pushes: 360
+    distinct_repos: 24
+    pushes_per_repo: 15.0000
     active_days: 37
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -134,6 +134,6 @@ repos:
 
 # JosephTian876
 
-348 pushes across 23 repositories on 37 active days in the last 90 days of public GitHub push activity.
+360 pushes across 24 repositories on 37 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/JosephTian876

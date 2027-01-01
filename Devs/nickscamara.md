@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "4fcf7dd2b25b7a7c"
   - "e9dbf459bd01dca3"
-pushes_per_week: [19, 9, 16, 1, 3, 5, 0, 7, 1, 6, 15, 3, 0]
+pushes_per_week: [20, 9, 14, 4, 4, 1, 2, 5, 3, 6, 15, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -24,23 +24,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 25
-    distinct_repos: 4
-    active_days: 13
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    pushes: 24
+    distinct_repos: 3
+    active_days: 12
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 85
+    pushes: 84
     distinct_repos: 4
-    active_days: 32
+    active_days: 31
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.6562
-  repo_per_active_day: 0.1250
+  push_per_day: 2.7097
+  repo_per_active_day: 0.1290
   not_owned_ratio: 1.0000
   basename_concentration: 0.2500
   shapes: []
@@ -59,24 +59,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 25
-    distinct_repos: 4
-    pushes_per_repo: 6.2500
-    active_days: 13
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    pushes: 24
+    distinct_repos: 3
+    pushes_per_repo: 8.0000
+    active_days: 12
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 85
+    pushes: 84
     distinct_repos: 4
-    pushes_per_repo: 21.2500
-    active_days: 32
+    pushes_per_repo: 21.0000
+    active_days: 31
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 32 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "open-deep-research"
@@ -84,7 +84,7 @@ repos:
     description: "An open source deep research clone. AI Agent that reasons large amounts of web data extracted with Firecrawl"
     language: "TypeScript"
     topics: []
-    stars_fact: 6316
+    stars_fact: 6317
     first_seen: null
     last_push: "2025-05-07"
   - name: "wikitok"
@@ -131,6 +131,6 @@ repos:
 
 # nickscamara
 
-85 pushes across 4 repositories on 32 active days in the last 90 days of public GitHub push activity.
+84 pushes across 4 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nickscamara

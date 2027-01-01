@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [7, 9, 0, 27, 10, 0, 1, 2, 2, 43, 22, 4, 2]
+pushes_per_week: [6, 6, 0, 27, 10, 1, 1, 3, 0, 49, 18, 2, 2]
 windows:
   "7d":
     pushes: 2
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 129
-    distinct_repos: 10
-    active_days: 29
+    pushes: 125
+    distinct_repos: 9
+    active_days: 28
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.4483
-  repo_per_active_day: 0.3448
-  not_owned_ratio: 0.1000
-  basename_concentration: 0.1000
+  push_per_day: 4.4643
+  repo_per_active_day: 0.3214
+  not_owned_ratio: 0.1111
+  basename_concentration: 0.1111
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 129
-    distinct_repos: 10
-    pushes_per_repo: 12.9000
-    active_days: 29
+    pushes: 125
+    distinct_repos: 9
+    pushes_per_repo: 13.8889
+    active_days: 28
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 29 active days in 90d — pass"
+  - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "astrbot_plugin_sensitivefilter"
@@ -129,6 +129,6 @@ repos:
 
 # lingyun14beta
 
-129 pushes across 10 repositories on 29 active days in the last 90 days of public GitHub push activity.
+125 pushes across 9 repositories on 28 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/lingyun14beta

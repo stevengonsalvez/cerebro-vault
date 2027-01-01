@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [26, 4, 14, 63, 49, 23, 1, 22, 1, 1, 37, 0, 9]
+pushes_per_week: [18, 5, 13, 71, 47, 17, 1, 22, 1, 36, 2, 2, 8]
 windows:
   "7d":
-    pushes: 9
-    distinct_repos: 5
-    active_days: 5
+    pushes: 10
+    distinct_repos: 6
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 48
-    distinct_repos: 8
-    active_days: 9
+    pushes: 49
+    distinct_repos: 9
+    active_days: 10
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 250
+    pushes: 243
     distinct_repos: 20
-    active_days: 42
+    active_days: 41
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 5.9524
-  repo_per_active_day: 0.4762
+  push_per_day: 5.9268
+  repo_per_active_day: 0.4878
   not_owned_ratio: 0.1500
   basename_concentration: 0.0500
   shapes: []
@@ -49,134 +49,141 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 9
-    distinct_repos: 5
-    pushes_per_repo: 1.8000
-    active_days: 5
+    pushes: 10
+    distinct_repos: 6
+    pushes_per_repo: 1.6667
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 48
-    distinct_repos: 8
-    pushes_per_repo: 6.0000
-    active_days: 9
+    pushes: 49
+    distinct_repos: 9
+    pushes_per_repo: 5.4444
+    active_days: 10
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 250
+    pushes: 243
     distinct_repos: 20
-    pushes_per_repo: 12.5000
-    active_days: 42
+    pushes_per_repo: 12.1500
+    active_days: 41
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 42 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "website2markdown"
-    title: "website2markdown"
-    description: "Convert any URL to clean Markdown. Cloudflare Worker with 14 site adapters, MCP Server, Agent Skills, llms.txt. Open source, Apache-2.0. https://mdget.dev"
-    language: "TypeScript"
+  - name: "daily-ai-jobs"
+    title: "daily-ai-jobs"
+    description: "AI and machine learning jobs from around the world, updated every day. Research, LLMs, ML engineering, AI safety and more, with open JSON and CSV data."
+    language: "Python"
     topics:
-      - "ai-agents"
-      - "cloudflare-workers"
-      - "llms-txt"
-      - "markdown"
-      - "mcp"
-      - "typescript"
-      - "url-to-markdown"
-      - "web-scraping"
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-11-21"
-  - name: "product-manager-skills"
-    title: "product-manager-skills"
-    description: "PM skill for Claude Code, Codex, Cursor, and Windsurf: diagnose SaaS metrics, critique PRDs, plan roadmaps, run discovery, and coach PM career transitions."
-    language: "Shell"
-    topics:
-      - "agent-skill"
-      - "ai-agent-skill"
-      - "ai-product"
-      - "ai-product-manager"
-      - "career-coaching"
-      - "claude-code"
-      - "claude-code-plugin"
-      - "claude-code-skill"
-      - "codex-skill"
-      - "cursor-skill"
-      - "discovery"
-      - "openclaw-skill"
-      - "pm-tools"
-      - "prd"
-      - "product-led-growth"
-      - "product-management"
-      - "roadmap"
-      - "saas-metrics"
-      - "skill-md"
-      - "windsurf-skill"
-    stars_fact: 213
-    first_seen: null
-    last_push: "2026-04-12"
-  - name: "mails-gtm-agent"
-    title: "mails-gtm-agent"
-    description: "Open-source AI SDR agent on Cloudflare Workers. Generates personalized cold outreach, classifies replies, adapts strategy. Built on mails-agent."
-    language: "TypeScript"
-    topics:
-      - "ai-agent"
-      - "anthropic-claude"
-      - "cloudflare-workers"
-      - "cold-email"
-      - "d1-database"
-      - "email"
-      - "open-source"
-      - "sdr"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-05-31"
-  - name: "niche-jobs-atlas"
-    title: "niche-jobs-atlas"
-    description: "小众职业图鉴：把冷门职业当成稀有物种来观察的野外手册。48 种少有人知的职业，每一条事实都注明来源。"
-    language: "Astro"
-    topics:
-      - "astro"
+      - "ai"
+      - "ai-jobs"
+      - "artificial-intelligence"
+      - "awesome-list"
       - "careers"
-      - "chinese"
-      - "field-guide"
-      - "niche-jobs"
-      - "open-content"
+      - "data-science"
+      - "generative-ai"
+      - "github-actions"
+      - "job-board"
+      - "job-search"
+      - "jobs"
+      - "llm"
+      - "machine-learning"
+      - "metix-ai"
+      - "open-data"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-02"
-  - name: "kauko"
-    title: "kauko"
-    description: "Follow and direct your coding agents from any browser. End-to-end encrypted, self-hostable, works with any ACP agent."
-    language: "TypeScript"
+    last_push: "2026-12-31"
+  - name: "daily-hr-jobs"
+    title: "daily-hr-jobs"
+    description: "HR, recruiting and people operations jobs from around the world, updated every day, with open JSON and CSV data."
+    language: "Python"
     topics:
-      - "acp"
-      - "cloudflare-workers"
-      - "coding-agents"
-      - "end-to-end-encryption"
-      - "pwa"
-      - "self-hosted"
-    stars_fact: 1
+      - "awesome-list"
+      - "careers"
+      - "github-actions"
+      - "hr"
+      - "hr-jobs"
+      - "human-resources"
+      - "job-board"
+      - "job-search"
+      - "jobs"
+      - "metix-ai"
+      - "open-data"
+      - "people-operations"
+      - "recruiting"
+      - "talent-acquisition"
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-12-01"
-  - name: "samare"
-    title: "samare"
-    description: "A local Markdown and data editor for macOS with editable document links for agents."
-    language: "JavaScript"
+    last_push: "2026-12-31"
+  - name: "daily-internships"
+    title: "daily-internships"
+    description: "Internships and co-op roles from around the world, updated every day. Software, data, design, finance, research and more, with open JSON and CSV data."
+    language: "Python"
+    topics:
+      - "awesome-list"
+      - "careers"
+      - "github-actions"
+      - "internship"
+      - "internships"
+      - "job-board"
+      - "job-search"
+      - "jobs"
+      - "metix-ai"
+      - "new-grad"
+      - "open-data"
+      - "students"
+      - "summer-internships"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-31"
+  - name: "daily-remote-jobs"
+    title: "daily-remote-jobs"
+    description: "Remote jobs from around the world, updated every day. Engineering, design, marketing, support and more, with open JSON and CSV data."
+    language: "Python"
+    topics:
+      - "awesome-list"
+      - "careers"
+      - "github-actions"
+      - "hiring"
+      - "job-board"
+      - "job-search"
+      - "jobs"
+      - "metix-ai"
+      - "open-data"
+      - "remote-jobs"
+      - "remote-work"
+      - "work-from-home"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-31"
+  - name: "Profile"
+    title: "Profile"
+    description: "Gene Dai - Profile"
+    language: "HTML"
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-22"
+    last_push: "2026-12-27"
+  - name: "gtm-cookbook"
+    title: "gtm-cookbook"
+    description: "GTM Cookbook，GTM 的自学手册，试读 https://digidai.github.io/gtm-cookbook/"
+    language: "JavaScript"
+    topics:
+      - "gtm"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-01-10"
 ---
 
 # Digidai
 
-250 pushes across 20 repositories on 42 active days in the last 90 days of public GitHub push activity.
+243 pushes across 20 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Digidai

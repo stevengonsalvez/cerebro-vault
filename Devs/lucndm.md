@@ -8,11 +8,11 @@ provenance_repos:
   - "abhigyanpatwari/GitNexus"
 admitted: true
 low_n: false
-repos_populated: false
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+repos_populated: true
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [0, 2, 2, 0, 1, 37, 9, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [0, 4, 0, 1, 2, 44, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -76,7 +76,57 @@ reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
-repos: []
+repos:
+  - name: "dbt-graphql"
+    title: "dbt-graphql"
+    description: "Convert dbt artifacts to GraphQL schema and serve a SQL-backed GraphQL API"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-04-28"
+  - name: "mineru-pipeline"
+    title: "mineru-pipeline"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-03-23"
+  - name: "dagster-deploy-docker"
+    title: "dagster-deploy-docker"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2023-08-04"
+  - name: "devcontainers"
+    title: "devcontainers"
+    description: null
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2023-06-30"
+  - name: "minhlucnd"
+    title: "minhlucnd"
+    description: "Config files for my GitHub profile."
+    language: null
+    topics:
+      - "config"
+      - "github-config"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2022-10-28"
+  - name: "docker-home"
+    title: "docker-home"
+    description: null
+    language: "Shell"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2021-01-07"
 ---
 
 # lucndm

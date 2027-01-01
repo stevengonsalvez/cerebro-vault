@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [38, 21, 24, 27, 8, 3, 5, 7, 0, 16, 16, 8, 12]
+pushes_per_week: [21, 32, 23, 19, 6, 3, 6, 6, 0, 16, 16, 19, 2]
 windows:
   "7d":
-    pushes: 12
+    pushes: 3
     distinct_repos: 1
-    active_days: 2
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 52
+    pushes: 53
     distinct_repos: 1
-    active_days: 10
+    active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 185
+    pushes: 169
     distinct_repos: 15
     active_days: 41
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.5122
+  push_per_day: 4.1220
   repo_per_active_day: 0.3659
   not_owned_ratio: 0.0000
   basename_concentration: 0.0667
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 12
+    pushes: 3
     distinct_repos: 1
-    pushes_per_repo: 12.0000
-    active_days: 2
+    pushes_per_repo: 3.0000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 52
+    pushes: 53
     distinct_repos: 1
-    pushes_per_repo: 52.0000
-    active_days: 10
+    pushes_per_repo: 53.0000
+    active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 185
+    pushes: 169
     distinct_repos: 15
-    pushes_per_repo: 12.3333
+    pushes_per_repo: 11.2667
     active_days: 41
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -77,32 +77,6 @@ reasons:
   - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "nur-packages"
-    title: "nur-packages"
-    description: null
-    language: "Nix"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-23"
-  - name: "hyperpwn"
-    title: "hyperpwn"
-    description: "A hyper plugin to provide a flexible GDB GUI frontend with the help of GEF, pwndbg or peda"
-    language: "JavaScript"
-    topics:
-      - "ctf"
-      - "debugging"
-      - "exploit"
-      - "gdb"
-      - "gef"
-      - "hyper"
-      - "peda"
-      - "pwn"
-      - "pwndbg"
-      - "reverse-engineering"
-    stars_fact: 643
-    first_seen: null
-    last_push: "2025-04-28"
   - name: "udbserver"
     title: "udbserver"
     description: "Unicorn Emulator Debug Server - Written in Rust, with bindings for C, Go, Java and Python"
@@ -122,9 +96,35 @@ repos:
       - "riscv"
       - "rust-ffi"
       - "x86"
-    stars_fact: 438
+    stars_fact: 437
     first_seen: null
     last_push: "2026-07-27"
+  - name: "hyperpwn"
+    title: "hyperpwn"
+    description: "A hyper plugin to provide a flexible GDB GUI frontend with the help of GEF, pwndbg or peda"
+    language: "JavaScript"
+    topics:
+      - "ctf"
+      - "debugging"
+      - "exploit"
+      - "gdb"
+      - "gef"
+      - "hyper"
+      - "peda"
+      - "pwn"
+      - "pwndbg"
+      - "reverse-engineering"
+    stars_fact: 644
+    first_seen: null
+    last_push: "2025-04-28"
+  - name: "nur-packages"
+    title: "nur-packages"
+    description: null
+    language: "Nix"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2027-01-01"
   - name: "gdbserver"
     title: "gdbserver"
     description: "A tiny debugger implement the GDB Remote Serial Protocol. Can work on i386, x86_64, ARM and PowerPC."
@@ -166,6 +166,6 @@ repos:
 
 # bet4it
 
-185 pushes across 15 repositories on 41 active days in the last 90 days of public GitHub push activity.
+169 pushes across 15 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/bet4it

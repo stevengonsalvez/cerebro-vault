@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [22, 111, 118, 66, 50, 33, 7, 82, 322, 130, 9, 5, 4]
+pushes_per_week: [21, 134, 121, 55, 39, 30, 5, 136, 307, 94, 7, 5, 12]
 windows:
   "7d":
-    pushes: 5
-    distinct_repos: 2
+    pushes: 13
+    distinct_repos: 3
     active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 332
-    distinct_repos: 4
+    pushes: 291
+    distinct_repos: 5
     active_days: 19
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 959
+    pushes: 966
     distinct_repos: 15
     active_days: 67
     repos_not_owned: 1
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 14.3134
+  push_per_day: 14.4179
   repo_per_active_day: 0.2239
   not_owned_ratio: 0.0667
   basename_concentration: 0.1333
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
-    distinct_repos: 2
-    pushes_per_repo: 2.5000
+    pushes: 13
+    distinct_repos: 3
+    pushes_per_repo: 4.3333
     active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 332
-    distinct_repos: 4
-    pushes_per_repo: 83.0000
+    pushes: 291
+    distinct_repos: 5
+    pushes_per_repo: 58.2000
     active_days: 19
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 959
+    pushes: 966
     distinct_repos: 15
-    pushes_per_repo: 63.9333
+    pushes_per_repo: 64.4000
     active_days: 67
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2027-01-01"
   - name: "bunderwar"
     title: "bunderwar"
     description: "My up-to date docker images with renovate and arm64/amd64 support"
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2026-12-31"
   - name: "watchkeep"
     title: "watchkeep"
     description: "Self-hosted watch tracker for movies and TV shows with Plex webhook scrobbling and a TMDB catalog in PostgreSQL"
@@ -116,7 +116,7 @@ repos:
     topics: []
     stars_fact: 167
     first_seen: null
-    last_push: "2026-12-23"
+    last_push: "2026-12-30"
   - name: "beno-arena"
     title: "beno-arena"
     description: "Multiplayer snake game written in beni, with Cloudflare Workers and Durable Objects."
@@ -129,6 +129,6 @@ repos:
 
 # jaysonsantos
 
-959 pushes across 15 repositories on 67 active days in the last 90 days of public GitHub push activity.
+966 pushes across 15 repositories on 67 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jaysonsantos

@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "69d1a861b67c373a"
-pushes_per_week: [25, 20, 41, 15, 6, 2, 7, 2, 4, 6, 3, 4, 4]
+pushes_per_week: [16, 20, 39, 19, 1, 4, 5, 2, 4, 6, 3, 4, 4]
 windows:
   "7d":
     pushes: 4
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 139
+    pushes: 127
     distinct_repos: 9
-    active_days: 41
+    active_days: 39
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.3902
-  repo_per_active_day: 0.2195
+  push_per_day: 3.2564
+  repo_per_active_day: 0.2308
   not_owned_ratio: 0.1111
   basename_concentration: 0.1111
   shapes: []
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 139
+    pushes: 127
     distinct_repos: 9
-    pushes_per_repo: 15.4444
-    active_days: 41
+    pushes_per_repo: 14.1111
+    active_days: 39
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "mcptoon"
@@ -103,9 +103,9 @@ repos:
       - "tool-discovery"
       - "windsurf"
       - "zero-dependencies"
-    stars_fact: 453
+    stars_fact: 461
     first_seen: "2026-08-11T06:00:08.519377+00:00"
-    last_push: "2026-12-23"
+    last_push: "2026-12-30"
   - name: "scoop-mcptoon"
     title: "scoop-mcptoon"
     description: "Scoop bucket for mcptoon - zero-dependency MCP gateway CLI that keeps tool and skill schemas out of your context window."
@@ -113,7 +113,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-21"
+    last_push: "2026-12-29"
   - name: "zhanting-hero-720"
     title: "zhanting-hero-720"
     description: "样板间展厅可拖动展示(用确认的透视效果图)"
@@ -145,11 +145,11 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-20"
+    last_push: "2026-12-29"
 ---
 
 # activeing123
 
-139 pushes across 9 repositories on 41 active days in the last 90 days of public GitHub push activity.
+127 pushes across 9 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/activeing123

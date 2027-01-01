@@ -10,36 +10,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "9e2ff10d772b1e71"
-pushes_per_week: [4, 3, 2, 0, 0, 11, 2, 5, 3, 2, 6, 0, 5]
+pushes_per_week: [7, 0, 2, 0, 0, 11, 2, 5, 4, 1, 6, 1, 7]
 windows:
   "7d":
-    pushes: 5
+    pushes: 8
     distinct_repos: 3
-    active_days: 4
+    active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 16
+    pushes: 19
     distinct_repos: 6
-    active_days: 10
+    active_days: 11
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 43
+    pushes: 46
     distinct_repos: 8
-    active_days: 19
+    active_days: 20
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 2.2632
-  repo_per_active_day: 0.4211
+  push_per_day: 2.3000
+  repo_per_active_day: 0.4000
   not_owned_ratio: 0.5000
   basename_concentration: 0.3750
   shapes: []
@@ -50,34 +50,54 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
+    pushes: 8
     distinct_repos: 3
-    pushes_per_repo: 1.6667
-    active_days: 4
+    pushes_per_repo: 2.6667
+    active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 16
+    pushes: 19
     distinct_repos: 6
-    pushes_per_repo: 2.6667
-    active_days: 10
+    pushes_per_repo: 3.1667
+    active_days: 11
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 43
+    pushes: 46
     distinct_repos: 8
-    pushes_per_repo: 5.3750
-    active_days: 19
+    pushes_per_repo: 5.7500
+    active_days: 20
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "asamassekou10"
+    title: "asamassekou10"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 26
+    first_seen: null
+    last_push: "2027-01-01"
+  - name: "demo-gitskins"
+    title: "demo-gitskins"
+    description: "A premium GitHub profile README, built entirely from live GitSkins sections — animated, no workflows, no committed assets."
+    language: null
+    topics:
+      - "contribution-graph"
+      - "github-profile"
+      - "readme"
+      - "svg-animation"
+    stars_fact: 20
+    first_seen: null
+    last_push: "2027-01-01"
   - name: "ship-safe"
     title: "ship-safe"
     description: "The independent security agent for AI-written software. Finds issues, investigates whether they are real, and shows you the evidence. Deterministic core, no API key needed, JSON and SARIF output."
@@ -100,9 +120,25 @@ repos:
       - "security-tools"
       - "static-analysis"
       - "supply-chain-security"
-    stars_fact: 879
+    stars_fact: 883
     first_seen: "2026-08-06T06:00:05.901982+00:00"
-    last_push: "2026-12-04"
+    last_push: "2026-12-31"
+  - name: "AgentChaos"
+    title: "AgentChaos"
+    description: "Safely attack your AI agent before someone else does. Local-first security testing CLI that injects controlled attacks into agent tool responses and verifies security boundaries."
+    language: "TypeScript"
+    topics:
+      - "agent-security"
+      - "ai-agent-security"
+      - "cli"
+      - "llm-security"
+      - "prompt-injection"
+      - "red-team"
+      - "security-testing"
+      - "typescript"
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-09-08"
   - name: "airfreight-tms"
     title: "airfreight-tms"
     description: "Multi-tenant airfreight forwarding TMS"
@@ -119,46 +155,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-08"
-  - name: "demo-gitskins"
-    title: "demo-gitskins"
-    description: "A premium GitHub profile README, built entirely from live GitSkins sections — animated, no workflows, no committed assets."
-    language: null
-    topics:
-      - "contribution-graph"
-      - "github-profile"
-      - "readme"
-      - "svg-animation"
-    stars_fact: 19
-    first_seen: null
-    last_push: "2026-12-24"
-  - name: "awesome-gitskins"
-    title: "awesome-gitskins"
-    description: "A curated list of the best GitHub profile READMEs and portfolios made with GitSkins."
-    language: null
-    topics:
-      - "awesome"
-      - "awesome-list"
-      - "github-profile"
-      - "github-readme"
-      - "gitskins"
-      - "portfolio"
-      - "profile-readme"
-      - "readme-template"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-10-28"
-  - name: "gitskins-pages-test"
-    title: "gitskins-pages-test"
-    description: "My developer portfolio, built with GitSkins"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-10"
 ---
 
 # asamassekou10
 
-43 pushes across 8 repositories on 19 active days in the last 90 days of public GitHub push activity.
+46 pushes across 8 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/asamassekou10

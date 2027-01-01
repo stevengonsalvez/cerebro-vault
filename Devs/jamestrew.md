@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "01cd6a498d377caf"
   - "0307ec1244417a61"
@@ -121,12 +121,12 @@ provenance:
   - "fdc4cffb6fa79465"
   - "fe9e50bf2d5b21fe"
   - "ff1ca072bf39e471"
-pushes_per_week: [11, 10, 2, 9, 0, 0, 0, 0, 1, 3, 1, 1, 3]
+pushes_per_week: [12, 6, 2, 9, 0, 0, 0, 0, 3, 1, 1, 2, 2]
 windows:
   "7d":
-    pushes: 3
+    pushes: 2
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -138,16 +138,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 41
+    pushes: 38
     distinct_repos: 3
-    active_days: 20
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.0500
-  repo_per_active_day: 0.1500
+  push_per_day: 2.1111
+  repo_per_active_day: 0.1667
   not_owned_ratio: 0.0000
   basename_concentration: 0.3333
   shapes: []
@@ -158,10 +158,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
+    pushes: 2
     distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 2
+    pushes_per_repo: 2.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -174,16 +174,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 41
+    pushes: 38
     distinct_repos: 3
-    pushes_per_repo: 13.6667
-    active_days: 20
+    pushes_per_repo: 12.6667
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 110 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "nixos-config"
@@ -193,7 +193,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2026-12-26"
   - name: "fj"
     title: "fj"
     description: "Unofficial mirror of rasterstate/fj: source and release assets, synced weekly from RasterHub."
@@ -201,7 +201,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-15"
+    last_push: "2026-12-28"
   - name: "pi-bites"
     title: "pi-bites"
     description: null
@@ -241,6 +241,6 @@ repos:
 
 # jamestrew
 
-41 pushes across 3 repositories on 20 active days in the last 90 days of public GitHub push activity.
+38 pushes across 3 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jamestrew

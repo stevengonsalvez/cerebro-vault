@@ -10,39 +10,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "10a12acb9645adcc"
   - "4d1450729e6ff44d"
-pushes_per_week: [0, 0, 1, 0, 0, 0, 0, 0, 0, 7, 14, 25, 36]
+pushes_per_week: [0, 1, 0, 0, 0, 0, 0, 0, 0, 8, 14, 32, 36]
 windows:
   "7d":
-    pushes: 36
-    distinct_repos: 10
-    active_days: 6
+    pushes: 42
+    distinct_repos: 12
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 82
-    distinct_repos: 19
-    active_days: 21
+    pushes: 90
+    distinct_repos: 21
+    active_days: 23
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 83
-    distinct_repos: 19
-    active_days: 22
+    pushes: 91
+    distinct_repos: 21
+    active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.7727
-  repo_per_active_day: 0.8636
+  push_per_day: 3.7917
+  repo_per_active_day: 0.8750
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0526
+  basename_concentration: 0.0476
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -51,32 +51,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 36
-    distinct_repos: 10
-    pushes_per_repo: 3.6000
-    active_days: 6
+    pushes: 42
+    distinct_repos: 12
+    pushes_per_repo: 3.5000
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 82
-    distinct_repos: 19
-    pushes_per_repo: 4.3158
-    active_days: 21
+    pushes: 90
+    distinct_repos: 21
+    pushes_per_repo: 4.2857
+    active_days: 23
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 83
-    distinct_repos: 19
-    pushes_per_repo: 4.3684
-    active_days: 22
+    pushes: 91
+    distinct_repos: 21
+    pushes_per_repo: 4.3333
+    active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "daierenao"
@@ -91,6 +91,6 @@ repos:
 
 # daierenao
 
-83 pushes across 19 repositories on 22 active days in the last 90 days of public GitHub push activity.
+91 pushes across 21 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/daierenao

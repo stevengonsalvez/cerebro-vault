@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "91526b8597b5b63d"
-pushes_per_week: [38, 28, 10, 16, 0, 10, 15, 20, 48, 18, 17, 21, 30]
+pushes_per_week: [36, 30, 7, 15, 0, 10, 26, 19, 48, 10, 15, 36, 21]
 windows:
   "7d":
-    pushes: 30
+    pushes: 36
     distinct_repos: 1
-    active_days: 5
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 119
-    distinct_repos: 11
-    active_days: 21
-    repos_not_owned: 10
+    pushes: 106
+    distinct_repos: 8
+    active_days: 22
+    repos_not_owned: 7
     not_owned_basenames: 1
-    not_owned_owners: 10
+    not_owned_owners: 7
   "90d":
-    pushes: 271
+    pushes: 273
     distinct_repos: 17
     active_days: 47
     repos_not_owned: 15
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 15
 automation:
   state: "clear"
-  push_per_day: 5.7660
+  push_per_day: 5.8085
   repo_per_active_day: 0.3617
   not_owned_ratio: 0.8824
   basename_concentration: 0.9412
@@ -59,25 +59,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 30
+    pushes: 36
     distinct_repos: 1
-    pushes_per_repo: 30.0000
-    active_days: 5
+    pushes_per_repo: 36.0000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 119
-    distinct_repos: 11
-    pushes_per_repo: 10.8182
-    active_days: 21
-    repos_not_owned: 10
+    pushes: 106
+    distinct_repos: 8
+    pushes_per_repo: 13.2500
+    active_days: 22
+    repos_not_owned: 7
     not_owned_basenames: 1
-    not_owned_owners: 10
+    not_owned_owners: 7
   "90d":
-    pushes: 271
+    pushes: 273
     distinct_repos: 17
-    pushes_per_repo: 15.9412
+    pushes_per_repo: 16.0588
     active_days: 47
     repos_not_owned: 15
     not_owned_basenames: 1
@@ -159,6 +159,6 @@ repos:
 
 # Wei-Shaw
 
-271 pushes across 17 repositories on 47 active days in the last 90 days of public GitHub push activity.
+273 pushes across 17 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Wei-Shaw

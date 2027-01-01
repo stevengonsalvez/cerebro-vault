@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "745308b2b7085095"
-pushes_per_week: [907, 1241, 775, 737, 56, 51, 211, 205, 77, 70, 468, 1764, 2275]
+pushes_per_week: [1284, 1001, 650, 683, 29, 50, 241, 189, 82, 69, 946, 1603, 2016]
 windows:
   "7d":
-    pushes: 2483
+    pushes: 2219
     distinct_repos: 2
     active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 4591
+    pushes: 4674
     distinct_repos: 7
     active_days: 29
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 8837
+    pushes: 8843
     distinct_repos: 13
     active_days: 87
     repos_not_owned: 11
@@ -37,39 +37,39 @@ windows:
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 101.5747
+  push_per_day: 101.6437
   repo_per_active_day: 0.1494
   not_owned_ratio: 0.8462
   basename_concentration: 0.5385
   shapes:
     - "high_push_rate"
   shape_evidence:
-    - "101.57 pushes per active day over 90d (8837 pushes / 87 active days), above the 15 review line"
+    - "101.64 pushes per active day over 90d (8843 pushes / 87 active days), above the 15 review line"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance: null
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2483
+    pushes: 2219
     distinct_repos: 2
-    pushes_per_repo: 1241.5000
+    pushes_per_repo: 1109.5000
     active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 4591
+    pushes: 4674
     distinct_repos: 7
-    pushes_per_repo: 655.8571
+    pushes_per_repo: 667.7143
     active_days: 29
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 8837
+    pushes: 8843
     distinct_repos: 13
-    pushes_per_repo: 679.7692
+    pushes_per_repo: 680.2308
     active_days: 87
     repos_not_owned: 11
     not_owned_basenames: 5
@@ -131,6 +131,6 @@ repos:
 
 # steve8708
 
-8837 pushes across 13 repositories on 87 active days in the last 90 days of public GitHub push activity.
+8843 pushes across 13 repositories on 87 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/steve8708

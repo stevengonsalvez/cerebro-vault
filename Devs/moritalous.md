@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [1, 0, 4, 1, 1, 0, 0, 10, 0, 11, 2, 0, 1]
+pushes_per_week: [1, 0, 4, 1, 1, 0, 0, 10, 0, 13, 0, 0, 2]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
+    pushes: 2
+    distinct_repos: 2
     active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 14
-    distinct_repos: 4
+    pushes: 15
+    distinct_repos: 5
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 31
-    distinct_repos: 12
+    pushes: 32
+    distinct_repos: 13
     active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.3846
-  repo_per_active_day: 0.9231
+  push_per_day: 2.4615
+  repo_per_active_day: 1.0000
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0833
+  basename_concentration: 0.0769
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
+    pushes: 2
+    distinct_repos: 2
     pushes_per_repo: 1.0000
     active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 14
-    distinct_repos: 4
-    pushes_per_repo: 3.5000
+    pushes: 15
+    distinct_repos: 5
+    pushes_per_repo: 3.0000
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 31
-    distinct_repos: 12
-    pushes_per_repo: 2.5833
+    pushes: 32
+    distinct_repos: 13
+    pushes_per_repo: 2.4615
     active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -133,6 +133,6 @@ repos:
 
 # moritalous
 
-31 pushes across 12 repositories on 13 active days in the last 90 days of public GitHub push activity.
+32 pushes across 13 repositories on 13 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/moritalous

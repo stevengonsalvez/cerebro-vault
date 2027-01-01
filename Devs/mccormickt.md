@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [8, 17, 4, 11, 10, 2, 2, 8, 4, 9, 18, 1, 1]
+pushes_per_week: [5, 20, 2, 10, 10, 2, 4, 8, 4, 7, 18, 1, 1]
 windows:
   "7d":
     pushes: 1
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 31
+    pushes: 30
     distinct_repos: 6
-    active_days: 10
+    active_days: 9
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 95
+    pushes: 92
     distinct_repos: 13
-    active_days: 37
+    active_days: 36
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.5676
-  repo_per_active_day: 0.3514
+  push_per_day: 2.5556
+  repo_per_active_day: 0.3611
   not_owned_ratio: 0.2308
   basename_concentration: 0.0769
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 31
+    pushes: 30
     distinct_repos: 6
-    pushes_per_repo: 5.1667
-    active_days: 10
+    pushes_per_repo: 5.0000
+    active_days: 9
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 95
+    pushes: 92
     distinct_repos: 13
-    pushes_per_repo: 7.3077
-    active_days: 37
+    pushes_per_repo: 7.0769
+    active_days: 36
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 37 active days in 90d — pass"
+  - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "cloudflared-gateway"
@@ -129,6 +129,6 @@ repos:
 
 # mccormickt
 
-95 pushes across 13 repositories on 37 active days in the last 90 days of public GitHub push activity.
+92 pushes across 13 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mccormickt

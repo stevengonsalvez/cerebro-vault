@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [59, 27, 16, 2, 2, 1, 0, 0, 3, 4, 4, 5, 4]
+pushes_per_week: [62, 17, 16, 2, 3, 0, 0, 0, 3, 5, 3, 5, 5]
 windows:
   "7d":
-    pushes: 6
+    pushes: 5
     distinct_repos: 1
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 19
+    pushes: 20
     distinct_repos: 1
-    active_days: 12
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 127
+    pushes: 121
     distinct_repos: 6
     active_days: 34
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.7353
+  push_per_day: 3.5588
   repo_per_active_day: 0.1765
   not_owned_ratio: 0.0000
   basename_concentration: 0.1667
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 6
+    pushes: 5
     distinct_repos: 1
-    pushes_per_repo: 6.0000
+    pushes_per_repo: 5.0000
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 19
+    pushes: 20
     distinct_repos: 1
-    pushes_per_repo: 19.0000
-    active_days: 12
+    pushes_per_repo: 20.0000
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 127
+    pushes: 121
     distinct_repos: 6
-    pushes_per_repo: 21.1667
+    pushes_per_repo: 20.1667
     active_days: 34
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -114,7 +114,7 @@ repos:
       - "webgl"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2027-01-01"
   - name: "herbert"
     title: "herbert"
     description: "Native SwiftUI H puzzles and Herbert Benchmark for iPhone, iPad and Mac. 30 original MIT lessons, 1,769 community puzzles, parallel AI evaluation with native judging, offline play, and English/中文/日本語."
@@ -169,6 +169,6 @@ repos:
 
 # hugogu
 
-127 pushes across 6 repositories on 34 active days in the last 90 days of public GitHub push activity.
+121 pushes across 6 repositories on 34 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/hugogu

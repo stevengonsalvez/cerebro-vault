@@ -11,16 +11,16 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "3eacb4655aba2497"
   - "f0fa1fe670d03028"
-pushes_per_week: [0, 0, 2, 1, 2, 0, 1, 1, 1, 1, 25, 16, 8]
+pushes_per_week: [0, 0, 3, 1, 1, 0, 1, 1, 1, 4, 24, 15, 7]
 windows:
   "7d":
-    pushes: 10
+    pushes: 8
     distinct_repos: 2
-    active_days: 5
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -52,10 +52,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 10
+    pushes: 8
     distinct_repos: 2
-    pushes_per_repo: 5.0000
-    active_days: 5
+    pushes_per_repo: 4.0000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -80,54 +80,54 @@ reasons:
   - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "sds"
-    title: "sds"
-    description: "Simple Dynamic Strings library for C"
-    language: "C"
-    topics: []
-    stars_fact: 5615
-    first_seen: null
-    last_push: "2025-04-18"
   - name: "ds4"
     title: "ds4"
     description: "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm"
     language: "C"
     topics: []
-    stars_fact: 25268
+    stars_fact: 25400
     first_seen: "2026-08-04T06:00:05.826189+00:00"
-    last_push: "2026-12-19"
-  - name: "cohere-asr.c"
-    title: "cohere-asr.c"
-    description: "Cohere Transcribe 2 and Nano on OpenBLAS, CUDA, ROCm and Metal"
+    last_push: "2026-12-30"
+  - name: "disque"
+    title: "disque"
+    description: "Disque is a distributed message broker"
     language: "C"
     topics: []
-    stars_fact: 116
+    stars_fact: 8070
     first_seen: null
-    last_push: "2026-12-10"
-  - name: "kilo"
-    title: "kilo"
-    description: "A text editor in less than 1000 LOC with syntax highlight and search."
-    language: "C"
+    last_push: "2021-03-17"
+  - name: "lamernews"
+    title: "lamernews"
+    description: "Lamer News -- an HN style social news site written in Ruby/Sinatra/Redis/JQuery"
+    language: "Ruby"
     topics: []
-    stars_fact: 9311
+    stars_fact: 1351
     first_seen: null
-    last_push: "2025-01-04"
-  - name: "h3.c"
-    title: "h3.c"
-    description: "MiniMax H3 inference engine for Mac computers"
+    last_push: "2022-05-27"
+  - name: "connect4-montecarlo"
+    title: "connect4-montecarlo"
+    description: "Simple connect 4 AI using Monte Carlo method"
     language: "C"
     topics: []
-    stars_fact: 3150
-    first_seen: "2026-08-11T06:00:08.519332+00:00"
-    last_push: "2026-08-11"
-  - name: "iris.c"
-    title: "iris.c"
-    description: "Flux 2 image generation model pure C inference"
-    language: "C"
-    topics: []
-    stars_fact: 2087
+    stars_fact: 37
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2017-07-08"
+  - name: "dump1090"
+    title: "dump1090"
+    description: "Dump1090 is a simple Mode S decoder for RTLSDR devices"
+    language: "C"
+    topics: []
+    stars_fact: 3002
+    first_seen: null
+    last_push: "2026-12-21"
+  - name: "sds"
+    title: "sds"
+    description: "Simple Dynamic Strings library for C"
+    language: "C"
+    topics: []
+    stars_fact: 5618
+    first_seen: null
+    last_push: "2025-04-18"
 ---
 
 # antirez

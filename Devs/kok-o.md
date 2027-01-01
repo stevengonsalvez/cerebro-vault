@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "24e1aea537d2f659"
-pushes_per_week: [40, 65, 59, 88, 16, 10, 0, 7, 6, 0, 0, 0, 0]
+pushes_per_week: [43, 67, 54, 89, 17, 8, 2, 5, 6, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,9 +22,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
+    pushes: 3
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -57,10 +57,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
+    pushes: 3
     distinct_repos: 1
-    pushes_per_repo: 6.0000
-    active_days: 2
+    pushes_per_repo: 3.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -123,7 +123,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2027-01-01"
   - name: "ml-research-kit"
     title: "ml-research-kit"
     description: "Two standalone Agent Skills: research for evidence-based decisions and ml-research for ML experiments and benchmark evaluation."

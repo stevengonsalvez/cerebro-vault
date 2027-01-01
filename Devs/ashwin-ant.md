@@ -10,7 +10,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "01cd6a498d377caf"
   - "0307ec1244417a61"
@@ -123,7 +123,7 @@ provenance:
   - "fdc4cffb6fa79465"
   - "fe9e50bf2d5b21fe"
   - "ff1ca072bf39e471"
-pushes_per_week: [28, 16, 24, 14, 8, 3, 3, 2, 2, 0, 5, 5, 0]
+pushes_per_week: [29, 18, 22, 15, 6, 2, 3, 1, 2, 0, 5, 5, 0]
 windows:
   "7d":
     pushes: 0
@@ -133,23 +133,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 12
+    pushes: 11
     distinct_repos: 2
-    active_days: 8
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 110
+    pushes: 108
     distinct_repos: 5
-    active_days: 42
+    active_days: 41
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.6190
-  repo_per_active_day: 0.1190
+  push_per_day: 2.6341
+  repo_per_active_day: 0.1220
   not_owned_ratio: 1.0000
   basename_concentration: 0.2000
   shapes: []
@@ -168,24 +168,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 12
+    pushes: 11
     distinct_repos: 2
-    pushes_per_repo: 6.0000
-    active_days: 8
+    pushes_per_repo: 5.5000
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 110
+    pushes: 108
     distinct_repos: 5
-    pushes_per_repo: 22.0000
-    active_days: 42
+    pushes_per_repo: 21.6000
+    active_days: 41
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
 reasons:
   - "provenance: 111 vault signal(s) — pass"
-  - "activity: 42 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "action-test-publish"
@@ -200,6 +200,6 @@ repos:
 
 # ashwin-ant
 
-110 pushes across 5 repositories on 42 active days in the last 90 days of public GitHub push activity.
+108 pushes across 5 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ashwin-ant

@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [47, 52, 144, 38, 1, 41, 1, 12, 14, 42, 0, 39, 11]
+pushes_per_week: [37, 53, 154, 26, 0, 42, 0, 14, 20, 34, 1, 43, 7]
 windows:
   "7d":
-    pushes: 15
-    distinct_repos: 4
+    pushes: 8
+    distinct_repos: 5
     active_days: 5
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 101
-    distinct_repos: 6
-    active_days: 16
+    pushes: 102
+    distinct_repos: 7
+    active_days: 17
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 442
-    distinct_repos: 17
+    pushes: 431
+    distinct_repos: 18
     active_days: 52
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 8.5000
-  repo_per_active_day: 0.3269
-  not_owned_ratio: 0.1765
-  basename_concentration: 0.0588
+  push_per_day: 8.2885
+  repo_per_active_day: 0.3462
+  not_owned_ratio: 0.1667
+  basename_concentration: 0.0556
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 15
-    distinct_repos: 4
-    pushes_per_repo: 3.7500
+    pushes: 8
+    distinct_repos: 5
+    pushes_per_repo: 1.6000
     active_days: 5
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 101
-    distinct_repos: 6
-    pushes_per_repo: 16.8333
-    active_days: 16
+    pushes: 102
+    distinct_repos: 7
+    pushes_per_repo: 14.5714
+    active_days: 17
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 442
-    distinct_repos: 17
-    pushes_per_repo: 26.0000
+    pushes: 431
+    distinct_repos: 18
+    pushes_per_repo: 23.9444
     active_days: 52
     repos_not_owned: 3
     not_owned_basenames: 3
@@ -129,6 +129,6 @@ repos:
 
 # inanna-malick
 
-442 pushes across 17 repositories on 52 active days in the last 90 days of public GitHub push activity.
+431 pushes across 18 repositories on 52 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/inanna-malick

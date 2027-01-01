@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "5ae8aede20b52732"
-pushes_per_week: [108, 46, 109, 78, 74, 0, 104, 11, 26, 18, 8, 0, 27]
+pushes_per_week: [104, 50, 129, 101, 27, 0, 104, 11, 29, 17, 6, 3, 35]
 windows:
   "7d":
-    pushes: 27
+    pushes: 38
     distinct_repos: 1
-    active_days: 6
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 70
+    pushes: 73
     distinct_repos: 2
-    active_days: 18
+    active_days: 19
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 609
+    pushes: 616
     distinct_repos: 6
     active_days: 52
     repos_not_owned: 3
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 11.7115
+  push_per_day: 11.8462
   repo_per_active_day: 0.1154
   not_owned_ratio: 0.5000
   basename_concentration: 0.6667
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 27
+    pushes: 38
     distinct_repos: 1
-    pushes_per_repo: 27.0000
-    active_days: 6
+    pushes_per_repo: 38.0000
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 70
+    pushes: 73
     distinct_repos: 2
-    pushes_per_repo: 35.0000
-    active_days: 18
+    pushes_per_repo: 36.5000
+    active_days: 19
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 609
+    pushes: 616
     distinct_repos: 6
-    pushes_per_repo: 101.5000
+    pushes_per_repo: 102.6667
     active_days: 52
     repos_not_owned: 3
     not_owned_basenames: 1
@@ -82,17 +82,25 @@ repos:
     description: "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local"
     language: "TypeScript"
     topics: []
-    stars_fact: 80999
+    stars_fact: 81574
     first_seen: "2026-10-01T06:00:50.112518+00:00"
-    last_push: "2026-12-23"
+    last_push: "2027-01-01"
   - name: "shopify-graphql-admin-mcp"
     title: "shopify-graphql-admin-mcp"
     description: "Connect Claude to your Shopify store, and unlock the full power of Claude for your store."
     language: "TypeScript"
     topics: []
-    stars_fact: 22
+    stars_fact: 23
     first_seen: null
     last_push: "2026-03-24"
+  - name: "n8n-gcp-firebase"
+    title: "n8n-gcp-firebase"
+    description: "Deploy an n8n instance to Cloud Run"
+    language: "Shell"
+    topics: []
+    stars_fact: 9
+    first_seen: null
+    last_push: "2025-04-03"
   - name: "frontend-audit-skill"
     title: "frontend-audit-skill"
     description: "Measured visual-regression gate for frontends. Compares live renders to design PNGs."
@@ -117,18 +125,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-11-21"
-  - name: "n8n-gcp-firebase"
-    title: "n8n-gcp-firebase"
-    description: "Deploy an n8n instance to Cloud Run"
-    language: "Shell"
-    topics: []
-    stars_fact: 8
-    first_seen: null
-    last_push: "2025-04-03"
 ---
 
 # colbymchenry
 
-609 pushes across 6 repositories on 52 active days in the last 90 days of public GitHub push activity.
+616 pushes across 6 repositories on 52 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/colbymchenry

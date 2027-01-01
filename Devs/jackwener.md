@@ -11,43 +11,43 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "3113b966f9473d7b"
   - "4d1450729e6ff44d"
-pushes_per_week: [0, 17, 45, 40, 24, 5, 0, 1, 9, 23, 119, 73, 25]
+pushes_per_week: [3, 42, 20, 45, 16, 5, 0, 1, 14, 19, 124, 67, 32]
 windows:
   "7d":
-    pushes: 25
-    distinct_repos: 6
-    active_days: 5
+    pushes: 32
+    distinct_repos: 10
+    active_days: 6
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
   "30d":
-    pushes: 247
-    distinct_repos: 64
-    active_days: 24
+    pushes: 252
+    distinct_repos: 66
+    active_days: 25
     repos_not_owned: 54
     not_owned_basenames: 6
     not_owned_owners: 53
   "90d":
-    pushes: 381
-    distinct_repos: 79
-    active_days: 47
+    pushes: 388
+    distinct_repos: 81
+    active_days: 48
     repos_not_owned: 62
     not_owned_basenames: 7
     not_owned_owners: 61
 automation:
   state: "clear"
-  push_per_day: 8.1064
-  repo_per_active_day: 1.6809
-  not_owned_ratio: 0.7848
-  basename_concentration: 0.6835
+  push_per_day: 8.0833
+  repo_per_active_day: 1.6875
+  not_owned_ratio: 0.7654
+  basename_concentration: 0.6667
   shapes:
     - "fork_farm_own_upstream"
   shape_evidence:
-    - "basename concentration 0.6835 (54 of 79 repos share one basename), 62 not owned across 7 basenames — 5 of 5 sampled repos resolved; 5 fork an upstream this account owns; upstreams: jackwener/OpenCLI"
+    - "basename concentration 0.6667 (54 of 81 repos share one basename), 62 not owned across 7 basenames — 5 of 5 sampled repos resolved; 5 fork an upstream this account owns; upstreams: jackwener/OpenCLI"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance:
@@ -59,41 +59,41 @@ automation:
     truncated: false
     sampled:
       - "Aojianlong/OpenCLI"
-      - "asimovVong/OpenCLI"
-      - "asts-top/OpenCLI"
       - "AyhamJo7/OpenCLI"
       - "Chen17-sq/OpenCLI"
+      - "Daily-AC/OpenCLI"
+      - "ele-yufo/OpenCLI"
     upstreams:
       - "jackwener/OpenCLI"
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 25
-    distinct_repos: 6
-    pushes_per_repo: 4.1667
-    active_days: 5
+    pushes: 32
+    distinct_repos: 10
+    pushes_per_repo: 3.2000
+    active_days: 6
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
   "30d":
-    pushes: 247
-    distinct_repos: 64
-    pushes_per_repo: 3.8594
-    active_days: 24
+    pushes: 252
+    distinct_repos: 66
+    pushes_per_repo: 3.8182
+    active_days: 25
     repos_not_owned: 54
     not_owned_basenames: 6
     not_owned_owners: 53
   "90d":
-    pushes: 381
-    distinct_repos: 79
-    pushes_per_repo: 4.8228
-    active_days: 47
+    pushes: 388
+    distinct_repos: 81
+    pushes_per_repo: 4.7901
+    active_days: 48
     repos_not_owned: 62
     not_owned_basenames: 7
     not_owned_owners: 61
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 47 active days in 90d — pass"
+  - "activity: 48 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "OpenCLI"
@@ -117,84 +117,72 @@ repos:
       - "opencli"
       - "playwright"
       - "web-automation"
-    stars_fact: 33763
+    stars_fact: 34007
     first_seen: "2026-12-08T07:00:52.353020+00:00"
-    last_push: "2026-12-23"
-  - name: "bilibili-cli"
-    title: "bilibili-cli"
-    description: "A CLI for Bilibili — browse videos, users, search, and feeds from the terminal"
+    last_push: "2026-12-30"
+  - name: "DSH-Android"
+    title: "DSH-Android"
+    description: "免 ROOT 免 Termux，一个 APK 在安卓手机上跑 DeepSeek Harness。引擎内嵌 App 进程 · 读屏操作 App · 改系统设置 · 定时/条件自动化 · 可选 Shizuku"
+    language: "Kotlin"
+    topics:
+      - "ai-agent"
+      - "android"
+      - "deepseek"
+      - "deepseek-harness"
+      - "llm"
+      - "phone-agent"
+      - "shizuku"
+    stars_fact: 1298
+    first_seen: null
+    last_push: "2026-12-30"
+  - name: "boss-cli"
+    title: "boss-cli"
+    description: "A CLI for BOSS 直聘 — search jobs, view recommendations, manage applications via reverse-engineered API"
     language: "Python"
     topics:
       - "ai-agent"
       - "automation"
-      - "bilibili"
-      - "bilibili-cli"
+      - "boss-cli"
+      - "boss-zhipin"
       - "claude-code"
       - "cli"
-      - "developer-tools"
-      - "mcp"
+      - "job-search"
       - "python"
-      - "subtitles"
       - "terminal"
-      - "video"
-    stars_fact: 1218
+    stars_fact: 1107
     first_seen: null
-    last_push: "2026-12-19"
-  - name: "Kaze"
-    title: "Kaze"
-    description: "A calm, quick browser for macOS, with an agent that works in your tabs."
-    language: "JavaScript"
-    topics:
-      - "agent"
-      - "ai-agent"
-      - "ai-browser"
-      - "browser"
-      - "macos"
-      - "productivity"
-      - "web-browser"
-    stars_fact: 441
-    first_seen: null
-    last_push: "2026-12-22"
-  - name: "rdt-cli"
-    title: "rdt-cli"
-    description: "Reddit in your terminal 📖 — Browse feeds, read posts, search, upvote, save, subscribe"
-    language: "Python"
-    topics: []
-    stars_fact: 549
-    first_seen: null
-    last_push: "2026-03-21"
+    last_push: "2026-12-30"
   - name: "wx-cli-again"
     title: "wx-cli-again"
     description: "WeChat local data CLI (query/decrypt/export) — fresh start from wx-cli"
     language: "Rust"
     topics: []
-    stars_fact: 1346
+    stars_fact: 1402
     first_seen: null
-    last_push: "2026-12-21"
-  - name: "twitter-cli"
-    title: "twitter-cli"
-    description: "A CLI for Twitter/X — feed, bookmarks, and user timeline in terminal"
-    language: "Python"
+    last_push: "2026-12-31"
+  - name: "CS-Awesome-Courses"
+    title: "CS-Awesome-Courses"
+    description: "计算机的优秀课程"
+    language: null
     topics:
-      - "ai-agent"
-      - "automation"
-      - "claude-code"
-      - "cli"
-      - "developer-tools"
-      - "mcp"
-      - "python"
-      - "scraping"
-      - "terminal"
-      - "twitter"
-      - "twitter-cli"
-      - "x"
-    stars_fact: 3118
+      - "awesome"
+      - "courses"
+      - "learning"
+    stars_fact: 1644
     first_seen: null
-    last_push: "2026-12-20"
+    last_push: "2022-07-04"
+  - name: "tg-cli"
+    title: "tg-cli"
+    description: "A CLI for Telegram — local-first sync, search, export via MTProto"
+    language: "Python"
+    topics: []
+    stars_fact: 302
+    first_seen: null
+    last_push: "2026-12-30"
 ---
 
 # jackwener
 
-381 pushes across 79 repositories on 47 active days in the last 90 days of public GitHub push activity.
+388 pushes across 81 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jackwener

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "8311cfc3055f8fea"
-pushes_per_week: [71, 54, 20, 99, 23, 0, 0, 0, 0, 0, 0, 0, 0]
+pushes_per_week: [32, 55, 32, 97, 12, 0, 0, 0, 0, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 267
+    pushes: 228
     distinct_repos: 3
-    active_days: 23
+    active_days: 22
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 11.6087
-  repo_per_active_day: 0.1304
+  push_per_day: 10.3636
+  repo_per_active_day: 0.1364
   not_owned_ratio: 0.6667
   basename_concentration: 1.0000
   shapes: []
@@ -65,18 +65,26 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 267
+    pushes: 228
     distinct_repos: 3
-    pushes_per_repo: 89.0000
-    active_days: 23
+    pushes_per_repo: 76.0000
+    active_days: 22
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 23 active days in 90d — pass"
+  - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "claude-code-otel"
+    title: "claude-code-otel"
+    description: "A comprehensive observability solution for monitoring Claude Code usage, performance, and costs."
+    language: "Makefile"
+    topics: []
+    stars_fact: 529
+    first_seen: null
+    last_push: "2025-06-17"
   - name: "medium-facenet-tutorial"
     title: "medium-facenet-tutorial"
     description: "Facial Recognition Pipeline using Dlib and Tensorflow"
@@ -91,14 +99,6 @@ repos:
     stars_fact: 220
     first_seen: null
     last_push: "2023-03-24"
-  - name: "claude-code-otel"
-    title: "claude-code-otel"
-    description: "A comprehensive observability solution for monitoring Claude Code usage, performance, and costs."
-    language: "Makefile"
-    topics: []
-    stars_fact: 530
-    first_seen: null
-    last_push: "2025-06-17"
   - name: "aws-rag-application"
     title: "aws-rag-application"
     description: "An example AWS RAG application using Bedrock embeddings and LLMs"
@@ -139,6 +139,6 @@ repos:
 
 # ColeMurray
 
-267 pushes across 3 repositories on 23 active days in the last 90 days of public GitHub push activity.
+228 pushes across 3 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ColeMurray

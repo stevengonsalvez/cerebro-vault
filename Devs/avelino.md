@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [37, 80, 55, 21, 20, 32, 31, 21, 39, 39, 56, 32, 18]
+pushes_per_week: [36, 90, 47, 24, 16, 32, 29, 28, 46, 27, 69, 20, 20]
 windows:
   "7d":
-    pushes: 18
-    distinct_repos: 6
+    pushes: 23
+    distinct_repos: 9
     active_days: 6
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 163
+    pushes: 161
     distinct_repos: 17
-    active_days: 29
+    active_days: 28
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 481
+    pushes: 484
     distinct_repos: 25
-    active_days: 79
+    active_days: 78
     repos_not_owned: 9
     not_owned_basenames: 7
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 6.0886
-  repo_per_active_day: 0.3165
+  push_per_day: 6.2051
+  repo_per_active_day: 0.3205
   not_owned_ratio: 0.3600
   basename_concentration: 0.1200
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 18
-    distinct_repos: 6
-    pushes_per_repo: 3.0000
+    pushes: 23
+    distinct_repos: 9
+    pushes_per_repo: 2.5556
     active_days: 6
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 163
+    pushes: 161
     distinct_repos: 17
-    pushes_per_repo: 9.5882
-    active_days: 29
+    pushes_per_repo: 9.4706
+    active_days: 28
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 481
+    pushes: 484
     distinct_repos: 25
-    pushes_per_repo: 19.2400
-    active_days: 79
+    pushes_per_repo: 19.3600
+    active_days: 78
     repos_not_owned: 9
     not_owned_basenames: 7
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 79 active days in 90d — pass"
+  - "activity: 78 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "awesome-go"
@@ -88,9 +88,28 @@ repos:
       - "golang"
       - "golang-library"
       - "hacktoberfest"
-    stars_fact: 201467
+    stars_fact: 203258
     first_seen: null
-    last_push: "2026-12-23"
+    last_push: "2026-12-31"
+  - name: "chrondb"
+    title: "chrondb"
+    description: "Chronological key/value Database built on Git architecture with complete version history"
+    language: "Clojure"
+    topics: []
+    stars_fact: 100
+    first_seen: null
+    last_push: "2026-12-30"
+  - name: "mcp"
+    title: "mcp"
+    description: "CLI that turns MCP servers into terminal commands, single binary"
+    language: "Rust"
+    topics:
+      - "cli"
+      - "mcp"
+      - "mcp-server"
+    stars_fact: 88
+    first_seen: null
+    last_push: "2026-12-30"
   - name: "awesome-racket"
     title: "awesome-racket"
     description: "A curated list of awesome Racket frameworks, libraries and software, maintained by Community"
@@ -102,60 +121,35 @@ repos:
       - "racket-lang"
       - "racket-language"
       - "racket-library"
-    stars_fact: 507
+    stars_fact: 508
     first_seen: null
     last_push: "2023-06-24"
-  - name: "outl-plugin-todoist"
-    title: "outl-plugin-todoist"
-    description: "Two-way sync between outl pages and Todoist projects"
-    language: "TypeScript"
-    topics:
-      - "outl"
-      - "outl-plugin"
-      - "outl-sync"
-      - "todoist"
-      - "todoist-sync"
-    stars_fact: 0
+  - name: "wahoo-rival-cli"
+    title: "wahoo-rival-cli"
+    description: "Rust CLI to inspect and configure the Wahoo ELEMNT RIVAL watch over BLE"
+    language: "Rust"
+    topics: []
+    stars_fact: 2
     first_seen: null
-    last_push: "2026-12-23"
-  - name: "avelino"
-    title: "avelino"
-    description: "Hey, I'm Avelino! 👋"
-    language: null
-    topics:
-      - "avelino"
-      - "readme"
-      - "readme-profile"
-    stars_fact: 24
-    first_seen: null
-    last_push: "2026-04-01"
-  - name: "avelino-outl"
-    title: "avelino-outl"
-    description: "Avelino's outl workspace structure and templates"
-    language: null
-    topics:
-      - "notes"
-      - "outl"
-      - "outliner"
-      - "templates"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-14"
-  - name: "mcp"
-    title: "mcp"
-    description: "CLI that turns MCP servers into terminal commands, single binary"
+    last_push: "2026-12-31"
+  - name: "jbundle"
+    title: "jbundle"
+    description: "Package JVM applications (Clojure, Java) into self-contained binaries. No JVM installation required to run the output."
     language: "Rust"
     topics:
-      - "cli"
-      - "mcp"
-      - "mcp-server"
-    stars_fact: 87
+      - "clojure"
+      - "graalvm"
+      - "graalvm-native-image"
+      - "jlink"
+      - "jvm"
+      - "rust"
+    stars_fact: 190
     first_seen: null
-    last_push: "2026-12-21"
+    last_push: "2026-12-25"
 ---
 
 # avelino
 
-481 pushes across 25 repositories on 79 active days in the last 90 days of public GitHub push activity.
+484 pushes across 25 repositories on 78 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/avelino

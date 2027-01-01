@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [32, 97, 152, 123, 55, 12, 6, 16, 102, 28, 16, 14, 2]
+pushes_per_week: [34, 112, 151, 128, 34, 13, 9, 16, 108, 20, 15, 13, 2]
 windows:
   "7d":
     pushes: 2
@@ -22,12 +22,12 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 80
-    distinct_repos: 17
-    active_days: 24
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
+    pushes: 63
+    distinct_repos: 14
+    active_days: 22
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
     pushes: 655
     distinct_repos: 37
@@ -57,13 +57,13 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 80
-    distinct_repos: 17
-    pushes_per_repo: 4.7059
-    active_days: 24
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
+    pushes: 63
+    distinct_repos: 14
+    pushes_per_repo: 4.5000
+    active_days: 22
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "90d":
     pushes: 655
     distinct_repos: 37
@@ -77,6 +77,22 @@ reasons:
   - "activity: 75 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "nudge"
+    title: "nudge"
+    description: "Web UI that ranks the pull requests you are pinged on"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2027-01-01"
+  - name: "cxc"
+    title: "cxc"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 9
+    first_seen: null
+    last_push: "2026-12-14"
   - name: "openshell-driver-substrate"
     title: "openshell-driver-substrate"
     description: "OpenShell ComputeDriver targeting Agent Substrate (gVisor + checkpoint/restore via runsc) plus the substrate-aware supervisor wrapper binary"
@@ -85,14 +101,6 @@ repos:
     stars_fact: 3
     first_seen: null
     last_push: "2026-12-16"
-  - name: "cxc"
-    title: "cxc"
-    description: null
-    language: "Rust"
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-12-14"
   - name: "notepad"
     title: "notepad"
     description: "Classic Windows Notepad in a Chrome tab. One folder, no build step, no dependencies, no network."
@@ -121,14 +129,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-07"
-  - name: "skills"
-    title: "skills"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-22"
 ---
 
 # dims

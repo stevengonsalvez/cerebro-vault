@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [3, 0, 5, 7, 5, 6, 5, 1, 0, 13, 7, 1, 2]
+pushes_per_week: [1, 0, 9, 3, 7, 8, 1, 1, 0, 17, 3, 1, 2]
 windows:
   "7d":
     pushes: 2
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 55
+    pushes: 53
     distinct_repos: 11
-    active_days: 22
+    active_days: 21
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.5000
-  repo_per_active_day: 0.5000
+  push_per_day: 2.5238
+  repo_per_active_day: 0.5238
   not_owned_ratio: 0.6364
   basename_concentration: 0.0909
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 55
+    pushes: 53
     distinct_repos: 11
-    pushes_per_repo: 5.0000
-    active_days: 22
+    pushes_per_repo: 4.8182
+    active_days: 21
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "lupo"
@@ -138,6 +138,6 @@ repos:
 
 # silvanocerza
 
-55 pushes across 11 repositories on 22 active days in the last 90 days of public GitHub push activity.
+53 pushes across 11 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/silvanocerza

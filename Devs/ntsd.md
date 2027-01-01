@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "ef17663e884139a8"
-pushes_per_week: [59, 97, 64, 62, 28, 19, 10, 58, 25, 23, 18, 23, 75]
+pushes_per_week: [54, 97, 64, 61, 34, 9, 18, 55, 20, 23, 23, 25, 87]
 windows:
   "7d":
-    pushes: 75
+    pushes: 94
     distinct_repos: 6
-    active_days: 6
+    active_days: 7
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "30d":
-    pushes: 159
+    pushes: 178
     distinct_repos: 9
-    active_days: 22
+    active_days: 24
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
   "90d":
-    pushes: 561
+    pushes: 570
     distinct_repos: 21
-    active_days: 71
+    active_days: 72
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 7.9014
-  repo_per_active_day: 0.2958
+  push_per_day: 7.9167
+  repo_per_active_day: 0.2917
   not_owned_ratio: 0.3810
   basename_concentration: 0.0476
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 75
+    pushes: 94
     distinct_repos: 6
-    pushes_per_repo: 12.5000
-    active_days: 6
+    pushes_per_repo: 15.6667
+    active_days: 7
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "30d":
-    pushes: 159
+    pushes: 178
     distinct_repos: 9
-    pushes_per_repo: 17.6667
-    active_days: 22
+    pushes_per_repo: 19.7778
+    active_days: 24
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
   "90d":
-    pushes: 561
+    pushes: 570
     distinct_repos: 21
-    pushes_per_repo: 26.7143
-    active_days: 71
+    pushes_per_repo: 27.1429
+    active_days: 72
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 71 active days in 90d — pass"
+  - "activity: 72 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dotagents"
@@ -146,6 +146,6 @@ repos:
 
 # ntsd
 
-561 pushes across 21 repositories on 71 active days in the last 90 days of public GitHub push activity.
+570 pushes across 21 repositories on 72 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ntsd

@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "422d724d1779eadb"
-pushes_per_week: [0, 0, 0, 4, 0, 4, 9, 2, 1, 0, 6, 3, 9]
+pushes_per_week: [0, 0, 0, 4, 0, 10, 4, 1, 1, 0, 9, 0, 10]
 windows:
   "7d":
-    pushes: 9
+    pushes: 10
     distinct_repos: 4
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 19
+    pushes: 20
     distinct_repos: 7
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 38
+    pushes: 39
     distinct_repos: 9
     active_days: 14
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.7143
+  push_per_day: 2.7857
   repo_per_active_day: 0.6429
   not_owned_ratio: 0.0000
   basename_concentration: 0.1111
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 9
+    pushes: 10
     distinct_repos: 4
-    pushes_per_repo: 2.2500
+    pushes_per_repo: 2.5000
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 19
+    pushes: 20
     distinct_repos: 7
-    pushes_per_repo: 2.7143
+    pushes_per_repo: 2.8571
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 38
+    pushes: 39
     distinct_repos: 9
-    pushes_per_repo: 4.2222
+    pushes_per_repo: 4.3333
     active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -143,6 +143,6 @@ repos:
 
 # ovenpasta
 
-38 pushes across 9 repositories on 14 active days in the last 90 days of public GitHub push activity.
+39 pushes across 9 repositories on 14 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ovenpasta

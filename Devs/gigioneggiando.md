@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [8, 4, 6, 37, 6, 16, 3, 4, 3, 3, 12, 11, 1]
+pushes_per_week: [7, 4, 10, 34, 13, 8, 3, 6, 1, 3, 19, 4, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 114
-    distinct_repos: 9
-    active_days: 40
+    pushes: 113
+    distinct_repos: 8
+    active_days: 39
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.8500
-  repo_per_active_day: 0.2250
-  not_owned_ratio: 0.2222
-  basename_concentration: 0.2222
+  push_per_day: 2.8974
+  repo_per_active_day: 0.2051
+  not_owned_ratio: 0.2500
+  basename_concentration: 0.2500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 114
-    distinct_repos: 9
-    pushes_per_repo: 12.6667
-    active_days: 40
+    pushes: 113
+    distinct_repos: 8
+    pushes_per_repo: 14.1250
+    active_days: 39
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 40 active days in 90d — pass"
+  - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "argo"
@@ -104,7 +104,7 @@ repos:
       - "vulnerability-detection"
     stars_fact: 74
     first_seen: null
-    last_push: "2026-12-20"
+    last_push: "2026-12-31"
   - name: "ai-agent-evals"
     title: "ai-agent-evals"
     description: "A research-driven engineering knowledge base and practical evaluation laboratory for reliable, secure and controllable enterprise AI agents."
@@ -127,7 +127,7 @@ repos:
       - "tool-calling"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2027-01-01"
   - name: "phpcsfixer-parallel-worker-poc"
     title: "phpcsfixer-parallel-worker-poc"
     description: "Repro for PHP-CS-Fixer#9854: a parallel worker killed by a non-exception fatal silently drops its file chunk while the run still exits 0"
@@ -164,6 +164,6 @@ repos:
 
 # gigioneggiando
 
-114 pushes across 9 repositories on 40 active days in the last 90 days of public GitHub push activity.
+113 pushes across 8 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/gigioneggiando

@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [79, 42, 56, 13, 9, 43, 47, 18, 78, 23, 32, 22, 32]
+pushes_per_week: [85, 19, 56, 13, 12, 49, 39, 21, 77, 27, 25, 23, 34]
 windows:
   "7d":
-    pushes: 35
+    pushes: 34
     distinct_repos: 11
-    active_days: 6
+    active_days: 5
+    repos_not_owned: 9
+    not_owned_basenames: 8
+    not_owned_owners: 5
+  "30d":
+    pushes: 148
+    distinct_repos: 13
+    active_days: 24
     repos_not_owned: 10
     not_owned_basenames: 9
     not_owned_owners: 6
-  "30d":
-    pushes: 170
-    distinct_repos: 14
-    active_days: 24
-    repos_not_owned: 11
-    not_owned_basenames: 10
-    not_owned_owners: 7
   "90d":
-    pushes: 494
-    distinct_repos: 19
+    pushes: 480
+    distinct_repos: 20
     active_days: 71
     repos_not_owned: 14
     not_owned_basenames: 13
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 6.9577
-  repo_per_active_day: 0.2676
-  not_owned_ratio: 0.7368
-  basename_concentration: 0.1053
+  push_per_day: 6.7606
+  repo_per_active_day: 0.2817
+  not_owned_ratio: 0.7000
+  basename_concentration: 0.1000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 35
+    pushes: 34
     distinct_repos: 11
-    pushes_per_repo: 3.1818
-    active_days: 6
+    pushes_per_repo: 3.0909
+    active_days: 5
+    repos_not_owned: 9
+    not_owned_basenames: 8
+    not_owned_owners: 5
+  "30d":
+    pushes: 148
+    distinct_repos: 13
+    pushes_per_repo: 11.3846
+    active_days: 24
     repos_not_owned: 10
     not_owned_basenames: 9
     not_owned_owners: 6
-  "30d":
-    pushes: 170
-    distinct_repos: 14
-    pushes_per_repo: 12.1429
-    active_days: 24
-    repos_not_owned: 11
-    not_owned_basenames: 10
-    not_owned_owners: 7
   "90d":
-    pushes: 494
-    distinct_repos: 19
-    pushes_per_repo: 26.0000
+    pushes: 480
+    distinct_repos: 20
+    pushes_per_repo: 24.0000
     active_days: 71
     repos_not_owned: 14
     not_owned_basenames: 13
@@ -156,6 +156,6 @@ repos:
 
 # PsiACE
 
-494 pushes across 19 repositories on 71 active days in the last 90 days of public GitHub push activity.
+480 pushes across 20 repositories on 71 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/PsiACE

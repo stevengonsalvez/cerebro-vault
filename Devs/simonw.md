@@ -28,7 +28,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "0726bc457d4dcf89"
   - "0eec722f11509f67"
@@ -56,35 +56,35 @@ provenance:
   - "f37003b32e1952f4"
   - "f5034dade94eb802"
   - "f6f7966ea3fd3875"
-pushes_per_week: [34, 75, 33, 9, 18, 46, 66, 62, 84, 66, 48, 41, 2]
+pushes_per_week: [43, 73, 26, 7, 20, 51, 60, 65, 87, 66, 65, 18, 1]
 windows:
   "7d":
-    pushes: 3
-    distinct_repos: 3
-    active_days: 3
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 2
+    distinct_repos: 2
+    active_days: 2
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 204
-    distinct_repos: 36
-    active_days: 26
-    repos_not_owned: 15
+    pushes: 193
+    distinct_repos: 34
+    active_days: 25
+    repos_not_owned: 13
     not_owned_basenames: 13
-    not_owned_owners: 5
+    not_owned_owners: 3
   "90d":
-    pushes: 584
-    distinct_repos: 86
-    active_days: 81
+    pushes: 582
+    distinct_repos: 85
+    active_days: 80
     repos_not_owned: 34
     not_owned_basenames: 25
     not_owned_owners: 15
 automation:
   state: "clear"
-  push_per_day: 7.2099
-  repo_per_active_day: 1.0617
-  not_owned_ratio: 0.3953
-  basename_concentration: 0.0698
+  push_per_day: 7.2750
+  repo_per_active_day: 1.0625
+  not_owned_ratio: 0.4000
+  basename_concentration: 0.0706
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -93,42 +93,34 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
-    distinct_repos: 3
+    pushes: 2
+    distinct_repos: 2
     pushes_per_repo: 1.0000
-    active_days: 3
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    active_days: 2
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 204
-    distinct_repos: 36
-    pushes_per_repo: 5.6667
-    active_days: 26
-    repos_not_owned: 15
+    pushes: 193
+    distinct_repos: 34
+    pushes_per_repo: 5.6765
+    active_days: 25
+    repos_not_owned: 13
     not_owned_basenames: 13
-    not_owned_owners: 5
+    not_owned_owners: 3
   "90d":
-    pushes: 584
-    distinct_repos: 86
-    pushes_per_repo: 6.7907
-    active_days: 81
+    pushes: 582
+    distinct_repos: 85
+    pushes_per_repo: 6.8471
+    active_days: 80
     repos_not_owned: 34
     not_owned_basenames: 25
     not_owned_owners: 15
 reasons:
   - "provenance: 26 vault signal(s) — pass"
-  - "activity: 81 active days in 90d — pass"
+  - "activity: 80 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "speech-analyzer-cli"
-    title: "speech-analyzer-cli"
-    description: "CLI tool for macOS SpeechAnalyzer"
-    language: "Swift"
-    topics: []
-    stars_fact: 25
-    first_seen: null
-    last_push: "2026-07-14"
   - name: "llm"
     title: "llm"
     description: "Access large language models from the command-line"
@@ -137,25 +129,25 @@ repos:
       - "ai"
       - "llms"
       - "openai"
-    stars_fact: 12985
+    stars_fact: 13010
     first_seen: "2026-07-31T06:00:06.780986+00:00"
     last_push: "2026-12-14"
-  - name: "crabbage"
-    title: "crabbage"
-    description: null
-    language: "JavaScript"
+  - name: "asgi-gzip"
+    title: "asgi-gzip"
+    description: "gzip middleware for ASGI applications, extracted from Starlette"
+    language: "Python"
     topics: []
-    stars_fact: 0
+    stars_fact: 15
     first_seen: null
-    last_push: "2026-12-23"
-  - name: "tools"
-    title: "tools"
-    description: "Assorted useful tools, almost entirely generated using LLMs"
-    language: "HTML"
+    last_push: "2027-01-01"
+  - name: "claude-system-prompts"
+    title: "claude-system-prompts"
+    description: "Tracking changes to Claude's published system prompts"
+    language: "Python"
     topics: []
-    stars_fact: 1959
-    first_seen: "2026-11-14T07:00:49.186545+00:00"
-    last_push: "2026-12-17"
+    stars_fact: 59
+    first_seen: "2026-10-06T06:00:55.080132+00:00"
+    last_push: "2026-12-22"
   - name: "simonwillisonblog"
     title: "simonwillisonblog"
     description: "The source code behind my blog"
@@ -164,7 +156,7 @@ repos:
       - "blogging"
       - "django"
       - "python"
-    stars_fact: 435
+    stars_fact: 436
     first_seen: null
     last_push: "2026-12-11"
   - name: "datasette"
@@ -183,13 +175,21 @@ repos:
       - "python"
       - "sql"
       - "sqlite"
-    stars_fact: 11851
+    stars_fact: 11871
     first_seen: null
     last_push: "2026-12-24"
+  - name: "showboat"
+    title: "showboat"
+    description: "Create executable documents that demonstrate an agent's work"
+    language: "Go"
+    topics: []
+    stars_fact: 1278
+    first_seen: null
+    last_push: "2026-03-14"
 ---
 
 # simonw
 
-584 pushes across 86 repositories on 81 active days in the last 90 days of public GitHub push activity.
+582 pushes across 85 repositories on 80 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/simonw

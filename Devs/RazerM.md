@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [11, 13, 8, 15, 13, 1, 4, 1, 1, 10, 0, 12, 35]
+pushes_per_week: [13, 12, 7, 15, 13, 1, 4, 1, 4, 7, 0, 12, 38]
 windows:
   "7d":
-    pushes: 40
-    distinct_repos: 8
-    active_days: 5
+    pushes: 38
+    distinct_repos: 10
+    active_days: 6
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 58
-    distinct_repos: 11
-    active_days: 10
+    pushes: 61
+    distinct_repos: 13
+    active_days: 12
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 124
-    distinct_repos: 12
-    active_days: 32
+    pushes: 127
+    distinct_repos: 14
+    active_days: 34
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.8750
-  repo_per_active_day: 0.3750
-  not_owned_ratio: 0.1667
-  basename_concentration: 0.0833
+  push_per_day: 3.7353
+  repo_per_active_day: 0.4118
+  not_owned_ratio: 0.1429
+  basename_concentration: 0.0714
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 40
-    distinct_repos: 8
-    pushes_per_repo: 5.0000
-    active_days: 5
+    pushes: 38
+    distinct_repos: 10
+    pushes_per_repo: 3.8000
+    active_days: 6
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 58
-    distinct_repos: 11
-    pushes_per_repo: 5.2727
-    active_days: 10
+    pushes: 61
+    distinct_repos: 13
+    pushes_per_repo: 4.6923
+    active_days: 12
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 124
-    distinct_repos: 12
-    pushes_per_repo: 10.3333
-    active_days: 32
+    pushes: 127
+    distinct_repos: 14
+    pushes_per_repo: 9.0714
+    active_days: 34
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 32 active days in 90d — pass"
+  - "activity: 34 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "crabwalk"
@@ -136,6 +136,6 @@ repos:
 
 # RazerM
 
-124 pushes across 12 repositories on 32 active days in the last 90 days of public GitHub push activity.
+127 pushes across 14 repositories on 34 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/RazerM

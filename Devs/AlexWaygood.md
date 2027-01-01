@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [81, 35, 107, 28, 32, 23, 27, 30, 48, 33, 49, 41, 8]
+pushes_per_week: [72, 36, 107, 27, 32, 25, 31, 27, 45, 44, 40, 38, 12]
 windows:
   "7d":
-    pushes: 10
-    distinct_repos: 4
+    pushes: 12
+    distinct_repos: 5
     active_days: 5
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "30d":
-    pushes: 159
-    distinct_repos: 13
+    pushes: 154
+    distinct_repos: 12
     active_days: 27
-    repos_not_owned: 9
-    not_owned_basenames: 8
-    not_owned_owners: 5
+    repos_not_owned: 8
+    not_owned_basenames: 7
+    not_owned_owners: 4
   "90d":
-    pushes: 542
+    pushes: 536
     distinct_repos: 40
     active_days: 78
     repos_not_owned: 30
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 6.9487
+  push_per_day: 6.8718
   repo_per_active_day: 0.5128
   not_owned_ratio: 0.7500
   basename_concentration: 0.0750
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 10
-    distinct_repos: 4
-    pushes_per_repo: 2.5000
+    pushes: 12
+    distinct_repos: 5
+    pushes_per_repo: 2.4000
     active_days: 5
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "30d":
-    pushes: 159
-    distinct_repos: 13
-    pushes_per_repo: 12.2308
+    pushes: 154
+    distinct_repos: 12
+    pushes_per_repo: 12.8333
     active_days: 27
-    repos_not_owned: 9
-    not_owned_basenames: 8
-    not_owned_owners: 5
+    repos_not_owned: 8
+    not_owned_basenames: 7
+    not_owned_owners: 4
   "90d":
-    pushes: 542
+    pushes: 536
     distinct_repos: 40
-    pushes_per_repo: 13.5500
+    pushes_per_repo: 13.4000
     active_days: 78
     repos_not_owned: 30
     not_owned_basenames: 27
@@ -133,6 +133,6 @@ repos:
 
 # AlexWaygood
 
-542 pushes across 40 repositories on 78 active days in the last 90 days of public GitHub push activity.
+536 pushes across 40 repositories on 78 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AlexWaygood

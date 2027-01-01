@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [4, 12, 7, 10, 0, 42, 5, 2, 12, 11, 6, 11, 26]
+pushes_per_week: [4, 14, 10, 5, 0, 46, 1, 7, 15, 3, 6, 14, 23]
 windows:
   "7d":
-    pushes: 27
+    pushes: 26
     distinct_repos: 3
-    active_days: 5
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 27
+    pushes: 26
     distinct_repos: 3
-    pushes_per_repo: 9.0000
-    active_days: 5
+    pushes_per_repo: 8.6667
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -77,6 +77,24 @@ reasons:
   - "activity: 34 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "winshell"
+    title: "winshell"
+    description: "A colorful desktop shell for Windows 11, written in Rust: bar, launcher, scrollable tiling, files, settings, clipboard and more"
+    language: "Rust"
+    topics:
+      - "clipboard-manager"
+      - "desktop"
+      - "file-manager"
+      - "launcher"
+      - "niri"
+      - "rust"
+      - "shell"
+      - "status-bar"
+      - "tiling-window-manager"
+      - "windows-11"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-31"
   - name: "animesubs"
     title: "animesubs"
     description: "Desktop app to extract, translate and embed subtitles into videos."
@@ -124,21 +142,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-04"
-  - name: "nebula"
-    title: "nebula"
-    description: "Native Qt Quick workspace for terminal AI agents (Claude Code, Codex, opencode...) with a built-in operator"
-    language: "C++"
-    topics:
-      - "ai-agents"
-      - "claude-code"
-      - "codex"
-      - "omarchy"
-      - "qml"
-      - "qt6"
-      - "terminal"
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-23"
 ---
 
 # enrell

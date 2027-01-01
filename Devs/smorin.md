@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,33 +17,33 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [6, 7, 4, 13, 0, 7, 24, 51, 45, 19, 20, 145, 33]
+pushes_per_week: [2, 7, 4, 13, 3, 17, 11, 55, 41, 19, 30, 135, 49]
 windows:
   "7d":
-    pushes: 33
-    distinct_repos: 11
-    active_days: 5
-    repos_not_owned: 11
-    not_owned_basenames: 11
+    pushes: 49
+    distinct_repos: 12
+    active_days: 7
+    repos_not_owned: 12
+    not_owned_basenames: 12
     not_owned_owners: 1
   "30d":
-    pushes: 224
-    distinct_repos: 27
-    active_days: 18
+    pushes: 233
+    distinct_repos: 26
+    active_days: 19
     repos_not_owned: 26
     not_owned_basenames: 26
     not_owned_owners: 1
   "90d":
-    pushes: 374
+    pushes: 386
     distinct_repos: 34
-    active_days: 39
+    active_days: 40
     repos_not_owned: 32
     not_owned_basenames: 32
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 9.5897
-  repo_per_active_day: 0.8718
+  push_per_day: 9.6500
+  repo_per_active_day: 0.8500
   not_owned_ratio: 0.9412
   basename_concentration: 0.0294
   shapes: []
@@ -54,32 +54,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 33
-    distinct_repos: 11
-    pushes_per_repo: 3.0000
-    active_days: 5
-    repos_not_owned: 11
-    not_owned_basenames: 11
+    pushes: 49
+    distinct_repos: 12
+    pushes_per_repo: 4.0833
+    active_days: 7
+    repos_not_owned: 12
+    not_owned_basenames: 12
     not_owned_owners: 1
   "30d":
-    pushes: 224
-    distinct_repos: 27
-    pushes_per_repo: 8.2963
-    active_days: 18
+    pushes: 233
+    distinct_repos: 26
+    pushes_per_repo: 8.9615
+    active_days: 19
     repos_not_owned: 26
     not_owned_basenames: 26
     not_owned_owners: 1
   "90d":
-    pushes: 374
+    pushes: 386
     distinct_repos: 34
-    pushes_per_repo: 11.0000
-    active_days: 39
+    pushes_per_repo: 11.3529
+    active_days: 40
     repos_not_owned: 32
     not_owned_basenames: 32
     not_owned_owners: 2
 reasons:
   - "provenance: 6 vault signal(s) — pass"
-  - "activity: 39 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "deterministic-builds-google"
@@ -134,6 +134,6 @@ repos:
 
 # smorin
 
-374 pushes across 34 repositories on 39 active days in the last 90 days of public GitHub push activity.
+386 pushes across 34 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/smorin

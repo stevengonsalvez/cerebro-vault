@@ -9,13 +9,13 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [0, 13, 5, 5, 6, 3, 2, 4, 5, 6, 8, 17, 18]
+pushes_per_week: [0, 15, 4, 5, 6, 2, 2, 6, 3, 6, 9, 24, 11]
 windows:
   "7d":
-    pushes: 19
+    pushes: 17
     distinct_repos: 3
     active_days: 6
     repos_not_owned: 2
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 92
+    pushes: 93
     distinct_repos: 9
-    active_days: 48
+    active_days: 49
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.9167
-  repo_per_active_day: 0.1875
+  push_per_day: 1.8980
+  repo_per_active_day: 0.1837
   not_owned_ratio: 0.4444
   basename_concentration: 0.1111
   shapes: []
@@ -49,9 +49,9 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 19
+    pushes: 17
     distinct_repos: 3
-    pushes_per_repo: 6.3333
+    pushes_per_repo: 5.6667
     active_days: 6
     repos_not_owned: 2
     not_owned_basenames: 2
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 92
+    pushes: 93
     distinct_repos: 9
-    pushes_per_repo: 10.2222
-    active_days: 48
+    pushes_per_repo: 10.3333
+    active_days: 49
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 48 active days in 90d — pass"
+  - "activity: 49 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "daily-news"
@@ -129,6 +129,6 @@ repos:
 
 # hellomypastor
 
-92 pushes across 9 repositories on 48 active days in the last 90 days of public GitHub push activity.
+93 pushes across 9 repositories on 49 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/hellomypastor

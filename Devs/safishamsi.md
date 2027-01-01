@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "c290a2acf859c75b"
-pushes_per_week: [24, 16, 21, 2, 8, 1, 1, 8, 0, 7, 4, 2, 3]
+pushes_per_week: [26, 19, 16, 3, 6, 1, 5, 4, 1, 6, 5, 1, 5]
 windows:
   "7d":
-    pushes: 3
-    distinct_repos: 1
-    active_days: 3
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
-  "30d":
-    pushes: 16
+    pushes: 5
     distinct_repos: 2
-    active_days: 12
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
+  "30d":
+    pushes: 18
+    distinct_repos: 3
+    active_days: 13
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 1
   "90d":
-    pushes: 97
-    distinct_repos: 8
+    pushes: 98
+    distinct_repos: 9
     active_days: 41
-    repos_not_owned: 8
-    not_owned_basenames: 8
+    repos_not_owned: 9
+    not_owned_basenames: 9
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.3659
-  repo_per_active_day: 0.1951
+  push_per_day: 2.3902
+  repo_per_active_day: 0.2195
   not_owned_ratio: 1.0000
-  basename_concentration: 0.1250
+  basename_concentration: 0.1111
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,28 +49,28 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
-    distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 3
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
-  "30d":
-    pushes: 16
+    pushes: 5
     distinct_repos: 2
-    pushes_per_repo: 8.0000
-    active_days: 12
+    pushes_per_repo: 2.5000
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
+  "30d":
+    pushes: 18
+    distinct_repos: 3
+    pushes_per_repo: 6.0000
+    active_days: 13
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 1
   "90d":
-    pushes: 97
-    distinct_repos: 8
-    pushes_per_repo: 12.1250
+    pushes: 98
+    distinct_repos: 9
+    pushes_per_repo: 10.8889
     active_days: 41
-    repos_not_owned: 8
-    not_owned_basenames: 8
+    repos_not_owned: 9
+    not_owned_basenames: 9
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
@@ -139,6 +139,6 @@ repos:
 
 # safishamsi
 
-97 pushes across 8 repositories on 41 active days in the last 90 days of public GitHub push activity.
+98 pushes across 9 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/safishamsi

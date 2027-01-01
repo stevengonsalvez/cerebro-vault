@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [16, 9, 7, 6, 11, 7, 7, 4, 7, 0, 19, 6, 3]
+pushes_per_week: [11, 9, 7, 13, 5, 13, 0, 4, 7, 3, 19, 3, 6]
 windows:
   "7d":
-    pushes: 3
+    pushes: 6
     distinct_repos: 2
-    active_days: 1
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 35
-    distinct_repos: 10
+    pushes: 33
+    distinct_repos: 7
     active_days: 10
-    repos_not_owned: 4
-    not_owned_basenames: 3
+    repos_not_owned: 3
+    not_owned_basenames: 2
     not_owned_owners: 3
   "90d":
-    pushes: 102
+    pushes: 100
     distinct_repos: 19
     active_days: 32
     repos_not_owned: 5
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 3.1875
+  push_per_day: 3.1250
   repo_per_active_day: 0.5938
   not_owned_ratio: 0.2632
   basename_concentration: 0.1579
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
+    pushes: 6
     distinct_repos: 2
-    pushes_per_repo: 1.5000
-    active_days: 1
+    pushes_per_repo: 3.0000
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 35
-    distinct_repos: 10
-    pushes_per_repo: 3.5000
+    pushes: 33
+    distinct_repos: 7
+    pushes_per_repo: 4.7143
     active_days: 10
-    repos_not_owned: 4
-    not_owned_basenames: 3
+    repos_not_owned: 3
+    not_owned_basenames: 2
     not_owned_owners: 3
   "90d":
-    pushes: 102
+    pushes: 100
     distinct_repos: 19
-    pushes_per_repo: 5.3684
+    pushes_per_repo: 5.2632
     active_days: 32
     repos_not_owned: 5
     not_owned_basenames: 4
@@ -129,6 +129,6 @@ repos:
 
 # hoodmane
 
-102 pushes across 19 repositories on 32 active days in the last 90 days of public GitHub push activity.
+100 pushes across 19 repositories on 32 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/hoodmane

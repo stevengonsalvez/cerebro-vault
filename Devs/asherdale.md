@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [19, 28, 23, 21, 19, 9, 10, 16, 17, 18, 24, 11, 8]
+pushes_per_week: [23, 31, 16, 25, 14, 9, 9, 15, 24, 12, 27, 7, 9]
 windows:
   "7d":
-    pushes: 8
+    pushes: 9
     distinct_repos: 2
-    active_days: 2
+    active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 3
   "90d":
-    pushes: 223
+    pushes: 221
     distinct_repos: 13
     active_days: 58
     repos_not_owned: 7
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 3.8448
+  push_per_day: 3.8103
   repo_per_active_day: 0.2241
   not_owned_ratio: 0.5385
   basename_concentration: 0.5385
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 8
+    pushes: 9
     distinct_repos: 2
-    pushes_per_repo: 4.0000
-    active_days: 2
+    pushes_per_repo: 4.5000
+    active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 3
   "90d":
-    pushes: 223
+    pushes: 221
     distinct_repos: 13
-    pushes_per_repo: 17.1538
+    pushes_per_repo: 17.0000
     active_days: 58
     repos_not_owned: 7
     not_owned_basenames: 1
@@ -105,6 +105,6 @@ repos:
 
 # asherdale
 
-223 pushes across 13 repositories on 58 active days in the last 90 days of public GitHub push activity.
+221 pushes across 13 repositories on 58 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/asherdale

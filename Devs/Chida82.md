@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [19, 18, 0, 6, 3, 3, 2, 1, 1, 4, 2, 7, 6]
+pushes_per_week: [19, 18, 0, 8, 1, 3, 3, 1, 0, 4, 2, 10, 3]
 windows:
   "7d":
-    pushes: 10
+    pushes: 6
     distinct_repos: 2
-    active_days: 3
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 10
+    pushes: 6
     distinct_repos: 2
-    pushes_per_repo: 5.0000
-    active_days: 3
+    pushes_per_repo: 3.0000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "sf-q3-8flash"
+    title: "sf-q3-8flash"
+    description: null
+    language: "C"
+    topics: []
+    stars_fact: 4
+    first_seen: null
+    last_push: "2026-12-22"
   - name: "sf-ds4-1flash"
     title: "sf-ds4-1flash"
     description: null
@@ -84,7 +92,7 @@ repos:
     topics: []
     stars_fact: 10
     first_seen: null
-    last_push: "2026-12-22"
+    last_push: "2027-01-01"
   - name: "sf-m5"
     title: "sf-m5"
     description: "DwarfStar (antirez/ds4) specialized for Mistral 5 Nano and Flash, Metal only"
@@ -92,15 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-21"
-  - name: "sf-q3-8flash"
-    title: "sf-q3-8flash"
-    description: null
-    language: "C"
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-12-22"
+    last_push: "2026-12-31"
   - name: "StarForge"
     title: "StarForge"
     description: null
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 4
     first_seen: null
-    last_push: "2026-12-20"
+    last_push: "2026-12-24"
   - name: "herdr-to-vscode"
     title: "herdr-to-vscode"
     description: null

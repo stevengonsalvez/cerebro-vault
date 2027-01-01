@@ -10,39 +10,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "10a12acb9645adcc"
   - "78a5846a75cc0fbb"
-pushes_per_week: [111, 106, 83, 86, 61, 66, 34, 33, 22, 19, 38, 117, 71]
+pushes_per_week: [126, 80, 79, 94, 58, 63, 31, 33, 18, 20, 63, 96, 88]
 windows:
   "7d":
-    pushes: 80
+    pushes: 92
     distinct_repos: 19
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 252
-    distinct_repos: 29
-    active_days: 24
+    pushes: 272
+    distinct_repos: 30
+    active_days: 25
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 847
-    distinct_repos: 54
-    active_days: 84
+    pushes: 849
+    distinct_repos: 55
+    active_days: 85
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 10.0833
-  repo_per_active_day: 0.6429
-  not_owned_ratio: 0.0741
-  basename_concentration: 0.0556
+  push_per_day: 9.9882
+  repo_per_active_day: 0.6471
+  not_owned_ratio: 0.0727
+  basename_concentration: 0.0545
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -51,32 +51,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 80
+    pushes: 92
     distinct_repos: 19
-    pushes_per_repo: 4.2105
+    pushes_per_repo: 4.8421
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 252
-    distinct_repos: 29
-    pushes_per_repo: 8.6897
-    active_days: 24
+    pushes: 272
+    distinct_repos: 30
+    pushes_per_repo: 9.0667
+    active_days: 25
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 847
-    distinct_repos: 54
-    pushes_per_repo: 15.6852
-    active_days: 84
+    pushes: 849
+    distinct_repos: 55
+    pushes_per_repo: 15.4364
+    active_days: 85
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 4
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 84 active days in 90d — pass"
+  - "activity: 85 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "CoreCoder"
@@ -187,6 +187,6 @@ repos:
 
 # he-yufeng
 
-847 pushes across 54 repositories on 84 active days in the last 90 days of public GitHub push activity.
+849 pushes across 55 repositories on 85 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/he-yufeng

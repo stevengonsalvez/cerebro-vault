@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [4, 21, 7, 2, 0, 42, 6, 13, 6, 9, 17, 16, 5]
+pushes_per_week: [4, 20, 7, 2, 9, 33, 9, 12, 4, 11, 24, 7, 15]
 windows:
   "7d":
-    pushes: 6
-    distinct_repos: 4
+    pushes: 15
+    distinct_repos: 3
     active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 51
+    pushes: 60
     distinct_repos: 5
     active_days: 24
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 148
+    pushes: 157
     distinct_repos: 9
     active_days: 57
     repos_not_owned: 1
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.5965
+  push_per_day: 2.7544
   repo_per_active_day: 0.1579
   not_owned_ratio: 0.1111
   basename_concentration: 0.2222
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 6
-    distinct_repos: 4
-    pushes_per_repo: 1.5000
+    pushes: 15
+    distinct_repos: 3
+    pushes_per_repo: 5.0000
     active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 51
+    pushes: 60
     distinct_repos: 5
-    pushes_per_repo: 10.2000
+    pushes_per_repo: 12.0000
     active_days: 24
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 148
+    pushes: 157
     distinct_repos: 9
-    pushes_per_repo: 16.4444
+    pushes_per_repo: 17.4444
     active_days: 57
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -121,6 +121,6 @@ repos:
 
 # milantracy
 
-148 pushes across 9 repositories on 57 active days in the last 90 days of public GitHub push activity.
+157 pushes across 9 repositories on 57 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/milantracy

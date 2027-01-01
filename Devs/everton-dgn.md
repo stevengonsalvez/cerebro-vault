@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [27, 84, 101, 75, 78, 75, 57, 16, 2, 0, 0, 4, 10]
+pushes_per_week: [50, 58, 97, 131, 29, 87, 41, 13, 0, 0, 0, 5, 11]
 windows:
   "7d":
-    pushes: 10
+    pushes: 12
     distinct_repos: 2
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 14
+    pushes: 16
     distinct_repos: 2
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 529
-    distinct_repos: 27
-    active_days: 57
+    pushes: 522
+    distinct_repos: 26
+    active_days: 56
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 9.2807
-  repo_per_active_day: 0.4737
+  push_per_day: 9.3214
+  repo_per_active_day: 0.4643
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0370
+  basename_concentration: 0.0385
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 10
+    pushes: 12
     distinct_repos: 2
-    pushes_per_repo: 5.0000
+    pushes_per_repo: 6.0000
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 14
+    pushes: 16
     distinct_repos: 2
-    pushes_per_repo: 7.0000
+    pushes_per_repo: 8.0000
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 529
-    distinct_repos: 27
-    pushes_per_repo: 19.5926
-    active_days: 57
+    pushes: 522
+    distinct_repos: 26
+    pushes_per_repo: 20.0769
+    active_days: 56
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 57 active days in 90d — pass"
+  - "activity: 56 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "boilerplate_nextjs_app"
@@ -159,7 +159,7 @@ repos:
       - "vite-plus"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-22"
+    last_push: "2026-12-30"
   - name: "everton-dgn"
     title: "everton-dgn"
     description: "Source of my GitHub profile README"
@@ -197,6 +197,6 @@ repos:
 
 # everton-dgn
 
-529 pushes across 27 repositories on 57 active days in the last 90 days of public GitHub push activity.
+522 pushes across 26 repositories on 56 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/everton-dgn

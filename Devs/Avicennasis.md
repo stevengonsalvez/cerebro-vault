@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [50, 61, 52, 24, 20, 3, 36, 21, 6, 8, 16, 22, 252]
+pushes_per_week: [41, 79, 27, 26, 14, 25, 14, 20, 7, 9, 21, 21, 331]
 windows:
   "7d":
-    pushes: 252
-    distinct_repos: 246
-    active_days: 6
-    repos_not_owned: 243
-    not_owned_basenames: 243
+    pushes: 335
+    distinct_repos: 330
+    active_days: 7
+    repos_not_owned: 327
+    not_owned_basenames: 327
     not_owned_owners: 2
   "30d":
-    pushes: 302
-    distinct_repos: 258
+    pushes: 386
+    distinct_repos: 343
     active_days: 20
-    repos_not_owned: 245
-    not_owned_basenames: 245
+    repos_not_owned: 330
+    not_owned_basenames: 330
     not_owned_owners: 2
   "90d":
-    pushes: 571
-    distinct_repos: 285
+    pushes: 635
+    distinct_repos: 370
     active_days: 65
-    repos_not_owned: 259
-    not_owned_basenames: 259
+    repos_not_owned: 344
+    not_owned_basenames: 344
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 8.7846
-  repo_per_active_day: 4.3846
-  not_owned_ratio: 0.9088
-  basename_concentration: 0.0035
+  push_per_day: 9.7692
+  repo_per_active_day: 5.6923
+  not_owned_ratio: 0.9297
+  basename_concentration: 0.0027
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,28 +49,28 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 252
-    distinct_repos: 246
-    pushes_per_repo: 1.0244
-    active_days: 6
-    repos_not_owned: 243
-    not_owned_basenames: 243
+    pushes: 335
+    distinct_repos: 330
+    pushes_per_repo: 1.0152
+    active_days: 7
+    repos_not_owned: 327
+    not_owned_basenames: 327
     not_owned_owners: 2
   "30d":
-    pushes: 302
-    distinct_repos: 258
-    pushes_per_repo: 1.1705
+    pushes: 386
+    distinct_repos: 343
+    pushes_per_repo: 1.1254
     active_days: 20
-    repos_not_owned: 245
-    not_owned_basenames: 245
+    repos_not_owned: 330
+    not_owned_basenames: 330
     not_owned_owners: 2
   "90d":
-    pushes: 571
-    distinct_repos: 285
-    pushes_per_repo: 2.0035
+    pushes: 635
+    distinct_repos: 370
+    pushes_per_repo: 1.7162
     active_days: 65
-    repos_not_owned: 259
-    not_owned_basenames: 259
+    repos_not_owned: 344
+    not_owned_basenames: 344
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-21"
+    last_push: "2026-12-27"
   - name: "redmine-mcp-workflows"
     title: "redmine-mcp-workflows"
     description: "Schema-aware MCP server for Redmine — validates workflow transitions, custom fields, and required fields before round-tripping the API"
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-20"
+    last_push: "2026-12-31"
   - name: "pyncua"
     title: "pyncua"
     description: "Python client for the NCUA Credit Union Mapping API — sync & async, typed Pydantic v2 models"
@@ -108,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-18"
+    last_push: "2026-12-24"
   - name: "porkbun-mcp-server"
     title: "porkbun-mcp-server"
     description: "Model Context Protocol server for Porkbun's API v3 — domains, DNS, DNSSEC, SSL with pluggable audit-log emit on every mutation"
@@ -116,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-20"
+    last_push: "2026-12-31"
   - name: "link-scrubber"
     title: "link-scrubber"
     description: "Cross-browser extension that strips or rewrites tracking parameters from URLs"
@@ -129,6 +129,6 @@ repos:
 
 # Avicennasis
 
-571 pushes across 285 repositories on 65 active days in the last 90 days of public GitHub push activity.
+635 pushes across 370 repositories on 65 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Avicennasis

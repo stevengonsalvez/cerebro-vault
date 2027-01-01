@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [37, 68, 36, 56, 24, 25, 5, 13, 18, 24, 24, 34, 26]
+pushes_per_week: [47, 66, 36, 53, 21, 23, 5, 13, 18, 27, 21, 39, 23]
 windows:
   "7d":
     pushes: 26
     distinct_repos: 1
-    active_days: 5
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 122
+    pushes: 124
     distinct_repos: 3
-    active_days: 27
+    active_days: 28
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 390
+    pushes: 392
     distinct_repos: 7
-    active_days: 81
+    active_days: 82
     repos_not_owned: 4
     not_owned_basenames: 2
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 4.8148
-  repo_per_active_day: 0.0864
+  push_per_day: 4.7805
+  repo_per_active_day: 0.0854
   not_owned_ratio: 0.5714
   basename_concentration: 0.5714
   shapes: []
@@ -52,29 +52,29 @@ facets:
     pushes: 26
     distinct_repos: 1
     pushes_per_repo: 26.0000
-    active_days: 5
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 122
+    pushes: 124
     distinct_repos: 3
-    pushes_per_repo: 40.6667
-    active_days: 27
+    pushes_per_repo: 41.3333
+    active_days: 28
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 390
+    pushes: 392
     distinct_repos: 7
-    pushes_per_repo: 55.7143
-    active_days: 81
+    pushes_per_repo: 56.0000
+    active_days: 82
     repos_not_owned: 4
     not_owned_basenames: 2
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 81 active days in 90d — pass"
+  - "activity: 82 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dsh-context"
@@ -88,17 +88,9 @@ repos:
       - "dsh-external"
       - "dsh-plugin"
       - "dsh-plugins"
-    stars_fact: 5739
+    stars_fact: 5861
     first_seen: null
-    last_push: "2026-12-24"
-  - name: "dsh-plugin-starter"
-    title: "dsh-plugin-starter"
-    description: "Starter template for a DSH plugin"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-18"
+    last_push: "2026-12-31"
   - name: "markdown-exporter"
     title: "markdown-exporter"
     description: "An Agent Skill and Dify plugin to transform Markdown to files of DOCX, PPTX, XLSX, PNG, PDF, HTML, MD, CSV, JSON, XML."
@@ -108,9 +100,25 @@ repos:
       - "dify"
       - "dify-plugin"
       - "markdown"
-    stars_fact: 277
+    stars_fact: 278
     first_seen: null
     last_push: "2026-08-13"
+  - name: "dsh-teammate"
+    title: "dsh-teammate"
+    description: "Minimal DeepSeek Harness plugin: host console greeting and bottom-right chat badge"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2027-01-01"
+  - name: "dsh-plugin-starter"
+    title: "dsh-plugin-starter"
+    description: "Starter template for a DSH plugin"
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-18"
   - name: "zcode-context-insight"
     title: "zcode-context-insight"
     description: null
@@ -130,18 +138,10 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-08-18"
-  - name: "dify-grafana-dashboard"
-    title: "dify-grafana-dashboard"
-    description: "Grafana dashboard for Dify"
-    language: null
-    topics: []
-    stars_fact: 32
-    first_seen: null
-    last_push: "2025-10-20"
 ---
 
 # bowenliang123
 
-390 pushes across 7 repositories on 81 active days in the last 90 days of public GitHub push activity.
+392 pushes across 7 repositories on 82 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/bowenliang123

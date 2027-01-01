@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "a50b0e08dbaee74a"
-pushes_per_week: [68, 80, 14, 28, 4, 34, 33, 25, 65, 108, 45, 3, 0]
+pushes_per_week: [60, 65, 19, 24, 4, 33, 38, 37, 66, 91, 47, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -23,23 +23,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 198
+    pushes: 175
     distinct_repos: 3
-    active_days: 18
+    active_days: 17
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "90d":
-    pushes: 507
+    pushes: 484
     distinct_repos: 6
-    active_days: 64
+    active_days: 62
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 7.9219
-  repo_per_active_day: 0.0938
+  push_per_day: 7.8065
+  repo_per_active_day: 0.0968
   not_owned_ratio: 0.6667
   basename_concentration: 0.8333
   shapes: []
@@ -58,24 +58,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 198
+    pushes: 175
     distinct_repos: 3
-    pushes_per_repo: 66.0000
-    active_days: 18
+    pushes_per_repo: 58.3333
+    active_days: 17
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "90d":
-    pushes: 507
+    pushes: 484
     distinct_repos: 6
-    pushes_per_repo: 84.5000
-    active_days: 64
+    pushes_per_repo: 80.6667
+    active_days: 62
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 64 active days in 90d — pass"
+  - "activity: 62 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "sf-beach-terraform"
@@ -130,6 +130,6 @@ repos:
 
 # herosjourney
 
-507 pushes across 6 repositories on 64 active days in the last 90 days of public GitHub push activity.
+484 pushes across 6 repositories on 62 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/herosjourney

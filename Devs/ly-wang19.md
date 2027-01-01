@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [0, 0, 1, 0, 0, 0, 0, 0, 0, 6, 37, 22, 4]
+pushes_per_week: [0, 0, 1, 0, 0, 0, 0, 0, 0, 19, 38, 8, 5]
 windows:
   "7d":
-    pushes: 4
+    pushes: 5
     distinct_repos: 3
-    active_days: 2
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 69
+    pushes: 70
     distinct_repos: 19
-    active_days: 16
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 70
+    pushes: 71
     distinct_repos: 20
-    active_days: 17
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.1176
-  repo_per_active_day: 1.1765
+  push_per_day: 3.9444
+  repo_per_active_day: 1.1111
   not_owned_ratio: 0.0000
   basename_concentration: 0.0500
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 4
+    pushes: 5
     distinct_repos: 3
-    pushes_per_repo: 1.3333
-    active_days: 2
+    pushes_per_repo: 1.6667
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 69
+    pushes: 70
     distinct_repos: 19
-    pushes_per_repo: 3.6316
-    active_days: 16
+    pushes_per_repo: 3.6842
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 70
+    pushes: 71
     distinct_repos: 20
-    pushes_per_repo: 3.5000
-    active_days: 17
+    pushes_per_repo: 3.5500
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 17 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "engram"
@@ -139,6 +139,6 @@ repos:
 
 # ly-wang19
 
-70 pushes across 20 repositories on 17 active days in the last 90 days of public GitHub push activity.
+71 pushes across 20 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ly-wang19

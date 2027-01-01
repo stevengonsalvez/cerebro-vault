@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [45, 36, 41, 54, 24, 22, 25, 8, 7, 3, 16, 7, 5]
+pushes_per_week: [31, 50, 29, 56, 23, 23, 22, 11, 3, 5, 18, 3, 6]
 windows:
   "7d":
-    pushes: 5
+    pushes: 6
     distinct_repos: 3
-    active_days: 2
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 33
+    pushes: 34
     distinct_repos: 12
-    active_days: 15
+    active_days: 16
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 293
+    pushes: 280
     distinct_repos: 19
     active_days: 68
     repos_not_owned: 2
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.3088
+  push_per_day: 4.1176
   repo_per_active_day: 0.2794
   not_owned_ratio: 0.1053
   basename_concentration: 0.0526
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
+    pushes: 6
     distinct_repos: 3
-    pushes_per_repo: 1.6667
-    active_days: 2
+    pushes_per_repo: 2.0000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 33
+    pushes: 34
     distinct_repos: 12
-    pushes_per_repo: 2.7500
-    active_days: 15
+    pushes_per_repo: 2.8333
+    active_days: 16
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 293
+    pushes: 280
     distinct_repos: 19
-    pushes_per_repo: 15.4211
+    pushes_per_repo: 14.7368
     active_days: 68
     repos_not_owned: 2
     not_owned_basenames: 2
@@ -159,6 +159,6 @@ repos:
 
 # nucliweb
 
-293 pushes across 19 repositories on 68 active days in the last 90 days of public GitHub push activity.
+280 pushes across 19 repositories on 68 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nucliweb

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [6, 24, 6, 20, 1, 12, 1, 0, 1, 0, 5, 20, 3]
+pushes_per_week: [19, 10, 7, 19, 1, 12, 1, 0, 1, 4, 1, 20, 3]
 windows:
   "7d":
     pushes: 3
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 29
-    distinct_repos: 4
-    active_days: 7
+    pushes: 28
+    distinct_repos: 3
+    active_days: 6
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 99
+    pushes: 98
     distinct_repos: 17
-    active_days: 27
+    active_days: 26
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.6667
-  repo_per_active_day: 0.6296
+  push_per_day: 3.7692
+  repo_per_active_day: 0.6538
   not_owned_ratio: 0.0588
   basename_concentration: 0.0588
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 29
-    distinct_repos: 4
-    pushes_per_repo: 7.2500
-    active_days: 7
+    pushes: 28
+    distinct_repos: 3
+    pushes_per_repo: 9.3333
+    active_days: 6
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 99
+    pushes: 98
     distinct_repos: 17
-    pushes_per_repo: 5.8235
-    active_days: 27
+    pushes_per_repo: 5.7647
+    active_days: 26
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 27 active days in 90d — pass"
+  - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "platen"
@@ -93,9 +93,17 @@ repos:
       - "printing"
       - "scanner"
       - "self-hosted"
-    stars_fact: 59
+    stars_fact: 64
     first_seen: null
-    last_push: "2026-12-21"
+    last_push: "2026-12-28"
+  - name: "cpa-prometheus-plugin"
+    title: "cpa-prometheus-plugin"
+    description: "CLIProxyAPI plugin: Prometheus metrics for usage and provider quota"
+    language: "Go"
+    topics: []
+    stars_fact: 6
+    first_seen: null
+    last_push: "2026-11-12"
   - name: "ai-memory-lite"
     title: "ai-memory-lite"
     description: null
@@ -120,14 +128,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-01"
-  - name: "cpa-prometheus-plugin"
-    title: "cpa-prometheus-plugin"
-    description: "CLIProxyAPI plugin: Prometheus metrics for usage and provider quota"
-    language: "Go"
-    topics: []
-    stars_fact: 5
-    first_seen: null
-    last_push: "2026-11-12"
   - name: "latchkey"
     title: "latchkey"
     description: "Owner-only control of TTLock smart locks from ESP32 boards: pairing, every lock feature, hardening and a web UI, with no cloud and no phone."
@@ -147,6 +147,6 @@ repos:
 
 # giovannirco
 
-99 pushes across 17 repositories on 27 active days in the last 90 days of public GitHub push activity.
+98 pushes across 17 repositories on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/giovannirco

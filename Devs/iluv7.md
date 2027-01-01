@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "541318303a272608"
   - "c489e6fb5febf2ab"
-pushes_per_week: [4, 9, 9, 6, 6, 2, 12, 9, 9, 4, 3, 5, 0]
+pushes_per_week: [6, 7, 9, 7, 5, 2, 13, 9, 8, 4, 7, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -24,9 +24,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 17
+    pushes: 14
     distinct_repos: 4
-    active_days: 7
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -59,10 +59,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 17
+    pushes: 14
     distinct_repos: 4
-    pushes_per_repo: 4.2500
-    active_days: 7
+    pushes_per_repo: 3.5000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -102,7 +102,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2027-01-01"
   - name: "learn-k8s"
     title: "learn-k8s"
     description: "Learn Kubernetes Architecture with a Minimal Go Simulation: Java Service Deployment, Failure Recovery, Configuration, Storage, and HPA"

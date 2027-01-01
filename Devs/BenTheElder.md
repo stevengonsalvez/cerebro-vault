@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [20, 31, 31, 24, 11, 1, 0, 8, 2, 8, 67, 15, 0]
+pushes_per_week: [20, 45, 20, 27, 4, 1, 5, 3, 4, 27, 57, 4, 0]
 windows:
   "7d":
     pushes: 0
@@ -23,23 +23,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 91
-    distinct_repos: 17
-    active_days: 13
+    pushes: 90
+    distinct_repos: 16
+    active_days: 12
     repos_not_owned: 12
     not_owned_basenames: 7
     not_owned_owners: 3
   "90d":
-    pushes: 218
+    pushes: 217
     distinct_repos: 23
-    active_days: 42
+    active_days: 41
     repos_not_owned: 15
     not_owned_basenames: 10
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 5.1905
-  repo_per_active_day: 0.5476
+  push_per_day: 5.2927
+  repo_per_active_day: 0.5610
   not_owned_ratio: 0.6522
   basename_concentration: 0.1304
   shapes: []
@@ -58,24 +58,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 91
-    distinct_repos: 17
-    pushes_per_repo: 5.3529
-    active_days: 13
+    pushes: 90
+    distinct_repos: 16
+    pushes_per_repo: 5.6250
+    active_days: 12
     repos_not_owned: 12
     not_owned_basenames: 7
     not_owned_owners: 3
   "90d":
-    pushes: 218
+    pushes: 217
     distinct_repos: 23
-    pushes_per_repo: 9.4783
-    active_days: 42
+    pushes_per_repo: 9.4348
+    active_days: 41
     repos_not_owned: 15
     not_owned_basenames: 10
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 42 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "olivaw"
@@ -130,6 +130,6 @@ repos:
 
 # BenTheElder
 
-218 pushes across 23 repositories on 42 active days in the last 90 days of public GitHub push activity.
+217 pushes across 23 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/BenTheElder

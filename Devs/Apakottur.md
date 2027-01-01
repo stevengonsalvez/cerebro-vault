@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "e1f0381c8cfc61e3"
-pushes_per_week: [24, 96, 0, 12, 0, 25, 60, 29, 48, 13, 32, 21, 19]
+pushes_per_week: [24, 96, 5, 7, 0, 36, 55, 26, 47, 13, 31, 20, 19]
 windows:
   "7d":
     pushes: 19
@@ -23,9 +23,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 112
-    distinct_repos: 7
-    active_days: 17
+    pushes: 97
+    distinct_repos: 6
+    active_days: 16
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -58,10 +58,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 112
-    distinct_repos: 7
-    pushes_per_repo: 16.0000
-    active_days: 17
+    pushes: 97
+    distinct_repos: 6
+    pushes_per_repo: 16.1667
+    active_days: 16
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -78,19 +78,6 @@ reasons:
   - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "unref-vscode"
-    title: "unref-vscode"
-    description: "A Visual Studio Code extension for unref, an extremely fast Python dead code finder."
-    language: "TypeScript"
-    topics:
-      - "dead-code"
-      - "python"
-      - "unused-code"
-      - "vscode"
-      - "vscode-extension"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-23"
   - name: "unref"
     title: "unref"
     description: "An extremely fast Python dead code finder, written in Rust."
@@ -103,9 +90,22 @@ repos:
       - "ruff"
       - "static-analysis"
       - "unused-code"
-    stars_fact: 205
+    stars_fact: 211
     first_seen: "2026-11-18T07:00:33.085223+00:00"
-    last_push: "2026-12-23"
+    last_push: "2026-12-29"
+  - name: "unref-vscode"
+    title: "unref-vscode"
+    description: "A Visual Studio Code extension for unref, an extremely fast Python dead code finder."
+    language: "TypeScript"
+    topics:
+      - "dead-code"
+      - "python"
+      - "unused-code"
+      - "vscode"
+      - "vscode-extension"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-29"
   - name: "unref-pre-commit"
     title: "unref-pre-commit"
     description: "A pre-commit hook for unref, installed from the prebuilt wheels on PyPI."
@@ -118,7 +118,7 @@ repos:
       - "unused-code"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-23"
+    last_push: "2026-12-29"
   - name: "pgmig"
     title: "pgmig"
     description: "Generate migrations between Postgres databases"

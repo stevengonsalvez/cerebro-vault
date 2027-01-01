@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [39, 41, 1, 9, 8, 0, 2, 5, 4, 1, 3, 2, 0]
+pushes_per_week: [40, 40, 1, 9, 8, 2, 0, 5, 4, 1, 3, 2, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -77,6 +77,69 @@ reasons:
   - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "kakei-kessan"
+    title: "kakei-kessan"
+    description: "家計を上場企業の開示書類の様式で書く Typst テンプレート集"
+    language: "Typst"
+    topics:
+      - "accounting"
+      - "balance-sheet"
+      - "bookkeeping"
+      - "budgeting"
+      - "cash-flow"
+      - "claude-skills"
+      - "financial-report"
+      - "financial-statements"
+      - "household-budget"
+      - "investor-relations"
+      - "japan"
+      - "japanese"
+      - "kakeibo"
+      - "personal-finance"
+      - "typst"
+      - "typst-template"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2027-01-01"
+  - name: "mobircam"
+    title: "mobircam"
+    description: "macOS app for the Guide MobIR Air / CB360 USB-C thermal camera: live thermal imaging and temperature readings, written in Swift"
+    language: "Swift"
+    topics:
+      - "camera"
+      - "cb360"
+      - "guide-sensmart"
+      - "infrared"
+      - "iousbhost"
+      - "macos"
+      - "mobir-air"
+      - "reverse-engineering"
+      - "swift"
+      - "swiftui"
+      - "temperature"
+      - "thermal-camera"
+      - "thermal-imaging"
+      - "thermography"
+      - "usb"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2027-01-01"
+  - name: "wo-de-laoshi"
+    title: "wo-de-laoshi"
+    description: "A Chinese learning app powered by Chrome's Built-in AI (Gemini Nano) — flashcards, translation, and AI conversation practice, entirely in the browser."
+    language: "TypeScript"
+    topics:
+      - "chinese-learning"
+      - "chrome-ai"
+      - "flashcards"
+      - "gemini-nano"
+      - "hono"
+      - "language-learning"
+      - "typescript"
+      - "vite"
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-16"
   - name: "dstv"
     title: "dstv"
     description: "Unofficial standalone viewer for the Nintendo DS TV one-seg tuner cartridge (NTR-016) on a modded DSi: live video, audio, program guide and captions. DS homebrew built with BlocksDS."
@@ -150,74 +213,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-21"
-  - name: "boki-algebra-book"
-    title: "boki-algebra-book"
-    description: "A textbook that teaches university mathematics through double-entry bookkeeping, with the main theorems formalized in Lean 4."
-    language: "TeX"
-    topics:
-      - "abstract-algebra"
-      - "accounting"
-      - "bookkeeping"
-      - "category-theory"
-      - "double-entry-accounting"
-      - "double-entry-bookkeeping"
-      - "education"
-      - "formal-verification"
-      - "graph-theory"
-      - "group-theory"
-      - "lean4"
-      - "linear-algebra"
-      - "mathematics"
-      - "mathlib"
-      - "open-textbook"
-      - "quarto"
-      - "quarto-book"
-      - "textbook"
-      - "theorem-proving"
-      - "undergraduate"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-12"
-  - name: "dotfiles"
-    title: "dotfiles"
-    description: "my macOS development environment — Stow-managed, one-line installer."
-    language: "Lua"
-    topics:
-      - "aerospace"
-      - "brewfile"
-      - "dotfiles"
-      - "lua"
-      - "macos"
-      - "neovim"
-      - "stow"
-      - "wezterm"
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-12-03"
-  - name: "kakei-kessan"
-    title: "kakei-kessan"
-    description: "家計を上場企業の開示書類の様式で書く Typst テンプレート集"
-    language: "Typst"
-    topics:
-      - "accounting"
-      - "balance-sheet"
-      - "bookkeeping"
-      - "budgeting"
-      - "cash-flow"
-      - "claude-skills"
-      - "financial-report"
-      - "financial-statements"
-      - "household-budget"
-      - "investor-relations"
-      - "japan"
-      - "japanese"
-      - "kakeibo"
-      - "personal-finance"
-      - "typst"
-      - "typst-template"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-03"
 ---
 
 # kiwamizamurai

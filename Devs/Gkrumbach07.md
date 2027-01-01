@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [31, 36, 27, 50, 32, 18, 4, 7, 19, 23, 82, 5, 11]
+pushes_per_week: [37, 28, 40, 37, 47, 3, 4, 6, 25, 60, 41, 3, 12]
 windows:
   "7d":
-    pushes: 11
-    distinct_repos: 2
+    pushes: 12
+    distinct_repos: 3
     active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 140
-    distinct_repos: 9
-    active_days: 20
+    pushes: 139
+    distinct_repos: 10
+    active_days: 19
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 345
-    distinct_repos: 14
-    active_days: 56
+    pushes: 343
+    distinct_repos: 15
+    active_days: 55
     repos_not_owned: 5
     not_owned_basenames: 3
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 6.1607
-  repo_per_active_day: 0.2500
-  not_owned_ratio: 0.3571
-  basename_concentration: 0.2857
+  push_per_day: 6.2364
+  repo_per_active_day: 0.2727
+  not_owned_ratio: 0.3333
+  basename_concentration: 0.2667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 11
-    distinct_repos: 2
-    pushes_per_repo: 5.5000
+    pushes: 12
+    distinct_repos: 3
+    pushes_per_repo: 4.0000
     active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 140
-    distinct_repos: 9
-    pushes_per_repo: 15.5556
-    active_days: 20
+    pushes: 139
+    distinct_repos: 10
+    pushes_per_repo: 13.9000
+    active_days: 19
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 345
-    distinct_repos: 14
-    pushes_per_repo: 24.6429
-    active_days: 56
+    pushes: 343
+    distinct_repos: 15
+    pushes_per_repo: 22.8667
+    active_days: 55
     repos_not_owned: 5
     not_owned_basenames: 3
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 56 active days in 90d — pass"
+  - "activity: 55 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "bwca-canoe"
@@ -84,7 +84,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-11-15"
+    last_push: "2026-12-29"
   - name: "procedural-generation"
     title: "procedural-generation"
     description: null
@@ -129,6 +129,6 @@ repos:
 
 # Gkrumbach07
 
-345 pushes across 14 repositories on 56 active days in the last 90 days of public GitHub push activity.
+343 pushes across 15 repositories on 55 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Gkrumbach07

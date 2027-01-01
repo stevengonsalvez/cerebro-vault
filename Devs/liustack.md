@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "6df1aababb3856e0"
-pushes_per_week: [23, 32, 52, 132, 93, 31, 71, 92, 122, 66, 47, 37, 43]
+pushes_per_week: [21, 41, 52, 180, 39, 37, 70, 94, 132, 49, 51, 33, 39]
 windows:
   "7d":
     pushes: 45
-    distinct_repos: 4
-    active_days: 7
+    distinct_repos: 3
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 273
+    pushes: 242
     distinct_repos: 8
-    active_days: 27
+    active_days: 26
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 841
+    pushes: 838
     distinct_repos: 12
-    active_days: 85
+    active_days: 84
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 9.8941
-  repo_per_active_day: 0.1412
+  push_per_day: 9.9762
+  repo_per_active_day: 0.1429
   not_owned_ratio: 0.0000
   basename_concentration: 0.0833
   shapes: []
@@ -50,31 +50,31 @@ automation:
 facets:
   "7d":
     pushes: 45
-    distinct_repos: 4
-    pushes_per_repo: 11.2500
-    active_days: 7
+    distinct_repos: 3
+    pushes_per_repo: 15.0000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 273
+    pushes: 242
     distinct_repos: 8
-    pushes_per_repo: 34.1250
-    active_days: 27
+    pushes_per_repo: 30.2500
+    active_days: 26
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 841
+    pushes: 838
     distinct_repos: 12
-    pushes_per_repo: 70.0833
-    active_days: 85
+    pushes_per_repo: 69.8333
+    active_days: 84
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 85 active days in 90d — pass"
+  - "activity: 84 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "modlens"
@@ -196,6 +196,6 @@ repos:
 
 # liustack
 
-841 pushes across 12 repositories on 85 active days in the last 90 days of public GitHub push activity.
+838 pushes across 12 repositories on 84 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/liustack

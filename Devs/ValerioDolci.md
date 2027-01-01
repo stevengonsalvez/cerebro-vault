@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [18, 7, 6, 9, 2, 7, 5, 7, 9, 9, 27, 10, 2]
+pushes_per_week: [17, 8, 9, 5, 2, 9, 5, 10, 6, 7, 30, 7, 4]
 windows:
   "7d":
-    pushes: 3
+    pushes: 4
     distinct_repos: 3
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 52
+    pushes: 54
     distinct_repos: 7
-    active_days: 17
+    active_days: 18
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 118
+    pushes: 119
     distinct_repos: 10
     active_days: 42
     repos_not_owned: 1
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.8095
+  push_per_day: 2.8333
   repo_per_active_day: 0.2381
   not_owned_ratio: 0.1000
   basename_concentration: 0.1000
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
+    pushes: 4
     distinct_repos: 3
-    pushes_per_repo: 1.0000
+    pushes_per_repo: 1.3333
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 52
+    pushes: 54
     distinct_repos: 7
-    pushes_per_repo: 7.4286
-    active_days: 17
+    pushes_per_repo: 7.7143
+    active_days: 18
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 118
+    pushes: 119
     distinct_repos: 10
-    pushes_per_repo: 11.8000
+    pushes_per_repo: 11.9000
     active_days: 42
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -136,6 +136,6 @@ repos:
 
 # ValerioDolci
 
-118 pushes across 10 repositories on 42 active days in the last 90 days of public GitHub push activity.
+119 pushes across 10 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ValerioDolci

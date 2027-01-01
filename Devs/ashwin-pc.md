@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "a50b0e08dbaee74a"
-pushes_per_week: [35, 13, 0, 43, 29, 0, 3, 3, 19, 11, 11, 7, 40]
+pushes_per_week: [26, 11, 1, 42, 29, 1, 2, 3, 23, 8, 15, 4, 48]
 windows:
   "7d":
-    pushes: 41
+    pushes: 49
     distinct_repos: 1
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 88
+    pushes: 91
     distinct_repos: 1
     active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 214
+    pushes: 213
     distinct_repos: 2
     active_days: 45
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.7556
+  push_per_day: 4.7333
   repo_per_active_day: 0.0444
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 41
+    pushes: 49
     distinct_repos: 1
-    pushes_per_repo: 41.0000
+    pushes_per_repo: 49.0000
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 88
+    pushes: 91
     distinct_repos: 1
-    pushes_per_repo: 88.0000
+    pushes_per_repo: 91.0000
     active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 214
+    pushes: 213
     distinct_repos: 2
-    pushes_per_repo: 107.0000
+    pushes_per_repo: 106.5000
     active_days: 45
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -129,6 +129,6 @@ repos:
 
 # ashwin-pc
 
-214 pushes across 2 repositories on 45 active days in the last 90 days of public GitHub push activity.
+213 pushes across 2 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ashwin-pc

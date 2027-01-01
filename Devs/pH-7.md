@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "1f49d0119cedbc84"
-pushes_per_week: [0, 1, 2, 86, 8, 18, 2, 30, 7, 22, 30, 47, 121]
+pushes_per_week: [0, 1, 2, 86, 8, 18, 3, 31, 10, 20, 30, 47, 139]
 windows:
   "7d":
-    pushes: 121
+    pushes: 141
     distinct_repos: 8
-    active_days: 6
+    active_days: 7
     repos_not_owned: 7
     not_owned_basenames: 6
     not_owned_owners: 3
   "30d":
-    pushes: 223
+    pushes: 243
     distinct_repos: 13
-    active_days: 26
+    active_days: 27
     repos_not_owned: 12
     not_owned_basenames: 11
     not_owned_owners: 4
   "90d":
-    pushes: 374
+    pushes: 395
     distinct_repos: 18
-    active_days: 47
+    active_days: 49
     repos_not_owned: 14
     not_owned_basenames: 13
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 7.9574
-  repo_per_active_day: 0.3830
+  push_per_day: 8.0612
+  repo_per_active_day: 0.3673
   not_owned_ratio: 0.7778
   basename_concentration: 0.1111
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 121
+    pushes: 141
     distinct_repos: 8
-    pushes_per_repo: 15.1250
-    active_days: 6
+    pushes_per_repo: 17.6250
+    active_days: 7
     repos_not_owned: 7
     not_owned_basenames: 6
     not_owned_owners: 3
   "30d":
-    pushes: 223
+    pushes: 243
     distinct_repos: 13
-    pushes_per_repo: 17.1538
-    active_days: 26
+    pushes_per_repo: 18.6923
+    active_days: 27
     repos_not_owned: 12
     not_owned_basenames: 11
     not_owned_owners: 4
   "90d":
-    pushes: 374
+    pushes: 395
     distinct_repos: 18
-    pushes_per_repo: 20.7778
-    active_days: 47
+    pushes_per_repo: 21.9444
+    active_days: 49
     repos_not_owned: 14
     not_owned_basenames: 13
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 47 active days in 90d — pass"
+  - "activity: 49 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "H2OTpl"
@@ -198,6 +198,6 @@ repos:
 
 # pH-7
 
-374 pushes across 18 repositories on 47 active days in the last 90 days of public GitHub push activity.
+395 pushes across 18 repositories on 49 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/pH-7

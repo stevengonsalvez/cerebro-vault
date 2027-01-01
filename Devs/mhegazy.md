@@ -13,7 +13,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "01cd6a498d377caf"
   - "02eab667df448997"
@@ -129,7 +129,7 @@ provenance:
   - "fdc4cffb6fa79465"
   - "fe9e50bf2d5b21fe"
   - "ff1ca072bf39e471"
-pushes_per_week: [5, 37, 38, 24, 8, 20, 12, 6, 2, 40, 51, 3, 1]
+pushes_per_week: [9, 31, 40, 22, 11, 18, 14, 3, 17, 36, 43, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -139,23 +139,23 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 97
+    pushes: 96
     distinct_repos: 3
-    active_days: 16
+    active_days: 15
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 247
+    pushes: 245
     distinct_repos: 6
-    active_days: 48
+    active_days: 47
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.1458
-  repo_per_active_day: 0.1250
+  push_per_day: 5.2128
+  repo_per_active_day: 0.1277
   not_owned_ratio: 0.8333
   basename_concentration: 0.1667
   shapes: []
@@ -174,24 +174,24 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 97
+    pushes: 96
     distinct_repos: 3
-    pushes_per_repo: 32.3333
-    active_days: 16
+    pushes_per_repo: 32.0000
+    active_days: 15
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 247
+    pushes: 245
     distinct_repos: 6
-    pushes_per_repo: 41.1667
-    active_days: 48
+    pushes_per_repo: 40.8333
+    active_days: 47
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
 reasons:
   - "provenance: 114 vault signal(s) — pass"
-  - "activity: 48 active days in 90d — pass"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "swift-composable-architecture"
@@ -246,6 +246,6 @@ repos:
 
 # mhegazy
 
-247 pushes across 6 repositories on 48 active days in the last 90 days of public GitHub push activity.
+245 pushes across 6 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mhegazy

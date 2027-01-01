@@ -9,37 +9,37 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [2, 2, 7, 6, 0, 0, 0, 0, 1, 0, 0, 0, 6]
+pushes_per_week: [2, 2, 7, 6, 0, 0, 0, 0, 1, 0, 0, 0, 7]
 windows:
   "7d":
-    pushes: 6
-    distinct_repos: 3
-    active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
     pushes: 7
     distinct_repos: 3
     active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
+  "30d":
+    pushes: 8
+    distinct_repos: 3
+    active_days: 3
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 24
+    pushes: 25
     distinct_repos: 6
-    active_days: 11
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.1818
-  repo_per_active_day: 0.5455
+  push_per_day: 2.0833
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.0000
   basename_concentration: 0.1667
   shapes: []
@@ -50,14 +50,6 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 6
-    distinct_repos: 3
-    pushes_per_repo: 2.0000
-    active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
     pushes: 7
     distinct_repos: 3
     pushes_per_repo: 2.3333
@@ -65,19 +57,53 @@ facets:
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
+  "30d":
+    pushes: 8
+    distinct_repos: 3
+    pushes_per_repo: 2.6667
+    active_days: 3
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 24
+    pushes: 25
     distinct_repos: 6
-    pushes_per_repo: 4.0000
-    active_days: 11
+    pushes_per_repo: 4.1667
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 11 active days in 90d — pass"
+  - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "anchor-x402-safe-pay"
+    title: "anchor-x402-safe-pay"
+    description: "Screen a recipient before your agent sends funds — anchor-x402 risk pre-flight (allow/review/block) as a one-line wrapper around any send."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "anchor-agent-skills"
+    title: "anchor-agent-skills"
+    description: "Nine agent skills for x402 wallet screening, USDC expense reports, proof of existence and decision verification."
+    language: null
+    topics:
+      - "agent-skills"
+      - "ai-agents"
+      - "base"
+      - "hermes-agent"
+      - "openclaw"
+      - "proof-of-existence"
+      - "solana"
+      - "usdc"
+      - "wallet-screening"
+      - "x402"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-31"
   - name: "anchor-x402"
     title: "anchor-x402"
     description: null
@@ -100,15 +126,7 @@ repos:
       - "x402-protocol"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-12-21"
-  - name: "anchor-x402-safe-pay"
-    title: "anchor-x402-safe-pay"
-    description: "Screen a recipient before your agent sends funds — anchor-x402 risk pre-flight (allow/review/block) as a one-line wrapper around any send."
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-17"
+    last_push: "2026-12-31"
   - name: "anchor-x402-mcp"
     title: "anchor-x402-mcp"
     description: "MCP server exposing 14 anchor-x402 services as agent tools. Pay-per-call USDC via x402 on Base mainnet. Works with Claude Desktop / Claude Code / Cursor / any MCP client."
@@ -148,18 +166,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-08-12"
-  - name: "signalfuse-divigent-router"
-    title: "signalfuse-divigent-router"
-    description: "Seller-side sidecar routing idle x402 USDC into Divigent yield on Base mainnet. Built by SignalFuse for the Divigent protocol."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-05-18"
 ---
 
 # hypeprinter007-stack
 
-24 pushes across 6 repositories on 11 active days in the last 90 days of public GitHub push activity.
+25 pushes across 6 repositories on 12 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/hypeprinter007-stack

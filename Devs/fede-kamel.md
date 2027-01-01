@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [32, 14, 21, 94, 18, 13, 67, 48, 7, 40, 39, 116, 15]
+pushes_per_week: [16, 13, 29, 95, 11, 11, 76, 39, 10, 38, 63, 98, 8]
 windows:
   "7d":
-    pushes: 16
-    distinct_repos: 2
-    active_days: 6
-    repos_not_owned: 2
+    pushes: 15
+    distinct_repos: 1
+    active_days: 5
+    repos_not_owned: 1
     not_owned_basenames: 1
-    not_owned_owners: 2
+    not_owned_owners: 1
   "30d":
-    pushes: 215
-    distinct_repos: 20
-    active_days: 25
+    pushes: 214
+    distinct_repos: 19
+    active_days: 24
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 3
   "90d":
-    pushes: 524
-    distinct_repos: 44
-    active_days: 59
-    repos_not_owned: 8
-    not_owned_basenames: 6
-    not_owned_owners: 6
+    pushes: 507
+    distinct_repos: 43
+    active_days: 58
+    repos_not_owned: 7
+    not_owned_basenames: 5
+    not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 8.8814
-  repo_per_active_day: 0.7458
-  not_owned_ratio: 0.1818
-  basename_concentration: 0.0909
+  push_per_day: 8.7414
+  repo_per_active_day: 0.7414
+  not_owned_ratio: 0.1628
+  basename_concentration: 0.0930
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 16
-    distinct_repos: 2
-    pushes_per_repo: 8.0000
-    active_days: 6
-    repos_not_owned: 2
+    pushes: 15
+    distinct_repos: 1
+    pushes_per_repo: 15.0000
+    active_days: 5
+    repos_not_owned: 1
     not_owned_basenames: 1
-    not_owned_owners: 2
+    not_owned_owners: 1
   "30d":
-    pushes: 215
-    distinct_repos: 20
-    pushes_per_repo: 10.7500
-    active_days: 25
+    pushes: 214
+    distinct_repos: 19
+    pushes_per_repo: 11.2632
+    active_days: 24
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 3
   "90d":
-    pushes: 524
-    distinct_repos: 44
-    pushes_per_repo: 11.9091
-    active_days: 59
-    repos_not_owned: 8
-    not_owned_basenames: 6
-    not_owned_owners: 6
+    pushes: 507
+    distinct_repos: 43
+    pushes_per_repo: 11.7907
+    active_days: 58
+    repos_not_owned: 7
+    not_owned_basenames: 5
+    not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 59 active days in 90d — pass"
+  - "activity: 58 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "oci-litellm-routing"
@@ -129,6 +129,6 @@ repos:
 
 # fede-kamel
 
-524 pushes across 44 repositories on 59 active days in the last 90 days of public GitHub push activity.
+507 pushes across 43 repositories on 58 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/fede-kamel

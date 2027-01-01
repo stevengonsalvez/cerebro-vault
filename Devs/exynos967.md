@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [7, 23, 7, 6, 0, 0, 2, 8, 1, 1, 5, 13, 1]
+pushes_per_week: [7, 25, 7, 4, 0, 0, 2, 8, 1, 1, 7, 11, 1]
 windows:
   "7d":
-    pushes: 2
-    distinct_repos: 2
-    active_days: 2
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
-    distinct_repos: 2
+    pushes: 1
+    distinct_repos: 1
     pushes_per_repo: 1.0000
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -77,12 +77,20 @@ reasons:
   - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "astrbot_plugin_memorix"
+    title: "astrbot_plugin_memorix"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 50
+    first_seen: null
+    last_push: "2026-11-17"
   - name: "MaiBot-Telegram-Adapter"
     title: "MaiBot-Telegram-Adapter"
     description: null
     language: "Python"
     topics: []
-    stars_fact: 8
+    stars_fact: 7
     first_seen: null
     last_push: "2026-07-22"
   - name: "komari-agent-rs-1install"
@@ -100,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-31"
   - name: "SubMark"
     title: "SubMark"
     description: "SubMark — 开源的 Android 订阅管理应用 / Open-source Android subscription tracker"
@@ -117,14 +125,6 @@ repos:
     stars_fact: 4
     first_seen: null
     last_push: "2025-10-22"
-  - name: "astrbot_mcgetter_enhanced"
-    title: "astrbot_mcgetter_enhanced"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2025-11-06"
 ---
 
 # exynos967

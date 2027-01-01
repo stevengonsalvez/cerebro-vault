@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [6, 9, 22, 5, 10, 6, 10, 6, 9, 3, 2, 0, 3]
+pushes_per_week: [6, 10, 21, 5, 11, 6, 9, 6, 10, 2, 2, 1, 2]
 windows:
   "7d":
     pushes: 3
@@ -86,9 +86,9 @@ repos:
       - "pdf-reader"
       - "rust"
       - "slint-ui"
-    stars_fact: 5
+    stars_fact: 7
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2026-12-31"
   - name: "brandforge"
     title: "brandforge"
     description: "Logo design and full brand identity system skill and native Antigravity plugin (OKLCH, WCAG 2.2, design tokens, guidelines, 1,456-SVG library)"

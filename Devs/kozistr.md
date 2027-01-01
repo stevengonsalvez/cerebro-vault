@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [76, 33, 28, 23, 9, 0, 0, 0, 0, 0, 24, 7, 7]
+pushes_per_week: [81, 20, 35, 23, 2, 0, 0, 0, 0, 2, 22, 7, 9]
 windows:
   "7d":
-    pushes: 7
+    pushes: 9
     distinct_repos: 2
-    active_days: 2
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 38
+    pushes: 40
     distinct_repos: 2
-    active_days: 11
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 207
+    pushes: 201
     distinct_repos: 6
     active_days: 41
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 5.0488
+  push_per_day: 4.9024
   repo_per_active_day: 0.1463
   not_owned_ratio: 0.0000
   basename_concentration: 0.1667
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 7
+    pushes: 9
     distinct_repos: 2
-    pushes_per_repo: 3.5000
-    active_days: 2
+    pushes_per_repo: 4.5000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 38
+    pushes: 40
     distinct_repos: 2
-    pushes_per_repo: 19.0000
-    active_days: 11
+    pushes_per_repo: 20.0000
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 207
+    pushes: 201
     distinct_repos: 6
-    pushes_per_repo: 34.5000
+    pushes_per_repo: 33.5000
     active_days: 41
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -190,6 +190,6 @@ repos:
 
 # kozistr
 
-207 pushes across 6 repositories on 41 active days in the last 90 days of public GitHub push activity.
+201 pushes across 6 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kozistr

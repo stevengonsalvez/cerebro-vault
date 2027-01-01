@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [5, 0, 4, 2, 12, 0, 2, 3, 2, 4, 9, 7, 75]
+pushes_per_week: [1, 0, 4, 5, 9, 1, 1, 3, 2, 4, 11, 6, 118]
 windows:
   "7d":
-    pushes: 75
-    distinct_repos: 6
-    active_days: 4
+    pushes: 118
+    distinct_repos: 7
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 95
+    pushes: 139
     distinct_repos: 9
     active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 125
+    pushes: 165
     distinct_repos: 10
-    active_days: 22
+    active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 5.6818
-  repo_per_active_day: 0.4545
+  push_per_day: 7.8571
+  repo_per_active_day: 0.4762
   not_owned_ratio: 0.0000
   basename_concentration: 0.1000
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 75
-    distinct_repos: 6
-    pushes_per_repo: 12.5000
-    active_days: 4
+    pushes: 118
+    distinct_repos: 7
+    pushes_per_repo: 16.8571
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 95
+    pushes: 139
     distinct_repos: 9
-    pushes_per_repo: 10.5556
+    pushes_per_repo: 15.4444
     active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 125
+    pushes: 165
     distinct_repos: 10
-    pushes_per_repo: 12.5000
-    active_days: 22
+    pushes_per_repo: 16.5000
+    active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pi-ask-user"
@@ -147,6 +147,6 @@ repos:
 
 # edlsh
 
-125 pushes across 10 repositories on 22 active days in the last 90 days of public GitHub push activity.
+165 pushes across 10 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/edlsh

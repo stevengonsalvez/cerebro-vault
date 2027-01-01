@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [1, 0, 15, 20, 3, 4, 0, 0, 0, 5, 2, 7, 9]
+pushes_per_week: [1, 0, 17, 20, 2, 3, 0, 0, 0, 5, 2, 8, 9]
 windows:
   "7d":
     pushes: 9
-    distinct_repos: 4
-    active_days: 5
+    distinct_repos: 5
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 23
-    distinct_repos: 7
+    pushes: 24
+    distinct_repos: 8
     active_days: 12
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 66
-    distinct_repos: 16
+    pushes: 67
+    distinct_repos: 17
     active_days: 25
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 2.6400
-  repo_per_active_day: 0.6400
-  not_owned_ratio: 0.3750
-  basename_concentration: 0.1250
+  push_per_day: 2.6800
+  repo_per_active_day: 0.6800
+  not_owned_ratio: 0.3529
+  basename_concentration: 0.1176
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -50,24 +50,24 @@ automation:
 facets:
   "7d":
     pushes: 9
-    distinct_repos: 4
-    pushes_per_repo: 2.2500
-    active_days: 5
+    distinct_repos: 5
+    pushes_per_repo: 1.8000
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 23
-    distinct_repos: 7
-    pushes_per_repo: 3.2857
+    pushes: 24
+    distinct_repos: 8
+    pushes_per_repo: 3.0000
     active_days: 12
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 66
-    distinct_repos: 16
-    pushes_per_repo: 4.1250
+    pushes: 67
+    distinct_repos: 17
+    pushes_per_repo: 3.9412
     active_days: 25
     repos_not_owned: 6
     not_owned_basenames: 6
@@ -134,6 +134,6 @@ repos:
 
 # hauntsaninja
 
-66 pushes across 16 repositories on 25 active days in the last 90 days of public GitHub push activity.
+67 pushes across 17 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/hauntsaninja

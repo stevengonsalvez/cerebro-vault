@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [16, 14, 0, 0, 8, 5, 2, 7, 9, 21, 8, 0, 7]
+pushes_per_week: [22, 8, 0, 7, 2, 4, 6, 3, 10, 22, 6, 0, 9]
 windows:
   "7d":
-    pushes: 7
-    distinct_repos: 2
+    pushes: 9
+    distinct_repos: 3
     active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 45
-    distinct_repos: 10
-    active_days: 15
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    pushes: 44
+    distinct_repos: 9
+    active_days: 14
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 97
+    pushes: 99
     distinct_repos: 12
     active_days: 31
     repos_not_owned: 4
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.1290
+  push_per_day: 3.1935
   repo_per_active_day: 0.3871
   not_owned_ratio: 0.3333
   basename_concentration: 0.1667
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 7
-    distinct_repos: 2
-    pushes_per_repo: 3.5000
+    pushes: 9
+    distinct_repos: 3
+    pushes_per_repo: 3.0000
     active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 45
-    distinct_repos: 10
-    pushes_per_repo: 4.5000
-    active_days: 15
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    pushes: 44
+    distinct_repos: 9
+    pushes_per_repo: 4.8889
+    active_days: 14
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 97
+    pushes: 99
     distinct_repos: 12
-    pushes_per_repo: 8.0833
+    pushes_per_repo: 8.2500
     active_days: 31
     repos_not_owned: 4
     not_owned_basenames: 4
@@ -134,6 +134,6 @@ repos:
 
 # krisztianfekete
 
-97 pushes across 12 repositories on 31 active days in the last 90 days of public GitHub push activity.
+99 pushes across 12 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/krisztianfekete

@@ -10,75 +10,107 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "668711a6e1072822"
   - "73468cde177ddae6"
-pushes_per_week: [60, 220, 36, 74, 12, 1, 37, 36, 77, 88, 103, 131, 57]
+pushes_per_week: [57, 229, 21, 77, 9, 14, 27, 35, 97, 81, 115, 113, 72]
 windows:
   "7d":
-    pushes: 60
-    distinct_repos: 5
-    active_days: 5
-    repos_not_owned: 4
-    not_owned_basenames: 1
-    not_owned_owners: 4
-  "30d":
-    pushes: 444
+    pushes: 74
     distinct_repos: 8
+    active_days: 5
+    repos_not_owned: 7
+    not_owned_basenames: 1
+    not_owned_owners: 7
+  "30d":
+    pushes: 435
+    distinct_repos: 11
     active_days: 28
-    repos_not_owned: 5
-    not_owned_basenames: 2
-    not_owned_owners: 4
-  "90d":
-    pushes: 932
-    distinct_repos: 13
-    active_days: 72
     repos_not_owned: 8
     not_owned_basenames: 2
     not_owned_owners: 7
+  "90d":
+    pushes: 947
+    distinct_repos: 16
+    active_days: 71
+    repos_not_owned: 11
+    not_owned_basenames: 2
+    not_owned_owners: 10
 automation:
   state: "clear"
-  push_per_day: 12.9444
-  repo_per_active_day: 0.1806
-  not_owned_ratio: 0.6154
-  basename_concentration: 0.5385
-  shapes: []
-  shape_evidence: []
+  push_per_day: 13.3380
+  repo_per_active_day: 0.2254
+  not_owned_ratio: 0.6875
+  basename_concentration: 0.6250
+  shapes:
+    - "fork_farm_third_party"
+  shape_evidence:
+    - "basename concentration 0.6250 (10 of 16 repos share one basename), 11 not owned across 2 basenames — 5 of 5 sampled repos resolved; 4 fork somebody else's repo; 1 are not forks at all; upstreams: headroomlabs-ai/headroom"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
-  fork_provenance: null
+  fork_provenance:
+    checked: 5
+    own_upstream: 0
+    third_party: 4
+    no_upstream: 1
+    unresolved: 0
+    truncated: false
+    sampled:
+      - "AlessandroSpallina/headroom"
+      - "FazeelUsmani/headroom"
+      - "headroomlabs-ai/headroom"
+      - "KennethWKZ/headroom"
+      - "ketpatil77/headroom"
+    upstreams:
+      - "headroomlabs-ai/headroom"
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 60
-    distinct_repos: 5
-    pushes_per_repo: 12.0000
-    active_days: 5
-    repos_not_owned: 4
-    not_owned_basenames: 1
-    not_owned_owners: 4
-  "30d":
-    pushes: 444
+    pushes: 74
     distinct_repos: 8
-    pushes_per_repo: 55.5000
+    pushes_per_repo: 9.2500
+    active_days: 5
+    repos_not_owned: 7
+    not_owned_basenames: 1
+    not_owned_owners: 7
+  "30d":
+    pushes: 435
+    distinct_repos: 11
+    pushes_per_repo: 39.5455
     active_days: 28
-    repos_not_owned: 5
-    not_owned_basenames: 2
-    not_owned_owners: 4
-  "90d":
-    pushes: 932
-    distinct_repos: 13
-    pushes_per_repo: 71.6923
-    active_days: 72
     repos_not_owned: 8
     not_owned_basenames: 2
     not_owned_owners: 7
+  "90d":
+    pushes: 947
+    distinct_repos: 16
+    pushes_per_repo: 59.1875
+    active_days: 71
+    repos_not_owned: 11
+    not_owned_basenames: 2
+    not_owned_owners: 10
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 72 active days in 90d — pass"
+  - "activity: 71 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "tokview"
+    title: "tokview"
+    description: "See where your LLM tokens actually go — down to the individual tool call. A small, local, zero-config proxy + dashboard for token/cost tracking across Claude, OpenAI, Gemini."
+    language: "Python"
+    topics: []
+    stars_fact: 81
+    first_seen: null
+    last_push: "2026-09-30"
+  - name: "vitals"
+    title: "vitals"
+    description: "Codebase vital signs for Claude Code — finds hotspots, diagnoses root causes, ranks fixes by ROI"
+    language: "Python"
+    topics: []
+    stars_fact: 44
+    first_seen: null
+    last_push: "2026-03-04"
   - name: "headroom-zed"
     title: "headroom-zed"
     description: "Zed extension for Headroom — context compression for AI agents"
@@ -105,14 +137,6 @@ repos:
     stars_fact: 19
     first_seen: null
     last_push: "2026-03-04"
-  - name: "vitals"
-    title: "vitals"
-    description: "Codebase vital signs for Claude Code — finds hotspots, diagnoses root causes, ranks fixes by ROI"
-    language: "Python"
-    topics: []
-    stars_fact: 43
-    first_seen: null
-    last_push: "2026-03-04"
   - name: "memcached"
     title: "memcached"
     description: "memcached implementation"
@@ -129,18 +153,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-15"
-  - name: "headroom-workshop-kit"
-    title: "headroom-workshop-kit"
-    description: "Hands-on kit: see what your coding agent sends, and what Headroom removes"
-    language: "Python"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-10-20"
 ---
 
 # chopratejas
 
-932 pushes across 13 repositories on 72 active days in the last 90 days of public GitHub push activity.
+947 pushes across 16 repositories on 71 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/chopratejas

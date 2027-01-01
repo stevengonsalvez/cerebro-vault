@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [38, 20, 65, 81, 36, 68, 24, 1, 0, 0, 3, 4, 12]
+pushes_per_week: [54, 4, 75, 77, 30, 68, 24, 1, 0, 0, 3, 4, 12]
 windows:
   "7d":
     pushes: 12
@@ -85,7 +85,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2026-12-29"
   - name: "alitone"
     title: "alitone"
     description: null
@@ -93,7 +93,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-19"
+    last_push: "2026-12-29"
   - name: "adavilazil"
     title: "adavilazil"
     description: null
@@ -109,7 +109,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-21"
+    last_push: "2026-12-29"
   - name: "el_voice"
     title: "el_voice"
     description: null
@@ -117,7 +117,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-11"
+    last_push: "2026-12-29"
   - name: "vibecat"
     title: "vibecat"
     description: null
@@ -125,7 +125,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-04"
+    last_push: "2026-12-29"
 ---
 
 # ToniDonDoni

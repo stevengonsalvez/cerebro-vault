@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [1, 7, 0, 8, 39, 4, 2, 0, 6, 11, 17, 0, 6]
+pushes_per_week: [0, 7, 0, 35, 12, 4, 2, 3, 3, 22, 6, 0, 6]
 windows:
   "7d":
     pushes: 6
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 101
+    pushes: 100
     distinct_repos: 19
-    active_days: 27
+    active_days: 26
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.7407
-  repo_per_active_day: 0.7037
+  push_per_day: 3.8462
+  repo_per_active_day: 0.7308
   not_owned_ratio: 0.1579
   basename_concentration: 0.0526
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 101
+    pushes: 100
     distinct_repos: 19
-    pushes_per_repo: 5.3158
-    active_days: 27
+    pushes_per_repo: 5.2632
+    active_days: 26
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 27 active days in 90d — pass"
+  - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "qflarebot-plugin-ykl"
@@ -131,6 +131,6 @@ repos:
 
 # clown145
 
-101 pushes across 19 repositories on 27 active days in the last 90 days of public GitHub push activity.
+100 pushes across 19 repositories on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/clown145

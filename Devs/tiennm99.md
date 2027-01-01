@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "1a4e40e8e8763b4b"
-pushes_per_week: [116, 30, 47, 120, 48, 19, 84, 58, 41, 62, 60, 56, 25]
+pushes_per_week: [66, 26, 48, 120, 47, 19, 101, 46, 49, 59, 56, 56, 25]
 windows:
   "7d":
-    pushes: 27
+    pushes: 28
     distinct_repos: 13
     active_days: 7
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 230
-    distinct_repos: 88
+    pushes: 224
+    distinct_repos: 90
     active_days: 29
-    repos_not_owned: 30
+    repos_not_owned: 29
     not_owned_basenames: 28
     not_owned_owners: 12
   "90d":
-    pushes: 766
-    distinct_repos: 135
+    pushes: 718
+    distinct_repos: 129
     active_days: 82
-    repos_not_owned: 55
-    not_owned_basenames: 50
+    repos_not_owned: 50
+    not_owned_basenames: 45
     not_owned_owners: 14
 automation:
   state: "clear"
-  push_per_day: 9.3415
-  repo_per_active_day: 1.6463
-  not_owned_ratio: 0.4074
-  basename_concentration: 0.0222
+  push_per_day: 8.7561
+  repo_per_active_day: 1.5732
+  not_owned_ratio: 0.3876
+  basename_concentration: 0.0233
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,42 +49,50 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 27
+    pushes: 28
     distinct_repos: 13
-    pushes_per_repo: 2.0769
+    pushes_per_repo: 2.1538
     active_days: 7
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 230
-    distinct_repos: 88
-    pushes_per_repo: 2.6136
+    pushes: 224
+    distinct_repos: 90
+    pushes_per_repo: 2.4889
     active_days: 29
-    repos_not_owned: 30
+    repos_not_owned: 29
     not_owned_basenames: 28
     not_owned_owners: 12
   "90d":
-    pushes: 766
-    distinct_repos: 135
-    pushes_per_repo: 5.6741
+    pushes: 718
+    distinct_repos: 129
+    pushes_per_repo: 5.5659
     active_days: 82
-    repos_not_owned: 55
-    not_owned_basenames: 50
+    repos_not_owned: 50
+    not_owned_basenames: 45
     not_owned_owners: 14
 reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 82 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "2048"
-    title: "2048"
-    description: "Browser collection of 160+ 2048 variants: the original, 6x6, hexagons, cubes, puzzles and a five-lane shooter. Svelte 5 + Vite"
+  - name: "loldle"
+    title: "loldle"
+    description: "LoLdle-style League of Legends daily champion guessing game: SvelteKit web app and weekly Go data scraper"
     language: "JavaScript"
-    topics: []
-    stars_fact: 0
+    topics:
+      - "browser-game"
+      - "daily-game"
+      - "go"
+      - "guessing-game"
+      - "league-of-legends"
+      - "loldle"
+      - "riot-games"
+      - "sveltekit"
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-12-23"
+    last_push: "2026-12-31"
   - name: "awesome-ai-dev-tools"
     title: "awesome-ai-dev-tools"
     description: "Top 100 open-source AI coding agents and developer tools, ranked by GitHub stars and refreshed daily, with a star-history dashboard"
@@ -98,24 +106,25 @@ repos:
       - "github-stars"
       - "go"
       - "star-history"
-    stars_fact: 12
+    stars_fact: 14
     first_seen: null
-    last_push: "2026-12-24"
-  - name: "penny-pincher-provider"
-    title: "penny-pincher-provider"
-    description: "Curated list of affordable + free LLM API providers — coding-plan subs, free-tier APIs."
+    last_push: "2027-01-01"
+  - name: "bookmark-sync"
+    title: "bookmark-sync"
+    description: "Browser extension that syncs bookmarks to your own Redis: Upstash or self-hosted Redis/Valkey"
     language: "JavaScript"
     topics:
-      - "anthropic"
-      - "awesome-list"
-      - "claude-code"
-      - "developer-tools"
-      - "free-tier"
-      - "llm"
-      - "llm-api"
-    stars_fact: 2
+      - "bookmarks"
+      - "chrome-extension"
+      - "firefox-extension"
+      - "javascript"
+      - "redis"
+      - "sync"
+      - "upstash"
+      - "valkey"
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-12-23"
+    last_push: "2026-12-29"
   - name: "cheahjs-free-llm-api-resources"
     title: "cheahjs-free-llm-api-resources"
     description: "A list of free LLM inference resources accessible via API"
@@ -129,42 +138,35 @@ repos:
       - "llm-api"
       - "openai"
       - "python"
-    stars_fact: 2
+    stars_fact: 4
     first_seen: null
     last_push: "2026-10-04"
-  - name: "time-mocker"
-    title: "time-mocker"
-    description: "Windows tool that injects fake time into running processes by hooking Win32 time APIs. Rust."
-    language: "Rust"
+  - name: "openclaw-alibaba-token-plan"
+    title: "openclaw-alibaba-token-plan"
+    description: "OpenClaw plugin: image and video generation on an Alibaba Cloud Token Plan"
+    language: "JavaScript"
     topics:
-      - "api-hooking"
-      - "dll-injection"
-      - "egui"
-      - "rust"
-      - "time-mocking"
-      - "windows"
-    stars_fact: 2
+      - "alibaba-cloud"
+      - "image-generation"
+      - "openclaw"
+      - "openclaw-plugin"
+      - "token-plan"
+      - "video-generation"
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-09-30"
-  - name: "ghglance"
-    title: "ghglance"
-    description: "GitHub Action that renders themed SVG cards for your GitHub profile README: stats, languages, streak, punch card and more"
-    language: "Go"
-    topics:
-      - "cli"
-      - "github-action"
-      - "github-stats"
-      - "go"
-      - "profile-card"
-      - "profile-readme"
-      - "svg"
-    stars_fact: 1
+    last_push: "2026-12-26"
+  - name: "hermes-alibaba-token-plan"
+    title: "hermes-alibaba-token-plan"
+    description: "Hermes Agent plugin for image and video generation on an Alibaba Cloud Token Plan"
+    language: "Python"
+    topics: []
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-12-22"
+    last_push: "2026-12-26"
 ---
 
 # tiennm99
 
-766 pushes across 135 repositories on 82 active days in the last 90 days of public GitHub push activity.
+718 pushes across 129 repositories on 82 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tiennm99

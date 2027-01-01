@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [2, 8, 14, 39, 19, 24, 26, 71, 105, 38, 60, 47, 55]
+pushes_per_week: [2, 11, 23, 37, 18, 16, 38, 70, 93, 50, 55, 59, 47]
 windows:
   "7d":
-    pushes: 59
+    pushes: 60
     distinct_repos: 3
     active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
-    pushes: 286
+    pushes: 266
     distinct_repos: 13
     active_days: 28
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 1
   "90d":
-    pushes: 508
+    pushes: 519
     distinct_repos: 22
-    active_days: 65
+    active_days: 66
     repos_not_owned: 15
     not_owned_basenames: 10
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 7.8154
-  repo_per_active_day: 0.3385
+  push_per_day: 7.8636
+  repo_per_active_day: 0.3333
   not_owned_ratio: 0.6818
   basename_concentration: 0.3182
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 59
+    pushes: 60
     distinct_repos: 3
-    pushes_per_repo: 19.6667
+    pushes_per_repo: 20.0000
     active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
-    pushes: 286
+    pushes: 266
     distinct_repos: 13
-    pushes_per_repo: 22.0000
+    pushes_per_repo: 20.4615
     active_days: 28
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 1
   "90d":
-    pushes: 508
+    pushes: 519
     distinct_repos: 22
-    pushes_per_repo: 23.0909
-    active_days: 65
+    pushes_per_repo: 23.5909
+    active_days: 66
     repos_not_owned: 15
     not_owned_basenames: 10
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 65 active days in 90d — pass"
+  - "activity: 66 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "opencode-dynamic-context-pruning"
@@ -129,6 +129,6 @@ repos:
 
 # Tarquinen
 
-508 pushes across 22 repositories on 65 active days in the last 90 days of public GitHub push activity.
+519 pushes across 22 repositories on 66 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Tarquinen

@@ -10,39 +10,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
   - "c489e6fb5febf2ab"
-pushes_per_week: [20, 12, 0, 32, 0, 2, 0, 18, 6, 24, 4, 0, 1]
+pushes_per_week: [9, 12, 2, 30, 1, 1, 0, 18, 6, 25, 3, 0, 2]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 2
+    distinct_repos: 2
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 29
-    distinct_repos: 6
-    active_days: 6
+    pushes: 30
+    distinct_repos: 7
+    active_days: 7
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 119
-    distinct_repos: 26
+    pushes: 109
+    distinct_repos: 22
     active_days: 24
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.9583
-  repo_per_active_day: 1.0833
-  not_owned_ratio: 0.1923
-  basename_concentration: 0.0385
+  push_per_day: 4.5417
+  repo_per_active_day: 0.9167
+  not_owned_ratio: 0.2273
+  basename_concentration: 0.0455
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -51,25 +51,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
+    pushes: 2
+    distinct_repos: 2
     pushes_per_repo: 1.0000
-    active_days: 1
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 29
-    distinct_repos: 6
-    pushes_per_repo: 4.8333
-    active_days: 6
+    pushes: 30
+    distinct_repos: 7
+    pushes_per_repo: 4.2857
+    active_days: 7
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 119
-    distinct_repos: 26
-    pushes_per_repo: 4.5769
+    pushes: 109
+    distinct_repos: 22
+    pushes_per_repo: 4.9545
     active_days: 24
     repos_not_owned: 5
     not_owned_basenames: 5
@@ -110,7 +110,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2026-12-26"
   - name: "backend-devsecops-skills"
     title: "backend-devsecops-skills"
     description: "Backend, API, caching, database performance and DevSecOps skills for AI coding agents, with evals"
@@ -131,6 +131,6 @@ repos:
 
 # wakqasahmed
 
-119 pushes across 26 repositories on 24 active days in the last 90 days of public GitHub push activity.
+109 pushes across 22 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/wakqasahmed

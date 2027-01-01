@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "83e0e833f0504fcd"
-pushes_per_week: [19, 11, 35, 11, 2, 10, 14, 11, 3, 53, 19, 6, 4]
+pushes_per_week: [16, 12, 32, 12, 2, 9, 17, 8, 3, 60, 12, 8, 2]
 windows:
   "7d":
-    pushes: 5
+    pushes: 4
     distinct_repos: 1
-    active_days: 3
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 7
     not_owned_owners: 12
   "90d":
-    pushes: 198
-    distinct_repos: 36
-    active_days: 46
-    repos_not_owned: 32
-    not_owned_basenames: 12
+    pushes: 193
+    distinct_repos: 35
+    active_days: 45
+    repos_not_owned: 31
+    not_owned_basenames: 11
     not_owned_owners: 23
 automation:
   state: "clear"
-  push_per_day: 4.3043
-  repo_per_active_day: 0.7826
-  not_owned_ratio: 0.8889
-  basename_concentration: 0.2222
+  push_per_day: 4.2889
+  repo_per_active_day: 0.7778
+  not_owned_ratio: 0.8857
+  basename_concentration: 0.2286
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
+    pushes: 4
     distinct_repos: 1
-    pushes_per_repo: 5.0000
-    active_days: 3
+    pushes_per_repo: 4.0000
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -65,33 +65,26 @@ facets:
     not_owned_basenames: 7
     not_owned_owners: 12
   "90d":
-    pushes: 198
-    distinct_repos: 36
-    pushes_per_repo: 5.5000
-    active_days: 46
-    repos_not_owned: 32
-    not_owned_basenames: 12
+    pushes: 193
+    distinct_repos: 35
+    pushes_per_repo: 5.5143
+    active_days: 45
+    repos_not_owned: 31
+    not_owned_basenames: 11
     not_owned_owners: 23
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 46 active days in 90d — pass"
+  - "activity: 45 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "obsidian-minimal"
-    title: "obsidian-minimal"
-    description: "A distraction-free and highly customizable theme for Obsidian."
-    language: "CSS"
-    topics:
-      - "dark-mode"
-      - "dark-theme"
-      - "light-theme"
-      - "obsidian"
-      - "obsidian-md"
-      - "obsidian-theme"
-      - "theme"
-    stars_fact: 5992
+  - name: "40-questions"
+    title: "40-questions"
+    description: "Questions that I ask myself at the end of each year and each decade."
+    language: null
+    topics: []
+    stars_fact: 2061
     first_seen: null
-    last_push: "2026-11-12"
+    last_push: "2026-12-13"
   - name: "defuddle"
     title: "defuddle"
     description: "Get the main content of any page as Markdown."
@@ -104,21 +97,24 @@ repos:
       - "md"
       - "obsidian"
       - "readability"
-    stars_fact: 10544
+    stars_fact: 10638
     first_seen: null
-    last_push: "2026-12-22"
-  - name: "kepano-obsidian"
-    title: "kepano-obsidian"
-    description: "My personal Obsidian vault template. A bottom-up approach to note-taking and organizing things I am interested in."
-    language: null
+    last_push: "2026-12-26"
+  - name: "obsidian-minimal"
+    title: "obsidian-minimal"
+    description: "A distraction-free and highly customizable theme for Obsidian."
+    language: "CSS"
     topics:
-      - "markdown"
+      - "dark-mode"
+      - "dark-theme"
+      - "light-theme"
       - "obsidian"
       - "obsidian-md"
-      - "obsidian-vault"
-    stars_fact: 7413
+      - "obsidian-theme"
+      - "theme"
+    stars_fact: 6022
     first_seen: null
-    last_push: "2026-01-09"
+    last_push: "2026-11-12"
   - name: "flexoki"
     title: "flexoki"
     description: "An inky color scheme for prose and code."
@@ -143,33 +139,35 @@ repos:
       - "vscode-theme"
       - "wezterm"
       - "xresources"
-    stars_fact: 3968
+    stars_fact: 3988
     first_seen: null
     last_push: "2026-03-07"
-  - name: "flexoki-obsidian"
-    title: "flexoki-obsidian"
-    description: "An inky color scheme for Obsidian"
-    language: "CSS"
-    topics:
-      - "obsdian"
-      - "obsidian-md"
-      - "obsidian-md-theme"
-      - "obsidian-theme"
-    stars_fact: 290
-    first_seen: null
-    last_push: "2024-08-17"
-  - name: "40-questions"
-    title: "40-questions"
-    description: "Questions that I ask myself at the end of each year and each decade."
+  - name: "clipper-templates"
+    title: "clipper-templates"
+    description: "Obsidian Web Clipper templates for various sites."
     language: null
-    topics: []
-    stars_fact: 2039
+    topics:
+      - "markdown"
+      - "obsidian"
+    stars_fact: 1638
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-03-13"
+  - name: "kepano-obsidian"
+    title: "kepano-obsidian"
+    description: "My personal Obsidian vault template. A bottom-up approach to note-taking and organizing things I am interested in."
+    language: null
+    topics:
+      - "markdown"
+      - "obsidian"
+      - "obsidian-md"
+      - "obsidian-vault"
+    stars_fact: 7634
+    first_seen: null
+    last_push: "2026-01-09"
 ---
 
 # kepano
 
-198 pushes across 36 repositories on 46 active days in the last 90 days of public GitHub push activity.
+193 pushes across 35 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kepano

@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [67, 26, 41, 28, 63, 12, 6, 12, 25, 26, 43, 56, 27]
+pushes_per_week: [67, 29, 36, 72, 18, 12, 6, 13, 23, 34, 46, 47, 30]
 windows:
   "7d":
-    pushes: 28
-    distinct_repos: 10
-    active_days: 7
+    pushes: 32
+    distinct_repos: 12
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 172
+    pushes: 176
     distinct_repos: 25
-    active_days: 27
+    active_days: 26
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 432
+    pushes: 433
     distinct_repos: 27
-    active_days: 67
+    active_days: 66
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.4478
-  repo_per_active_day: 0.4030
+  push_per_day: 6.5606
+  repo_per_active_day: 0.4091
   not_owned_ratio: 0.0370
   basename_concentration: 0.0741
   shapes: []
@@ -49,72 +49,34 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 28
-    distinct_repos: 10
-    pushes_per_repo: 2.8000
-    active_days: 7
+    pushes: 32
+    distinct_repos: 12
+    pushes_per_repo: 2.6667
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 172
+    pushes: 176
     distinct_repos: 25
-    pushes_per_repo: 6.8800
-    active_days: 27
+    pushes_per_repo: 7.0400
+    active_days: 26
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 432
+    pushes: 433
     distinct_repos: 27
-    pushes_per_repo: 16.0000
-    active_days: 67
+    pushes_per_repo: 16.0370
+    active_days: 66
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 67 active days in 90d — pass"
+  - "activity: 66 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "suunto-gym"
-    title: "suunto-gym"
-    description: "Personalized strength-training coach for Claude Code — progressive-overload programming, Suunto recovery gating, watch sync"
-    language: null
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-09-29"
-  - name: "vinted-mcp-cli"
-    title: "vinted-mcp-cli"
-    description: "Browse, search, and manage Vinted listings from Claude or the terminal — buy, sell, track items, and automate your secondhand workflow"
-    language: "TypeScript"
-    topics:
-      - "claude"
-      - "claude-code"
-      - "ecommerce"
-      - "marketplace"
-      - "mcp"
-      - "model-context-protocol"
-      - "secondhand"
-      - "vinted"
-    stars_fact: 28
-    first_seen: null
-    last_push: "2026-11-09"
-  - name: "fashion-skill"
-    title: "fashion-skill"
-    description: "Personal AI stylist skill for Claude Code and Claude Cowork — wardrobe inventory, outfit recommendations, pre-purchase checks, in-store mode, and more."
-    language: null
-    topics:
-      - "anthropic"
-      - "claude-code"
-      - "claude-code-skill"
-      - "fashion"
-      - "style"
-      - "wardrobe"
-    stars_fact: 31
-    first_seen: null
-    last_push: "2026-05-18"
   - name: "proton-mail-bridge-client"
     title: "proton-mail-bridge-client"
     description: "Local-first Proton Mail MCP server and CLI via Proton Bridge. Search, draft, send and organize mail from Claude Desktop, Claude Code or any MCP client. Over 100 tools, read-only and drafts modes, audit log, undo for bulk actions."
@@ -140,38 +102,104 @@ repos:
       - "smtp"
       - "sqlite"
       - "typescript"
-    stars_fact: 111
+    stars_fact: 113
     first_seen: null
-    last_push: "2026-12-22"
-  - name: "agents-sync"
-    title: "agents-sync"
-    description: "A single source of truth for AI coding context, kept consistent across Claude Code, Cursor, Copilot, Gemini, and more as your stack evolves."
+    last_push: "2026-12-31"
+  - name: "signal-mcp"
+    title: "signal-mcp"
+    description: "Signal for AI assistants: an MCP server + CLI with searchable local message history, groups, polls, @mentions and 80+ tools on top of signal-cli. 100% local, read-only mode available."
+    language: "Python"
+    topics:
+      - "ai-agents"
+      - "claude"
+      - "claude-code"
+      - "claude-desktop"
+      - "cli"
+      - "fts5"
+      - "llm-tools"
+      - "local-first"
+      - "mcp"
+      - "messaging"
+      - "model-context-protocol"
+      - "privacy"
+      - "python"
+      - "signal"
+      - "signal-cli"
+      - "signal-messenger"
+      - "sqlite"
+    stars_fact: 26
+    first_seen: null
+    last_push: "2026-12-30"
+  - name: "proton-drive-mcp"
+    title: "proton-drive-mcp"
+    description: "MCP server and CLI that gives Claude full access to Proton Drive — upload, download, share, and manage your end-to-end encrypted files without leaving the conversation."
+    language: "JavaScript"
+    topics:
+      - "claude"
+      - "claude-code"
+      - "claude-desktop"
+      - "cli"
+      - "end-to-end-encryption"
+      - "mcp"
+      - "mcp-server"
+      - "model-context-protocol"
+      - "ocr"
+      - "proton"
+      - "proton-drive"
+      - "protondrive"
+    stars_fact: 3
+    first_seen: null
+    last_push: "2026-12-31"
+  - name: "fashion-skill"
+    title: "fashion-skill"
+    description: "Personal AI stylist skill for Claude Code and Claude Cowork — wardrobe inventory, outfit recommendations, pre-purchase checks, in-store mode, and more."
+    language: null
+    topics:
+      - "anthropic"
+      - "claude-code"
+      - "claude-code-skill"
+      - "fashion"
+      - "style"
+      - "wardrobe"
+    stars_fact: 33
+    first_seen: null
+    last_push: "2026-05-18"
+  - name: "suunto-mcp"
+    title: "suunto-mcp"
+    description: "MCP server that connects your Suunto watch data to Claude and other AI assistants"
     language: "TypeScript"
     topics:
-      - "agents-md"
-      - "ai-agents"
-      - "claude-code"
-      - "context-engineering"
-      - "copilot"
-      - "cursor"
-      - "developer-tools"
+      - "fitness"
+      - "health"
+      - "hrv"
       - "mcp"
-      - "typescript"
-    stars_fact: 6
+      - "model-context-protocol"
+      - "running"
+      - "sleep-tracking"
+      - "suunto"
+    stars_fact: 45
     first_seen: null
-    last_push: "2026-06-04"
-  - name: "3d-anything"
-    title: "3d-anything"
-    description: "3D Anything · Head-tracked perspective for the web, React, React Three Fiber and macOS"
-    language: "HTML"
-    topics: []
-    stars_fact: 1
+    last_push: "2026-12-23"
+  - name: "vinted-mcp-cli"
+    title: "vinted-mcp-cli"
+    description: "Browse, search, and manage Vinted listings from Claude or the terminal — buy, sell, track items, and automate your secondhand workflow"
+    language: "TypeScript"
+    topics:
+      - "claude"
+      - "claude-code"
+      - "ecommerce"
+      - "marketplace"
+      - "mcp"
+      - "model-context-protocol"
+      - "secondhand"
+      - "vinted"
+    stars_fact: 28
     first_seen: null
-    last_push: "2026-12-22"
+    last_push: "2026-11-09"
 ---
 
 # googlarz
 
-432 pushes across 27 repositories on 67 active days in the last 90 days of public GitHub push activity.
+433 pushes across 27 repositories on 66 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/googlarz

@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "9612918e3494c974"
-pushes_per_week: [33, 50, 20, 23, 22, 14, 8, 6, 24, 13, 1, 1, 3]
+pushes_per_week: [33, 59, 15, 21, 21, 16, 5, 6, 24, 13, 2, 0, 9]
 windows:
   "7d":
-    pushes: 3
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 9
+    distinct_repos: 3
+    active_days: 2
+    repos_not_owned: 3
+    not_owned_basenames: 2
+    not_owned_owners: 3
   "30d":
-    pushes: 42
+    pushes: 44
     distinct_repos: 9
     active_days: 11
-    repos_not_owned: 4
+    repos_not_owned: 5
     not_owned_basenames: 4
-    not_owned_owners: 3
+    not_owned_owners: 4
   "90d":
-    pushes: 218
-    distinct_repos: 16
-    active_days: 48
-    repos_not_owned: 6
+    pushes: 224
+    distinct_repos: 17
+    active_days: 49
+    repos_not_owned: 7
     not_owned_basenames: 4
-    not_owned_owners: 5
+    not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 4.5417
-  repo_per_active_day: 0.3333
-  not_owned_ratio: 0.3750
-  basename_concentration: 0.1250
+  push_per_day: 4.5714
+  repo_per_active_day: 0.3469
+  not_owned_ratio: 0.4118
+  basename_concentration: 0.1765
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
-    distinct_repos: 1
+    pushes: 9
+    distinct_repos: 3
     pushes_per_repo: 3.0000
-    active_days: 1
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
-  "30d":
-    pushes: 42
-    distinct_repos: 9
-    pushes_per_repo: 4.6667
-    active_days: 11
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    active_days: 2
+    repos_not_owned: 3
+    not_owned_basenames: 2
     not_owned_owners: 3
-  "90d":
-    pushes: 218
-    distinct_repos: 16
-    pushes_per_repo: 13.6250
-    active_days: 48
-    repos_not_owned: 6
+  "30d":
+    pushes: 44
+    distinct_repos: 9
+    pushes_per_repo: 4.8889
+    active_days: 11
+    repos_not_owned: 5
     not_owned_basenames: 4
-    not_owned_owners: 5
+    not_owned_owners: 4
+  "90d":
+    pushes: 224
+    distinct_repos: 17
+    pushes_per_repo: 13.1765
+    active_days: 49
+    repos_not_owned: 7
+    not_owned_basenames: 4
+    not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 48 active days in 90d — pass"
+  - "activity: 49 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "payme"
@@ -82,9 +82,9 @@ repos:
     description: "Personal finance tracking application."
     language: "Rust"
     topics: []
-    stars_fact: 389
+    stars_fact: 391
     first_seen: null
-    last_push: "2026-12-23"
+    last_push: "2026-12-31"
   - name: "gnucash-jammy"
     title: "gnucash-jammy"
     description: "GnuCash 5.16 built from the upstream release for Ubuntu 22.04 (amd64)"
@@ -129,6 +129,6 @@ repos:
 
 # cachebag
 
-218 pushes across 16 repositories on 48 active days in the last 90 days of public GitHub push activity.
+224 pushes across 17 repositories on 49 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cachebag

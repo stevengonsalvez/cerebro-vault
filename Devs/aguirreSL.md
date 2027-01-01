@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [14, 7, 3, 3, 13, 0, 0, 0, 0, 0, 0, 0, 19]
+pushes_per_week: [10, 0, 3, 5, 11, 0, 0, 0, 0, 0, 0, 0, 21]
 windows:
   "7d":
-    pushes: 19
-    distinct_repos: 3
-    active_days: 2
+    pushes: 21
+    distinct_repos: 5
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 19
-    distinct_repos: 3
-    active_days: 2
+    pushes: 21
+    distinct_repos: 5
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 59
-    distinct_repos: 4
+    pushes: 50
+    distinct_repos: 6
     active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.9167
-  repo_per_active_day: 0.3333
+  push_per_day: 4.1667
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.0000
-  basename_concentration: 0.2500
+  basename_concentration: 0.1667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 19
-    distinct_repos: 3
-    pushes_per_repo: 6.3333
-    active_days: 2
+    pushes: 21
+    distinct_repos: 5
+    pushes_per_repo: 4.2000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 19
-    distinct_repos: 3
-    pushes_per_repo: 6.3333
-    active_days: 2
+    pushes: 21
+    distinct_repos: 5
+    pushes_per_repo: 4.2000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 59
-    distinct_repos: 4
-    pushes_per_repo: 14.7500
+    pushes: 50
+    distinct_repos: 6
+    pushes_per_repo: 8.3333
     active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -77,6 +77,22 @@ reasons:
   - "activity: 12 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "cid5050-report"
+    title: "cid5050-report"
+    description: "Relatorio de testes do cid5050 (pagina gerada)"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-31"
+  - name: "wplacid"
+    title: "wplacid"
+    description: "small version of place"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-30"
   - name: "iceberg-cpp"
     title: "iceberg-cpp"
     description: "Iceberg: loudspeaker-based room auralization for auditory research, as a C++ library and a standalone app for macOS, Windows and Linux"
@@ -93,7 +109,7 @@ repos:
       - "vbap"
     stars_fact: 5
     first_seen: null
-    last_push: "2026-10-30"
+    last_push: "2026-12-28"
   - name: "Rekordbox_OBS_Reading"
     title: "Rekordbox_OBS_Reading"
     description: "read last song and track history"
@@ -123,26 +139,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-09"
-  - name: "renameTagMp3"
-    title: "renameTagMp3"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-11"
-  - name: "readGenreAi"
-    title: "readGenreAi"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-03-11"
 ---
 
 # aguirreSL
 
-59 pushes across 4 repositories on 12 active days in the last 90 days of public GitHub push activity.
+50 pushes across 6 repositories on 12 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/aguirreSL

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "b5590ec052a4f771"
-pushes_per_week: [423, 813, 599, 428, 135, 148, 139, 168, 482, 424, 304, 64, 2]
+pushes_per_week: [418, 849, 581, 401, 121, 132, 131, 259, 440, 504, 195, 34, 2]
 windows:
   "7d":
     pushes: 2
@@ -22,30 +22,30 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 944
+    pushes: 900
     distinct_repos: 4
-    active_days: 25
+    active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 4129
+    pushes: 4067
     distinct_repos: 23
-    active_days: 85
+    active_days: 84
     repos_not_owned: 15
     not_owned_basenames: 3
     not_owned_owners: 15
 automation:
   state: "clear"
-  push_per_day: 48.5765
-  repo_per_active_day: 0.2706
+  push_per_day: 48.4167
+  repo_per_active_day: 0.2738
   not_owned_ratio: 0.6522
   basename_concentration: 0.6087
   shapes:
     - "high_push_rate"
     - "fork_farm"
   shape_evidence:
-    - "48.58 pushes per active day over 90d (4129 pushes / 85 active days), above the 15 review line"
+    - "48.42 pushes per active day over 90d (4067 pushes / 84 active days), above the 15 review line"
     - "basename concentration 0.6087 (14 of 23 repos share one basename), 15 not owned across 3 basenames"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
@@ -75,24 +75,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 944
+    pushes: 900
     distinct_repos: 4
-    pushes_per_repo: 236.0000
-    active_days: 25
+    pushes_per_repo: 225.0000
+    active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 4129
+    pushes: 4067
     distinct_repos: 23
-    pushes_per_repo: 179.5217
-    active_days: 85
+    pushes_per_repo: 176.8261
+    active_days: 84
     repos_not_owned: 15
     not_owned_basenames: 3
     not_owned_owners: 15
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 85 active days in 90d — pass"
+  - "activity: 84 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "estella"
@@ -115,9 +115,17 @@ repos:
       - "webgl"
       - "webgpu"
       - "wechat-minigame"
-    stars_fact: 1366
+    stars_fact: 1374
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2026-12-27"
+  - name: "starwilds-privacy"
+    title: "starwilds-privacy"
+    description: "《异星旷野》隐私政策"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-31"
   - name: "estella-compiler"
     title: "estella-compiler"
     description: "Estella's AOT compiler: a typed TypeScript subset to C, through EIR and a reference interpreter. Engine-agnostic: an engine installs its facts."
@@ -153,18 +161,10 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-12-08"
-  - name: "homebrew-reasonix"
-    title: "homebrew-reasonix"
-    description: "Homebrew tap for Reasonix — the cache-first DeepSeek coding agent."
-    language: "Ruby"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-11-12"
 ---
 
 # esengine
 
-4129 pushes across 23 repositories on 85 active days in the last 90 days of public GitHub push activity.
+4067 pushes across 23 repositories on 84 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/esengine

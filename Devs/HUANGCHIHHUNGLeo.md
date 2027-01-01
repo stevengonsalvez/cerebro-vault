@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "f8a707d9ac993687"
-pushes_per_week: [0, 0, 0, 11, 0, 0, 0, 0, 0, 2, 2, 0, 2]
+pushes_per_week: [0, 0, 11, 0, 0, 0, 0, 0, 1, 1, 2, 0, 2]
 windows:
   "7d":
     pushes: 2
@@ -102,9 +102,25 @@ repos:
       - "video-analysis"
       - "video-understanding"
       - "whisper"
-    stars_fact: 2467
+    stars_fact: 2504
     first_seen: "2026-07-03T06:00:07.569198+00:00"
-    last_push: "2026-12-15"
+    last_push: "2026-12-31"
+  - name: "RehabMate"
+    title: "RehabMate"
+    description: "復健幫手 — a tiny 3D body pain-mapping tool for rehab clinics: patients tap where it hurts, doctors get a clean list. One HTML file, three.js, no build."
+    language: "JavaScript"
+    topics:
+      - "3d"
+      - "healthcare"
+      - "medical"
+      - "pain-management"
+      - "physiotherapy"
+      - "rehabilitation"
+      - "three-js"
+      - "webgl"
+    stars_fact: 10
+    first_seen: null
+    last_push: "2026-11-02"
   - name: "solar-atlas-gesture"
     title: "solar-atlas-gesture"
     description: "Pinch from Saturn until the Solar System becomes a dot — then keep going, to the nearby stars, the Milky Way and the Local Group. A hand-gesture browser atlas: MediaPipe + Three.js, NASA data, EN/中文. Works with mouse or a camera-free tour too."
@@ -158,22 +174,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-04-08"
-  - name: "RehabMate"
-    title: "RehabMate"
-    description: "復健幫手 — a tiny 3D body pain-mapping tool for rehab clinics: patients tap where it hurts, doctors get a clean list. One HTML file, three.js, no build."
-    language: "JavaScript"
-    topics:
-      - "3d"
-      - "healthcare"
-      - "medical"
-      - "pain-management"
-      - "physiotherapy"
-      - "rehabilitation"
-      - "three-js"
-      - "webgl"
-    stars_fact: 9
-    first_seen: null
-    last_push: "2026-11-02"
   - name: "second-look"
     title: "second-look"
     description: "Alexa+ follows a cooking video with you, hands-free, because it actually watched the video. MCP server (Streamable HTTP, spec 2025-11-25) + simulated Alexa+ screen + Strands agent."

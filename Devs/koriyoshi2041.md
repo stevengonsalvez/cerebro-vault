@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [13, 9, 7, 24, 3, 4, 0, 0, 0, 0, 2, 2, 3]
+pushes_per_week: [12, 9, 9, 22, 5, 2, 0, 0, 0, 0, 3, 1, 3]
 windows:
   "7d":
     pushes: 3
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 67
-    distinct_repos: 18
-    active_days: 25
+    pushes: 66
+    distinct_repos: 17
+    active_days: 24
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.6800
-  repo_per_active_day: 0.7200
-  not_owned_ratio: 0.1667
-  basename_concentration: 0.0556
+  push_per_day: 2.7500
+  repo_per_active_day: 0.7083
+  not_owned_ratio: 0.1765
+  basename_concentration: 0.0588
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 67
-    distinct_repos: 18
-    pushes_per_repo: 3.7222
-    active_days: 25
+    pushes: 66
+    distinct_repos: 17
+    pushes_per_repo: 3.8824
+    active_days: 24
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "bigdata-review"
@@ -164,6 +164,6 @@ repos:
 
 # koriyoshi2041
 
-67 pushes across 18 repositories on 25 active days in the last 90 days of public GitHub push activity.
+66 pushes across 17 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/koriyoshi2041

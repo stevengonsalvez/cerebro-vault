@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [1, 1, 3, 51, 46, 1, 4, 56, 18, 27, 31, 8, 32]
+pushes_per_week: [1, 2, 2, 54, 44, 0, 6, 57, 15, 39, 27, 0, 36]
 windows:
   "7d":
-    pushes: 32
+    pushes: 36
     distinct_repos: 3
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 105
+    pushes: 108
     distinct_repos: 13
     active_days: 16
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 279
+    pushes: 283
     distinct_repos: 27
     active_days: 44
     repos_not_owned: 8
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 6.3409
+  push_per_day: 6.4318
   repo_per_active_day: 0.6136
   not_owned_ratio: 0.2963
   basename_concentration: 0.0741
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 32
+    pushes: 36
     distinct_repos: 3
-    pushes_per_repo: 10.6667
+    pushes_per_repo: 12.0000
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 105
+    pushes: 108
     distinct_repos: 13
-    pushes_per_repo: 8.0769
+    pushes_per_repo: 8.3077
     active_days: 16
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 279
+    pushes: 283
     distinct_repos: 27
-    pushes_per_repo: 10.3333
+    pushes_per_repo: 10.4815
     active_days: 44
     repos_not_owned: 8
     not_owned_basenames: 7
@@ -140,6 +140,6 @@ repos:
 
 # rakyll
 
-279 pushes across 27 repositories on 44 active days in the last 90 days of public GitHub push activity.
+283 pushes across 27 repositories on 44 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rakyll

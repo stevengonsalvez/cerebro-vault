@@ -15,7 +15,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "234088bc43763aa2"
   - "2d5fceaeaafe1429"
@@ -24,35 +24,35 @@ provenance:
   - "635453fe3b6ecc12"
   - "c489e6fb5febf2ab"
   - "dae9f02535f7c22f"
-pushes_per_week: [0, 0, 0, 0, 3, 2, 8, 53, 19, 44, 20, 11, 44]
+pushes_per_week: [0, 0, 0, 1, 2, 2, 9, 59, 12, 50, 14, 33, 33]
 windows:
   "7d":
-    pushes: 49
-    distinct_repos: 38
+    pushes: 46
+    distinct_repos: 32
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 122
-    distinct_repos: 50
+    pushes: 132
+    distinct_repos: 53
     active_days: 20
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 204
-    distinct_repos: 69
-    active_days: 40
+    pushes: 215
+    distinct_repos: 71
+    active_days: 41
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.1000
-  repo_per_active_day: 1.7250
-  not_owned_ratio: 0.0580
-  basename_concentration: 0.0290
+  push_per_day: 5.2439
+  repo_per_active_day: 1.7317
+  not_owned_ratio: 0.0563
+  basename_concentration: 0.0282
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -61,32 +61,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 49
-    distinct_repos: 38
-    pushes_per_repo: 1.2895
+    pushes: 46
+    distinct_repos: 32
+    pushes_per_repo: 1.4375
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 122
-    distinct_repos: 50
-    pushes_per_repo: 2.4400
+    pushes: 132
+    distinct_repos: 53
+    pushes_per_repo: 2.4906
     active_days: 20
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 204
-    distinct_repos: 69
-    pushes_per_repo: 2.9565
-    active_days: 40
+    pushes: 215
+    distinct_repos: 71
+    pushes_per_repo: 3.0282
+    active_days: 41
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 reasons:
   - "provenance: 7 vault signal(s) — pass"
-  - "activity: 40 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "leaderboard-aggregation-companion"
@@ -153,6 +153,6 @@ repos:
 
 # thejesh23
 
-204 pushes across 69 repositories on 40 active days in the last 90 days of public GitHub push activity.
+215 pushes across 71 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/thejesh23

@@ -9,28 +9,28 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [14, 35, 2, 1, 9, 4, 17, 6, 13, 1, 5, 9, 13]
+pushes_per_week: [13, 33, 1, 2, 9, 4, 17, 6, 12, 1, 9, 14, 5]
 windows:
   "7d":
-    pushes: 14
-    distinct_repos: 3
+    pushes: 9
+    distinct_repos: 2
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 36
-    distinct_repos: 7
+    pushes: 31
+    distinct_repos: 6
     active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 129
+    pushes: 126
     distinct_repos: 13
     active_days: 47
     repos_not_owned: 0
@@ -38,7 +38,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.7447
+  push_per_day: 2.6809
   repo_per_active_day: 0.2766
   not_owned_ratio: 0.0000
   basename_concentration: 0.0769
@@ -50,25 +50,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 14
-    distinct_repos: 3
-    pushes_per_repo: 4.6667
+    pushes: 9
+    distinct_repos: 2
+    pushes_per_repo: 4.5000
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 36
-    distinct_repos: 7
-    pushes_per_repo: 5.1429
+    pushes: 31
+    distinct_repos: 6
+    pushes_per_repo: 5.1667
     active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 129
+    pushes: 126
     distinct_repos: 13
-    pushes_per_repo: 9.9231
+    pushes_per_repo: 9.6923
     active_days: 47
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -146,6 +146,6 @@ repos:
 
 # montjeffrey
 
-129 pushes across 13 repositories on 47 active days in the last 90 days of public GitHub push activity.
+126 pushes across 13 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/montjeffrey

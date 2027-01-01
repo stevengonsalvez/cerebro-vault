@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "9b860e389365bd38"
 pushes_per_week: [2, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 2, 0]
@@ -77,14 +77,6 @@ reasons:
   - "activity: 5 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "kangarooking-skills"
-    title: "kangarooking-skills"
-    description: "My custom AI Agent skills"
-    language: "Python"
-    topics: []
-    stars_fact: 798
-    first_seen: null
-    last_push: "2026-11-17"
   - name: "cangjie-skill"
     title: "cangjie-skill"
     description: "把书、长视频、播客等高价值内容蒸馏成可执行的 Agent Skills（Distill high-value content from books, long-form videos, podcasts, and more into executable Agent Skills）"
@@ -98,57 +90,70 @@ repos:
       - "prompt-engineering"
       - "skill-generator"
       - "templates"
-    stars_fact: 13923
+    stars_fact: 14101
     first_seen: "2026-07-17T06:00:07.124682+00:00"
     last_push: "2026-12-20"
-  - name: "buffett-letters-skill"
-    title: "buffett-letters-skill"
-    description: "An AI skill pack for value investing, capital allocation, and behavioral discipline, distilled from Warren Buffett's 60+ years of shareholder letters."
+  - name: "director-skills"
+    title: "director-skills"
+    description: "导演Skill：面向 AI 视频创作的开源 Agent Skills | Director Skills: Open-source Agent Skills for AI video creation."
+    language: "Python"
+    topics:
+      - "agent-skills"
+      - "ai-video"
+      - "claude-code"
+      - "codex"
+      - "filmmaking"
+      - "video-generation"
+    stars_fact: 430
+    first_seen: null
+    last_push: "2026-10-20"
+  - name: "promo-creator-skills"
+    title: "promo-creator-skills"
+    description: "产品宣传视频创作 Skills：从产品判断、分镜、素材、HyperFrames 剪辑到 BGM 设计的完整 Agent 工作流"
+    language: "Python"
+    topics:
+      - "agent-skills"
+      - "bgm"
+      - "codex"
+      - "hyperframes"
+      - "product-video"
+      - "promo-video"
+    stars_fact: 136
+    first_seen: null
+    last_push: "2026-05-12"
+  - name: "agnes-free-model-skills"
+    title: "agnes-free-model-skills"
+    description: "Agnes AI 免费文本、图片、视频模型的 Codex/Agent Skills"
+    language: "Python"
+    topics: []
+    stars_fact: 204
+    first_seen: null
+    last_push: "2026-06-01"
+  - name: "huangdi-neijing-skill"
+    title: "huangdi-neijing-skill"
+    description: "把《黄帝内经》中的方法论蒸馏成 22 个可执行的 AI skill 工具包（素问12+灵枢10）"
+    language: null
+    topics: []
+    stars_fact: 51
+    first_seen: null
+    last_push: "2026-04-18"
+  - name: "copywriters-handbook-skill"
+    title: "copywriters-handbook-skill"
+    description: "把《文案创作完全手册》的销售型文案方法蒸馏成 12 个可执行的 AI skill 工具包"
     language: null
     topics:
       - "agent-workflows"
       - "ai-skills"
-      - "berkshire-hathaway"
       - "book-to-skill"
-      - "capital-allocation"
-      - "decision-making"
-      - "value-investing"
-      - "warren-buffett"
-    stars_fact: 126
+      - "cangjie-skill"
+      - "copywriting"
+      - "direct-response"
+      - "headlines"
+      - "marketing"
+      - "sales-copy"
+    stars_fact: 42
     first_seen: null
-    last_push: "2026-04-17"
-  - name: "poor-charlies-almanack-skill"
-    title: "poor-charlies-almanack-skill"
-    description: "An AI skill pack for decision-making, investing, and better judgment, distilled into reusable reasoning modules."
-    language: null
-    topics:
-      - "agent-workflows"
-      - "ai-skills"
-      - "book-to-skill"
-      - "charlie-munger"
-      - "cognitive-bias"
-      - "decision-making"
-      - "investing"
-      - "mental-models"
-    stars_fact: 55
-    first_seen: null
-    last_push: "2026-04-17"
-  - name: "mobileclaw"
-    title: "mobileclaw"
-    description: "🦞 MobileClaw — 带眼睛的龙虾对讲机 | Multimodal voice+vision walkie-talkie for OpenClaw AI agents. iOS & Android."
-    language: "TypeScript"
-    topics: []
-    stars_fact: 108
-    first_seen: null
-    last_push: "2026-04-06"
-  - name: "lookout"
-    title: "lookout"
-    description: "用语音给 Mac 上的 AI 助手派活、追问进度、听取结果。A voice companion for Codex, Claude Code, Antigravity, OpenCode, Cursor, Muse and Grok Bot on macOS."
-    language: "Swift"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-23"
+    last_push: "2026-05-03"
 ---
 
 # kangarooking

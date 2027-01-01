@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [116, 39, 11, 13, 8, 2, 4, 12, 4, 61, 58, 41, 19]
+pushes_per_week: [126, 38, 6, 9, 8, 2, 10, 6, 11, 67, 55, 32, 19]
 windows:
   "7d":
-    pushes: 19
-    distinct_repos: 2
+    pushes: 20
+    distinct_repos: 3
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
     pushes: 180
-    distinct_repos: 10
-    active_days: 24
+    distinct_repos: 9
+    active_days: 23
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
   "90d":
-    pushes: 388
+    pushes: 389
     distinct_repos: 17
     active_days: 56
     repos_not_owned: 4
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 6.9286
+  push_per_day: 6.9464
   repo_per_active_day: 0.3036
   not_owned_ratio: 0.2353
   basename_concentration: 0.2353
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 19
-    distinct_repos: 2
-    pushes_per_repo: 9.5000
+    pushes: 20
+    distinct_repos: 3
+    pushes_per_repo: 6.6667
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
     pushes: 180
-    distinct_repos: 10
-    pushes_per_repo: 18.0000
-    active_days: 24
+    distinct_repos: 9
+    pushes_per_repo: 20.0000
+    active_days: 23
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
   "90d":
-    pushes: 388
+    pushes: 389
     distinct_repos: 17
-    pushes_per_repo: 22.8235
+    pushes_per_repo: 22.8824
     active_days: 56
     repos_not_owned: 4
     not_owned_basenames: 2
@@ -100,9 +100,17 @@ repos:
       - "testflight"
       - "windows"
       - "xcode"
-    stars_fact: 285
+    stars_fact: 313
     first_seen: null
-    last_push: "2026-12-23"
+    last_push: "2026-12-31"
+  - name: "human-lsp"
+    title: "human-lsp"
+    description: "Structural readability diagnostics for humans and coding agents"
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-30"
   - name: "evidence"
     title: "evidence"
     description: "Reactive facts, scoped effects and opt-in provenance for Dart."
@@ -110,7 +118,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-23"
+    last_push: "2026-12-29"
   - name: "agy-openai"
     title: "agy-openai"
     description: "Use your ChatGPT plan in Antigravity CLI with native tool calls, streaming and OAuth. No binary patching."
@@ -154,23 +162,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-07"
-  - name: "jcode-maki-migrator"
-    title: "jcode-maki-migrator"
-    description: "Move local session history between Maki and Jcode with a Rust CLI"
-    language: "Rust"
-    topics:
-      - "cli"
-      - "jcode"
-      - "maki"
-      - "migration"
-      - "rust"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-01"
 ---
 
 # arxdeus
 
-388 pushes across 17 repositories on 56 active days in the last 90 days of public GitHub push activity.
+389 pushes across 17 repositories on 56 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/arxdeus

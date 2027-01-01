@@ -9,37 +9,37 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [90, 99, 55, 49, 17, 3, 0, 10, 10, 3, 0, 22, 27]
+pushes_per_week: [91, 99, 48, 48, 19, 1, 3, 13, 4, 3, 1, 25, 24]
 windows:
   "7d":
-    pushes: 29
+    pushes: 27
     distinct_repos: 1
-    active_days: 7
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 52
+    pushes: 53
     distinct_repos: 3
     active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 385
+    pushes: 379
     distinct_repos: 11
-    active_days: 52
+    active_days: 51
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 7.4038
-  repo_per_active_day: 0.2115
+  push_per_day: 7.4314
+  repo_per_active_day: 0.2157
   not_owned_ratio: 0.0000
   basename_concentration: 0.0909
   shapes: []
@@ -50,32 +50,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 29
+    pushes: 27
     distinct_repos: 1
-    pushes_per_repo: 29.0000
-    active_days: 7
+    pushes_per_repo: 27.0000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 52
+    pushes: 53
     distinct_repos: 3
-    pushes_per_repo: 17.3333
+    pushes_per_repo: 17.6667
     active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 385
+    pushes: 379
     distinct_repos: 11
-    pushes_per_repo: 35.0000
-    active_days: 52
+    pushes_per_repo: 34.4545
+    active_days: 51
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 52 active days in 90d — pass"
+  - "activity: 51 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "DefenseLoop"
@@ -85,7 +85,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2026-12-30"
   - name: "zero-to-serve"
     title: "zero-to-serve"
     description: "Kubernetes 기반 서버리스 LLM 추론 플랫폼 구축 및 운영 실험 (KServe, llm-d, KEDA, Kueue)"
@@ -130,6 +130,6 @@ repos:
 
 # gumwoo
 
-385 pushes across 11 repositories on 52 active days in the last 90 days of public GitHub push activity.
+379 pushes across 11 repositories on 51 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/gumwoo

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [12, 17, 15, 19, 18, 2, 1, 5, 3, 0, 0, 0, 0]
+pushes_per_week: [16, 18, 13, 28, 5, 3, 2, 3, 3, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 92
+    pushes: 91
     distinct_repos: 1
-    active_days: 31
+    active_days: 30
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.9677
-  repo_per_active_day: 0.0323
+  push_per_day: 3.0333
+  repo_per_active_day: 0.0333
   not_owned_ratio: 0.0000
   basename_concentration: 1.0000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 92
+    pushes: 91
     distinct_repos: 1
-    pushes_per_repo: 92.0000
-    active_days: 31
+    pushes_per_repo: 91.0000
+    active_days: 30
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 31 active days in 90d — pass"
+  - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "agent-sandbox-trial"
@@ -89,6 +89,6 @@ repos:
 
 # shrutiyam-glitch
 
-92 pushes across 1 repository on 31 active days in the last 90 days of public GitHub push activity.
+91 pushes across 1 repository on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/shrutiyam-glitch

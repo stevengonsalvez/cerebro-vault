@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [86, 17, 78, 45, 4, 0, 0, 10, 4, 0, 4, 2, 0]
+pushes_per_week: [79, 21, 80, 39, 4, 0, 0, 11, 3, 0, 4, 2, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
-    distinct_repos: 4
-    active_days: 4
+    pushes: 7
+    distinct_repos: 5
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 250
-    distinct_repos: 27
+    pushes: 244
+    distinct_repos: 26
     active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 10.4167
-  repo_per_active_day: 1.1250
+  push_per_day: 10.1667
+  repo_per_active_day: 1.0833
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0370
+  basename_concentration: 0.0385
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 6
-    distinct_repos: 4
-    pushes_per_repo: 1.5000
-    active_days: 4
+    pushes: 7
+    distinct_repos: 5
+    pushes_per_repo: 1.4000
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 250
-    distinct_repos: 27
-    pushes_per_repo: 9.2593
+    pushes: 244
+    distinct_repos: 26
+    pushes_per_repo: 9.3846
     active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -77,6 +77,38 @@ reasons:
   - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "reborn-final-day"
+    title: "reborn-final-day"
+    description: "重生：期末前一天 —— 文字选择类校园 HTML 小游戏"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-30"
+  - name: "qingyou"
+    title: "qingyou"
+    description: "青柚集市 · 网页制作与网站建设课程实践电商网站（演示站点）"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-28"
+  - name: "fuzhou-campus-3d"
+    title: "fuzhou-campus-3d"
+    description: "福州软件职业技术学院 校园 3D 漫游 · 纯前端 three.js 原型"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "grok-switch-extention"
+    title: "grok-switch-extention"
+    description: "A Chrome Extension for Switching Grok Accounts"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 10
+    first_seen: null
+    last_push: "2026-08-12"
   - name: "jiewu"
     title: "jiewu"
     description: null
@@ -93,42 +125,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-22"
-  - name: "smart-farm-twin"
-    title: "smart-farm-twin"
-    description: "智慧农业·数字孪生大屏 (Vue3 + Three.js)"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-23"
-  - name: "chengyu"
-    title: "chengyu"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-21"
-  - name: "KFC_HTML"
-    title: "KFC_HTML"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-21"
-  - name: "attendance-system-guide"
-    title: "attendance-system-guide"
-    description: "基于 Spring Boot 的中小企业员工考勤管理系统 · 零基础图解讲解站（Notion 风格静态页面）"
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-18"
 ---
 
 # 1parado
 
-250 pushes across 27 repositories on 24 active days in the last 90 days of public GitHub push activity.
+244 pushes across 26 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/1parado

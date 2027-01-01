@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [31, 40, 12, 131, 43, 50, 65, 30, 34, 138, 29, 48, 31]
+pushes_per_week: [37, 34, 26, 148, 10, 74, 47, 27, 42, 139, 20, 58, 25]
 windows:
   "7d":
-    pushes: 42
+    pushes: 36
     distinct_repos: 2
     active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 270
+    pushes: 268
     distinct_repos: 16
     active_days: 30
     repos_not_owned: 15
     not_owned_basenames: 6
     not_owned_owners: 11
   "90d":
-    pushes: 682
+    pushes: 687
     distinct_repos: 24
     active_days: 82
     repos_not_owned: 20
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 16
 automation:
   state: "clear"
-  push_per_day: 8.3171
+  push_per_day: 8.3780
   repo_per_active_day: 0.2927
   not_owned_ratio: 0.8333
   basename_concentration: 0.5833
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 42
+    pushes: 36
     distinct_repos: 2
-    pushes_per_repo: 21.0000
+    pushes_per_repo: 18.0000
     active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 270
+    pushes: 268
     distinct_repos: 16
-    pushes_per_repo: 16.8750
+    pushes_per_repo: 16.7500
     active_days: 30
     repos_not_owned: 15
     not_owned_basenames: 6
     not_owned_owners: 11
   "90d":
-    pushes: 682
+    pushes: 687
     distinct_repos: 24
-    pushes_per_repo: 28.4167
+    pushes_per_repo: 28.6250
     active_days: 82
     repos_not_owned: 20
     not_owned_basenames: 7
@@ -129,6 +129,6 @@ repos:
 
 # simonklee
 
-682 pushes across 24 repositories on 82 active days in the last 90 days of public GitHub push activity.
+687 pushes across 24 repositories on 82 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/simonklee

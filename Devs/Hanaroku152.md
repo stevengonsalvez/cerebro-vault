@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 15, 57, 18]
+pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 25, 50, 17]
 windows:
   "7d":
     pushes: 19
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 90
+    pushes: 92
     distinct_repos: 8
-    active_days: 13
+    active_days: 14
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 90
+    pushes: 92
     distinct_repos: 8
-    active_days: 13
+    active_days: 14
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.9231
-  repo_per_active_day: 0.6154
+  push_per_day: 6.5714
+  repo_per_active_day: 0.5714
   not_owned_ratio: 0.1250
   basename_concentration: 0.1250
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 90
+    pushes: 92
     distinct_repos: 8
-    pushes_per_repo: 11.2500
-    active_days: 13
+    pushes_per_repo: 11.5000
+    active_days: 14
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 90
+    pushes: 92
     distinct_repos: 8
-    pushes_per_repo: 11.2500
-    active_days: 13
+    pushes_per_repo: 11.5000
+    active_days: 14
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 13 active days in 90d — pass"
+  - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "EchoFrame"
@@ -141,6 +141,6 @@ repos:
 
 # Hanaroku152
 
-90 pushes across 8 repositories on 13 active days in the last 90 days of public GitHub push activity.
+92 pushes across 8 repositories on 14 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Hanaroku152

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [33, 69, 14, 11, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [33, 77, 9, 6, 0, 0, 0, 0, 0, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 128
+    pushes: 126
     distinct_repos: 2
-    active_days: 20
+    active_days: 18
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.4000
-  repo_per_active_day: 0.1000
+  push_per_day: 7.0000
+  repo_per_active_day: 0.1111
   not_owned_ratio: 0.5000
   basename_concentration: 0.5000
   shapes: []
@@ -65,18 +65,38 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 128
+    pushes: 126
     distinct_repos: 2
-    pushes_per_repo: 64.0000
-    active_days: 20
+    pushes_per_repo: 63.0000
+    active_days: 18
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "wd-smart-reader"
+    title: "wd-smart-reader"
+    description: "macOS CLI tool for reading SMART data from WD external drives (MyBook, Elements) via SES diagnostic pages. Works on Apple Silicon, no kernel extensions needed."
+    language: "Objective-C"
+    topics:
+      - "apple-silicon"
+      - "cli"
+      - "disk-health"
+      - "hard-drive"
+      - "macos"
+      - "mybook"
+      - "scsi"
+      - "ses"
+      - "smart"
+      - "smart-monitoring"
+      - "wd"
+      - "western-digital"
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-09-07"
   - name: "strix-rdma"
     title: "strix-rdma"
     description: "General RDMA transport between two Strix Halo hosts over Thunderbolt/USB4 NHI DMA rings: a native software-verbs provider with a zero-copy data plane, plus the USB4STREAM backport it builds on"
@@ -142,18 +162,10 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-07"
-  - name: "jyatesdotdev-frontend"
-    title: "jyatesdotdev-frontend"
-    description: "React SPA frontend for jyates.dev"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-10"
 ---
 
 # jyatesdotdev
 
-128 pushes across 2 repositories on 20 active days in the last 90 days of public GitHub push activity.
+126 pushes across 2 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jyatesdotdev

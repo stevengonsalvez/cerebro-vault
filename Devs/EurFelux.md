@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [7, 2, 9, 21, 23, 6, 0, 0, 4, 23, 59, 13, 3]
+pushes_per_week: [5, 2, 11, 32, 10, 6, 0, 0, 4, 23, 65, 7, 3]
 windows:
   "7d":
     pushes: 3
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 170
-    distinct_repos: 6
+    pushes: 168
+    distinct_repos: 5
     active_days: 35
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.8571
-  repo_per_active_day: 0.1714
-  not_owned_ratio: 0.1667
-  basename_concentration: 0.1667
+  push_per_day: 4.8000
+  repo_per_active_day: 0.1429
+  not_owned_ratio: 0.2000
+  basename_concentration: 0.2000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 170
-    distinct_repos: 6
-    pushes_per_repo: 28.3333
+    pushes: 168
+    distinct_repos: 5
+    pushes_per_repo: 33.6000
     active_days: 35
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -100,7 +100,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-21"
+    last_push: "2026-12-30"
   - name: "Lyrisland"
     title: "Lyrisland"
     description: "A macOS Dynamic Island-style floating widget that displays real-time synced lyrics for Spotify. No login required."
@@ -113,7 +113,7 @@ repos:
       - "spotify"
     stars_fact: 15
     first_seen: null
-    last_push: "2026-12-21"
+    last_push: "2026-12-30"
   - name: "github-drafts"
     title: "github-drafts"
     description: "Product and design drafts attached to GitHub pull requests and issues"
@@ -142,6 +142,6 @@ repos:
 
 # EurFelux
 
-170 pushes across 6 repositories on 35 active days in the last 90 days of public GitHub push activity.
+168 pushes across 5 repositories on 35 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/EurFelux

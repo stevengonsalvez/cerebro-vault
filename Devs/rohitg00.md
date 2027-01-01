@@ -11,28 +11,28 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "4138778ebbc75ba6"
   - "7b553354eb544407"
-pushes_per_week: [48, 97, 137, 48, 49, 71, 10, 7, 17, 79, 108, 121, 129]
+pushes_per_week: [54, 95, 141, 30, 58, 65, 7, 12, 15, 78, 130, 99, 153]
 windows:
   "7d":
-    pushes: 131
+    pushes: 155
     distinct_repos: 24
     active_days: 7
     repos_not_owned: 18
     not_owned_basenames: 1
     not_owned_owners: 18
   "30d":
-    pushes: 437
+    pushes: 463
     distinct_repos: 40
-    active_days: 26
+    active_days: 27
     repos_not_owned: 20
     not_owned_basenames: 1
     not_owned_owners: 20
   "90d":
-    pushes: 921
+    pushes: 937
     distinct_repos: 57
     active_days: 73
     repos_not_owned: 29
@@ -40,7 +40,7 @@ windows:
     not_owned_owners: 29
 automation:
   state: "clear"
-  push_per_day: 12.6164
+  push_per_day: 12.8356
   repo_per_active_day: 0.7808
   not_owned_ratio: 0.5088
   basename_concentration: 0.4561
@@ -52,25 +52,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 131
+    pushes: 155
     distinct_repos: 24
-    pushes_per_repo: 5.4583
+    pushes_per_repo: 6.4583
     active_days: 7
     repos_not_owned: 18
     not_owned_basenames: 1
     not_owned_owners: 18
   "30d":
-    pushes: 437
+    pushes: 463
     distinct_repos: 40
-    pushes_per_repo: 10.9250
-    active_days: 26
+    pushes_per_repo: 11.5750
+    active_days: 27
     repos_not_owned: 20
     not_owned_basenames: 1
     not_owned_owners: 20
   "90d":
-    pushes: 921
+    pushes: 937
     distinct_repos: 57
-    pushes_per_repo: 16.1579
+    pushes_per_repo: 16.4386
     active_days: 73
     repos_not_owned: 29
     not_owned_basenames: 2
@@ -104,9 +104,9 @@ repos:
       - "orca-plugin"
       - "pi"
       - "rex-plugin"
-    stars_fact: 31080
+    stars_fact: 31225
     first_seen: null
-    last_push: "2026-12-23"
+    last_push: "2026-12-31"
   - name: "ai-engineering-from-scratch"
     title: "ai-engineering-from-scratch"
     description: "Learn AI Engineering! Learn it. Build it. Ship it for others."
@@ -132,9 +132,9 @@ repos:
       - "rust"
       - "tutorial"
       - "typescript"
-    stars_fact: 84024
+    stars_fact: 84804
     first_seen: "2026-07-21T06:00:01.973180+00:00"
-    last_push: "2026-12-23"
+    last_push: "2026-12-31"
   - name: "awesome-claude-code-toolkit"
     title: "awesome-claude-code-toolkit"
     description: "A toolkit and curated directory for Claude Code: 317 plugins, 136 agents, 42 curated + 156 community skills, 42 commands, 20 hooks, 15 rules, 7 templates, 17 MCP configs, 122 companion apps, and 166 ecosystem tools."
@@ -154,42 +154,61 @@ repos:
       - "model-context-protocol"
       - "plugins"
       - "skills"
-    stars_fact: 2934
+    stars_fact: 2967
     first_seen: null
-    last_push: "2026-12-21"
-  - name: "kubectl-mcp-server"
-    title: "kubectl-mcp-server"
-    description: "Published in CNCF Landscape: A MCP server for Kubernetes."
-    language: "Python"
+    last_push: "2026-12-31"
+  - name: "pro-workflow"
+    title: "pro-workflow"
+    description: "Claude Code learns from your corrections: self-correcting memory that compounds over 50+ sessions. Context engineering, parallel worktrees, agent teams, and 17 battle-tested skills."
+    language: "JavaScript"
     topics:
-      - "ai"
-      - "deployment"
+      - "agent-orchestration"
+      - "ai-agents"
+      - "ai-coding"
+      - "ai-workflow"
+      - "claude"
+      - "claude-code"
+      - "claude-code-plugin"
+      - "claude-code-skills"
+      - "claude-skills"
+      - "codex"
+      - "context-engineering"
+      - "cursor"
+      - "developer-tools"
+      - "gemini-cli"
+      - "hooks"
+      - "productivity"
+      - "self-correction"
+      - "workflow"
+      - "worktrees"
+    stars_fact: 2998
+    first_seen: null
+    last_push: "2026-12-27"
+  - name: "k8sgames"
+    title: "k8sgames"
+    description: "Learn Kubernetes by playing. Deploy pods, fix CrashLoopBackOff, type real kubectl commands: 3D browser game, no install needed."
+    language: "JavaScript"
+    topics:
+      - "browser-game"
+      - "cka"
+      - "cloud-native"
+      - "containers"
       - "devops"
-      - "genai"
+      - "education"
+      - "games"
+      - "gamification"
+      - "k8s"
+      - "k8sgames"
+      - "kubectl"
       - "kubernetes"
-      - "kubernetes-cluster"
-      - "kubernetes-tools"
-      - "llms"
-      - "mcp"
-      - "mcp-server"
-      - "npm"
-      - "pypi"
-    stars_fact: 979
+      - "kubernetes-learning"
+      - "learning"
+      - "simulation"
+      - "sre"
+      - "threejs"
+    stars_fact: 1542
     first_seen: null
-    last_push: "2026-12-16"
-  - name: "CreateMVP"
-    title: "CreateMVP"
-    description: "Create MVPs with AI in seconds"
-    language: "TypeScript"
-    topics:
-      - "ai"
-      - "genai"
-      - "idea-to-code"
-      - "llms"
-      - "mvp"
-    stars_fact: 652
-    first_seen: null
-    last_push: "2025-06-09"
+    last_push: "2026-04-28"
   - name: "awesome-claude-design"
     title: "awesome-claude-design"
     description: "Claude Design DESIGN.md prompts by aesthetic family, remix recipes, skills, video teardowns, X signal, honest community takes."
@@ -204,13 +223,13 @@ repos:
       - "claude-skills"
       - "design-md"
       - "design-system"
-    stars_fact: 1299
+    stars_fact: 1310
     first_seen: null
     last_push: "2026-04-23"
 ---
 
 # rohitg00
 
-921 pushes across 57 repositories on 73 active days in the last 90 days of public GitHub push activity.
+937 pushes across 57 repositories on 73 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rohitg00

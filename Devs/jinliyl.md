@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [60, 72, 38, 54, 11, 14, 15, 25, 32, 21, 28, 54, 94]
+pushes_per_week: [50, 84, 26, 50, 12, 12, 23, 21, 30, 25, 24, 112, 40]
 windows:
   "7d":
-    pushes: 100
-    distinct_repos: 7
+    pushes: 95
+    distinct_repos: 9
     active_days: 7
-    repos_not_owned: 6
-    not_owned_basenames: 5
+    repos_not_owned: 8
+    not_owned_basenames: 7
     not_owned_owners: 3
   "30d":
     pushes: 221
-    distinct_repos: 9
+    distinct_repos: 11
     active_days: 26
-    repos_not_owned: 7
-    not_owned_basenames: 6
+    repos_not_owned: 9
+    not_owned_basenames: 8
     not_owned_owners: 3
   "90d":
-    pushes: 518
-    distinct_repos: 20
+    pushes: 509
+    distinct_repos: 22
     active_days: 75
-    repos_not_owned: 15
-    not_owned_basenames: 7
+    repos_not_owned: 17
+    not_owned_basenames: 9
     not_owned_owners: 9
 automation:
   state: "clear"
-  push_per_day: 6.9067
-  repo_per_active_day: 0.2667
-  not_owned_ratio: 0.7500
-  basename_concentration: 0.4000
+  push_per_day: 6.7867
+  repo_per_active_day: 0.2933
+  not_owned_ratio: 0.7727
+  basename_concentration: 0.3636
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,28 +49,28 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 100
-    distinct_repos: 7
-    pushes_per_repo: 14.2857
+    pushes: 95
+    distinct_repos: 9
+    pushes_per_repo: 10.5556
     active_days: 7
-    repos_not_owned: 6
-    not_owned_basenames: 5
+    repos_not_owned: 8
+    not_owned_basenames: 7
     not_owned_owners: 3
   "30d":
     pushes: 221
-    distinct_repos: 9
-    pushes_per_repo: 24.5556
+    distinct_repos: 11
+    pushes_per_repo: 20.0909
     active_days: 26
-    repos_not_owned: 7
-    not_owned_basenames: 6
+    repos_not_owned: 9
+    not_owned_basenames: 8
     not_owned_owners: 3
   "90d":
-    pushes: 518
-    distinct_repos: 20
-    pushes_per_repo: 25.9000
+    pushes: 509
+    distinct_repos: 22
+    pushes_per_repo: 23.1364
     active_days: 75
-    repos_not_owned: 15
-    not_owned_basenames: 7
+    repos_not_owned: 17
+    not_owned_basenames: 9
     not_owned_owners: 9
 reasons:
   - "provenance: 1 vault signal(s) — pass"
@@ -129,6 +129,6 @@ repos:
 
 # jinliyl
 
-518 pushes across 20 repositories on 75 active days in the last 90 days of public GitHub push activity.
+509 pushes across 22 repositories on 75 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jinliyl

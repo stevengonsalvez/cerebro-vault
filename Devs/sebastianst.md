@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [62, 50, 24, 17, 3, 18, 28, 18, 24, 6, 3, 0, 0]
+pushes_per_week: [63, 47, 23, 15, 2, 21, 31, 12, 24, 9, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 31
+    pushes: 28
     distinct_repos: 5
-    active_days: 7
+    active_days: 6
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 253
+    pushes: 247
     distinct_repos: 10
-    active_days: 46
+    active_days: 45
     repos_not_owned: 8
     not_owned_basenames: 7
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 5.5000
-  repo_per_active_day: 0.2174
+  push_per_day: 5.4889
+  repo_per_active_day: 0.2222
   not_owned_ratio: 0.8000
   basename_concentration: 0.2000
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 31
+    pushes: 28
     distinct_repos: 5
-    pushes_per_repo: 6.2000
-    active_days: 7
+    pushes_per_repo: 5.6000
+    active_days: 6
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 253
+    pushes: 247
     distinct_repos: 10
-    pushes_per_repo: 25.3000
-    active_days: 46
+    pushes_per_repo: 24.7000
+    active_days: 45
     repos_not_owned: 8
     not_owned_basenames: 7
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 46 active days in 90d — pass"
+  - "activity: 45 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "yabai3"
@@ -135,6 +135,6 @@ repos:
 
 # sebastianst
 
-253 pushes across 10 repositories on 46 active days in the last 90 days of public GitHub push activity.
+247 pushes across 10 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/sebastianst

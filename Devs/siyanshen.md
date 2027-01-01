@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [7, 4, 10, 0, 0, 0, 6, 2, 2, 0, 0, 0, 0]
+pushes_per_week: [6, 4, 10, 0, 0, 0, 6, 2, 2, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 31
+    pushes: 30
     distinct_repos: 2
-    active_days: 15
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.0667
-  repo_per_active_day: 0.1333
+  push_per_day: 2.1429
+  repo_per_active_day: 0.1429
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 31
+    pushes: 30
     distinct_repos: 2
-    pushes_per_repo: 15.5000
-    active_days: 15
+    pushes_per_repo: 15.0000
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Gitlet"
@@ -89,6 +89,6 @@ repos:
 
 # siyanshen
 
-31 pushes across 2 repositories on 15 active days in the last 90 days of public GitHub push activity.
+30 pushes across 2 repositories on 14 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/siyanshen

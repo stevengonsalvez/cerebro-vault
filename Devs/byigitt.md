@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "1f49d0119cedbc84"
-pushes_per_week: [0, 9, 2, 2, 95, 0, 0, 8, 17, 0, 6, 0, 0]
+pushes_per_week: [0, 9, 4, 0, 95, 0, 0, 11, 14, 0, 6, 0, 3]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 3
+    distinct_repos: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
     pushes: 18
-    distinct_repos: 3
+    distinct_repos: 4
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 139
-    distinct_repos: 11
-    active_days: 15
+    pushes: 142
+    distinct_repos: 13
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 9.2667
-  repo_per_active_day: 0.7333
+  push_per_day: 8.8750
+  repo_per_active_day: 0.8125
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0909
+  basename_concentration: 0.0769
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 3
+    distinct_repos: 2
+    pushes_per_repo: 1.5000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
     pushes: 18
-    distinct_repos: 3
-    pushes_per_repo: 6.0000
+    distinct_repos: 4
+    pushes_per_repo: 4.5000
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 139
-    distinct_repos: 11
-    pushes_per_repo: 12.6364
-    active_days: 15
+    pushes: 142
+    distinct_repos: 13
+    pushes_per_repo: 10.9231
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "helium-cli"
@@ -167,6 +167,6 @@ repos:
 
 # byigitt
 
-139 pushes across 11 repositories on 15 active days in the last 90 days of public GitHub push activity.
+142 pushes across 13 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/byigitt

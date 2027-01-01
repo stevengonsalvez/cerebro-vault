@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "47dca59f5e85d3b9"
-pushes_per_week: [77, 43, 45, 114, 48, 36, 7, 6, 43, 85, 64, 20, 58]
+pushes_per_week: [81, 46, 46, 130, 26, 34, 6, 7, 62, 83, 48, 24, 76]
 windows:
   "7d":
-    pushes: 61
+    pushes: 81
     distinct_repos: 4
     active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
   "30d":
-    pushes: 260
+    pushes: 276
     distinct_repos: 11
     active_days: 29
     repos_not_owned: 9
     not_owned_basenames: 4
     not_owned_owners: 7
   "90d":
-    pushes: 646
+    pushes: 669
     distinct_repos: 29
     active_days: 80
     repos_not_owned: 25
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 23
 automation:
   state: "clear"
-  push_per_day: 8.0750
+  push_per_day: 8.3625
   repo_per_active_day: 0.3625
   not_owned_ratio: 0.8621
   basename_concentration: 0.4138
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 61
+    pushes: 81
     distinct_repos: 4
-    pushes_per_repo: 15.2500
+    pushes_per_repo: 20.2500
     active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
   "30d":
-    pushes: 260
+    pushes: 276
     distinct_repos: 11
-    pushes_per_repo: 23.6364
+    pushes_per_repo: 25.0909
     active_days: 29
     repos_not_owned: 9
     not_owned_basenames: 4
     not_owned_owners: 7
   "90d":
-    pushes: 646
+    pushes: 669
     distinct_repos: 29
-    pushes_per_repo: 22.2759
+    pushes_per_repo: 23.0690
     active_days: 80
     repos_not_owned: 25
     not_owned_basenames: 4
@@ -144,6 +144,6 @@ repos:
 
 # tmchow
 
-646 pushes across 29 repositories on 80 active days in the last 90 days of public GitHub push activity.
+669 pushes across 29 repositories on 80 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tmchow

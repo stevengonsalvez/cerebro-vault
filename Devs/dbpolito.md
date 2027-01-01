@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [8, 10, 1, 3, 1, 10, 16, 2, 0, 5, 11, 0, 38]
+pushes_per_week: [7, 8, 2, 3, 0, 16, 11, 1, 4, 2, 10, 0, 66]
 windows:
   "7d":
-    pushes: 38
-    distinct_repos: 3
-    active_days: 3
+    pushes: 66
+    distinct_repos: 4
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 54
+    pushes: 82
     distinct_repos: 9
-    active_days: 8
+    active_days: 9
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 105
+    pushes: 130
     distinct_repos: 21
     active_days: 31
     repos_not_owned: 11
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.3871
+  push_per_day: 4.1935
   repo_per_active_day: 0.6774
   not_owned_ratio: 0.5238
   basename_concentration: 0.0952
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 38
-    distinct_repos: 3
-    pushes_per_repo: 12.6667
-    active_days: 3
+    pushes: 66
+    distinct_repos: 4
+    pushes_per_repo: 16.5000
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 54
+    pushes: 82
     distinct_repos: 9
-    pushes_per_repo: 6.0000
-    active_days: 8
+    pushes_per_repo: 9.1111
+    active_days: 9
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 105
+    pushes: 130
     distinct_repos: 21
-    pushes_per_repo: 5.0000
+    pushes_per_repo: 6.1905
     active_days: 31
     repos_not_owned: 11
     not_owned_basenames: 10
@@ -77,6 +77,23 @@ reasons:
   - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "adria"
+    title: "adria"
+    description: "A native desktop canvas for JavaScript apps and dashboards. Build by hand or with AI agents, store data in SQLite, and share workspaces on the web."
+    language: "JavaScript"
+    topics:
+      - "agent-client-protocol"
+      - "blood"
+      - "dashboard"
+      - "desktop-app"
+      - "developer-tools"
+      - "javascript"
+      - "mcp"
+      - "sqlite"
+      - "webassembly"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-30"
   - name: "skills"
     title: "skills"
     description: null
@@ -84,7 +101,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-27"
   - name: "opencode-board"
     title: "opencode-board"
     description: "A global Kanban task board for OpenCode Desktop"
@@ -100,7 +117,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-30"
   - name: "opencode-server-stats"
     title: "opencode-server-stats"
     description: "Live server health and project activity for OpenCode Desktop"
@@ -116,19 +133,11 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-12"
-  - name: "cardapiocidade-app"
-    title: "cardapiocidade-app"
-    description: null
-    language: "Dart"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2025-10-11"
+    last_push: "2026-12-27"
 ---
 
 # dbpolito
 
-105 pushes across 21 repositories on 31 active days in the last 90 days of public GitHub push activity.
+130 pushes across 21 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/dbpolito

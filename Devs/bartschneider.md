@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "2d6ba8fc0269fd52"
-pushes_per_week: [0, 0, 0, 5, 2, 0, 0, 1, 37, 28, 133, 31, 7]
+pushes_per_week: [0, 0, 0, 6, 1, 0, 0, 1, 54, 11, 133, 31, 12]
 windows:
   "7d":
-    pushes: 8
+    pushes: 12
     distinct_repos: 2
-    active_days: 4
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 236
+    pushes: 241
     distinct_repos: 2
     active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 244
+    pushes: 249
     distinct_repos: 2
     active_days: 21
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 11.6190
+  push_per_day: 11.8571
   repo_per_active_day: 0.0952
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 8
+    pushes: 12
     distinct_repos: 2
-    pushes_per_repo: 4.0000
-    active_days: 4
+    pushes_per_repo: 6.0000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 236
+    pushes: 241
     distinct_repos: 2
-    pushes_per_repo: 118.0000
+    pushes_per_repo: 120.5000
     active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 244
+    pushes: 249
     distinct_repos: 2
-    pushes_per_repo: 122.0000
+    pushes_per_repo: 124.5000
     active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -113,6 +113,6 @@ repos:
 
 # bartschneider
 
-244 pushes across 2 repositories on 21 active days in the last 90 days of public GitHub push activity.
+249 pushes across 2 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/bartschneider

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
-pushes_per_week: [0, 58, 17, 7, 4, 0, 0, 0, 3, 0, 0, 2, 0]
+pushes_per_week: [1, 57, 18, 8, 2, 0, 0, 3, 0, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "agent-traces"
+    title: "agent-traces"
+    description: "Collect coding-agent traces and normalize them into Postgres"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-03"
   - name: "mapa_diver_ensemble"
     title: "mapa_diver_ensemble"
     description: "MAPA + DIVER-1 frozen-encoder ensemble for the Neuroprobe within-session leaderboard: code, frozen design, results and technical note"
@@ -100,7 +108,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-18"
+    last_push: "2026-12-30"
   - name: "nix-hlyr"
     title: "nix-hlyr"
     description: "Unofficial, auto-updating Nix flake for the HumanLayer / Riptide desktop app (aarch64-darwin)"
@@ -113,15 +121,6 @@ repos:
     title: "dsh-web-search-exa"
     description: "DeepSeek Harness plugin: dsh-web-search-exa"
     language: "JavaScript"
-    topics:
-      - "dsh-plugin"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-02"
-  - name: "dsh-mermaid"
-    title: "dsh-mermaid"
-    description: null
-    language: "TypeScript"
     topics:
       - "dsh-plugin"
     stars_fact: 0

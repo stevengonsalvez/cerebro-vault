@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [25, 3, 5, 13, 3, 1, 2, 6, 9, 19, 18, 28, 15]
+pushes_per_week: [22, 3, 5, 13, 3, 2, 1, 6, 11, 17, 19, 30, 12]
 windows:
   "7d":
-    pushes: 15
+    pushes: 14
     distinct_repos: 4
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 88
+    pushes: 85
     distinct_repos: 7
-    active_days: 23
+    active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 147
+    pushes: 144
     distinct_repos: 11
-    active_days: 49
+    active_days: 48
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
   push_per_day: 3.0000
-  repo_per_active_day: 0.2245
+  repo_per_active_day: 0.2292
   not_owned_ratio: 0.0000
   basename_concentration: 0.0909
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 15
+    pushes: 14
     distinct_repos: 4
-    pushes_per_repo: 3.7500
+    pushes_per_repo: 3.5000
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 88
+    pushes: 85
     distinct_repos: 7
-    pushes_per_repo: 12.5714
-    active_days: 23
+    pushes_per_repo: 12.1429
+    active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 147
+    pushes: 144
     distinct_repos: 11
-    pushes_per_repo: 13.3636
-    active_days: 49
+    pushes_per_repo: 13.0909
+    active_days: 48
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 49 active days in 90d — pass"
+  - "activity: 48 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "refract"
@@ -133,6 +133,6 @@ repos:
 
 # CerebralCoding
 
-147 pushes across 11 repositories on 49 active days in the last 90 days of public GitHub push activity.
+144 pushes across 11 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/CerebralCoding

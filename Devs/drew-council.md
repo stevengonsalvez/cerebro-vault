@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [52, 46, 21, 47, 18, 14, 14, 29, 18, 17, 25, 9, 1]
+pushes_per_week: [55, 53, 15, 53, 5, 16, 17, 25, 16, 20, 29, 3, 0]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 62
+    pushes: 56
     distinct_repos: 8
-    active_days: 15
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 311
+    pushes: 307
     distinct_repos: 22
-    active_days: 65
+    active_days: 64
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.7846
-  repo_per_active_day: 0.3385
+  push_per_day: 4.7969
+  repo_per_active_day: 0.3438
   not_owned_ratio: 0.0000
   basename_concentration: 0.0455
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 62
+    pushes: 56
     distinct_repos: 8
-    pushes_per_repo: 7.7500
-    active_days: 15
+    pushes_per_repo: 7.0000
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 311
+    pushes: 307
     distinct_repos: 22
-    pushes_per_repo: 14.1364
-    active_days: 65
+    pushes_per_repo: 13.9545
+    active_days: 64
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 65 active days in 90d — pass"
+  - "activity: 64 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "nu-step"
@@ -129,6 +129,6 @@ repos:
 
 # drew-council
 
-311 pushes across 22 repositories on 65 active days in the last 90 days of public GitHub push activity.
+307 pushes across 22 repositories on 64 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/drew-council

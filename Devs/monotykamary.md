@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [96, 232, 122, 116, 63, 27, 33, 46, 28, 32, 134, 90, 51]
+pushes_per_week: [102, 260, 89, 117, 60, 24, 40, 41, 28, 68, 112, 82, 50]
 windows:
   "7d":
-    pushes: 57
-    distinct_repos: 16
+    pushes: 58
+    distinct_repos: 18
     active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "30d":
-    pushes: 322
-    distinct_repos: 56
+    pushes: 319
+    distinct_repos: 57
     active_days: 30
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
   "90d":
-    pushes: 1070
+    pushes: 1073
     distinct_repos: 135
     active_days: 86
     repos_not_owned: 19
@@ -37,10 +37,10 @@ windows:
     not_owned_owners: 9
 automation:
   state: "clear"
-  push_per_day: 12.4419
+  push_per_day: 12.4767
   repo_per_active_day: 1.5698
   not_owned_ratio: 0.1407
-  basename_concentration: 0.0444
+  basename_concentration: 0.0370
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 57
-    distinct_repos: 16
-    pushes_per_repo: 3.5625
+    pushes: 58
+    distinct_repos: 18
+    pushes_per_repo: 3.2222
     active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "30d":
-    pushes: 322
-    distinct_repos: 56
-    pushes_per_repo: 5.7500
+    pushes: 319
+    distinct_repos: 57
+    pushes_per_repo: 5.5965
     active_days: 30
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
   "90d":
-    pushes: 1070
+    pushes: 1073
     distinct_repos: 135
-    pushes_per_repo: 7.9259
+    pushes_per_repo: 7.9481
     active_days: 86
     repos_not_owned: 19
     not_owned_basenames: 12
@@ -136,6 +136,6 @@ repos:
 
 # monotykamary
 
-1070 pushes across 135 repositories on 86 active days in the last 90 days of public GitHub push activity.
+1073 pushes across 135 repositories on 86 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/monotykamary

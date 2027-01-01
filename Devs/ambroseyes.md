@@ -9,39 +9,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [39, 0, 0, 0, 0, 0, 0, 0, 5, 29, 19, 28, 0]
+pushes_per_week: [23, 0, 0, 0, 0, 0, 0, 0, 9, 26, 18, 28, 2]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 2
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 81
+    pushes: 83
     distinct_repos: 3
-    active_days: 16
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 120
-    distinct_repos: 5
+    pushes: 106
+    distinct_repos: 4
     active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 5.7143
-  repo_per_active_day: 0.2381
+  push_per_day: 5.0476
+  repo_per_active_day: 0.1905
   not_owned_ratio: 0.0000
-  basename_concentration: 0.2000
+  basename_concentration: 0.2500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -50,25 +50,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 2
+    distinct_repos: 1
+    pushes_per_repo: 2.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 81
+    pushes: 83
     distinct_repos: 3
-    pushes_per_repo: 27.0000
-    active_days: 16
+    pushes_per_repo: 27.6667
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 120
-    distinct_repos: 5
-    pushes_per_repo: 24.0000
+    pushes: 106
+    distinct_repos: 4
+    pushes_per_repo: 26.5000
     active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -93,7 +93,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-23"
+    last_push: "2026-12-30"
   - name: "KOMPILO"
     title: "KOMPILO"
     description: "AI intent-to-execution-strategy compiler"
@@ -122,6 +122,6 @@ repos:
 
 # ambroseyes
 
-120 pushes across 5 repositories on 21 active days in the last 90 days of public GitHub push activity.
+106 pushes across 4 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ambroseyes

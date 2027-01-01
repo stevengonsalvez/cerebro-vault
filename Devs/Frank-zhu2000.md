@@ -10,39 +10,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "541318303a272608"
   - "c489e6fb5febf2ab"
-pushes_per_week: [0, 12, 8, 4, 0, 1, 0, 2, 0, 27, 3, 3, 7]
+pushes_per_week: [0, 13, 7, 4, 0, 1, 0, 2, 0, 27, 3, 6, 8]
 windows:
   "7d":
-    pushes: 9
+    pushes: 10
     distinct_repos: 3
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 40
-    distinct_repos: 7
-    active_days: 13
+    pushes: 44
+    distinct_repos: 8
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 67
-    distinct_repos: 11
-    active_days: 28
+    pushes: 71
+    distinct_repos: 12
+    active_days: 29
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.3929
-  repo_per_active_day: 0.3929
+  push_per_day: 2.4483
+  repo_per_active_day: 0.4138
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0909
+  basename_concentration: 0.0833
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -51,32 +51,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 9
+    pushes: 10
     distinct_repos: 3
-    pushes_per_repo: 3.0000
+    pushes_per_repo: 3.3333
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 40
-    distinct_repos: 7
-    pushes_per_repo: 5.7143
-    active_days: 13
+    pushes: 44
+    distinct_repos: 8
+    pushes_per_repo: 5.5000
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 67
-    distinct_repos: 11
-    pushes_per_repo: 6.0909
-    active_days: 28
+    pushes: 71
+    distinct_repos: 12
+    pushes_per_repo: 5.9167
+    active_days: 29
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 28 active days in 90d — pass"
+  - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "harness-academy"
@@ -140,6 +140,6 @@ repos:
 
 # Frank-zhu2000
 
-67 pushes across 11 repositories on 28 active days in the last 90 days of public GitHub push activity.
+71 pushes across 12 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Frank-zhu2000

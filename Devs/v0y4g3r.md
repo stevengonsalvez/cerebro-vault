@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "2d5fceaeaafe1429"
-pushes_per_week: [0, 19, 29, 31, 7, 2, 0, 2, 4, 5, 18, 19, 8]
+pushes_per_week: [2, 23, 24, 30, 7, 2, 0, 2, 4, 8, 15, 19, 12]
 windows:
   "7d":
-    pushes: 8
+    pushes: 12
     distinct_repos: 3
-    active_days: 4
+    active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 54
+    pushes: 57
     distinct_repos: 6
-    active_days: 18
+    active_days: 19
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 144
+    pushes: 148
     distinct_repos: 11
-    active_days: 43
+    active_days: 44
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.3488
-  repo_per_active_day: 0.2558
+  push_per_day: 3.3636
+  repo_per_active_day: 0.2500
   not_owned_ratio: 0.4545
   basename_concentration: 0.2727
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 8
+    pushes: 12
     distinct_repos: 3
-    pushes_per_repo: 2.6667
-    active_days: 4
+    pushes_per_repo: 4.0000
+    active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 54
+    pushes: 57
     distinct_repos: 6
-    pushes_per_repo: 9.0000
-    active_days: 18
+    pushes_per_repo: 9.5000
+    active_days: 19
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 144
+    pushes: 148
     distinct_repos: 11
-    pushes_per_repo: 13.0909
-    active_days: 43
+    pushes_per_repo: 13.4545
+    active_days: 44
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 44 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ssr-subscription-updater"
@@ -129,6 +129,6 @@ repos:
 
 # v0y4g3r
 
-144 pushes across 11 repositories on 43 active days in the last 90 days of public GitHub push activity.
+148 pushes across 11 repositories on 44 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/v0y4g3r

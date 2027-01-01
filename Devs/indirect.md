@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,24 +17,24 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [3, 5, 2, 6, 0, 0, 0, 13, 4, 0, 13, 1, 12]
+pushes_per_week: [5, 4, 2, 5, 0, 0, 0, 14, 3, 5, 8, 1, 16]
 windows:
   "7d":
-    pushes: 12
+    pushes: 16
     distinct_repos: 3
     active_days: 5
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 27
+    pushes: 31
     distinct_repos: 8
     active_days: 11
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 3
   "90d":
-    pushes: 59
+    pushes: 63
     distinct_repos: 19
     active_days: 28
     repos_not_owned: 12
@@ -42,7 +42,7 @@ windows:
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 2.1071
+  push_per_day: 2.2500
   repo_per_active_day: 0.6786
   not_owned_ratio: 0.6316
   basename_concentration: 0.1053
@@ -54,25 +54,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 12
+    pushes: 16
     distinct_repos: 3
-    pushes_per_repo: 4.0000
+    pushes_per_repo: 5.3333
     active_days: 5
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 27
+    pushes: 31
     distinct_repos: 8
-    pushes_per_repo: 3.3750
+    pushes_per_repo: 3.8750
     active_days: 11
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 3
   "90d":
-    pushes: 59
+    pushes: 63
     distinct_repos: 19
-    pushes_per_repo: 3.1053
+    pushes_per_repo: 3.3158
     active_days: 28
     repos_not_owned: 12
     not_owned_basenames: 10
@@ -89,7 +89,7 @@ repos:
     topics: []
     stars_fact: 50
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2027-01-01"
   - name: "growlnotify"
     title: "growlnotify"
     description: "I am lazy and don't want to download a DMG to install growlnotify"
@@ -105,7 +105,7 @@ repos:
     topics: []
     stars_fact: 1521
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2026-12-26"
   - name: "dotfiles"
     title: "dotfiles"
     description: null
@@ -114,7 +114,7 @@ repos:
       - "dotfiles"
     stars_fact: 24
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2026-12-31"
   - name: "bsky-backup"
     title: "bsky-backup"
     description: "@indirect.io"
@@ -122,7 +122,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-23"
+    last_push: "2027-01-01"
   - name: "andre.arko.net"
     title: "andre.arko.net"
     description: "blog"
@@ -135,6 +135,6 @@ repos:
 
 # indirect
 
-59 pushes across 19 repositories on 28 active days in the last 90 days of public GitHub push activity.
+63 pushes across 19 repositories on 28 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/indirect

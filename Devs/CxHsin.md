@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [32, 70, 15, 10, 3, 1, 2, 3, 2, 2, 2, 10, 0]
+pushes_per_week: [33, 69, 19, 4, 3, 3, 1, 3, 2, 2, 1, 10, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 152
-    distinct_repos: 12
-    active_days: 35
+    pushes: 150
+    distinct_repos: 11
+    active_days: 34
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.3429
-  repo_per_active_day: 0.3429
+  push_per_day: 4.4118
+  repo_per_active_day: 0.3235
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1667
+  basename_concentration: 0.1818
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 152
-    distinct_repos: 12
-    pushes_per_repo: 12.6667
-    active_days: 35
+    pushes: 150
+    distinct_repos: 11
+    pushes_per_repo: 13.6364
+    active_days: 34
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 35 active days in 90d — pass"
+  - "activity: 34 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "nailong-share"
@@ -129,6 +129,6 @@ repos:
 
 # CxHsin
 
-152 pushes across 12 repositories on 35 active days in the last 90 days of public GitHub push activity.
+150 pushes across 11 repositories on 34 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/CxHsin

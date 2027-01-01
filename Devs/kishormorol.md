@@ -9,39 +9,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [6, 18, 13, 42, 5, 8, 5, 3, 0, 12, 10, 2, 15]
+pushes_per_week: [5, 18, 14, 43, 3, 8, 5, 3, 2, 14, 6, 7, 43]
 windows:
   "7d":
-    pushes: 15
-    distinct_repos: 8
-    active_days: 2
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    pushes: 44
+    distinct_repos: 19
+    active_days: 3
+    repos_not_owned: 7
+    not_owned_basenames: 7
     not_owned_owners: 1
   "30d":
-    pushes: 39
-    distinct_repos: 22
-    active_days: 9
-    repos_not_owned: 14
-    not_owned_basenames: 9
+    pushes: 72
+    distinct_repos: 29
+    active_days: 10
+    repos_not_owned: 15
+    not_owned_basenames: 10
     not_owned_owners: 4
   "90d":
-    pushes: 139
-    distinct_repos: 34
+    pushes: 171
+    distinct_repos: 39
     active_days: 36
-    repos_not_owned: 14
-    not_owned_basenames: 9
+    repos_not_owned: 15
+    not_owned_basenames: 10
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 3.8611
-  repo_per_active_day: 0.9444
-  not_owned_ratio: 0.4118
-  basename_concentration: 0.0882
+  push_per_day: 4.7500
+  repo_per_active_day: 1.0833
+  not_owned_ratio: 0.3846
+  basename_concentration: 0.0769
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -50,42 +50,82 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 15
-    distinct_repos: 8
-    pushes_per_repo: 1.8750
-    active_days: 2
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    pushes: 44
+    distinct_repos: 19
+    pushes_per_repo: 2.3158
+    active_days: 3
+    repos_not_owned: 7
+    not_owned_basenames: 7
     not_owned_owners: 1
   "30d":
-    pushes: 39
-    distinct_repos: 22
-    pushes_per_repo: 1.7727
-    active_days: 9
-    repos_not_owned: 14
-    not_owned_basenames: 9
+    pushes: 72
+    distinct_repos: 29
+    pushes_per_repo: 2.4828
+    active_days: 10
+    repos_not_owned: 15
+    not_owned_basenames: 10
     not_owned_owners: 4
   "90d":
-    pushes: 139
-    distinct_repos: 34
-    pushes_per_repo: 4.0882
+    pushes: 171
+    distinct_repos: 39
+    pushes_per_repo: 4.3846
     active_days: 36
-    repos_not_owned: 14
-    not_owned_basenames: 9
+    repos_not_owned: 15
+    not_owned_basenames: 10
     not_owned_owners: 4
 reasons:
   - "provenance: 2 vault signal(s) — pass"
   - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "sponsor-the-long-wait"
-    title: "sponsor-the-long-wait"
-    description: "Sponsor a rescued pet's wait by the month: a static app with an in-browser adoption-wait model"
-    language: "JavaScript"
+  - name: "nobody-builds-alone"
+    title: "nobody-builds-alone"
+    description: "Turn a GitHub repo into a living map of its open-source contributors. Trace dependencies and share the credits."
+    language: "HTML"
+    topics:
+      - "canvas"
+      - "contributors"
+      - "data-visualization"
+      - "dependencies"
+      - "developer-tools"
+      - "github"
+      - "github-pages"
+      - "github-profile"
+      - "github-readme"
+      - "javascript"
+      - "npm"
+      - "open-source"
+      - "open-source-community"
+      - "visualization"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-31"
+  - name: "on404"
+    title: "on404"
+    description: "The zero-code dev backend that compiles real Hono + SQLite routes on every 404 — runs natively in <1ms, ejects to Hono/FastAPI + SQLite/Postgres."
+    language: "TypeScript"
+    topics:
+      - "backend"
+      - "developer-tools"
+      - "fastapi"
+      - "hono"
+      - "local-ai"
+      - "ollama"
+      - "omlx"
+      - "prototyping"
+      - "sqlite"
+      - "typescript"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-31"
+  - name: "banglachhanda"
+    title: "banglachhanda"
+    description: "Rule-based Bangla scansion (chhanda) — annotation guideline, scanner baseline, and pilot corpus"
+    language: "Python"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-21"
+    last_push: "2026-12-30"
   - name: "cli-faq-shortcuts"
     title: "cli-faq-shortcuts"
     description: "Turn repeated Claude Code, Codex, and Cursor prompts into reusable slash commands. Local Python history extractor + Agent Skill."
@@ -111,90 +151,35 @@ repos:
       - "skill"
       - "slash-commands"
       - "workflow-automation"
-    stars_fact: 135
+    stars_fact: 136
     first_seen: null
-    last_push: "2026-12-09"
-  - name: "nightaudit"
-    title: "nightaudit"
-    description: "Your AI works the night shift — read-only reviews of your projects while you're busy, one digest every morning."
-    language: "Python"
+    last_push: "2026-12-30"
+  - name: "adaptive-ai-scaffold"
+    title: "adaptive-ai-scaffold"
+    description: "Research platform for AI writing tools that scaffold student reasoning instead of answering for them, controlling when and how assistance is given and keeping the process visible to teachers."
+    language: "JavaScript"
     topics:
-      - "ai"
-      - "ai-agents"
-      - "ai-code-review"
-      - "automation"
-      - "claude"
-      - "claude-code"
-      - "cli"
-      - "code-review"
-      - "codex"
-      - "cron"
-      - "developer-tools"
+      - "ai-in-education"
+      - "human-centered-ai"
       - "llm"
-      - "python"
-      - "security-audit"
-      - "static-analysis"
-    stars_fact: 31
+      - "research-platform"
+      - "scaffolding"
+      - "writing-assistant"
+    stars_fact: 2
     first_seen: null
-    last_push: "2026-12-17"
-  - name: "BanglaNLP-Hub"
-    title: "BanglaNLP-Hub"
-    description: "A community-maintained catalog of Bangla (Bengali) NLP resources — papers, datasets, models, tools, and benchmarks."
-    language: "TypeScript"
-    topics:
-      - "astro"
-      - "awesome-list"
-      - "bangla"
-      - "bangla-nlp"
-      - "benchmark"
-      - "bengali"
-      - "datasets"
-      - "indic-nlp"
-      - "language-resources"
-      - "low-resource-languages"
-      - "machine-learning"
-      - "natural-language-processing"
-      - "nlp"
-    stars_fact: 10
-    first_seen: null
-    last_push: "2026-12-18"
-  - name: "thinkdiff"
-    title: "thinkdiff"
-    description: "Comparative visualization of LLM reasoning traces — see how Claude, DeepSeek, and GPT think about the same problem"
-    language: "TypeScript"
-    topics:
-      - "chain-of-thought"
-      - "claude"
-      - "deepseek"
-      - "hci"
-      - "llm"
-      - "nextjs"
-      - "openai"
-      - "reasoning"
-      - "visualization"
+    last_push: "2026-12-23"
+  - name: "sponsor-the-long-wait"
+    title: "sponsor-the-long-wait"
+    description: "Sponsor a rescued pet's wait by the month: a static app with an in-browser adoption-wait model"
+    language: "JavaScript"
+    topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-24"
-  - name: "song2sheet"
-    title: "song2sheet"
-    description: "Any song → readable sheet music, MIDI and playable guitar tab. Built on open models."
-    language: "Python"
-    topics:
-      - "audio"
-      - "gradio"
-      - "guitar-tabs"
-      - "huggingface"
-      - "machine-learning"
-      - "midi"
-      - "music-transcription"
-      - "sheet-music"
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-17"
+    last_push: "2026-12-30"
 ---
 
 # kishormorol
 
-139 pushes across 34 repositories on 36 active days in the last 90 days of public GitHub push activity.
+171 pushes across 39 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kishormorol

@@ -10,36 +10,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [0, 0, 14, 12, 19, 4, 12, 22, 6, 2, 0, 5, 0]
+pushes_per_week: [0, 0, 14, 15, 16, 4, 13, 22, 6, 1, 0, 5, 3]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 3
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 11
+    pushes: 12
     distinct_repos: 2
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 96
+    pushes: 99
     distinct_repos: 3
-    active_days: 25
+    active_days: 26
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.8400
-  repo_per_active_day: 0.1200
+  push_per_day: 3.8077
+  repo_per_active_day: 0.1154
   not_owned_ratio: 0.0000
   basename_concentration: 0.3333
   shapes: []
@@ -50,32 +50,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 3
+    distinct_repos: 1
+    pushes_per_repo: 3.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 11
+    pushes: 12
     distinct_repos: 2
-    pushes_per_repo: 5.5000
+    pushes_per_repo: 6.0000
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 96
+    pushes: 99
     distinct_repos: 3
-    pushes_per_repo: 32.0000
-    active_days: 25
+    pushes_per_repo: 33.0000
+    active_days: 26
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "claude-skills"
@@ -103,9 +103,58 @@ repos:
       - "openclaw-plugins"
       - "openclaw-skills"
       - "prompt-engineering"
-    stars_fact: 31593
+    stars_fact: 31821
     first_seen: "2026-08-10T06:00:04.550142+00:00"
-    last_push: "2026-12-05"
+    last_push: "2026-12-31"
+  - name: "claude-code-github-workflow"
+    title: "claude-code-github-workflow"
+    description: "World-Class GitHub Workflow for Claude Code. This Blueprint for Using Claude Code and Github as your Workflow automation suite and Project Management. Including Fully automated Task Management and Issue Tracking as well as Context Engineering. Turn Your Github Repository to the Second Brain for Your Claude Code."
+    language: "Shell"
+    topics:
+      - "claude-code"
+      - "github-actions"
+      - "github-claude-code"
+      - "github-projects"
+      - "github-wiki"
+      - "release-automation"
+      - "release-engineering"
+      - "workflow-automation"
+      - "workflow-reusable"
+    stars_fact: 74
+    first_seen: null
+    last_push: "2026-03-02"
+  - name: "claude-code-skill-factory"
+    title: "claude-code-skill-factory"
+    description: "Claude Code Skill Factory — A powerful open-source toolkit for building and deploying production-ready Claude Skills, Code Agents, custom Slash Commands, and LLM Prompts at scale. Easily generate structured skill templates, automate workflow integration, and accelerate AI agent development with a clean, developer-friendly setup."
+    language: "Python"
+    topics:
+      - "ai-agents"
+      - "ai-tools"
+      - "claude-ai"
+      - "claude-code"
+      - "claude-skills"
+      - "claude-skills-creator"
+    stars_fact: 935
+    first_seen: null
+    last_push: "2025-11-12"
+  - name: "claude-code-aso-skill"
+    title: "claude-code-aso-skill"
+    description: "AEO Automation Framework for Claude Code One-click, beginner friendly automation for GitHub. Includes a dedicated fleet of AEO sub-agents handling planning, execution, reports, actionable items, and executive summaries. Trigger work instantly with AEO slash-commands. Fully integrated as a Claude Code Skill and usable across Claude AI App"
+    language: "Python"
+    topics:
+      - "aeo"
+      - "agentic-framework"
+      - "android"
+      - "app-store-optimization"
+      - "appstore"
+      - "claude-ai"
+      - "claude-code"
+      - "claude-skill"
+      - "ios"
+      - "playstore"
+    stars_fact: 481
+    first_seen: null
+    last_push: "2026-05-25"
   - name: "gaios"
     title: "gaios"
     description: "Open-source AI Operating System (AIOS) blueprint for Claude Code & Codex — turn any agent into your personal second brain + Chief of Staff: skills, self-verifying workflows, a second-brain wiki, and deterministic tools. Fork it for any role or domain."
@@ -131,41 +180,9 @@ repos:
       - "personal-assistant"
       - "productivity"
       - "second-brain"
-    stars_fact: 54
+    stars_fact: 55
     first_seen: null
     last_push: "2026-11-10"
-  - name: "claude-code-aso-skill"
-    title: "claude-code-aso-skill"
-    description: "AEO Automation Framework for Claude Code One-click, beginner friendly automation for GitHub. Includes a dedicated fleet of AEO sub-agents handling planning, execution, reports, actionable items, and executive summaries. Trigger work instantly with AEO slash-commands. Fully integrated as a Claude Code Skill and usable across Claude AI App"
-    language: "Python"
-    topics:
-      - "aeo"
-      - "agentic-framework"
-      - "android"
-      - "app-store-optimization"
-      - "appstore"
-      - "claude-ai"
-      - "claude-code"
-      - "claude-skill"
-      - "ios"
-      - "playstore"
-    stars_fact: 481
-    first_seen: null
-    last_push: "2026-05-25"
-  - name: "claude-code-skill-factory"
-    title: "claude-code-skill-factory"
-    description: "Claude Code Skill Factory — A powerful open-source toolkit for building and deploying production-ready Claude Skills, Code Agents, custom Slash Commands, and LLM Prompts at scale. Easily generate structured skill templates, automate workflow integration, and accelerate AI agent development with a clean, developer-friendly setup."
-    language: "Python"
-    topics:
-      - "ai-agents"
-      - "ai-tools"
-      - "claude-ai"
-      - "claude-code"
-      - "claude-skills"
-      - "claude-skills-creator"
-    stars_fact: 931
-    first_seen: null
-    last_push: "2025-11-12"
   - name: "claude-code-tresor"
     title: "claude-code-tresor"
     description: "A world-class collection of Claude Code utilities: autonomous skills, expert agents, slash commands, and prompts that supercharge your development workflow"
@@ -178,26 +195,13 @@ repos:
       - "agents"
       - "anthropic-claude"
       - "claude-code"
-    stars_fact: 793
+    stars_fact: 797
     first_seen: null
     last_push: "2026-11-10"
-  - name: "ClaudeForge"
-    title: "ClaudeForge"
-    description: "A CLAUDE.md Generator and Maintenance tool for for Claude Code to create high-quality CLAUDE.md instruction files — aligned with Anthropic’s best practices for Claude Code."
-    language: "Python"
-    topics:
-      - "agentic-ai"
-      - "agentic-workflow"
-      - "claude-code"
-      - "claude-skill"
-      - "claude-subagents"
-    stars_fact: 439
-    first_seen: null
-    last_push: "2026-05-19"
 ---
 
 # alirezarezvani
 
-96 pushes across 3 repositories on 25 active days in the last 90 days of public GitHub push activity.
+99 pushes across 3 repositories on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/alirezarezvani

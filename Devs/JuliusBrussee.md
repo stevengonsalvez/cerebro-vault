@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "bac657e60ae022eb"
-pushes_per_week: [70, 24, 14, 12, 5, 3, 11, 21, 12, 24, 0, 11, 28]
+pushes_per_week: [68, 23, 15, 13, 5, 4, 8, 22, 17, 18, 5, 7, 27]
 windows:
   "7d":
     pushes: 28
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 65
+    pushes: 63
     distinct_repos: 7
-    active_days: 13
+    active_days: 12
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 235
+    pushes: 232
     distinct_repos: 12
-    active_days: 55
+    active_days: 54
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.2727
-  repo_per_active_day: 0.2182
+  push_per_day: 4.2963
+  repo_per_active_day: 0.2222
   not_owned_ratio: 0.5833
   basename_concentration: 0.0833
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 65
+    pushes: 63
     distinct_repos: 7
-    pushes_per_repo: 9.2857
-    active_days: 13
+    pushes_per_repo: 9.0000
+    active_days: 12
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 235
+    pushes: 232
     distinct_repos: 12
-    pushes_per_repo: 19.5833
-    active_days: 55
+    pushes_per_repo: 19.3333
+    active_days: 54
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 55 active days in 90d — pass"
+  - "activity: 54 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "caveman"
@@ -92,20 +92,15 @@ repos:
       - "prompt-engineering"
       - "skill"
       - "tokens"
-    stars_fact: 128506
+    stars_fact: 129792
     first_seen: "2026-07-03T06:00:07.803484+00:00"
-    last_push: "2026-12-23"
-  - name: "cavekit"
-    title: "cavekit"
-    description: "Frozen — compressed spec-driven development plugin for Claude Code. Still works; active development moved to JuliusBrussee/caveman."
-    language: null
-    topics:
-      - "claude-code"
-      - "parallel-agents"
-      - "skills"
-      - "spec-driven-development"
-      - "test-driven-development"
-    stars_fact: 1176
+    last_push: "2026-12-29"
+  - name: "skills"
+    title: "skills"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 190
     first_seen: null
     last_push: "2026-11-17"
   - name: "cavemem"
@@ -121,28 +116,31 @@ repos:
       - "memory"
       - "rag"
       - "rag-chatbot"
-    stars_fact: 681
+    stars_fact: 682
     first_seen: null
     last_push: "2026-11-17"
-  - name: "logo-designer"
-    title: "logo-designer"
-    description: "A pixel-grid logo editor that draws on a grid and outputs clean, smooth SVG/PNG — no illustrator required. Paint on a configurable grid, dial in the curve smoothing, then export production-ready vector art in light mode, dark mode, or both at once"
+  - name: "cavekit"
+    title: "cavekit"
+    description: "Frozen — compressed spec-driven development plugin for Claude Code. Still works; active development moved to JuliusBrussee/caveman."
+    language: null
+    topics:
+      - "claude-code"
+      - "parallel-agents"
+      - "skills"
+      - "spec-driven-development"
+      - "test-driven-development"
+    stars_fact: 1176
+    first_seen: null
+    last_push: "2026-11-17"
+  - name: "pitchr"
+    title: "pitchr"
+    description: "Pitchr is an AI pitch coaching app for founder pitch practice. It supports live recording + transcription, async analysis runs, run history, deck upload/generation, and Miro fix-board export."
     language: "TypeScript"
     topics:
-      - "designer"
-      - "logo"
-      - "svg"
-    stars_fact: 51
+      - "pitching"
+    stars_fact: 38
     first_seen: null
-    last_push: "2026-04-04"
-  - name: "skills"
-    title: "skills"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 186
-    first_seen: null
-    last_push: "2026-11-17"
+    last_push: "2026-05-12"
   - name: "revu-swift"
     title: "revu-swift"
     description: "Local-first macOS study app with FSRS review, decks, study guides, exams, import/export, and a polished SwiftUI desktop interface."
@@ -151,13 +149,13 @@ repos:
       - "macos"
       - "productivity"
       - "swift"
-    stars_fact: 393
+    stars_fact: 394
     first_seen: null
     last_push: "2026-04-12"
 ---
 
 # JuliusBrussee
 
-235 pushes across 12 repositories on 55 active days in the last 90 days of public GitHub push activity.
+232 pushes across 12 repositories on 54 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/JuliusBrussee

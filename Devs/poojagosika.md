@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
-pushes_per_week: [7, 21, 3, 3, 2, 0, 10, 2, 1, 3, 6, 0, 0]
+pushes_per_week: [6, 20, 3, 3, 2, 1, 9, 2, 2, 4, 4, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 58
+    pushes: 56
     distinct_repos: 11
-    active_days: 29
+    active_days: 28
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
   push_per_day: 2.0000
-  repo_per_active_day: 0.3793
+  repo_per_active_day: 0.3929
   not_owned_ratio: 0.0909
   basename_concentration: 0.0909
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 58
+    pushes: 56
     distinct_repos: 11
-    pushes_per_repo: 5.2727
-    active_days: 29
+    pushes_per_repo: 5.0909
+    active_days: 28
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 29 active days in 90d — pass"
+  - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "e2e-gettext-br-repro"
@@ -111,7 +111,7 @@ repos:
       - "webdevelopment"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-30"
   - name: "poojagosika"
     title: "poojagosika"
     description: null
@@ -179,6 +179,6 @@ repos:
 
 # poojagosika
 
-58 pushes across 11 repositories on 29 active days in the last 90 days of public GitHub push activity.
+56 pushes across 11 repositories on 28 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/poojagosika

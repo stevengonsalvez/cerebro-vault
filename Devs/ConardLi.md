@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "593d8a1dc9504a09"
-pushes_per_week: [18, 8, 1, 2, 5, 2, 1, 3, 2, 2, 13, 5, 6]
+pushes_per_week: [17, 8, 1, 5, 2, 2, 1, 3, 3, 3, 11, 5, 6]
 windows:
   "7d":
     pushes: 6
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 68
+    pushes: 67
     distinct_repos: 3
     active_days: 29
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.3448
+  push_per_day: 2.3103
   repo_per_active_day: 0.1034
   not_owned_ratio: 0.0000
   basename_concentration: 0.3333
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 68
+    pushes: 67
     distinct_repos: 3
-    pushes_per_repo: 22.6667
+    pushes_per_repo: 22.3333
     active_days: 29
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -88,7 +88,7 @@ repos:
       - "rag"
       - "skills"
       - "web-design"
-    stars_fact: 17089
+    stars_fact: 17318
     first_seen: "2026-08-27T06:00:05.568199+00:00"
     last_push: "2026-12-13"
   - name: "easy-dataset"
@@ -101,25 +101,9 @@ repos:
       - "javascript"
       - "llm"
       - "rag"
-    stars_fact: 15193
+    stars_fact: 15206
     first_seen: null
     last_push: "2026-05-01"
-  - name: "easy-llm-cli"
-    title: "easy-llm-cli"
-    description: "An open-source AI agent that is compatible with multiple LLM models"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 1312
-    first_seen: null
-    last_push: "2026-02-05"
-  - name: "easy-learn-ai"
-    title: "easy-learn-ai"
-    description: "Easy-to-understand AI learning resources for beginners."
-    language: "HTML"
-    topics: []
-    stars_fact: 1473
-    first_seen: null
-    last_push: "2026-12-14"
   - name: "rag-skill"
     title: "rag-skill"
     description: "A Skill dedicated to local knowledge base retrieval"
@@ -128,18 +112,47 @@ repos:
     stars_fact: 730
     first_seen: null
     last_push: "2026-04-25"
-  - name: "reacticle"
-    title: "reacticle"
-    description: "An HTML article protocol for the AI era — instead of letting AI hand-write raw HTML, give it a constrained, semantic React component contract that produces stable, beautiful, interactive, self-contained HTML articles and reports."
-    language: "TypeScript"
+  - name: "easy-learn-ai"
+    title: "easy-learn-ai"
+    description: "Easy-to-understand AI learning resources for beginners."
+    language: "HTML"
     topics: []
-    stars_fact: 104
+    stars_fact: 1476
     first_seen: null
-    last_push: "2026-06-10"
+    last_push: "2026-12-14"
+  - name: "easy-agent"
+    title: "easy-agent"
+    description: "Production-ready open source terminal coding agent with readable, layered code: permission rules, OS sandboxing, MCP, skills, sub-agents, and Anthropic, OpenAI-compatible, Gemini, or local models."
+    language: "TypeScript"
+    topics:
+      - "agent"
+      - "ai-agent"
+      - "anthropic"
+      - "cli"
+      - "coding-agent"
+      - "developer-tools"
+      - "gemini"
+      - "llm"
+      - "mcp"
+      - "openai"
+      - "sandbox"
+      - "terminal"
+      - "typescript"
+    stars_fact: 1032
+    first_seen: null
+    last_push: "2027-01-01"
+  - name: "awesome-coding-js"
+    title: "awesome-coding-js"
+    description: "Algorithms and data structures implemented in JavaScript, with detailed explanations and tutorials"
+    language: null
+    topics: []
+    stars_fact: 3275
+    first_seen: null
+    last_push: "2024-01-10"
 ---
 
 # ConardLi
 
-68 pushes across 3 repositories on 29 active days in the last 90 days of public GitHub push activity.
+67 pushes across 3 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ConardLi

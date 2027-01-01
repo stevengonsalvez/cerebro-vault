@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [12, 30, 15, 8, 4, 10, 6, 8, 13, 22, 23, 20, 24]
+pushes_per_week: [11, 33, 11, 11, 1, 10, 9, 5, 13, 22, 23, 20, 31]
 windows:
   "7d":
-    pushes: 24
-    distinct_repos: 6
-    active_days: 4
+    pushes: 31
+    distinct_repos: 8
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 101
+    pushes: 108
     distinct_repos: 19
-    active_days: 18
+    active_days: 19
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 195
+    pushes: 200
     distinct_repos: 20
     active_days: 45
     repos_not_owned: 1
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.3333
+  push_per_day: 4.4444
   repo_per_active_day: 0.4444
   not_owned_ratio: 0.0500
   basename_concentration: 0.1000
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 24
-    distinct_repos: 6
-    pushes_per_repo: 4.0000
-    active_days: 4
+    pushes: 31
+    distinct_repos: 8
+    pushes_per_repo: 3.8750
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 101
+    pushes: 108
     distinct_repos: 19
-    pushes_per_repo: 5.3158
-    active_days: 18
+    pushes_per_repo: 5.6842
+    active_days: 19
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 195
+    pushes: 200
     distinct_repos: 20
-    pushes_per_repo: 9.7500
+    pushes_per_repo: 10.0000
     active_days: 45
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -201,6 +201,6 @@ repos:
 
 # olgasafonova
 
-195 pushes across 20 repositories on 45 active days in the last 90 days of public GitHub push activity.
+200 pushes across 20 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/olgasafonova

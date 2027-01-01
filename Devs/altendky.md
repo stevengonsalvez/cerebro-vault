@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [47, 138, 76, 54, 61, 1, 5, 16, 68, 81, 88, 27, 25]
+pushes_per_week: [59, 145, 65, 63, 45, 0, 5, 24, 61, 83, 89, 27, 27]
 windows:
   "7d":
-    pushes: 26
-    distinct_repos: 6
+    pushes: 30
+    distinct_repos: 5
     active_days: 5
-    repos_not_owned: 2
+    repos_not_owned: 1
     not_owned_basenames: 1
-    not_owned_owners: 2
+    not_owned_owners: 1
   "30d":
-    pushes: 267
+    pushes: 264
     distinct_repos: 14
     active_days: 27
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "90d":
-    pushes: 687
+    pushes: 693
     distinct_repos: 25
-    active_days: 68
+    active_days: 69
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 10.1029
-  repo_per_active_day: 0.3676
+  push_per_day: 10.0435
+  repo_per_active_day: 0.3623
   not_owned_ratio: 0.2000
   basename_concentration: 0.0800
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 26
-    distinct_repos: 6
-    pushes_per_repo: 4.3333
+    pushes: 30
+    distinct_repos: 5
+    pushes_per_repo: 6.0000
     active_days: 5
-    repos_not_owned: 2
+    repos_not_owned: 1
     not_owned_basenames: 1
-    not_owned_owners: 2
+    not_owned_owners: 1
   "30d":
-    pushes: 267
+    pushes: 264
     distinct_repos: 14
-    pushes_per_repo: 19.0714
+    pushes_per_repo: 18.8571
     active_days: 27
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "90d":
-    pushes: 687
+    pushes: 693
     distinct_repos: 25
-    pushes_per_repo: 27.4800
-    active_days: 68
+    pushes_per_repo: 27.7200
+    active_days: 69
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 68 active days in 90d — pass"
+  - "activity: 69 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "hamster-mcp"
@@ -91,7 +91,7 @@ repos:
       - "model-context-protocol"
     stars_fact: 7
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2027-01-01"
   - name: "mujou"
     title: "mujou"
     description: "Convert raster images to vector paths for sand tables, pen plotters, and CNC devices"
@@ -106,7 +106,7 @@ repos:
       - "wasm"
     stars_fact: 3
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2027-01-01"
   - name: "stoat"
     title: "stoat"
     description: "Streaming OAuth Transformer — a config-driven local reverse proxy for OAuth token lifecycle management"
@@ -118,7 +118,7 @@ repos:
       - "rust"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2027-01-01"
   - name: "openapi-mcp"
     title: "openapi-mcp"
     description: "Reusable Rust libraries and a standalone MCP server for OpenAPI specifications"
@@ -129,7 +129,7 @@ repos:
       - "rust"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2027-01-01"
   - name: "tachiai"
     title: "tachiai"
     description: "Multi-stream presentation and manual alignment for provider-hosted video"
@@ -137,7 +137,7 @@ repos:
     topics: []
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2027-01-01"
   - name: "onshape-mcp"
     title: "onshape-mcp"
     description: "AI-assisted access to your Onshape CAD documents"
@@ -149,11 +149,11 @@ repos:
       - "rust"
     stars_fact: 24
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2027-01-01"
 ---
 
 # altendky
 
-687 pushes across 25 repositories on 68 active days in the last 90 days of public GitHub push activity.
+693 pushes across 25 repositories on 69 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/altendky

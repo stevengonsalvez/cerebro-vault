@@ -9,13 +9,13 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "4f795faf4eede06c"
-pushes_per_week: [24, 46, 206, 232, 36, 34, 29, 21, 60, 101, 91, 30, 96]
+pushes_per_week: [26, 54, 212, 220, 43, 28, 38, 8, 71, 120, 68, 34, 93]
 windows:
   "7d":
-    pushes: 105
+    pushes: 100
     distinct_repos: 7
     active_days: 7
     repos_not_owned: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 1006
+    pushes: 1015
     distinct_repos: 14
-    active_days: 85
+    active_days: 86
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 11.8353
-  repo_per_active_day: 0.1647
+  push_per_day: 11.8023
+  repo_per_active_day: 0.1628
   not_owned_ratio: 0.0000
   basename_concentration: 0.0714
   shapes: []
@@ -49,9 +49,9 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 105
+    pushes: 100
     distinct_repos: 7
-    pushes_per_repo: 15.0000
+    pushes_per_repo: 14.2857
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -65,18 +65,34 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 1006
+    pushes: 1015
     distinct_repos: 14
-    pushes_per_repo: 71.8571
-    active_days: 85
+    pushes_per_repo: 72.5000
+    active_days: 86
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 85 active days in 90d — pass"
+  - "activity: 86 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Hivebot"
+    title: "Hivebot"
+    description: "基于 DS-Bot 与 DSH 的桌面多智能体工作台。HiveBot 集成 Pstack 群聊派工、任务追踪与需审批的电脑操控，支持 Windows 原生版和 Linux。"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 2
+    first_seen: null
+    last_push: "2026-12-30"
+  - name: "vlm-rl-signal-design"
+    title: "vlm-rl-signal-design"
+    description: "Evidence-grounded VLM RL modeling workspace: protocols, paired outcomes, trajectory audits, literature, and design discussion prompts"
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-31"
   - name: "poteto-wish-coding"
     title: "poteto-wish-coding"
     description: "Poteto Wish Coding · Native DS Bot team template with PTC, configurable model roles, optional pstack skills and project-scoped memory."
@@ -92,14 +108,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-12-21"
-  - name: "Hivebot"
-    title: "Hivebot"
-    description: "Desktop multi-bot personal agent on dsh + dsh-superagent, aiming for 1:1 Grok Bot parity"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-12-13"
   - name: "softparent-cfm"
     title: "softparent-cfm"
     description: "Code and trained weights for: Probabilistic Bathymetric Fusion Under Nonuniform Survey Coverage and Coarse-Product Mismatch (SoftParent-CFM)"
@@ -140,7 +148,7 @@ repos:
       - "skill-library"
     stars_fact: 5
     first_seen: null
-    last_push: "2026-12-23"
+    last_push: "2026-12-31"
   - name: "Embodied-Harness-Daily"
     title: "Embodied-Harness-Daily"
     description: "Embodied agent harness research radar: evidence-grounded discovery, pattern cards, and local review"
@@ -160,19 +168,11 @@ repos:
       - "vla"
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-23"
-  - name: "open-scientist"
-    title: "open-scientist"
-    description: "Open Scientist 0.4: ResearchStudio idea_spark backbone + research-taste selection layers (innovation lens, gap-code filter, problem selection) for Claude Code"
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-13"
+    last_push: "2026-12-31"
 ---
 
 # CrepuscularIRIS
 
-1006 pushes across 14 repositories on 85 active days in the last 90 days of public GitHub push activity.
+1015 pushes across 14 repositories on 86 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/CrepuscularIRIS

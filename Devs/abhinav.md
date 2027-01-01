@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [1, 23, 17, 31, 14, 13, 4, 5, 0, 3, 8, 6, 1]
+pushes_per_week: [1, 23, 20, 28, 16, 11, 4, 5, 0, 7, 4, 6, 2]
 windows:
   "7d":
     pushes: 2
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 18
+    pushes: 19
     distinct_repos: 6
-    active_days: 10
+    active_days: 11
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 126
+    pushes: 127
     distinct_repos: 27
-    active_days: 34
+    active_days: 35
     repos_not_owned: 5
     not_owned_basenames: 3
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 3.7059
-  repo_per_active_day: 0.7941
+  push_per_day: 3.6286
+  repo_per_active_day: 0.7714
   not_owned_ratio: 0.1852
   basename_concentration: 0.1481
   shapes: []
@@ -57,34 +57,26 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 18
+    pushes: 19
     distinct_repos: 6
-    pushes_per_repo: 3.0000
-    active_days: 10
+    pushes_per_repo: 3.1667
+    active_days: 11
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 126
+    pushes: 127
     distinct_repos: 27
-    pushes_per_repo: 4.6667
-    active_days: 34
+    pushes_per_repo: 4.7037
+    active_days: 35
     repos_not_owned: 5
     not_owned_basenames: 3
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 34 active days in 90d — pass"
+  - "activity: 35 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "dotfiles"
-    title: "dotfiles"
-    description: null
-    language: "Nix"
-    topics: []
-    stars_fact: 14
-    first_seen: null
-    last_push: "2026-12-24"
   - name: "git-spice"
     title: "git-spice"
     description: "Manage stacked Git branches"
@@ -92,9 +84,17 @@ repos:
     topics:
       - "developer-tools"
       - "git"
-    stars_fact: 792
+    stars_fact: 794
     first_seen: null
-    last_push: "2026-12-21"
+    last_push: "2026-12-31"
+  - name: "dotfiles"
+    title: "dotfiles"
+    description: null
+    language: "Nix"
+    topics: []
+    stars_fact: 14
+    first_seen: null
+    last_push: "2027-01-01"
   - name: "doc2go"
     title: "doc2go"
     description: "Your Go project's documentation, to-go."
@@ -125,19 +125,21 @@ repos:
       - "mermaidjs"
     stars_fact: 63
     first_seen: null
-    last_push: "2026-12-23"
-  - name: "cardamom"
-    title: "cardamom"
-    description: "Work tracker for agents with visibility for humans."
-    language: "Go"
-    topics: []
-    stars_fact: 8
+    last_push: "2026-12-31"
+  - name: "stitchmd-action"
+    title: "stitchmd-action"
+    description: "Stitch together Markdown files with stitchmd."
+    language: "TypeScript"
+    topics:
+      - "github-actions"
+      - "markdown"
+    stars_fact: 5
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-28"
 ---
 
 # abhinav
 
-126 pushes across 27 repositories on 34 active days in the last 90 days of public GitHub push activity.
+127 pushes across 27 repositories on 35 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/abhinav

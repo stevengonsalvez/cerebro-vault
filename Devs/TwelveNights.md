@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [10, 22, 41, 26, 2, 6, 7, 14, 3, 2, 11, 6, 0]
+pushes_per_week: [9, 38, 32, 17, 4, 7, 4, 15, 2, 5, 12, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 21
-    distinct_repos: 11
-    active_days: 10
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 19
+    distinct_repos: 10
+    active_days: 9
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 150
+    pushes: 147
     distinct_repos: 25
-    active_days: 50
+    active_days: 49
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 automation:
   state: "clear"
   push_per_day: 3.0000
-  repo_per_active_day: 0.5000
+  repo_per_active_day: 0.5102
   not_owned_ratio: 0.1200
   basename_concentration: 0.0400
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 21
-    distinct_repos: 11
-    pushes_per_repo: 1.9091
-    active_days: 10
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 19
+    distinct_repos: 10
+    pushes_per_repo: 1.9000
+    active_days: 9
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 150
+    pushes: 147
     distinct_repos: 25
-    pushes_per_repo: 6.0000
-    active_days: 50
+    pushes_per_repo: 5.8800
+    active_days: 49
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 50 active days in 90d — pass"
+  - "activity: 49 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Hunyuan3D-2.1-rocm"
@@ -226,6 +226,6 @@ repos:
 
 # TwelveNights
 
-150 pushes across 25 repositories on 50 active days in the last 90 days of public GitHub push activity.
+147 pushes across 25 repositories on 49 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/TwelveNights

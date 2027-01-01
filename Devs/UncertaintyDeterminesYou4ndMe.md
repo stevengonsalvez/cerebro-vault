@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [0, 2, 9, 25, 0, 10, 2, 19, 4, 4, 1, 1, 10]
+pushes_per_week: [0, 3, 11, 22, 0, 10, 8, 14, 3, 5, 0, 2, 11]
 windows:
   "7d":
-    pushes: 10
-    distinct_repos: 2
+    pushes: 11
+    distinct_repos: 1
     active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 18
+    pushes: 20
     distinct_repos: 4
-    active_days: 10
+    active_days: 11
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 87
+    pushes: 89
     distinct_repos: 11
-    active_days: 35
+    active_days: 36
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.4857
-  repo_per_active_day: 0.3143
+  push_per_day: 2.4722
+  repo_per_active_day: 0.3056
   not_owned_ratio: 0.0909
   basename_concentration: 0.0909
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 10
-    distinct_repos: 2
-    pushes_per_repo: 5.0000
+    pushes: 11
+    distinct_repos: 1
+    pushes_per_repo: 11.0000
     active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 18
+    pushes: 20
     distinct_repos: 4
-    pushes_per_repo: 4.5000
-    active_days: 10
+    pushes_per_repo: 5.0000
+    active_days: 11
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 87
+    pushes: 89
     distinct_repos: 11
-    pushes_per_repo: 7.9091
-    active_days: 35
+    pushes_per_repo: 8.0909
+    active_days: 36
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 35 active days in 90d — pass"
+  - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "flintrade"
@@ -165,6 +165,6 @@ repos:
 
 # UncertaintyDeterminesYou4ndMe
 
-87 pushes across 11 repositories on 35 active days in the last 90 days of public GitHub push activity.
+89 pushes across 11 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/UncertaintyDeterminesYou4ndMe

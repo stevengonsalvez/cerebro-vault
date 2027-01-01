@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [1, 2, 10, 49, 69, 53, 10, 12, 10, 4, 7, 7, 15]
+pushes_per_week: [1, 2, 14, 66, 61, 40, 10, 12, 10, 7, 6, 7, 23]
 windows:
   "7d":
-    pushes: 16
-    distinct_repos: 4
+    pushes: 24
+    distinct_repos: 7
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 41
-    distinct_repos: 6
+    pushes: 46
+    distinct_repos: 7
     active_days: 19
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 249
-    distinct_repos: 13
-    active_days: 52
+    pushes: 259
+    distinct_repos: 15
+    active_days: 54
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.7885
-  repo_per_active_day: 0.2500
-  not_owned_ratio: 0.3077
-  basename_concentration: 0.0769
+  push_per_day: 4.7963
+  repo_per_active_day: 0.2778
+  not_owned_ratio: 0.2667
+  basename_concentration: 0.0667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 16
-    distinct_repos: 4
-    pushes_per_repo: 4.0000
+    pushes: 24
+    distinct_repos: 7
+    pushes_per_repo: 3.4286
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 41
-    distinct_repos: 6
-    pushes_per_repo: 6.8333
+    pushes: 46
+    distinct_repos: 7
+    pushes_per_repo: 6.5714
     active_days: 19
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 249
-    distinct_repos: 13
-    pushes_per_repo: 19.1538
-    active_days: 52
+    pushes: 259
+    distinct_repos: 15
+    pushes_per_repo: 17.2667
+    active_days: 54
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 52 active days in 90d — pass"
+  - "activity: 54 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Hackintool"
@@ -82,53 +82,53 @@ repos:
     description: "The Swiss army knife of vanilla Hackintoshing"
     language: "Swift"
     topics: []
-    stars_fact: 3583
+    stars_fact: 3594
     first_seen: null
-    last_push: "2026-12-20"
+    last_push: "2026-12-27"
+  - name: "MEDSoundStudio"
+    title: "MEDSoundStudio"
+    description: "MED SoundStudio is a music tracker and MIDI sequencer that evolved from the classic Amiga tracker OctaMED (originally released as MED in 1989) into a Windows application."
+    language: "HTML"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2027-01-01"
   - name: "OpenSWOS"
     title: "OpenSWOS"
     description: "An open-source C port of Sensible World of Soccer (Amiga), for Windows, macOS, Linux, Amiga and the web, with online multiplayer."
     language: "C"
     topics: []
-    stars_fact: 108
+    stars_fact: 114
     first_seen: null
-    last_push: "2026-12-23"
+    last_push: "2027-01-01"
+  - name: "SimpleHIDWrite"
+    title: "SimpleHIDWrite"
+    description: "SimpleHIDWrite is a tool to aid in the development of HID devices or exploring unknown HID devices"
+    language: "Pascal"
+    topics: []
+    stars_fact: 30
+    first_seen: null
+    last_push: "2023-08-12"
+  - name: "linux-acs-override"
+    title: "linux-acs-override"
+    description: null
+    language: "Shell"
+    topics: []
+    stars_fact: 52
+    first_seen: null
+    last_push: "2025-05-28"
   - name: "VortexTracker"
     title: "VortexTracker"
     description: "Music tracker for AY/YM chips"
     language: "C"
     topics: []
-    stars_fact: 0
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-12-23"
-  - name: "SWOS-RE"
-    title: "SWOS-RE"
-    description: "Reverse engineering of Sensible World of Soccer (Amiga): IDA/Ghidra scripts, annotated disassembly and docs."
-    language: "Assembly"
-    topics: []
-    stars_fact: 4
-    first_seen: null
-    last_push: "2026-10-20"
-  - name: "PicoSharp"
-    title: "PicoSharp"
-    description: "PICO-8 emulator written in C#"
-    language: "C#"
-    topics: []
-    stars_fact: 7
-    first_seen: null
-    last_push: "2026-05-27"
-  - name: "USB-KVM"
-    title: "USB-KVM"
-    description: "Cross-platform control software for ActionStar-chip USB KVM switches."
-    language: "Objective-C"
-    topics: []
-    stars_fact: 8
-    first_seen: null
-    last_push: "2026-07-31"
+    last_push: "2026-12-31"
 ---
 
 # benbaker76
 
-249 pushes across 13 repositories on 52 active days in the last 90 days of public GitHub push activity.
+259 pushes across 15 repositories on 54 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/benbaker76

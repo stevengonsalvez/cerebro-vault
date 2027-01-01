@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [1, 3, 0, 1, 1, 0, 0, 40, 99, 22, 77, 32, 33]
+pushes_per_week: [1, 3, 0, 1, 1, 0, 0, 43, 98, 26, 73, 30, 34]
 windows:
   "7d":
-    pushes: 33
+    pushes: 34
     distinct_repos: 9
     active_days: 4
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 3
   "30d":
-    pushes: 233
+    pushes: 202
     distinct_repos: 16
-    active_days: 26
+    active_days: 25
     repos_not_owned: 15
     not_owned_basenames: 13
     not_owned_owners: 8
   "90d":
-    pushes: 309
+    pushes: 310
     distinct_repos: 20
     active_days: 38
     repos_not_owned: 17
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 9
 automation:
   state: "clear"
-  push_per_day: 8.1316
+  push_per_day: 8.1579
   repo_per_active_day: 0.5263
   not_owned_ratio: 0.8500
   basename_concentration: 0.1500
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 33
+    pushes: 34
     distinct_repos: 9
-    pushes_per_repo: 3.6667
+    pushes_per_repo: 3.7778
     active_days: 4
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 3
   "30d":
-    pushes: 233
+    pushes: 202
     distinct_repos: 16
-    pushes_per_repo: 14.5625
-    active_days: 26
+    pushes_per_repo: 12.6250
+    active_days: 25
     repos_not_owned: 15
     not_owned_basenames: 13
     not_owned_owners: 8
   "90d":
-    pushes: 309
+    pushes: 310
     distinct_repos: 20
-    pushes_per_repo: 15.4500
+    pushes_per_repo: 15.5000
     active_days: 38
     repos_not_owned: 17
     not_owned_basenames: 15
@@ -129,6 +129,6 @@ repos:
 
 # shangxueink
 
-309 pushes across 20 repositories on 38 active days in the last 90 days of public GitHub push activity.
+310 pushes across 20 repositories on 38 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/shangxueink

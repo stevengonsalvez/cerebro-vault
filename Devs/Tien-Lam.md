@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "716cf9e2237ac9db"
-pushes_per_week: [78, 40, 0, 0, 0, 0, 0, 1, 0, 0, 0, 66, 66]
+pushes_per_week: [84, 34, 0, 0, 0, 0, 0, 1, 0, 0, 0, 92, 45]
 windows:
   "7d":
-    pushes: 68
-    distinct_repos: 4
+    pushes: 50
+    distinct_repos: 5
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 132
-    distinct_repos: 4
-    active_days: 7
+    pushes: 137
+    distinct_repos: 5
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 251
-    distinct_repos: 8
-    active_days: 20
+    pushes: 256
+    distinct_repos: 9
+    active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 12.5500
-  repo_per_active_day: 0.4000
+  push_per_day: 12.1905
+  repo_per_active_day: 0.4286
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1250
+  basename_concentration: 0.1111
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 68
-    distinct_repos: 4
-    pushes_per_repo: 17.0000
+    pushes: 50
+    distinct_repos: 5
+    pushes_per_repo: 10.0000
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 132
-    distinct_repos: 4
-    pushes_per_repo: 33.0000
-    active_days: 7
+    pushes: 137
+    distinct_repos: 5
+    pushes_per_repo: 27.4000
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 251
-    distinct_repos: 8
-    pushes_per_repo: 31.3750
-    active_days: 20
+    pushes: 256
+    distinct_repos: 9
+    pushes_per_repo: 28.4444
+    active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "lg-tv-launcher"
@@ -142,6 +142,6 @@ repos:
 
 # Tien-Lam
 
-251 pushes across 8 repositories on 20 active days in the last 90 days of public GitHub push activity.
+256 pushes across 9 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Tien-Lam

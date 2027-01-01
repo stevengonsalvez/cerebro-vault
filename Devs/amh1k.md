@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [9, 23, 13, 7, 2, 5, 3, 11, 1, 4, 7, 2, 18]
+pushes_per_week: [10, 21, 13, 8, 3, 4, 6, 8, 1, 4, 6, 7, 13]
 windows:
   "7d":
     pushes: 18
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 105
+    pushes: 104
     distinct_repos: 7
-    active_days: 43
+    active_days: 42
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.4419
-  repo_per_active_day: 0.1628
+  push_per_day: 2.4762
+  repo_per_active_day: 0.1667
   not_owned_ratio: 0.1429
   basename_concentration: 0.1429
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 105
+    pushes: 104
     distinct_repos: 7
-    pushes_per_repo: 15.0000
-    active_days: 43
+    pushes_per_repo: 14.8571
+    active_days: 42
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "montecarlo"
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2027-01-01"
   - name: "soup-job-queue"
     title: "soup-job-queue"
     description: "A training-job queue with idempotent APIs, worker leases, cancellation, and chaos testing."
@@ -129,6 +129,6 @@ repos:
 
 # amh1k
 
-105 pushes across 7 repositories on 43 active days in the last 90 days of public GitHub push activity.
+104 pushes across 7 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/amh1k

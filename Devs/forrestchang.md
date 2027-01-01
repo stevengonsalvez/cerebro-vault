@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "ca6e9330cc1b2a53"
-pushes_per_week: [1, 6, 30, 74, 35, 73, 49, 95, 10, 50, 0, 7, 2]
+pushes_per_week: [1, 15, 21, 82, 31, 76, 44, 96, 7, 50, 0, 8, 1]
 windows:
   "7d":
     pushes: 2
@@ -22,9 +22,9 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 65
+    pushes: 61
     distinct_repos: 6
-    active_days: 12
+    active_days: 10
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
@@ -57,10 +57,10 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 65
+    pushes: 61
     distinct_repos: 6
-    pushes_per_repo: 10.8333
-    active_days: 12
+    pushes_per_repo: 10.1667
+    active_days: 10
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
@@ -89,9 +89,17 @@ repos:
       - "soundcore"
       - "swift"
       - "virtual-microphone"
-    stars_fact: 83
+    stars_fact: 88
     first_seen: null
-    last_push: "2026-12-21"
+    last_push: "2026-12-27"
+  - name: "programmer-soft-skills"
+    title: "programmer-soft-skills"
+    description: "程序员的软技能"
+    language: "Vue"
+    topics: []
+    stars_fact: 490
+    first_seen: null
+    last_push: "2022-06-30"
   - name: "gptlang"
     title: "gptlang"
     description: "A new programming language implemented by GPT-4."
@@ -124,14 +132,6 @@ repos:
     stars_fact: 109
     first_seen: null
     last_push: "2026-02-01"
-  - name: "glue"
-    title: "glue"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 71
-    first_seen: null
-    last_push: "2026-06-10"
 ---
 
 # forrestchang

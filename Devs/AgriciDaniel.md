@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "4f795faf4eede06c"
   - "dc9094c987231bcf"
-pushes_per_week: [4, 2, 33, 1, 2, 9, 1, 3, 7, 0, 23, 11, 0]
+pushes_per_week: [4, 4, 32, 0, 4, 7, 1, 3, 7, 0, 25, 9, 0]
 windows:
   "7d":
     pushes: 0
@@ -25,9 +25,9 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 39
+    pushes: 37
     distinct_repos: 9
-    active_days: 13
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -60,10 +60,10 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 39
+    pushes: 37
     distinct_repos: 9
-    pushes_per_repo: 4.3333
-    active_days: 13
+    pushes_per_repo: 4.1111
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -80,6 +80,54 @@ reasons:
   - "activity: 34 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "claude-seo"
+    title: "claude-seo"
+    description: "Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 8 optional extensions for live SEO data."
+    language: "Python"
+    topics:
+      - "ai"
+      - "ai-seo"
+      - "claude-code"
+      - "claude-code-skill"
+      - "marketing-automation"
+      - "open-source"
+      - "seo"
+    stars_fact: 37429
+    first_seen: "2026-10-26T07:00:48.569334+00:00"
+    last_push: "2026-12-28"
+  - name: "claude-youtube"
+    title: "claude-youtube"
+    description: "Claude Code skill for YouTube creators — channel audits, video SEO, retention scripts, thumbnails, content strategy, Shorts optimization, analytics, monetization, and more."
+    language: "Python"
+    topics:
+      - "ai"
+      - "ai-content"
+      - "claude-code"
+      - "claude-code-skill"
+      - "content-creation"
+      - "open-source"
+    stars_fact: 1263
+    first_seen: null
+    last_push: "2026-12-24"
+  - name: "claude-ads"
+    title: "claude-ads"
+    description: "Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, X): source-grounded audits, deterministic findings and evidence coverage, versioned JSON reports, and capability-gated account changes."
+    language: "Python"
+    topics:
+      - "agent-skills"
+      - "ai"
+      - "ai-marketing"
+      - "claude-code"
+      - "claude-code-skill"
+      - "google-ads"
+      - "marketing-automation"
+      - "meta-ads"
+      - "open-source"
+      - "paid-advertising"
+      - "ppc"
+    stars_fact: 12223
+    first_seen: null
+    last_push: "2026-12-13"
   - name: "claude-obsidian"
     title: "claude-obsidian"
     description: "Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge management (PKM), and an open-source Notion alternative. Based on Karpathy's LLM Wiki pattern."
@@ -105,66 +153,24 @@ repos:
       - "personal-knowledge-management"
       - "pkm"
       - "second-brain"
-    stars_fact: 17300
+    stars_fact: 17428
     first_seen: "2026-08-25T06:00:03.138196+00:00"
-    last_push: "2026-12-23"
-  - name: "claude-youtube"
-    title: "claude-youtube"
-    description: "Claude Code skill for YouTube creators — channel audits, video SEO, retention scripts, thumbnails, content strategy, Shorts optimization, analytics, monetization, and more."
+    last_push: "2026-12-24"
+  - name: "claude-music"
+    title: "claude-music"
+    description: "AI music production skill for Claude Code, powered by ACE-Step 1.5. Generate full songs from a prompt, in your terminal or a local web dashboard."
     language: "Python"
     topics:
-      - "ai"
-      - "ai-content"
+      - "ace-step"
+      - "ai-music"
+      - "claude"
       - "claude-code"
-      - "claude-code-skill"
-      - "content-creation"
-      - "open-source"
-    stars_fact: 1141
+      - "music-generation"
+      - "skill"
+      - "text-to-music"
+    stars_fact: 138
     first_seen: null
-    last_push: "2026-12-23"
-  - name: "claude-seo"
-    title: "claude-seo"
-    description: "Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 8 optional extensions for live SEO data."
-    language: "Python"
-    topics:
-      - "ai"
-      - "ai-seo"
-      - "claude-code"
-      - "claude-code-skill"
-      - "marketing-automation"
-      - "open-source"
-      - "seo"
-    stars_fact: 36724
-    first_seen: "2026-10-26T07:00:48.569334+00:00"
-    last_push: "2026-12-23"
-  - name: "claude-blog"
-    title: "claude-blog"
-    description: "Free, open source blog writer for Claude Code. Researches current sources, writes answer-first posts for Google and AI answers, has an independent reviewer score each one out of 100 and ships only after five delivery gates. 32 skills, 30 /blog commands, 5 agents. Active development at AI-Marketing-Hub/claude-blog; public releases ship here."
-    language: "Python"
-    topics:
-      - "agent-skills"
-      - "ai"
-      - "ai-citations"
-      - "ai-content"
-      - "ai-marketing"
-      - "ai-marketing-hub"
-      - "blog"
-      - "blog-writing"
-      - "claude-code"
-      - "claude-code-skill"
-      - "claude-plugin"
-      - "claude-skill"
-      - "content-creation"
-      - "content-optimization"
-      - "content-strategy"
-      - "eeat"
-      - "geo"
-      - "multilingual"
-      - "open-source"
-      - "seo"
-    stars_fact: 3207
-    first_seen: null
-    last_push: "2026-12-15"
+    last_push: "2026-08-12"
   - name: "claude-shorts"
     title: "claude-shorts"
     description: "Interactive longform-to-shortform video creator — Claude Code skill with Remotion-rendered animated captions, AI segment scoring, cursor tracking, and audio-aware boundary snapping"
@@ -176,28 +182,9 @@ repos:
       - "claude-code-skill"
       - "content-creation"
       - "open-source"
-    stars_fact: 958
+    stars_fact: 1063
     first_seen: null
     last_push: "2026-12-23"
-  - name: "claude-ads"
-    title: "claude-ads"
-    description: "Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, X): source-grounded audits, deterministic findings and evidence coverage, versioned JSON reports, and capability-gated account changes."
-    language: "Python"
-    topics:
-      - "agent-skills"
-      - "ai"
-      - "ai-marketing"
-      - "claude-code"
-      - "claude-code-skill"
-      - "google-ads"
-      - "marketing-automation"
-      - "meta-ads"
-      - "open-source"
-      - "paid-advertising"
-      - "ppc"
-    stars_fact: 11993
-    first_seen: null
-    last_push: "2026-12-13"
 ---
 
 # AgriciDaniel

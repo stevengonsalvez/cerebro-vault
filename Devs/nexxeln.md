@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [44, 16, 2, 5, 3, 89, 67, 6, 18, 8, 4, 87, 7]
+pushes_per_week: [44, 0, 5, 2, 3, 103, 53, 11, 18, 3, 4, 91, 5]
 windows:
   "7d":
     pushes: 7
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 119
+    pushes: 121
     distinct_repos: 4
     active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 356
+    pushes: 342
     distinct_repos: 11
-    active_days: 41
+    active_days: 40
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 8.6829
-  repo_per_active_day: 0.2683
+  push_per_day: 8.5500
+  repo_per_active_day: 0.2750
   not_owned_ratio: 0.1818
   basename_concentration: 0.0909
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 119
+    pushes: 121
     distinct_repos: 4
-    pushes_per_repo: 29.7500
+    pushes_per_repo: 30.2500
     active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 356
+    pushes: 342
     distinct_repos: 11
-    pushes_per_repo: 32.3636
-    active_days: 41
+    pushes_per_repo: 31.0909
+    active_days: 40
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "btorrent"
@@ -144,6 +144,6 @@ repos:
 
 # nexxeln
 
-356 pushes across 11 repositories on 41 active days in the last 90 days of public GitHub push activity.
+342 pushes across 11 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nexxeln

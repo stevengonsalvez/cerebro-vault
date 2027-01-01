@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [107, 158, 57, 132, 114, 32, 16, 3, 27, 6, 39, 31, 17]
+pushes_per_week: [116, 153, 50, 180, 59, 38, 3, 16, 17, 17, 35, 27, 25]
 windows:
   "7d":
-    pushes: 25
-    distinct_repos: 5
+    pushes: 26
+    distinct_repos: 7
     active_days: 6
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    repos_not_owned: 6
+    not_owned_basenames: 6
     not_owned_owners: 1
   "30d":
-    pushes: 98
+    pushes: 109
     distinct_repos: 12
     active_days: 20
     repos_not_owned: 11
     not_owned_basenames: 11
     not_owned_owners: 3
   "90d":
-    pushes: 739
+    pushes: 736
     distinct_repos: 56
-    active_days: 67
+    active_days: 66
     repos_not_owned: 34
     not_owned_basenames: 28
     not_owned_owners: 13
 automation:
   state: "clear"
-  push_per_day: 11.0299
-  repo_per_active_day: 0.8358
+  push_per_day: 11.1515
+  repo_per_active_day: 0.8485
   not_owned_ratio: 0.6071
   basename_concentration: 0.0714
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 25
-    distinct_repos: 5
-    pushes_per_repo: 5.0000
+    pushes: 26
+    distinct_repos: 7
+    pushes_per_repo: 3.7143
     active_days: 6
-    repos_not_owned: 4
-    not_owned_basenames: 4
+    repos_not_owned: 6
+    not_owned_basenames: 6
     not_owned_owners: 1
   "30d":
-    pushes: 98
+    pushes: 109
     distinct_repos: 12
-    pushes_per_repo: 8.1667
+    pushes_per_repo: 9.0833
     active_days: 20
     repos_not_owned: 11
     not_owned_basenames: 11
     not_owned_owners: 3
   "90d":
-    pushes: 739
+    pushes: 736
     distinct_repos: 56
-    pushes_per_repo: 13.1964
-    active_days: 67
+    pushes_per_repo: 13.1429
+    active_days: 66
     repos_not_owned: 34
     not_owned_basenames: 28
     not_owned_owners: 13
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 67 active days in 90d — pass"
+  - "activity: 66 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "loopbacker"
@@ -154,6 +154,6 @@ repos:
 
 # JacobCoffee
 
-739 pushes across 56 repositories on 67 active days in the last 90 days of public GitHub push activity.
+736 pushes across 56 repositories on 66 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/JacobCoffee

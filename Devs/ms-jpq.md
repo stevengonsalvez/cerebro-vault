@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [65, 30, 49, 39, 18, 19, 9, 10, 9, 23, 26, 121, 65]
+pushes_per_week: [52, 29, 59, 31, 16, 20, 8, 11, 8, 23, 53, 98, 80]
 windows:
   "7d":
-    pushes: 68
+    pushes: 84
     distinct_repos: 2
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 237
+    pushes: 255
     distinct_repos: 7
     active_days: 26
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 483
+    pushes: 488
     distinct_repos: 10
     active_days: 71
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.8028
+  push_per_day: 6.8732
   repo_per_active_day: 0.1408
   not_owned_ratio: 0.0000
   basename_concentration: 0.1000
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 68
+    pushes: 84
     distinct_repos: 2
-    pushes_per_repo: 34.0000
+    pushes_per_repo: 42.0000
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 237
+    pushes: 255
     distinct_repos: 7
-    pushes_per_repo: 33.8571
+    pushes_per_repo: 36.4286
     active_days: 26
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 483
+    pushes: 488
     distinct_repos: 10
-    pushes_per_repo: 48.3000
+    pushes_per_repo: 48.8000
     active_days: 71
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -163,6 +163,6 @@ repos:
 
 # ms-jpq
 
-483 pushes across 10 repositories on 71 active days in the last 90 days of public GitHub push activity.
+488 pushes across 10 repositories on 71 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ms-jpq

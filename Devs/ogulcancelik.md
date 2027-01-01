@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "576c6507cbdd1cf3"
   - "c87b77df69f1bb71"
-pushes_per_week: [37, 23, 0, 39, 75, 59, 14, 42, 16, 24, 11, 2, 7]
+pushes_per_week: [36, 23, 4, 56, 60, 56, 11, 43, 19, 28, 4, 1, 7]
 windows:
   "7d":
     pushes: 7
@@ -24,23 +24,23 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 52
+    pushes: 49
     distinct_repos: 4
-    active_days: 18
+    active_days: 17
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 349
+    pushes: 348
     distinct_repos: 33
-    active_days: 60
+    active_days: 59
     repos_not_owned: 32
     not_owned_basenames: 6
     not_owned_owners: 28
 automation:
   state: "clear"
-  push_per_day: 5.8167
-  repo_per_active_day: 0.5500
+  push_per_day: 5.8983
+  repo_per_active_day: 0.5593
   not_owned_ratio: 0.9697
   basename_concentration: 0.6061
   shapes:
@@ -75,26 +75,34 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 52
+    pushes: 49
     distinct_repos: 4
-    pushes_per_repo: 13.0000
-    active_days: 18
+    pushes_per_repo: 12.2500
+    active_days: 17
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 349
+    pushes: 348
     distinct_repos: 33
-    pushes_per_repo: 10.5758
-    active_days: 60
+    pushes_per_repo: 10.5455
+    active_days: 59
     repos_not_owned: 32
     not_owned_basenames: 6
     not_owned_owners: 28
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 60 active days in 90d — pass"
+  - "activity: 59 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "pi-extensions"
+    title: "pi-extensions"
+    description: "Extensions for pi, the terminal-based coding agent"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 587
+    first_seen: null
+    last_push: "2026-12-12"
   - name: "herdr-browser"
     title: "herdr-browser"
     description: "Render a real Chromium view inside a Herdr pane and drive it over CDP."
@@ -107,23 +115,15 @@ repos:
       - "herdr-plugin"
       - "kitty-graphics"
       - "terminal"
-    stars_fact: 369
+    stars_fact: 368
     first_seen: null
     last_push: "2026-08-22"
-  - name: "pi-extensions"
-    title: "pi-extensions"
-    description: "Extensions for pi, the terminal-based coding agent"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 588
-    first_seen: null
-    last_push: "2026-12-12"
   - name: "unity-bridge"
     title: "unity-bridge"
     description: "Minimal HTTP bridge for AI-driven Unity Editor control. Single C# file, no dependencies."
     language: "C#"
     topics: []
-    stars_fact: 55
+    stars_fact: 56
     first_seen: null
     last_push: "2026-03-23"
   - name: "agent-skills"
@@ -161,6 +161,6 @@ repos:
 
 # ogulcancelik
 
-349 pushes across 33 repositories on 60 active days in the last 90 days of public GitHub push activity.
+348 pushes across 33 repositories on 59 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ogulcancelik

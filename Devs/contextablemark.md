@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [15, 14, 49, 53, 18, 18, 10, 6, 30, 21, 19, 29, 10]
+pushes_per_week: [9, 18, 48, 51, 17, 16, 10, 14, 27, 17, 31, 16, 17]
 windows:
   "7d":
-    pushes: 10
-    distinct_repos: 5
-    active_days: 3
-    repos_not_owned: 5
+    pushes: 17
+    distinct_repos: 7
+    active_days: 4
+    repos_not_owned: 7
     not_owned_basenames: 2
-    not_owned_owners: 5
+    not_owned_owners: 7
   "30d":
-    pushes: 98
-    distinct_repos: 22
+    pushes: 94
+    distinct_repos: 23
     active_days: 25
-    repos_not_owned: 17
+    repos_not_owned: 18
     not_owned_basenames: 3
-    not_owned_owners: 17
+    not_owned_owners: 18
   "90d":
-    pushes: 292
-    distinct_repos: 35
-    active_days: 67
-    repos_not_owned: 29
+    pushes: 291
+    distinct_repos: 36
+    active_days: 66
+    repos_not_owned: 30
     not_owned_basenames: 8
-    not_owned_owners: 25
+    not_owned_owners: 26
 automation:
   state: "clear"
-  push_per_day: 4.3582
-  repo_per_active_day: 0.5224
-  not_owned_ratio: 0.8286
-  basename_concentration: 0.5429
+  push_per_day: 4.4091
+  repo_per_active_day: 0.5455
+  not_owned_ratio: 0.8333
+  basename_concentration: 0.5556
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 10
-    distinct_repos: 5
-    pushes_per_repo: 2.0000
-    active_days: 3
-    repos_not_owned: 5
+    pushes: 17
+    distinct_repos: 7
+    pushes_per_repo: 2.4286
+    active_days: 4
+    repos_not_owned: 7
     not_owned_basenames: 2
-    not_owned_owners: 5
+    not_owned_owners: 7
   "30d":
-    pushes: 98
-    distinct_repos: 22
-    pushes_per_repo: 4.4545
+    pushes: 94
+    distinct_repos: 23
+    pushes_per_repo: 4.0870
     active_days: 25
-    repos_not_owned: 17
+    repos_not_owned: 18
     not_owned_basenames: 3
-    not_owned_owners: 17
+    not_owned_owners: 18
   "90d":
-    pushes: 292
-    distinct_repos: 35
-    pushes_per_repo: 8.3429
-    active_days: 67
-    repos_not_owned: 29
+    pushes: 291
+    distinct_repos: 36
+    pushes_per_repo: 8.0833
+    active_days: 66
+    repos_not_owned: 30
     not_owned_basenames: 8
-    not_owned_owners: 25
+    not_owned_owners: 26
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 67 active days in 90d — pass"
+  - "activity: 66 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "home-agui-agent"
@@ -87,7 +87,7 @@ repos:
       - "home-assistant"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-23"
+    last_push: "2026-12-30"
   - name: "clawg-ui"
     title: "clawg-ui"
     description: "AG-UI Channel for OpenClaw"
@@ -132,6 +132,6 @@ repos:
 
 # contextablemark
 
-292 pushes across 35 repositories on 67 active days in the last 90 days of public GitHub push activity.
+291 pushes across 36 repositories on 66 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/contextablemark

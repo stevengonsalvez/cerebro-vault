@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [1, 59, 144, 131, 2, 58, 76, 10, 0, 0, 34, 24, 13]
+pushes_per_week: [1, 73, 170, 92, 2, 58, 77, 8, 0, 0, 50, 9, 12]
 windows:
   "7d":
     pushes: 13
@@ -86,17 +86,17 @@ repos:
       - "claude-code"
       - "codex"
       - "opencode"
-    stars_fact: 101
+    stars_fact: 107
     first_seen: null
-    last_push: "2026-12-23"
+    last_push: "2026-12-31"
   - name: "awesome-ai-devtools"
     title: "awesome-ai-devtools"
     description: "Curated list of AI-powered developer tools."
     language: null
     topics: []
-    stars_fact: 4009
+    stars_fact: 4014
     first_seen: null
-    last_push: "2026-12-23"
+    last_push: "2026-12-31"
   - name: "awesome-ai-sandboxes"
     title: "awesome-ai-sandboxes"
     description: "Curated list of sandboxes for running AI agents."
@@ -111,9 +111,9 @@ repos:
       - "llm"
       - "mcp"
       - "sandbox"
-    stars_fact: 5
+    stars_fact: 7
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2026-12-29"
   - name: "sagemath-notebook-setup"
     title: "sagemath-notebook-setup"
     description: null
@@ -121,7 +121,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-16"
+    last_push: "2026-12-29"
   - name: "jamesmurdza"
     title: "jamesmurdza"
     description: null

@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "4a45ac7a449df20e"
   - "4d1450729e6ff44d"
-pushes_per_week: [3, 4, 0, 13, 21, 3, 0, 0, 1, 12, 6, 2, 0]
+pushes_per_week: [2, 3, 0, 15, 19, 3, 0, 0, 1, 13, 5, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -31,16 +31,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 65
+    pushes: 63
     distinct_repos: 12
-    active_days: 26
+    active_days: 25
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 2.5000
-  repo_per_active_day: 0.4615
+  push_per_day: 2.5200
+  repo_per_active_day: 0.4800
   not_owned_ratio: 0.5833
   basename_concentration: 0.0833
   shapes: []
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 65
+    pushes: 63
     distinct_repos: 12
-    pushes_per_repo: 5.4167
-    active_days: 26
+    pushes_per_repo: 5.2500
+    active_days: 25
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 4
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "hibeaver"
@@ -135,6 +135,6 @@ repos:
 
 # hydraxman
 
-65 pushes across 12 repositories on 26 active days in the last 90 days of public GitHub push activity.
+63 pushes across 12 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/hydraxman

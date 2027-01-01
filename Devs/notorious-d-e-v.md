@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [26, 5, 1, 24, 5, 1, 0, 14, 6, 0, 2, 0, 0]
+pushes_per_week: [29, 2, 6, 22, 2, 1, 0, 14, 6, 0, 2, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,14 +78,6 @@ reasons:
   - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "agent-skills"
-    title: "agent-skills"
-    description: "Reusable skills for AI agents. Install only the workflows you need."
-    language: "Shell"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-11-22"
   - name: "hey-ai"
     title: "hey-ai"
     description: "Say “Hey Chatty”, “Hey Codex”, “Hey Claude” or “Hey Claude Code” and that assistant opens on your Mac, voice already on. On-device speech, nothing recorded. One-line install."
@@ -101,9 +93,17 @@ repos:
       - "swift"
       - "voice-assistant"
       - "wake-word"
-    stars_fact: 0
+    stars_fact: 1
     first_seen: null
     last_push: "2026-10-08"
+  - name: "agent-skills"
+    title: "agent-skills"
+    description: "Reusable skills for AI agents. Install only the workflows you need."
+    language: "Shell"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-11-22"
   - name: "divx"
     title: "divx"
     description: "DivX - pendle for tokenized stocks. Split a tokenized stock into PT (stock exposure) and DR (dividend rights)."

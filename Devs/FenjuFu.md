@@ -10,40 +10,40 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "c489e6fb5febf2ab"
   - "edb3a626875732de"
-pushes_per_week: [22, 41, 15, 10, 10, 15, 6, 26, 9, 24, 32, 37, 49]
+pushes_per_week: [22, 40, 16, 11, 9, 16, 6, 23, 10, 37, 20, 38, 59]
 windows:
   "7d":
-    pushes: 49
-    distinct_repos: 12
-    active_days: 6
-    repos_not_owned: 6
+    pushes: 62
+    distinct_repos: 14
+    active_days: 7
+    repos_not_owned: 7
     not_owned_basenames: 3
-    not_owned_owners: 5
+    not_owned_owners: 6
   "30d":
-    pushes: 147
-    distinct_repos: 25
+    pushes: 158
+    distinct_repos: 27
     active_days: 29
-    repos_not_owned: 9
+    repos_not_owned: 10
     not_owned_basenames: 6
-    not_owned_owners: 5
+    not_owned_owners: 6
   "90d":
-    pushes: 296
-    distinct_repos: 50
+    pushes: 307
+    distinct_repos: 52
     active_days: 71
-    repos_not_owned: 14
+    repos_not_owned: 15
     not_owned_basenames: 11
-    not_owned_owners: 5
+    not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 4.1690
-  repo_per_active_day: 0.7042
-  not_owned_ratio: 0.2800
-  basename_concentration: 0.1000
+  push_per_day: 4.3239
+  repo_per_active_day: 0.7324
+  not_owned_ratio: 0.2885
+  basename_concentration: 0.1154
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -52,34 +52,50 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 49
-    distinct_repos: 12
-    pushes_per_repo: 4.0833
-    active_days: 6
-    repos_not_owned: 6
+    pushes: 62
+    distinct_repos: 14
+    pushes_per_repo: 4.4286
+    active_days: 7
+    repos_not_owned: 7
     not_owned_basenames: 3
-    not_owned_owners: 5
+    not_owned_owners: 6
   "30d":
-    pushes: 147
-    distinct_repos: 25
-    pushes_per_repo: 5.8800
+    pushes: 158
+    distinct_repos: 27
+    pushes_per_repo: 5.8519
     active_days: 29
-    repos_not_owned: 9
+    repos_not_owned: 10
     not_owned_basenames: 6
-    not_owned_owners: 5
+    not_owned_owners: 6
   "90d":
-    pushes: 296
-    distinct_repos: 50
-    pushes_per_repo: 5.9200
+    pushes: 307
+    distinct_repos: 52
+    pushes_per_repo: 5.9038
     active_days: 71
-    repos_not_owned: 14
+    repos_not_owned: 15
     not_owned_basenames: 11
-    not_owned_owners: 5
+    not_owned_owners: 6
 reasons:
   - "provenance: 3 vault signal(s) — pass"
   - "activity: 71 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "spark-skillbox"
+    title: "spark-skillbox"
+    description: "Local-first skill-augmented Agent on Spark-X2.6, SGLang and SkillHub • Build on SGLang 2027 pre-competition baseline"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-30"
+  - name: "astron-workspace2bench"
+    title: "astron-workspace2bench"
+    description: "Reproducible workspace-to-agent benchmark: resettable tasks, tool traces, replay, automatic scoring and Spark-X2.6 × SkillHub controlled evaluation."
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-29"
   - name: "Awesome-Astron-Workflow"
     title: "Awesome-Astron-Workflow"
     description: "A curated collection of Astron workflow examples and user cases for AI-powered applications, featuring real-world implementations including AI Resume Assistant, Translator, Content Writing, Podcast Generator, and Course Generator."
@@ -88,7 +104,7 @@ repos:
       - "agent"
     stars_fact: 18
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2027-01-01"
   - name: "cileme"
     title: "cileme"
     description: "辞了么 · 打工人的职场嘴替、上班模拟器和离职账单。Spark-X2.6-4B 在线体验与 Android 离线推理。"
@@ -96,7 +112,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-13"
+    last_push: "2026-12-27"
   - name: "ScentMate"
     title: "ScentMate"
     description: "记录嗅觉记忆，把香水收藏变成可视化的气味星云。Capture olfactory memories — turn your perfume collection into a scent nebula."
@@ -119,26 +135,10 @@ repos:
     stars_fact: 1
     first_seen: null
     last_push: "2026-11-25"
-  - name: "xhtoken-images"
-    title: "xhtoken-images"
-    description: "Public image library for xhtoken-trending-content distribution (file name = title, model picks images by content)"
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-22"
-  - name: "astron-images"
-    title: "astron-images"
-    description: null
-    language: "HTML"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-22"
 ---
 
 # FenjuFu
 
-296 pushes across 50 repositories on 71 active days in the last 90 days of public GitHub push activity.
+307 pushes across 52 repositories on 71 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/FenjuFu

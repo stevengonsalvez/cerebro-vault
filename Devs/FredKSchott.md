@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "b1a4604cc570de42"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
@@ -82,9 +82,17 @@ repos:
     description: "ESM-powered frontend build tool. Instant, lightweight, unbundled development. ✌️"
     language: "JavaScript"
     topics: []
-    stars_fact: 19246
+    stars_fact: 19242
     first_seen: null
     last_push: "2023-03-05"
+  - name: "the-node-way"
+    title: "the-node-way"
+    description: "Design patterns and best practices for building scaleable, maintainable and beautiful Node.js applications. Now with website! -->"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 1488
+    first_seen: null
+    last_push: "2016-01-19"
   - name: "rollup-plugin-polyfill-node"
     title: "rollup-plugin-polyfill-node"
     description: "A modern Node.js polyfill for your Rollup bundle."
@@ -93,14 +101,6 @@ repos:
     stars_fact: 193
     first_seen: null
     last_push: "2024-05-27"
-  - name: "the-node-way"
-    title: "the-node-way"
-    description: "Design patterns and best practices for building scaleable, maintainable and beautiful Node.js applications. Now with website! -->"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 1489
-    first_seen: null
-    last_push: "2016-01-19"
   - name: "esm-hmr"
     title: "esm-hmr"
     description: "a Hot Module Replacement (HMR) API for your ESM-based dev server."

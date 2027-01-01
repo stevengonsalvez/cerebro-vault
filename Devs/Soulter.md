@@ -10,27 +10,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [43, 45, 63, 55, 16, 14, 33, 29, 50, 20, 36, 35, 29]
+pushes_per_week: [47, 46, 53, 56, 15, 16, 31, 36, 43, 22, 36, 35, 28]
 windows:
   "7d":
-    pushes: 29
+    pushes: 30
     distinct_repos: 3
-    active_days: 5
+    active_days: 6
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
-    pushes: 153
-    distinct_repos: 15
+    pushes: 141
+    distinct_repos: 14
     active_days: 23
-    repos_not_owned: 14
+    repos_not_owned: 13
     not_owned_basenames: 6
-    not_owned_owners: 10
+    not_owned_owners: 9
   "90d":
-    pushes: 468
+    pushes: 464
     distinct_repos: 29
     active_days: 69
     repos_not_owned: 25
@@ -38,7 +38,7 @@ windows:
     not_owned_owners: 18
 automation:
   state: "clear"
-  push_per_day: 6.7826
+  push_per_day: 6.7246
   repo_per_active_day: 0.4203
   not_owned_ratio: 0.8621
   basename_concentration: 0.5517
@@ -50,25 +50,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 29
+    pushes: 30
     distinct_repos: 3
-    pushes_per_repo: 9.6667
-    active_days: 5
+    pushes_per_repo: 10.0000
+    active_days: 6
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
-    pushes: 153
-    distinct_repos: 15
-    pushes_per_repo: 10.2000
+    pushes: 141
+    distinct_repos: 14
+    pushes_per_repo: 10.0714
     active_days: 23
-    repos_not_owned: 14
+    repos_not_owned: 13
     not_owned_basenames: 6
-    not_owned_owners: 10
+    not_owned_owners: 9
   "90d":
-    pushes: 468
+    pushes: 464
     distinct_repos: 29
-    pushes_per_repo: 16.1379
+    pushes_per_repo: 16.0000
     active_days: 69
     repos_not_owned: 25
     not_owned_basenames: 10
@@ -130,6 +130,6 @@ repos:
 
 # Soulter
 
-468 pushes across 29 repositories on 69 active days in the last 90 days of public GitHub push activity.
+464 pushes across 29 repositories on 69 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Soulter

@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [10, 14, 3, 10, 7, 18, 10, 22, 32, 38, 50, 47, 32]
+pushes_per_week: [10, 14, 3, 12, 9, 15, 13, 26, 26, 48, 52, 38, 37]
 windows:
   "7d":
-    pushes: 34
-    distinct_repos: 14
+    pushes: 41
+    distinct_repos: 15
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 183
+    pushes: 191
     distinct_repos: 34
     active_days: 30
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 293
-    distinct_repos: 45
-    active_days: 66
+    pushes: 303
+    distinct_repos: 46
+    active_days: 67
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.4394
-  repo_per_active_day: 0.6818
-  not_owned_ratio: 0.1333
-  basename_concentration: 0.0444
+  push_per_day: 4.5224
+  repo_per_active_day: 0.6866
+  not_owned_ratio: 0.1304
+  basename_concentration: 0.0435
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 34
-    distinct_repos: 14
-    pushes_per_repo: 2.4286
+    pushes: 41
+    distinct_repos: 15
+    pushes_per_repo: 2.7333
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 183
+    pushes: 191
     distinct_repos: 34
-    pushes_per_repo: 5.3824
+    pushes_per_repo: 5.6176
     active_days: 30
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 293
-    distinct_repos: 45
-    pushes_per_repo: 6.5111
-    active_days: 66
+    pushes: 303
+    distinct_repos: 46
+    pushes_per_repo: 6.5870
+    active_days: 67
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 66 active days in 90d — pass"
+  - "activity: 67 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "awesome-robot-use-agents"
@@ -160,6 +160,6 @@ repos:
 
 # SajjadPSavoji
 
-293 pushes across 45 repositories on 66 active days in the last 90 days of public GitHub push activity.
+303 pushes across 46 repositories on 67 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/SajjadPSavoji

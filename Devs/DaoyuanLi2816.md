@@ -9,16 +9,16 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "50b9cd6dfa9f75d1"
   - "939f60d749009d51"
-pushes_per_week: [22, 8, 2, 0, 1, 0, 0, 0, 0, 0, 3, 9, 8]
+pushes_per_week: [21, 6, 2, 1, 0, 0, 0, 0, 0, 2, 1, 9, 8]
 windows:
   "7d":
-    pushes: 10
+    pushes: 8
     distinct_repos: 4
-    active_days: 4
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -30,7 +30,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 53
+    pushes: 50
     distinct_repos: 10
     active_days: 19
     repos_not_owned: 0
@@ -38,7 +38,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.7895
+  push_per_day: 2.6316
   repo_per_active_day: 0.5263
   not_owned_ratio: 0.0000
   basename_concentration: 0.1000
@@ -50,10 +50,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 10
+    pushes: 8
     distinct_repos: 4
-    pushes_per_repo: 2.5000
-    active_days: 4
+    pushes_per_repo: 2.0000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -66,9 +66,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 53
+    pushes: 50
     distinct_repos: 10
-    pushes_per_repo: 5.3000
+    pushes_per_repo: 5.0000
     active_days: 19
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -205,6 +205,6 @@ repos:
 
 # DaoyuanLi2816
 
-53 pushes across 10 repositories on 19 active days in the last 90 days of public GitHub push activity.
+50 pushes across 10 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/DaoyuanLi2816

@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-29T07:12:10.233800+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "04dd280685a49f89"
 pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0]
@@ -82,25 +82,25 @@ repos:
     description: null
     language: "Python"
     topics: []
-    stars_fact: 11394
+    stars_fact: 11454
     first_seen: "2026-10-04T06:01:26.470162+00:00"
     last_push: "2026-06-05"
-  - name: "observable-job-agent"
-    title: "observable-job-agent"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 338
-    first_seen: null
-    last_push: "2026-08-13"
   - name: "beginner-local-rag-system"
     title: "beginner-local-rag-system"
     description: null
     language: "Jupyter Notebook"
     topics: []
-    stars_fact: 727
+    stars_fact: 729
     first_seen: null
     last_push: "2025-06-29"
+  - name: "observable-job-agent"
+    title: "observable-job-agent"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 343
+    first_seen: null
+    last_push: "2026-08-13"
   - name: "jamwithai"
     title: "jamwithai"
     description: "Profile README"

@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [73, 5, 0, 3, 1, 0, 0, 2, 3, 0, 0, 0, 1]
+pushes_per_week: [67, 5, 0, 3, 1, 0, 0, 4, 1, 0, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -30,7 +30,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 88
+    pushes: 82
     distinct_repos: 8
     active_days: 12
     repos_not_owned: 0
@@ -38,7 +38,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 7.3333
+  push_per_day: 6.8333
   repo_per_active_day: 0.6667
   not_owned_ratio: 0.0000
   basename_concentration: 0.1250
@@ -66,9 +66,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 88
+    pushes: 82
     distinct_repos: 8
-    pushes_per_repo: 11.0000
+    pushes_per_repo: 10.2500
     active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -99,14 +99,6 @@ repos:
     stars_fact: 2
     first_seen: null
     last_push: "2026-11-01"
-  - name: "deepseek-harness"
-    title: "deepseek-harness"
-    description: "DeepSeek Harness: Everything is a Plugin."
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-10-09"
   - name: "Blogfolio"
     title: "Blogfolio"
     description: null
@@ -130,11 +122,19 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-10-08"
+    last_push: "2026-12-26"
+  - name: "backlink"
+    title: "backlink"
+    description: null
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-10-04"
 ---
 
 # itkdm
 
-88 pushes across 8 repositories on 12 active days in the last 90 days of public GitHub push activity.
+82 pushes across 8 repositories on 12 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/itkdm

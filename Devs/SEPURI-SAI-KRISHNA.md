@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [47, 58, 43, 41, 10, 18, 27, 45, 19, 36, 35, 42, 58]
+pushes_per_week: [53, 58, 34, 35, 11, 18, 29, 44, 18, 44, 28, 46, 57]
 windows:
   "7d":
     pushes: 62
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 5
     not_owned_owners: 1
   "30d":
-    pushes: 172
+    pushes: 177
     distinct_repos: 16
-    active_days: 28
+    active_days: 30
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 1
   "90d":
-    pushes: 479
+    pushes: 475
     distinct_repos: 27
-    active_days: 84
+    active_days: 85
     repos_not_owned: 14
     not_owned_basenames: 13
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 5.7024
-  repo_per_active_day: 0.3214
+  push_per_day: 5.5882
+  repo_per_active_day: 0.3176
   not_owned_ratio: 0.5185
   basename_concentration: 0.0741
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 5
     not_owned_owners: 1
   "30d":
-    pushes: 172
+    pushes: 177
     distinct_repos: 16
-    pushes_per_repo: 10.7500
-    active_days: 28
+    pushes_per_repo: 11.0625
+    active_days: 30
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 1
   "90d":
-    pushes: 479
+    pushes: 475
     distinct_repos: 27
-    pushes_per_repo: 17.7407
-    active_days: 84
+    pushes_per_repo: 17.5926
+    active_days: 85
     repos_not_owned: 14
     not_owned_basenames: 13
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 84 active days in 90d — pass"
+  - "activity: 85 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "savepoint-check"
@@ -129,6 +129,6 @@ repos:
 
 # SEPURI-SAI-KRISHNA
 
-479 pushes across 27 repositories on 84 active days in the last 90 days of public GitHub push activity.
+475 pushes across 27 repositories on 85 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/SEPURI-SAI-KRISHNA

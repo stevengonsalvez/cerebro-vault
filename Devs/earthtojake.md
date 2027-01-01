@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "05a74004d0aa7653"
-pushes_per_week: [147, 57, 126, 131, 56, 76, 36, 107, 107, 170, 56, 17, 10]
+pushes_per_week: [137, 82, 84, 131, 54, 80, 34, 114, 116, 158, 59, 6, 13]
 windows:
   "7d":
-    pushes: 10
-    distinct_repos: 6
-    active_days: 1
-    repos_not_owned: 5
+    pushes: 13
+    distinct_repos: 7
+    active_days: 2
+    repos_not_owned: 6
     not_owned_basenames: 1
-    not_owned_owners: 5
+    not_owned_owners: 6
   "30d":
-    pushes: 321
-    distinct_repos: 16
+    pushes: 294
+    distinct_repos: 17
     active_days: 20
-    repos_not_owned: 9
+    repos_not_owned: 10
     not_owned_basenames: 2
-    not_owned_owners: 9
+    not_owned_owners: 10
   "90d":
-    pushes: 1096
-    distinct_repos: 20
+    pushes: 1068
+    distinct_repos: 21
     active_days: 76
-    repos_not_owned: 11
+    repos_not_owned: 12
     not_owned_basenames: 2
-    not_owned_owners: 11
+    not_owned_owners: 12
 automation:
   state: "clear"
-  push_per_day: 14.4211
-  repo_per_active_day: 0.2632
-  not_owned_ratio: 0.5500
-  basename_concentration: 0.5500
+  push_per_day: 14.0526
+  repo_per_active_day: 0.2763
+  not_owned_ratio: 0.5714
+  basename_concentration: 0.5714
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,29 +49,29 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 10
-    distinct_repos: 6
-    pushes_per_repo: 1.6667
-    active_days: 1
-    repos_not_owned: 5
+    pushes: 13
+    distinct_repos: 7
+    pushes_per_repo: 1.8571
+    active_days: 2
+    repos_not_owned: 6
     not_owned_basenames: 1
-    not_owned_owners: 5
+    not_owned_owners: 6
   "30d":
-    pushes: 321
-    distinct_repos: 16
-    pushes_per_repo: 20.0625
+    pushes: 294
+    distinct_repos: 17
+    pushes_per_repo: 17.2941
     active_days: 20
-    repos_not_owned: 9
+    repos_not_owned: 10
     not_owned_basenames: 2
-    not_owned_owners: 9
+    not_owned_owners: 10
   "90d":
-    pushes: 1096
-    distinct_repos: 20
-    pushes_per_repo: 54.8000
+    pushes: 1068
+    distinct_repos: 21
+    pushes_per_repo: 50.8571
     active_days: 76
-    repos_not_owned: 11
+    repos_not_owned: 12
     not_owned_basenames: 2
-    not_owned_owners: 11
+    not_owned_owners: 12
 reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 76 active days in 90d — pass"
@@ -91,15 +91,15 @@ repos:
       - "stl"
       - "stp"
       - "text-to-cad"
-    stars_fact: 29300
+    stars_fact: 29670
     first_seen: "2026-10-05T06:00:40.753623+00:00"
-    last_push: "2026-12-24"
+    last_push: "2026-12-31"
   - name: "swingverse"
     title: "swingverse"
     description: "Swing between towers through a painted city at sunset. A free browser game in Three.js: explore, or race the clock."
     language: "JavaScript"
     topics: []
-    stars_fact: 382
+    stars_fact: 414
     first_seen: null
     last_push: "2026-12-22"
   - name: "step.parts"
@@ -116,9 +116,17 @@ repos:
       - "open-source"
       - "skills"
       - "step"
-    stars_fact: 489
+    stars_fact: 498
     first_seen: null
     last_push: "2026-12-11"
+  - name: "kicode"
+    title: "kicode"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-11-28"
   - name: "mcp-for-blender"
     title: "mcp-for-blender"
     description: "Working copy of MCP for Blender for the RenderBoy integration"
@@ -127,14 +135,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-12-14"
-  - name: "kicode"
-    title: "kicode"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-11-28"
   - name: "aether"
     title: "aether"
     description: null
@@ -147,6 +147,6 @@ repos:
 
 # earthtojake
 
-1096 pushes across 20 repositories on 76 active days in the last 90 days of public GitHub push activity.
+1068 pushes across 21 repositories on 76 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/earthtojake

@@ -11,45 +11,45 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
   - "ec2b8bd43eefd65f"
-pushes_per_week: [808, 472, 674, 1057, 321, 955, 403, 299, 758, 695, 1490, 1210, 983]
+pushes_per_week: [746, 559, 671, 944, 344, 1035, 287, 317, 763, 1071, 1446, 946, 1192]
 windows:
   "7d":
-    pushes: 998
-    distinct_repos: 71
+    pushes: 1277
+    distinct_repos: 78
     active_days: 7
-    repos_not_owned: 71
-    not_owned_basenames: 5
-    not_owned_owners: 68
+    repos_not_owned: 77
+    not_owned_basenames: 6
+    not_owned_owners: 73
   "30d":
-    pushes: 4881
-    distinct_repos: 391
+    pushes: 4959
+    distinct_repos: 396
     active_days: 30
-    repos_not_owned: 390
-    not_owned_basenames: 14
-    not_owned_owners: 385
+    repos_not_owned: 394
+    not_owned_basenames: 15
+    not_owned_owners: 388
   "90d":
-    pushes: 10125
-    distinct_repos: 986
+    pushes: 10321
+    distinct_repos: 974
     active_days: 90
-    repos_not_owned: 985
-    not_owned_basenames: 32
-    not_owned_owners: 962
+    repos_not_owned: 972
+    not_owned_basenames: 33
+    not_owned_owners: 948
 automation:
   state: "clear"
-  push_per_day: 112.5000
-  repo_per_active_day: 10.9556
-  not_owned_ratio: 0.9990
-  basename_concentration: 0.8976
+  push_per_day: 114.6778
+  repo_per_active_day: 10.8222
+  not_owned_ratio: 0.9979
+  basename_concentration: 0.8953
   shapes:
     - "high_push_rate"
     - "fork_farm_third_party"
   shape_evidence:
-    - "112.50 pushes per active day over 90d (10125 pushes / 90 active days), above the 15 review line"
-    - "basename concentration 0.8976 (885 of 986 repos share one basename), 985 not owned across 32 basenames — 5 of 5 sampled repos resolved; 5 fork somebody else's repo; upstreams: NousResearch/hermes-agent"
+    - "114.68 pushes per active day over 90d (10321 pushes / 90 active days), above the 15 review line"
+    - "basename concentration 0.8953 (872 of 974 repos share one basename), 972 not owned across 33 basenames — 5 of 5 sampled repos resolved; 5 fork somebody else's repo; upstreams: NousResearch/hermes-agent"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance:
@@ -60,65 +60,52 @@ automation:
     unresolved: 0
     truncated: false
     sampled:
-      - "abundantbeing/hermes-agent"
-      - "adam4788/hermes-agent"
-      - "blavenie/hermes-agent"
-      - "blazephoenixxyz-crypto/hermes-agent"
-      - "bscharenberg/hermes-agent"
+      - "Agenziamaia/hermes-agent"
+      - "AgileIndustrialComplex/hermes-agent"
+      - "Arkanji/hermes-agent"
+      - "Audiofool934/hermes-agent"
+      - "AvrahamAdvisory/hermes-agent"
     upstreams:
       - "NousResearch/hermes-agent"
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 998
-    distinct_repos: 71
-    pushes_per_repo: 14.0563
+    pushes: 1277
+    distinct_repos: 78
+    pushes_per_repo: 16.3718
     active_days: 7
-    repos_not_owned: 71
-    not_owned_basenames: 5
-    not_owned_owners: 68
+    repos_not_owned: 77
+    not_owned_basenames: 6
+    not_owned_owners: 73
   "30d":
-    pushes: 4881
-    distinct_repos: 391
-    pushes_per_repo: 12.4834
+    pushes: 4959
+    distinct_repos: 396
+    pushes_per_repo: 12.5227
     active_days: 30
-    repos_not_owned: 390
-    not_owned_basenames: 14
-    not_owned_owners: 385
+    repos_not_owned: 394
+    not_owned_basenames: 15
+    not_owned_owners: 388
   "90d":
-    pushes: 10125
-    distinct_repos: 986
-    pushes_per_repo: 10.2688
+    pushes: 10321
+    distinct_repos: 974
+    pushes_per_repo: 10.5965
     active_days: 90
-    repos_not_owned: 985
-    not_owned_basenames: 32
-    not_owned_owners: 962
+    repos_not_owned: 972
+    not_owned_basenames: 33
+    not_owned_owners: 948
 reasons:
   - "provenance: 2 vault signal(s) — pass"
   - "activity: 90 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "hermes-star-trek-profiles"
-    title: "hermes-star-trek-profiles"
-    description: "68 installable Star Trek-inspired profile distributions for Hermes Agent"
-    language: "Python"
-    topics:
-      - "ai-agent"
-      - "hermes-agent"
-      - "personas"
-      - "profiles"
-      - "star-trek"
-    stars_fact: 168
-    first_seen: null
-    last_push: "2026-07-13"
-  - name: "alpaca-roleplay-discordbot"
-    title: "alpaca-roleplay-discordbot"
-    description: "A discord bot that roleplays!"
+  - name: "local-stt-benchmark"
+    title: "local-stt-benchmark"
+    description: "TinyASR, Cohere Transcribe 2 Nano, Parakeet v3 and Whisper compared on one CPU core: code, exact clips, raw results and charts"
     language: "Python"
     topics: []
-    stars_fact: 160
+    stars_fact: 4
     first_seen: null
-    last_push: "2023-09-25"
+    last_push: "2026-12-30"
   - name: "GPTeacher"
     title: "GPTeacher"
     description: "A collection of modular datasets generated by GPT-4, General-Instruct - Roleplay-Instruct - Code-Instruct - and Toolformer"
@@ -127,22 +114,24 @@ repos:
     stars_fact: 1671
     first_seen: null
     last_push: "2023-09-15"
-  - name: "hermes-pixel-office"
-    title: "hermes-pixel-office"
-    description: "Pixel-art virtual office for Hermes Agent — watch your agents work as animated pixel characters"
-    language: "Python"
-    topics: []
-    stars_fact: 101
+  - name: "teknium1"
+    title: "teknium1"
+    description: "Config files for my GitHub profile."
+    language: null
+    topics:
+      - "config"
+      - "github-config"
+    stars_fact: 20
     first_seen: null
-    last_push: "2026-08-10"
-  - name: "hermes-miniverse"
-    title: "hermes-miniverse"
-    description: "Bridge connecting Hermes Agent to Miniverse pixel worlds"
-    language: "Python"
+    last_push: "2026-04-20"
+  - name: "LLM-Benchmark-Logs"
+    title: "LLM-Benchmark-Logs"
+    description: "Just a bunch of benchmark logs for different LLMs"
+    language: null
     topics: []
-    stars_fact: 59
+    stars_fact: 132
     first_seen: null
-    last_push: "2026-03-13"
+    last_push: "2024-07-28"
   - name: "Prompt-Engineering-Toolkit"
     title: "Prompt-Engineering-Toolkit"
     description: null
@@ -151,10 +140,18 @@ repos:
     stars_fact: 453
     first_seen: null
     last_push: "2024-08-13"
+  - name: "hermes-pixel-office"
+    title: "hermes-pixel-office"
+    description: "Pixel-art virtual office for Hermes Agent — watch your agents work as animated pixel characters"
+    language: "Python"
+    topics: []
+    stars_fact: 102
+    first_seen: null
+    last_push: "2026-08-10"
 ---
 
 # teknium1
 
-10125 pushes across 986 repositories on 90 active days in the last 90 days of public GitHub push activity.
+10321 pushes across 974 repositories on 90 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/teknium1

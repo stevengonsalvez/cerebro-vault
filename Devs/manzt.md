@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [15, 99, 155, 107, 67, 90, 67, 88, 33, 91, 129, 29, 9]
+pushes_per_week: [13, 115, 146, 122, 91, 44, 96, 60, 42, 105, 125, 9, 9]
 windows:
   "7d":
     pushes: 9
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 278
+    pushes: 275
     distinct_repos: 7
-    active_days: 21
+    active_days: 20
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 979
+    pushes: 977
     distinct_repos: 11
-    active_days: 69
+    active_days: 67
     repos_not_owned: 6
     not_owned_basenames: 5
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 14.1884
-  repo_per_active_day: 0.1594
+  push_per_day: 14.5821
+  repo_per_active_day: 0.1642
   not_owned_ratio: 0.5455
   basename_concentration: 0.1818
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 278
+    pushes: 275
     distinct_repos: 7
-    pushes_per_repo: 39.7143
-    active_days: 21
+    pushes_per_repo: 39.2857
+    active_days: 20
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 979
+    pushes: 977
     distinct_repos: 11
-    pushes_per_repo: 89.0000
-    active_days: 69
+    pushes_per_repo: 88.8182
+    active_days: 67
     repos_not_owned: 6
     not_owned_basenames: 5
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 69 active days in 90d — pass"
+  - "activity: 67 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "anywidget"
@@ -143,6 +143,6 @@ repos:
 
 # manzt
 
-979 pushes across 11 repositories on 69 active days in the last 90 days of public GitHub push activity.
+977 pushes across 11 repositories on 67 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/manzt

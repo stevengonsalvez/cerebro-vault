@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "daa338753d6df9fd"
 pushes_per_week: [0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4]
@@ -84,9 +84,17 @@ repos:
     topics:
       - "ai-agents"
       - "claude-code"
-    stars_fact: 252
+    stars_fact: 254
     first_seen: "2026-07-24T06:00:05.187645+00:00"
     last_push: "2026-07-27"
+  - name: "agent-shell-gc"
+    title: "agent-shell-gc"
+    description: null
+    language: "Emacs Lisp"
+    topics: []
+    stars_fact: 5
+    first_seen: null
+    last_push: "2026-09-29"
   - name: "pittacus"
     title: "pittacus"
     description: "Gossip protocol implementation in C"
@@ -95,14 +103,6 @@ repos:
     stars_fact: 63
     first_seen: null
     last_push: "2017-02-01"
-  - name: "agent-shell-gc"
-    title: "agent-shell-gc"
-    description: null
-    language: "Emacs Lisp"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-09-29"
   - name: "agent-shell-skill"
     title: "agent-shell-skill"
     description: null

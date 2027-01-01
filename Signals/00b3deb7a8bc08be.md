@@ -9,16 +9,16 @@ artifact_tags: [cerebro/signal]
 workflow_tags: []
 source: github
 url: https://github.com/mattpocock/sandcastle
-score: 0.80
-reason: "Sandboxed coding-agent orchestration; direct fit for agent tooling."
-stars: 9553
+score: 0.85
+reason: "Sandboxed coding-agent orchestration in TypeScript; direct matrix hit."
+stars: 9709
 language: "TypeScript"
 captured: 2026-10-03T06:01:20.490195+00:00
 rating:
 ---
 # mattpocock/sandcastle: Orchestrate sandboxed coding agents in TypeScript with sandcastle.run()
 
-> Sandboxed coding-agent orchestration; direct fit for agent tooling.
+> Sandboxed coding-agent orchestration in TypeScript; direct matrix hit.
 
 A TypeScript library that runs your coding agent in a sandbox, so you can leave it to work. Why Sandcastle explains the problem it solves.
 The docs live in docs/guide and are published at aihero.dev/sandcastle.

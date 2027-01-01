@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "3fbb0d0462685f17"
-pushes_per_week: [96, 91, 109, 96, 37, 37, 21, 39, 43, 54, 75, 53, 39]
+pushes_per_week: [100, 86, 109, 95, 29, 39, 21, 41, 41, 65, 68, 45, 50]
 windows:
   "7d":
-    pushes: 40
-    distinct_repos: 7
-    active_days: 6
-    repos_not_owned: 4
+    pushes: 50
+    distinct_repos: 6
+    active_days: 7
+    repos_not_owned: 3
     not_owned_basenames: 1
-    not_owned_owners: 4
+    not_owned_owners: 3
   "30d":
     pushes: 248
     distinct_repos: 20
-    active_days: 29
+    active_days: 30
     repos_not_owned: 13
     not_owned_basenames: 3
     not_owned_owners: 11
   "90d":
-    pushes: 790
+    pushes: 789
     distinct_repos: 47
-    active_days: 88
+    active_days: 89
     repos_not_owned: 32
     not_owned_basenames: 5
     not_owned_owners: 30
 automation:
   state: "clear"
-  push_per_day: 8.9773
-  repo_per_active_day: 0.5341
+  push_per_day: 8.8652
+  repo_per_active_day: 0.5281
   not_owned_ratio: 0.6809
   basename_concentration: 0.5106
   shapes: []
@@ -49,64 +49,48 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 40
-    distinct_repos: 7
-    pushes_per_repo: 5.7143
-    active_days: 6
-    repos_not_owned: 4
+    pushes: 50
+    distinct_repos: 6
+    pushes_per_repo: 8.3333
+    active_days: 7
+    repos_not_owned: 3
     not_owned_basenames: 1
-    not_owned_owners: 4
+    not_owned_owners: 3
   "30d":
     pushes: 248
     distinct_repos: 20
     pushes_per_repo: 12.4000
-    active_days: 29
+    active_days: 30
     repos_not_owned: 13
     not_owned_basenames: 3
     not_owned_owners: 11
   "90d":
-    pushes: 790
+    pushes: 789
     distinct_repos: 47
-    pushes_per_repo: 16.8085
-    active_days: 88
+    pushes_per_repo: 16.7872
+    active_days: 89
     repos_not_owned: 32
     not_owned_basenames: 5
     not_owned_owners: 30
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 88 active days in 90d — pass"
+  - "activity: 89 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "websocket.zig"
-    title: "websocket.zig"
-    description: "A websocket implementation for zig"
-    language: "Zig"
-    topics:
-      - "websocket"
-      - "zig"
-      - "zig-library"
-      - "zig-package"
-    stars_fact: 536
+  - name: "the-little-redis-book"
+    title: "the-little-redis-book"
+    description: null
+    language: "TeX"
+    topics: []
+    stars_fact: 1462
     first_seen: null
-    last_push: "2026-12-12"
-  - name: "http.zig"
-    title: "http.zig"
-    description: "An HTTP/1.1 server for zig"
-    language: "Zig"
-    topics:
-      - "http-server"
-      - "zig"
-      - "zig-library"
-      - "zig-package"
-    stars_fact: 1657
-    first_seen: null
-    last_push: "2026-12-14"
+    last_push: "2025-07-10"
   - name: "the-little-go-book"
     title: "the-little-go-book"
     description: null
     language: "TeX"
     topics: []
-    stars_fact: 2352
+    stars_fact: 2349
     first_seen: null
     last_push: "2026-07-31"
   - name: "zul"
@@ -118,34 +102,51 @@ repos:
       - "uuidv7"
       - "zig"
       - "zig-package"
-    stars_fact: 311
+    stars_fact: 312
     first_seen: null
     last_push: "2026-10-31"
-  - name: "zuckdb.zig"
-    title: "zuckdb.zig"
-    description: "A DuckDB driver for Zig"
-    language: "C"
+  - name: "cache.zig"
+    title: "cache.zig"
+    description: "A thread-safe, expiration-aware, LRU cache for Zig"
+    language: "Zig"
     topics:
-      - "duckdb"
-      - "duckdb-driver"
+      - "cache"
+      - "caching-library"
+      - "lru-cache"
       - "zig"
       - "zig-library"
       - "zig-package"
-    stars_fact: 193
+    stars_fact: 98
     first_seen: null
-    last_push: "2026-10-04"
-  - name: "liquid"
-    title: "liquid"
-    description: "Liquid Template Engine for Go"
-    language: "Go"
-    topics: []
-    stars_fact: 55
+    last_push: "2026-10-05"
+  - name: "pg.zig"
+    title: "pg.zig"
+    description: "Native PostgreSQL driver / client for Zig"
+    language: "Zig"
+    topics:
+      - "postgresql-client"
+      - "zig"
+      - "zig-library"
+      - "zig-package"
+    stars_fact: 612
     first_seen: null
-    last_push: "2015-11-20"
+    last_push: "2026-12-26"
+  - name: "http.zig"
+    title: "http.zig"
+    description: "An HTTP/1.1 server for zig"
+    language: "Zig"
+    topics:
+      - "http-server"
+      - "zig"
+      - "zig-library"
+      - "zig-package"
+    stars_fact: 1659
+    first_seen: null
+    last_push: "2026-12-26"
 ---
 
 # karlseguin
 
-790 pushes across 47 repositories on 88 active days in the last 90 days of public GitHub push activity.
+789 pushes across 47 repositories on 89 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/karlseguin

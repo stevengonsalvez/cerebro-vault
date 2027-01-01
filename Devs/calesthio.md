@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "6d3bd03b49986330"
-pushes_per_week: [2, 16, 1, 13, 0, 16, 0, 3, 1, 1, 16, 2, 0]
+pushes_per_week: [2, 17, 5, 8, 0, 16, 0, 4, 0, 3, 16, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,60 @@ reasons:
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "Crucix"
+    title: "Crucix"
+    description: "Your personal intelligence agent. Watches the world from multiple data sources and pings you when something changes."
+    language: "JavaScript"
+    topics:
+      - "ai"
+      - "intelligence"
+      - "osint"
+    stars_fact: 12335
+    first_seen: null
+    last_push: "2026-05-20"
+  - name: "OptionsCanvas"
+    title: "OptionsCanvas"
+    description: "Stop getting your stops hunted. SL/TP never touch your broker - only fires when the underlying actually breaches your level. And skip the options chain: drag your levels on the chart, we auto-pick the strike + DTE + contracts. The first open-source platform that does both."
+    language: "Python"
+    topics:
+      - "0dte"
+      - "algorithmic-trading"
+      - "alpaca"
+      - "charting"
+      - "day-trading"
+      - "fintech"
+      - "flask"
+      - "lightweight-charts"
+      - "local-first"
+      - "open-source"
+      - "options"
+      - "options-trading"
+      - "python"
+      - "self-hosted"
+      - "trading-platform"
+      - "vanilla-js"
+    stars_fact: 75
+    first_seen: null
+    last_push: "2026-05-28"
+  - name: "Resonant"
+    title: "Resonant"
+    description: "Free, local AI music studio for Windows—generate songs, play instruments, arrange, mix, export WAV, and connect Codex or Claude through MCP."
+    language: "TypeScript"
+    topics:
+      - "ace-step"
+      - "ai-music"
+      - "digital-audio-workstation"
+      - "electron"
+      - "generative-music"
+      - "mcp"
+      - "model-context-protocol"
+      - "music-production"
+      - "open-source"
+      - "typescript"
+      - "windows"
+    stars_fact: 190
+    first_seen: null
+    last_push: "2026-08-07"
   - name: "generative-media-skills"
     title: "generative-media-skills"
     description: "Research-backed agent skills and tools for premium image, video, audio, voice, and generative media production across AI coding assistants."
@@ -102,43 +156,9 @@ repos:
       - "text-to-video"
       - "video-generation"
       - "video-production"
-    stars_fact: 294
+    stars_fact: 304
     first_seen: null
     last_push: "2026-07-14"
-  - name: "Crucix"
-    title: "Crucix"
-    description: "Your personal intelligence agent. Watches the world from multiple data sources and pings you when something changes."
-    language: "JavaScript"
-    topics:
-      - "ai"
-      - "intelligence"
-      - "osint"
-    stars_fact: 12301
-    first_seen: null
-    last_push: "2026-05-20"
-  - name: "OpenFusion"
-    title: "OpenFusion"
-    description: "Multi-model routing for any AI coding agent: send each task to the cheapest model that can do it well. Works with Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, Antigravity, OpenCode."
-    language: "Python"
-    topics:
-      - "agent-orchestration"
-      - "ai-agents"
-      - "antigravity"
-      - "claude-code"
-      - "codex"
-      - "coding-agent"
-      - "cursor"
-      - "gemini-cli"
-      - "github-copilot"
-      - "llm"
-      - "model-routing"
-      - "multi-model"
-      - "opencode"
-      - "python"
-      - "subagents"
-    stars_fact: 23
-    first_seen: null
-    last_push: "2026-10-29"
   - name: "PhantomReach"
     title: "PhantomReach"
     description: "Free, open-source local business intelligence audits for marketers and agencies. Run on your machine with real public data, and agentic workflow"
@@ -161,52 +181,32 @@ repos:
       - "seo"
       - "sqlite"
       - "typescript"
-    stars_fact: 77
+    stars_fact: 79
     first_seen: null
     last_push: "2026-06-27"
-  - name: "Resonant"
-    title: "Resonant"
-    description: "Free, local AI music studio for Windows—generate songs, play instruments, arrange, mix, export WAV, and connect Codex or Claude through MCP."
-    language: "TypeScript"
-    topics:
-      - "ace-step"
-      - "ai-music"
-      - "digital-audio-workstation"
-      - "electron"
-      - "generative-music"
-      - "mcp"
-      - "model-context-protocol"
-      - "music-production"
-      - "open-source"
-      - "typescript"
-      - "windows"
-    stars_fact: 189
-    first_seen: null
-    last_push: "2026-08-07"
-  - name: "OptionsCanvas"
-    title: "OptionsCanvas"
-    description: "Stop getting your stops hunted. SL/TP never touch your broker - only fires when the underlying actually breaches your level. And skip the options chain: drag your levels on the chart, we auto-pick the strike + DTE + contracts. The first open-source platform that does both."
+  - name: "OpenFusion"
+    title: "OpenFusion"
+    description: "Multi-model routing for any AI coding agent: send each task to the cheapest model that can do it well. Works with Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, Antigravity, OpenCode."
     language: "Python"
     topics:
-      - "0dte"
-      - "algorithmic-trading"
-      - "alpaca"
-      - "charting"
-      - "day-trading"
-      - "fintech"
-      - "flask"
-      - "lightweight-charts"
-      - "local-first"
-      - "open-source"
-      - "options"
-      - "options-trading"
+      - "agent-orchestration"
+      - "ai-agents"
+      - "antigravity"
+      - "claude-code"
+      - "codex"
+      - "coding-agent"
+      - "cursor"
+      - "gemini-cli"
+      - "github-copilot"
+      - "llm"
+      - "model-routing"
+      - "multi-model"
+      - "opencode"
       - "python"
-      - "self-hosted"
-      - "trading-platform"
-      - "vanilla-js"
-    stars_fact: 74
+      - "subagents"
+    stars_fact: 24
     first_seen: null
-    last_push: "2026-05-28"
+    last_push: "2026-10-29"
 ---
 
 # calesthio

@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "1f49d0119cedbc84"
-pushes_per_week: [4, 7, 5, 4, 0, 0, 1, 0, 0, 0, 1, 83, 10]
+pushes_per_week: [3, 7, 6, 3, 0, 0, 1, 0, 0, 0, 1, 93, 0]
 windows:
   "7d":
-    pushes: 14
+    pushes: 10
     distinct_repos: 2
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 115
+    pushes: 114
     distinct_repos: 10
     active_days: 17
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.7647
+  push_per_day: 6.7059
   repo_per_active_day: 0.5882
   not_owned_ratio: 0.0000
   basename_concentration: 0.1000
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 14
+    pushes: 10
     distinct_repos: 2
-    pushes_per_repo: 7.0000
-    active_days: 2
+    pushes_per_repo: 5.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 115
+    pushes: 114
     distinct_repos: 10
-    pushes_per_repo: 11.5000
+    pushes_per_repo: 11.4000
     active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -129,6 +129,6 @@ repos:
 
 # DhruvTilva
 
-115 pushes across 10 repositories on 17 active days in the last 90 days of public GitHub push activity.
+114 pushes across 10 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/DhruvTilva

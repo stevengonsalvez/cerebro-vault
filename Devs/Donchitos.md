@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "14444dc7b4eca899"
 pushes_per_week: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
@@ -94,7 +94,7 @@ repos:
       - "indie-game-dev"
       - "unity"
       - "unreal-engine"
-    stars_fact: 44250
+    stars_fact: 45347
     first_seen: "2026-11-01T07:00:37.930588+00:00"
     last_push: "2026-11-09"
 ---

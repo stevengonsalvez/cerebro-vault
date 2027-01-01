@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [27, 109, 40, 123, 17, 28, 0, 0, 1, 18, 18, 12, 2]
+pushes_per_week: [41, 105, 33, 130, 10, 24, 0, 0, 6, 13, 22, 10, 0]
 windows:
   "7d":
     pushes: 2
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 3
   "90d":
-    pushes: 395
+    pushes: 394
     distinct_repos: 11
-    active_days: 48
+    active_days: 47
     repos_not_owned: 8
     not_owned_basenames: 5
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 8.2292
-  repo_per_active_day: 0.2292
+  push_per_day: 8.3830
+  repo_per_active_day: 0.2340
   not_owned_ratio: 0.7273
   basename_concentration: 0.3636
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 3
   "90d":
-    pushes: 395
+    pushes: 394
     distinct_repos: 11
-    pushes_per_repo: 35.9091
-    active_days: 48
+    pushes_per_repo: 35.8182
+    active_days: 47
     repos_not_owned: 8
     not_owned_basenames: 5
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 48 active days in 90d — pass"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "kagent-runtime-benchmark"
@@ -129,6 +129,6 @@ repos:
 
 # EItanya
 
-395 pushes across 11 repositories on 48 active days in the last 90 days of public GitHub push activity.
+394 pushes across 11 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/EItanya

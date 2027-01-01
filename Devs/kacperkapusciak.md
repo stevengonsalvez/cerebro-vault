@@ -9,39 +9,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [14, 24, 20, 21, 7, 35, 10, 14, 18, 38, 5, 4, 17]
+pushes_per_week: [12, 33, 17, 15, 9, 34, 9, 18, 16, 41, 0, 4, 19]
 windows:
   "7d":
-    pushes: 17
-    distinct_repos: 6
+    pushes: 19
+    distinct_repos: 7
     active_days: 3
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
     pushes: 66
-    distinct_repos: 24
-    active_days: 14
-    repos_not_owned: 18
-    not_owned_basenames: 16
+    distinct_repos: 25
+    active_days: 13
+    repos_not_owned: 19
+    not_owned_basenames: 17
     not_owned_owners: 3
   "90d":
     pushes: 227
-    distinct_repos: 58
-    active_days: 48
-    repos_not_owned: 42
-    not_owned_basenames: 24
+    distinct_repos: 59
+    active_days: 47
+    repos_not_owned: 43
+    not_owned_basenames: 25
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 4.7292
-  repo_per_active_day: 1.2083
-  not_owned_ratio: 0.7241
-  basename_concentration: 0.1034
+  push_per_day: 4.8298
+  repo_per_active_day: 1.2553
+  not_owned_ratio: 0.7288
+  basename_concentration: 0.1017
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -50,34 +50,58 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 17
-    distinct_repos: 6
-    pushes_per_repo: 2.8333
+    pushes: 19
+    distinct_repos: 7
+    pushes_per_repo: 2.7143
     active_days: 3
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    repos_not_owned: 3
+    not_owned_basenames: 3
     not_owned_owners: 1
   "30d":
     pushes: 66
-    distinct_repos: 24
-    pushes_per_repo: 2.7500
-    active_days: 14
-    repos_not_owned: 18
-    not_owned_basenames: 16
+    distinct_repos: 25
+    pushes_per_repo: 2.6400
+    active_days: 13
+    repos_not_owned: 19
+    not_owned_basenames: 17
     not_owned_owners: 3
   "90d":
     pushes: 227
-    distinct_repos: 58
-    pushes_per_repo: 3.9138
-    active_days: 48
-    repos_not_owned: 42
-    not_owned_basenames: 24
+    distinct_repos: 59
+    pushes_per_repo: 3.8475
+    active_days: 47
+    repos_not_owned: 43
+    not_owned_basenames: 25
     not_owned_owners: 6
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 48 active days in 90d — pass"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "selenium-alternatives-benchmark"
+    title: "selenium-alternatives-benchmark"
+    description: "Reproducible 20-flow web testing benchmark (Selenium, Playwright, Cypress, WebdriverIO, e2e) and side-by-side Selenium-to-e2e migration companion"
+    language: "JavaScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-30"
+  - name: "e2e-ios-overflow-repro"
+    title: "e2e-ios-overflow-repro"
+    description: null
+    language: "Swift"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-28"
+  - name: "e2e-ios-passcode-repro"
+    title: "e2e-ios-passcode-repro"
+    description: "Reproduction: e2e cannot see the iOS passcode sheet"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-27"
   - name: "gestures-demo"
     title: "gestures-demo"
     description: "Demo app using gestures from React Native Gesture Handler"
@@ -102,34 +126,10 @@ repos:
     stars_fact: 44
     first_seen: null
     last_push: "2025-06-12"
-  - name: "reanimated-onboarding"
-    title: "reanimated-onboarding"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2025-09-09"
-  - name: "reanimated-sparkles"
-    title: "reanimated-sparkles"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 55
-    first_seen: null
-    last_push: "2025-01-29"
-  - name: "reanimated-masonry"
-    title: "reanimated-masonry"
-    description: null
-    language: "TypeScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2025-09-11"
 ---
 
 # kacperkapusciak
 
-227 pushes across 58 repositories on 48 active days in the last 90 days of public GitHub push activity.
+227 pushes across 59 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kacperkapusciak

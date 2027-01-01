@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "ae05babd8ff3098f"
-pushes_per_week: [3, 37, 19, 6, 86, 1, 10, 30, 8, 4, 44, 25, 70]
+pushes_per_week: [3, 37, 20, 56, 35, 1, 13, 27, 8, 4, 44, 26, 84]
 windows:
   "7d":
-    pushes: 70
+    pushes: 85
     distinct_repos: 19
-    active_days: 6
+    active_days: 7
     repos_not_owned: 13
     not_owned_basenames: 13
     not_owned_owners: 7
   "30d":
-    pushes: 148
+    pushes: 161
     distinct_repos: 25
     active_days: 18
     repos_not_owned: 14
     not_owned_basenames: 14
     not_owned_owners: 7
   "90d":
-    pushes: 343
+    pushes: 358
     distinct_repos: 30
-    active_days: 39
+    active_days: 40
     repos_not_owned: 15
     not_owned_basenames: 15
     not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 8.7949
-  repo_per_active_day: 0.7692
+  push_per_day: 8.9500
+  repo_per_active_day: 0.7500
   not_owned_ratio: 0.5000
   basename_concentration: 0.0333
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 70
+    pushes: 85
     distinct_repos: 19
-    pushes_per_repo: 3.6842
-    active_days: 6
+    pushes_per_repo: 4.4737
+    active_days: 7
     repos_not_owned: 13
     not_owned_basenames: 13
     not_owned_owners: 7
   "30d":
-    pushes: 148
+    pushes: 161
     distinct_repos: 25
-    pushes_per_repo: 5.9200
+    pushes_per_repo: 6.4400
     active_days: 18
     repos_not_owned: 14
     not_owned_basenames: 14
     not_owned_owners: 7
   "90d":
-    pushes: 343
+    pushes: 358
     distinct_repos: 30
-    pushes_per_repo: 11.4333
-    active_days: 39
+    pushes_per_repo: 11.9333
+    active_days: 40
     repos_not_owned: 15
     not_owned_basenames: 15
     not_owned_owners: 8
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 39 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "rabbitsdr-app"
@@ -157,6 +157,6 @@ repos:
 
 # lgibelli
 
-343 pushes across 30 repositories on 39 active days in the last 90 days of public GitHub push activity.
+358 pushes across 30 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/lgibelli

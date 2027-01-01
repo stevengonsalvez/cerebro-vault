@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [6, 47, 7, 49, 21, 3, 19, 44, 32, 42, 48, 52, 0]
+pushes_per_week: [1, 50, 5, 54, 15, 8, 14, 60, 31, 27, 48, 52, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,14 +22,14 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 150
+    pushes: 142
     distinct_repos: 7
-    active_days: 18
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 370
+    pushes: 365
     distinct_repos: 16
     active_days: 54
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.8519
+  push_per_day: 6.7593
   repo_per_active_day: 0.2963
   not_owned_ratio: 0.0000
   basename_concentration: 0.0625
@@ -57,17 +57,17 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 150
+    pushes: 142
     distinct_repos: 7
-    pushes_per_repo: 21.4286
-    active_days: 18
+    pushes_per_repo: 20.2857
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 370
+    pushes: 365
     distinct_repos: 16
-    pushes_per_repo: 23.1250
+    pushes_per_repo: 22.8125
     active_days: 54
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -184,6 +184,6 @@ repos:
 
 # TomerAberbach
 
-370 pushes across 16 repositories on 54 active days in the last 90 days of public GitHub push activity.
+365 pushes across 16 repositories on 54 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/TomerAberbach

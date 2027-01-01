@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "fda2072231b00dde"
-pushes_per_week: [1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 21, 13, 3]
+pushes_per_week: [1, 0, 0, 0, 0, 0, 0, 1, 0, 11, 10, 13, 3]
 windows:
   "7d":
     pushes: 3
@@ -77,6 +77,18 @@ reasons:
   - "activity: 10 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "mempool.work"
+    title: "mempool.work"
+    description: "Summary of mempool design, challenges, and proposals (re: fees)"
+    language: null
+    topics:
+      - "fee-management"
+      - "lightning"
+      - "mempool"
+      - "vaults"
+    stars_fact: 39
+    first_seen: null
+    last_push: "2022-11-02"
   - name: "local-llm"
     title: "local-llm"
     description: "Everything I know about running LLMs locally"
@@ -85,6 +97,14 @@ repos:
     stars_fact: 1906
     first_seen: "2026-07-04T06:00:03.825011+00:00"
     last_push: "2026-07-10"
+  - name: "tinychain"
+    title: "tinychain"
+    description: "A pocket-sized implementation of Bitcoin"
+    language: "Python"
+    topics: []
+    stars_fact: 1441
+    first_seen: null
+    last_push: "2021-04-23"
   - name: "discourse-archive"
     title: "discourse-archive"
     description: "Provides a simple archive of Discourse content"
@@ -118,22 +138,6 @@ repos:
     stars_fact: 2570
     first_seen: null
     last_push: "2022-07-07"
-  - name: "opvault-demo"
-    title: "opvault-demo"
-    description: "An example wallet using OP_VAULT"
-    language: "Python"
-    topics: []
-    stars_fact: 7
-    first_seen: null
-    last_push: "2025-01-28"
-  - name: "cbip32"
-    title: "cbip32"
-    description: "A fast, secure, low-dependency C implementation of BIP32"
-    language: "C"
-    topics: []
-    stars_fact: 6
-    first_seen: null
-    last_push: "2026-08-13"
 ---
 
 # jamesob

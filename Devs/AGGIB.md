@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "24e1aea537d2f659"
-pushes_per_week: [15, 62, 28, 3, 4, 7, 6, 16, 0, 0, 0, 2, 0]
+pushes_per_week: [16, 61, 28, 4, 3, 7, 6, 16, 0, 0, 0, 2, 0]
 windows:
   "7d":
     pushes: 0
@@ -78,14 +78,6 @@ reasons:
   - "activity: 26 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "lip-check"
-    title: "lip-check"
-    description: "Lip Check by Oki: accent check that reads your lips (test assignment MVP)"
-    language: "TypeScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-23"
   - name: "Stroq"
     title: "Stroq"
     description: "Find known secrets in your AI coding agent sessions (Claude Code, Codex, Cursor), then guard the next one with local hooks that trace risky commands to the content that dictated them. Open source, no telemetry."
@@ -108,6 +100,14 @@ repos:
       - "typescript"
     stars_fact: 264
     first_seen: "2026-11-06T07:00:54.836294+00:00"
+    last_push: "2026-12-28"
+  - name: "lip-check"
+    title: "lip-check"
+    description: "Lip Check by Oki: accent check that reads your lips (test assignment MVP)"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
     last_push: "2026-12-23"
   - name: "stroq-action"
     title: "stroq-action"
@@ -132,7 +132,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2027-01-01"
   - name: "halyk-covenant"
     title: "halyk-covenant"
     description: "Covenant compliance pipeline for the Halyk AI Challenge — reads messy financial documents and decides breach / actual / evidence per covenant. 35/36 on the public set."

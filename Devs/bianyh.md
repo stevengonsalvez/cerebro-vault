@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,35 +17,35 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [2, 4, 0, 0, 0, 0, 1, 3, 0, 0, 1, 9, 22]
+pushes_per_week: [0, 4, 0, 0, 0, 0, 1, 3, 0, 0, 3, 10, 20]
 windows:
   "7d":
-    pushes: 22
-    distinct_repos: 7
-    active_days: 5
+    pushes: 21
+    distinct_repos: 8
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 32
-    distinct_repos: 7
-    active_days: 9
+    pushes: 33
+    distinct_repos: 8
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 42
-    distinct_repos: 11
+    pushes: 41
+    distinct_repos: 10
     active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.8000
-  repo_per_active_day: 0.7333
+  push_per_day: 2.7333
+  repo_per_active_day: 0.6667
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0909
+  basename_concentration: 0.1000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -54,25 +54,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 22
-    distinct_repos: 7
-    pushes_per_repo: 3.1429
-    active_days: 5
+    pushes: 21
+    distinct_repos: 8
+    pushes_per_repo: 2.6250
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 32
-    distinct_repos: 7
-    pushes_per_repo: 4.5714
-    active_days: 9
+    pushes: 33
+    distinct_repos: 8
+    pushes_per_repo: 4.1250
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 42
-    distinct_repos: 11
-    pushes_per_repo: 3.8182
+    pushes: 41
+    distinct_repos: 10
+    pushes_per_repo: 4.1000
     active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -160,6 +160,6 @@ repos:
 
 # bianyh
 
-42 pushes across 11 repositories on 15 active days in the last 90 days of public GitHub push activity.
+41 pushes across 10 repositories on 15 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/bianyh

@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "2bd11e9b6557176e"
-pushes_per_week: [146, 0, 0, 35, 0, 0, 0, 5, 2, 0, 29, 0, 37]
+pushes_per_week: [139, 0, 0, 35, 0, 0, 0, 7, 0, 0, 29, 0, 41]
 windows:
   "7d":
-    pushes: 37
+    pushes: 41
     distinct_repos: 3
     active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 66
+    pushes: 70
     distinct_repos: 4
     active_days: 5
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 254
+    pushes: 251
     distinct_repos: 18
     active_days: 16
     repos_not_owned: 16
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 15
 automation:
   state: "clear"
-  push_per_day: 15.8750
+  push_per_day: 15.6875
   repo_per_active_day: 1.1250
   not_owned_ratio: 0.8889
   basename_concentration: 0.6111
@@ -45,7 +45,7 @@ automation:
     - "high_push_rate"
     - "fork_farm"
   shape_evidence:
-    - "15.88 pushes per active day over 90d (254 pushes / 16 active days), above the 15 review line"
+    - "15.69 pushes per active day over 90d (251 pushes / 16 active days), above the 15 review line"
     - "basename concentration 0.6111 (11 of 18 repos share one basename), 16 not owned across 3 basenames"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
@@ -67,25 +67,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 37
+    pushes: 41
     distinct_repos: 3
-    pushes_per_repo: 12.3333
+    pushes_per_repo: 13.6667
     active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 66
+    pushes: 70
     distinct_repos: 4
-    pushes_per_repo: 16.5000
+    pushes_per_repo: 17.5000
     active_days: 5
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 254
+    pushes: 251
     distinct_repos: 18
-    pushes_per_repo: 14.1111
+    pushes_per_repo: 13.9444
     active_days: 16
     repos_not_owned: 16
     not_owned_basenames: 3
@@ -95,6 +95,14 @@ reasons:
   - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "croncierge"
+    title: "croncierge"
+    description: "Wake-up calls for agents."
+    language: "Python"
+    topics: []
+    stars_fact: 38
+    first_seen: null
+    last_push: "2026-12-31"
   - name: "vibecheck"
     title: "vibecheck"
     description: "✨✅ The easiest decisions your code will ever make."
@@ -144,22 +152,10 @@ repos:
     stars_fact: 6
     first_seen: null
     last_push: "2024-04-22"
-  - name: "claude-wt"
-    title: "claude-wt"
-    description: "🌴 Simple utility for managing parallel Claude Code instances"
-    language: "Python"
-    topics:
-      - "agent"
-      - "claude"
-      - "claude-ai"
-      - "claude-code"
-    stars_fact: 45
-    first_seen: null
-    last_push: "2025-07-07"
 ---
 
 # jlowin
 
-254 pushes across 18 repositories on 16 active days in the last 90 days of public GitHub push activity.
+251 pushes across 18 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jlowin

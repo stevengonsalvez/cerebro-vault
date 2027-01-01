@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [54, 38, 2, 11, 11, 14, 0, 1, 0, 0, 10, 8, 0]
+pushes_per_week: [52, 38, 2, 11, 11, 14, 0, 1, 0, 0, 10, 8, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 149
-    distinct_repos: 29
-    active_days: 22
+    pushes: 147
+    distinct_repos: 28
+    active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.7727
-  repo_per_active_day: 1.3182
+  push_per_day: 7.0000
+  repo_per_active_day: 1.3333
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0345
+  basename_concentration: 0.0357
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 149
-    distinct_repos: 29
-    pushes_per_repo: 5.1379
-    active_days: 22
+    pushes: 147
+    distinct_repos: 28
+    pushes_per_repo: 5.2500
+    active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "coderats"
@@ -82,7 +82,7 @@ repos:
     description: "Treino diário de programação competitiva com desafios, equipes, sequências e estatísticas."
     language: "JavaScript"
     topics: []
-    stars_fact: 3
+    stars_fact: 4
     first_seen: null
     last_push: "2026-12-22"
   - name: "lstm-energia-pjme"
@@ -116,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2027-01-01"
   - name: "de-la-do-para"
     title: "de-la-do-para"
     description: "De Lá do Pará — loja de produtos paraenses (Spring Boot + Angular, checkout confiável com Kafka). Portfólio local, demonstração."
@@ -124,11 +124,11 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-11-16"
+    last_push: "2026-12-28"
 ---
 
 # Gaalbu
 
-149 pushes across 29 repositories on 22 active days in the last 90 days of public GitHub push activity.
+147 pushes across 28 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Gaalbu

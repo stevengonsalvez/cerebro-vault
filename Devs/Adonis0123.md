@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "d1946b21c02e5fa5"
-pushes_per_week: [25, 20, 65, 53, 25, 10, 12, 27, 37, 37, 37, 48, 61]
+pushes_per_week: [22, 29, 57, 62, 16, 12, 10, 29, 38, 35, 47, 47, 58]
 windows:
   "7d":
-    pushes: 63
-    distinct_repos: 12
+    pushes: 66
+    distinct_repos: 10
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 204
+    pushes: 212
     distinct_repos: 20
-    active_days: 28
+    active_days: 29
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 457
+    pushes: 462
     distinct_repos: 26
     active_days: 78
     repos_not_owned: 1
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.8590
+  push_per_day: 5.9231
   repo_per_active_day: 0.3333
   not_owned_ratio: 0.0385
   basename_concentration: 0.0385
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 63
-    distinct_repos: 12
-    pushes_per_repo: 5.2500
+    pushes: 66
+    distinct_repos: 10
+    pushes_per_repo: 6.6000
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 204
+    pushes: 212
     distinct_repos: 20
-    pushes_per_repo: 10.2000
-    active_days: 28
+    pushes_per_repo: 10.6000
+    active_days: 29
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 457
+    pushes: 462
     distinct_repos: 26
-    pushes_per_repo: 17.5769
+    pushes_per_repo: 17.7692
     active_days: 78
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -77,6 +77,45 @@ reasons:
   - "activity: 78 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "glossa"
+    title: "glossa"
+    description: "A native translator for Windows and macOS with F5 word lookup, screenshot translation, on-device OCR, and offline language packs."
+    language: "Swift"
+    topics:
+      - "apple-translation"
+      - "chatgpt"
+      - "claude-code"
+      - "macos"
+      - "macos-app"
+      - "menu-bar-app"
+      - "ocr"
+      - "offline-translation"
+      - "openai-compatible"
+      - "screenshot-translation"
+      - "swift"
+      - "swiftui"
+      - "text-recognition"
+      - "translation"
+      - "translator"
+    stars_fact: 2
+    first_seen: null
+    last_push: "2027-01-01"
+  - name: "gemini-chrome-autoinstall"
+    title: "gemini-chrome-autoinstall"
+    description: "Self-healing wrapper that keeps Gemini-in-Chrome working after Chrome updates: watches for version changes and repairs Local State only when it is safe to write. macOS & Windows."
+    language: "PowerShell"
+    topics:
+      - "automation"
+      - "chrome"
+      - "chrome-extension"
+      - "gemini"
+      - "launchd"
+      - "macos"
+      - "shell-script"
+      - "windows"
+    stars_fact: 13
+    first_seen: null
+    last_push: "2026-12-16"
   - name: "typepilot"
     title: "typepilot"
     description: "Auto-switch input methods per app on Windows & macOS, with separate rules for Chrome address bar and web pages. Rust native, offline. 按应用自动切换输入法。"
@@ -96,9 +135,9 @@ repos:
       - "rust"
       - "windows"
       - "windows11"
-    stars_fact: 2
+    stars_fact: 5
     first_seen: null
-    last_push: "2026-12-21"
+    last_push: "2026-12-29"
   - name: "sideby"
     title: "sideby"
     description: "Run multiple Claude Code, Codex, Grok Build, pi & Antigravity accounts side by side with shared skills, live 5h/7d quota panel & macOS menu bar. Local-only."
@@ -118,7 +157,7 @@ repos:
       - "grokbuild"
       - "menubar"
       - "multi-account"
-      - "nodejs"
+      - "orca-plugin"
       - "pi"
       - "quota"
       - "rate-limits"
@@ -126,81 +165,43 @@ repos:
       - "usage-monitor"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-12-24"
-  - name: "orca-bots"
-    title: "orca-bots"
-    description: "Open-source persona bot blueprints for Orca with SHA-pinned upstream skills, zero-secret tool declarations, and a reusable persona creation workflow."
-    language: "Python"
+    last_push: "2027-01-01"
+  - name: "desk-veil"
+    title: "desk-veil"
+    description: "Black out every macOS display while keeping the session unlocked and awake for local AI agents."
+    language: "Swift"
     topics:
-      - "agent-skills"
       - "ai-agents"
-      - "claude-code"
-      - "codex"
-      - "coding-agents"
-      - "orca"
-      - "persona"
-      - "prompt-engineering"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-24"
-  - name: "gemini-chrome-autoinstall"
-    title: "gemini-chrome-autoinstall"
-    description: "Self-healing wrapper that keeps Gemini-in-Chrome working after Chrome updates: watches for version changes and repairs Local State only when it is safe to write. macOS & Windows."
-    language: "PowerShell"
-    topics:
-      - "automation"
-      - "chrome"
-      - "chrome-extension"
-      - "gemini"
-      - "launchd"
+      - "apple-silicon"
+      - "ddc-ci"
       - "macos"
-      - "shell-script"
-      - "windows"
-    stars_fact: 12
-    first_seen: null
-    last_push: "2026-12-16"
-  - name: "glossa"
-    title: "glossa"
-    description: "A native translator for Windows and macOS with F5 word lookup, screenshot translation, on-device OCR, and offline language packs."
-    language: "C#"
-    topics:
-      - "apple-translation"
-      - "chatgpt"
-      - "claude-code"
-      - "macos"
-      - "macos-app"
-      - "menu-bar-app"
-      - "ocr"
-      - "offline-translation"
-      - "openai-compatible"
-      - "screenshot-translation"
+      - "menubar-app"
+      - "oled"
       - "swift"
       - "swiftui"
-      - "text-recognition"
-      - "translation"
-      - "translator"
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-23"
-  - name: "deskset"
-    title: "deskset"
-    description: "Restore macOS apps to their saved displays and Spaces after login or reconnecting a monitor."
-    language: "TypeScript"
-    topics:
-      - "cli"
-      - "hammerspoon"
-      - "macos"
-      - "macos-spaces"
-      - "multiple-monitors"
-      - "typescript"
-      - "window-management"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2027-01-01"
+  - name: "pinmark"
+    title: "pinmark"
+    description: "Point at a spot on an image, write what should change, and hand the numbered picture and text to an AI chat or your own app. One npm package, no dependencies."
+    language: "TypeScript"
+    topics:
+      - "ai-tools"
+      - "annotation"
+      - "bug-reporting"
+      - "developer-tools"
+      - "screenshot"
+      - "sdk"
+      - "typescript"
+      - "visual-feedback"
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-29"
 ---
 
 # Adonis0123
 
-457 pushes across 26 repositories on 78 active days in the last 90 days of public GitHub push activity.
+462 pushes across 26 repositories on 78 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Adonis0123

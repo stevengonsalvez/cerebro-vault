@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "541318303a272608"
   - "d1946b21c02e5fa5"
-pushes_per_week: [0, 32, 19, 24, 6, 10, 6, 4, 3, 15, 20, 13, 8]
+pushes_per_week: [9, 23, 19, 27, 8, 8, 4, 3, 9, 12, 18, 12, 8]
 windows:
   "7d":
     pushes: 8
@@ -79,34 +79,6 @@ reasons:
   - "activity: 43 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "Loomic"
-    title: "Loomic"
-    description: "Open-source AI canvas design agent — alternative to Lovart / CapCut Video Studio / Canva AI. Chat-driven image & video generation on an infinite canvas."
-    language: "TypeScript"
-    topics:
-      - "ai"
-      - "ai-agent"
-      - "canva-alternative"
-      - "canvas"
-      - "capcut-alternative"
-      - "creative-tools"
-      - "design-tool"
-      - "excalidraw"
-      - "generative-ai"
-      - "image-generation"
-      - "langgraph"
-      - "lovart-alternative"
-      - "nextjs"
-      - "open-source"
-      - "react"
-      - "supabase"
-      - "text-to-image"
-      - "text-to-video"
-      - "typescript"
-      - "video-generation"
-    stars_fact: 341
-    first_seen: null
-    last_push: "2026-09-30"
   - name: "goofish-cli"
     title: "goofish-cli"
     description: "闲鱼 CLI · 原生支持 MCP · 为 AI Agent 而生 | Goofish (Xianyu) automation CLI · MCP-ready · Built for AI Agents"
@@ -123,34 +95,9 @@ repos:
       - "typer"
       - "websocket"
       - "xianyu"
-    stars_fact: 610
+    stars_fact: 639
     first_seen: null
-    last_push: "2026-12-23"
-  - name: "open-tag"
-    title: "open-tag"
-    description: "Open-source, self-hostable alternative to Claude Tag — a Slack-style workspace where your team and its AI agents (Claude Code, Codex, GitHub Copilot, and more) work as teammates in channels, threads, DMs, and shared tasks. Your data stays on your machines."
-    language: "TypeScript"
-    topics:
-      - "agentic-workflows"
-      - "agents"
-      - "ai-agents"
-      - "chatops"
-      - "claude-code"
-      - "claude-tag"
-      - "codex"
-      - "collaboration"
-      - "llm"
-      - "local-first"
-      - "loop-engineering"
-      - "multi-agent"
-      - "openai-codex"
-      - "self-hosted"
-      - "slack-alternative"
-      - "typescript"
-      - "websocket"
-    stars_fact: 221
-    first_seen: null
-    last_push: "2026-08-22"
+    last_push: "2026-12-28"
   - name: "ai-engineering-from-scratch-zh"
     title: "ai-engineering-from-scratch-zh"
     description: "Agent工程师最全学习路径 · 从零精通 AI 工程 · 20 阶段 542 课 · 中文全量翻译 + 配套站点 + 动画讲解视频 · 如何成为 AI Agent 工程师的修成指南"
@@ -176,9 +123,62 @@ repos:
       - "reinforcement-learning"
       - "transformers"
       - "tutorial"
-    stars_fact: 1435
+    stars_fact: 1454
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2026-12-31"
+  - name: "Loomic"
+    title: "Loomic"
+    description: "Open-source AI canvas design agent — alternative to Lovart / CapCut Video Studio / Canva AI. Chat-driven image & video generation on an infinite canvas."
+    language: "TypeScript"
+    topics:
+      - "ai"
+      - "ai-agent"
+      - "canva-alternative"
+      - "canvas"
+      - "capcut-alternative"
+      - "creative-tools"
+      - "design-tool"
+      - "excalidraw"
+      - "generative-ai"
+      - "image-generation"
+      - "langgraph"
+      - "lovart-alternative"
+      - "nextjs"
+      - "open-source"
+      - "react"
+      - "supabase"
+      - "text-to-image"
+      - "text-to-video"
+      - "typescript"
+      - "video-generation"
+    stars_fact: 342
+    first_seen: null
+    last_push: "2026-09-30"
+  - name: "open-tag"
+    title: "open-tag"
+    description: "Open-source, self-hostable alternative to Claude Tag — a Slack-style workspace where your team and its AI agents (Claude Code, Codex, GitHub Copilot, and more) work as teammates in channels, threads, DMs, and shared tasks. Your data stays on your machines."
+    language: "TypeScript"
+    topics:
+      - "agentic-workflows"
+      - "agents"
+      - "ai-agents"
+      - "chatops"
+      - "claude-code"
+      - "claude-tag"
+      - "codex"
+      - "collaboration"
+      - "llm"
+      - "local-first"
+      - "loop-engineering"
+      - "multi-agent"
+      - "openai-codex"
+      - "self-hosted"
+      - "slack-alternative"
+      - "typescript"
+      - "websocket"
+    stars_fact: 221
+    first_seen: null
+    last_push: "2026-08-22"
   - name: "weixin_search_mcp"
     title: "weixin_search_mcp"
     description: "微信公众号搜索，及文章内容获取，大模型mcp服务"

@@ -9,37 +9,37 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "50b9cd6dfa9f75d1"
   - "939f60d749009d51"
-pushes_per_week: [11, 5, 1, 0, 0, 0, 0, 0, 0, 0, 2, 8, 10]
+pushes_per_week: [12, 5, 0, 0, 0, 0, 0, 0, 0, 0, 8, 6, 10]
 windows:
   "7d":
     pushes: 10
-    distinct_repos: 2
+    distinct_repos: 1
     active_days: 5
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 20
+    pushes: 24
     distinct_repos: 3
-    active_days: 9
+    active_days: 10
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 37
+    pushes: 41
     distinct_repos: 4
-    active_days: 15
+    active_days: 16
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.4667
-  repo_per_active_day: 0.2667
+  push_per_day: 2.5625
+  repo_per_active_day: 0.2500
   not_owned_ratio: 0.5000
   basename_concentration: 0.7500
   shapes: []
@@ -51,31 +51,31 @@ automation:
 facets:
   "7d":
     pushes: 10
-    distinct_repos: 2
-    pushes_per_repo: 5.0000
+    distinct_repos: 1
+    pushes_per_repo: 10.0000
     active_days: 5
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 20
+    pushes: 24
     distinct_repos: 3
-    pushes_per_repo: 6.6667
-    active_days: 9
+    pushes_per_repo: 8.0000
+    active_days: 10
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 37
+    pushes: 41
     distinct_repos: 4
-    pushes_per_repo: 9.2500
-    active_days: 15
+    pushes_per_repo: 10.2500
+    active_days: 16
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "OnnxSlim"
@@ -137,6 +137,6 @@ repos:
 
 # inisis
 
-37 pushes across 4 repositories on 15 active days in the last 90 days of public GitHub push activity.
+41 pushes across 4 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/inisis

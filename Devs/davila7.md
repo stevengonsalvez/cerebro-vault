@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "25bff0b4a0ece6bc"
-pushes_per_week: [42, 70, 64, 28, 38, 24, 22, 20, 21, 28, 44, 21, 17]
+pushes_per_week: [38, 82, 55, 28, 32, 23, 26, 19, 25, 21, 49, 16, 18]
 windows:
   "7d":
-    pushes: 19
+    pushes: 18
     distinct_repos: 2
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 119
-    distinct_repos: 4
+    pushes: 115
+    distinct_repos: 3
     active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 439
+    pushes: 432
     distinct_repos: 7
     active_days: 74
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 5.9324
+  push_per_day: 5.8378
   repo_per_active_day: 0.0946
   not_owned_ratio: 0.0000
   basename_concentration: 0.1429
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 19
+    pushes: 18
     distinct_repos: 2
-    pushes_per_repo: 9.5000
+    pushes_per_repo: 9.0000
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 119
-    distinct_repos: 4
-    pushes_per_repo: 29.7500
+    pushes: 115
+    distinct_repos: 3
+    pushes_per_repo: 38.3333
     active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 439
+    pushes: 432
     distinct_repos: 7
-    pushes_per_repo: 62.7143
+    pushes_per_repo: 61.7143
     active_days: 74
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -92,9 +92,53 @@ repos:
       - "cli"
       - "mcp"
       - "registry"
-    stars_fact: 35202
+    stars_fact: 35375
     first_seen: "2026-07-11T06:00:03.582945+00:00"
-    last_push: "2026-12-24"
+    last_push: "2027-01-01"
+  - name: "claude_subagents"
+    title: "claude_subagents"
+    description: "Claude SubAgents"
+    language: "CSS"
+    topics: []
+    stars_fact: 120
+    first_seen: null
+    last_push: "2026-06-21"
+  - name: "claude-code-cli-training"
+    title: "claude-code-cli-training"
+    description: "Claude Code Training"
+    language: "JavaScript"
+    topics:
+      - "claude"
+      - "claude-ai"
+      - "claude-code"
+      - "claude-code-skills"
+    stars_fact: 19
+    first_seen: null
+    last_push: "2026-05-11"
+  - name: "file-gpt"
+    title: "file-gpt"
+    description: "Start a chat with any document with Ada Embedding and Davinci Completion"
+    language: "Python"
+    topics: []
+    stars_fact: 145
+    first_seen: null
+    last_push: "2023-04-20"
+  - name: "chaos-monkey-coding-agents"
+    title: "chaos-monkey-coding-agents"
+    description: "Chaos Monkey Benchmark for Coding Agents"
+    language: "Python"
+    topics:
+      - "ai-agents"
+      - "benchmark"
+      - "claude-code"
+      - "coding-agent"
+      - "fault-injection"
+      - "llm-evaluation"
+      - "mcp"
+      - "robustness"
+    stars_fact: 14
+    first_seen: null
+    last_push: "2026-12-29"
   - name: "gemini-cli-templates"
     title: "gemini-cli-templates"
     description: "Gemini CLI Local Dashboard"
@@ -103,42 +147,10 @@ repos:
     stars_fact: 42
     first_seen: null
     last_push: "2025-08-04"
-  - name: "model_context_protocol_associate_exam_prep"
-    title: "model_context_protocol_associate_exam_prep"
-    description: "MCPA Exam Prep - Linux Foundation Global Certification"
-    language: "MDX"
-    topics: []
-    stars_fact: 27
-    first_seen: null
-    last_push: "2026-08-01"
-  - name: "Ingenier-a-de-Soluciones-con-Inteligencia-Artificial"
-    title: "Ingenier-a-de-Soluciones-con-Inteligencia-Artificial"
-    description: "Ingeniería de Soluciones con Inteligencia Artificial"
-    language: "Jupyter Notebook"
-    topics: []
-    stars_fact: 70
-    first_seen: null
-    last_push: "2025-09-11"
-  - name: "mcp-courses"
-    title: "mcp-courses"
-    description: "MCP: Build Rich-Context AI Apps with Anthropic"
-    language: "Python"
-    topics: []
-    stars_fact: 72
-    first_seen: null
-    last_push: "2025-06-25"
-  - name: "davila7"
-    title: "davila7"
-    description: "Profile"
-    language: null
-    topics: []
-    stars_fact: 38
-    first_seen: null
-    last_push: "2026-12-24"
 ---
 
 # davila7
 
-439 pushes across 7 repositories on 74 active days in the last 90 days of public GitHub push activity.
+432 pushes across 7 repositories on 74 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/davila7

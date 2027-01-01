@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [154, 115, 24, 85, 7, 41, 58, 40, 28, 54, 33, 53, 163]
+pushes_per_week: [167, 96, 29, 80, 8, 56, 42, 50, 40, 31, 51, 58, 214]
 windows:
   "7d":
-    pushes: 167
-    distinct_repos: 14
+    pushes: 228
+    distinct_repos: 23
     active_days: 7
-    repos_not_owned: 13
-    not_owned_basenames: 4
-    not_owned_owners: 10
-  "30d":
-    pushes: 317
-    distinct_repos: 22
-    active_days: 27
-    repos_not_owned: 18
+    repos_not_owned: 20
     not_owned_basenames: 5
-    not_owned_owners: 14
-  "90d":
-    pushes: 855
+    not_owned_owners: 16
+  "30d":
+    pushes: 390
     distinct_repos: 29
-    active_days: 77
-    repos_not_owned: 23
+    active_days: 28
+    repos_not_owned: 24
+    not_owned_basenames: 5
+    not_owned_owners: 20
+  "90d":
+    pushes: 922
+    distinct_repos: 36
+    active_days: 78
+    repos_not_owned: 29
     not_owned_basenames: 10
-    not_owned_owners: 15
+    not_owned_owners: 21
 automation:
   state: "clear"
-  push_per_day: 11.1039
-  repo_per_active_day: 0.3766
-  not_owned_ratio: 0.7931
-  basename_concentration: 0.3793
+  push_per_day: 11.8205
+  repo_per_active_day: 0.4615
+  not_owned_ratio: 0.8056
+  basename_concentration: 0.3889
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 167
-    distinct_repos: 14
-    pushes_per_repo: 11.9286
+    pushes: 228
+    distinct_repos: 23
+    pushes_per_repo: 9.9130
     active_days: 7
-    repos_not_owned: 13
-    not_owned_basenames: 4
-    not_owned_owners: 10
-  "30d":
-    pushes: 317
-    distinct_repos: 22
-    pushes_per_repo: 14.4091
-    active_days: 27
-    repos_not_owned: 18
+    repos_not_owned: 20
     not_owned_basenames: 5
-    not_owned_owners: 14
-  "90d":
-    pushes: 855
+    not_owned_owners: 16
+  "30d":
+    pushes: 390
     distinct_repos: 29
-    pushes_per_repo: 29.4828
-    active_days: 77
-    repos_not_owned: 23
+    pushes_per_repo: 13.4483
+    active_days: 28
+    repos_not_owned: 24
+    not_owned_basenames: 5
+    not_owned_owners: 20
+  "90d":
+    pushes: 922
+    distinct_repos: 36
+    pushes_per_repo: 25.6111
+    active_days: 78
+    repos_not_owned: 29
     not_owned_basenames: 10
-    not_owned_owners: 15
+    not_owned_owners: 21
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 77 active days in 90d — pass"
+  - "activity: 78 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "fastergh"
@@ -129,6 +129,6 @@ repos:
 
 # RhysSullivan
 
-855 pushes across 29 repositories on 77 active days in the last 90 days of public GitHub push activity.
+922 pushes across 36 repositories on 78 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/RhysSullivan

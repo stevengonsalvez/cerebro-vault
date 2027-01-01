@@ -12,7 +12,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "47417b643909abb5"
   - "545e32b30faa5cd1"
@@ -87,9 +87,17 @@ repos:
     description: "Codex++ tweak system for the Codex desktop app"
     language: "JavaScript"
     topics: []
-    stars_fact: 3769
+    stars_fact: 3776
     first_seen: "2026-10-16T08:25:05.455247+00:00"
     last_push: "2026-10-15"
+  - name: "codex-subscription-router"
+    title: "codex-subscription-router"
+    description: null
+    language: "Go"
+    topics: []
+    stars_fact: 407
+    first_seen: "2026-09-04T06:00:06.750937+00:00"
+    last_push: "2026-10-11"
   - name: "codex-plusplus-ios-simulator"
     title: "codex-plusplus-ios-simulator"
     description: "iOS Simulator tweak for Codex++ — embeds a headless, mirrored simulator in Codex's right panel."
@@ -114,14 +122,6 @@ repos:
     stars_fact: 0
     first_seen: "2026-12-24T07:04:37.390794+00:00"
     last_push: "2026-12-22"
-  - name: "codex-subscription-router"
-    title: "codex-subscription-router"
-    description: null
-    language: "Go"
-    topics: []
-    stars_fact: 410
-    first_seen: "2026-09-04T06:00:06.750937+00:00"
-    last_push: "2026-10-11"
   - name: "codex-apple-watch"
     title: "codex-apple-watch"
     description: null

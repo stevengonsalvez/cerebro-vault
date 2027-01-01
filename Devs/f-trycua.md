@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "feacb1c4ff8cc40f"
-pushes_per_week: [137, 204, 210, 81, 53, 111, 12, 12, 2, 3, 0, 30, 27]
+pushes_per_week: [140, 212, 200, 69, 84, 86, 10, 9, 1, 3, 10, 35, 15]
 windows:
   "7d":
-    pushes: 29
-    distinct_repos: 3
-    active_days: 5
-    repos_not_owned: 3
+    pushes: 26
+    distinct_repos: 2
+    active_days: 7
+    repos_not_owned: 2
     not_owned_basenames: 1
-    not_owned_owners: 3
+    not_owned_owners: 2
   "30d":
-    pushes: 61
+    pushes: 64
     distinct_repos: 3
-    active_days: 12
+    active_days: 15
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
   "90d":
-    pushes: 882
-    distinct_repos: 14
-    active_days: 61
-    repos_not_owned: 13
+    pushes: 874
+    distinct_repos: 11
+    active_days: 63
+    repos_not_owned: 10
     not_owned_basenames: 6
-    not_owned_owners: 9
+    not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 14.4590
-  repo_per_active_day: 0.2295
-  not_owned_ratio: 0.9286
-  basename_concentration: 0.5714
+  push_per_day: 13.8730
+  repo_per_active_day: 0.1746
+  not_owned_ratio: 0.9091
+  basename_concentration: 0.4545
   shapes: []
   shape_evidence: []
   cleared_by: "e01-builder"
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 29
-    distinct_repos: 3
-    pushes_per_repo: 9.6667
-    active_days: 5
-    repos_not_owned: 3
+    pushes: 26
+    distinct_repos: 2
+    pushes_per_repo: 13.0000
+    active_days: 7
+    repos_not_owned: 2
     not_owned_basenames: 1
-    not_owned_owners: 3
+    not_owned_owners: 2
   "30d":
-    pushes: 61
+    pushes: 64
     distinct_repos: 3
-    pushes_per_repo: 20.3333
-    active_days: 12
+    pushes_per_repo: 21.3333
+    active_days: 15
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
   "90d":
-    pushes: 882
-    distinct_repos: 14
-    pushes_per_repo: 63.0000
-    active_days: 61
-    repos_not_owned: 13
+    pushes: 874
+    distinct_repos: 11
+    pushes_per_repo: 79.4545
+    active_days: 63
+    repos_not_owned: 10
     not_owned_basenames: 6
-    not_owned_owners: 9
+    not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 61 active days in 90d — pass"
+  - "activity: 63 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "johto-autumn"
@@ -89,6 +89,6 @@ repos:
 
 # f-trycua
 
-882 pushes across 14 repositories on 61 active days in the last 90 days of public GitHub push activity.
+874 pushes across 11 repositories on 63 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/f-trycua

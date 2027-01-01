@@ -10,28 +10,28 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "c954be1eb1223fa4"
   - "eb166180687b6629"
-pushes_per_week: [120, 105, 62, 61, 14, 14, 5, 6, 10, 10, 24, 3, 14]
+pushes_per_week: [129, 105, 53, 70, 9, 10, 6, 5, 12, 15, 18, 2, 15]
 windows:
   "7d":
-    pushes: 14
+    pushes: 15
     distinct_repos: 9
     active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 58
+    pushes: 55
     distinct_repos: 17
     active_days: 18
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 448
+    pushes: 449
     distinct_repos: 61
     active_days: 59
     repos_not_owned: 4
@@ -39,7 +39,7 @@ windows:
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 7.5932
+  push_per_day: 7.6102
   repo_per_active_day: 1.0339
   not_owned_ratio: 0.0656
   basename_concentration: 0.0492
@@ -51,25 +51,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 14
+    pushes: 15
     distinct_repos: 9
-    pushes_per_repo: 1.5556
+    pushes_per_repo: 1.6667
     active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 58
+    pushes: 55
     distinct_repos: 17
-    pushes_per_repo: 3.4118
+    pushes_per_repo: 3.2353
     active_days: 18
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 448
+    pushes: 449
     distinct_repos: 61
-    pushes_per_repo: 7.3443
+    pushes_per_repo: 7.3607
     active_days: 59
     repos_not_owned: 4
     not_owned_basenames: 3
@@ -79,58 +79,58 @@ reasons:
   - "activity: 59 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
-  - name: "omarchy-plugin-grokbot-desktop"
-    title: "omarchy-plugin-grokbot-desktop"
+  - name: "omarchy-doodle"
+    title: "omarchy-doodle"
+    description: null
+    language: "C++"
+    topics: []
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "omarchy-theme-liftoff"
+    title: "omarchy-theme-liftoff"
     description: null
     language: "Python"
     topics: []
-    stars_fact: 32
+    stars_fact: 101
     first_seen: null
-    last_push: "2026-12-08"
-  - name: "omarchy-theme-tokyo-liftoff"
-    title: "omarchy-theme-tokyo-liftoff"
+    last_push: "2026-12-29"
+  - name: "streamhub"
+    title: "streamhub"
+    description: "Fast, zero-Python, theme-native media streaming hub for Omarchy desktop and TV"
+    language: "C++"
+    topics: []
+    stars_fact: 1
+    first_seen: null
+    last_push: "2026-12-16"
+  - name: "omarchy-tablet-keyboard"
+    title: "omarchy-tablet-keyboard"
     description: null
     language: "JavaScript"
-    topics: []
-    stars_fact: 34
-    first_seen: null
-    last_push: "2026-12-05"
-  - name: "omarchy-iPhone-launcher"
-    title: "omarchy-iPhone-launcher"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 2
-    first_seen: null
-    last_push: "2026-10-24"
-  - name: "omarchy-noop"
-    title: "omarchy-noop"
-    description: "Native Rust + QML Omarchy shell plugin for WHOOP 4.0 over direct BLE — no subscription or cloud required"
-    language: "Rust"
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-17"
-  - name: "omarchy-task-manager"
-    title: "omarchy-task-manager"
+    last_push: "2026-12-29"
+  - name: "omarchy-orchard-frame"
+    title: "omarchy-orchard-frame"
     description: null
-    language: "Rust"
+    language: "Python"
     topics: []
-    stars_fact: 53
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-11-06"
-  - name: "brierly"
-    title: "brierly"
-    description: "Lightweight calibration tracker for probabilistic forecasting. Log predictions with a confidence level, resolve them when the outcome lands, and see whether your stated probabilities match reality (Brier score, log loss, reliability diagram)."
-    language: "JavaScript"
+    last_push: "2026-12-27"
+  - name: "omarchy-sidecar"
+    title: "omarchy-sidecar"
+    description: null
+    language: "Python"
     topics: []
-    stars_fact: 3
+    stars_fact: 0
     first_seen: null
-    last_push: "2026-06-02"
+    last_push: "2026-12-27"
 ---
 
 # tcballard
 
-448 pushes across 61 repositories on 59 active days in the last 90 days of public GitHub push activity.
+449 pushes across 61 repositories on 59 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tcballard

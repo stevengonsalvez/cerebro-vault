@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [49, 15, 12, 0, 1, 1, 6, 5, 0, 6, 1, 27, 106]
+pushes_per_week: [53, 12, 11, 0, 1, 1, 6, 5, 1, 5, 1, 40, 98]
 windows:
   "7d":
-    pushes: 109
-    distinct_repos: 3
-    active_days: 7
+    pushes: 111
+    distinct_repos: 2
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 140
+    pushes: 145
     distinct_repos: 13
     active_days: 15
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 229
+    pushes: 234
     distinct_repos: 46
     active_days: 35
     repos_not_owned: 3
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 6.5429
+  push_per_day: 6.6857
   repo_per_active_day: 1.3143
   not_owned_ratio: 0.0652
   basename_concentration: 0.0435
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 109
-    distinct_repos: 3
-    pushes_per_repo: 36.3333
-    active_days: 7
+    pushes: 111
+    distinct_repos: 2
+    pushes_per_repo: 55.5000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 140
+    pushes: 145
     distinct_repos: 13
-    pushes_per_repo: 10.7692
+    pushes_per_repo: 11.1538
     active_days: 15
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 229
+    pushes: 234
     distinct_repos: 46
-    pushes_per_repo: 4.9783
+    pushes_per_repo: 5.0870
     active_days: 35
     repos_not_owned: 3
     not_owned_basenames: 3
@@ -139,6 +139,6 @@ repos:
 
 # jstar0
 
-229 pushes across 46 repositories on 35 active days in the last 90 days of public GitHub push activity.
+234 pushes across 46 repositories on 35 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jstar0

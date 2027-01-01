@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [99, 75, 19, 27, 2, 4, 12, 23, 18, 8, 48, 9, 43]
+pushes_per_week: [87, 73, 35, 11, 4, 3, 13, 24, 15, 11, 50, 4, 44]
 windows:
   "7d":
-    pushes: 43
+    pushes: 44
     distinct_repos: 2
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 113
+    pushes: 112
     distinct_repos: 13
-    active_days: 21
+    active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 387
+    pushes: 374
     distinct_repos: 25
-    active_days: 64
+    active_days: 63
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.0469
-  repo_per_active_day: 0.3906
+  push_per_day: 5.9365
+  repo_per_active_day: 0.3968
   not_owned_ratio: 0.0000
   basename_concentration: 0.0400
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 43
+    pushes: 44
     distinct_repos: 2
-    pushes_per_repo: 21.5000
+    pushes_per_repo: 22.0000
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 113
+    pushes: 112
     distinct_repos: 13
-    pushes_per_repo: 8.6923
-    active_days: 21
+    pushes_per_repo: 8.6154
+    active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 387
+    pushes: 374
     distinct_repos: 25
-    pushes_per_repo: 15.4800
-    active_days: 64
+    pushes_per_repo: 14.9600
+    active_days: 63
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 64 active days in 90d — pass"
+  - "activity: 63 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "PulseGuard"
@@ -144,6 +144,6 @@ repos:
 
 # katepallewarprathmesh-sketch
 
-387 pushes across 25 repositories on 64 active days in the last 90 days of public GitHub push activity.
+374 pushes across 25 repositories on 63 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/katepallewarprathmesh-sketch

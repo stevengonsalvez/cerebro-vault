@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [2, 3, 6, 0, 0, 0, 1, 2, 3, 4, 2, 13, 35]
+pushes_per_week: [4, 0, 6, 0, 0, 0, 1, 3, 3, 4, 2, 12, 94]
 windows:
   "7d":
-    pushes: 42
-    distinct_repos: 2
-    active_days: 6
+    pushes: 94
+    distinct_repos: 1
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 55
+    pushes: 114
     distinct_repos: 4
-    active_days: 15
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 71
-    distinct_repos: 5
-    active_days: 26
+    pushes: 129
+    distinct_repos: 4
+    active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.7308
-  repo_per_active_day: 0.1923
+  push_per_day: 4.7778
+  repo_per_active_day: 0.1481
   not_owned_ratio: 0.0000
-  basename_concentration: 0.2000
+  basename_concentration: 0.2500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 42
-    distinct_repos: 2
-    pushes_per_repo: 21.0000
-    active_days: 6
+    pushes: 94
+    distinct_repos: 1
+    pushes_per_repo: 94.0000
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 55
+    pushes: 114
     distinct_repos: 4
-    pushes_per_repo: 13.7500
-    active_days: 15
+    pushes_per_repo: 28.5000
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 71
-    distinct_repos: 5
-    pushes_per_repo: 14.2000
-    active_days: 26
+    pushes: 129
+    distinct_repos: 4
+    pushes_per_repo: 32.2500
+    active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 26 active days in 90d — pass"
+  - "activity: 27 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ovenbird"
@@ -135,6 +135,6 @@ repos:
 
 # mrpaiva
 
-71 pushes across 5 repositories on 26 active days in the last 90 days of public GitHub push activity.
+129 pushes across 4 repositories on 27 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mrpaiva

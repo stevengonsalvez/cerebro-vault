@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [7, 12, 3, 3, 1, 1, 0, 0, 1, 2, 0, 0, 1]
+pushes_per_week: [5, 12, 5, 0, 1, 1, 0, 0, 2, 1, 0, 0, 1]
 windows:
   "7d":
     pushes: 1
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 4
-    distinct_repos: 4
-    active_days: 4
+    pushes: 3
+    distinct_repos: 3
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 31
+    pushes: 28
     distinct_repos: 7
-    active_days: 17
+    active_days: 16
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 1.8235
-  repo_per_active_day: 0.4118
+  push_per_day: 1.7500
+  repo_per_active_day: 0.4375
   not_owned_ratio: 0.1429
   basename_concentration: 0.1429
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 4
-    distinct_repos: 4
+    pushes: 3
+    distinct_repos: 3
     pushes_per_repo: 1.0000
-    active_days: 4
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 31
+    pushes: 28
     distinct_repos: 7
-    pushes_per_repo: 4.4286
-    active_days: 17
+    pushes_per_repo: 4.0000
+    active_days: 16
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 17 active days in 90d — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "bowei.github.io"
@@ -129,6 +129,6 @@ repos:
 
 # bowei
 
-31 pushes across 7 repositories on 17 active days in the last 90 days of public GitHub push activity.
+28 pushes across 7 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/bowei

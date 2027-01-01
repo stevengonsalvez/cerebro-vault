@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [90, 101, 53, 85, 73, 29, 22, 112, 49, 84, 131, 110, 77]
+pushes_per_week: [86, 101, 41, 99, 63, 26, 36, 99, 56, 88, 165, 63, 99]
 windows:
   "7d":
-    pushes: 93
-    distinct_repos: 10
-    active_days: 6
+    pushes: 99
+    distinct_repos: 9
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 443
-    distinct_repos: 16
-    active_days: 29
+    pushes: 440
+    distinct_repos: 15
+    active_days: 30
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 1016
-    distinct_repos: 31
-    active_days: 82
-    repos_not_owned: 8
-    not_owned_basenames: 6
+    pushes: 1022
+    distinct_repos: 30
+    active_days: 83
+    repos_not_owned: 7
+    not_owned_basenames: 5
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 12.3902
-  repo_per_active_day: 0.3780
-  not_owned_ratio: 0.2581
-  basename_concentration: 0.1290
+  push_per_day: 12.3133
+  repo_per_active_day: 0.3614
+  not_owned_ratio: 0.2333
+  basename_concentration: 0.1333
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 93
-    distinct_repos: 10
-    pushes_per_repo: 9.3000
-    active_days: 6
+    pushes: 99
+    distinct_repos: 9
+    pushes_per_repo: 11.0000
+    active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 443
-    distinct_repos: 16
-    pushes_per_repo: 27.6875
-    active_days: 29
+    pushes: 440
+    distinct_repos: 15
+    pushes_per_repo: 29.3333
+    active_days: 30
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 1016
-    distinct_repos: 31
-    pushes_per_repo: 32.7742
-    active_days: 82
-    repos_not_owned: 8
-    not_owned_basenames: 6
+    pushes: 1022
+    distinct_repos: 30
+    pushes_per_repo: 34.0667
+    active_days: 83
+    repos_not_owned: 7
+    not_owned_basenames: 5
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 82 active days in 90d — pass"
+  - "activity: 83 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "target-convert"
@@ -134,6 +134,6 @@ repos:
 
 # nerdCopter
 
-1016 pushes across 31 repositories on 82 active days in the last 90 days of public GitHub push activity.
+1022 pushes across 30 repositories on 83 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nerdCopter

@@ -9,14 +9,14 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "1be978947e68d1f2"
   - "98a2deac3e2f9725"
   - "9a8fde6cfa9ab68c"
   - "b949a65ff91f9791"
   - "e9879ff70aa53e1e"
-pushes_per_week: [24, 38, 6, 42, 15, 8, 12, 6, 4, 7, 10, 11, 1]
+pushes_per_week: [26, 35, 5, 46, 10, 8, 15, 3, 5, 9, 10, 9, 0]
 windows:
   "7d":
     pushes: 1
@@ -33,16 +33,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 184
+    pushes: 181
     distinct_repos: 15
-    active_days: 52
+    active_days: 51
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.5385
-  repo_per_active_day: 0.2885
+  push_per_day: 3.5490
+  repo_per_active_day: 0.2941
   not_owned_ratio: 0.0000
   basename_concentration: 0.0667
   shapes: []
@@ -69,18 +69,26 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 184
+    pushes: 181
     distinct_repos: 15
-    pushes_per_repo: 12.2667
-    active_days: 52
+    pushes_per_repo: 12.0667
+    active_days: 51
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 5 vault signal(s) — pass"
-  - "activity: 52 active days in 90d — pass"
+  - "activity: 51 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "mdriver"
+    title: "mdriver"
+    description: "A streaming markdown printer"
+    language: "HTML"
+    topics: []
+    stars_fact: 27
+    first_seen: null
+    last_push: "2026-09-13"
   - name: "bergbattle"
     title: "bergbattle"
     description: null
@@ -125,21 +133,10 @@ repos:
     stars_fact: 401
     first_seen: null
     last_push: "2024-03-17"
-  - name: "bloomfilter-tutorial"
-    title: "bloomfilter-tutorial"
-    description: "A Bloom Filter Tutorial"
-    language: "HTML"
-    topics:
-      - "bloomfilter"
-      - "javascript"
-      - "tutorial"
-    stars_fact: 695
-    first_seen: null
-    last_push: "2024-10-09"
 ---
 
 # llimllib
 
-184 pushes across 15 repositories on 52 active days in the last 90 days of public GitHub push activity.
+181 pushes across 15 repositories on 51 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/llimllib

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "2d6ba8fc0269fd52"
-pushes_per_week: [6, 46, 1, 0, 16, 0, 0, 3, 0, 4, 1, 25, 12]
+pushes_per_week: [5, 45, 1, 1, 15, 0, 0, 3, 0, 4, 1, 25, 12]
 windows:
   "7d":
     pushes: 12
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 114
+    pushes: 112
     distinct_repos: 4
     active_days: 19
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.0000
+  push_per_day: 5.8947
   repo_per_active_day: 0.2105
   not_owned_ratio: 0.0000
   basename_concentration: 0.2500
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 114
+    pushes: 112
     distinct_repos: 4
-    pushes_per_repo: 28.5000
+    pushes_per_repo: 28.0000
     active_days: 19
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -136,6 +136,6 @@ repos:
 
 # underyx
 
-114 pushes across 4 repositories on 19 active days in the last 90 days of public GitHub push activity.
+112 pushes across 4 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/underyx

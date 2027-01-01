@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [62, 126, 48, 36, 29, 11, 28, 58, 97, 35, 48, 85, 20]
+pushes_per_week: [68, 126, 41, 46, 28, 6, 43, 46, 91, 52, 52, 67, 15]
 windows:
   "7d":
-    pushes: 21
+    pushes: 20
     distinct_repos: 11
-    active_days: 6
+    active_days: 5
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 4
   "30d":
-    pushes: 272
+    pushes: 267
     distinct_repos: 105
-    active_days: 28
+    active_days: 27
     repos_not_owned: 97
     not_owned_basenames: 95
     not_owned_owners: 11
   "90d":
-    pushes: 683
+    pushes: 681
     distinct_repos: 139
-    active_days: 77
+    active_days: 76
     repos_not_owned: 119
     not_owned_basenames: 113
     not_owned_owners: 15
 automation:
   state: "clear"
-  push_per_day: 8.8701
-  repo_per_active_day: 1.8052
+  push_per_day: 8.9605
+  repo_per_active_day: 1.8289
   not_owned_ratio: 0.8561
   basename_concentration: 0.0288
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 21
+    pushes: 20
     distinct_repos: 11
-    pushes_per_repo: 1.9091
-    active_days: 6
+    pushes_per_repo: 1.8182
+    active_days: 5
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 4
   "30d":
-    pushes: 272
+    pushes: 267
     distinct_repos: 105
-    pushes_per_repo: 2.5905
-    active_days: 28
+    pushes_per_repo: 2.5429
+    active_days: 27
     repos_not_owned: 97
     not_owned_basenames: 95
     not_owned_owners: 11
   "90d":
-    pushes: 683
+    pushes: 681
     distinct_repos: 139
-    pushes_per_repo: 4.9137
-    active_days: 77
+    pushes_per_repo: 4.8993
+    active_days: 76
     repos_not_owned: 119
     not_owned_basenames: 113
     not_owned_owners: 15
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 77 active days in 90d — pass"
+  - "activity: 76 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "autocannon"
@@ -129,6 +129,6 @@ repos:
 
 # mcollina
 
-683 pushes across 139 repositories on 77 active days in the last 90 days of public GitHub push activity.
+681 pushes across 139 repositories on 76 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mcollina

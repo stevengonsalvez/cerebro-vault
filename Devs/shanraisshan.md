@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "beef767476532531"
-pushes_per_week: [28, 28, 18, 22, 14, 9, 12, 10, 11, 12, 9, 14, 16]
+pushes_per_week: [26, 25, 20, 25, 10, 11, 11, 12, 9, 11, 11, 13, 19]
 windows:
   "7d":
-    pushes: 16
+    pushes: 19
     distinct_repos: 1
-    active_days: 5
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 56
+    pushes: 58
     distinct_repos: 1
-    active_days: 23
+    active_days: 25
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
     pushes: 203
     distinct_repos: 1
-    active_days: 74
+    active_days: 76
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.7432
-  repo_per_active_day: 0.0135
+  push_per_day: 2.6711
+  repo_per_active_day: 0.0132
   not_owned_ratio: 0.0000
   basename_concentration: 1.0000
   shapes: []
@@ -49,18 +49,18 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 16
+    pushes: 19
     distinct_repos: 1
-    pushes_per_repo: 16.0000
-    active_days: 5
+    pushes_per_repo: 19.0000
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 56
+    pushes: 58
     distinct_repos: 1
-    pushes_per_repo: 56.0000
-    active_days: 23
+    pushes_per_repo: 58.0000
+    active_days: 25
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -68,13 +68,13 @@ facets:
     pushes: 203
     distinct_repos: 1
     pushes_per_repo: 203.0000
-    active_days: 74
+    active_days: 76
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 74 active days in 90d — pass"
+  - "activity: 76 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "claude-code-best-practice"
@@ -203,6 +203,6 @@ repos:
 
 # shanraisshan
 
-203 pushes across 1 repository on 74 active days in the last 90 days of public GitHub push activity.
+203 pushes across 1 repository on 76 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/shanraisshan

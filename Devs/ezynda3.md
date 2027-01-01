@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [93, 168, 89, 61, 9, 5, 4, 14, 13, 14, 6, 32, 34]
+pushes_per_week: [100, 158, 95, 51, 6, 5, 5, 16, 11, 14, 16, 27, 35]
 windows:
   "7d":
-    pushes: 37
+    pushes: 41
     distinct_repos: 4
     active_days: 7
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "30d":
-    pushes: 96
+    pushes: 99
     distinct_repos: 8
-    active_days: 24
+    active_days: 25
     repos_not_owned: 8
     not_owned_basenames: 7
     not_owned_owners: 2
   "90d":
-    pushes: 542
+    pushes: 539
     distinct_repos: 10
-    active_days: 63
+    active_days: 64
     repos_not_owned: 10
     not_owned_basenames: 9
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 8.6032
-  repo_per_active_day: 0.1587
+  push_per_day: 8.4219
+  repo_per_active_day: 0.1562
   not_owned_ratio: 1.0000
   basename_concentration: 0.2000
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 37
+    pushes: 41
     distinct_repos: 4
-    pushes_per_repo: 9.2500
+    pushes_per_repo: 10.2500
     active_days: 7
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "30d":
-    pushes: 96
+    pushes: 99
     distinct_repos: 8
-    pushes_per_repo: 12.0000
-    active_days: 24
+    pushes_per_repo: 12.3750
+    active_days: 25
     repos_not_owned: 8
     not_owned_basenames: 7
     not_owned_owners: 2
   "90d":
-    pushes: 542
+    pushes: 539
     distinct_repos: 10
-    pushes_per_repo: 54.2000
-    active_days: 63
+    pushes_per_repo: 53.9000
+    active_days: 64
     repos_not_owned: 10
     not_owned_basenames: 9
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 63 active days in 90d — pass"
+  - "activity: 64 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "go-chat"
@@ -129,6 +129,6 @@ repos:
 
 # ezynda3
 
-542 pushes across 10 repositories on 63 active days in the last 90 days of public GitHub push activity.
+539 pushes across 10 repositories on 64 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ezynda3

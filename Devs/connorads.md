@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [6, 25, 6, 1, 2, 1, 0, 6, 1, 7, 2, 4, 9]
+pushes_per_week: [7, 25, 5, 3, 0, 1, 0, 6, 1, 7, 2, 6, 7]
 windows:
   "7d":
     pushes: 9
@@ -77,6 +77,22 @@ reasons:
   - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "kid-chameleon-web"
+    title: "kid-chameleon-web"
+    description: "Live browser FP16 inference viewer, 4-Way Parallel Race, Zero-Demo Generalist, and Interactive WRAM Brain Lab for KidChameleon-RL-0.9M"
+    language: "TypeScript"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-25"
+  - name: "kid-chameleon-rl"
+    title: "kid-chameleon-rl"
+    description: "Clean-room RL, Go-Explore, and Blood 0.0.19 SIMD training harness for Kid Chameleon (Sega Mega Drive)"
+    language: "Python"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-26"
   - name: "remobi"
     title: "remobi"
     description: "📱 Your terminal. Everywhere."
@@ -108,7 +124,7 @@ repos:
     topics: []
     stars_fact: 20
     first_seen: null
-    last_push: "2026-12-23"
+    last_push: "2026-12-31"
   - name: "t3code-patched"
     title: "t3code-patched"
     description: "T3 Code nightly built with Nix, plus local patches"
@@ -117,22 +133,6 @@ repos:
     stars_fact: 0
     first_seen: null
     last_push: "2026-10-20"
-  - name: "wildside"
-    title: "wildside"
-    description: "Wildside is an independent reimplementation of SEGA's Kid Chameleon engine in Rust"
-    language: "Rust"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-10-05"
-  - name: "mise"
-    title: "mise"
-    description: "@connorads mise guide 🪓"
-    language: null
-    topics: []
-    stars_fact: 176
-    first_seen: null
-    last_push: "2025-11-05"
 ---
 
 # connorads

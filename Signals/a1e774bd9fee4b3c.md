@@ -9,14 +9,14 @@ artifact_tags: [cerebro/signal]
 workflow_tags: []
 source: rss
 url: https://github.com/anthropics/claude-code/releases/tag/v2.1.349
-score: 0.70
-reason: "Claude Code: MCP event subscriptions; concrete agent feature."
+score: 0.65
+reason: "Claude Code adds MCP server event subscriptions; agent-relevant feature."
 captured: 2026-12-17T07:02:33.518373+00:00
 rating:
 ---
 # v2.1.349
 
-> Claude Code: MCP event subscriptions; concrete agent feature.
+> Claude Code adds MCP server event subscriptions; agent-relevant feature.
 
 <h2>What's changed</h2>
 <ul>

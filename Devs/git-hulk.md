@@ -9,21 +9,21 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [0, 16, 11, 11, 3, 10, 4, 8, 5, 6, 7, 10, 5]
+pushes_per_week: [0, 17, 11, 11, 3, 10, 6, 6, 5, 5, 7, 10, 5]
 windows:
   "7d":
-    pushes: 6
+    pushes: 5
     distinct_repos: 3
-    active_days: 3
+    active_days: 2
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
   "30d":
-    pushes: 32
-    distinct_repos: 8
+    pushes: 31
+    distinct_repos: 7
     active_days: 14
     repos_not_owned: 5
     not_owned_basenames: 3
@@ -49,17 +49,17 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 6
+    pushes: 5
     distinct_repos: 3
-    pushes_per_repo: 2.0000
-    active_days: 3
+    pushes_per_repo: 1.6667
+    active_days: 2
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
   "30d":
-    pushes: 32
-    distinct_repos: 8
-    pushes_per_repo: 4.0000
+    pushes: 31
+    distinct_repos: 7
+    pushes_per_repo: 4.4286
     active_days: 14
     repos_not_owned: 5
     not_owned_basenames: 3
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2026-12-29"
   - name: "langfuse-go"
     title: "langfuse-go"
     description: "Go SDK for Langfuse: https://langfuse.com/"

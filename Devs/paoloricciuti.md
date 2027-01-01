@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [17, 12, 12, 16, 10, 3, 10, 4, 5, 2, 4, 1, 0]
+pushes_per_week: [16, 12, 12, 18, 9, 2, 10, 4, 5, 4, 2, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 10
-    distinct_repos: 7
-    active_days: 7
-    repos_not_owned: 4
-    not_owned_basenames: 3
+    pushes: 8
+    distinct_repos: 6
+    active_days: 6
+    repos_not_owned: 3
+    not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 96
-    distinct_repos: 21
-    active_days: 35
-    repos_not_owned: 16
-    not_owned_basenames: 12
-    not_owned_owners: 10
+    pushes: 95
+    distinct_repos: 20
+    active_days: 34
+    repos_not_owned: 15
+    not_owned_basenames: 11
+    not_owned_owners: 9
 automation:
   state: "clear"
-  push_per_day: 2.7429
-  repo_per_active_day: 0.6000
-  not_owned_ratio: 0.7619
-  basename_concentration: 0.1429
+  push_per_day: 2.7941
+  repo_per_active_day: 0.5882
+  not_owned_ratio: 0.7500
+  basename_concentration: 0.1500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 10
-    distinct_repos: 7
-    pushes_per_repo: 1.4286
-    active_days: 7
-    repos_not_owned: 4
-    not_owned_basenames: 3
+    pushes: 8
+    distinct_repos: 6
+    pushes_per_repo: 1.3333
+    active_days: 6
+    repos_not_owned: 3
+    not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 96
-    distinct_repos: 21
-    pushes_per_repo: 4.5714
-    active_days: 35
-    repos_not_owned: 16
-    not_owned_basenames: 12
-    not_owned_owners: 10
+    pushes: 95
+    distinct_repos: 20
+    pushes_per_repo: 4.7500
+    active_days: 34
+    repos_not_owned: 15
+    not_owned_basenames: 11
+    not_owned_owners: 9
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 35 active days in 90d — pass"
+  - "activity: 34 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "tmcp"
@@ -141,6 +141,6 @@ repos:
 
 # paoloricciuti
 
-96 pushes across 21 repositories on 35 active days in the last 90 days of public GitHub push activity.
+95 pushes across 20 repositories on 34 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/paoloricciuti

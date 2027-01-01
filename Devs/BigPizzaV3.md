@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "90688bf127241ceb"
-pushes_per_week: [38, 40, 42, 56, 41, 38, 34, 22, 26, 60, 54, 39, 28]
+pushes_per_week: [27, 37, 46, 63, 31, 38, 39, 18, 29, 74, 37, 41, 26]
 windows:
   "7d":
     pushes: 31
     distinct_repos: 6
-    active_days: 6
+    active_days: 7
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
   "30d":
-    pushes: 195
+    pushes: 197
     distinct_repos: 19
-    active_days: 28
+    active_days: 29
     repos_not_owned: 9
     not_owned_basenames: 1
     not_owned_owners: 9
   "90d":
-    pushes: 518
+    pushes: 506
     distinct_repos: 28
-    active_days: 83
+    active_days: 84
     repos_not_owned: 15
     not_owned_basenames: 2
     not_owned_owners: 15
 automation:
   state: "clear"
-  push_per_day: 6.2410
-  repo_per_active_day: 0.3373
+  push_per_day: 6.0238
+  repo_per_active_day: 0.3333
   not_owned_ratio: 0.5357
   basename_concentration: 0.5000
   shapes: []
@@ -52,29 +52,29 @@ facets:
     pushes: 31
     distinct_repos: 6
     pushes_per_repo: 5.1667
-    active_days: 6
+    active_days: 7
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
   "30d":
-    pushes: 195
+    pushes: 197
     distinct_repos: 19
-    pushes_per_repo: 10.2632
-    active_days: 28
+    pushes_per_repo: 10.3684
+    active_days: 29
     repos_not_owned: 9
     not_owned_basenames: 1
     not_owned_owners: 9
   "90d":
-    pushes: 518
+    pushes: 506
     distinct_repos: 28
-    pushes_per_repo: 18.5000
-    active_days: 83
+    pushes_per_repo: 18.0714
+    active_days: 84
     repos_not_owned: 15
     not_owned_basenames: 2
     not_owned_owners: 15
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 83 active days in 90d — pass"
+  - "activity: 84 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "CodexPlusPlus"
@@ -82,9 +82,9 @@ repos:
     description: "An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex和其他 AI Agent变得更好用更舒服"
     language: "Rust"
     topics: []
-    stars_fact: 33912
+    stars_fact: 34043
     first_seen: "2026-06-27T06:00:03.973664+00:00"
-    last_push: "2026-12-24"
+    last_push: "2027-01-01"
   - name: "ClaudeMom"
     title: "ClaudeMom"
     description: "不用 Claude 账号！把 API Key 变成登录模式，Claude 桌面版全功能解锁（汉化 / 语音 / 电脑控制）"
@@ -94,17 +94,17 @@ repos:
       - "claude-code"
       - "claude-desktop"
       - "tauri"
-    stars_fact: 758
+    stars_fact: 769
     first_seen: null
-    last_push: "2026-12-23"
+    last_push: "2026-12-29"
   - name: "CodexPlusPlusScriptMarket"
     title: "CodexPlusPlusScriptMarket"
     description: null
     language: "JavaScript"
     topics: []
-    stars_fact: 54
+    stars_fact: 55
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2027-01-01"
   - name: "claude-mom-extensions"
     title: "claude-mom-extensions"
     description: "ClaudeMom 的页面扩展：官方审核的扩展和扩展市场目录"
@@ -129,11 +129,11 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2026-12-24"
 ---
 
 # BigPizzaV3
 
-518 pushes across 28 repositories on 83 active days in the last 90 days of public GitHub push activity.
+506 pushes across 28 repositories on 84 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/BigPizzaV3

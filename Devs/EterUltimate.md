@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [2, 0, 7, 27, 4, 7, 0, 4, 4, 8, 4, 3, 0]
+pushes_per_week: [2, 1, 9, 24, 4, 7, 0, 6, 2, 11, 1, 3, 0]
 windows:
   "7d":
     pushes: 0
@@ -77,6 +77,14 @@ reasons:
   - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "ai-rpg-engine"
+    title: "ai-rpg-engine"
+    description: null
+    language: "Python"
+    topics: []
+    stars_fact: 10
+    first_seen: null
+    last_push: "2026-03-25"
   - name: "A10_KnowledgeGraph"
     title: "A10_KnowledgeGraph"
     description: "A10 课程知识图谱智能构建与学习导航系统 (Next.js 全栈 + Vercel AI SDK + Neo4j)"
@@ -117,14 +125,6 @@ repos:
     stars_fact: 12
     first_seen: null
     last_push: "2026-03-11"
-  - name: "EterUltimate"
-    title: "EterUltimate"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-06-27"
 ---
 
 # EterUltimate

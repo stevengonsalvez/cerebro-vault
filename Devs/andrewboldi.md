@@ -10,10 +10,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "f135712f91f710c6"
-pushes_per_week: [0, 4, 2, 0, 13, 3, 23, 43, 2, 202, 43, 11, 0]
+pushes_per_week: [3, 1, 2, 0, 13, 3, 32, 34, 4, 204, 45, 5, 0]
 windows:
   "7d":
     pushes: 0
@@ -145,7 +145,7 @@ repos:
       - "slurm"
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-23"
+    last_push: "2026-12-31"
   - name: "raw-materials-atlas"
     title: "raw-materials-atlas"
     description: "Raw Materials Atlas — local Tauri desktop app for first-principles hardware design"

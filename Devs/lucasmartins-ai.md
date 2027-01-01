@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
-pushes_per_week: [15, 36, 38, 61, 5, 14, 5, 9, 5, 8, 3, 0, 14]
+pushes_per_week: [17, 29, 79, 20, 6, 13, 5, 9, 9, 7, 0, 0, 15]
 windows:
   "7d":
-    pushes: 14
+    pushes: 15
     distinct_repos: 4
-    active_days: 2
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 30
+    pushes: 31
     distinct_repos: 9
-    active_days: 9
+    active_days: 10
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 213
+    pushes: 209
     distinct_repos: 22
     active_days: 45
     repos_not_owned: 3
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 4.7333
+  push_per_day: 4.6444
   repo_per_active_day: 0.4889
   not_owned_ratio: 0.1364
   basename_concentration: 0.1364
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 14
+    pushes: 15
     distinct_repos: 4
-    pushes_per_repo: 3.5000
-    active_days: 2
+    pushes_per_repo: 3.7500
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 30
+    pushes: 31
     distinct_repos: 9
-    pushes_per_repo: 3.3333
-    active_days: 9
+    pushes_per_repo: 3.4444
+    active_days: 10
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 213
+    pushes: 209
     distinct_repos: 22
-    pushes_per_repo: 9.6818
+    pushes_per_repo: 9.5000
     active_days: 45
     repos_not_owned: 3
     not_owned_basenames: 2
@@ -79,7 +79,7 @@ reasons:
 repos:
   - name: "theONEBOT"
     title: "theONEBOT"
-    description: "One dashboard for all your coding agents: Claude Code, Codex, Antigravity and Grok, on your own computer."
+    description: "One bot to rule them all. Claude Code, Codex, Antigravity and Grok in one local dashboard, on your own computer."
     language: "Rust"
     topics:
       - "ai-agents"
@@ -90,9 +90,37 @@ repos:
       - "desktop-app"
       - "local-first"
       - "rust"
-    stars_fact: 0
+    stars_fact: 1
     first_seen: null
-    last_push: "2026-12-23"
+    last_push: "2026-12-31"
+  - name: "lcc"
+    title: "lcc"
+    description: "Compact coding-agent context without summarizing it away. Verbatim, offline, with a receipt and recall for every cut. CLI, MCP server, Claude Code plugin. MIT."
+    language: "Python"
+    topics:
+      - "ai"
+      - "aiagent"
+      - "aiagents"
+      - "claude-code"
+      - "claude-code-plugin"
+      - "codex-cli"
+      - "coding-agents"
+      - "context-compression"
+      - "context-engineering-framework"
+      - "context-engineering-kit"
+      - "context-window"
+      - "jev-model"
+      - "llm"
+      - "llm-tools"
+      - "mcp"
+      - "mcp-server"
+      - "prompt-compression"
+      - "python"
+      - "token-optimizer"
+      - "token-reduction"
+    stars_fact: 22
+    first_seen: null
+    last_push: "2026-12-26"
   - name: "LookAPQC"
     title: "LookAPQC"
     description: "Local-first Rust CLI and MCP guardrail for Post-Quantum Cryptography (PQC) migrations"
@@ -139,34 +167,6 @@ repos:
     stars_fact: 6
     first_seen: null
     last_push: "2026-12-22"
-  - name: "lcc"
-    title: "lcc"
-    description: "Compact coding-agent context without summarizing it away. Verbatim, offline, with a receipt and recall for every cut. CLI, MCP server, Claude Code plugin. MIT."
-    language: "Python"
-    topics:
-      - "ai"
-      - "aiagent"
-      - "aiagents"
-      - "claude-code"
-      - "claude-code-plugin"
-      - "codex-cli"
-      - "coding-agents"
-      - "context-compression"
-      - "context-engineering-framework"
-      - "context-engineering-kit"
-      - "context-window"
-      - "jev-model"
-      - "llm"
-      - "llm-tools"
-      - "mcp"
-      - "mcp-server"
-      - "prompt-compression"
-      - "python"
-      - "token-optimizer"
-      - "token-reduction"
-    stars_fact: 21
-    first_seen: null
-    last_push: "2026-12-12"
   - name: "ai-reception-lite"
     title: "ai-reception-lite"
     description: "AI receptionist that captures, classifies and qualifies enquiries, then routes hot leads to a human."
@@ -203,6 +203,6 @@ repos:
 
 # lucasmartins-ai
 
-213 pushes across 22 repositories on 45 active days in the last 90 days of public GitHub push activity.
+209 pushes across 22 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/lucasmartins-ai

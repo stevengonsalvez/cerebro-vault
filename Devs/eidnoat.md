@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "2d5fceaeaafe1429"
-pushes_per_week: [0, 4, 0, 16, 0, 12, 0, 0, 29, 47, 140, 4, 0]
+pushes_per_week: [0, 4, 0, 16, 5, 7, 0, 0, 40, 60, 117, 3, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 208
-    distinct_repos: 3
+    pushes: 199
+    distinct_repos: 4
     active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 252
-    distinct_repos: 7
-    active_days: 30
+    pushes: 253
+    distinct_repos: 8
+    active_days: 31
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 8.4000
-  repo_per_active_day: 0.2333
+  push_per_day: 8.1613
+  repo_per_active_day: 0.2581
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1429
+  basename_concentration: 0.1250
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 208
-    distinct_repos: 3
-    pushes_per_repo: 69.3333
+    pushes: 199
+    distinct_repos: 4
+    pushes_per_repo: 49.7500
     active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 252
-    distinct_repos: 7
-    pushes_per_repo: 36.0000
-    active_days: 30
+    pushes: 253
+    distinct_repos: 8
+    pushes_per_repo: 31.6250
+    active_days: 31
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 30 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "skills"
@@ -113,6 +113,6 @@ repos:
 
 # eidnoat
 
-252 pushes across 7 repositories on 30 active days in the last 90 days of public GitHub push activity.
+253 pushes across 8 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/eidnoat

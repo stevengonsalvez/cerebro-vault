@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-30T07:12:48.375297+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "b03e856411c0697d"
 pushes_per_week: [0, 0, 0, 4, 0, 0, 2, 4, 0, 0, 4, 0, 0]
@@ -84,7 +84,7 @@ repos:
     topics:
       - "artificial-intelligence"
       - "large-language-model"
-    stars_fact: 77778
+    stars_fact: 78161
     first_seen: "2026-09-01T06:00:03.096534+00:00"
     last_push: "2026-12-17"
   - name: "minimind-v"
@@ -95,7 +95,7 @@ repos:
       - "artificial-intelligence"
       - "chatgpt"
       - "vision-language-model"
-    stars_fact: 8993
+    stars_fact: 9004
     first_seen: null
     last_push: "2026-10-27"
   - name: "minimind-o"
@@ -106,7 +106,7 @@ repos:
       - "artificial-intelligence"
       - "chatgpt"
       - "omni"
-    stars_fact: 2861
+    stars_fact: 2884
     first_seen: null
     last_push: "2026-10-27"
   - name: "face_rec"
@@ -124,7 +124,7 @@ repos:
     topics: []
     stars_fact: 9
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2027-01-01"
   - name: "jingyaogong.github.io"
     title: "jingyaogong.github.io"
     description: "page"

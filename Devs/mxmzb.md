@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [18, 20, 11, 5, 4, 1, 1, 0, 25, 7, 10, 1, 9]
+pushes_per_week: [18, 20, 11, 5, 4, 2, 0, 0, 25, 11, 6, 1, 11]
 windows:
   "7d":
-    pushes: 9
+    pushes: 11
     distinct_repos: 2
     active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 44
+    pushes: 41
     distinct_repos: 3
-    active_days: 14
+    active_days: 13
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 112
+    pushes: 114
     distinct_repos: 6
     active_days: 34
     repos_not_owned: 5
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.2941
+  push_per_day: 3.3529
   repo_per_active_day: 0.1765
   not_owned_ratio: 0.8333
   basename_concentration: 0.3333
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 9
+    pushes: 11
     distinct_repos: 2
-    pushes_per_repo: 4.5000
+    pushes_per_repo: 5.5000
     active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 44
+    pushes: 41
     distinct_repos: 3
-    pushes_per_repo: 14.6667
-    active_days: 14
+    pushes_per_repo: 13.6667
+    active_days: 13
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 112
+    pushes: 114
     distinct_repos: 6
-    pushes_per_repo: 18.6667
+    pushes_per_repo: 19.0000
     active_days: 34
     repos_not_owned: 5
     not_owned_basenames: 4
@@ -135,6 +135,6 @@ repos:
 
 # mxmzb
 
-112 pushes across 6 repositories on 34 active days in the last 90 days of public GitHub push activity.
+114 pushes across 6 repositories on 34 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mxmzb

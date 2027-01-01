@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [26, 26, 67, 98, 34, 47, 174, 29, 113, 125, 83, 47, 14]
+pushes_per_week: [26, 25, 71, 98, 29, 54, 173, 19, 147, 114, 61, 46, 24]
 windows:
   "7d":
-    pushes: 14
-    distinct_repos: 4
-    active_days: 4
+    pushes: 24
+    distinct_repos: 9
+    active_days: 5
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "30d":
-    pushes: 378
-    distinct_repos: 20
-    active_days: 21
+    pushes: 387
+    distinct_repos: 21
+    active_days: 22
     repos_not_owned: 12
     not_owned_basenames: 12
     not_owned_owners: 4
   "90d":
-    pushes: 883
-    distinct_repos: 45
+    pushes: 887
+    distinct_repos: 46
     active_days: 73
     repos_not_owned: 12
     not_owned_basenames: 12
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 12.0959
-  repo_per_active_day: 0.6164
-  not_owned_ratio: 0.2667
-  basename_concentration: 0.0444
+  push_per_day: 12.1507
+  repo_per_active_day: 0.6301
+  not_owned_ratio: 0.2609
+  basename_concentration: 0.0435
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 14
-    distinct_repos: 4
-    pushes_per_repo: 3.5000
-    active_days: 4
+    pushes: 24
+    distinct_repos: 9
+    pushes_per_repo: 2.6667
+    active_days: 5
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "30d":
-    pushes: 378
-    distinct_repos: 20
-    pushes_per_repo: 18.9000
-    active_days: 21
+    pushes: 387
+    distinct_repos: 21
+    pushes_per_repo: 18.4286
+    active_days: 22
     repos_not_owned: 12
     not_owned_basenames: 12
     not_owned_owners: 4
   "90d":
-    pushes: 883
-    distinct_repos: 45
-    pushes_per_repo: 19.6222
+    pushes: 887
+    distinct_repos: 46
+    pushes_per_repo: 19.2826
     active_days: 73
     repos_not_owned: 12
     not_owned_basenames: 12
@@ -129,6 +129,6 @@ repos:
 
 # mattsp1290
 
-883 pushes across 45 repositories on 73 active days in the last 90 days of public GitHub push activity.
+887 pushes across 46 repositories on 73 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mattsp1290

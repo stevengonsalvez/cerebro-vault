@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [2, 19, 3, 8, 2, 4, 1, 8, 3, 7, 2, 3, 7]
+pushes_per_week: [12, 9, 5, 6, 4, 2, 2, 7, 3, 8, 2, 9, 4]
 windows:
   "7d":
-    pushes: 7
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 19
-    distinct_repos: 6
-    active_days: 9
-    repos_not_owned: 3
+    pushes: 10
+    distinct_repos: 3
+    active_days: 2
+    repos_not_owned: 2
     not_owned_basenames: 2
+    not_owned_owners: 1
+  "30d":
+    pushes: 23
+    distinct_repos: 7
+    active_days: 10
+    repos_not_owned: 4
+    not_owned_basenames: 3
     not_owned_owners: 3
   "90d":
-    pushes: 69
+    pushes: 73
     distinct_repos: 22
-    active_days: 30
+    active_days: 31
     repos_not_owned: 10
     not_owned_basenames: 9
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 2.3000
-  repo_per_active_day: 0.7333
+  push_per_day: 2.3548
+  repo_per_active_day: 0.7097
   not_owned_ratio: 0.4545
   basename_concentration: 0.0909
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 7
-    distinct_repos: 1
-    pushes_per_repo: 7.0000
-    active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 19
-    distinct_repos: 6
-    pushes_per_repo: 3.1667
-    active_days: 9
-    repos_not_owned: 3
+    pushes: 10
+    distinct_repos: 3
+    pushes_per_repo: 3.3333
+    active_days: 2
+    repos_not_owned: 2
     not_owned_basenames: 2
+    not_owned_owners: 1
+  "30d":
+    pushes: 23
+    distinct_repos: 7
+    pushes_per_repo: 3.2857
+    active_days: 10
+    repos_not_owned: 4
+    not_owned_basenames: 3
     not_owned_owners: 3
   "90d":
-    pushes: 69
+    pushes: 73
     distinct_repos: 22
-    pushes_per_repo: 3.1364
-    active_days: 30
+    pushes_per_repo: 3.3182
+    active_days: 31
     repos_not_owned: 10
     not_owned_basenames: 9
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 30 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "vibe-coding-app-mwjdtmwv"
@@ -129,6 +129,6 @@ repos:
 
 # Ho1yShif
 
-69 pushes across 22 repositories on 30 active days in the last 90 days of public GitHub push activity.
+73 pushes across 22 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Ho1yShif

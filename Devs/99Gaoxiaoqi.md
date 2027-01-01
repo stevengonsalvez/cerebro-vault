@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [53, 22, 21, 0, 0, 0, 0, 22, 54, 15, 6, 2, 0]
+pushes_per_week: [45, 40, 2, 0, 0, 0, 0, 31, 45, 15, 7, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 52
+    pushes: 37
     distinct_repos: 2
-    active_days: 9
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 195
+    pushes: 186
     distinct_repos: 2
-    active_days: 30
+    active_days: 29
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.5000
-  repo_per_active_day: 0.0667
+  push_per_day: 6.4138
+  repo_per_active_day: 0.0690
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 52
+    pushes: 37
     distinct_repos: 2
-    pushes_per_repo: 26.0000
-    active_days: 9
+    pushes_per_repo: 18.5000
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 195
+    pushes: 186
     distinct_repos: 2
-    pushes_per_repo: 97.5000
-    active_days: 30
+    pushes_per_repo: 93.0000
+    active_days: 29
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 30 active days in 90d — pass"
+  - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "wecom-alert-suite"
@@ -89,7 +89,7 @@ repos:
       - "wecom"
       - "wxsqlite3"
       - "wxwork"
-    stars_fact: 8
+    stars_fact: 12
     first_seen: null
     last_push: "2026-12-18"
   - name: "aster"
@@ -136,6 +136,6 @@ repos:
 
 # 99Gaoxiaoqi
 
-195 pushes across 2 repositories on 30 active days in the last 90 days of public GitHub push activity.
+186 pushes across 2 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/99Gaoxiaoqi

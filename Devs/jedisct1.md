@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [69, 77, 32, 46, 26, 35, 38, 53, 41, 92, 95, 33, 17]
+pushes_per_week: [73, 76, 27, 53, 25, 30, 40, 50, 56, 86, 89, 30, 17]
 windows:
   "7d":
-    pushes: 20
-    distinct_repos: 13
-    active_days: 6
-    repos_not_owned: 7
-    not_owned_basenames: 7
-    not_owned_owners: 5
+    pushes: 17
+    distinct_repos: 10
+    active_days: 5
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 3
   "30d":
-    pushes: 276
-    distinct_repos: 99
-    active_days: 28
-    repos_not_owned: 30
-    not_owned_basenames: 30
+    pushes: 256
+    distinct_repos: 95
+    active_days: 27
+    repos_not_owned: 27
+    not_owned_basenames: 27
     not_owned_owners: 13
   "90d":
-    pushes: 654
+    pushes: 652
     distinct_repos: 186
-    active_days: 79
+    active_days: 78
     repos_not_owned: 52
     not_owned_basenames: 45
     not_owned_owners: 21
 automation:
   state: "clear"
-  push_per_day: 8.2785
-  repo_per_active_day: 2.3544
+  push_per_day: 8.3590
+  repo_per_active_day: 2.3846
   not_owned_ratio: 0.2796
   basename_concentration: 0.0376
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 20
-    distinct_repos: 13
-    pushes_per_repo: 1.5385
-    active_days: 6
-    repos_not_owned: 7
-    not_owned_basenames: 7
-    not_owned_owners: 5
+    pushes: 17
+    distinct_repos: 10
+    pushes_per_repo: 1.7000
+    active_days: 5
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 3
   "30d":
-    pushes: 276
-    distinct_repos: 99
-    pushes_per_repo: 2.7879
-    active_days: 28
-    repos_not_owned: 30
-    not_owned_basenames: 30
+    pushes: 256
+    distinct_repos: 95
+    pushes_per_repo: 2.6947
+    active_days: 27
+    repos_not_owned: 27
+    not_owned_basenames: 27
     not_owned_owners: 13
   "90d":
-    pushes: 654
+    pushes: 652
     distinct_repos: 186
-    pushes_per_repo: 3.5161
-    active_days: 79
+    pushes_per_repo: 3.5054
+    active_days: 78
     repos_not_owned: 52
     not_owned_basenames: 45
     not_owned_owners: 21
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 79 active days in 90d — pass"
+  - "activity: 78 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "minisign"
@@ -89,69 +89,19 @@ repos:
       - "pgp"
       - "signatures"
       - "zig-package"
-    stars_fact: 2996
+    stars_fact: 3006
     first_seen: null
     last_push: "2026-12-22"
-  - name: "libsodium"
-    title: "libsodium"
-    description: "A modern, portable, easy to use crypto library."
+  - name: "libhydrogen2"
+    title: "libhydrogen2"
+    description: "Libhydrogen 2."
     language: "C"
     topics:
-      - "c"
-      - "crypto"
       - "cryptography"
-      - "zig-package"
-    stars_fact: 14137
+      - "libhydrogen"
+    stars_fact: 26
     first_seen: null
-    last_push: "2026-12-22"
-  - name: "turbocrypt"
-    title: "turbocrypt"
-    description: "A fast, easy-to-use, and secure command-line tool for encrypting and decrypting files , git repositories and directory trees."
-    language: "Zig"
-    topics:
-      - "crypt"
-      - "encryption"
-      - "file"
-      - "file-encryption"
-      - "git"
-      - "repositories"
-      - "turbo"
-      - "turbocrypt"
-      - "zig-package"
-      - "ziglang"
-    stars_fact: 175
-    first_seen: null
-    last_push: "2026-12-16"
-  - name: "libhydrogen"
-    title: "libhydrogen"
-    description: "A lightweight, secure, easy-to-use crypto library suitable for constrained environments."
-    language: "C"
-    topics:
-      - "arduino"
-      - "atmega328p"
-      - "avr"
-      - "c"
-      - "crypto"
-      - "cryptography"
-      - "embedded"
-      - "embedded-systems"
-      - "gimli"
-    stars_fact: 807
-    first_seen: null
-    last_push: "2026-12-21"
-  - name: "rust-minisign"
-    title: "rust-minisign"
-    description: "A pure Rust implementation of the Minisign signature tool."
-    language: "Rust"
-    topics:
-      - "cryptography"
-      - "ed25519"
-      - "minisign"
-      - "rust"
-      - "signatures"
-    stars_fact: 116
-    first_seen: null
-    last_push: "2026-12-10"
+    last_push: "2026-12-31"
   - name: "libsodium.js"
     title: "libsodium.js"
     description: "libsodium compiled to Webassembly and pure JavaScript, with convenient wrappers."
@@ -162,13 +112,55 @@ repos:
       - "javascript"
       - "libsodium"
       - "webassembly"
-    stars_fact: 1167
+    stars_fact: 1168
     first_seen: null
     last_push: "2026-12-22"
+  - name: "rust-uov"
+    title: "rust-uov"
+    description: "UOV (Unbalanced Oil and Vinegar) post-quantum signatures for Rust."
+    language: "Rust"
+    topics:
+      - "multivariate"
+      - "post-quantum"
+      - "pqc"
+      - "pqc-migration"
+      - "pqc-readiness"
+      - "pqcrypto"
+      - "signature"
+      - "uov"
+    stars_fact: 12
+    first_seen: null
+    last_push: "2026-12-29"
+  - name: "iptoasn-webservice"
+    title: "iptoasn-webservice"
+    description: "Web service to map IP addresses to AS information, using iptoasn.com"
+    language: "Rust"
+    topics:
+      - "as"
+      - "asn"
+      - "bgp"
+      - "ip"
+      - "ip2asn"
+      - "iptoasn"
+    stars_fact: 341
+    first_seen: null
+    last_push: "2026-12-10"
+  - name: "dsvpn"
+    title: "dsvpn"
+    description: "A Dead Simple VPN."
+    language: "C"
+    topics:
+      - "privacy"
+      - "reallysimple"
+      - "simple"
+      - "vpn"
+    stars_fact: 5931
+    first_seen: null
+    last_push: "2026-12-02"
 ---
 
 # jedisct1
 
-654 pushes across 186 repositories on 79 active days in the last 90 days of public GitHub push activity.
+652 pushes across 186 repositories on 78 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jedisct1

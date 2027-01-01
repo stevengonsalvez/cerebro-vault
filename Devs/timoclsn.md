@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [14, 4, 6, 24, 11, 8, 8, 9, 7, 4, 4, 3, 1]
+pushes_per_week: [13, 6, 5, 27, 9, 6, 13, 5, 7, 3, 4, 3, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 103
+    pushes: 102
     distinct_repos: 3
-    active_days: 48
+    active_days: 47
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.1458
-  repo_per_active_day: 0.0625
+  push_per_day: 2.1702
+  repo_per_active_day: 0.0638
   not_owned_ratio: 0.3333
   basename_concentration: 0.3333
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 103
+    pushes: 102
     distinct_repos: 3
-    pushes_per_repo: 34.3333
-    active_days: 48
+    pushes_per_repo: 34.0000
+    active_days: 47
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 48 active days in 90d — pass"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dotfiles"
@@ -162,6 +162,6 @@ repos:
 
 # timoclsn
 
-103 pushes across 3 repositories on 48 active days in the last 90 days of public GitHub push activity.
+102 pushes across 3 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/timoclsn

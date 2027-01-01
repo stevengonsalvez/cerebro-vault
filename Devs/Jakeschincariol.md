@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: true
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "370b40429763f446"
 pushes_per_week: [0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
@@ -88,7 +88,7 @@ repos:
       - "startup"
       - "subagents"
       - "unit-economics"
-    stars_fact: 7044
+    stars_fact: 7483
     first_seen: null
     last_push: "2026-10-07"
   - name: "instagram-agent-skill"
@@ -96,9 +96,22 @@ repos:
     description: "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT."
     language: "Python"
     topics: []
-    stars_fact: 14216
+    stars_fact: 15036
     first_seen: null
     last_push: "2026-09-13"
+  - name: "trader-skill"
+    title: "trader-skill"
+    description: "11 Claude skills that copy the investors you trust, watch the news and Congress, size every trade to your budget, and never place an order without your yes."
+    language: "Python"
+    topics:
+      - "13f"
+      - "claude"
+      - "claude-skills"
+      - "investing"
+      - "stock-market"
+    stars_fact: 2843
+    first_seen: null
+    last_push: "2026-10-14"
   - name: "day-trader-skill"
     title: "day-trader-skill"
     description: "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar."
@@ -109,7 +122,7 @@ repos:
       - "claude-skills"
       - "day-trading"
       - "stock-market"
-    stars_fact: 13165
+    stars_fact: 13998
     first_seen: null
     last_push: "2026-10-20"
   - name: "youtube-agent-skill"
@@ -117,23 +130,9 @@ repos:
     description: "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT."
     language: "Python"
     topics: []
-    stars_fact: 11275
+    stars_fact: 12825
     first_seen: null
     last_push: "2026-09-16"
-  - name: "closer-skill"
-    title: "closer-skill"
-    description: "11 Claude skills that run your whole sales team: find leads, cold outreach, follow-ups, call coaching and contracts. Free."
-    language: "Python"
-    topics:
-      - "claude"
-      - "claude-skills"
-      - "cold-email"
-      - "crm"
-      - "sales"
-      - "sales-coaching"
-    stars_fact: 193
-    first_seen: null
-    last_push: "2026-11-01"
   - name: "replica-skill"
     title: "replica-skill"
     description: "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT."
@@ -148,7 +147,7 @@ repos:
       - "indie-hacker"
       - "reverse-engineering"
       - "saas"
-    stars_fact: 12854
+    stars_fact: 13422
     first_seen: null
     last_push: "2026-10-03"
 ---

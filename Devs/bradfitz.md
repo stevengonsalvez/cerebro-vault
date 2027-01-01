@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "e2f800cf55605b30"
-pushes_per_week: [14, 108, 52, 56, 23, 10, 23, 30, 19, 33, 52, 10, 33]
+pushes_per_week: [20, 107, 47, 62, 19, 11, 23, 27, 22, 34, 50, 14, 32]
 windows:
   "7d":
     pushes: 35
@@ -23,22 +23,22 @@ windows:
     not_owned_owners: 1
   "30d":
     pushes: 142
-    distinct_repos: 28
+    distinct_repos: 27
     active_days: 29
     repos_not_owned: 23
     not_owned_basenames: 14
     not_owned_owners: 10
   "90d":
-    pushes: 463
+    pushes: 468
     distinct_repos: 46
-    active_days: 75
+    active_days: 76
     repos_not_owned: 35
     not_owned_basenames: 19
     not_owned_owners: 19
 automation:
   state: "clear"
-  push_per_day: 6.1733
-  repo_per_active_day: 0.6133
+  push_per_day: 6.1579
+  repo_per_active_day: 0.6053
   not_owned_ratio: 0.7609
   basename_concentration: 0.2391
   shapes: []
@@ -58,23 +58,23 @@ facets:
     not_owned_owners: 1
   "30d":
     pushes: 142
-    distinct_repos: 28
-    pushes_per_repo: 5.0714
+    distinct_repos: 27
+    pushes_per_repo: 5.2593
     active_days: 29
     repos_not_owned: 23
     not_owned_basenames: 14
     not_owned_owners: 10
   "90d":
-    pushes: 463
+    pushes: 468
     distinct_repos: 46
-    pushes_per_repo: 10.0652
-    active_days: 75
+    pushes_per_repo: 10.1739
+    active_days: 76
     repos_not_owned: 35
     not_owned_basenames: 19
     not_owned_owners: 19
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 75 active days in 90d — pass"
+  - "activity: 76 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "homelab"
@@ -82,9 +82,17 @@ repos:
     description: "Brad's homelab setup"
     language: null
     topics: []
-    stars_fact: 2053
+    stars_fact: 2054
     first_seen: null
     last_push: "2020-01-30"
+  - name: "tswipoexp"
+    title: "tswipoexp"
+    description: "an experimental & unmaintained & unofficial portable Windows Tailscale client"
+    language: "Go"
+    topics: []
+    stars_fact: 8
+    first_seen: null
+    last_push: "2026-09-23"
   - name: "exp-httpclient"
     title: "exp-httpclient"
     description: "experimental new HTTP client API for #golang (WIP)"
@@ -117,21 +125,10 @@ repos:
     stars_fact: 709
     first_seen: null
     last_push: "2021-03-19"
-  - name: "gomemcache"
-    title: "gomemcache"
-    description: "Go Memcached client library #golang"
-    language: "Go"
-    topics:
-      - "golang"
-      - "memcache"
-      - "memcached-clients"
-    stars_fact: 1888
-    first_seen: null
-    last_push: "2026-07-12"
 ---
 
 # bradfitz
 
-463 pushes across 46 repositories on 75 active days in the last 90 days of public GitHub push activity.
+468 pushes across 46 repositories on 76 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/bradfitz

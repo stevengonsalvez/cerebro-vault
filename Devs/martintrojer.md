@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [79, 81, 60, 105, 180, 78, 31, 71, 82, 80, 64, 30, 83]
+pushes_per_week: [91, 57, 65, 152, 143, 76, 19, 83, 64, 90, 63, 21, 147]
 windows:
   "7d":
-    pushes: 83
-    distinct_repos: 18
-    active_days: 3
-    repos_not_owned: 7
-    not_owned_basenames: 7
+    pushes: 147
+    distinct_repos: 20
+    active_days: 4
+    repos_not_owned: 9
+    not_owned_basenames: 9
     not_owned_owners: 3
   "30d":
-    pushes: 300
-    distinct_repos: 33
+    pushes: 349
+    distinct_repos: 34
     active_days: 23
-    repos_not_owned: 18
-    not_owned_basenames: 17
+    repos_not_owned: 19
+    not_owned_basenames: 18
     not_owned_owners: 4
   "90d":
-    pushes: 1024
-    distinct_repos: 45
+    pushes: 1071
+    distinct_repos: 43
     active_days: 78
     repos_not_owned: 24
     not_owned_basenames: 20
     not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 13.1282
-  repo_per_active_day: 0.5769
-  not_owned_ratio: 0.5333
-  basename_concentration: 0.1111
+  push_per_day: 13.7308
+  repo_per_active_day: 0.5513
+  not_owned_ratio: 0.5581
+  basename_concentration: 0.1163
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 83
-    distinct_repos: 18
-    pushes_per_repo: 4.6111
-    active_days: 3
-    repos_not_owned: 7
-    not_owned_basenames: 7
+    pushes: 147
+    distinct_repos: 20
+    pushes_per_repo: 7.3500
+    active_days: 4
+    repos_not_owned: 9
+    not_owned_basenames: 9
     not_owned_owners: 3
   "30d":
-    pushes: 300
-    distinct_repos: 33
-    pushes_per_repo: 9.0909
+    pushes: 349
+    distinct_repos: 34
+    pushes_per_repo: 10.2647
     active_days: 23
-    repos_not_owned: 18
-    not_owned_basenames: 17
+    repos_not_owned: 19
+    not_owned_basenames: 18
     not_owned_owners: 4
   "90d":
-    pushes: 1024
-    distinct_repos: 45
-    pushes_per_repo: 22.7556
+    pushes: 1071
+    distinct_repos: 43
+    pushes_per_repo: 24.9070
     active_days: 78
     repos_not_owned: 24
     not_owned_basenames: 20
@@ -129,6 +129,6 @@ repos:
 
 # martintrojer
 
-1024 pushes across 45 repositories on 78 active days in the last 90 days of public GitHub push activity.
+1071 pushes across 43 repositories on 78 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/martintrojer

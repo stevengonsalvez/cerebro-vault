@@ -9,18 +9,18 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [17, 25, 14, 49, 88, 24, 7, 11, 12, 22, 32, 17, 10]
+pushes_per_week: [16, 19, 23, 49, 80, 22, 9, 17, 4, 23, 34, 16, 11]
 windows:
   "7d":
-    pushes: 10
-    distinct_repos: 6
+    pushes: 11
+    distinct_repos: 4
     active_days: 6
-    repos_not_owned: 3
+    repos_not_owned: 2
     not_owned_basenames: 1
-    not_owned_owners: 3
+    not_owned_owners: 2
   "30d":
     pushes: 85
     distinct_repos: 30
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 19
   "90d":
-    pushes: 328
+    pushes: 323
     distinct_repos: 42
     active_days: 61
     repos_not_owned: 23
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 22
 automation:
   state: "clear"
-  push_per_day: 5.3770
+  push_per_day: 5.2951
   repo_per_active_day: 0.6885
   not_owned_ratio: 0.5476
   basename_concentration: 0.4762
@@ -49,13 +49,13 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 10
-    distinct_repos: 6
-    pushes_per_repo: 1.6667
+    pushes: 11
+    distinct_repos: 4
+    pushes_per_repo: 2.7500
     active_days: 6
-    repos_not_owned: 3
+    repos_not_owned: 2
     not_owned_basenames: 1
-    not_owned_owners: 3
+    not_owned_owners: 2
   "30d":
     pushes: 85
     distinct_repos: 30
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 19
   "90d":
-    pushes: 328
+    pushes: 323
     distinct_repos: 42
-    pushes_per_repo: 7.8095
+    pushes_per_repo: 7.6905
     active_days: 61
     repos_not_owned: 23
     not_owned_basenames: 4
@@ -129,6 +129,6 @@ repos:
 
 # RC-CHN
 
-328 pushes across 42 repositories on 61 active days in the last 90 days of public GitHub push activity.
+323 pushes across 42 repositories on 61 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/RC-CHN

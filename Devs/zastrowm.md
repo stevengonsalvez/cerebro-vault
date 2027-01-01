@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "aee9f0d16c69308f"
-pushes_per_week: [3, 1, 8, 14, 3, 1, 12, 64, 2, 31, 50, 19, 1]
+pushes_per_week: [3, 1, 8, 15, 3, 2, 18, 57, 1, 49, 49, 2, 2]
 windows:
   "7d":
     pushes: 2
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 102
+    pushes: 103
     distinct_repos: 10
-    active_days: 13
+    active_days: 14
     repos_not_owned: 6
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 209
+    pushes: 210
     distinct_repos: 10
-    active_days: 38
+    active_days: 39
     repos_not_owned: 6
     not_owned_basenames: 4
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 5.5000
-  repo_per_active_day: 0.2632
+  push_per_day: 5.3846
+  repo_per_active_day: 0.2564
   not_owned_ratio: 0.6000
   basename_concentration: 0.4000
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 102
+    pushes: 103
     distinct_repos: 10
-    pushes_per_repo: 10.2000
-    active_days: 13
+    pushes_per_repo: 10.3000
+    active_days: 14
     repos_not_owned: 6
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 209
+    pushes: 210
     distinct_repos: 10
-    pushes_per_repo: 20.9000
-    active_days: 38
+    pushes_per_repo: 21.0000
+    active_days: 39
     repos_not_owned: 6
     not_owned_basenames: 4
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 38 active days in 90d — pass"
+  - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Win32Interop.WinHandles"
@@ -129,6 +129,6 @@ repos:
 
 # zastrowm
 
-209 pushes across 10 repositories on 38 active days in the last 90 days of public GitHub push activity.
+210 pushes across 10 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/zastrowm

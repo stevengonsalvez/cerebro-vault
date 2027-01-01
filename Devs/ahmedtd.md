@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [8, 22, 17, 1, 3, 3, 1, 5, 0, 2, 4, 8, 6]
+pushes_per_week: [6, 21, 14, 3, 1, 3, 2, 4, 0, 2, 6, 7, 7]
 windows:
   "7d":
     pushes: 8
-    distinct_repos: 4
+    distinct_repos: 5
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 20
-    distinct_repos: 4
-    active_days: 11
+    pushes: 22
+    distinct_repos: 5
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 80
-    distinct_repos: 8
-    active_days: 35
+    pushes: 76
+    distinct_repos: 9
+    active_days: 34
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.2857
-  repo_per_active_day: 0.2286
+  push_per_day: 2.2353
+  repo_per_active_day: 0.2647
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1250
+  basename_concentration: 0.1111
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -50,33 +50,65 @@ automation:
 facets:
   "7d":
     pushes: 8
-    distinct_repos: 4
-    pushes_per_repo: 2.0000
+    distinct_repos: 5
+    pushes_per_repo: 1.6000
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 20
-    distinct_repos: 4
-    pushes_per_repo: 5.0000
-    active_days: 11
+    pushes: 22
+    distinct_repos: 5
+    pushes_per_repo: 4.4000
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 80
-    distinct_repos: 8
-    pushes_per_repo: 10.0000
-    active_days: 35
+    pushes: 76
+    distinct_repos: 9
+    pushes_per_repo: 8.4444
+    active_days: 34
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 35 active days in 90d — pass"
+  - "activity: 34 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "walden"
+    title: "walden"
+    description: "A small top-down settlement game in Go, drawn with Ebitengine"
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-31"
+  - name: "sandgrid"
+    title: "sandgrid"
+    description: "A falling-sand grid simulation in Go, drawn with Ebitengine"
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-31"
+  - name: "ml-kokoro"
+    title: "ml-kokoro"
+    description: "Kokoro text-to-speech in Go, on github.com/ahmedtd/ml"
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-28"
+  - name: "vmath"
+    title: "vmath"
+    description: null
+    language: "Go"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-30"
   - name: "websketch"
     title: "websketch"
     description: "A browser-based sketching app for pens and tablets"
@@ -84,7 +116,7 @@ repos:
     topics: []
     stars_fact: 0
     first_seen: null
-    last_push: "2026-12-24"
+    last_push: "2026-12-26"
   - name: "tinycert"
     title: "tinycert"
     description: "Toy certificate system to demonstrate Pod Certificates and Cluster Trust Bundles"
@@ -93,42 +125,10 @@ repos:
     stars_fact: 6
     first_seen: null
     last_push: "2026-11-10"
-  - name: "row-major.net"
-    title: "row-major.net"
-    description: null
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-11-26"
-  - name: "gogames"
-    title: "gogames"
-    description: null
-    language: "Go"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-23"
-  - name: "pga-test"
-    title: "pga-test"
-    description: null
-    language: null
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-09-15"
-  - name: "mesh-example"
-    title: "mesh-example"
-    description: null
-    language: "Go"
-    topics: []
-    stars_fact: 3
-    first_seen: null
-    last_push: "2026-03-24"
 ---
 
 # ahmedtd
 
-80 pushes across 8 repositories on 35 active days in the last 90 days of public GitHub push activity.
+76 pushes across 9 repositories on 34 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ahmedtd

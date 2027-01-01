@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "0388a4f55f4206c8"
   - "04567b42b2d69636"
@@ -71,35 +71,35 @@ provenance:
   - "f810fa430d585988"
   - "f8edf485bd740dbb"
   - "fdbc306787800d20"
-pushes_per_week: [2, 41, 55, 12, 13, 13, 0, 3, 18, 19, 34, 54, 105]
+pushes_per_week: [5, 38, 63, 6, 13, 11, 0, 3, 21, 16, 35, 122, 42]
 windows:
   "7d":
-    pushes: 116
-    distinct_repos: 8
+    pushes: 81
+    distinct_repos: 10
     active_days: 6
-    repos_not_owned: 5
-    not_owned_basenames: 5
+    repos_not_owned: 7
+    not_owned_basenames: 7
     not_owned_owners: 1
   "30d":
-    pushes: 226
-    distinct_repos: 12
+    pushes: 225
+    distinct_repos: 14
     active_days: 23
-    repos_not_owned: 7
-    not_owned_basenames: 6
+    repos_not_owned: 9
+    not_owned_basenames: 8
     not_owned_owners: 2
   "90d":
-    pushes: 369
-    distinct_repos: 20
-    active_days: 53
-    repos_not_owned: 8
-    not_owned_basenames: 7
+    pushes: 375
+    distinct_repos: 22
+    active_days: 54
+    repos_not_owned: 10
+    not_owned_basenames: 9
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 6.9623
-  repo_per_active_day: 0.3774
-  not_owned_ratio: 0.4000
-  basename_concentration: 0.1000
+  push_per_day: 6.9444
+  repo_per_active_day: 0.4074
+  not_owned_ratio: 0.4545
+  basename_concentration: 0.0909
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -108,34 +108,79 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 116
-    distinct_repos: 8
-    pushes_per_repo: 14.5000
+    pushes: 81
+    distinct_repos: 10
+    pushes_per_repo: 8.1000
     active_days: 6
-    repos_not_owned: 5
-    not_owned_basenames: 5
+    repos_not_owned: 7
+    not_owned_basenames: 7
     not_owned_owners: 1
   "30d":
-    pushes: 226
-    distinct_repos: 12
-    pushes_per_repo: 18.8333
+    pushes: 225
+    distinct_repos: 14
+    pushes_per_repo: 16.0714
     active_days: 23
-    repos_not_owned: 7
-    not_owned_basenames: 6
+    repos_not_owned: 9
+    not_owned_basenames: 8
     not_owned_owners: 2
   "90d":
-    pushes: 369
-    distinct_repos: 20
-    pushes_per_repo: 18.4500
-    active_days: 53
-    repos_not_owned: 8
-    not_owned_basenames: 7
+    pushes: 375
+    distinct_repos: 22
+    pushes_per_repo: 17.0455
+    active_days: 54
+    repos_not_owned: 10
+    not_owned_basenames: 9
     not_owned_owners: 3
 reasons:
   - "provenance: 60 vault signal(s) — pass"
-  - "activity: 53 active days in 90d — pass"
+  - "activity: 54 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
+  - name: "waku-website"
+    title: "waku-website"
+    description: "The website for Waku 枠, a window manager for macOS."
+    language: null
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-31"
+  - name: "waku"
+    title: "waku"
+    description: "A native macOS menu bar app for grouping, resizing, and restoring windows."
+    language: "Swift"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-31"
+  - name: "hoshi"
+    title: "hoshi"
+    description: "Open-source SSH and Mosh terminal for iPhone and iPad, built for checking on coding agents. Ghostty rendering, tmux and Herdr built in, Mosh written in Swift."
+    language: "Swift"
+    topics:
+      - "coding-agents"
+      - "ghostty"
+      - "herdr"
+      - "ios"
+      - "ipad"
+      - "libghostty"
+      - "mosh"
+      - "ssh"
+      - "swift"
+      - "swiftui"
+      - "terminal"
+      - "terminal-emulator"
+      - "tmux"
+    stars_fact: 7
+    first_seen: null
+    last_push: "2026-11-09"
+  - name: "sears"
+    title: "sears"
+    description: null
+    language: "Rust"
+    topics: []
+    stars_fact: 0
+    first_seen: null
+    last_push: "2026-12-27"
   - name: "red-blood-libs"
     title: "red-blood-libs"
     description: "Blood libraries for a port of the terminal editor red, and its Vim engine vimlet"
@@ -157,42 +202,10 @@ repos:
     stars_fact: 288
     first_seen: null
     last_push: "2026-11-03"
-  - name: "red-k1-pilot"
-    title: "red-k1-pilot"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-24"
-  - name: "red-k1"
-    title: "red-k1"
-    description: null
-    language: "Python"
-    topics: []
-    stars_fact: 1
-    first_seen: null
-    last_push: "2026-12-22"
-  - name: "local-llm-benchmarks"
-    title: "local-llm-benchmarks"
-    description: "Local coding models on Apple silicon • MSX1 emulator experiments, transcripts and independent checks"
-    language: "JavaScript"
-    topics: []
-    stars_fact: 0
-    first_seen: null
-    last_push: "2026-12-21"
-  - name: "tsql"
-    title: "tsql"
-    description: "🐘 tsql — A modern PostgreSQL and MongoDB manager TUI"
-    language: "Rust"
-    topics: []
-    stars_fact: 470
-    first_seen: null
-    last_push: "2026-11-03"
 ---
 
 # fcoury
 
-369 pushes across 20 repositories on 53 active days in the last 90 days of public GitHub push activity.
+375 pushes across 22 repositories on 54 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/fcoury

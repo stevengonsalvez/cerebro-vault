@@ -10,38 +10,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [9, 18, 1, 22, 12, 0, 6, 3, 7, 0, 0, 16, 11]
+pushes_per_week: [1, 18, 1, 22, 12, 0, 6, 3, 7, 0, 0, 16, 12]
 windows:
   "7d":
-    pushes: 11
+    pushes: 12
     distinct_repos: 1
     active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 34
+    pushes: 35
     distinct_repos: 1
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 105
-    distinct_repos: 7
+    pushes: 98
+    distinct_repos: 6
     active_days: 14
-    repos_not_owned: 5
-    not_owned_basenames: 2
-    not_owned_owners: 5
+    repos_not_owned: 4
+    not_owned_basenames: 1
+    not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 7.5000
-  repo_per_active_day: 0.5000
-  not_owned_ratio: 0.7143
-  basename_concentration: 0.7143
+  push_per_day: 7.0000
+  repo_per_active_day: 0.4286
+  not_owned_ratio: 0.6667
+  basename_concentration: 0.8333
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -50,29 +50,29 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 11
+    pushes: 12
     distinct_repos: 1
-    pushes_per_repo: 11.0000
+    pushes_per_repo: 12.0000
     active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 34
+    pushes: 35
     distinct_repos: 1
-    pushes_per_repo: 34.0000
+    pushes_per_repo: 35.0000
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 105
-    distinct_repos: 7
-    pushes_per_repo: 15.0000
+    pushes: 98
+    distinct_repos: 6
+    pushes_per_repo: 16.3333
     active_days: 14
-    repos_not_owned: 5
-    not_owned_basenames: 2
-    not_owned_owners: 5
+    repos_not_owned: 4
+    not_owned_basenames: 1
+    not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 14 active days in 90d — pass"
@@ -89,9 +89,9 @@ repos:
       - "codex"
       - "cursor"
       - "skills"
-    stars_fact: 126537
+    stars_fact: 127741
     first_seen: "2026-06-19T17:17:12.671343+00:00"
-    last_push: "2026-12-23"
+    last_push: "2026-12-30"
   - name: "agent-engineer"
     title: "agent-engineer"
     description: "Agent Engineer - a practical course for software engineers"
@@ -100,63 +100,60 @@ repos:
       - "agentic-framework"
       - "ai-agents"
       - "generative-ai"
-    stars_fact: 612
+    stars_fact: 1279
     first_seen: null
     last_push: "2026-07-16"
-  - name: "factory"
-    title: "factory"
-    description: "A reference software factory for Claude Code and Codex"
-    language: "Shell"
-    topics:
-      - "agentic-engineering"
-      - "claude-code"
-      - "codex"
-      - "software-factory"
-    stars_fact: 471
-    first_seen: null
-    last_push: "2026-08-21"
-  - name: "web-quality-skills"
-    title: "web-quality-skills"
-    description: "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals."
-    language: "Shell"
-    topics:
-      - "accessibility"
-      - "agent-skills"
-      - "claude-skills"
-      - "core-web-vitals"
-      - "lighthouse"
-      - "skills"
-      - "testing"
-      - "web-performance"
-    stars_fact: 3359
-    first_seen: null
-    last_push: "2026-08-24"
-  - name: "clarity"
-    title: "clarity"
-    description: "Clarity - an Agent skill for clearer writing"
+  - name: "firew0rks"
+    title: "firew0rks"
+    description: "Fireworks in your terminal 🎆"
     language: "JavaScript"
     topics:
-      - "ai-writing"
-      - "ai-writing-assistant"
-      - "writing"
-      - "writing-assistant"
-      - "writing-tools"
-    stars_fact: 477
+      - "ascii-fireworks"
+      - "fireworks"
+      - "fireworks-algorithm"
+      - "fireworks-animation"
+    stars_fact: 576
     first_seen: null
-    last_push: "2026-11-24"
-  - name: "tunnel-bear-login"
-    title: "tunnel-bear-login"
-    description: "Repro of \"The Tunnel Bear\" login page"
-    language: "TypeScript"
+    last_push: "2024-12-31"
+  - name: "agentic-seo"
+    title: "agentic-seo"
+    description: "Agentic SEO / Agentic Engine Optimization (AEO) tools"
+    language: "JavaScript"
     topics:
-      - "login"
-    stars_fact: 406
+      - "agent-seo"
+      - "agentic-seo"
+      - "agents"
+      - "seo"
+      - "seo-optimization"
+    stars_fact: 369
     first_seen: null
-    last_push: "2025-02-16"
+    last_push: "2026-04-12"
+  - name: "critical"
+    title: "critical"
+    description: "Extract & Inline Critical-path CSS in HTML pages"
+    language: "JavaScript"
+    topics:
+      - "critical-css"
+      - "critical-path-css"
+      - "critical-path-styles"
+      - "css"
+      - "inline-css"
+      - "inline-styles"
+    stars_fact: 10328
+    first_seen: null
+    last_push: "2026-12-30"
+  - name: "addyosmani"
+    title: "addyosmani"
+    description: "GitHub README"
+    language: null
+    topics: []
+    stars_fact: 124
+    first_seen: null
+    last_push: "2026-10-18"
 ---
 
 # addyosmani
 
-105 pushes across 7 repositories on 14 active days in the last 90 days of public GitHub push activity.
+98 pushes across 6 repositories on 14 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/addyosmani

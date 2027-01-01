@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [96, 109, 54, 184, 110, 53, 49, 43, 17, 0, 0, 40, 17]
+pushes_per_week: [96, 104, 64, 205, 83, 86, 12, 48, 11, 0, 10, 31, 18]
 windows:
   "7d":
-    pushes: 17
+    pushes: 19
     distinct_repos: 8
-    active_days: 4
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 65
+    pushes: 63
     distinct_repos: 11
     active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 772
+    pushes: 768
     distinct_repos: 24
     active_days: 62
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 12.4516
+  push_per_day: 12.3871
   repo_per_active_day: 0.3871
   not_owned_ratio: 0.0000
   basename_concentration: 0.0417
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 17
+    pushes: 19
     distinct_repos: 8
-    pushes_per_repo: 2.1250
-    active_days: 4
+    pushes_per_repo: 2.3750
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 65
+    pushes: 63
     distinct_repos: 11
-    pushes_per_repo: 5.9091
+    pushes_per_repo: 5.7273
     active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 772
+    pushes: 768
     distinct_repos: 24
-    pushes_per_repo: 32.1667
+    pushes_per_repo: 32.0000
     active_days: 62
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -92,7 +92,7 @@ repos:
     topics: []
     stars_fact: 1
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2027-01-01"
   - name: "agent-hub"
     title: "agent-hub"
     description: "Agent 工程演示：巡检多智能体 + 持久化运行时 + MCP/Skill + 混合检索 + 评测"
@@ -114,7 +114,7 @@ repos:
       - "zustand"
     stars_fact: 2
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2026-12-29"
   - name: "qoder-proxy-api"
     title: "qoder-proxy-api"
     description: "本地多 Provider 协议网关：把 Gateway 私有协议、qodercli 子进程、Cloud Agents 官方 API 三条异构 Qoder 上游统一成一套 OpenAI / Anthropic 兼容 API（含流式），Claude Code 等客户端直连。亮点：下游协议 ↔ Canonical Event ↔ 上游 Provider 三层解耦，adapter 边界由 CI 架构检查强制，新增 Provider 协议层零改动；显式路由无 fallback，上游失败原样报错；89 项离线测试 + 真实 SSE 抓包 fixtures，无凭证 30 秒 demo。重难点：私有协议逆向与跨 chunk 流边界的协议级 characterization 测试。零第三方运行时依赖。"
@@ -130,7 +130,7 @@ repos:
       - "sse"
     stars_fact: 4
     first_seen: null
-    last_push: "2026-12-19"
+    last_push: "2026-12-29"
   - name: "syntax-party"
     title: "syntax-party"
     description: "中英双语五后端语言对照学习站：同一主题 Python / Node / Java / Go / Rust 并排展示。亮点：不止语法对照——15 个可运行实验室服务分三档关卡（Hello → Todo CRUD → JWT 鉴权），配全栈核心四层地图（HTTP→鉴权→数据→上线）6 天主线与 JSON / Git / MySQL 工具课；npm test 机器校验实验室入口齐全、端口不冲突。Vite + React 19 + TypeScript + Tailwind + Prism.js，面向前端工程师转全栈。"
@@ -151,6 +151,6 @@ repos:
 
 # ggbdpq
 
-772 pushes across 24 repositories on 62 active days in the last 90 days of public GitHub push activity.
+768 pushes across 24 repositories on 62 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ggbdpq

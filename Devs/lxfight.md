@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [1, 2, 38, 32, 2, 14, 13, 1, 10, 17, 21, 0, 0]
+pushes_per_week: [0, 2, 41, 29, 3, 17, 9, 3, 16, 9, 21, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 42
+    pushes: 40
     distinct_repos: 3
-    active_days: 9
+    active_days: 8
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 151
+    pushes: 150
     distinct_repos: 10
-    active_days: 32
+    active_days: 31
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.7188
-  repo_per_active_day: 0.3125
+  push_per_day: 4.8387
+  repo_per_active_day: 0.3226
   not_owned_ratio: 0.2000
   basename_concentration: 0.2000
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 42
+    pushes: 40
     distinct_repos: 3
-    pushes_per_repo: 14.0000
-    active_days: 9
+    pushes_per_repo: 13.3333
+    active_days: 8
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 151
+    pushes: 150
     distinct_repos: 10
-    pushes_per_repo: 15.1000
-    active_days: 32
+    pushes_per_repo: 15.0000
+    active_days: 31
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 32 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "astrbot_plugin_mnemosyne"
@@ -130,6 +130,6 @@ repos:
 
 # lxfight
 
-151 pushes across 10 repositories on 32 active days in the last 90 days of public GitHub push activity.
+150 pushes across 10 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/lxfight

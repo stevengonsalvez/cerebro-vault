@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-01T07:07:25.409207+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [0, 1, 1, 0, 0, 0, 0, 4, 18, 15, 12, 0, 11]
+pushes_per_week: [1, 0, 1, 0, 0, 0, 2, 7, 14, 18, 8, 1, 11]
 windows:
   "7d":
     pushes: 11
-    distinct_repos: 6
-    active_days: 5
+    distinct_repos: 5
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 47
+    pushes: 46
     distinct_repos: 10
-    active_days: 19
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 62
+    pushes: 63
     distinct_repos: 14
     active_days: 26
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.3846
+  push_per_day: 2.4231
   repo_per_active_day: 0.5385
   not_owned_ratio: 0.0000
   basename_concentration: 0.0714
@@ -50,24 +50,24 @@ automation:
 facets:
   "7d":
     pushes: 11
-    distinct_repos: 6
-    pushes_per_repo: 1.8333
-    active_days: 5
+    distinct_repos: 5
+    pushes_per_repo: 2.2000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 47
+    pushes: 46
     distinct_repos: 10
-    pushes_per_repo: 4.7000
-    active_days: 19
+    pushes_per_repo: 4.6000
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 62
+    pushes: 63
     distinct_repos: 14
-    pushes_per_repo: 4.4286
+    pushes_per_repo: 4.5000
     active_days: 26
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -154,6 +154,6 @@ repos:
 
 # Shallow-dusty
 
-62 pushes across 14 repositories on 26 active days in the last 90 days of public GitHub push activity.
+63 pushes across 14 repositories on 26 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Shallow-dusty
