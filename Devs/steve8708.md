@@ -9,74 +9,74 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "745308b2b7085095"
-pushes_per_week: [1284, 1001, 650, 683, 29, 50, 241, 189, 82, 69, 946, 1603, 2016]
+pushes_per_week: [1460, 939, 595, 598, 37, 45, 261, 184, 71, 71, 1072, 2191, 1390]
 windows:
   "7d":
-    pushes: 2219
+    pushes: 1992
     distinct_repos: 2
     active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 4674
+    pushes: 4762
     distinct_repos: 7
-    active_days: 29
+    active_days: 30
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 8843
+    pushes: 8914
     distinct_repos: 13
-    active_days: 87
+    active_days: 88
     repos_not_owned: 11
     not_owned_basenames: 5
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 101.6437
-  repo_per_active_day: 0.1494
+  push_per_day: 101.2955
+  repo_per_active_day: 0.1477
   not_owned_ratio: 0.8462
   basename_concentration: 0.5385
   shapes:
     - "high_push_rate"
   shape_evidence:
-    - "101.64 pushes per active day over 90d (8843 pushes / 87 active days), above the 15 review line"
+    - "101.30 pushes per active day over 90d (8914 pushes / 88 active days), above the 15 review line"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance: null
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2219
+    pushes: 1992
     distinct_repos: 2
-    pushes_per_repo: 1109.5000
+    pushes_per_repo: 996.0000
     active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 4674
+    pushes: 4762
     distinct_repos: 7
-    pushes_per_repo: 667.7143
-    active_days: 29
+    pushes_per_repo: 680.2857
+    active_days: 30
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 8843
+    pushes: 8914
     distinct_repos: 13
-    pushes_per_repo: 680.2308
-    active_days: 87
+    pushes_per_repo: 685.6923
+    active_days: 88
     repos_not_owned: 11
     not_owned_basenames: 5
     not_owned_owners: 7
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 87 active days in 90d — pass"
+  - "activity: 88 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "jev-browser-benchmark"
@@ -131,6 +131,6 @@ repos:
 
 # steve8708
 
-8843 pushes across 13 repositories on 87 active days in the last 90 days of public GitHub push activity.
+8914 pushes across 13 repositories on 88 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/steve8708

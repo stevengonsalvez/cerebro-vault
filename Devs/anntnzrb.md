@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [70, 62, 22, 17, 1, 8, 5, 17, 21, 22, 47, 29, 83]
+pushes_per_week: [64, 68, 12, 18, 0, 8, 5, 17, 25, 21, 45, 33, 85]
 windows:
   "7d":
-    pushes: 84
+    pushes: 90
     distinct_repos: 6
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 194
+    pushes: 196
     distinct_repos: 12
     active_days: 26
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 404
+    pushes: 401
     distinct_repos: 19
     active_days: 64
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.3125
+  push_per_day: 6.2656
   repo_per_active_day: 0.2969
   not_owned_ratio: 0.0000
   basename_concentration: 0.0526
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 84
+    pushes: 90
     distinct_repos: 6
-    pushes_per_repo: 14.0000
+    pushes_per_repo: 15.0000
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 194
+    pushes: 196
     distinct_repos: 12
-    pushes_per_repo: 16.1667
+    pushes_per_repo: 16.3333
     active_days: 26
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 404
+    pushes: 401
     distinct_repos: 19
-    pushes_per_repo: 21.2632
+    pushes_per_repo: 21.1053
     active_days: 64
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -141,6 +141,6 @@ repos:
 
 # anntnzrb
 
-404 pushes across 19 repositories on 64 active days in the last 90 days of public GitHub push activity.
+401 pushes across 19 repositories on 64 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/anntnzrb

@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [100, 53, 73, 105, 67, 25, 51, 24, 30, 30, 80, 29, 3]
+pushes_per_week: [90, 61, 75, 101, 68, 21, 50, 21, 29, 37, 76, 27, 3]
 windows:
   "7d":
-    pushes: 11
+    pushes: 4
     distinct_repos: 4
     active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 164
-    distinct_repos: 16
+    pushes: 145
+    distinct_repos: 11
     active_days: 25
-    repos_not_owned: 9
-    not_owned_basenames: 6
-    not_owned_owners: 6
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 2
   "90d":
-    pushes: 670
+    pushes: 659
     distinct_repos: 48
     active_days: 84
     repos_not_owned: 29
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 21
 automation:
   state: "clear"
-  push_per_day: 7.9762
+  push_per_day: 7.8452
   repo_per_active_day: 0.5714
   not_owned_ratio: 0.6042
   basename_concentration: 0.2917
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 11
+    pushes: 4
     distinct_repos: 4
-    pushes_per_repo: 2.7500
+    pushes_per_repo: 1.0000
     active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 164
-    distinct_repos: 16
-    pushes_per_repo: 10.2500
+    pushes: 145
+    distinct_repos: 11
+    pushes_per_repo: 13.1818
     active_days: 25
-    repos_not_owned: 9
-    not_owned_basenames: 6
-    not_owned_owners: 6
+    repos_not_owned: 5
+    not_owned_basenames: 5
+    not_owned_owners: 2
   "90d":
-    pushes: 670
+    pushes: 659
     distinct_repos: 48
-    pushes_per_repo: 13.9583
+    pushes_per_repo: 13.7292
     active_days: 84
     repos_not_owned: 29
     not_owned_basenames: 12
@@ -136,6 +136,6 @@ repos:
 
 # mitsuhiko
 
-670 pushes across 48 repositories on 84 active days in the last 90 days of public GitHub push activity.
+659 pushes across 48 repositories on 84 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mitsuhiko

@@ -9,40 +9,40 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "1be978947e68d1f2"
   - "98a2deac3e2f9725"
   - "9a8fde6cfa9ab68c"
   - "b949a65ff91f9791"
   - "e9879ff70aa53e1e"
-pushes_per_week: [61, 34, 32, 85, 23, 26, 20, 44, 27, 56, 35, 24, 22]
+pushes_per_week: [65, 30, 38, 83, 21, 24, 23, 41, 28, 64, 27, 26, 21]
 windows:
   "7d":
-    pushes: 24
+    pushes: 22
     distinct_repos: 7
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 149
-    distinct_repos: 14
+    pushes: 141
+    distinct_repos: 13
     active_days: 28
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 489
+    pushes: 491
     distinct_repos: 18
-    active_days: 77
+    active_days: 78
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.3506
-  repo_per_active_day: 0.2338
+  push_per_day: 6.2949
+  repo_per_active_day: 0.2308
   not_owned_ratio: 0.0000
   basename_concentration: 0.0556
   shapes: []
@@ -53,32 +53,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 24
+    pushes: 22
     distinct_repos: 7
-    pushes_per_repo: 3.4286
+    pushes_per_repo: 3.1429
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 149
-    distinct_repos: 14
-    pushes_per_repo: 10.6429
+    pushes: 141
+    distinct_repos: 13
+    pushes_per_repo: 10.8462
     active_days: 28
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 489
+    pushes: 491
     distinct_repos: 18
-    pushes_per_repo: 27.1667
-    active_days: 77
+    pushes_per_repo: 27.2778
+    active_days: 78
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 5 vault signal(s) — pass"
-  - "activity: 77 active days in 90d — pass"
+  - "activity: 78 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "fir"
@@ -133,6 +133,6 @@ repos:
 
 # kfet
 
-489 pushes across 18 repositories on 77 active days in the last 90 days of public GitHub push activity.
+491 pushes across 18 repositories on 78 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kfet

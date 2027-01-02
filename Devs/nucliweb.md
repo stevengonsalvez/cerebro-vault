@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [31, 50, 29, 56, 23, 23, 22, 11, 3, 5, 18, 3, 6]
+pushes_per_week: [21, 49, 36, 53, 20, 27, 17, 12, 2, 5, 18, 3, 6]
 windows:
   "7d":
     pushes: 6
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 34
+    pushes: 33
     distinct_repos: 12
-    active_days: 16
+    active_days: 15
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 280
+    pushes: 269
     distinct_repos: 19
-    active_days: 68
+    active_days: 67
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 4.1176
-  repo_per_active_day: 0.2794
+  push_per_day: 4.0149
+  repo_per_active_day: 0.2836
   not_owned_ratio: 0.1053
   basename_concentration: 0.0526
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 34
+    pushes: 33
     distinct_repos: 12
-    pushes_per_repo: 2.8333
-    active_days: 16
+    pushes_per_repo: 2.7500
+    active_days: 15
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 280
+    pushes: 269
     distinct_repos: 19
-    pushes_per_repo: 14.7368
-    active_days: 68
+    pushes_per_repo: 14.1579
+    active_days: 67
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 68 active days in 90d — pass"
+  - "activity: 67 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "agent-first-perf-audits"
@@ -159,6 +159,6 @@ repos:
 
 # nucliweb
 
-280 pushes across 19 repositories on 68 active days in the last 90 days of public GitHub push activity.
+269 pushes across 19 repositories on 67 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nucliweb

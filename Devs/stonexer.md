@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "8b01562a542974d1"
-pushes_per_week: [9, 56, 27, 61, 34, 24, 6, 10, 10, 15, 26, 11, 6]
+pushes_per_week: [6, 54, 27, 69, 32, 19, 5, 11, 11, 18, 22, 10, 6]
 windows:
   "7d":
     pushes: 6
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 63
+    pushes: 59
     distinct_repos: 4
-    active_days: 20
+    active_days: 19
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "90d":
-    pushes: 295
+    pushes: 290
     distinct_repos: 6
-    active_days: 64
+    active_days: 62
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 4.6094
-  repo_per_active_day: 0.0938
+  push_per_day: 4.6774
+  repo_per_active_day: 0.0968
   not_owned_ratio: 0.6667
   basename_concentration: 0.6667
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 63
+    pushes: 59
     distinct_repos: 4
-    pushes_per_repo: 15.7500
-    active_days: 20
+    pushes_per_repo: 14.7500
+    active_days: 19
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "90d":
-    pushes: 295
+    pushes: 290
     distinct_repos: 6
-    pushes_per_repo: 49.1667
-    active_days: 64
+    pushes_per_repo: 48.3333
+    active_days: 62
     repos_not_owned: 4
     not_owned_basenames: 1
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 64 active days in 90d — pass"
+  - "activity: 62 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "wechatBot"
@@ -129,6 +129,6 @@ repos:
 
 # stonexer
 
-295 pushes across 6 repositories on 64 active days in the last 90 days of public GitHub push activity.
+290 pushes across 6 repositories on 62 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/stonexer

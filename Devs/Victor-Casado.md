@@ -9,37 +9,37 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [2, 1, 1, 0, 0, 2, 3, 0, 32, 9, 5, 55, 18]
+pushes_per_week: [2, 1, 1, 0, 0, 2, 3, 0, 32, 12, 2, 59, 15]
 windows:
   "7d":
-    pushes: 35
+    pushes: 17
     distinct_repos: 1
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 114
+    pushes: 105
     distinct_repos: 8
     active_days: 18
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 128
+    pushes: 129
     distinct_repos: 8
-    active_days: 24
+    active_days: 25
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.3333
-  repo_per_active_day: 0.3333
+  push_per_day: 5.1600
+  repo_per_active_day: 0.3200
   not_owned_ratio: 0.1250
   basename_concentration: 0.1250
   shapes: []
@@ -50,32 +50,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 35
+    pushes: 17
     distinct_repos: 1
-    pushes_per_repo: 35.0000
+    pushes_per_repo: 17.0000
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 114
+    pushes: 105
     distinct_repos: 8
-    pushes_per_repo: 14.2500
+    pushes_per_repo: 13.1250
     active_days: 18
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 128
+    pushes: 129
     distinct_repos: 8
-    pushes_per_repo: 16.0000
-    active_days: 24
+    pushes_per_repo: 16.1250
+    active_days: 25
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 24 active days in 90d — pass"
+  - "activity: 25 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "portfolio"
@@ -145,6 +145,6 @@ repos:
 
 # Victor-Casado
 
-128 pushes across 8 repositories on 24 active days in the last 90 days of public GitHub push activity.
+129 pushes across 8 repositories on 25 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Victor-Casado

@@ -11,45 +11,45 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "0a8884baa5f55aa6"
   - "2a7f0fddd2dac162"
-pushes_per_week: [771, 973, 1127, 1932, 501, 348, 308, 792, 911, 1717, 2509, 2818, 5585]
+pushes_per_week: [678, 955, 1289, 1830, 465, 303, 332, 889, 882, 2224, 2128, 3855, 5081]
 windows:
   "7d":
-    pushes: 6315
-    distinct_repos: 278
+    pushes: 5899
+    distinct_repos: 245
     active_days: 7
-    repos_not_owned: 278
-    not_owned_basenames: 6
-    not_owned_owners: 275
+    repos_not_owned: 245
+    not_owned_basenames: 5
+    not_owned_owners: 243
   "30d":
-    pushes: 13119
-    distinct_repos: 512
+    pushes: 13728
+    distinct_repos: 523
     active_days: 30
-    repos_not_owned: 512
+    repos_not_owned: 523
     not_owned_basenames: 14
-    not_owned_owners: 508
+    not_owned_owners: 519
   "90d":
-    pushes: 20292
-    distinct_repos: 710
+    pushes: 20911
+    distinct_repos: 720
     active_days: 90
-    repos_not_owned: 708
+    repos_not_owned: 718
     not_owned_basenames: 22
-    not_owned_owners: 698
+    not_owned_owners: 708
 automation:
   state: "clear"
-  push_per_day: 225.4667
-  repo_per_active_day: 7.8889
+  push_per_day: 232.3444
+  repo_per_active_day: 8.0000
   not_owned_ratio: 0.9972
-  basename_concentration: 0.9620
+  basename_concentration: 0.9625
   shapes:
     - "high_push_rate"
     - "fork_farm_third_party"
   shape_evidence:
-    - "225.47 pushes per active day over 90d (20292 pushes / 90 active days), above the 15 review line"
-    - "basename concentration 0.9620 (683 of 710 repos share one basename), 708 not owned across 22 basenames — 5 of 5 sampled repos resolved; 5 fork somebody else's repo; upstreams: stablyai/orca"
+    - "232.34 pushes per active day over 90d (20911 pushes / 90 active days), above the 15 review line"
+    - "basename concentration 0.9625 (693 of 720 repos share one basename), 718 not owned across 22 basenames — 5 of 5 sampled repos resolved; 5 fork somebody else's repo; upstreams: stablyai/orca"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance:
@@ -60,39 +60,39 @@ automation:
     unresolved: 0
     truncated: false
     sampled:
-      - "agustin2606/orca"
-      - "ahang39/orca"
-      - "ai-turn/orca"
-      - "Arnobrizwan/orca"
-      - "Ayinaki/orca"
+      - "AlexThunder1989/orca"
+      - "BearMett/orca"
+      - "Common-Player/orca"
+      - "Ehsan-hash/orca"
+      - "emmahyde/orca"
     upstreams:
       - "stablyai/orca"
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 6315
-    distinct_repos: 278
-    pushes_per_repo: 22.7158
+    pushes: 5899
+    distinct_repos: 245
+    pushes_per_repo: 24.0776
     active_days: 7
-    repos_not_owned: 278
-    not_owned_basenames: 6
-    not_owned_owners: 275
+    repos_not_owned: 245
+    not_owned_basenames: 5
+    not_owned_owners: 243
   "30d":
-    pushes: 13119
-    distinct_repos: 512
-    pushes_per_repo: 25.6230
+    pushes: 13728
+    distinct_repos: 523
+    pushes_per_repo: 26.2486
     active_days: 30
-    repos_not_owned: 512
+    repos_not_owned: 523
     not_owned_basenames: 14
-    not_owned_owners: 508
+    not_owned_owners: 519
   "90d":
-    pushes: 20292
-    distinct_repos: 710
-    pushes_per_repo: 28.5803
+    pushes: 20911
+    distinct_repos: 720
+    pushes_per_repo: 29.0431
     active_days: 90
-    repos_not_owned: 708
+    repos_not_owned: 718
     not_owned_basenames: 22
-    not_owned_owners: 698
+    not_owned_owners: 708
 reasons:
   - "provenance: 2 vault signal(s) — pass"
   - "activity: 90 active days in 90d — pass"
@@ -150,6 +150,6 @@ repos:
 
 # nwparker
 
-20292 pushes across 710 repositories on 90 active days in the last 90 days of public GitHub push activity.
+20911 pushes across 720 repositories on 90 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nwparker

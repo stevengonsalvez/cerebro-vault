@@ -10,38 +10,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [85, 44, 28, 147, 37, 16, 18, 30, 48, 48, 77, 82, 62]
+pushes_per_week: [66, 47, 30, 142, 38, 12, 18, 31, 48, 51, 79, 87, 72]
 windows:
   "7d":
     pushes: 83
-    distinct_repos: 14
+    distinct_repos: 16
     active_days: 6
-    repos_not_owned: 11
+    repos_not_owned: 12
     not_owned_basenames: 2
-    not_owned_owners: 9
+    not_owned_owners: 10
   "30d":
-    pushes: 296
-    distinct_repos: 31
+    pushes: 300
+    distinct_repos: 32
     active_days: 28
-    repos_not_owned: 22
+    repos_not_owned: 23
     not_owned_basenames: 6
-    not_owned_owners: 18
+    not_owned_owners: 19
   "90d":
-    pushes: 722
-    distinct_repos: 57
+    pushes: 721
+    distinct_repos: 55
     active_days: 78
-    repos_not_owned: 45
+    repos_not_owned: 43
     not_owned_basenames: 7
-    not_owned_owners: 39
+    not_owned_owners: 37
 automation:
   state: "clear"
-  push_per_day: 9.2564
-  repo_per_active_day: 0.7308
-  not_owned_ratio: 0.7895
-  basename_concentration: 0.5965
+  push_per_day: 9.2436
+  repo_per_active_day: 0.7051
+  not_owned_ratio: 0.7818
+  basename_concentration: 0.5818
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -51,28 +51,28 @@ automation:
 facets:
   "7d":
     pushes: 83
-    distinct_repos: 14
-    pushes_per_repo: 5.9286
+    distinct_repos: 16
+    pushes_per_repo: 5.1875
     active_days: 6
-    repos_not_owned: 11
+    repos_not_owned: 12
     not_owned_basenames: 2
-    not_owned_owners: 9
+    not_owned_owners: 10
   "30d":
-    pushes: 296
-    distinct_repos: 31
-    pushes_per_repo: 9.5484
+    pushes: 300
+    distinct_repos: 32
+    pushes_per_repo: 9.3750
     active_days: 28
-    repos_not_owned: 22
+    repos_not_owned: 23
     not_owned_basenames: 6
-    not_owned_owners: 18
+    not_owned_owners: 19
   "90d":
-    pushes: 722
-    distinct_repos: 57
-    pushes_per_repo: 12.6667
+    pushes: 721
+    distinct_repos: 55
+    pushes_per_repo: 13.1091
     active_days: 78
-    repos_not_owned: 45
+    repos_not_owned: 43
     not_owned_basenames: 7
-    not_owned_owners: 39
+    not_owned_owners: 37
 reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 78 active days in 90d — pass"
@@ -143,6 +143,6 @@ repos:
 
 # AlexsJones
 
-722 pushes across 57 repositories on 78 active days in the last 90 days of public GitHub push activity.
+721 pushes across 55 repositories on 78 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AlexsJones

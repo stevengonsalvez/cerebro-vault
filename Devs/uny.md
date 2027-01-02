@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [37, 4, 3, 27, 0, 4, 0, 4, 10, 8, 5, 1, 23]
+pushes_per_week: [28, 0, 17, 13, 0, 4, 0, 11, 3, 8, 5, 7, 19]
 windows:
   "7d":
     pushes: 24
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 37
+    pushes: 39
     distinct_repos: 2
     active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 126
-    distinct_repos: 11
-    active_days: 36
+    pushes: 115
+    distinct_repos: 10
+    active_days: 35
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.5000
-  repo_per_active_day: 0.3056
-  not_owned_ratio: 0.0909
-  basename_concentration: 0.0909
+  push_per_day: 3.2857
+  repo_per_active_day: 0.2857
+  not_owned_ratio: 0.1000
+  basename_concentration: 0.1000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 37
+    pushes: 39
     distinct_repos: 2
-    pushes_per_repo: 18.5000
+    pushes_per_repo: 19.5000
     active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 126
-    distinct_repos: 11
-    pushes_per_repo: 11.4545
-    active_days: 36
+    pushes: 115
+    distinct_repos: 10
+    pushes_per_repo: 11.5000
+    active_days: 35
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 36 active days in 90d — pass"
+  - "activity: 35 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "a2ui-compose"
@@ -179,6 +179,6 @@ repos:
 
 # uny
 
-126 pushes across 11 repositories on 36 active days in the last 90 days of public GitHub push activity.
+115 pushes across 10 repositories on 35 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/uny

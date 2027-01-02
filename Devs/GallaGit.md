@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "9e2ff10d772b1e71"
-pushes_per_week: [18, 28, 12, 13, 2, 4, 2, 15, 10, 9, 1, 1, 9]
+pushes_per_week: [18, 27, 12, 12, 1, 4, 2, 17, 8, 10, 0, 3, 7]
 windows:
   "7d":
     pushes: 9
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 124
+    pushes: 121
     distinct_repos: 12
-    active_days: 47
+    active_days: 46
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.6383
-  repo_per_active_day: 0.2553
+  push_per_day: 2.6304
+  repo_per_active_day: 0.2609
   not_owned_ratio: 0.0833
   basename_concentration: 0.0833
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 124
+    pushes: 121
     distinct_repos: 12
-    pushes_per_repo: 10.3333
-    active_days: 47
+    pushes_per_repo: 10.0833
+    active_days: 46
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 47 active days in 90d — pass"
+  - "activity: 46 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "helio-asesores-ai"
@@ -129,6 +129,6 @@ repos:
 
 # GallaGit
 
-124 pushes across 12 repositories on 47 active days in the last 90 days of public GitHub push activity.
+121 pushes across 12 repositories on 46 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/GallaGit

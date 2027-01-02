@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "c876a536f70a15e7"
-pushes_per_week: [6, 6, 6, 8, 9, 3, 9, 13, 8, 11, 7, 10, 5]
+pushes_per_week: [6, 8, 4, 10, 7, 4, 8, 13, 9, 10, 9, 10, 4]
 windows:
   "7d":
-    pushes: 5
+    pushes: 6
     distinct_repos: 1
-    active_days: 4
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 39
+    pushes: 36
     distinct_repos: 3
     active_days: 23
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 101
+    pushes: 102
     distinct_repos: 5
-    active_days: 58
+    active_days: 59
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.7414
-  repo_per_active_day: 0.0862
+  push_per_day: 1.7288
+  repo_per_active_day: 0.0847
   not_owned_ratio: 0.4000
   basename_concentration: 0.6000
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
+    pushes: 6
     distinct_repos: 1
-    pushes_per_repo: 5.0000
-    active_days: 4
+    pushes_per_repo: 6.0000
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 39
+    pushes: 36
     distinct_repos: 3
-    pushes_per_repo: 13.0000
+    pushes_per_repo: 12.0000
     active_days: 23
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 101
+    pushes: 102
     distinct_repos: 5
-    pushes_per_repo: 20.2000
-    active_days: 58
+    pushes_per_repo: 20.4000
+    active_days: 59
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 58 active days in 90d — pass"
+  - "activity: 59 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Orkas"
@@ -181,6 +181,6 @@ repos:
 
 # Orkas-AI
 
-101 pushes across 5 repositories on 58 active days in the last 90 days of public GitHub push activity.
+102 pushes across 5 repositories on 59 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Orkas-AI

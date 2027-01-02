@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [50, 84, 26, 50, 12, 12, 23, 21, 30, 25, 24, 112, 40]
+pushes_per_week: [51, 72, 29, 50, 8, 12, 23, 21, 30, 26, 30, 108, 38]
 windows:
   "7d":
-    pushes: 95
+    pushes: 38
     distinct_repos: 9
-    active_days: 7
+    active_days: 6
     repos_not_owned: 8
     not_owned_basenames: 7
     not_owned_owners: 3
   "30d":
-    pushes: 221
+    pushes: 212
     distinct_repos: 11
     active_days: 26
     repos_not_owned: 9
     not_owned_basenames: 8
     not_owned_owners: 3
   "90d":
-    pushes: 509
+    pushes: 498
     distinct_repos: 22
     active_days: 75
     repos_not_owned: 17
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 9
 automation:
   state: "clear"
-  push_per_day: 6.7867
+  push_per_day: 6.6400
   repo_per_active_day: 0.2933
   not_owned_ratio: 0.7727
   basename_concentration: 0.3636
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 95
+    pushes: 38
     distinct_repos: 9
-    pushes_per_repo: 10.5556
-    active_days: 7
+    pushes_per_repo: 4.2222
+    active_days: 6
     repos_not_owned: 8
     not_owned_basenames: 7
     not_owned_owners: 3
   "30d":
-    pushes: 221
+    pushes: 212
     distinct_repos: 11
-    pushes_per_repo: 20.0909
+    pushes_per_repo: 19.2727
     active_days: 26
     repos_not_owned: 9
     not_owned_basenames: 8
     not_owned_owners: 3
   "90d":
-    pushes: 509
+    pushes: 498
     distinct_repos: 22
-    pushes_per_repo: 23.1364
+    pushes_per_repo: 22.6364
     active_days: 75
     repos_not_owned: 17
     not_owned_basenames: 9
@@ -129,6 +129,6 @@ repos:
 
 # jinliyl
 
-509 pushes across 22 repositories on 75 active days in the last 90 days of public GitHub push activity.
+498 pushes across 22 repositories on 75 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jinliyl

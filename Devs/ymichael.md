@@ -10,11 +10,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "419a4253687fd7a1"
   - "5296c7a0f81cc1ae"
-pushes_per_week: [239, 91, 224, 330, 99, 72, 154, 139, 131, 134, 61, 0, 0]
+pushes_per_week: [244, 116, 229, 296, 103, 77, 153, 128, 143, 177, 6, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -24,30 +24,30 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 275
-    distinct_repos: 11
-    active_days: 11
-    repos_not_owned: 11
+    pushes: 248
+    distinct_repos: 10
+    active_days: 10
+    repos_not_owned: 10
     not_owned_basenames: 1
-    not_owned_owners: 11
+    not_owned_owners: 10
   "90d":
-    pushes: 1674
+    pushes: 1672
     distinct_repos: 33
-    active_days: 60
+    active_days: 59
     repos_not_owned: 33
     not_owned_basenames: 1
     not_owned_owners: 33
 automation:
   state: "clear"
-  push_per_day: 27.9000
-  repo_per_active_day: 0.5500
+  push_per_day: 28.3390
+  repo_per_active_day: 0.5593
   not_owned_ratio: 1.0000
   basename_concentration: 1.0000
   shapes:
     - "high_push_rate"
     - "fork_farm_third_party"
   shape_evidence:
-    - "27.90 pushes per active day over 90d (1674 pushes / 60 active days), above the 15 review line"
+    - "28.34 pushes per active day over 90d (1672 pushes / 59 active days), above the 15 review line"
     - "basename concentration 1.0000 (33 of 33 repos share one basename), 33 not owned across 1 basenames — 5 of 5 sampled repos resolved; 5 fork somebody else's repo; upstreams: get-bb/bb"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
@@ -77,24 +77,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 275
-    distinct_repos: 11
-    pushes_per_repo: 25.0000
-    active_days: 11
-    repos_not_owned: 11
+    pushes: 248
+    distinct_repos: 10
+    pushes_per_repo: 24.8000
+    active_days: 10
+    repos_not_owned: 10
     not_owned_basenames: 1
-    not_owned_owners: 11
+    not_owned_owners: 10
   "90d":
-    pushes: 1674
+    pushes: 1672
     distinct_repos: 33
-    pushes_per_repo: 50.7273
-    active_days: 60
+    pushes_per_repo: 50.6667
+    active_days: 59
     repos_not_owned: 33
     not_owned_basenames: 1
     not_owned_owners: 33
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 60 active days in 90d — pass"
+  - "activity: 59 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "bb-plugins"
@@ -152,6 +152,6 @@ repos:
 
 # ymichael
 
-1674 pushes across 33 repositories on 60 active days in the last 90 days of public GitHub push activity.
+1672 pushes across 33 repositories on 59 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ymichael

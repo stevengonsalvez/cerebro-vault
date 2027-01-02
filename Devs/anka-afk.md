@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [1, 3, 20, 37, 6, 5, 4, 16, 2, 2, 7, 3, 1]
+pushes_per_week: [0, 3, 23, 37, 3, 6, 3, 16, 3, 1, 7, 3, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 107
+    pushes: 106
     distinct_repos: 16
-    active_days: 41
+    active_days: 40
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 2.6098
-  repo_per_active_day: 0.3902
+  push_per_day: 2.6500
+  repo_per_active_day: 0.4000
   not_owned_ratio: 0.2500
   basename_concentration: 0.1875
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 107
+    pushes: 106
     distinct_repos: 16
-    pushes_per_repo: 6.6875
-    active_days: 41
+    pushes_per_repo: 6.6250
+    active_days: 40
     repos_not_owned: 4
     not_owned_basenames: 3
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "deepseek-fanart-meme-pack"
@@ -155,6 +155,6 @@ repos:
 
 # anka-afk
 
-107 pushes across 16 repositories on 41 active days in the last 90 days of public GitHub push activity.
+106 pushes across 16 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/anka-afk

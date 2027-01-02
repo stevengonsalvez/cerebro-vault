@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [8, 12, 4, 5, 4, 6, 22, 21, 17, 6, 2, 15, 12]
+pushes_per_week: [10, 10, 4, 5, 4, 6, 22, 21, 18, 5, 3, 14, 17]
 windows:
   "7d":
-    pushes: 14
+    pushes: 17
     distinct_repos: 3
-    active_days: 4
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 46
-    distinct_repos: 11
-    active_days: 17
+    pushes: 43
+    distinct_repos: 10
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 134
+    pushes: 139
     distinct_repos: 18
-    active_days: 45
+    active_days: 47
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.9778
-  repo_per_active_day: 0.4000
+  push_per_day: 2.9574
+  repo_per_active_day: 0.3830
   not_owned_ratio: 0.0000
   basename_concentration: 0.0556
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 14
+    pushes: 17
     distinct_repos: 3
-    pushes_per_repo: 4.6667
-    active_days: 4
+    pushes_per_repo: 5.6667
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 46
-    distinct_repos: 11
-    pushes_per_repo: 4.1818
-    active_days: 17
+    pushes: 43
+    distinct_repos: 10
+    pushes_per_repo: 4.3000
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 134
+    pushes: 139
     distinct_repos: 18
-    pushes_per_repo: 7.4444
-    active_days: 45
+    pushes_per_repo: 7.7222
+    active_days: 47
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 45 active days in 90d — pass"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "astrbot_plugin_silence"
@@ -133,6 +133,6 @@ repos:
 
 # Sha1rholder
 
-134 pushes across 18 repositories on 45 active days in the last 90 days of public GitHub push activity.
+139 pushes across 18 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Sha1rholder

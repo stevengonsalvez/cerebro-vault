@@ -10,39 +10,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "06b6387dd3484f1c"
   - "c133b93b912dffd6"
-pushes_per_week: [35, 22, 19, 99, 45, 32, 12, 38, 60, 163, 246, 118, 48]
+pushes_per_week: [36, 22, 22, 110, 37, 29, 7, 41, 57, 172, 250, 132, 55]
 windows:
   "7d":
-    pushes: 53
-    distinct_repos: 12
-    active_days: 6
+    pushes: 71
+    distinct_repos: 14
+    active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 609
-    distinct_repos: 16
-    active_days: 28
+    pushes: 630
+    distinct_repos: 21
+    active_days: 30
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 937
-    distinct_repos: 23
-    active_days: 79
+    pushes: 970
+    distinct_repos: 28
+    active_days: 81
     repos_not_owned: 7
     not_owned_basenames: 6
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 11.8608
-  repo_per_active_day: 0.2911
-  not_owned_ratio: 0.3043
-  basename_concentration: 0.0870
+  push_per_day: 11.9753
+  repo_per_active_day: 0.3457
+  not_owned_ratio: 0.2500
+  basename_concentration: 0.0714
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -51,32 +51,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 53
-    distinct_repos: 12
-    pushes_per_repo: 4.4167
-    active_days: 6
+    pushes: 71
+    distinct_repos: 14
+    pushes_per_repo: 5.0714
+    active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 609
-    distinct_repos: 16
-    pushes_per_repo: 38.0625
-    active_days: 28
+    pushes: 630
+    distinct_repos: 21
+    pushes_per_repo: 30.0000
+    active_days: 30
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 937
-    distinct_repos: 23
-    pushes_per_repo: 40.7391
-    active_days: 79
+    pushes: 970
+    distinct_repos: 28
+    pushes_per_repo: 34.6429
+    active_days: 81
     repos_not_owned: 7
     not_owned_basenames: 6
     not_owned_owners: 5
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 79 active days in 90d — pass"
+  - "activity: 81 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "pi-roam-computer-use"
@@ -138,6 +138,6 @@ repos:
 
 # badlogic
 
-937 pushes across 23 repositories on 79 active days in the last 90 days of public GitHub push activity.
+970 pushes across 28 repositories on 81 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/badlogic

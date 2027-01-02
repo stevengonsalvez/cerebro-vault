@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-28T07:14:08.301901+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "8a70d410b1973fe6"
-pushes_per_week: [23, 5, 6, 10, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+pushes_per_week: [89, 79, 161, 104, 14, 24, 16, 17, 20, 16, 11, 25, 19]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 45
-    distinct_repos: 4
-    active_days: 15
-    repos_not_owned: 2
+    pushes: 24
+    distinct_repos: 2
+    active_days: 5
+    repos_not_owned: 1
     not_owned_basenames: 1
-    not_owned_owners: 2
+    not_owned_owners: 1
+  "30d":
+    pushes: 71
+    distinct_repos: 3
+    active_days: 19
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "90d":
+    pushes: 595
+    distinct_repos: 9
+    active_days: 72
+    repos_not_owned: 5
+    not_owned_basenames: 2
+    not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 3.0000
-  repo_per_active_day: 0.2667
-  not_owned_ratio: 0.5000
-  basename_concentration: 0.7500
+  push_per_day: 8.2639
+  repo_per_active_day: 0.1250
+  not_owned_ratio: 0.5556
+  basename_concentration: 0.5556
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "90d":
-    pushes: 45
-    distinct_repos: 4
-    pushes_per_repo: 11.2500
-    active_days: 15
-    repos_not_owned: 2
+    pushes: 24
+    distinct_repos: 2
+    pushes_per_repo: 12.0000
+    active_days: 5
+    repos_not_owned: 1
     not_owned_basenames: 1
-    not_owned_owners: 2
+    not_owned_owners: 1
+  "30d":
+    pushes: 71
+    distinct_repos: 3
+    pushes_per_repo: 23.6667
+    active_days: 19
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
+  "90d":
+    pushes: 595
+    distinct_repos: 9
+    pushes_per_repo: 66.1111
+    active_days: 72
+    repos_not_owned: 5
+    not_owned_basenames: 2
+    not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 72 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "colibri"
@@ -188,6 +188,6 @@ repos:
 
 # JustVugg
 
-45 pushes across 4 repositories on 15 active days in the last 90 days of public GitHub push activity.
+595 pushes across 9 repositories on 72 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/JustVugg

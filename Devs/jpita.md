@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,24 +17,24 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [3, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 7, 10]
+pushes_per_week: [3, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 6, 21]
 windows:
   "7d":
-    pushes: 10
+    pushes: 21
     distinct_repos: 2
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 17
+    pushes: 28
     distinct_repos: 3
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 21
+    pushes: 32
     distinct_repos: 3
     active_days: 10
     repos_not_owned: 0
@@ -42,7 +42,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.1000
+  push_per_day: 3.2000
   repo_per_active_day: 0.3000
   not_owned_ratio: 0.0000
   basename_concentration: 0.3333
@@ -54,25 +54,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 10
+    pushes: 21
     distinct_repos: 2
-    pushes_per_repo: 5.0000
+    pushes_per_repo: 10.5000
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 17
+    pushes: 28
     distinct_repos: 3
-    pushes_per_repo: 5.6667
+    pushes_per_repo: 9.3333
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 21
+    pushes: 32
     distinct_repos: 3
-    pushes_per_repo: 7.0000
+    pushes_per_repo: 10.6667
     active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -146,6 +146,6 @@ repos:
 
 # jpita
 
-21 pushes across 3 repositories on 10 active days in the last 90 days of public GitHub push activity.
+32 pushes across 3 repositories on 10 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jpita

@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [56, 36, 18, 47, 13, 5, 21, 36, 37, 51, 93, 39, 74]
+pushes_per_week: [59, 30, 25, 40, 13, 5, 28, 28, 39, 61, 86, 57, 66]
 windows:
   "7d":
-    pushes: 83
-    distinct_repos: 13
+    pushes: 80
+    distinct_repos: 10
     active_days: 7
-    repos_not_owned: 5
-    not_owned_basenames: 5
+    repos_not_owned: 4
+    not_owned_basenames: 4
     not_owned_owners: 1
   "30d":
-    pushes: 279
+    pushes: 285
     distinct_repos: 27
     active_days: 30
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 1
   "90d":
-    pushes: 526
+    pushes: 537
     distinct_repos: 37
     active_days: 79
     repos_not_owned: 8
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.6582
+  push_per_day: 6.7975
   repo_per_active_day: 0.4684
   not_owned_ratio: 0.2162
   basename_concentration: 0.0541
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 83
-    distinct_repos: 13
-    pushes_per_repo: 6.3846
+    pushes: 80
+    distinct_repos: 10
+    pushes_per_repo: 8.0000
     active_days: 7
-    repos_not_owned: 5
-    not_owned_basenames: 5
+    repos_not_owned: 4
+    not_owned_basenames: 4
     not_owned_owners: 1
   "30d":
-    pushes: 279
+    pushes: 285
     distinct_repos: 27
-    pushes_per_repo: 10.3333
+    pushes_per_repo: 10.5556
     active_days: 30
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 1
   "90d":
-    pushes: 526
+    pushes: 537
     distinct_repos: 37
-    pushes_per_repo: 14.2162
+    pushes_per_repo: 14.5135
     active_days: 79
     repos_not_owned: 8
     not_owned_basenames: 8
@@ -147,6 +147,6 @@ repos:
 
 # piexian
 
-526 pushes across 37 repositories on 79 active days in the last 90 days of public GitHub push activity.
+537 pushes across 37 repositories on 79 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/piexian

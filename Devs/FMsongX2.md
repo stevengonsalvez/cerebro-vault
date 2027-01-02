@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "359808d7ce0b692e"
-pushes_per_week: [35, 9, 1, 9, 4, 7, 16, 13, 12, 51, 70, 17, 1]
+pushes_per_week: [11, 9, 5, 5, 4, 7, 16, 13, 12, 51, 70, 18, 2]
 windows:
   "7d":
-    pushes: 5
+    pushes: 3
     distinct_repos: 3
     active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 142
+    pushes: 141
     distinct_repos: 34
     active_days: 15
     repos_not_owned: 22
     not_owned_basenames: 22
     not_owned_owners: 1
   "90d":
-    pushes: 245
-    distinct_repos: 47
+    pushes: 223
+    distinct_repos: 45
     active_days: 39
-    repos_not_owned: 27
-    not_owned_basenames: 27
-    not_owned_owners: 3
+    repos_not_owned: 25
+    not_owned_basenames: 25
+    not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 6.2821
-  repo_per_active_day: 1.2051
-  not_owned_ratio: 0.5745
-  basename_concentration: 0.0426
+  push_per_day: 5.7179
+  repo_per_active_day: 1.1538
+  not_owned_ratio: 0.5556
+  basename_concentration: 0.0222
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,29 +49,29 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
+    pushes: 3
     distinct_repos: 3
-    pushes_per_repo: 1.6667
+    pushes_per_repo: 1.0000
     active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 142
+    pushes: 141
     distinct_repos: 34
-    pushes_per_repo: 4.1765
+    pushes_per_repo: 4.1471
     active_days: 15
     repos_not_owned: 22
     not_owned_basenames: 22
     not_owned_owners: 1
   "90d":
-    pushes: 245
-    distinct_repos: 47
-    pushes_per_repo: 5.2128
+    pushes: 223
+    distinct_repos: 45
+    pushes_per_repo: 4.9556
     active_days: 39
-    repos_not_owned: 27
-    not_owned_basenames: 27
-    not_owned_owners: 3
+    repos_not_owned: 25
+    not_owned_basenames: 25
+    not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 39 active days in 90d — pass"
@@ -172,6 +172,6 @@ repos:
 
 # FMsongX2
 
-245 pushes across 47 repositories on 39 active days in the last 90 days of public GitHub push activity.
+223 pushes across 45 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/FMsongX2

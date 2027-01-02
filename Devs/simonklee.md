@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [37, 34, 26, 148, 10, 74, 47, 27, 42, 139, 20, 58, 25]
+pushes_per_week: [47, 24, 30, 151, 3, 82, 45, 23, 46, 134, 25, 56, 28]
 windows:
   "7d":
-    pushes: 36
+    pushes: 32
     distinct_repos: 2
     active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 268
+    pushes: 270
     distinct_repos: 16
     active_days: 30
     repos_not_owned: 15
     not_owned_basenames: 6
     not_owned_owners: 11
   "90d":
-    pushes: 687
+    pushes: 694
     distinct_repos: 24
     active_days: 82
     repos_not_owned: 20
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 16
 automation:
   state: "clear"
-  push_per_day: 8.3780
+  push_per_day: 8.4634
   repo_per_active_day: 0.2927
   not_owned_ratio: 0.8333
   basename_concentration: 0.5833
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 36
+    pushes: 32
     distinct_repos: 2
-    pushes_per_repo: 18.0000
+    pushes_per_repo: 16.0000
     active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 268
+    pushes: 270
     distinct_repos: 16
-    pushes_per_repo: 16.7500
+    pushes_per_repo: 16.8750
     active_days: 30
     repos_not_owned: 15
     not_owned_basenames: 6
     not_owned_owners: 11
   "90d":
-    pushes: 687
+    pushes: 694
     distinct_repos: 24
-    pushes_per_repo: 28.6250
+    pushes_per_repo: 28.9167
     active_days: 82
     repos_not_owned: 20
     not_owned_basenames: 7
@@ -129,6 +129,6 @@ repos:
 
 # simonklee
 
-687 pushes across 24 repositories on 82 active days in the last 90 days of public GitHub push activity.
+694 pushes across 24 repositories on 82 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/simonklee

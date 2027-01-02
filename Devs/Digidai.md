@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [18, 5, 13, 71, 47, 17, 1, 22, 1, 36, 2, 2, 8]
+pushes_per_week: [18, 8, 11, 84, 33, 17, 16, 7, 1, 36, 2, 6, 6]
 windows:
   "7d":
     pushes: 10
     distinct_repos: 6
-    active_days: 6
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 49
+    pushes: 50
     distinct_repos: 9
-    active_days: 10
+    active_days: 9
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 243
-    distinct_repos: 20
+    pushes: 245
+    distinct_repos: 21
     active_days: 41
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 5.9268
-  repo_per_active_day: 0.4878
-  not_owned_ratio: 0.1500
-  basename_concentration: 0.0500
+  push_per_day: 5.9756
+  repo_per_active_day: 0.5122
+  not_owned_ratio: 0.1429
+  basename_concentration: 0.0476
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -52,22 +52,22 @@ facets:
     pushes: 10
     distinct_repos: 6
     pushes_per_repo: 1.6667
-    active_days: 6
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 49
+    pushes: 50
     distinct_repos: 9
-    pushes_per_repo: 5.4444
-    active_days: 10
+    pushes_per_repo: 5.5556
+    active_days: 9
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 243
-    distinct_repos: 20
-    pushes_per_repo: 12.1500
+    pushes: 245
+    distinct_repos: 21
+    pushes_per_repo: 11.6667
     active_days: 41
     repos_not_owned: 3
     not_owned_basenames: 3
@@ -184,6 +184,6 @@ repos:
 
 # Digidai
 
-243 pushes across 20 repositories on 41 active days in the last 90 days of public GitHub push activity.
+245 pushes across 21 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Digidai

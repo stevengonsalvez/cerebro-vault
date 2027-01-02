@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "2d5fceaeaafe1429"
-pushes_per_week: [41, 21, 17, 7, 4, 3, 3, 27, 15, 9, 4, 16, 3]
+pushes_per_week: [27, 21, 15, 8, 4, 2, 3, 29, 14, 10, 3, 16, 2]
 windows:
   "7d":
     pushes: 3
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 170
+    pushes: 154
     distinct_repos: 21
-    active_days: 48
+    active_days: 47
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.5417
-  repo_per_active_day: 0.4375
+  push_per_day: 3.2766
+  repo_per_active_day: 0.4468
   not_owned_ratio: 0.0000
   basename_concentration: 0.0476
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 170
+    pushes: 154
     distinct_repos: 21
-    pushes_per_repo: 8.0952
-    active_days: 48
+    pushes_per_repo: 7.3333
+    active_days: 47
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 48 active days in 90d — pass"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dsh-git-truck"
@@ -129,6 +129,6 @@ repos:
 
 # Nuctori
 
-170 pushes across 21 repositories on 48 active days in the last 90 days of public GitHub push activity.
+154 pushes across 21 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Nuctori

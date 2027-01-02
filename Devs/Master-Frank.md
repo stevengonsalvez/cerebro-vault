@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [3, 5, 35, 0, 4, 0, 1, 2, 0, 4, 1, 1, 0]
+pushes_per_week: [3, 5, 34, 0, 4, 0, 1, 2, 0, 4, 1, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 56
-    distinct_repos: 9
-    active_days: 20
+    pushes: 55
+    distinct_repos: 8
+    active_days: 19
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.8000
-  repo_per_active_day: 0.4500
-  not_owned_ratio: 0.2222
-  basename_concentration: 0.1111
+  push_per_day: 2.8947
+  repo_per_active_day: 0.4211
+  not_owned_ratio: 0.2500
+  basename_concentration: 0.1250
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 56
-    distinct_repos: 9
-    pushes_per_repo: 6.2222
-    active_days: 20
+    pushes: 55
+    distinct_repos: 8
+    pushes_per_repo: 6.8750
+    active_days: 19
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 20 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "FakeYibanAccess"
@@ -136,6 +136,6 @@ repos:
 
 # Master-Frank
 
-56 pushes across 9 repositories on 20 active days in the last 90 days of public GitHub push activity.
+55 pushes across 8 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Master-Frank

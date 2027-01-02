@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "83e0e833f0504fcd"
-pushes_per_week: [16, 12, 32, 12, 2, 9, 17, 8, 3, 60, 12, 8, 2]
+pushes_per_week: [18, 10, 35, 8, 2, 9, 17, 8, 3, 60, 12, 10, 0]
 windows:
   "7d":
-    pushes: 4
+    pushes: 2
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 7
     not_owned_owners: 12
   "90d":
-    pushes: 193
+    pushes: 192
     distinct_repos: 35
-    active_days: 45
+    active_days: 44
     repos_not_owned: 31
     not_owned_basenames: 11
     not_owned_owners: 23
 automation:
   state: "clear"
-  push_per_day: 4.2889
-  repo_per_active_day: 0.7778
+  push_per_day: 4.3636
+  repo_per_active_day: 0.7955
   not_owned_ratio: 0.8857
   basename_concentration: 0.2286
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 4
+    pushes: 2
     distinct_repos: 1
-    pushes_per_repo: 4.0000
-    active_days: 2
+    pushes_per_repo: 2.0000
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 7
     not_owned_owners: 12
   "90d":
-    pushes: 193
+    pushes: 192
     distinct_repos: 35
-    pushes_per_repo: 5.5143
-    active_days: 45
+    pushes_per_repo: 5.4857
+    active_days: 44
     repos_not_owned: 31
     not_owned_basenames: 11
     not_owned_owners: 23
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 45 active days in 90d — pass"
+  - "activity: 44 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "40-questions"
@@ -168,6 +168,6 @@ repos:
 
 # kepano
 
-193 pushes across 35 repositories on 45 active days in the last 90 days of public GitHub push activity.
+192 pushes across 35 repositories on 44 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kepano

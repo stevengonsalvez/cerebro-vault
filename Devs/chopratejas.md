@@ -10,37 +10,37 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "668711a6e1072822"
   - "73468cde177ddae6"
-pushes_per_week: [57, 229, 21, 77, 9, 14, 27, 35, 97, 81, 115, 113, 72]
+pushes_per_week: [231, 60, 50, 44, 8, 31, 10, 36, 111, 75, 169, 52, 96]
 windows:
   "7d":
-    pushes: 74
-    distinct_repos: 8
+    pushes: 98
+    distinct_repos: 9
     active_days: 5
     repos_not_owned: 7
     not_owned_basenames: 1
     not_owned_owners: 7
   "30d":
-    pushes: 435
+    pushes: 430
     distinct_repos: 11
     active_days: 28
     repos_not_owned: 8
     not_owned_basenames: 2
     not_owned_owners: 7
   "90d":
-    pushes: 947
+    pushes: 973
     distinct_repos: 16
-    active_days: 71
+    active_days: 72
     repos_not_owned: 11
     not_owned_basenames: 2
     not_owned_owners: 10
 automation:
   state: "clear"
-  push_per_day: 13.3380
-  repo_per_active_day: 0.2254
+  push_per_day: 13.5139
+  repo_per_active_day: 0.2222
   not_owned_ratio: 0.6875
   basename_concentration: 0.6250
   shapes:
@@ -67,32 +67,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 74
-    distinct_repos: 8
-    pushes_per_repo: 9.2500
+    pushes: 98
+    distinct_repos: 9
+    pushes_per_repo: 10.8889
     active_days: 5
     repos_not_owned: 7
     not_owned_basenames: 1
     not_owned_owners: 7
   "30d":
-    pushes: 435
+    pushes: 430
     distinct_repos: 11
-    pushes_per_repo: 39.5455
+    pushes_per_repo: 39.0909
     active_days: 28
     repos_not_owned: 8
     not_owned_basenames: 2
     not_owned_owners: 7
   "90d":
-    pushes: 947
+    pushes: 973
     distinct_repos: 16
-    pushes_per_repo: 59.1875
-    active_days: 71
+    pushes_per_repo: 60.8125
+    active_days: 72
     repos_not_owned: 11
     not_owned_basenames: 2
     not_owned_owners: 10
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 71 active days in 90d — pass"
+  - "activity: 72 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "tokview"
@@ -157,6 +157,6 @@ repos:
 
 # chopratejas
 
-947 pushes across 16 repositories on 71 active days in the last 90 days of public GitHub push activity.
+973 pushes across 16 repositories on 72 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/chopratejas

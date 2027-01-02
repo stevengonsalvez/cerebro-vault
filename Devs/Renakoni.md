@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [32, 69, 0, 54, 57, 68, 24, 42, 29, 7, 0, 109, 97]
+pushes_per_week: [9, 69, 0, 60, 54, 65, 33, 33, 31, 5, 0, 121, 85]
 windows:
   "7d":
-    pushes: 132
+    pushes: 97
     distinct_repos: 9
-    active_days: 6
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 232
+    pushes: 225
     distinct_repos: 12
-    active_days: 14
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 588
+    pushes: 565
     distinct_repos: 15
-    active_days: 49
+    active_days: 47
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 12.0000
-  repo_per_active_day: 0.3061
+  push_per_day: 12.0213
+  repo_per_active_day: 0.3191
   not_owned_ratio: 0.0000
   basename_concentration: 0.0667
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 132
+    pushes: 97
     distinct_repos: 9
-    pushes_per_repo: 14.6667
-    active_days: 6
+    pushes_per_repo: 10.7778
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 232
+    pushes: 225
     distinct_repos: 12
-    pushes_per_repo: 19.3333
-    active_days: 14
+    pushes_per_repo: 18.7500
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 588
+    pushes: 565
     distinct_repos: 15
-    pushes_per_repo: 39.2000
-    active_days: 49
+    pushes_per_repo: 37.6667
+    active_days: 47
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 49 active days in 90d — pass"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Lowerleaf"
@@ -191,6 +191,6 @@ repos:
 
 # Renakoni
 
-588 pushes across 15 repositories on 49 active days in the last 90 days of public GitHub push activity.
+565 pushes across 15 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Renakoni

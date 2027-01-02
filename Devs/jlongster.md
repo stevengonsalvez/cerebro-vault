@@ -9,37 +9,37 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [42, 95, 119, 178, 24, 33, 41, 15, 100, 55, 165, 44, 62]
+pushes_per_week: [40, 96, 119, 183, 18, 34, 40, 15, 108, 69, 149, 46, 84]
 windows:
   "7d":
-    pushes: 70
-    distinct_repos: 3
+    pushes: 88
+    distinct_repos: 4
     active_days: 7
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    repos_not_owned: 4
+    not_owned_basenames: 4
     not_owned_owners: 1
   "30d":
-    pushes: 416
-    distinct_repos: 12
+    pushes: 430
+    distinct_repos: 13
     active_days: 28
-    repos_not_owned: 10
-    not_owned_basenames: 7
+    repos_not_owned: 11
+    not_owned_basenames: 8
     not_owned_owners: 4
   "90d":
-    pushes: 973
+    pushes: 1001
     distinct_repos: 24
     active_days: 73
-    repos_not_owned: 16
-    not_owned_basenames: 10
+    repos_not_owned: 17
+    not_owned_basenames: 11
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 13.3288
+  push_per_day: 13.7123
   repo_per_active_day: 0.3288
-  not_owned_ratio: 0.6667
+  not_owned_ratio: 0.7083
   basename_concentration: 0.1667
   shapes: []
   shape_evidence: []
@@ -49,28 +49,28 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 70
-    distinct_repos: 3
-    pushes_per_repo: 23.3333
+    pushes: 88
+    distinct_repos: 4
+    pushes_per_repo: 22.0000
     active_days: 7
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    repos_not_owned: 4
+    not_owned_basenames: 4
     not_owned_owners: 1
   "30d":
-    pushes: 416
-    distinct_repos: 12
-    pushes_per_repo: 34.6667
+    pushes: 430
+    distinct_repos: 13
+    pushes_per_repo: 33.0769
     active_days: 28
-    repos_not_owned: 10
-    not_owned_basenames: 7
+    repos_not_owned: 11
+    not_owned_basenames: 8
     not_owned_owners: 4
   "90d":
-    pushes: 973
+    pushes: 1001
     distinct_repos: 24
-    pushes_per_repo: 40.5417
+    pushes_per_repo: 41.7083
     active_days: 73
-    repos_not_owned: 16
-    not_owned_basenames: 10
+    repos_not_owned: 17
+    not_owned_basenames: 11
     not_owned_owners: 7
 reasons:
   - "provenance: 1 vault signal(s) — pass"
@@ -129,6 +129,6 @@ repos:
 
 # jlongster
 
-973 pushes across 24 repositories on 73 active days in the last 90 days of public GitHub push activity.
+1001 pushes across 24 repositories on 73 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/jlongster

@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [13, 6, 6, 15, 17, 12, 0, 0, 0, 2, 42, 121, 119]
+pushes_per_week: [3, 6, 6, 15, 17, 12, 0, 0, 0, 2, 42, 125, 116]
 windows:
   "7d":
     pushes: 119
     distinct_repos: 4
-    active_days: 3
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 284
+    pushes: 285
     distinct_repos: 8
-    active_days: 15
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 353
-    distinct_repos: 14
+    pushes: 344
+    distinct_repos: 13
     active_days: 36
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 9.8056
-  repo_per_active_day: 0.3889
+  push_per_day: 9.5556
+  repo_per_active_day: 0.3611
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0714
+  basename_concentration: 0.0769
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -52,22 +52,22 @@ facets:
     pushes: 119
     distinct_repos: 4
     pushes_per_repo: 29.7500
-    active_days: 3
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 284
+    pushes: 285
     distinct_repos: 8
-    pushes_per_repo: 35.5000
-    active_days: 15
+    pushes_per_repo: 35.6250
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 353
-    distinct_repos: 14
-    pushes_per_repo: 25.2143
+    pushes: 344
+    distinct_repos: 13
+    pushes_per_repo: 26.4615
     active_days: 36
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -129,6 +129,6 @@ repos:
 
 # ryanmiville
 
-353 pushes across 14 repositories on 36 active days in the last 90 days of public GitHub push activity.
+344 pushes across 13 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ryanmiville

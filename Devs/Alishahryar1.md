@@ -10,85 +10,85 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "9d67ce648f6a8919"
-pushes_per_week: [14, 50, 10, 17, 14, 5, 22, 29, 10, 7, 10, 31, 48]
+pushes_per_week: [20, 44, 11, 21, 4, 8, 29, 19, 10, 7, 40, 21, 29]
 windows:
   "7d":
-    pushes: 48
-    distinct_repos: 3
-    active_days: 5
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 42
+    distinct_repos: 1
+    active_days: 6
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 105
+    pushes: 102
     distinct_repos: 5
     active_days: 15
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
   "90d":
-    pushes: 267
-    distinct_repos: 13
+    pushes: 263
+    distinct_repos: 12
     active_days: 49
-    repos_not_owned: 9
+    repos_not_owned: 8
     not_owned_basenames: 1
-    not_owned_owners: 9
+    not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 5.4490
-  repo_per_active_day: 0.2653
-  not_owned_ratio: 0.6923
-  basename_concentration: 0.7692
+  push_per_day: 5.3673
+  repo_per_active_day: 0.2449
+  not_owned_ratio: 0.6667
+  basename_concentration: 0.7500
   shapes:
     - "fork_farm"
   shape_evidence:
-    - "basename concentration 0.7692 (10 of 13 repos share one basename), 9 not owned across 1 basenames"
+    - "basename concentration 0.7500 (9 of 12 repos share one basename), 8 not owned across 1 basenames"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance:
-    checked: 4
-    own_upstream: 4
+    checked: 3
+    own_upstream: 3
     third_party: 0
     no_upstream: 0
-    unresolved: 1
+    unresolved: 2
     truncated: false
     sampled:
       - "binyangzhu000-sudo/free-claude-code"
       - "Engsam1990/free-claude-code"
-      - "Felixkw12/free-claude-code"
       - "FengCi0/free-claude-code"
       - "galkinc/free-claude-code"
+      - "PohpeDJH/free-claude-code"
     upstreams:
       - "Alishahryar1/free-claude-code"
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 48
-    distinct_repos: 3
-    pushes_per_repo: 16.0000
-    active_days: 5
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 42
+    distinct_repos: 1
+    pushes_per_repo: 42.0000
+    active_days: 6
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "30d":
-    pushes: 105
+    pushes: 102
     distinct_repos: 5
-    pushes_per_repo: 21.0000
+    pushes_per_repo: 20.4000
     active_days: 15
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
   "90d":
-    pushes: 267
-    distinct_repos: 13
-    pushes_per_repo: 20.5385
+    pushes: 263
+    distinct_repos: 12
+    pushes_per_repo: 21.9167
     active_days: 49
-    repos_not_owned: 9
+    repos_not_owned: 8
     not_owned_basenames: 1
-    not_owned_owners: 9
+    not_owned_owners: 8
 reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 49 active days in 90d — pass"
@@ -146,6 +146,6 @@ repos:
 
 # Alishahryar1
 
-267 pushes across 13 repositories on 49 active days in the last 90 days of public GitHub push activity.
+263 pushes across 12 repositories on 49 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Alishahryar1

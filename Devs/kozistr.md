@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [81, 20, 35, 23, 2, 0, 0, 0, 0, 2, 22, 7, 9]
+pushes_per_week: [73, 23, 34, 19, 1, 0, 0, 0, 0, 10, 17, 4, 16]
 windows:
   "7d":
-    pushes: 9
+    pushes: 16
     distinct_repos: 2
-    active_days: 3
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 40
+    pushes: 47
     distinct_repos: 2
-    active_days: 12
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 201
+    pushes: 197
     distinct_repos: 6
     active_days: 41
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.9024
+  push_per_day: 4.8049
   repo_per_active_day: 0.1463
   not_owned_ratio: 0.0000
   basename_concentration: 0.1667
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 9
+    pushes: 16
     distinct_repos: 2
-    pushes_per_repo: 4.5000
-    active_days: 3
+    pushes_per_repo: 8.0000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 40
+    pushes: 47
     distinct_repos: 2
-    pushes_per_repo: 20.0000
-    active_days: 12
+    pushes_per_repo: 23.5000
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 201
+    pushes: 197
     distinct_repos: 6
-    pushes_per_repo: 33.5000
+    pushes_per_repo: 32.8333
     active_days: 41
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -190,6 +190,6 @@ repos:
 
 # kozistr
 
-201 pushes across 6 repositories on 41 active days in the last 90 days of public GitHub push activity.
+197 pushes across 6 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kozistr

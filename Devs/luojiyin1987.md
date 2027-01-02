@@ -10,37 +10,37 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "234088bc43763aa2"
   - "4d1450729e6ff44d"
-pushes_per_week: [71, 50, 21, 33, 14, 8, 9, 8, 6, 9, 37, 30, 15]
+pushes_per_week: [69, 48, 20, 32, 14, 8, 9, 8, 7, 12, 42, 22, 19]
 windows:
   "7d":
-    pushes: 17
+    pushes: 19
     distinct_repos: 8
-    active_days: 6
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 95
+    pushes: 99
     distinct_repos: 21
     active_days: 22
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 311
+    pushes: 310
     distinct_repos: 47
-    active_days: 64
+    active_days: 62
     repos_not_owned: 9
     not_owned_basenames: 9
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 4.8594
-  repo_per_active_day: 0.7344
+  push_per_day: 5.0000
+  repo_per_active_day: 0.7581
   not_owned_ratio: 0.1915
   basename_concentration: 0.0426
   shapes: []
@@ -51,32 +51,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 17
+    pushes: 19
     distinct_repos: 8
-    pushes_per_repo: 2.1250
-    active_days: 6
+    pushes_per_repo: 2.3750
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 95
+    pushes: 99
     distinct_repos: 21
-    pushes_per_repo: 4.5238
+    pushes_per_repo: 4.7143
     active_days: 22
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 311
+    pushes: 310
     distinct_repos: 47
-    pushes_per_repo: 6.6170
-    active_days: 64
+    pushes_per_repo: 6.5957
+    active_days: 62
     repos_not_owned: 9
     not_owned_basenames: 9
     not_owned_owners: 4
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 64 active days in 90d — pass"
+  - "activity: 62 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "emoji-cn"
@@ -138,6 +138,6 @@ repos:
 
 # luojiyin1987
 
-311 pushes across 47 repositories on 64 active days in the last 90 days of public GitHub push activity.
+310 pushes across 47 repositories on 62 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/luojiyin1987

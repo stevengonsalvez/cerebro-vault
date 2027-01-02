@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [16, 33, 11, 34, 5, 4, 2, 19, 29, 1, 17, 15, 9]
+pushes_per_week: [18, 37, 6, 34, 5, 3, 3, 20, 28, 15, 2, 15, 21]
 windows:
   "7d":
-    pushes: 10
-    distinct_repos: 5
-    active_days: 4
+    pushes: 21
+    distinct_repos: 11
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 69
-    distinct_repos: 18
-    active_days: 13
+    pushes: 80
+    distinct_repos: 20
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 195
-    distinct_repos: 23
-    active_days: 45
+    pushes: 207
+    distinct_repos: 24
+    active_days: 48
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.3333
-  repo_per_active_day: 0.5111
+  push_per_day: 4.3125
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0435
+  basename_concentration: 0.0417
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 10
-    distinct_repos: 5
-    pushes_per_repo: 2.0000
-    active_days: 4
+    pushes: 21
+    distinct_repos: 11
+    pushes_per_repo: 1.9091
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 69
-    distinct_repos: 18
-    pushes_per_repo: 3.8333
-    active_days: 13
+    pushes: 80
+    distinct_repos: 20
+    pushes_per_repo: 4.0000
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 195
-    distinct_repos: 23
-    pushes_per_repo: 8.4783
-    active_days: 45
+    pushes: 207
+    distinct_repos: 24
+    pushes_per_repo: 8.6250
+    active_days: 48
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 45 active days in 90d — pass"
+  - "activity: 48 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dotfiles"
@@ -148,6 +148,6 @@ repos:
 
 # elithrar
 
-195 pushes across 23 repositories on 45 active days in the last 90 days of public GitHub push activity.
+207 pushes across 24 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/elithrar

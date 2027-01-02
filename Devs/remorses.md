@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [26, 25, 9, 38, 16, 4, 4, 12, 4, 9, 26, 14, 5]
+pushes_per_week: [30, 21, 11, 38, 14, 4, 10, 7, 3, 12, 32, 6, 5]
 windows:
   "7d":
-    pushes: 5
-    distinct_repos: 3
-    active_days: 3
+    pushes: 6
+    distinct_repos: 4
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 192
+    pushes: 193
     distinct_repos: 37
-    active_days: 55
+    active_days: 56
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 3.4909
-  repo_per_active_day: 0.6727
+  push_per_day: 3.4464
+  repo_per_active_day: 0.6607
   not_owned_ratio: 0.1622
   basename_concentration: 0.0541
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
-    distinct_repos: 3
-    pushes_per_repo: 1.6667
-    active_days: 3
+    pushes: 6
+    distinct_repos: 4
+    pushes_per_repo: 1.5000
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 192
+    pushes: 193
     distinct_repos: 37
-    pushes_per_repo: 5.1892
-    active_days: 55
+    pushes_per_repo: 5.2162
+    active_days: 56
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 55 active days in 90d — pass"
+  - "activity: 56 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "kimaki"
@@ -142,6 +142,6 @@ repos:
 
 # remorses
 
-192 pushes across 37 repositories on 55 active days in the last 90 days of public GitHub push activity.
+193 pushes across 37 repositories on 56 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/remorses

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "335e94a0914635a1"
-pushes_per_week: [57, 69, 37, 80, 56, 27, 11, 20, 13, 40, 1, 6, 0]
+pushes_per_week: [44, 69, 44, 85, 44, 27, 17, 14, 14, 39, 1, 6, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 59
-    distinct_repos: 6
-    active_days: 10
-    repos_not_owned: 6
-    not_owned_basenames: 6
+    pushes: 49
+    distinct_repos: 5
+    active_days: 9
+    repos_not_owned: 5
+    not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 417
+    pushes: 404
     distinct_repos: 20
-    active_days: 52
+    active_days: 51
     repos_not_owned: 19
     not_owned_basenames: 19
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 8.0192
-  repo_per_active_day: 0.3846
+  push_per_day: 7.9216
+  repo_per_active_day: 0.3922
   not_owned_ratio: 0.9500
   basename_concentration: 0.0500
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 59
-    distinct_repos: 6
-    pushes_per_repo: 9.8333
-    active_days: 10
-    repos_not_owned: 6
-    not_owned_basenames: 6
+    pushes: 49
+    distinct_repos: 5
+    pushes_per_repo: 9.8000
+    active_days: 9
+    repos_not_owned: 5
+    not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 417
+    pushes: 404
     distinct_repos: 20
-    pushes_per_repo: 20.8500
-    active_days: 52
+    pushes_per_repo: 20.2000
+    active_days: 51
     repos_not_owned: 19
     not_owned_basenames: 19
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 52 active days in 90d — pass"
+  - "activity: 51 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "VisualProgrammingLanguage"
@@ -137,6 +137,6 @@ repos:
 
 # NathanFlurry
 
-417 pushes across 20 repositories on 52 active days in the last 90 days of public GitHub push activity.
+404 pushes across 20 repositories on 51 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/NathanFlurry

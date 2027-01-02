@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [45, 40, 2, 0, 0, 0, 0, 31, 45, 15, 7, 1, 0]
+pushes_per_week: [36, 41, 1, 0, 0, 0, 0, 31, 45, 15, 7, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 37
+    pushes: 23
     distinct_repos: 2
-    active_days: 8
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 186
+    pushes: 177
     distinct_repos: 2
-    active_days: 29
+    active_days: 28
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.4138
-  repo_per_active_day: 0.0690
+  push_per_day: 6.3214
+  repo_per_active_day: 0.0714
   not_owned_ratio: 0.0000
   basename_concentration: 0.5000
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 37
+    pushes: 23
     distinct_repos: 2
-    pushes_per_repo: 18.5000
-    active_days: 8
+    pushes_per_repo: 11.5000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 186
+    pushes: 177
     distinct_repos: 2
-    pushes_per_repo: 93.0000
-    active_days: 29
+    pushes_per_repo: 88.5000
+    active_days: 28
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 29 active days in 90d — pass"
+  - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "wecom-alert-suite"
@@ -136,6 +136,6 @@ repos:
 
 # 99Gaoxiaoqi
 
-186 pushes across 2 repositories on 29 active days in the last 90 days of public GitHub push activity.
+177 pushes across 2 repositories on 28 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/99Gaoxiaoqi

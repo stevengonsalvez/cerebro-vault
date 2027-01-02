@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "ef17663e884139a8"
-pushes_per_week: [53, 60, 49, 56, 26, 20, 24, 26, 30, 37, 34, 33, 30]
+pushes_per_week: [55, 57, 49, 55, 22, 21, 24, 27, 33, 33, 35, 36, 27]
 windows:
   "7d":
-    pushes: 36
+    pushes: 31
     distinct_repos: 7
-    active_days: 7
+    active_days: 6
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 151
+    pushes: 147
     distinct_repos: 17
-    active_days: 29
+    active_days: 28
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 478
+    pushes: 474
     distinct_repos: 32
-    active_days: 88
+    active_days: 87
     repos_not_owned: 10
     not_owned_basenames: 8
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 5.4318
-  repo_per_active_day: 0.3636
+  push_per_day: 5.4483
+  repo_per_active_day: 0.3678
   not_owned_ratio: 0.3125
   basename_concentration: 0.1250
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 36
+    pushes: 31
     distinct_repos: 7
-    pushes_per_repo: 5.1429
-    active_days: 7
+    pushes_per_repo: 4.4286
+    active_days: 6
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 151
+    pushes: 147
     distinct_repos: 17
-    pushes_per_repo: 8.8824
-    active_days: 29
+    pushes_per_repo: 8.6471
+    active_days: 28
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 478
+    pushes: 474
     distinct_repos: 32
-    pushes_per_repo: 14.9375
-    active_days: 88
+    pushes_per_repo: 14.8125
+    active_days: 87
     repos_not_owned: 10
     not_owned_basenames: 8
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 88 active days in 90d — pass"
+  - "activity: 87 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "location-guard-ng"
@@ -159,6 +159,6 @@ repos:
 
 # SukkaW
 
-478 pushes across 32 repositories on 88 active days in the last 90 days of public GitHub push activity.
+474 pushes across 32 repositories on 87 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/SukkaW

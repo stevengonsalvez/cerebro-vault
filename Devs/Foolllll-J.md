@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [3, 2, 8, 11, 1, 2, 3, 4, 9, 5, 14, 17, 14]
+pushes_per_week: [4, 5, 4, 11, 1, 2, 3, 4, 12, 5, 11, 24, 12]
 windows:
   "7d":
-    pushes: 20
+    pushes: 17
     distinct_repos: 2
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 59
+    pushes: 60
     distinct_repos: 12
     active_days: 21
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 93
+    pushes: 98
     distinct_repos: 16
-    active_days: 42
+    active_days: 43
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.2143
-  repo_per_active_day: 0.3810
+  push_per_day: 2.2791
+  repo_per_active_day: 0.3721
   not_owned_ratio: 0.1875
   basename_concentration: 0.0625
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 20
+    pushes: 17
     distinct_repos: 2
-    pushes_per_repo: 10.0000
+    pushes_per_repo: 8.5000
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 59
+    pushes: 60
     distinct_repos: 12
-    pushes_per_repo: 4.9167
+    pushes_per_repo: 5.0000
     active_days: 21
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 93
+    pushes: 98
     distinct_repos: 16
-    pushes_per_repo: 5.8125
-    active_days: 42
+    pushes_per_repo: 6.1250
+    active_days: 43
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 42 active days in 90d — pass"
+  - "activity: 43 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "astrbot_plugin_soushuba"
@@ -129,6 +129,6 @@ repos:
 
 # Foolllll-J
 
-93 pushes across 16 repositories on 42 active days in the last 90 days of public GitHub push activity.
+98 pushes across 16 repositories on 43 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Foolllll-J

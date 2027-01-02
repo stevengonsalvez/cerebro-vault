@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [3, 7, 1, 3, 1, 1, 3, 7, 0, 1, 3, 3, 2]
+pushes_per_week: [2, 6, 1, 3, 1, 1, 3, 7, 0, 1, 3, 3, 2]
 windows:
   "7d":
     pushes: 2
@@ -34,18 +34,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 35
-    distinct_repos: 9
-    active_days: 21
+    pushes: 33
+    distinct_repos: 8
+    active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 1.6667
-  repo_per_active_day: 0.4286
+  push_per_day: 1.6500
+  repo_per_active_day: 0.4000
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1111
+  basename_concentration: 0.1250
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -70,16 +70,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 35
-    distinct_repos: 9
-    pushes_per_repo: 3.8889
-    active_days: 21
+    pushes: 33
+    distinct_repos: 8
+    pushes_per_repo: 4.1250
+    active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 6 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "bevy_shadertoy"
@@ -134,6 +134,6 @@ repos:
 
 # rectalogic
 
-35 pushes across 9 repositories on 21 active days in the last 90 days of public GitHub push activity.
+33 pushes across 8 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rectalogic

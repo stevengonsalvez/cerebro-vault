@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [9, 9, 0, 4, 4, 2, 1, 1, 11, 14, 3, 16, 34]
+pushes_per_week: [12, 6, 1, 3, 4, 2, 1, 3, 16, 7, 3, 28, 28]
 windows:
   "7d":
-    pushes: 46
+    pushes: 40
     distinct_repos: 4
-    active_days: 7
+    active_days: 6
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 71
-    distinct_repos: 11
-    active_days: 16
-    repos_not_owned: 4
-    not_owned_basenames: 4
-    not_owned_owners: 2
+    pushes: 74
+    distinct_repos: 9
+    active_days: 14
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 1
   "90d":
-    pushes: 108
+    pushes: 114
     distinct_repos: 21
     active_days: 34
     repos_not_owned: 7
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 3.1765
+  push_per_day: 3.3529
   repo_per_active_day: 0.6176
   not_owned_ratio: 0.3333
   basename_concentration: 0.0476
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 46
+    pushes: 40
     distinct_repos: 4
-    pushes_per_repo: 11.5000
-    active_days: 7
+    pushes_per_repo: 10.0000
+    active_days: 6
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 71
-    distinct_repos: 11
-    pushes_per_repo: 6.4545
-    active_days: 16
-    repos_not_owned: 4
-    not_owned_basenames: 4
-    not_owned_owners: 2
+    pushes: 74
+    distinct_repos: 9
+    pushes_per_repo: 8.2222
+    active_days: 14
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 1
   "90d":
-    pushes: 108
+    pushes: 114
     distinct_repos: 21
-    pushes_per_repo: 5.1429
+    pushes_per_repo: 5.4286
     active_days: 34
     repos_not_owned: 7
     not_owned_basenames: 7
@@ -129,6 +129,6 @@ repos:
 
 # garvit-arora
 
-108 pushes across 21 repositories on 34 active days in the last 90 days of public GitHub push activity.
+114 pushes across 21 repositories on 34 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/garvit-arora

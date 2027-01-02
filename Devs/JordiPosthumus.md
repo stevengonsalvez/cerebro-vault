@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [3, 29, 7, 3, 4, 1, 0, 0, 83, 21, 5, 7, 29]
+pushes_per_week: [3, 29, 7, 3, 5, 0, 0, 0, 86, 18, 8, 4, 33]
 windows:
   "7d":
-    pushes: 29
+    pushes: 33
     distinct_repos: 5
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 75
+    pushes: 73
     distinct_repos: 11
-    active_days: 19
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 192
+    pushes: 196
     distinct_repos: 15
     active_days: 33
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 5.8182
+  push_per_day: 5.9394
   repo_per_active_day: 0.4545
   not_owned_ratio: 0.0000
   basename_concentration: 0.0667
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 29
+    pushes: 33
     distinct_repos: 5
-    pushes_per_repo: 5.8000
+    pushes_per_repo: 6.6000
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 75
+    pushes: 73
     distinct_repos: 11
-    pushes_per_repo: 6.8182
-    active_days: 19
+    pushes_per_repo: 6.6364
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 192
+    pushes: 196
     distinct_repos: 15
-    pushes_per_repo: 12.8000
+    pushes_per_repo: 13.0667
     active_days: 33
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -133,6 +133,6 @@ repos:
 
 # JordiPosthumus
 
-192 pushes across 15 repositories on 33 active days in the last 90 days of public GitHub push activity.
+196 pushes across 15 repositories on 33 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/JordiPosthumus

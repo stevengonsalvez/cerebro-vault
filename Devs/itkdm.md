@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [67, 5, 0, 3, 1, 0, 0, 4, 1, 0, 0, 0, 1]
+pushes_per_week: [33, 0, 0, 3, 1, 0, 0, 5, 0, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 1
@@ -30,18 +30,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 82
-    distinct_repos: 8
-    active_days: 12
+    pushes: 43
+    distinct_repos: 6
+    active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.8333
-  repo_per_active_day: 0.6667
+  push_per_day: 3.9091
+  repo_per_active_day: 0.5455
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1250
+  basename_concentration: 0.1667
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 82
-    distinct_repos: 8
-    pushes_per_repo: 10.2500
-    active_days: 12
+    pushes: 43
+    distinct_repos: 6
+    pushes_per_repo: 7.1667
+    active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 12 active days in 90d — pass"
+  - "activity: 11 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "open-lab-components"
@@ -135,6 +135,6 @@ repos:
 
 # itkdm
 
-82 pushes across 8 repositories on 12 active days in the last 90 days of public GitHub push activity.
+43 pushes across 6 repositories on 11 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/itkdm

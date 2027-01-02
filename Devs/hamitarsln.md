@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [0, 33, 2, 7, 0, 0, 0, 0, 11, 0, 10, 0, 19]
+pushes_per_week: [0, 33, 2, 7, 0, 0, 0, 0, 11, 0, 10, 0, 20]
 windows:
   "7d":
-    pushes: 19
+    pushes: 20
     distinct_repos: 5
-    active_days: 3
+    active_days: 4
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
     pushes: 39
     distinct_repos: 8
-    active_days: 7
+    active_days: 8
     repos_not_owned: 6
     not_owned_basenames: 5
     not_owned_owners: 3
   "90d":
-    pushes: 82
+    pushes: 83
     distinct_repos: 13
-    active_days: 18
+    active_days: 19
     repos_not_owned: 9
     not_owned_basenames: 8
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 4.5556
-  repo_per_active_day: 0.7222
+  push_per_day: 4.3684
+  repo_per_active_day: 0.6842
   not_owned_ratio: 0.6923
   basename_concentration: 0.1538
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 19
+    pushes: 20
     distinct_repos: 5
-    pushes_per_repo: 3.8000
-    active_days: 3
+    pushes_per_repo: 4.0000
+    active_days: 4
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
@@ -60,21 +60,21 @@ facets:
     pushes: 39
     distinct_repos: 8
     pushes_per_repo: 4.8750
-    active_days: 7
+    active_days: 8
     repos_not_owned: 6
     not_owned_basenames: 5
     not_owned_owners: 3
   "90d":
-    pushes: 82
+    pushes: 83
     distinct_repos: 13
-    pushes_per_repo: 6.3077
-    active_days: 18
+    pushes_per_repo: 6.3846
+    active_days: 19
     repos_not_owned: 9
     not_owned_basenames: 8
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 18 active days in 90d — pass"
+  - "activity: 19 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "agent-terminal"
@@ -142,6 +142,6 @@ repos:
 
 # hamitarsln
 
-82 pushes across 13 repositories on 18 active days in the last 90 days of public GitHub push activity.
+83 pushes across 13 repositories on 19 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/hamitarsln

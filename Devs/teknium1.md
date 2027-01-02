@@ -11,45 +11,45 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
   - "ec2b8bd43eefd65f"
-pushes_per_week: [746, 559, 671, 944, 344, 1035, 287, 317, 763, 1071, 1446, 946, 1192]
+pushes_per_week: [728, 577, 683, 850, 353, 1080, 225, 372, 792, 1138, 1616, 699, 1358]
 windows:
   "7d":
-    pushes: 1277
-    distinct_repos: 78
+    pushes: 1373
+    distinct_repos: 79
     active_days: 7
-    repos_not_owned: 77
+    repos_not_owned: 78
     not_owned_basenames: 6
-    not_owned_owners: 73
+    not_owned_owners: 74
   "30d":
-    pushes: 4959
-    distinct_repos: 396
+    pushes: 4974
+    distinct_repos: 356
     active_days: 30
-    repos_not_owned: 394
-    not_owned_basenames: 15
-    not_owned_owners: 388
+    repos_not_owned: 354
+    not_owned_basenames: 14
+    not_owned_owners: 348
   "90d":
-    pushes: 10321
-    distinct_repos: 974
+    pushes: 10471
+    distinct_repos: 978
     active_days: 90
-    repos_not_owned: 972
+    repos_not_owned: 976
     not_owned_basenames: 33
-    not_owned_owners: 948
+    not_owned_owners: 952
 automation:
   state: "clear"
-  push_per_day: 114.6778
-  repo_per_active_day: 10.8222
-  not_owned_ratio: 0.9979
-  basename_concentration: 0.8953
+  push_per_day: 116.3444
+  repo_per_active_day: 10.8667
+  not_owned_ratio: 0.9980
+  basename_concentration: 0.8947
   shapes:
     - "high_push_rate"
     - "fork_farm_third_party"
   shape_evidence:
-    - "114.68 pushes per active day over 90d (10321 pushes / 90 active days), above the 15 review line"
-    - "basename concentration 0.8953 (872 of 974 repos share one basename), 972 not owned across 33 basenames — 5 of 5 sampled repos resolved; 5 fork somebody else's repo; upstreams: NousResearch/hermes-agent"
+    - "116.34 pushes per active day over 90d (10471 pushes / 90 active days), above the 15 review line"
+    - "basename concentration 0.8947 (875 of 978 repos share one basename), 976 not owned across 33 basenames — 5 of 5 sampled repos resolved; 5 fork somebody else's repo; upstreams: NousResearch/hermes-agent"
   cleared_by: "e01-builder"
   cleared_on: "2026-08-26"
   fork_provenance:
@@ -60,39 +60,39 @@ automation:
     unresolved: 0
     truncated: false
     sampled:
-      - "Agenziamaia/hermes-agent"
-      - "AgileIndustrialComplex/hermes-agent"
-      - "Arkanji/hermes-agent"
-      - "Audiofool934/hermes-agent"
-      - "AvrahamAdvisory/hermes-agent"
+      - "AlexanderLiteplo/hermes-agent"
+      - "Alexbob0/hermes-agent"
+      - "BearHuddleston/hermes-agent"
+      - "camerondwills/hermes-agent"
+      - "ElSerda/hermes-agent"
     upstreams:
       - "NousResearch/hermes-agent"
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1277
-    distinct_repos: 78
-    pushes_per_repo: 16.3718
+    pushes: 1373
+    distinct_repos: 79
+    pushes_per_repo: 17.3797
     active_days: 7
-    repos_not_owned: 77
+    repos_not_owned: 78
     not_owned_basenames: 6
-    not_owned_owners: 73
+    not_owned_owners: 74
   "30d":
-    pushes: 4959
-    distinct_repos: 396
-    pushes_per_repo: 12.5227
+    pushes: 4974
+    distinct_repos: 356
+    pushes_per_repo: 13.9719
     active_days: 30
-    repos_not_owned: 394
-    not_owned_basenames: 15
-    not_owned_owners: 388
+    repos_not_owned: 354
+    not_owned_basenames: 14
+    not_owned_owners: 348
   "90d":
-    pushes: 10321
-    distinct_repos: 974
-    pushes_per_repo: 10.5965
+    pushes: 10471
+    distinct_repos: 978
+    pushes_per_repo: 10.7065
     active_days: 90
-    repos_not_owned: 972
+    repos_not_owned: 976
     not_owned_basenames: 33
-    not_owned_owners: 948
+    not_owned_owners: 952
 reasons:
   - "provenance: 2 vault signal(s) — pass"
   - "activity: 90 active days in 90d — pass"
@@ -152,6 +152,6 @@ repos:
 
 # teknium1
 
-10321 pushes across 974 repositories on 90 active days in the last 90 days of public GitHub push activity.
+10471 pushes across 978 repositories on 90 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/teknium1

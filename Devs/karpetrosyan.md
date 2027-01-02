@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "1be978947e68d1f2"
-pushes_per_week: [14, 10, 23, 9, 9, 1, 4, 1, 3, 4, 11, 11, 11]
+pushes_per_week: [12, 12, 21, 8, 8, 1, 5, 0, 5, 4, 13, 11, 7]
 windows:
   "7d":
     pushes: 11
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 40
+    pushes: 37
     distinct_repos: 4
-    active_days: 20
+    active_days: 19
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 111
-    distinct_repos: 6
-    active_days: 49
+    pushes: 107
+    distinct_repos: 5
+    active_days: 48
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.2653
-  repo_per_active_day: 0.1224
-  not_owned_ratio: 0.5000
-  basename_concentration: 0.1667
+  push_per_day: 2.2292
+  repo_per_active_day: 0.1042
+  not_owned_ratio: 0.6000
+  basename_concentration: 0.2000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 40
+    pushes: 37
     distinct_repos: 4
-    pushes_per_repo: 10.0000
-    active_days: 20
+    pushes_per_repo: 9.2500
+    active_days: 19
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 111
-    distinct_repos: 6
-    pushes_per_repo: 18.5000
-    active_days: 49
+    pushes: 107
+    distinct_repos: 5
+    pushes_per_repo: 21.4000
+    active_days: 48
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 49 active days in 90d — pass"
+  - "activity: 48 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "http-snapshot"
@@ -150,6 +150,6 @@ repos:
 
 # karpetrosyan
 
-111 pushes across 6 repositories on 49 active days in the last 90 days of public GitHub push activity.
+107 pushes across 5 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/karpetrosyan

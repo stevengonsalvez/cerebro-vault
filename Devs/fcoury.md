@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "0388a4f55f4206c8"
   - "04567b42b2d69636"
@@ -71,35 +71,35 @@ provenance:
   - "f810fa430d585988"
   - "f8edf485bd740dbb"
   - "fdbc306787800d20"
-pushes_per_week: [5, 38, 63, 6, 13, 11, 0, 3, 21, 16, 35, 122, 42]
+pushes_per_week: [5, 46, 55, 7, 16, 7, 0, 3, 21, 24, 27, 146, 50]
 windows:
   "7d":
-    pushes: 81
+    pushes: 58
     distinct_repos: 10
-    active_days: 6
+    active_days: 7
     repos_not_owned: 7
-    not_owned_basenames: 7
-    not_owned_owners: 1
+    not_owned_basenames: 6
+    not_owned_owners: 2
   "30d":
-    pushes: 225
+    pushes: 250
     distinct_repos: 14
-    active_days: 23
+    active_days: 24
     repos_not_owned: 9
     not_owned_basenames: 8
     not_owned_owners: 2
   "90d":
-    pushes: 375
-    distinct_repos: 22
-    active_days: 54
-    repos_not_owned: 10
+    pushes: 407
+    distinct_repos: 23
+    active_days: 56
+    repos_not_owned: 11
     not_owned_basenames: 9
-    not_owned_owners: 3
+    not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 6.9444
-  repo_per_active_day: 0.4074
-  not_owned_ratio: 0.4545
-  basename_concentration: 0.0909
+  push_per_day: 7.2679
+  repo_per_active_day: 0.4107
+  not_owned_ratio: 0.4783
+  basename_concentration: 0.1304
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -108,32 +108,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 81
+    pushes: 58
     distinct_repos: 10
-    pushes_per_repo: 8.1000
-    active_days: 6
+    pushes_per_repo: 5.8000
+    active_days: 7
     repos_not_owned: 7
-    not_owned_basenames: 7
-    not_owned_owners: 1
+    not_owned_basenames: 6
+    not_owned_owners: 2
   "30d":
-    pushes: 225
+    pushes: 250
     distinct_repos: 14
-    pushes_per_repo: 16.0714
-    active_days: 23
+    pushes_per_repo: 17.8571
+    active_days: 24
     repos_not_owned: 9
     not_owned_basenames: 8
     not_owned_owners: 2
   "90d":
-    pushes: 375
-    distinct_repos: 22
-    pushes_per_repo: 17.0455
-    active_days: 54
-    repos_not_owned: 10
+    pushes: 407
+    distinct_repos: 23
+    pushes_per_repo: 17.6957
+    active_days: 56
+    repos_not_owned: 11
     not_owned_basenames: 9
-    not_owned_owners: 3
+    not_owned_owners: 4
 reasons:
   - "provenance: 60 vault signal(s) — pass"
-  - "activity: 54 active days in 90d — pass"
+  - "activity: 56 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "waku-website"
@@ -206,6 +206,6 @@ repos:
 
 # fcoury
 
-375 pushes across 22 repositories on 54 active days in the last 90 days of public GitHub push activity.
+407 pushes across 23 repositories on 56 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/fcoury

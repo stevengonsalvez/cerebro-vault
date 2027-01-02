@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "50b9cd6dfa9f75d1"
   - "939f60d749009d51"
-pushes_per_week: [21, 6, 2, 1, 0, 0, 0, 0, 0, 2, 1, 9, 8]
+pushes_per_week: [10, 5, 2, 1, 0, 0, 0, 0, 0, 2, 1, 14, 3]
 windows:
   "7d":
     pushes: 8
@@ -30,18 +30,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 50
-    distinct_repos: 10
-    active_days: 19
+    pushes: 38
+    distinct_repos: 8
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.6316
-  repo_per_active_day: 0.5263
+  push_per_day: 2.1111
+  repo_per_active_day: 0.4444
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1000
+  basename_concentration: 0.1250
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 50
-    distinct_repos: 10
-    pushes_per_repo: 5.0000
-    active_days: 19
+    pushes: 38
+    distinct_repos: 8
+    pushes_per_repo: 4.7500
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "mini-verl"
@@ -205,6 +205,6 @@ repos:
 
 # DaoyuanLi2816
 
-50 pushes across 10 repositories on 19 active days in the last 90 days of public GitHub push activity.
+38 pushes across 8 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/DaoyuanLi2816

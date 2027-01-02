@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "ae05babd8ff3098f"
-pushes_per_week: [3, 37, 20, 56, 35, 1, 13, 27, 8, 4, 44, 26, 84]
+pushes_per_week: [3, 37, 20, 88, 3, 1, 13, 27, 8, 4, 44, 28, 91]
 windows:
   "7d":
-    pushes: 85
+    pushes: 93
     distinct_repos: 19
     active_days: 7
     repos_not_owned: 13
     not_owned_basenames: 13
-    not_owned_owners: 7
+    not_owned_owners: 6
   "30d":
-    pushes: 161
-    distinct_repos: 25
+    pushes: 167
+    distinct_repos: 26
     active_days: 18
-    repos_not_owned: 14
-    not_owned_basenames: 14
-    not_owned_owners: 7
-  "90d":
-    pushes: 358
-    distinct_repos: 30
-    active_days: 40
     repos_not_owned: 15
     not_owned_basenames: 15
+    not_owned_owners: 7
+  "90d":
+    pushes: 367
+    distinct_repos: 31
+    active_days: 41
+    repos_not_owned: 16
+    not_owned_basenames: 16
     not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 8.9500
-  repo_per_active_day: 0.7500
-  not_owned_ratio: 0.5000
-  basename_concentration: 0.0333
+  push_per_day: 8.9512
+  repo_per_active_day: 0.7561
+  not_owned_ratio: 0.5161
+  basename_concentration: 0.0323
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 85
+    pushes: 93
     distinct_repos: 19
-    pushes_per_repo: 4.4737
+    pushes_per_repo: 4.8947
     active_days: 7
     repos_not_owned: 13
     not_owned_basenames: 13
-    not_owned_owners: 7
+    not_owned_owners: 6
   "30d":
-    pushes: 161
-    distinct_repos: 25
-    pushes_per_repo: 6.4400
+    pushes: 167
+    distinct_repos: 26
+    pushes_per_repo: 6.4231
     active_days: 18
-    repos_not_owned: 14
-    not_owned_basenames: 14
-    not_owned_owners: 7
-  "90d":
-    pushes: 358
-    distinct_repos: 30
-    pushes_per_repo: 11.9333
-    active_days: 40
     repos_not_owned: 15
     not_owned_basenames: 15
+    not_owned_owners: 7
+  "90d":
+    pushes: 367
+    distinct_repos: 31
+    pushes_per_repo: 11.8387
+    active_days: 41
+    repos_not_owned: 16
+    not_owned_basenames: 16
     not_owned_owners: 8
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 40 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "rabbitsdr-app"
@@ -157,6 +157,6 @@ repos:
 
 # lgibelli
 
-358 pushes across 30 repositories on 40 active days in the last 90 days of public GitHub push activity.
+367 pushes across 31 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/lgibelli

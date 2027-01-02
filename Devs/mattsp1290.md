@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [26, 25, 71, 98, 29, 54, 173, 19, 147, 114, 61, 46, 24]
+pushes_per_week: [17, 26, 85, 97, 18, 82, 150, 9, 165, 115, 83, 6, 30]
 windows:
   "7d":
-    pushes: 24
-    distinct_repos: 9
-    active_days: 5
+    pushes: 30
+    distinct_repos: 11
+    active_days: 6
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "30d":
-    pushes: 387
+    pushes: 326
     distinct_repos: 21
-    active_days: 22
+    active_days: 23
     repos_not_owned: 12
     not_owned_basenames: 12
     not_owned_owners: 4
   "90d":
-    pushes: 887
-    distinct_repos: 46
-    active_days: 73
+    pushes: 883
+    distinct_repos: 45
+    active_days: 74
     repos_not_owned: 12
     not_owned_basenames: 12
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 12.1507
-  repo_per_active_day: 0.6301
-  not_owned_ratio: 0.2609
-  basename_concentration: 0.0435
+  push_per_day: 11.9324
+  repo_per_active_day: 0.6081
+  not_owned_ratio: 0.2667
+  basename_concentration: 0.0444
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 24
-    distinct_repos: 9
-    pushes_per_repo: 2.6667
-    active_days: 5
+    pushes: 30
+    distinct_repos: 11
+    pushes_per_repo: 2.7273
+    active_days: 6
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "30d":
-    pushes: 387
+    pushes: 326
     distinct_repos: 21
-    pushes_per_repo: 18.4286
-    active_days: 22
+    pushes_per_repo: 15.5238
+    active_days: 23
     repos_not_owned: 12
     not_owned_basenames: 12
     not_owned_owners: 4
   "90d":
-    pushes: 887
-    distinct_repos: 46
-    pushes_per_repo: 19.2826
-    active_days: 73
+    pushes: 883
+    distinct_repos: 45
+    pushes_per_repo: 19.6222
+    active_days: 74
     repos_not_owned: 12
     not_owned_basenames: 12
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 73 active days in 90d — pass"
+  - "activity: 74 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Acid-Generator"
@@ -129,6 +129,6 @@ repos:
 
 # mattsp1290
 
-887 pushes across 46 repositories on 73 active days in the last 90 days of public GitHub push activity.
+883 pushes across 45 repositories on 74 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mattsp1290

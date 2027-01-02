@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [5, 7, 5, 5, 6, 7, 6, 5, 38, 58, 21, 19, 0]
+pushes_per_week: [6, 5, 6, 4, 6, 7, 6, 6, 37, 60, 20, 18, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 127
+    pushes: 115
     distinct_repos: 6
-    active_days: 21
+    active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 182
+    pushes: 181
     distinct_repos: 10
-    active_days: 50
+    active_days: 49
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.6400
-  repo_per_active_day: 0.2000
+  push_per_day: 3.6939
+  repo_per_active_day: 0.2041
   not_owned_ratio: 0.1000
   basename_concentration: 0.2000
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 127
+    pushes: 115
     distinct_repos: 6
-    pushes_per_repo: 21.1667
-    active_days: 21
+    pushes_per_repo: 19.1667
+    active_days: 20
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 182
+    pushes: 181
     distinct_repos: 10
-    pushes_per_repo: 18.2000
-    active_days: 50
+    pushes_per_repo: 18.1000
+    active_days: 49
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 50 active days in 90d — pass"
+  - "activity: 49 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "smith-agent"
@@ -129,6 +129,6 @@ repos:
 
 # plaflamme
 
-182 pushes across 10 repositories on 50 active days in the last 90 days of public GitHub push activity.
+181 pushes across 10 repositories on 49 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/plaflamme

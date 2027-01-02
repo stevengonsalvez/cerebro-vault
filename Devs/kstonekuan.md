@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "c5d31b731e2b133d"
-pushes_per_week: [16, 7, 4, 34, 6, 9, 41, 126, 36, 223, 254, 34, 84]
+pushes_per_week: [11, 8, 2, 34, 6, 10, 45, 134, 28, 257, 231, 49, 65]
 windows:
   "7d":
-    pushes: 86
+    pushes: 93
     distinct_repos: 7
     active_days: 7
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 1
   "30d":
-    pushes: 615
+    pushes: 611
     distinct_repos: 19
-    active_days: 28
+    active_days: 27
     repos_not_owned: 15
     not_owned_basenames: 12
     not_owned_owners: 4
   "90d":
-    pushes: 874
+    pushes: 880
     distinct_repos: 20
-    active_days: 64
+    active_days: 63
     repos_not_owned: 16
     not_owned_basenames: 13
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 13.6562
-  repo_per_active_day: 0.3125
+  push_per_day: 13.9683
+  repo_per_active_day: 0.3175
   not_owned_ratio: 0.8000
   basename_concentration: 0.1500
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 86
+    pushes: 93
     distinct_repos: 7
-    pushes_per_repo: 12.2857
+    pushes_per_repo: 13.2857
     active_days: 7
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 1
   "30d":
-    pushes: 615
+    pushes: 611
     distinct_repos: 19
-    pushes_per_repo: 32.3684
-    active_days: 28
+    pushes_per_repo: 32.1579
+    active_days: 27
     repos_not_owned: 15
     not_owned_basenames: 12
     not_owned_owners: 4
   "90d":
-    pushes: 874
+    pushes: 880
     distinct_repos: 20
-    pushes_per_repo: 43.7000
-    active_days: 64
+    pushes_per_repo: 44.0000
+    active_days: 63
     repos_not_owned: 16
     not_owned_basenames: 13
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 64 active days in 90d — pass"
+  - "activity: 63 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "tambourine-voice"
@@ -151,6 +151,6 @@ repos:
 
 # kstonekuan
 
-874 pushes across 20 repositories on 64 active days in the last 90 days of public GitHub push activity.
+880 pushes across 20 repositories on 63 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kstonekuan

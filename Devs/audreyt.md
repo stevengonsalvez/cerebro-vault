@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [28, 27, 11, 40, 24, 3, 11, 14, 7, 47, 25, 34, 38]
+pushes_per_week: [32, 20, 15, 41, 18, 4, 13, 12, 7, 54, 19, 39, 40]
 windows:
   "7d":
-    pushes: 38
+    pushes: 45
     distinct_repos: 16
-    active_days: 5
+    active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 145
+    pushes: 154
     distinct_repos: 34
-    active_days: 25
+    active_days: 27
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 309
+    pushes: 314
     distinct_repos: 48
-    active_days: 64
+    active_days: 65
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 4.8281
-  repo_per_active_day: 0.7500
+  push_per_day: 4.8308
+  repo_per_active_day: 0.7385
   not_owned_ratio: 0.1667
   basename_concentration: 0.0417
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 38
+    pushes: 45
     distinct_repos: 16
-    pushes_per_repo: 2.3750
-    active_days: 5
+    pushes_per_repo: 2.8125
+    active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 145
+    pushes: 154
     distinct_repos: 34
-    pushes_per_repo: 4.2647
-    active_days: 25
+    pushes_per_repo: 4.5294
+    active_days: 27
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 309
+    pushes: 314
     distinct_repos: 48
-    pushes_per_repo: 6.4375
-    active_days: 64
+    pushes_per_repo: 6.5417
+    active_days: 65
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 64 active days in 90d — pass"
+  - "activity: 65 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ethercalc"
@@ -140,6 +140,6 @@ repos:
 
 # audreyt
 
-309 pushes across 48 repositories on 64 active days in the last 90 days of public GitHub push activity.
+314 pushes across 48 repositories on 65 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/audreyt

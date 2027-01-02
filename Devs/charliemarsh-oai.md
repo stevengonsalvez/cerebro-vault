@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "0388a4f55f4206c8"
   - "04567b42b2d69636"
@@ -71,7 +71,7 @@ provenance:
   - "f810fa430d585988"
   - "f8edf485bd740dbb"
   - "fdbc306787800d20"
-pushes_per_week: [2, 6, 1, 0, 65, 8, 26, 14, 10, 0, 0, 0, 0]
+pushes_per_week: [7, 0, 1, 0, 71, 2, 26, 14, 10, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -88,16 +88,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 132
+    pushes: 131
     distinct_repos: 9
-    active_days: 18
+    active_days: 17
     repos_not_owned: 7
     not_owned_basenames: 6
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 7.3333
-  repo_per_active_day: 0.5000
+  push_per_day: 7.7059
+  repo_per_active_day: 0.5294
   not_owned_ratio: 0.7778
   basename_concentration: 0.2222
   shapes: []
@@ -124,22 +124,22 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 132
+    pushes: 131
     distinct_repos: 9
-    pushes_per_repo: 14.6667
-    active_days: 18
+    pushes_per_repo: 14.5556
+    active_days: 17
     repos_not_owned: 7
     not_owned_basenames: 6
     not_owned_owners: 3
 reasons:
   - "provenance: 60 vault signal(s) — pass"
-  - "activity: 18 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos: []
 ---
 
 # charliemarsh-oai
 
-132 pushes across 9 repositories on 18 active days in the last 90 days of public GitHub push activity.
+131 pushes across 9 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/charliemarsh-oai

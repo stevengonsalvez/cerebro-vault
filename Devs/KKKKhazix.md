@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "223708bc50ca802e"
-pushes_per_week: [61, 12, 18, 10, 66, 47, 35, 49, 25, 61, 43, 45, 36]
+pushes_per_week: [58, 20, 12, 15, 65, 41, 39, 46, 28, 55, 44, 65, 15]
 windows:
   "7d":
-    pushes: 37
-    distinct_repos: 6
-    active_days: 6
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
+    pushes: 31
+    distinct_repos: 4
+    active_days: 5
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 196
-    distinct_repos: 15
-    active_days: 28
-    repos_not_owned: 11
+    pushes: 188
+    distinct_repos: 14
+    active_days: 27
+    repos_not_owned: 10
     not_owned_basenames: 2
     not_owned_owners: 10
   "90d":
-    pushes: 508
+    pushes: 503
     distinct_repos: 40
-    active_days: 80
+    active_days: 79
     repos_not_owned: 34
     not_owned_basenames: 4
     not_owned_owners: 33
 automation:
   state: "clear"
-  push_per_day: 6.3500
-  repo_per_active_day: 0.5000
+  push_per_day: 6.3671
+  repo_per_active_day: 0.5063
   not_owned_ratio: 0.8500
   basename_concentration: 0.4250
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 37
-    distinct_repos: 6
-    pushes_per_repo: 6.1667
-    active_days: 6
-    repos_not_owned: 2
-    not_owned_basenames: 2
-    not_owned_owners: 2
+    pushes: 31
+    distinct_repos: 4
+    pushes_per_repo: 7.7500
+    active_days: 5
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 196
-    distinct_repos: 15
-    pushes_per_repo: 13.0667
-    active_days: 28
-    repos_not_owned: 11
+    pushes: 188
+    distinct_repos: 14
+    pushes_per_repo: 13.4286
+    active_days: 27
+    repos_not_owned: 10
     not_owned_basenames: 2
     not_owned_owners: 10
   "90d":
-    pushes: 508
+    pushes: 503
     distinct_repos: 40
-    pushes_per_repo: 12.7000
-    active_days: 80
+    pushes_per_repo: 12.5750
+    active_days: 79
     repos_not_owned: 34
     not_owned_basenames: 4
     not_owned_owners: 33
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 80 active days in 90d — pass"
+  - "activity: 79 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "khazix-skills"
@@ -149,6 +149,6 @@ repos:
 
 # KKKKhazix
 
-508 pushes across 40 repositories on 80 active days in the last 90 days of public GitHub push activity.
+503 pushes across 40 repositories on 79 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/KKKKhazix

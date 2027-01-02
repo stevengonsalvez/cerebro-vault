@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,33 +17,33 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [5, 0, 0, 0, 0, 0, 0, 0, 2, 7, 13, 20, 4]
+pushes_per_week: [1, 0, 0, 0, 0, 0, 0, 0, 3, 6, 15, 19, 4]
 windows:
   "7d":
-    pushes: 4
-    distinct_repos: 1
-    active_days: 3
+    pushes: 5
+    distinct_repos: 2
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 46
-    distinct_repos: 2
-    active_days: 15
+    pushes: 47
+    distinct_repos: 3
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 51
+    pushes: 48
     distinct_repos: 4
-    active_days: 18
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.8333
-  repo_per_active_day: 0.2222
+  push_per_day: 2.8235
+  repo_per_active_day: 0.2353
   not_owned_ratio: 0.0000
   basename_concentration: 0.2500
   shapes: []
@@ -54,32 +54,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 4
-    distinct_repos: 1
-    pushes_per_repo: 4.0000
-    active_days: 3
+    pushes: 5
+    distinct_repos: 2
+    pushes_per_repo: 2.5000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 46
-    distinct_repos: 2
-    pushes_per_repo: 23.0000
-    active_days: 15
+    pushes: 47
+    distinct_repos: 3
+    pushes_per_repo: 15.6667
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 51
+    pushes: 48
     distinct_repos: 4
-    pushes_per_repo: 12.7500
-    active_days: 18
+    pushes_per_repo: 12.0000
+    active_days: 17
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 6 vault signal(s) — pass"
-  - "activity: 18 active days in 90d — pass"
+  - "activity: 17 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ms"
@@ -136,6 +136,6 @@ repos:
 
 # daturkel
 
-51 pushes across 4 repositories on 18 active days in the last 90 days of public GitHub push activity.
+48 pushes across 4 repositories on 17 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/daturkel

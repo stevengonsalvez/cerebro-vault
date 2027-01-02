@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
-pushes_per_week: [6, 20, 3, 3, 2, 1, 9, 2, 2, 4, 4, 0, 0]
+pushes_per_week: [7, 19, 3, 4, 1, 1, 9, 3, 1, 5, 3, 0, 3]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 3
+    distinct_repos: 1
+    active_days: 2
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 9
-    distinct_repos: 5
-    active_days: 6
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 12
+    distinct_repos: 6
+    active_days: 8
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
   "90d":
-    pushes: 56
-    distinct_repos: 11
-    active_days: 28
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 59
+    distinct_repos: 12
+    active_days: 30
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.0000
-  repo_per_active_day: 0.3929
-  not_owned_ratio: 0.0909
-  basename_concentration: 0.0909
+  push_per_day: 1.9667
+  repo_per_active_day: 0.4000
+  not_owned_ratio: 0.1667
+  basename_concentration: 0.0833
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 3
+    distinct_repos: 1
+    pushes_per_repo: 3.0000
+    active_days: 2
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 9
-    distinct_repos: 5
-    pushes_per_repo: 1.8000
-    active_days: 6
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 12
+    distinct_repos: 6
+    pushes_per_repo: 2.0000
+    active_days: 8
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
   "90d":
-    pushes: 56
-    distinct_repos: 11
-    pushes_per_repo: 5.0909
-    active_days: 28
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    pushes: 59
+    distinct_repos: 12
+    pushes_per_repo: 4.9167
+    active_days: 30
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 28 active days in 90d — pass"
+  - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "e2e-gettext-br-repro"
@@ -179,6 +179,6 @@ repos:
 
 # poojagosika
 
-56 pushes across 11 repositories on 28 active days in the last 90 days of public GitHub push activity.
+59 pushes across 12 repositories on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/poojagosika

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [24, 83, 57, 18, 4, 21, 50, 40, 69, 84, 16, 8, 6]
+pushes_per_week: [24, 125, 9, 19, 3, 26, 48, 43, 74, 76, 15, 9, 3]
 windows:
   "7d":
     pushes: 6
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 152
+    pushes: 136
     distinct_repos: 5
-    active_days: 17
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 480
+    pushes: 474
     distinct_repos: 11
-    active_days: 58
+    active_days: 57
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 8.2759
-  repo_per_active_day: 0.1897
+  push_per_day: 8.3158
+  repo_per_active_day: 0.1930
   not_owned_ratio: 0.0909
   basename_concentration: 0.1818
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 152
+    pushes: 136
     distinct_repos: 5
-    pushes_per_repo: 30.4000
-    active_days: 17
+    pushes_per_repo: 27.2000
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 480
+    pushes: 474
     distinct_repos: 11
-    pushes_per_repo: 43.6364
-    active_days: 58
+    pushes_per_repo: 43.0909
+    active_days: 57
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 58 active days in 90d — pass"
+  - "activity: 57 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "setdesign"
@@ -89,6 +89,6 @@ repos:
 
 # CarlosDanielDev
 
-480 pushes across 11 repositories on 58 active days in the last 90 days of public GitHub push activity.
+474 pushes across 11 repositories on 57 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/CarlosDanielDev

@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [3, 9, 1, 1, 3, 2, 1, 6, 4, 8, 29, 0, 3]
+pushes_per_week: [8, 4, 1, 1, 3, 2, 1, 6, 4, 8, 29, 0, 4]
 windows:
   "7d":
-    pushes: 3
+    pushes: 4
     distinct_repos: 2
-    active_days: 2
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 43
+    pushes: 42
     distinct_repos: 5
-    active_days: 14
+    active_days: 13
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 70
+    pushes: 71
     distinct_repos: 12
-    active_days: 30
+    active_days: 31
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.3333
-  repo_per_active_day: 0.4000
+  push_per_day: 2.2903
+  repo_per_active_day: 0.3871
   not_owned_ratio: 0.2500
   basename_concentration: 0.1667
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
+    pushes: 4
     distinct_repos: 2
-    pushes_per_repo: 1.5000
-    active_days: 2
+    pushes_per_repo: 2.0000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 43
+    pushes: 42
     distinct_repos: 5
-    pushes_per_repo: 8.6000
-    active_days: 14
+    pushes_per_repo: 8.4000
+    active_days: 13
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 70
+    pushes: 71
     distinct_repos: 12
-    pushes_per_repo: 5.8333
-    active_days: 30
+    pushes_per_repo: 5.9167
+    active_days: 31
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 30 active days in 90d — pass"
+  - "activity: 31 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "open-browser"
@@ -148,6 +148,6 @@ repos:
 
 # seekskyworld
 
-70 pushes across 12 repositories on 30 active days in the last 90 days of public GitHub push activity.
+71 pushes across 12 repositories on 31 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/seekskyworld

@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 5, 17, 8]
+pushes_per_week: [0, 0, 0, 0, 0, 0, 1, 1, 0, 2, 6, 20, 5]
 windows:
   "7d":
-    pushes: 14
+    pushes: 7
     distinct_repos: 5
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 32
+    pushes: 33
     distinct_repos: 10
-    active_days: 13
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 34
+    pushes: 35
     distinct_repos: 11
-    active_days: 15
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.2667
-  repo_per_active_day: 0.7333
+  push_per_day: 2.1875
+  repo_per_active_day: 0.6875
   not_owned_ratio: 0.0000
   basename_concentration: 0.0909
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 14
+    pushes: 7
     distinct_repos: 5
-    pushes_per_repo: 2.8000
+    pushes_per_repo: 1.4000
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 32
+    pushes: 33
     distinct_repos: 10
-    pushes_per_repo: 3.2000
-    active_days: 13
+    pushes_per_repo: 3.3000
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 34
+    pushes: 35
     distinct_repos: 11
-    pushes_per_repo: 3.0909
-    active_days: 15
+    pushes_per_repo: 3.1818
+    active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 15 active days in 90d — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "agent-"
@@ -129,6 +129,6 @@ repos:
 
 # qinchen1314
 
-34 pushes across 11 repositories on 15 active days in the last 90 days of public GitHub push activity.
+35 pushes across 11 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/qinchen1314

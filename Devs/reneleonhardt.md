@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [1, 26, 23, 7, 7, 0, 4, 18, 19, 4, 6, 3, 5]
+pushes_per_week: [5, 22, 24, 7, 6, 0, 4, 18, 19, 4, 7, 4, 5]
 windows:
   "7d":
-    pushes: 5
+    pushes: 7
     distinct_repos: 2
-    active_days: 2
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
     pushes: 27
     distinct_repos: 6
-    active_days: 12
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 123
+    pushes: 125
     distinct_repos: 26
-    active_days: 39
+    active_days: 41
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.1538
-  repo_per_active_day: 0.6667
+  push_per_day: 3.0488
+  repo_per_active_day: 0.6341
   not_owned_ratio: 0.0000
   basename_concentration: 0.0385
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
+    pushes: 7
     distinct_repos: 2
-    pushes_per_repo: 2.5000
-    active_days: 2
+    pushes_per_repo: 3.5000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -60,27 +60,27 @@ facets:
     pushes: 27
     distinct_repos: 6
     pushes_per_repo: 4.5000
-    active_days: 12
+    active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 123
+    pushes: 125
     distinct_repos: 26
-    pushes_per_repo: 4.7308
-    active_days: 39
+    pushes_per_repo: 4.8077
+    active_days: 41
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 39 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos: []
 ---
 
 # reneleonhardt
 
-123 pushes across 26 repositories on 39 active days in the last 90 days of public GitHub push activity.
+125 pushes across 26 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/reneleonhardt

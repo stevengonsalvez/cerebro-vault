@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [26, 15, 0, 0, 0, 0, 10, 24, 27, 32, 20, 20, 13]
+pushes_per_week: [29, 12, 0, 0, 0, 0, 14, 21, 29, 32, 17, 30, 13]
 windows:
   "7d":
-    pushes: 15
-    distinct_repos: 4
+    pushes: 23
+    distinct_repos: 9
     active_days: 4
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
   "30d":
-    pushes: 103
-    distinct_repos: 8
+    pushes: 108
+    distinct_repos: 9
     active_days: 25
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 187
-    distinct_repos: 12
-    active_days: 45
+    pushes: 197
+    distinct_repos: 13
+    active_days: 46
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.1556
-  repo_per_active_day: 0.2667
-  not_owned_ratio: 0.1667
-  basename_concentration: 0.0833
+  push_per_day: 4.2826
+  repo_per_active_day: 0.2826
+  not_owned_ratio: 0.1538
+  basename_concentration: 0.0769
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 15
-    distinct_repos: 4
-    pushes_per_repo: 3.7500
+    pushes: 23
+    distinct_repos: 9
+    pushes_per_repo: 2.5556
     active_days: 4
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
   "30d":
-    pushes: 103
-    distinct_repos: 8
-    pushes_per_repo: 12.8750
+    pushes: 108
+    distinct_repos: 9
+    pushes_per_repo: 12.0000
     active_days: 25
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 187
-    distinct_repos: 12
-    pushes_per_repo: 15.5833
-    active_days: 45
+    pushes: 197
+    distinct_repos: 13
+    pushes_per_repo: 15.1538
+    active_days: 46
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 45 active days in 90d — pass"
+  - "activity: 46 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "tenet-lab"
@@ -211,6 +211,6 @@ repos:
 
 # mrAndreyIsachenko
 
-187 pushes across 12 repositories on 45 active days in the last 90 days of public GitHub push activity.
+197 pushes across 13 repositories on 46 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mrAndreyIsachenko

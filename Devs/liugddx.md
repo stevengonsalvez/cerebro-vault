@@ -9,20 +9,20 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "4d1450729e6ff44d"
-pushes_per_week: [10, 2, 6, 15, 11, 1, 2, 0, 0, 0, 14, 20, 38]
+pushes_per_week: [9, 1, 6, 19, 7, 1, 2, 0, 0, 0, 14, 27, 33]
 windows:
   "7d":
-    pushes: 42
+    pushes: 37
     distinct_repos: 2
-    active_days: 6
+    active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 72
+    pushes: 74
     distinct_repos: 3
     active_days: 11
     repos_not_owned: 1
@@ -31,14 +31,14 @@ windows:
   "90d":
     pushes: 119
     distinct_repos: 4
-    active_days: 30
+    active_days: 29
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.9667
-  repo_per_active_day: 0.1333
+  push_per_day: 4.1034
+  repo_per_active_day: 0.1379
   not_owned_ratio: 0.5000
   basename_concentration: 0.5000
   shapes: []
@@ -49,17 +49,17 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 42
+    pushes: 37
     distinct_repos: 2
-    pushes_per_repo: 21.0000
-    active_days: 6
+    pushes_per_repo: 18.5000
+    active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 72
+    pushes: 74
     distinct_repos: 3
-    pushes_per_repo: 24.0000
+    pushes_per_repo: 24.6667
     active_days: 11
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -68,13 +68,13 @@ facets:
     pushes: 119
     distinct_repos: 4
     pushes_per_repo: 29.7500
-    active_days: 30
+    active_days: 29
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 30 active days in 90d — pass"
+  - "activity: 29 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "awesome_llm_benchmark"
@@ -134,6 +134,6 @@ repos:
 
 # liugddx
 
-119 pushes across 4 repositories on 30 active days in the last 90 days of public GitHub push activity.
+119 pushes across 4 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/liugddx

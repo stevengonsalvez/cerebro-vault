@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "91526b8597b5b63d"
-pushes_per_week: [36, 30, 7, 15, 0, 10, 26, 19, 48, 10, 15, 36, 21]
+pushes_per_week: [37, 29, 7, 15, 4, 6, 26, 24, 45, 11, 24, 27, 21]
 windows:
   "7d":
-    pushes: 36
+    pushes: 24
     distinct_repos: 1
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 106
+    pushes: 105
     distinct_repos: 8
     active_days: 22
     repos_not_owned: 7
     not_owned_basenames: 1
     not_owned_owners: 7
   "90d":
-    pushes: 273
+    pushes: 276
     distinct_repos: 17
-    active_days: 47
+    active_days: 48
     repos_not_owned: 15
     not_owned_basenames: 1
     not_owned_owners: 15
 automation:
   state: "clear"
-  push_per_day: 5.8085
-  repo_per_active_day: 0.3617
+  push_per_day: 5.7500
+  repo_per_active_day: 0.3542
   not_owned_ratio: 0.8824
   basename_concentration: 0.9412
   shapes:
@@ -59,32 +59,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 36
+    pushes: 24
     distinct_repos: 1
-    pushes_per_repo: 36.0000
+    pushes_per_repo: 24.0000
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 106
+    pushes: 105
     distinct_repos: 8
-    pushes_per_repo: 13.2500
+    pushes_per_repo: 13.1250
     active_days: 22
     repos_not_owned: 7
     not_owned_basenames: 1
     not_owned_owners: 7
   "90d":
-    pushes: 273
+    pushes: 276
     distinct_repos: 17
-    pushes_per_repo: 16.0588
-    active_days: 47
+    pushes_per_repo: 16.2353
+    active_days: 48
     repos_not_owned: 15
     not_owned_basenames: 1
     not_owned_owners: 15
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 47 active days in 90d — pass"
+  - "activity: 48 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "sub2api"
@@ -159,6 +159,6 @@ repos:
 
 # Wei-Shaw
 
-273 pushes across 17 repositories on 47 active days in the last 90 days of public GitHub push activity.
+276 pushes across 17 repositories on 48 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Wei-Shaw

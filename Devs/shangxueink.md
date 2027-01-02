@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [1, 3, 0, 1, 1, 0, 0, 43, 98, 26, 73, 30, 34]
+pushes_per_week: [1, 3, 0, 2, 0, 0, 0, 48, 93, 64, 45, 29, 26]
 windows:
   "7d":
-    pushes: 34
+    pushes: 35
     distinct_repos: 9
-    active_days: 4
+    active_days: 5
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 3
   "30d":
-    pushes: 202
+    pushes: 170
     distinct_repos: 16
     active_days: 25
     repos_not_owned: 15
     not_owned_basenames: 13
     not_owned_owners: 8
   "90d":
-    pushes: 310
+    pushes: 311
     distinct_repos: 20
-    active_days: 38
+    active_days: 39
     repos_not_owned: 17
     not_owned_basenames: 15
     not_owned_owners: 9
 automation:
   state: "clear"
-  push_per_day: 8.1579
-  repo_per_active_day: 0.5263
+  push_per_day: 7.9744
+  repo_per_active_day: 0.5128
   not_owned_ratio: 0.8500
   basename_concentration: 0.1500
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 34
+    pushes: 35
     distinct_repos: 9
-    pushes_per_repo: 3.7778
-    active_days: 4
+    pushes_per_repo: 3.8889
+    active_days: 5
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 3
   "30d":
-    pushes: 202
+    pushes: 170
     distinct_repos: 16
-    pushes_per_repo: 12.6250
+    pushes_per_repo: 10.6250
     active_days: 25
     repos_not_owned: 15
     not_owned_basenames: 13
     not_owned_owners: 8
   "90d":
-    pushes: 310
+    pushes: 311
     distinct_repos: 20
-    pushes_per_repo: 15.5000
-    active_days: 38
+    pushes_per_repo: 15.5500
+    active_days: 39
     repos_not_owned: 17
     not_owned_basenames: 15
     not_owned_owners: 9
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 38 active days in 90d — pass"
+  - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dsh-aurabot-qq-market-dev-plugins"
@@ -129,6 +129,6 @@ repos:
 
 # shangxueink
 
-310 pushes across 20 repositories on 38 active days in the last 90 days of public GitHub push activity.
+311 pushes across 20 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/shangxueink

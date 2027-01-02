@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "4f795faf4eede06c"
-pushes_per_week: [26, 54, 212, 220, 43, 28, 38, 8, 71, 120, 68, 34, 93]
+pushes_per_week: [22, 66, 229, 203, 35, 26, 41, 6, 71, 142, 44, 66, 70]
 windows:
   "7d":
-    pushes: 100
+    pushes: 96
     distinct_repos: 7
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 359
+    pushes: 358
     distinct_repos: 9
     active_days: 30
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 1015
+    pushes: 1021
     distinct_repos: 14
-    active_days: 86
+    active_days: 85
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 11.8023
-  repo_per_active_day: 0.1628
+  push_per_day: 12.0118
+  repo_per_active_day: 0.1647
   not_owned_ratio: 0.0000
   basename_concentration: 0.0714
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 100
+    pushes: 96
     distinct_repos: 7
-    pushes_per_repo: 14.2857
+    pushes_per_repo: 13.7143
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 359
+    pushes: 358
     distinct_repos: 9
-    pushes_per_repo: 39.8889
+    pushes_per_repo: 39.7778
     active_days: 30
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 1015
+    pushes: 1021
     distinct_repos: 14
-    pushes_per_repo: 72.5000
-    active_days: 86
+    pushes_per_repo: 72.9286
+    active_days: 85
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 86 active days in 90d — pass"
+  - "activity: 85 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Hivebot"
@@ -173,6 +173,6 @@ repos:
 
 # CrepuscularIRIS
 
-1015 pushes across 14 repositories on 86 active days in the last 90 days of public GitHub push activity.
+1021 pushes across 14 repositories on 85 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/CrepuscularIRIS

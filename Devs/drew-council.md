@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [55, 53, 15, 53, 5, 16, 17, 25, 16, 20, 29, 3, 0]
+pushes_per_week: [47, 50, 13, 53, 6, 16, 16, 26, 15, 21, 28, 3, 2]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 2
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 56
+    pushes: 58
     distinct_repos: 8
-    active_days: 14
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 307
+    pushes: 296
     distinct_repos: 22
     active_days: 64
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.7969
+  push_per_day: 4.6250
   repo_per_active_day: 0.3438
   not_owned_ratio: 0.0000
   basename_concentration: 0.0455
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 2
+    distinct_repos: 1
+    pushes_per_repo: 2.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 56
+    pushes: 58
     distinct_repos: 8
-    pushes_per_repo: 7.0000
-    active_days: 14
+    pushes_per_repo: 7.2500
+    active_days: 15
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 307
+    pushes: 296
     distinct_repos: 22
-    pushes_per_repo: 13.9545
+    pushes_per_repo: 13.4545
     active_days: 64
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -129,6 +129,6 @@ repos:
 
 # drew-council
 
-307 pushes across 22 repositories on 64 active days in the last 90 days of public GitHub push activity.
+296 pushes across 22 repositories on 64 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/drew-council

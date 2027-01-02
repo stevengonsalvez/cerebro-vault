@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [18, 6, 13, 24, 3, 4, 4, 3, 3, 2, 10, 4, 5]
+pushes_per_week: [17, 6, 15, 22, 3, 4, 4, 3, 3, 2, 13, 3, 3]
 windows:
   "7d":
     pushes: 5
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 24
-    distinct_repos: 11
-    active_days: 13
+    pushes: 22
+    distinct_repos: 10
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 99
+    pushes: 98
     distinct_repos: 24
-    active_days: 39
+    active_days: 38
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.5385
-  repo_per_active_day: 0.6154
+  push_per_day: 2.5789
+  repo_per_active_day: 0.6316
   not_owned_ratio: 0.0000
   basename_concentration: 0.0417
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 24
-    distinct_repos: 11
-    pushes_per_repo: 2.1818
-    active_days: 13
+    pushes: 22
+    distinct_repos: 10
+    pushes_per_repo: 2.2000
+    active_days: 12
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 99
+    pushes: 98
     distinct_repos: 24
-    pushes_per_repo: 4.1250
-    active_days: 39
+    pushes_per_repo: 4.0833
+    active_days: 38
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 39 active days in 90d — pass"
+  - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Batianxieshen1"
@@ -147,6 +147,6 @@ repos:
 
 # Batianxieshen1
 
-99 pushes across 24 repositories on 39 active days in the last 90 days of public GitHub push activity.
+98 pushes across 24 repositories on 38 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Batianxieshen1

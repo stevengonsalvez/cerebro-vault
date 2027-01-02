@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "4f795faf4eede06c"
-pushes_per_week: [9, 13, 4, 12, 6, 14, 8, 4, 4, 4, 3, 1, 1]
+pushes_per_week: [12, 9, 6, 10, 9, 11, 8, 4, 6, 2, 3, 1, 1]
 windows:
   "7d":
     pushes: 1
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 3
     not_owned_owners: 5
   "90d":
-    pushes: 83
+    pushes: 82
     distinct_repos: 18
-    active_days: 37
+    active_days: 36
     repos_not_owned: 14
     not_owned_basenames: 6
     not_owned_owners: 13
 automation:
   state: "clear"
-  push_per_day: 2.2432
-  repo_per_active_day: 0.4865
+  push_per_day: 2.2778
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.7778
   basename_concentration: 0.5556
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 3
     not_owned_owners: 5
   "90d":
-    pushes: 83
+    pushes: 82
     distinct_repos: 18
-    pushes_per_repo: 4.6111
-    active_days: 37
+    pushes_per_repo: 4.5556
+    active_days: 36
     repos_not_owned: 14
     not_owned_basenames: 6
     not_owned_owners: 13
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 37 active days in 90d — pass"
+  - "activity: 36 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Awesome-MCP"
@@ -142,6 +142,6 @@ repos:
 
 # AlexMili
 
-83 pushes across 18 repositories on 37 active days in the last 90 days of public GitHub push activity.
+82 pushes across 18 repositories on 36 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AlexMili

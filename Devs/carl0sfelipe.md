@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [9, 0, 11, 2, 5, 5, 5, 2, 17, 0, 4, 28, 13]
+pushes_per_week: [8, 0, 11, 3, 4, 6, 4, 9, 10, 0, 4, 28, 13]
 windows:
   "7d":
-    pushes: 19
+    pushes: 13
     distinct_repos: 4
-    active_days: 4
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,18 +29,18 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 101
-    distinct_repos: 10
-    active_days: 29
+    pushes: 100
+    distinct_repos: 9
+    active_days: 28
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.4828
-  repo_per_active_day: 0.3448
+  push_per_day: 3.5714
+  repo_per_active_day: 0.3214
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1000
+  basename_concentration: 0.1111
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 19
+    pushes: 13
     distinct_repos: 4
-    pushes_per_repo: 4.7500
-    active_days: 4
+    pushes_per_repo: 3.2500
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 101
-    distinct_repos: 10
-    pushes_per_repo: 10.1000
-    active_days: 29
+    pushes: 100
+    distinct_repos: 9
+    pushes_per_repo: 11.1111
+    active_days: 28
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 29 active days in 90d — pass"
+  - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "saquarema-3d"
@@ -143,6 +143,6 @@ repos:
 
 # carl0sfelipe
 
-101 pushes across 10 repositories on 29 active days in the last 90 days of public GitHub push activity.
+100 pushes across 9 repositories on 28 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/carl0sfelipe

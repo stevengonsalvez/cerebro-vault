@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,12 +17,12 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [0, 25, 7, 12, 1, 2, 1, 0, 12, 11, 1, 11, 3]
+pushes_per_week: [2, 24, 7, 11, 1, 2, 1, 0, 15, 8, 3, 10, 3]
 windows:
   "7d":
-    pushes: 4
+    pushes: 3
     distinct_repos: 2
-    active_days: 4
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -34,16 +34,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 86
+    pushes: 87
     distinct_repos: 27
-    active_days: 40
+    active_days: 41
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.1500
-  repo_per_active_day: 0.6750
+  push_per_day: 2.1220
+  repo_per_active_day: 0.6585
   not_owned_ratio: 0.0370
   basename_concentration: 0.0370
   shapes: []
@@ -54,10 +54,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 4
+    pushes: 3
     distinct_repos: 2
-    pushes_per_repo: 2.0000
-    active_days: 4
+    pushes_per_repo: 1.5000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -70,16 +70,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 86
+    pushes: 87
     distinct_repos: 27
-    pushes_per_repo: 3.1852
-    active_days: 40
+    pushes_per_repo: 3.2222
+    active_days: 41
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 6 vault signal(s) — pass"
-  - "activity: 40 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "obsidian-design-system"
@@ -120,6 +120,6 @@ repos:
 
 # nosmile99
 
-86 pushes across 27 repositories on 40 active days in the last 90 days of public GitHub push activity.
+87 pushes across 27 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nosmile99

@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [16, 47, 33, 21, 32, 23, 20, 55, 48, 27, 68, 12, 5]
+pushes_per_week: [21, 59, 22, 16, 32, 24, 21, 55, 52, 48, 44, 8, 5]
 windows:
   "7d":
     pushes: 6
     distinct_repos: 2
-    active_days: 4
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 125
+    pushes: 122
     distinct_repos: 8
-    active_days: 24
+    active_days: 23
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "90d":
     pushes: 407
     distinct_repos: 15
-    active_days: 80
+    active_days: 79
     repos_not_owned: 6
     not_owned_basenames: 3
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 5.0875
-  repo_per_active_day: 0.1875
+  push_per_day: 5.1519
+  repo_per_active_day: 0.1899
   not_owned_ratio: 0.4000
   basename_concentration: 0.3333
   shapes: []
@@ -52,15 +52,15 @@ facets:
     pushes: 6
     distinct_repos: 2
     pushes_per_repo: 3.0000
-    active_days: 4
+    active_days: 3
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 125
+    pushes: 122
     distinct_repos: 8
-    pushes_per_repo: 15.6250
-    active_days: 24
+    pushes_per_repo: 15.2500
+    active_days: 23
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
@@ -68,13 +68,13 @@ facets:
     pushes: 407
     distinct_repos: 15
     pushes_per_repo: 27.1333
-    active_days: 80
+    active_days: 79
     repos_not_owned: 6
     not_owned_basenames: 3
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 80 active days in 90d — pass"
+  - "activity: 79 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "AstrBot-Go"
@@ -125,6 +125,6 @@ repos:
 
 # mantoujun12
 
-407 pushes across 15 repositories on 80 active days in the last 90 days of public GitHub push activity.
+407 pushes across 15 repositories on 79 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mantoujun12

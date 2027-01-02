@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [16, 21, 7, 15, 0, 0, 10, 0, 19, 4, 5, 5, 5]
+pushes_per_week: [9, 21, 7, 15, 0, 0, 10, 0, 20, 3, 5, 5, 5]
 windows:
   "7d":
     pushes: 5
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 107
+    pushes: 100
     distinct_repos: 23
-    active_days: 19
+    active_days: 18
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 5.6316
-  repo_per_active_day: 1.2105
+  push_per_day: 5.5556
+  repo_per_active_day: 1.2778
   not_owned_ratio: 0.1304
   basename_concentration: 0.0435
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 107
+    pushes: 100
     distinct_repos: 23
-    pushes_per_repo: 4.6522
-    active_days: 19
+    pushes_per_repo: 4.3478
+    active_days: 18
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "linkedin-skills"
@@ -221,6 +221,6 @@ repos:
 
 # sergebulaev
 
-107 pushes across 23 repositories on 19 active days in the last 90 days of public GitHub push activity.
+100 pushes across 23 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/sergebulaev

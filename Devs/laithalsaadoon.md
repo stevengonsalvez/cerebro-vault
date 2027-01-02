@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "a50b0e08dbaee74a"
-pushes_per_week: [44, 150, 115, 73, 18, 14, 11, 18, 7, 21, 41, 25, 2]
+pushes_per_week: [49, 219, 41, 75, 16, 14, 11, 18, 7, 36, 26, 25, 4]
 windows:
   "7d":
-    pushes: 5
-    distinct_repos: 3
+    pushes: 4
+    distinct_repos: 2
     active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 94
+    pushes: 93
     distinct_repos: 4
     active_days: 20
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 539
+    pushes: 541
     distinct_repos: 11
-    active_days: 66
+    active_days: 67
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 8.1667
-  repo_per_active_day: 0.1667
+  push_per_day: 8.0746
+  repo_per_active_day: 0.1642
   not_owned_ratio: 0.4545
   basename_concentration: 0.1818
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 5
-    distinct_repos: 3
-    pushes_per_repo: 1.6667
+    pushes: 4
+    distinct_repos: 2
+    pushes_per_repo: 2.0000
     active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 94
+    pushes: 93
     distinct_repos: 4
-    pushes_per_repo: 23.5000
+    pushes_per_repo: 23.2500
     active_days: 20
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 539
+    pushes: 541
     distinct_repos: 11
-    pushes_per_repo: 49.0000
-    active_days: 66
+    pushes_per_repo: 49.1818
+    active_days: 67
     repos_not_owned: 5
     not_owned_basenames: 4
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 66 active days in 90d — pass"
+  - "activity: 67 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "atif-sql"
@@ -173,6 +173,6 @@ repos:
 
 # laithalsaadoon
 
-539 pushes across 11 repositories on 66 active days in the last 90 days of public GitHub push activity.
+541 pushes across 11 repositories on 67 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/laithalsaadoon

@@ -11,11 +11,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "3113b966f9473d7b"
   - "4d1450729e6ff44d"
-pushes_per_week: [3, 42, 20, 45, 16, 5, 0, 1, 14, 19, 124, 67, 32]
+pushes_per_week: [7, 44, 14, 49, 12, 5, 0, 1, 14, 19, 126, 75, 22]
 windows:
   "7d":
     pushes: 32
@@ -25,9 +25,9 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 3
   "30d":
-    pushes: 252
+    pushes: 250
     distinct_repos: 66
-    active_days: 25
+    active_days: 24
     repos_not_owned: 54
     not_owned_basenames: 6
     not_owned_owners: 53
@@ -62,7 +62,7 @@ automation:
       - "AyhamJo7/OpenCLI"
       - "Chen17-sq/OpenCLI"
       - "Daily-AC/OpenCLI"
-      - "ele-yufo/OpenCLI"
+      - "divya0795/OpenCLI"
     upstreams:
       - "jackwener/OpenCLI"
   prefilter: "rest_verified"
@@ -76,10 +76,10 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 3
   "30d":
-    pushes: 252
+    pushes: 250
     distinct_repos: 66
-    pushes_per_repo: 3.8182
-    active_days: 25
+    pushes_per_repo: 3.7879
+    active_days: 24
     repos_not_owned: 54
     not_owned_basenames: 6
     not_owned_owners: 53

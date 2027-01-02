@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [4, 0, 6, 0, 0, 0, 1, 3, 3, 4, 2, 12, 94]
+pushes_per_week: [4, 2, 4, 0, 0, 0, 1, 3, 4, 3, 2, 17, 128]
 windows:
   "7d":
-    pushes: 94
-    distinct_repos: 1
+    pushes: 133
+    distinct_repos: 2
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 114
+    pushes: 153
     distinct_repos: 4
-    active_days: 17
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 129
+    pushes: 168
     distinct_repos: 4
-    active_days: 27
+    active_days: 28
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.7778
-  repo_per_active_day: 0.1481
+  push_per_day: 6.0000
+  repo_per_active_day: 0.1429
   not_owned_ratio: 0.0000
   basename_concentration: 0.2500
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 94
-    distinct_repos: 1
-    pushes_per_repo: 94.0000
+    pushes: 133
+    distinct_repos: 2
+    pushes_per_repo: 66.5000
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 114
+    pushes: 153
     distinct_repos: 4
-    pushes_per_repo: 28.5000
-    active_days: 17
+    pushes_per_repo: 38.2500
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 129
+    pushes: 168
     distinct_repos: 4
-    pushes_per_repo: 32.2500
-    active_days: 27
+    pushes_per_repo: 42.0000
+    active_days: 28
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 27 active days in 90d — pass"
+  - "activity: 28 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ovenbird"
@@ -135,6 +135,6 @@ repos:
 
 # mrpaiva
 
-129 pushes across 4 repositories on 27 active days in the last 90 days of public GitHub push activity.
+168 pushes across 4 repositories on 28 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mrpaiva

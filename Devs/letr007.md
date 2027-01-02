@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [12, 4, 10, 7, 1, 2, 2, 3, 7, 21, 5, 7, 15]
+pushes_per_week: [12, 8, 5, 8, 0, 2, 3, 2, 14, 14, 6, 9, 12]
 windows:
   "7d":
     pushes: 15
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 55
+    pushes: 53
     distinct_repos: 6
-    active_days: 18
+    active_days: 17
     repos_not_owned: 5
     not_owned_basenames: 2
     not_owned_owners: 5
   "90d":
-    pushes: 96
+    pushes: 95
     distinct_repos: 10
-    active_days: 41
+    active_days: 40
     repos_not_owned: 5
     not_owned_basenames: 2
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 2.3415
-  repo_per_active_day: 0.2439
+  push_per_day: 2.3750
+  repo_per_active_day: 0.2500
   not_owned_ratio: 0.5000
   basename_concentration: 0.5000
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 55
+    pushes: 53
     distinct_repos: 6
-    pushes_per_repo: 9.1667
-    active_days: 18
+    pushes_per_repo: 8.8333
+    active_days: 17
     repos_not_owned: 5
     not_owned_basenames: 2
     not_owned_owners: 5
   "90d":
-    pushes: 96
+    pushes: 95
     distinct_repos: 10
-    pushes_per_repo: 9.6000
-    active_days: 41
+    pushes_per_repo: 9.5000
+    active_days: 40
     repos_not_owned: 5
     not_owned_basenames: 2
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "CCTVVideoDownloader"
@@ -145,6 +145,6 @@ repos:
 
 # letr007
 
-96 pushes across 10 repositories on 41 active days in the last 90 days of public GitHub push activity.
+95 pushes across 10 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/letr007

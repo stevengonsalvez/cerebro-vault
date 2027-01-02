@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [8, 16, 3, 22, 4, 41, 2, 10, 15, 20, 18, 12, 6]
+pushes_per_week: [12, 11, 2, 25, 0, 41, 2, 20, 10, 23, 12, 11, 9]
 windows:
   "7d":
-    pushes: 6
-    distinct_repos: 4
-    active_days: 3
+    pushes: 9
+    distinct_repos: 7
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 59
-    distinct_repos: 11
-    active_days: 20
+    pushes: 62
+    distinct_repos: 14
+    active_days: 19
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 177
+    pushes: 178
     distinct_repos: 27
-    active_days: 48
+    active_days: 47
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.6875
-  repo_per_active_day: 0.5625
+  push_per_day: 3.7872
+  repo_per_active_day: 0.5745
   not_owned_ratio: 0.0741
   basename_concentration: 0.0370
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 6
-    distinct_repos: 4
-    pushes_per_repo: 1.5000
-    active_days: 3
+    pushes: 9
+    distinct_repos: 7
+    pushes_per_repo: 1.2857
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 59
-    distinct_repos: 11
-    pushes_per_repo: 5.3636
-    active_days: 20
+    pushes: 62
+    distinct_repos: 14
+    pushes_per_repo: 4.4286
+    active_days: 19
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 177
+    pushes: 178
     distinct_repos: 27
-    pushes_per_repo: 6.5556
-    active_days: 48
+    pushes_per_repo: 6.5926
+    active_days: 47
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 48 active days in 90d — pass"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "TCSinger"
@@ -164,6 +164,6 @@ repos:
 
 # AaronZ345
 
-177 pushes across 27 repositories on 48 active days in the last 90 days of public GitHub push activity.
+178 pushes across 27 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/AaronZ345

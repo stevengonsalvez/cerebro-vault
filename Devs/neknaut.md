@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "359808d7ce0b692e"
-pushes_per_week: [0, 0, 0, 22, 13, 8, 3, 5, 0, 0, 0, 83, 34]
+pushes_per_week: [0, 0, 0, 22, 21, 0, 3, 5, 0, 0, 0, 91, 29]
 windows:
   "7d":
-    pushes: 68
-    distinct_repos: 4
-    active_days: 5
+    pushes: 29
+    distinct_repos: 3
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 117
+    pushes: 120
     distinct_repos: 4
-    active_days: 7
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 168
+    pushes: 171
     distinct_repos: 7
-    active_days: 13
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 12.9231
-  repo_per_active_day: 0.5385
+  push_per_day: 12.2143
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.0000
   basename_concentration: 0.1429
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 68
-    distinct_repos: 4
-    pushes_per_repo: 17.0000
-    active_days: 5
+    pushes: 29
+    distinct_repos: 3
+    pushes_per_repo: 9.6667
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 117
+    pushes: 120
     distinct_repos: 4
-    pushes_per_repo: 29.2500
-    active_days: 7
+    pushes_per_repo: 30.0000
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 168
+    pushes: 171
     distinct_repos: 7
-    pushes_per_repo: 24.0000
-    active_days: 13
+    pushes_per_repo: 24.4286
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 13 active days in 90d — pass"
+  - "activity: 14 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ac-drift"
@@ -153,6 +153,6 @@ repos:
 
 # neknaut
 
-168 pushes across 7 repositories on 13 active days in the last 90 days of public GitHub push activity.
+171 pushes across 7 repositories on 14 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/neknaut

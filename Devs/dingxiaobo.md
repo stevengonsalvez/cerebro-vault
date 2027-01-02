@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "2d5fceaeaafe1429"
-pushes_per_week: [0, 4, 7, 4, 1, 0, 1, 2, 43, 34, 13, 6, 5]
+pushes_per_week: [1, 3, 7, 4, 1, 0, 1, 2, 43, 34, 14, 6, 5]
 windows:
   "7d":
     pushes: 5
@@ -22,23 +22,23 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 76
-    distinct_repos: 7
+    pushes: 64
+    distinct_repos: 5
     active_days: 19
-    repos_not_owned: 3
+    repos_not_owned: 1
     not_owned_basenames: 1
-    not_owned_owners: 3
+    not_owned_owners: 1
   "90d":
-    pushes: 120
+    pushes: 121
     distinct_repos: 8
-    active_days: 31
+    active_days: 32
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.8710
-  repo_per_active_day: 0.2581
+  push_per_day: 3.7812
+  repo_per_active_day: 0.2500
   not_owned_ratio: 0.3750
   basename_concentration: 0.5000
   shapes: []
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 76
-    distinct_repos: 7
-    pushes_per_repo: 10.8571
+    pushes: 64
+    distinct_repos: 5
+    pushes_per_repo: 12.8000
     active_days: 19
-    repos_not_owned: 3
+    repos_not_owned: 1
     not_owned_basenames: 1
-    not_owned_owners: 3
+    not_owned_owners: 1
   "90d":
-    pushes: 120
+    pushes: 121
     distinct_repos: 8
-    pushes_per_repo: 15.0000
-    active_days: 31
+    pushes_per_repo: 15.1250
+    active_days: 32
     repos_not_owned: 3
     not_owned_basenames: 1
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 31 active days in 90d — pass"
+  - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Google-Material-Icon-CN"
@@ -129,6 +129,6 @@ repos:
 
 # dingxiaobo
 
-120 pushes across 8 repositories on 31 active days in the last 90 days of public GitHub push activity.
+121 pushes across 8 repositories on 32 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/dingxiaobo

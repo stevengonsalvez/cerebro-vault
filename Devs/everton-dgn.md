@@ -9,15 +9,15 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [50, 58, 97, 131, 29, 87, 41, 13, 0, 0, 0, 5, 11]
+pushes_per_week: [43, 70, 83, 137, 38, 74, 40, 12, 0, 0, 0, 6, 10]
 windows:
   "7d":
-    pushes: 12
+    pushes: 10
     distinct_repos: 2
-    active_days: 6
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 522
+    pushes: 513
     distinct_repos: 26
-    active_days: 56
+    active_days: 55
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 9.3214
-  repo_per_active_day: 0.4643
+  push_per_day: 9.3273
+  repo_per_active_day: 0.4727
   not_owned_ratio: 0.0000
   basename_concentration: 0.0385
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 12
+    pushes: 10
     distinct_repos: 2
-    pushes_per_repo: 6.0000
-    active_days: 6
+    pushes_per_repo: 5.0000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 522
+    pushes: 513
     distinct_repos: 26
-    pushes_per_repo: 20.0769
-    active_days: 56
+    pushes_per_repo: 19.7308
+    active_days: 55
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 56 active days in 90d — pass"
+  - "activity: 55 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "boilerplate_nextjs_app"
@@ -197,6 +197,6 @@ repos:
 
 # everton-dgn
 
-522 pushes across 26 repositories on 56 active days in the last 90 days of public GitHub push activity.
+513 pushes across 26 repositories on 55 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/everton-dgn

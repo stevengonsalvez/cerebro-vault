@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "ca6e9330cc1b2a53"
-pushes_per_week: [1, 15, 21, 82, 31, 76, 44, 96, 7, 50, 0, 8, 1]
+pushes_per_week: [1, 15, 21, 97, 16, 87, 53, 76, 7, 50, 0, 8, 2]
 windows:
   "7d":
     pushes: 2
     distinct_repos: 2
     active_days: 2
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
     pushes: 61
     distinct_repos: 6
-    active_days: 10
+    active_days: 11
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 432
+    pushes: 433
     distinct_repos: 9
-    active_days: 50
+    active_days: 51
     repos_not_owned: 8
     not_owned_basenames: 7
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 8.6400
-  repo_per_active_day: 0.1800
+  push_per_day: 8.4902
+  repo_per_active_day: 0.1765
   not_owned_ratio: 0.8889
   basename_concentration: 0.2222
   shapes: []
@@ -53,28 +53,28 @@ facets:
     distinct_repos: 2
     pushes_per_repo: 1.0000
     active_days: 2
-    repos_not_owned: 2
-    not_owned_basenames: 2
+    repos_not_owned: 1
+    not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
     pushes: 61
     distinct_repos: 6
     pushes_per_repo: 10.1667
-    active_days: 10
+    active_days: 11
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 1
   "90d":
-    pushes: 432
+    pushes: 433
     distinct_repos: 9
-    pushes_per_repo: 48.0000
-    active_days: 50
+    pushes_per_repo: 48.1111
+    active_days: 51
     repos_not_owned: 8
     not_owned_basenames: 7
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 50 active days in 90d — pass"
+  - "activity: 51 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "beanmic"
@@ -136,6 +136,6 @@ repos:
 
 # forrestchang
 
-432 pushes across 9 repositories on 50 active days in the last 90 days of public GitHub push activity.
+433 pushes across 9 repositories on 51 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/forrestchang

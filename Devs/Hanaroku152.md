@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 25, 50, 17]
+pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 54, 31, 19]
 windows:
   "7d":
-    pushes: 19
+    pushes: 26
     distinct_repos: 5
-    active_days: 6
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 92
-    distinct_repos: 8
-    active_days: 14
+    pushes: 104
+    distinct_repos: 9
+    active_days: 16
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 92
-    distinct_repos: 8
-    active_days: 14
+    pushes: 104
+    distinct_repos: 9
+    active_days: 16
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.5714
-  repo_per_active_day: 0.5714
-  not_owned_ratio: 0.1250
-  basename_concentration: 0.1250
+  push_per_day: 6.5000
+  repo_per_active_day: 0.5625
+  not_owned_ratio: 0.1111
+  basename_concentration: 0.1111
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 19
+    pushes: 26
     distinct_repos: 5
-    pushes_per_repo: 3.8000
-    active_days: 6
+    pushes_per_repo: 5.2000
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 92
-    distinct_repos: 8
-    pushes_per_repo: 11.5000
-    active_days: 14
+    pushes: 104
+    distinct_repos: 9
+    pushes_per_repo: 11.5556
+    active_days: 16
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 92
-    distinct_repos: 8
-    pushes_per_repo: 11.5000
-    active_days: 14
+    pushes: 104
+    distinct_repos: 9
+    pushes_per_repo: 11.5556
+    active_days: 16
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 14 active days in 90d — pass"
+  - "activity: 16 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "EchoFrame"
@@ -141,6 +141,6 @@ repos:
 
 # Hanaroku152
 
-92 pushes across 8 repositories on 14 active days in the last 90 days of public GitHub push activity.
+104 pushes across 9 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Hanaroku152

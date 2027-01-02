@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [38, 38, 32, 29, 9, 10, 5, 3, 14, 25, 13, 2, 0]
+pushes_per_week: [39, 39, 31, 28, 9, 10, 5, 3, 14, 26, 12, 2, 2]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
+    pushes: 2
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 51
+    pushes: 48
     distinct_repos: 10
-    active_days: 13
+    active_days: 14
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 218
+    pushes: 220
     distinct_repos: 30
-    active_days: 53
+    active_days: 54
     repos_not_owned: 15
     not_owned_basenames: 14
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 4.1132
-  repo_per_active_day: 0.5660
+  push_per_day: 4.0741
+  repo_per_active_day: 0.5556
   not_owned_ratio: 0.5000
   basename_concentration: 0.1000
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
+    pushes: 2
+    distinct_repos: 1
+    pushes_per_repo: 2.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 51
+    pushes: 48
     distinct_repos: 10
-    pushes_per_repo: 5.1000
-    active_days: 13
+    pushes_per_repo: 4.8000
+    active_days: 14
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 218
+    pushes: 220
     distinct_repos: 30
-    pushes_per_repo: 7.2667
-    active_days: 53
+    pushes_per_repo: 7.3333
+    active_days: 54
     repos_not_owned: 15
     not_owned_basenames: 14
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 53 active days in 90d — pass"
+  - "activity: 54 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "zed-comment"
@@ -129,6 +129,6 @@ repos:
 
 # thedadams
 
-218 pushes across 30 repositories on 53 active days in the last 90 days of public GitHub push activity.
+220 pushes across 30 repositories on 54 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/thedadams

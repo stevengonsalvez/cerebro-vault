@@ -9,37 +9,37 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [13, 33, 1, 2, 9, 4, 17, 6, 12, 1, 9, 14, 5]
+pushes_per_week: [15, 30, 1, 2, 9, 5, 16, 8, 10, 1, 9, 18, 2]
 windows:
   "7d":
-    pushes: 9
-    distinct_repos: 2
-    active_days: 3
+    pushes: 2
+    distinct_repos: 1
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 31
+    pushes: 30
     distinct_repos: 6
-    active_days: 11
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
     pushes: 126
     distinct_repos: 13
-    active_days: 47
+    active_days: 46
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.6809
-  repo_per_active_day: 0.2766
+  push_per_day: 2.7391
+  repo_per_active_day: 0.2826
   not_owned_ratio: 0.0000
   basename_concentration: 0.0769
   shapes: []
@@ -50,18 +50,18 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 9
-    distinct_repos: 2
-    pushes_per_repo: 4.5000
-    active_days: 3
+    pushes: 2
+    distinct_repos: 1
+    pushes_per_repo: 2.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 31
+    pushes: 30
     distinct_repos: 6
-    pushes_per_repo: 5.1667
-    active_days: 11
+    pushes_per_repo: 5.0000
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -69,13 +69,13 @@ facets:
     pushes: 126
     distinct_repos: 13
     pushes_per_repo: 9.6923
-    active_days: 47
+    active_days: 46
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 47 active days in 90d — pass"
+  - "activity: 46 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "agent-harness"
@@ -146,6 +146,6 @@ repos:
 
 # montjeffrey
 
-126 pushes across 13 repositories on 47 active days in the last 90 days of public GitHub push activity.
+126 pushes across 13 repositories on 46 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/montjeffrey

@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "234088bc43763aa2"
-pushes_per_week: [1, 0, 0, 0, 0, 0, 0, 6, 7, 0, 0, 14, 8]
+pushes_per_week: [1, 0, 0, 0, 0, 0, 0, 6, 7, 0, 14, 2, 10]
 windows:
   "7d":
-    pushes: 8
-    distinct_repos: 5
+    pushes: 12
+    distinct_repos: 7
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 29
+    pushes: 26
     distinct_repos: 16
-    active_days: 7
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 36
-    distinct_repos: 18
+    pushes: 40
+    distinct_repos: 19
     active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.0000
-  repo_per_active_day: 2.0000
+  push_per_day: 4.4444
+  repo_per_active_day: 2.1111
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0556
+  basename_concentration: 0.0526
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 8
-    distinct_repos: 5
-    pushes_per_repo: 1.6000
+    pushes: 12
+    distinct_repos: 7
+    pushes_per_repo: 1.7143
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 29
+    pushes: 26
     distinct_repos: 16
-    pushes_per_repo: 1.8125
-    active_days: 7
+    pushes_per_repo: 1.6250
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 36
-    distinct_repos: 18
-    pushes_per_repo: 2.0000
+    pushes: 40
+    distinct_repos: 19
+    pushes_per_repo: 2.1053
     active_days: 9
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -134,6 +134,6 @@ repos:
 
 # JennyMa11
 
-36 pushes across 18 repositories on 9 active days in the last 90 days of public GitHub push activity.
+40 pushes across 19 repositories on 9 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/JennyMa11

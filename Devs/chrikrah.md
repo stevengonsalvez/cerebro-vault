@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,7 +17,7 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [6, 9, 11, 28, 9, 7, 2, 20, 18, 15, 21, 13, 1]
+pushes_per_week: [4, 6, 11, 28, 10, 6, 2, 22, 16, 15, 21, 13, 1]
 windows:
   "7d":
     pushes: 1
@@ -27,23 +27,23 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 62
-    distinct_repos: 22
-    active_days: 19
+    pushes: 58
+    distinct_repos: 19
+    active_days: 18
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 160
+    pushes: 155
     distinct_repos: 38
-    active_days: 48
+    active_days: 46
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.3333
-  repo_per_active_day: 0.7917
+  push_per_day: 3.3696
+  repo_per_active_day: 0.8261
   not_owned_ratio: 0.0789
   basename_concentration: 0.0526
   shapes: []
@@ -62,24 +62,24 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 62
-    distinct_repos: 22
-    pushes_per_repo: 2.8182
-    active_days: 19
+    pushes: 58
+    distinct_repos: 19
+    pushes_per_repo: 3.0526
+    active_days: 18
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 160
+    pushes: 155
     distinct_repos: 38
-    pushes_per_repo: 4.2105
-    active_days: 48
+    pushes_per_repo: 4.0789
+    active_days: 46
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 6 vault signal(s) — pass"
-  - "activity: 48 active days in 90d — pass"
+  - "activity: 46 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "keypad-spotify-remote"
@@ -134,6 +134,6 @@ repos:
 
 # chrikrah
 
-160 pushes across 38 repositories on 48 active days in the last 90 days of public GitHub push activity.
+155 pushes across 38 repositories on 46 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/chrikrah

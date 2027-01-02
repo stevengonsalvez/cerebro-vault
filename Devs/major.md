@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [93, 29, 64, 106, 16, 21, 37, 2, 6, 10, 17, 17, 14]
+pushes_per_week: [76, 28, 64, 106, 21, 18, 35, 4, 6, 14, 18, 22, 3]
 windows:
   "7d":
     pushes: 14
-    distinct_repos: 3
+    distinct_repos: 4
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 58
-    distinct_repos: 8
+    pushes: 59
+    distinct_repos: 9
     active_days: 19
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 432
+    pushes: 415
     distinct_repos: 22
-    active_days: 63
+    active_days: 62
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.8571
-  repo_per_active_day: 0.3492
+  push_per_day: 6.6935
+  repo_per_active_day: 0.3548
   not_owned_ratio: 0.0455
   basename_concentration: 0.0455
   shapes: []
@@ -50,31 +50,31 @@ automation:
 facets:
   "7d":
     pushes: 14
-    distinct_repos: 3
-    pushes_per_repo: 4.6667
+    distinct_repos: 4
+    pushes_per_repo: 3.5000
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 58
-    distinct_repos: 8
-    pushes_per_repo: 7.2500
+    pushes: 59
+    distinct_repos: 9
+    pushes_per_repo: 6.5556
     active_days: 19
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 432
+    pushes: 415
     distinct_repos: 22
-    pushes_per_repo: 19.6364
-    active_days: 63
+    pushes_per_repo: 18.8636
+    active_days: 62
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 63 active days in 90d — pass"
+  - "activity: 62 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "MySQLTuner-perl"
@@ -132,6 +132,6 @@ repos:
 
 # major
 
-432 pushes across 22 repositories on 63 active days in the last 90 days of public GitHub push activity.
+415 pushes across 22 repositories on 62 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/major

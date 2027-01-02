@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [0, 2, 0, 34, 10, 0, 16, 2, 0, 0, 52, 15, 27]
+pushes_per_week: [0, 2, 8, 26, 10, 0, 16, 2, 0, 0, 62, 8, 28]
 windows:
   "7d":
-    pushes: 27
+    pushes: 31
     distinct_repos: 6
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 94
+    pushes: 98
     distinct_repos: 7
     active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 158
+    pushes: 162
     distinct_repos: 11
     active_days: 23
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 6.8696
+  push_per_day: 7.0435
   repo_per_active_day: 0.4783
   not_owned_ratio: 0.0000
   basename_concentration: 0.0909
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 27
+    pushes: 31
     distinct_repos: 6
-    pushes_per_repo: 4.5000
+    pushes_per_repo: 5.1667
     active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 94
+    pushes: 98
     distinct_repos: 7
-    pushes_per_repo: 13.4286
+    pushes_per_repo: 14.0000
     active_days: 13
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 158
+    pushes: 162
     distinct_repos: 11
-    pushes_per_repo: 14.3636
+    pushes_per_repo: 14.7273
     active_days: 23
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -149,6 +149,6 @@ repos:
 
 # joshgummersall
 
-158 pushes across 11 repositories on 23 active days in the last 90 days of public GitHub push activity.
+162 pushes across 11 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/joshgummersall

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [36, 34, 0, 3, 0, 2, 3, 3, 0, 0, 1, 0, 0]
+pushes_per_week: [38, 31, 0, 3, 0, 2, 3, 3, 0, 0, 1, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,7 +29,7 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 82
+    pushes: 81
     distinct_repos: 8
     active_days: 18
     repos_not_owned: 2
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.5556
+  push_per_day: 4.5000
   repo_per_active_day: 0.4444
   not_owned_ratio: 0.2500
   basename_concentration: 0.1250
@@ -65,9 +65,9 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 82
+    pushes: 81
     distinct_repos: 8
-    pushes_per_repo: 10.2500
+    pushes_per_repo: 10.1250
     active_days: 18
     repos_not_owned: 2
     not_owned_basenames: 2
@@ -129,6 +129,6 @@ repos:
 
 # sam-fakhreddine
 
-82 pushes across 8 repositories on 18 active days in the last 90 days of public GitHub push activity.
+81 pushes across 8 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/sam-fakhreddine

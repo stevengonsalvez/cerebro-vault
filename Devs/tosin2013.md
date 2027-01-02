@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "359808d7ce0b692e"
-pushes_per_week: [78, 81, 64, 93, 5, 32, 68, 123, 121, 31, 47, 42, 60]
+pushes_per_week: [81, 91, 77, 64, 7, 35, 70, 121, 116, 31, 47, 55, 51]
 windows:
   "7d":
-    pushes: 63
+    pushes: 57
     distinct_repos: 17
-    active_days: 6
+    active_days: 7
     repos_not_owned: 15
-    not_owned_basenames: 12
+    not_owned_basenames: 13
     not_owned_owners: 3
   "30d":
-    pushes: 255
-    distinct_repos: 31
-    active_days: 18
-    repos_not_owned: 19
-    not_owned_basenames: 16
+    pushes: 212
+    distinct_repos: 30
+    active_days: 19
+    repos_not_owned: 21
+    not_owned_basenames: 18
     not_owned_owners: 3
   "90d":
-    pushes: 845
-    distinct_repos: 58
-    active_days: 66
-    repos_not_owned: 28
-    not_owned_basenames: 24
+    pushes: 846
+    distinct_repos: 59
+    active_days: 67
+    repos_not_owned: 30
+    not_owned_basenames: 26
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 12.8030
-  repo_per_active_day: 0.8788
-  not_owned_ratio: 0.4828
-  basename_concentration: 0.0345
+  push_per_day: 12.6269
+  repo_per_active_day: 0.8806
+  not_owned_ratio: 0.5085
+  basename_concentration: 0.0339
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 63
+    pushes: 57
     distinct_repos: 17
-    pushes_per_repo: 3.7059
-    active_days: 6
+    pushes_per_repo: 3.3529
+    active_days: 7
     repos_not_owned: 15
-    not_owned_basenames: 12
+    not_owned_basenames: 13
     not_owned_owners: 3
   "30d":
-    pushes: 255
-    distinct_repos: 31
-    pushes_per_repo: 8.2258
-    active_days: 18
-    repos_not_owned: 19
-    not_owned_basenames: 16
+    pushes: 212
+    distinct_repos: 30
+    pushes_per_repo: 7.0667
+    active_days: 19
+    repos_not_owned: 21
+    not_owned_basenames: 18
     not_owned_owners: 3
   "90d":
-    pushes: 845
-    distinct_repos: 58
-    pushes_per_repo: 14.5690
-    active_days: 66
-    repos_not_owned: 28
-    not_owned_basenames: 24
+    pushes: 846
+    distinct_repos: 59
+    pushes_per_repo: 14.3390
+    active_days: 67
+    repos_not_owned: 30
+    not_owned_basenames: 26
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 66 active days in 90d — pass"
+  - "activity: 67 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "aegis-node"
@@ -190,6 +190,6 @@ repos:
 
 # tosin2013
 
-845 pushes across 58 repositories on 66 active days in the last 90 days of public GitHub push activity.
+846 pushes across 59 repositories on 67 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tosin2013

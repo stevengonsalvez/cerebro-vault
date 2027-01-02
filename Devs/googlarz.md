@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [67, 29, 36, 72, 18, 12, 6, 13, 23, 34, 46, 47, 30]
+pushes_per_week: [67, 29, 36, 75, 15, 12, 6, 13, 23, 38, 53, 38, 39]
 windows:
   "7d":
-    pushes: 32
+    pushes: 41
     distinct_repos: 12
-    active_days: 6
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 176
-    distinct_repos: 25
-    active_days: 26
+    pushes: 168
+    distinct_repos: 15
+    active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 433
+    pushes: 444
     distinct_repos: 27
-    active_days: 66
+    active_days: 68
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.5606
-  repo_per_active_day: 0.4091
+  push_per_day: 6.5294
+  repo_per_active_day: 0.3971
   not_owned_ratio: 0.0370
   basename_concentration: 0.0741
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 32
+    pushes: 41
     distinct_repos: 12
-    pushes_per_repo: 2.6667
-    active_days: 6
+    pushes_per_repo: 3.4167
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 176
-    distinct_repos: 25
-    pushes_per_repo: 7.0400
-    active_days: 26
+    pushes: 168
+    distinct_repos: 15
+    pushes_per_repo: 11.2000
+    active_days: 27
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 433
+    pushes: 444
     distinct_repos: 27
-    pushes_per_repo: 16.0370
-    active_days: 66
+    pushes_per_repo: 16.4444
+    active_days: 68
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 66 active days in 90d — pass"
+  - "activity: 68 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "proton-mail-bridge-client"
@@ -200,6 +200,6 @@ repos:
 
 # googlarz
 
-433 pushes across 27 repositories on 66 active days in the last 90 days of public GitHub push activity.
+444 pushes across 27 repositories on 68 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/googlarz

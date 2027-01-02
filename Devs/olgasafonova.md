@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [11, 33, 11, 11, 1, 10, 9, 5, 13, 22, 23, 20, 31]
+pushes_per_week: [9, 33, 11, 11, 5, 9, 6, 6, 12, 27, 18, 20, 42]
 windows:
   "7d":
-    pushes: 31
-    distinct_repos: 8
+    pushes: 42
+    distinct_repos: 10
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 108
+    pushes: 117
     distinct_repos: 19
-    active_days: 19
+    active_days: 18
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 200
+    pushes: 209
     distinct_repos: 20
-    active_days: 45
+    active_days: 44
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.4444
-  repo_per_active_day: 0.4444
+  push_per_day: 4.7500
+  repo_per_active_day: 0.4545
   not_owned_ratio: 0.0500
   basename_concentration: 0.1000
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 31
-    distinct_repos: 8
-    pushes_per_repo: 3.8750
+    pushes: 42
+    distinct_repos: 10
+    pushes_per_repo: 4.2000
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 108
+    pushes: 117
     distinct_repos: 19
-    pushes_per_repo: 5.6842
-    active_days: 19
+    pushes_per_repo: 6.1579
+    active_days: 18
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 200
+    pushes: 209
     distinct_repos: 20
-    pushes_per_repo: 10.0000
-    active_days: 45
+    pushes_per_repo: 10.4500
+    active_days: 44
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 45 active days in 90d — pass"
+  - "activity: 44 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "SkillCheck-Free"
@@ -201,6 +201,6 @@ repos:
 
 # olgasafonova
 
-200 pushes across 20 repositories on 45 active days in the last 90 days of public GitHub push activity.
+209 pushes across 20 repositories on 44 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/olgasafonova

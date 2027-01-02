@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "d1946b21c02e5fa5"
-pushes_per_week: [22, 29, 57, 62, 16, 12, 10, 29, 38, 35, 47, 47, 58]
+pushes_per_week: [23, 42, 48, 60, 15, 10, 10, 31, 38, 38, 56, 47, 59]
 windows:
   "7d":
-    pushes: 66
+    pushes: 71
     distinct_repos: 10
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 212
-    distinct_repos: 20
+    pushes: 211
+    distinct_repos: 21
     active_days: 29
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 462
-    distinct_repos: 26
-    active_days: 78
+    pushes: 477
+    distinct_repos: 27
+    active_days: 79
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 5.9231
-  repo_per_active_day: 0.3333
-  not_owned_ratio: 0.0385
-  basename_concentration: 0.0385
+  push_per_day: 6.0380
+  repo_per_active_day: 0.3418
+  not_owned_ratio: 0.0370
+  basename_concentration: 0.0370
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 66
+    pushes: 71
     distinct_repos: 10
-    pushes_per_repo: 6.6000
+    pushes_per_repo: 7.1000
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 212
-    distinct_repos: 20
-    pushes_per_repo: 10.6000
+    pushes: 211
+    distinct_repos: 21
+    pushes_per_repo: 10.0476
     active_days: 29
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 462
-    distinct_repos: 26
-    pushes_per_repo: 17.7692
-    active_days: 78
+    pushes: 477
+    distinct_repos: 27
+    pushes_per_repo: 17.6667
+    active_days: 79
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 78 active days in 90d — pass"
+  - "activity: 79 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "glossa"
@@ -202,6 +202,6 @@ repos:
 
 # Adonis0123
 
-462 pushes across 26 repositories on 78 active days in the last 90 days of public GitHub push activity.
+477 pushes across 27 repositories on 79 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Adonis0123

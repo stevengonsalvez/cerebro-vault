@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [44, 24, 19, 2, 6, 4, 3, 3, 25, 13, 3, 4, 0]
+pushes_per_week: [36, 21, 19, 6, 4, 2, 3, 3, 27, 12, 2, 4, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 31
+    pushes: 26
     distinct_repos: 10
-    active_days: 10
+    active_days: 9
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 150
-    distinct_repos: 29
-    active_days: 38
+    pushes: 139
+    distinct_repos: 27
+    active_days: 37
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.9474
-  repo_per_active_day: 0.7632
-  not_owned_ratio: 0.0690
-  basename_concentration: 0.0690
+  push_per_day: 3.7568
+  repo_per_active_day: 0.7297
+  not_owned_ratio: 0.0741
+  basename_concentration: 0.0741
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 31
+    pushes: 26
     distinct_repos: 10
-    pushes_per_repo: 3.1000
-    active_days: 10
+    pushes_per_repo: 2.6000
+    active_days: 9
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 150
-    distinct_repos: 29
-    pushes_per_repo: 5.1724
-    active_days: 38
+    pushes: 139
+    distinct_repos: 27
+    pushes_per_repo: 5.1481
+    active_days: 37
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 38 active days in 90d — pass"
+  - "activity: 37 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "kestra-flows-demo"
@@ -148,6 +148,6 @@ repos:
 
 # Pranjulchaurasiya
 
-150 pushes across 29 repositories on 38 active days in the last 90 days of public GitHub push activity.
+139 pushes across 27 repositories on 37 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Pranjulchaurasiya

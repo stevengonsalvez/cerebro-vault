@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [34, 112, 151, 128, 34, 13, 9, 16, 108, 20, 15, 13, 2]
+pushes_per_week: [36, 118, 157, 131, 18, 9, 9, 48, 81, 17, 15, 11, 2]
 windows:
   "7d":
     pushes: 2
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 655
+    pushes: 652
     distinct_repos: 37
-    active_days: 75
+    active_days: 74
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 8.7333
-  repo_per_active_day: 0.4933
+  push_per_day: 8.8108
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.1892
   basename_concentration: 0.0541
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 655
+    pushes: 652
     distinct_repos: 37
-    pushes_per_repo: 17.7027
-    active_days: 75
+    pushes_per_repo: 17.6216
+    active_days: 74
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 75 active days in 90d — pass"
+  - "activity: 74 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "nudge"
@@ -133,6 +133,6 @@ repos:
 
 # dims
 
-655 pushes across 37 repositories on 75 active days in the last 90 days of public GitHub push activity.
+652 pushes across 37 repositories on 74 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/dims

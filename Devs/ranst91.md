@@ -10,36 +10,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "10a12acb9645adcc"
-pushes_per_week: [93, 42, 45, 59, 0, 0, 0, 0, 0, 0, 0, 1, 1]
+pushes_per_week: [93, 42, 45, 59, 0, 0, 0, 0, 0, 0, 0, 1, 2]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
     pushes: 2
     distinct_repos: 1
     active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
+  "30d":
+    pushes: 3
+    distinct_repos: 1
+    active_days: 3
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 241
+    pushes: 242
     distinct_repos: 14
-    active_days: 21
+    active_days: 22
     repos_not_owned: 10
     not_owned_basenames: 6
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 11.4762
-  repo_per_active_day: 0.6667
+  push_per_day: 11.0000
+  repo_per_active_day: 0.6364
   not_owned_ratio: 0.7143
   basename_concentration: 0.4286
   shapes: []
@@ -50,14 +50,6 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
-    pushes_per_repo: 1.0000
-    active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
     pushes: 2
     distinct_repos: 1
     pushes_per_repo: 2.0000
@@ -65,17 +57,25 @@ facets:
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
+  "30d":
+    pushes: 3
+    distinct_repos: 1
+    pushes_per_repo: 3.0000
+    active_days: 3
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 241
+    pushes: 242
     distinct_repos: 14
-    pushes_per_repo: 17.2143
-    active_days: 21
+    pushes_per_repo: 17.2857
+    active_days: 22
     repos_not_owned: 10
     not_owned_basenames: 6
     not_owned_owners: 7
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 22 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "remote-skills"
@@ -114,6 +114,6 @@ repos:
 
 # ranst91
 
-241 pushes across 14 repositories on 21 active days in the last 90 days of public GitHub push activity.
+242 pushes across 14 repositories on 22 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ranst91

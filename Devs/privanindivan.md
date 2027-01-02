@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
-pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 11]
+pushes_per_week: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 13]
 windows:
   "7d":
-    pushes: 17
+    pushes: 13
     distinct_repos: 7
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 17
-    distinct_repos: 7
-    active_days: 6
+    pushes: 20
+    distinct_repos: 9
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 17
-    distinct_repos: 7
-    active_days: 6
+    pushes: 20
+    distinct_repos: 9
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.8333
-  repo_per_active_day: 1.1667
+  push_per_day: 2.5000
+  repo_per_active_day: 1.1250
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1429
+  basename_concentration: 0.1111
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 17
+    pushes: 13
     distinct_repos: 7
-    pushes_per_repo: 2.4286
+    pushes_per_repo: 1.8571
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 17
-    distinct_repos: 7
-    pushes_per_repo: 2.4286
-    active_days: 6
+    pushes: 20
+    distinct_repos: 9
+    pushes_per_repo: 2.2222
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 17
-    distinct_repos: 7
-    pushes_per_repo: 2.4286
-    active_days: 6
+    pushes: 20
+    distinct_repos: 9
+    pushes_per_repo: 2.2222
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 6 active days in 90d — pass"
+  - "activity: 8 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "anime-edit-tools"
@@ -137,6 +137,6 @@ repos:
 
 # privanindivan
 
-17 pushes across 7 repositories on 6 active days in the last 90 days of public GitHub push activity.
+20 pushes across 9 repositories on 8 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/privanindivan

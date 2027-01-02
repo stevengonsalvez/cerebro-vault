@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,24 +17,24 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [10, 12, 2, 13, 4, 4, 3, 3, 10, 12, 9, 5, 3]
+pushes_per_week: [4, 12, 2, 14, 3, 5, 2, 3, 11, 16, 4, 5, 6]
 windows:
   "7d":
-    pushes: 3
-    distinct_repos: 1
-    active_days: 3
+    pushes: 6
+    distinct_repos: 2
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 36
+    pushes: 38
     distinct_repos: 11
-    active_days: 19
+    active_days: 20
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 90
+    pushes: 87
     distinct_repos: 18
     active_days: 46
     repos_not_owned: 4
@@ -42,7 +42,7 @@ windows:
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 1.9565
+  push_per_day: 1.8913
   repo_per_active_day: 0.3913
   not_owned_ratio: 0.2222
   basename_concentration: 0.0556
@@ -54,25 +54,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
-    distinct_repos: 1
+    pushes: 6
+    distinct_repos: 2
     pushes_per_repo: 3.0000
-    active_days: 3
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 36
+    pushes: 38
     distinct_repos: 11
-    pushes_per_repo: 3.2727
-    active_days: 19
+    pushes_per_repo: 3.4545
+    active_days: 20
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 90
+    pushes: 87
     distinct_repos: 18
-    pushes_per_repo: 5.0000
+    pushes_per_repo: 4.8333
     active_days: 46
     repos_not_owned: 4
     not_owned_basenames: 4
@@ -142,6 +142,6 @@ repos:
 
 # mameikagou
 
-90 pushes across 18 repositories on 46 active days in the last 90 days of public GitHub push activity.
+87 pushes across 18 repositories on 46 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/mameikagou

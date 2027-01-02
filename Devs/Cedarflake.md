@@ -9,22 +9,22 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [11, 135, 160, 88, 53, 40, 19, 28, 36, 2, 56, 47, 64]
+pushes_per_week: [18, 150, 167, 72, 42, 40, 24, 30, 28, 2, 55, 76, 35]
 windows:
   "7d":
-    pushes: 68
+    pushes: 55
     distinct_repos: 5
-    active_days: 7
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 178
+    pushes: 172
     distinct_repos: 7
-    active_days: 24
+    active_days: 23
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -49,18 +49,18 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 68
+    pushes: 55
     distinct_repos: 5
-    pushes_per_repo: 13.6000
-    active_days: 7
+    pushes_per_repo: 11.0000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 178
+    pushes: 172
     distinct_repos: 7
-    pushes_per_repo: 25.4286
-    active_days: 24
+    pushes_per_repo: 24.5714
+    active_days: 23
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1

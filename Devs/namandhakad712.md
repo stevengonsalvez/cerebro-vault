@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "1a4e40e8e8763b4b"
-pushes_per_week: [16, 16, 13, 39, 9, 11, 6, 11, 28, 28, 21, 20, 19]
+pushes_per_week: [18, 8, 16, 37, 10, 9, 8, 9, 29, 35, 17, 17, 29]
 windows:
   "7d":
-    pushes: 27
-    distinct_repos: 7
-    active_days: 5
+    pushes: 30
+    distinct_repos: 8
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 108
+    pushes: 106
     distinct_repos: 13
-    active_days: 21
+    active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 237
-    distinct_repos: 29
-    active_days: 59
+    pushes: 242
+    distinct_repos: 28
+    active_days: 60
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.0169
-  repo_per_active_day: 0.4915
+  push_per_day: 4.0333
+  repo_per_active_day: 0.4667
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0345
+  basename_concentration: 0.0357
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 27
-    distinct_repos: 7
-    pushes_per_repo: 3.8571
-    active_days: 5
+    pushes: 30
+    distinct_repos: 8
+    pushes_per_repo: 3.7500
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 108
+    pushes: 106
     distinct_repos: 13
-    pushes_per_repo: 8.3077
-    active_days: 21
+    pushes_per_repo: 8.1538
+    active_days: 22
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 237
-    distinct_repos: 29
-    pushes_per_repo: 8.1724
-    active_days: 59
+    pushes: 242
+    distinct_repos: 28
+    pushes_per_repo: 8.6429
+    active_days: 60
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 59 active days in 90d — pass"
+  - "activity: 60 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Aegis-SAR"
@@ -171,6 +171,6 @@ repos:
 
 # namandhakad712
 
-237 pushes across 29 repositories on 59 active days in the last 90 days of public GitHub push activity.
+242 pushes across 28 repositories on 60 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/namandhakad712

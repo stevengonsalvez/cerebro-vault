@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [0, 0, 0, 0, 18, 0, 0, 0, 11, 9, 14, 13, 22]
+pushes_per_week: [0, 0, 0, 14, 4, 0, 0, 0, 11, 9, 14, 13, 29]
 windows:
   "7d":
-    pushes: 22
+    pushes: 29
     distinct_repos: 2
     active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 67
+    pushes: 65
     distinct_repos: 9
-    active_days: 12
+    active_days: 11
     repos_not_owned: 7
     not_owned_basenames: 6
     not_owned_owners: 2
   "90d":
-    pushes: 87
+    pushes: 94
     distinct_repos: 10
     active_days: 16
     repos_not_owned: 8
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 5.4375
+  push_per_day: 5.8750
   repo_per_active_day: 0.6250
   not_owned_ratio: 0.8000
   basename_concentration: 0.2000
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 22
+    pushes: 29
     distinct_repos: 2
-    pushes_per_repo: 11.0000
+    pushes_per_repo: 14.5000
     active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 67
+    pushes: 65
     distinct_repos: 9
-    pushes_per_repo: 7.4444
-    active_days: 12
+    pushes_per_repo: 7.2222
+    active_days: 11
     repos_not_owned: 7
     not_owned_basenames: 6
     not_owned_owners: 2
   "90d":
-    pushes: 87
+    pushes: 94
     distinct_repos: 10
-    pushes_per_repo: 8.7000
+    pushes_per_repo: 9.4000
     active_days: 16
     repos_not_owned: 8
     not_owned_basenames: 7
@@ -89,6 +89,6 @@ repos:
 
 # johnnyfish
 
-87 pushes across 10 repositories on 16 active days in the last 90 days of public GitHub push activity.
+94 pushes across 10 repositories on 16 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/johnnyfish

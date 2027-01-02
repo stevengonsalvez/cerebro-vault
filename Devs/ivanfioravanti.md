@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [0, 1, 11, 15, 7, 0, 9, 35, 0, 6, 18, 7, 2]
+pushes_per_week: [0, 5, 7, 18, 4, 1, 16, 27, 0, 7, 20, 6, 4]
 windows:
   "7d":
-    pushes: 2
-    distinct_repos: 1
-    active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 33
-    distinct_repos: 8
-    active_days: 13
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
-  "90d":
-    pushes: 111
-    distinct_repos: 16
-    active_days: 35
+    pushes: 6
+    distinct_repos: 3
+    active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
+  "30d":
+    pushes: 37
+    distinct_repos: 10
+    active_days: 15
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 2
+  "90d":
+    pushes: 115
+    distinct_repos: 18
+    active_days: 37
+    repos_not_owned: 4
+    not_owned_basenames: 4
+    not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.1714
-  repo_per_active_day: 0.4571
-  not_owned_ratio: 0.1250
-  basename_concentration: 0.0625
+  push_per_day: 3.1081
+  repo_per_active_day: 0.4865
+  not_owned_ratio: 0.2222
+  basename_concentration: 0.0556
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
-    distinct_repos: 1
+    pushes: 6
+    distinct_repos: 3
     pushes_per_repo: 2.0000
-    active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 33
-    distinct_repos: 8
-    pushes_per_repo: 4.1250
-    active_days: 13
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
-  "90d":
-    pushes: 111
-    distinct_repos: 16
-    pushes_per_repo: 6.9375
-    active_days: 35
+    active_days: 3
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
+  "30d":
+    pushes: 37
+    distinct_repos: 10
+    pushes_per_repo: 3.7000
+    active_days: 15
+    repos_not_owned: 3
+    not_owned_basenames: 3
+    not_owned_owners: 2
+  "90d":
+    pushes: 115
+    distinct_repos: 18
+    pushes_per_repo: 6.3889
+    active_days: 37
+    repos_not_owned: 4
+    not_owned_basenames: 4
+    not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 35 active days in 90d — pass"
+  - "activity: 37 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "lmstudio_hf"
@@ -139,6 +139,6 @@ repos:
 
 # ivanfioravanti
 
-111 pushes across 16 repositories on 35 active days in the last 90 days of public GitHub push activity.
+115 pushes across 18 repositories on 37 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ivanfioravanti

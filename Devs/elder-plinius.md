@@ -10,28 +10,28 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "3b439583676e3165"
   - "6f34a46298f6d945"
-pushes_per_week: [0, 51, 44, 17, 5, 3, 10, 12, 23, 45, 30, 26, 18]
+pushes_per_week: [0, 85, 10, 17, 5, 3, 10, 19, 22, 43, 27, 29, 15]
 windows:
   "7d":
-    pushes: 19
+    pushes: 18
     distinct_repos: 2
-    active_days: 7
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 125
+    pushes: 124
     distinct_repos: 4
-    active_days: 27
+    active_days: 26
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 284
+    pushes: 285
     distinct_repos: 6
     active_days: 54
     repos_not_owned: 0
@@ -39,7 +39,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 5.2593
+  push_per_day: 5.2778
   repo_per_active_day: 0.1111
   not_owned_ratio: 0.0000
   basename_concentration: 0.1667
@@ -51,25 +51,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 19
+    pushes: 18
     distinct_repos: 2
-    pushes_per_repo: 9.5000
-    active_days: 7
+    pushes_per_repo: 9.0000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 125
+    pushes: 124
     distinct_repos: 4
-    pushes_per_repo: 31.2500
-    active_days: 27
+    pushes_per_repo: 31.0000
+    active_days: 26
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 284
+    pushes: 285
     distinct_repos: 6
-    pushes_per_repo: 47.3333
+    pushes_per_repo: 47.5000
     active_days: 54
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -173,6 +173,6 @@ repos:
 
 # elder-plinius
 
-284 pushes across 6 repositories on 54 active days in the last 90 days of public GitHub push activity.
+285 pushes across 6 repositories on 54 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/elder-plinius

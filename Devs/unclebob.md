@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "91ad171deae90329"
-pushes_per_week: [16, 21, 10, 6, 0, 0, 6, 25, 4, 4, 3, 3, 2]
+pushes_per_week: [16, 17, 8, 6, 0, 0, 6, 25, 4, 4, 3, 3, 3]
 windows:
   "7d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 2
-    active_days: 1
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 12
+    pushes: 13
     distinct_repos: 2
-    active_days: 7
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 100
-    distinct_repos: 13
+    pushes: 95
+    distinct_repos: 12
     active_days: 30
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.3333
-  repo_per_active_day: 0.4333
-  not_owned_ratio: 0.0769
-  basename_concentration: 0.0769
+  push_per_day: 3.1667
+  repo_per_active_day: 0.4000
+  not_owned_ratio: 0.0833
+  basename_concentration: 0.0833
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
+    pushes: 3
     distinct_repos: 2
-    pushes_per_repo: 1.0000
-    active_days: 1
+    pushes_per_repo: 1.5000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 12
+    pushes: 13
     distinct_repos: 2
-    pushes_per_repo: 6.0000
-    active_days: 7
+    pushes_per_repo: 6.5000
+    active_days: 8
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 100
-    distinct_repos: 13
-    pushes_per_repo: 7.6923
+    pushes: 95
+    distinct_repos: 12
+    pushes_per_repo: 7.9167
     active_days: 30
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -133,6 +133,6 @@ repos:
 
 # unclebob
 
-100 pushes across 13 repositories on 30 active days in the last 90 days of public GitHub push activity.
+95 pushes across 12 repositories on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/unclebob

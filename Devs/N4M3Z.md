@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [4, 14, 22, 35, 7, 9, 0, 12, 8, 1, 1, 10, 0]
+pushes_per_week: [4, 16, 23, 32, 8, 8, 0, 16, 4, 2, 0, 10, 2]
 windows:
   "7d":
-    pushes: 1
-    distinct_repos: 1
+    pushes: 2
+    distinct_repos: 2
     active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
   "30d":
-    pushes: 14
+    pushes: 15
     distinct_repos: 6
     active_days: 6
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 123
+    pushes: 125
     distinct_repos: 16
-    active_days: 38
+    active_days: 39
     repos_not_owned: 8
     not_owned_basenames: 5
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.2368
-  repo_per_active_day: 0.4211
+  push_per_day: 3.2051
+  repo_per_active_day: 0.4103
   not_owned_ratio: 0.5000
   basename_concentration: 0.1250
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 1
-    distinct_repos: 1
+    pushes: 2
+    distinct_repos: 2
     pushes_per_repo: 1.0000
     active_days: 1
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
   "30d":
-    pushes: 14
+    pushes: 15
     distinct_repos: 6
-    pushes_per_repo: 2.3333
+    pushes_per_repo: 2.5000
     active_days: 6
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
   "90d":
-    pushes: 123
+    pushes: 125
     distinct_repos: 16
-    pushes_per_repo: 7.6875
-    active_days: 38
+    pushes_per_repo: 7.8125
+    active_days: 39
     repos_not_owned: 8
     not_owned_basenames: 5
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 38 active days in 90d — pass"
+  - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "forge-cli"
@@ -129,6 +129,6 @@ repos:
 
 # N4M3Z
 
-123 pushes across 16 repositories on 38 active days in the last 90 days of public GitHub push activity.
+125 pushes across 16 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/N4M3Z

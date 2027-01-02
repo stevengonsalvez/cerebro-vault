@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "dae9f02535f7c22f"
-pushes_per_week: [3, 0, 5, 12, 3, 1, 0, 0, 2, 14, 1, 30, 13]
+pushes_per_week: [3, 0, 5, 14, 1, 1, 0, 0, 2, 14, 1, 32, 16]
 windows:
   "7d":
-    pushes: 13
-    distinct_repos: 4
-    active_days: 5
+    pushes: 18
+    distinct_repos: 5
+    active_days: 6
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 58
-    distinct_repos: 21
-    active_days: 13
+    pushes: 63
+    distinct_repos: 22
+    active_days: 14
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 84
-    distinct_repos: 21
-    active_days: 22
+    pushes: 89
+    distinct_repos: 22
+    active_days: 23
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 3.8182
-  repo_per_active_day: 0.9545
-  not_owned_ratio: 0.0952
-  basename_concentration: 0.0952
+  push_per_day: 3.8696
+  repo_per_active_day: 0.9565
+  not_owned_ratio: 0.0909
+  basename_concentration: 0.0909
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 13
-    distinct_repos: 4
-    pushes_per_repo: 3.2500
-    active_days: 5
+    pushes: 18
+    distinct_repos: 5
+    pushes_per_repo: 3.6000
+    active_days: 6
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 58
-    distinct_repos: 21
-    pushes_per_repo: 2.7619
-    active_days: 13
+    pushes: 63
+    distinct_repos: 22
+    pushes_per_repo: 2.8636
+    active_days: 14
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 84
-    distinct_repos: 21
-    pushes_per_repo: 4.0000
-    active_days: 22
+    pushes: 89
+    distinct_repos: 22
+    pushes_per_repo: 4.0455
+    active_days: 23
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 22 active days in 90d — pass"
+  - "activity: 23 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "jlpt-exam-full"
@@ -97,6 +97,6 @@ repos:
 
 # bimapopo345
 
-84 pushes across 21 repositories on 22 active days in the last 90 days of public GitHub push activity.
+89 pushes across 22 repositories on 23 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/bimapopo345

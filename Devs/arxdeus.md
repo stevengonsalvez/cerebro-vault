@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [126, 38, 6, 9, 8, 2, 10, 6, 11, 67, 55, 32, 19]
+pushes_per_week: [135, 24, 6, 9, 9, 1, 13, 3, 33, 58, 49, 27, 19]
 windows:
   "7d":
-    pushes: 20
+    pushes: 21
     distinct_repos: 3
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 180
+    pushes: 182
     distinct_repos: 9
-    active_days: 23
+    active_days: 24
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
   "90d":
-    pushes: 389
-    distinct_repos: 17
+    pushes: 386
+    distinct_repos: 16
     active_days: 56
     repos_not_owned: 4
     not_owned_basenames: 2
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 6.9464
-  repo_per_active_day: 0.3036
-  not_owned_ratio: 0.2353
-  basename_concentration: 0.2353
+  push_per_day: 6.8929
+  repo_per_active_day: 0.2857
+  not_owned_ratio: 0.2500
+  basename_concentration: 0.2500
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 20
+    pushes: 21
     distinct_repos: 3
-    pushes_per_repo: 6.6667
+    pushes_per_repo: 7.0000
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 180
+    pushes: 182
     distinct_repos: 9
-    pushes_per_repo: 20.0000
-    active_days: 23
+    pushes_per_repo: 20.2222
+    active_days: 24
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
   "90d":
-    pushes: 389
-    distinct_repos: 17
-    pushes_per_repo: 22.8824
+    pushes: 386
+    distinct_repos: 16
+    pushes_per_repo: 24.1250
     active_days: 56
     repos_not_owned: 4
     not_owned_basenames: 2
@@ -166,6 +166,6 @@ repos:
 
 # arxdeus
 
-389 pushes across 17 repositories on 56 active days in the last 90 days of public GitHub push activity.
+386 pushes across 16 repositories on 56 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/arxdeus

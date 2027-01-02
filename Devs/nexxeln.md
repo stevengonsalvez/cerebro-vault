@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [44, 0, 5, 2, 3, 103, 53, 11, 18, 3, 4, 91, 5]
+pushes_per_week: [41, 0, 5, 3, 2, 104, 54, 9, 18, 3, 4, 92, 4]
 windows:
   "7d":
-    pushes: 7
+    pushes: 4
     distinct_repos: 2
-    active_days: 4
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 121
-    distinct_repos: 4
-    active_days: 13
+    pushes: 108
+    distinct_repos: 3
+    active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 342
+    pushes: 339
     distinct_repos: 11
-    active_days: 40
+    active_days: 39
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 8.5500
-  repo_per_active_day: 0.2750
+  push_per_day: 8.6923
+  repo_per_active_day: 0.2821
   not_owned_ratio: 0.1818
   basename_concentration: 0.0909
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 7
+    pushes: 4
     distinct_repos: 2
-    pushes_per_repo: 3.5000
-    active_days: 4
+    pushes_per_repo: 2.0000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 121
-    distinct_repos: 4
-    pushes_per_repo: 30.2500
-    active_days: 13
+    pushes: 108
+    distinct_repos: 3
+    pushes_per_repo: 36.0000
+    active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 342
+    pushes: 339
     distinct_repos: 11
-    pushes_per_repo: 31.0909
-    active_days: 40
+    pushes_per_repo: 30.8182
+    active_days: 39
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 40 active days in 90d — pass"
+  - "activity: 39 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "btorrent"
@@ -144,6 +144,6 @@ repos:
 
 # nexxeln
 
-342 pushes across 11 repositories on 40 active days in the last 90 days of public GitHub push activity.
+339 pushes across 11 repositories on 39 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/nexxeln

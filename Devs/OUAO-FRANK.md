@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [1, 15, 5, 10, 2, 0, 5, 4, 9, 13, 4, 1, 7]
+pushes_per_week: [4, 12, 10, 5, 2, 0, 5, 4, 10, 12, 5, 1, 11]
 windows:
   "7d":
-    pushes: 7
+    pushes: 11
     distinct_repos: 2
     active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 26
+    pushes: 31
     distinct_repos: 6
-    active_days: 12
+    active_days: 13
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 76
+    pushes: 81
     distinct_repos: 19
-    active_days: 37
+    active_days: 38
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.0541
-  repo_per_active_day: 0.5135
+  push_per_day: 2.1316
+  repo_per_active_day: 0.5000
   not_owned_ratio: 0.1579
   basename_concentration: 0.1053
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 7
+    pushes: 11
     distinct_repos: 2
-    pushes_per_repo: 3.5000
+    pushes_per_repo: 5.5000
     active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 26
+    pushes: 31
     distinct_repos: 6
-    pushes_per_repo: 4.3333
-    active_days: 12
+    pushes_per_repo: 5.1667
+    active_days: 13
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 76
+    pushes: 81
     distinct_repos: 19
-    pushes_per_repo: 4.0000
-    active_days: 37
+    pushes_per_repo: 4.2632
+    active_days: 38
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 37 active days in 90d — pass"
+  - "activity: 38 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "agentic-review-harness"
@@ -136,6 +136,6 @@ repos:
 
 # OUAO-FRANK
 
-76 pushes across 19 repositories on 37 active days in the last 90 days of public GitHub push activity.
+81 pushes across 19 repositories on 38 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/OUAO-FRANK

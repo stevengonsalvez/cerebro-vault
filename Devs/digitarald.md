@@ -10,37 +10,37 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
   - "8baedcc9c29d068b"
-pushes_per_week: [10, 10, 17, 8, 18, 1, 1, 0, 12, 0, 9, 1, 4]
+pushes_per_week: [10, 10, 17, 24, 2, 1, 1, 6, 6, 0, 9, 1, 5]
 windows:
   "7d":
-    pushes: 4
+    pushes: 5
     distinct_repos: 2
-    active_days: 1
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 14
+    pushes: 15
     distinct_repos: 5
-    active_days: 6
+    active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 91
+    pushes: 92
     distinct_repos: 17
-    active_days: 29
+    active_days: 30
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 3.1379
-  repo_per_active_day: 0.5862
+  push_per_day: 3.0667
+  repo_per_active_day: 0.5667
   not_owned_ratio: 0.3529
   basename_concentration: 0.1176
   shapes: []
@@ -51,32 +51,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 4
+    pushes: 5
     distinct_repos: 2
-    pushes_per_repo: 2.0000
-    active_days: 1
+    pushes_per_repo: 2.5000
+    active_days: 2
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 14
+    pushes: 15
     distinct_repos: 5
-    pushes_per_repo: 2.8000
-    active_days: 6
+    pushes_per_repo: 3.0000
+    active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 91
+    pushes: 92
     distinct_repos: 17
-    pushes_per_repo: 5.3529
-    active_days: 29
+    pushes_per_repo: 5.4118
+    active_days: 30
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 3
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 29 active days in 90d — pass"
+  - "activity: 30 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "saltbound-rpg"
@@ -139,6 +139,6 @@ repos:
 
 # digitarald
 
-91 pushes across 17 repositories on 29 active days in the last 90 days of public GitHub push activity.
+92 pushes across 17 repositories on 30 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/digitarald

@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "ef17663e884139a8"
-pushes_per_week: [54, 97, 64, 61, 34, 9, 18, 55, 20, 23, 23, 25, 87]
+pushes_per_week: [56, 94, 56, 70, 28, 4, 27, 46, 23, 24, 23, 27, 111]
 windows:
   "7d":
-    pushes: 94
+    pushes: 116
     distinct_repos: 6
     active_days: 7
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "30d":
-    pushes: 178
+    pushes: 196
     distinct_repos: 9
     active_days: 24
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
   "90d":
-    pushes: 570
+    pushes: 589
     distinct_repos: 21
     active_days: 72
     repos_not_owned: 8
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 7.9167
+  push_per_day: 8.1806
   repo_per_active_day: 0.2917
   not_owned_ratio: 0.3810
   basename_concentration: 0.0476
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 94
+    pushes: 116
     distinct_repos: 6
-    pushes_per_repo: 15.6667
+    pushes_per_repo: 19.3333
     active_days: 7
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "30d":
-    pushes: 178
+    pushes: 196
     distinct_repos: 9
-    pushes_per_repo: 19.7778
+    pushes_per_repo: 21.7778
     active_days: 24
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
   "90d":
-    pushes: 570
+    pushes: 589
     distinct_repos: 21
-    pushes_per_repo: 27.1429
+    pushes_per_repo: 28.0476
     active_days: 72
     repos_not_owned: 8
     not_owned_basenames: 8
@@ -146,6 +146,6 @@ repos:
 
 # ntsd
 
-570 pushes across 21 repositories on 72 active days in the last 90 days of public GitHub push activity.
+589 pushes across 21 repositories on 72 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ntsd

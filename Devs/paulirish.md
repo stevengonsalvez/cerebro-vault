@@ -10,39 +10,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "301f2d14985e5303"
   - "a4978faa7e166cdb"
-pushes_per_week: [42, 62, 42, 40, 30, 59, 20, 10, 17, 2, 23, 12, 16]
+pushes_per_week: [41, 57, 42, 42, 32, 55, 20, 10, 17, 2, 23, 13, 16]
 windows:
   "7d":
-    pushes: 18
-    distinct_repos: 9
-    active_days: 4
-    repos_not_owned: 5
-    not_owned_basenames: 5
-    not_owned_owners: 3
+    pushes: 16
+    distinct_repos: 7
+    active_days: 3
+    repos_not_owned: 4
+    not_owned_basenames: 4
+    not_owned_owners: 2
   "30d":
-    pushes: 63
+    pushes: 61
     distinct_repos: 17
     active_days: 17
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 3
   "90d":
-    pushes: 375
-    distinct_repos: 31
-    active_days: 62
-    repos_not_owned: 12
-    not_owned_basenames: 11
+    pushes: 370
+    distinct_repos: 28
+    active_days: 61
+    repos_not_owned: 11
+    not_owned_basenames: 10
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 6.0484
-  repo_per_active_day: 0.5000
-  not_owned_ratio: 0.3871
-  basename_concentration: 0.0645
+  push_per_day: 6.0656
+  repo_per_active_day: 0.4590
+  not_owned_ratio: 0.3929
+  basename_concentration: 0.0714
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -51,32 +51,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 18
-    distinct_repos: 9
-    pushes_per_repo: 2.0000
-    active_days: 4
-    repos_not_owned: 5
-    not_owned_basenames: 5
-    not_owned_owners: 3
+    pushes: 16
+    distinct_repos: 7
+    pushes_per_repo: 2.2857
+    active_days: 3
+    repos_not_owned: 4
+    not_owned_basenames: 4
+    not_owned_owners: 2
   "30d":
-    pushes: 63
+    pushes: 61
     distinct_repos: 17
-    pushes_per_repo: 3.7059
+    pushes_per_repo: 3.5882
     active_days: 17
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 3
   "90d":
-    pushes: 375
-    distinct_repos: 31
-    pushes_per_repo: 12.0968
-    active_days: 62
-    repos_not_owned: 12
-    not_owned_basenames: 11
+    pushes: 370
+    distinct_repos: 28
+    pushes_per_repo: 13.2143
+    active_days: 61
+    repos_not_owned: 11
+    not_owned_basenames: 10
     not_owned_owners: 7
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 62 active days in 90d — pass"
+  - "activity: 61 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "chromatype"
@@ -136,6 +136,6 @@ repos:
 
 # paulirish
 
-375 pushes across 31 repositories on 62 active days in the last 90 days of public GitHub push activity.
+370 pushes across 28 repositories on 61 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/paulirish

@@ -11,38 +11,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "4d1450729e6ff44d"
   - "541318303a272608"
   - "c489e6fb5febf2ab"
-pushes_per_week: [12, 262, 115, 127, 31, 16, 26, 47, 25, 7, 5, 9, 7]
+pushes_per_week: [50, 258, 87, 129, 28, 9, 29, 44, 25, 7, 5, 9, 9]
 windows:
   "7d":
-    pushes: 7
+    pushes: 9
     distinct_repos: 2
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 44
+    pushes: 39
     distinct_repos: 8
-    active_days: 17
+    active_days: 16
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
     pushes: 689
     distinct_repos: 28
-    active_days: 64
+    active_days: 63
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 10.7656
-  repo_per_active_day: 0.4375
+  push_per_day: 10.9365
+  repo_per_active_day: 0.4444
   not_owned_ratio: 0.0714
   basename_concentration: 0.0357
   shapes: []
@@ -53,18 +53,18 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 7
+    pushes: 9
     distinct_repos: 2
-    pushes_per_repo: 3.5000
+    pushes_per_repo: 4.5000
     active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 44
+    pushes: 39
     distinct_repos: 8
-    pushes_per_repo: 5.5000
-    active_days: 17
+    pushes_per_repo: 4.8750
+    active_days: 16
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
@@ -72,13 +72,13 @@ facets:
     pushes: 689
     distinct_repos: 28
     pushes_per_repo: 24.6071
-    active_days: 64
+    active_days: 63
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
 reasons:
   - "provenance: 3 vault signal(s) — pass"
-  - "activity: 64 active days in 90d — pass"
+  - "activity: 63 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "GoldMind"
@@ -144,6 +144,6 @@ repos:
 
 # JasonBuildAI
 
-689 pushes across 28 repositories on 64 active days in the last 90 days of public GitHub push activity.
+689 pushes across 28 repositories on 63 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/JasonBuildAI

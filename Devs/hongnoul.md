@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [10, 1, 13, 1, 0, 0, 0, 4, 3, 0, 0, 0, 0]
+pushes_per_week: [8, 10, 5, 0, 0, 0, 0, 4, 3, 0, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,14 +22,14 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
-    distinct_repos: 1
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 32
+    pushes: 30
     distinct_repos: 7
     active_days: 8
     repos_not_owned: 1
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.0000
+  push_per_day: 3.7500
   repo_per_active_day: 0.8750
   not_owned_ratio: 0.1429
   basename_concentration: 0.1429
@@ -57,17 +57,17 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 3
-    distinct_repos: 1
-    pushes_per_repo: 3.0000
-    active_days: 1
+    pushes: 0
+    distinct_repos: 0
+    pushes_per_repo: 0.0000
+    active_days: 0
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 32
+    pushes: 30
     distinct_repos: 7
-    pushes_per_repo: 4.5714
+    pushes_per_repo: 4.2857
     active_days: 8
     repos_not_owned: 1
     not_owned_basenames: 1
@@ -180,6 +180,6 @@ repos:
 
 # hongnoul
 
-32 pushes across 7 repositories on 8 active days in the last 90 days of public GitHub push activity.
+30 pushes across 7 repositories on 8 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/hongnoul

@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
-pushes_per_week: [17, 29, 79, 20, 6, 13, 5, 9, 9, 7, 0, 0, 15]
+pushes_per_week: [22, 21, 83, 15, 14, 4, 13, 1, 9, 7, 0, 12, 5]
 windows:
   "7d":
-    pushes: 15
+    pushes: 17
     distinct_repos: 4
-    active_days: 3
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 31
-    distinct_repos: 9
+    pushes: 29
+    distinct_repos: 8
     active_days: 10
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 209
+    pushes: 206
     distinct_repos: 22
     active_days: 45
     repos_not_owned: 3
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 4.6444
+  push_per_day: 4.5778
   repo_per_active_day: 0.4889
   not_owned_ratio: 0.1364
   basename_concentration: 0.1364
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 15
+    pushes: 17
     distinct_repos: 4
-    pushes_per_repo: 3.7500
-    active_days: 3
+    pushes_per_repo: 4.2500
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 31
-    distinct_repos: 9
-    pushes_per_repo: 3.4444
+    pushes: 29
+    distinct_repos: 8
+    pushes_per_repo: 3.6250
     active_days: 10
-    repos_not_owned: 1
-    not_owned_basenames: 1
-    not_owned_owners: 1
+    repos_not_owned: 0
+    not_owned_basenames: 0
+    not_owned_owners: 0
   "90d":
-    pushes: 209
+    pushes: 206
     distinct_repos: 22
-    pushes_per_repo: 9.5000
+    pushes_per_repo: 9.3636
     active_days: 45
     repos_not_owned: 3
     not_owned_basenames: 2
@@ -203,6 +203,6 @@ repos:
 
 # lucasmartins-ai
 
-209 pushes across 22 repositories on 45 active days in the last 90 days of public GitHub push activity.
+206 pushes across 22 repositories on 45 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/lucasmartins-ai

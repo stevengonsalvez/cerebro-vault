@@ -9,28 +9,28 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "3fbb0d0462685f17"
-pushes_per_week: [100, 86, 109, 95, 29, 39, 21, 41, 41, 65, 68, 45, 50]
+pushes_per_week: [105, 81, 103, 110, 18, 38, 19, 43, 45, 61, 68, 48, 50]
 windows:
   "7d":
-    pushes: 50
+    pushes: 54
     distinct_repos: 6
     active_days: 7
     repos_not_owned: 3
-    not_owned_basenames: 1
+    not_owned_basenames: 2
     not_owned_owners: 3
   "30d":
-    pushes: 248
+    pushes: 243
     distinct_repos: 20
     active_days: 30
     repos_not_owned: 13
-    not_owned_basenames: 3
+    not_owned_basenames: 4
     not_owned_owners: 11
   "90d":
     pushes: 789
-    distinct_repos: 47
+    distinct_repos: 44
     active_days: 89
     repos_not_owned: 32
     not_owned_basenames: 5
@@ -38,9 +38,9 @@ windows:
 automation:
   state: "clear"
   push_per_day: 8.8652
-  repo_per_active_day: 0.5281
-  not_owned_ratio: 0.6809
-  basename_concentration: 0.5106
+  repo_per_active_day: 0.4944
+  not_owned_ratio: 0.7273
+  basename_concentration: 0.5455
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 50
+    pushes: 54
     distinct_repos: 6
-    pushes_per_repo: 8.3333
+    pushes_per_repo: 9.0000
     active_days: 7
     repos_not_owned: 3
-    not_owned_basenames: 1
+    not_owned_basenames: 2
     not_owned_owners: 3
   "30d":
-    pushes: 248
+    pushes: 243
     distinct_repos: 20
-    pushes_per_repo: 12.4000
+    pushes_per_repo: 12.1500
     active_days: 30
     repos_not_owned: 13
-    not_owned_basenames: 3
+    not_owned_basenames: 4
     not_owned_owners: 11
   "90d":
     pushes: 789
-    distinct_repos: 47
-    pushes_per_repo: 16.7872
+    distinct_repos: 44
+    pushes_per_repo: 17.9318
     active_days: 89
     repos_not_owned: 32
     not_owned_basenames: 5
@@ -147,6 +147,6 @@ repos:
 
 # karlseguin
 
-789 pushes across 47 repositories on 89 active days in the last 90 days of public GitHub push activity.
+789 pushes across 44 repositories on 89 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/karlseguin

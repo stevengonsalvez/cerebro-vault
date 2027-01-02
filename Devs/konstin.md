@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [6, 133, 151, 63, 22, 34, 24, 20, 13, 5, 25, 4, 6]
+pushes_per_week: [5, 137, 147, 71, 14, 34, 24, 25, 8, 10, 20, 4, 6]
 windows:
   "7d":
-    pushes: 7
+    pushes: 6
     distinct_repos: 1
-    active_days: 2
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 43
-    distinct_repos: 12
-    active_days: 14
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 3
+    pushes: 40
+    distinct_repos: 10
+    active_days: 13
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
   "90d":
-    pushes: 506
+    pushes: 505
     distinct_repos: 20
-    active_days: 58
+    active_days: 57
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 8.7241
-  repo_per_active_day: 0.3448
+  push_per_day: 8.8596
+  repo_per_active_day: 0.3509
   not_owned_ratio: 0.3000
   basename_concentration: 0.1000
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 7
+    pushes: 6
     distinct_repos: 1
-    pushes_per_repo: 7.0000
-    active_days: 2
+    pushes_per_repo: 6.0000
+    active_days: 1
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 43
-    distinct_repos: 12
-    pushes_per_repo: 3.5833
-    active_days: 14
-    repos_not_owned: 3
-    not_owned_basenames: 3
-    not_owned_owners: 3
+    pushes: 40
+    distinct_repos: 10
+    pushes_per_repo: 4.0000
+    active_days: 13
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 2
   "90d":
-    pushes: 506
+    pushes: 505
     distinct_repos: 20
-    pushes_per_repo: 25.3000
-    active_days: 58
+    pushes_per_repo: 25.2500
+    active_days: 57
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 4
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 58 active days in 90d — pass"
+  - "activity: 57 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "github-wikidata-bot"
@@ -134,6 +134,6 @@ repos:
 
 # konstin
 
-506 pushes across 20 repositories on 58 active days in the last 90 days of public GitHub push activity.
+505 pushes across 20 repositories on 57 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/konstin

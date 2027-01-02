@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "c6ad98147159ef5c"
-pushes_per_week: [22, 22, 16, 22, 28, 31, 25, 45, 42, 34, 28, 47, 21]
+pushes_per_week: [23, 21, 13, 28, 26, 30, 32, 42, 35, 43, 24, 48, 17]
 windows:
   "7d":
-    pushes: 29
+    pushes: 18
     distinct_repos: 4
-    active_days: 7
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 144
+    pushes: 141
     distinct_repos: 14
-    active_days: 29
+    active_days: 28
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 383
-    distinct_repos: 25
-    active_days: 81
+    pushes: 382
+    distinct_repos: 24
+    active_days: 80
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.7284
-  repo_per_active_day: 0.3086
+  push_per_day: 4.7750
+  repo_per_active_day: 0.3000
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0400
+  basename_concentration: 0.0417
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 29
+    pushes: 18
     distinct_repos: 4
-    pushes_per_repo: 7.2500
-    active_days: 7
+    pushes_per_repo: 4.5000
+    active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 144
+    pushes: 141
     distinct_repos: 14
-    pushes_per_repo: 10.2857
-    active_days: 29
+    pushes_per_repo: 10.0714
+    active_days: 28
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 383
-    distinct_repos: 25
-    pushes_per_repo: 15.3200
-    active_days: 81
+    pushes: 382
+    distinct_repos: 24
+    pushes_per_repo: 15.9167
+    active_days: 80
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 81 active days in 90d — pass"
+  - "activity: 80 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "prospero"
@@ -129,6 +129,6 @@ repos:
 
 # skeeto
 
-383 pushes across 25 repositories on 81 active days in the last 90 days of public GitHub push activity.
+382 pushes across 24 repositories on 80 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/skeeto

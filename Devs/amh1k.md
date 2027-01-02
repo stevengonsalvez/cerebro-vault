@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "c489e6fb5febf2ab"
-pushes_per_week: [10, 21, 13, 8, 3, 4, 6, 8, 1, 4, 6, 7, 13]
+pushes_per_week: [13, 20, 13, 6, 3, 4, 6, 8, 1, 4, 6, 15, 6]
 windows:
   "7d":
-    pushes: 18
-    distinct_repos: 1
+    pushes: 14
+    distinct_repos: 2
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 31
-    distinct_repos: 3
-    active_days: 12
+    pushes: 32
+    distinct_repos: 4
+    active_days: 13
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 104
-    distinct_repos: 7
-    active_days: 42
+    pushes: 105
+    distinct_repos: 8
+    active_days: 43
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 2.4762
-  repo_per_active_day: 0.1667
-  not_owned_ratio: 0.1429
-  basename_concentration: 0.1429
+  push_per_day: 2.4419
+  repo_per_active_day: 0.1860
+  not_owned_ratio: 0.1250
+  basename_concentration: 0.1250
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 18
-    distinct_repos: 1
-    pushes_per_repo: 18.0000
+    pushes: 14
+    distinct_repos: 2
+    pushes_per_repo: 7.0000
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 31
-    distinct_repos: 3
-    pushes_per_repo: 10.3333
-    active_days: 12
+    pushes: 32
+    distinct_repos: 4
+    pushes_per_repo: 8.0000
+    active_days: 13
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 104
-    distinct_repos: 7
-    pushes_per_repo: 14.8571
-    active_days: 42
+    pushes: 105
+    distinct_repos: 8
+    pushes_per_repo: 13.1250
+    active_days: 43
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 42 active days in 90d — pass"
+  - "activity: 43 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "montecarlo"
@@ -129,6 +129,6 @@ repos:
 
 # amh1k
 
-104 pushes across 7 repositories on 42 active days in the last 90 days of public GitHub push activity.
+105 pushes across 8 repositories on 43 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/amh1k

@@ -10,16 +10,16 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "0b22ca37fd3884c9"
   - "c489e6fb5febf2ab"
-pushes_per_week: [91, 73, 232, 114, 14, 3, 12, 25, 4, 56, 59, 56, 50]
+pushes_per_week: [59, 113, 192, 114, 12, 3, 26, 11, 4, 56, 74, 59, 32]
 windows:
   "7d":
-    pushes: 64
+    pushes: 44
     distinct_repos: 1
-    active_days: 6
+    active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -31,16 +31,16 @@ windows:
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 789
+    pushes: 755
     distinct_repos: 20
-    active_days: 62
+    active_days: 61
     repos_not_owned: 18
     not_owned_basenames: 14
     not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 12.7258
-  repo_per_active_day: 0.3226
+  push_per_day: 12.3770
+  repo_per_active_day: 0.3279
   not_owned_ratio: 0.9000
   basename_concentration: 0.2500
   shapes: []
@@ -51,10 +51,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 64
+    pushes: 44
     distinct_repos: 1
-    pushes_per_repo: 64.0000
-    active_days: 6
+    pushes_per_repo: 44.0000
+    active_days: 5
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -67,16 +67,16 @@ facets:
     not_owned_basenames: 4
     not_owned_owners: 2
   "90d":
-    pushes: 789
+    pushes: 755
     distinct_repos: 20
-    pushes_per_repo: 39.4500
-    active_days: 62
+    pushes_per_repo: 37.7500
+    active_days: 61
     repos_not_owned: 18
     not_owned_basenames: 14
     not_owned_owners: 8
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 62 active days in 90d — pass"
+  - "activity: 61 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "yoonmoon"
@@ -140,6 +140,6 @@ repos:
 
 # amondnet
 
-789 pushes across 20 repositories on 62 active days in the last 90 days of public GitHub push activity.
+755 pushes across 20 repositories on 61 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/amondnet

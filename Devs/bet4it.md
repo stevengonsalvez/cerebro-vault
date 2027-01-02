@@ -9,20 +9,20 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [21, 32, 23, 19, 6, 3, 6, 6, 0, 16, 16, 19, 2]
+pushes_per_week: [19, 32, 23, 22, 3, 5, 5, 5, 13, 3, 23, 13, 3]
 windows:
   "7d":
     pushes: 3
     distinct_repos: 1
-    active_days: 3
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 53
+    pushes: 55
     distinct_repos: 1
     active_days: 11
     repos_not_owned: 0
@@ -31,14 +31,14 @@ windows:
   "90d":
     pushes: 169
     distinct_repos: 15
-    active_days: 41
+    active_days: 40
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.1220
-  repo_per_active_day: 0.3659
+  push_per_day: 4.2250
+  repo_per_active_day: 0.3750
   not_owned_ratio: 0.0000
   basename_concentration: 0.0667
   shapes: []
@@ -52,14 +52,14 @@ facets:
     pushes: 3
     distinct_repos: 1
     pushes_per_repo: 3.0000
-    active_days: 3
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 53
+    pushes: 55
     distinct_repos: 1
-    pushes_per_repo: 53.0000
+    pushes_per_repo: 55.0000
     active_days: 11
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -68,13 +68,13 @@ facets:
     pushes: 169
     distinct_repos: 15
     pushes_per_repo: 11.2667
-    active_days: 41
+    active_days: 40
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "udbserver"
@@ -166,6 +166,6 @@ repos:
 
 # bet4it
 
-169 pushes across 15 repositories on 41 active days in the last 90 days of public GitHub push activity.
+169 pushes across 15 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/bet4it

@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "593d8a1dc9504a09"
-pushes_per_week: [17, 8, 1, 5, 2, 2, 1, 3, 3, 3, 11, 5, 6]
+pushes_per_week: [14, 6, 1, 6, 0, 3, 2, 1, 3, 3, 13, 6, 5]
 windows:
   "7d":
-    pushes: 6
+    pushes: 8
     distinct_repos: 1
-    active_days: 3
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 27
+    pushes: 28
     distinct_repos: 3
     active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 67
+    pushes: 63
     distinct_repos: 3
     active_days: 29
     repos_not_owned: 0
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.3103
+  push_per_day: 2.1724
   repo_per_active_day: 0.1034
   not_owned_ratio: 0.0000
   basename_concentration: 0.3333
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 6
+    pushes: 8
     distinct_repos: 1
-    pushes_per_repo: 6.0000
-    active_days: 3
+    pushes_per_repo: 8.0000
+    active_days: 4
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 27
+    pushes: 28
     distinct_repos: 3
-    pushes_per_repo: 9.0000
+    pushes_per_repo: 9.3333
     active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 67
+    pushes: 63
     distinct_repos: 3
-    pushes_per_repo: 22.3333
+    pushes_per_repo: 21.0000
     active_days: 29
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -153,6 +153,6 @@ repos:
 
 # ConardLi
 
-67 pushes across 3 repositories on 29 active days in the last 90 days of public GitHub push activity.
+63 pushes across 3 repositories on 29 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ConardLi

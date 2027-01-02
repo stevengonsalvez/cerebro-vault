@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "716cf9e2237ac9db"
-pushes_per_week: [0, 13, 9, 3, 0, 3, 3, 0, 0, 0, 0, 35, 34]
+pushes_per_week: [0, 13, 9, 3, 0, 3, 3, 0, 0, 0, 0, 45, 26]
 windows:
   "7d":
-    pushes: 40
-    distinct_repos: 4
-    active_days: 4
+    pushes: 36
+    distinct_repos: 5
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 69
-    distinct_repos: 4
-    active_days: 8
+    pushes: 71
+    distinct_repos: 5
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 100
-    distinct_repos: 9
-    active_days: 19
+    pushes: 102
+    distinct_repos: 10
+    active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 5.2632
-  repo_per_active_day: 0.4737
+  push_per_day: 4.8571
+  repo_per_active_day: 0.4762
   not_owned_ratio: 0.0000
-  basename_concentration: 0.1111
+  basename_concentration: 0.1000
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 40
-    distinct_repos: 4
-    pushes_per_repo: 10.0000
-    active_days: 4
+    pushes: 36
+    distinct_repos: 5
+    pushes_per_repo: 7.2000
+    active_days: 5
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 69
-    distinct_repos: 4
-    pushes_per_repo: 17.2500
-    active_days: 8
+    pushes: 71
+    distinct_repos: 5
+    pushes_per_repo: 14.2000
+    active_days: 10
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 100
-    distinct_repos: 9
-    pushes_per_repo: 11.1111
-    active_days: 19
+    pushes: 102
+    distinct_repos: 10
+    pushes_per_repo: 10.2000
+    active_days: 21
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 19 active days in 90d — pass"
+  - "activity: 21 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "EatMate"
@@ -209,6 +209,6 @@ repos:
 
 # MaloneFreak
 
-100 pushes across 9 repositories on 19 active days in the last 90 days of public GitHub push activity.
+102 pushes across 10 repositories on 21 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/MaloneFreak

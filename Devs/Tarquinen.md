@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [2, 11, 23, 37, 18, 16, 38, 70, 93, 50, 55, 59, 47]
+pushes_per_week: [0, 12, 33, 26, 24, 10, 56, 54, 91, 51, 57, 57, 51]
 windows:
   "7d":
-    pushes: 60
-    distinct_repos: 3
-    active_days: 7
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    pushes: 51
+    distinct_repos: 2
+    active_days: 6
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 266
-    distinct_repos: 13
+    pushes: 218
+    distinct_repos: 12
     active_days: 28
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 1
   "90d":
-    pushes: 519
+    pushes: 522
     distinct_repos: 22
     active_days: 66
     repos_not_owned: 15
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 7.8636
+  push_per_day: 7.9091
   repo_per_active_day: 0.3333
   not_owned_ratio: 0.6818
   basename_concentration: 0.3182
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 60
-    distinct_repos: 3
-    pushes_per_repo: 20.0000
-    active_days: 7
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    pushes: 51
+    distinct_repos: 2
+    pushes_per_repo: 25.5000
+    active_days: 6
+    repos_not_owned: 2
+    not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 266
-    distinct_repos: 13
-    pushes_per_repo: 20.4615
+    pushes: 218
+    distinct_repos: 12
+    pushes_per_repo: 18.1667
     active_days: 28
     repos_not_owned: 8
     not_owned_basenames: 8
     not_owned_owners: 1
   "90d":
-    pushes: 519
+    pushes: 522
     distinct_repos: 22
-    pushes_per_repo: 23.5909
+    pushes_per_repo: 23.7273
     active_days: 66
     repos_not_owned: 15
     not_owned_basenames: 10
@@ -129,6 +129,6 @@ repos:
 
 # Tarquinen
 
-519 pushes across 22 repositories on 66 active days in the last 90 days of public GitHub push activity.
+522 pushes across 22 repositories on 66 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Tarquinen

@@ -10,36 +10,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [47, 46, 53, 56, 15, 16, 31, 36, 43, 22, 36, 35, 28]
+pushes_per_week: [48, 43, 58, 48, 10, 19, 28, 45, 34, 23, 41, 34, 27]
 windows:
   "7d":
-    pushes: 30
-    distinct_repos: 3
+    pushes: 29
+    distinct_repos: 4
     active_days: 6
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    repos_not_owned: 4
+    not_owned_basenames: 4
     not_owned_owners: 1
   "30d":
-    pushes: 141
-    distinct_repos: 14
+    pushes: 131
+    distinct_repos: 13
     active_days: 23
-    repos_not_owned: 13
+    repos_not_owned: 12
     not_owned_basenames: 6
-    not_owned_owners: 9
+    not_owned_owners: 7
   "90d":
-    pushes: 464
+    pushes: 458
     distinct_repos: 29
-    active_days: 69
+    active_days: 68
     repos_not_owned: 25
     not_owned_basenames: 10
     not_owned_owners: 18
 automation:
   state: "clear"
-  push_per_day: 6.7246
-  repo_per_active_day: 0.4203
+  push_per_day: 6.7353
+  repo_per_active_day: 0.4265
   not_owned_ratio: 0.8621
   basename_concentration: 0.5517
   shapes: []
@@ -50,32 +50,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 30
-    distinct_repos: 3
-    pushes_per_repo: 10.0000
+    pushes: 29
+    distinct_repos: 4
+    pushes_per_repo: 7.2500
     active_days: 6
-    repos_not_owned: 3
-    not_owned_basenames: 3
+    repos_not_owned: 4
+    not_owned_basenames: 4
     not_owned_owners: 1
   "30d":
-    pushes: 141
-    distinct_repos: 14
-    pushes_per_repo: 10.0714
+    pushes: 131
+    distinct_repos: 13
+    pushes_per_repo: 10.0769
     active_days: 23
-    repos_not_owned: 13
+    repos_not_owned: 12
     not_owned_basenames: 6
-    not_owned_owners: 9
+    not_owned_owners: 7
   "90d":
-    pushes: 464
+    pushes: 458
     distinct_repos: 29
-    pushes_per_repo: 16.0000
-    active_days: 69
+    pushes_per_repo: 15.7931
+    active_days: 68
     repos_not_owned: 25
     not_owned_basenames: 10
     not_owned_owners: 18
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 69 active days in 90d — pass"
+  - "activity: 68 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "helloworld"
@@ -130,6 +130,6 @@ repos:
 
 # Soulter
 
-464 pushes across 29 repositories on 69 active days in the last 90 days of public GitHub push activity.
+458 pushes across 29 repositories on 68 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Soulter

@@ -9,11 +9,11 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "1df6ea1f1256059e"
   - "edb3a626875732de"
-pushes_per_week: [12, 33, 17, 15, 9, 34, 9, 18, 16, 41, 0, 4, 19]
+pushes_per_week: [13, 31, 17, 15, 9, 34, 9, 19, 18, 38, 0, 4, 19]
 windows:
   "7d":
     pushes: 19
@@ -30,16 +30,16 @@ windows:
     not_owned_basenames: 17
     not_owned_owners: 3
   "90d":
-    pushes: 227
+    pushes: 226
     distinct_repos: 59
-    active_days: 47
+    active_days: 46
     repos_not_owned: 43
     not_owned_basenames: 25
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 4.8298
-  repo_per_active_day: 1.2553
+  push_per_day: 4.9130
+  repo_per_active_day: 1.2826
   not_owned_ratio: 0.7288
   basename_concentration: 0.1017
   shapes: []
@@ -66,16 +66,16 @@ facets:
     not_owned_basenames: 17
     not_owned_owners: 3
   "90d":
-    pushes: 227
+    pushes: 226
     distinct_repos: 59
-    pushes_per_repo: 3.8475
-    active_days: 47
+    pushes_per_repo: 3.8305
+    active_days: 46
     repos_not_owned: 43
     not_owned_basenames: 25
     not_owned_owners: 6
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 47 active days in 90d — pass"
+  - "activity: 46 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "selenium-alternatives-benchmark"
@@ -130,6 +130,6 @@ repos:
 
 # kacperkapusciak
 
-227 pushes across 59 repositories on 47 active days in the last 90 days of public GitHub push activity.
+226 pushes across 59 repositories on 46 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kacperkapusciak

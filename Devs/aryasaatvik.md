@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [109, 49, 98, 94, 34, 28, 30, 14, 25, 18, 22, 52, 65]
+pushes_per_week: [95, 61, 84, 107, 23, 26, 32, 16, 23, 20, 25, 58, 54]
 windows:
   "7d":
     pushes: 67
     distinct_repos: 8
-    active_days: 7
+    active_days: 6
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "30d":
-    pushes: 172
+    pushes: 163
     distinct_repos: 14
-    active_days: 28
+    active_days: 27
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 2
   "90d":
-    pushes: 638
+    pushes: 624
     distinct_repos: 30
-    active_days: 82
+    active_days: 81
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 7.7805
-  repo_per_active_day: 0.3659
+  push_per_day: 7.7037
+  repo_per_active_day: 0.3704
   not_owned_ratio: 0.3333
   basename_concentration: 0.0333
   shapes: []
@@ -52,29 +52,29 @@ facets:
     pushes: 67
     distinct_repos: 8
     pushes_per_repo: 8.3750
-    active_days: 7
+    active_days: 6
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 2
   "30d":
-    pushes: 172
+    pushes: 163
     distinct_repos: 14
-    pushes_per_repo: 12.2857
-    active_days: 28
+    pushes_per_repo: 11.6429
+    active_days: 27
     repos_not_owned: 7
     not_owned_basenames: 7
     not_owned_owners: 2
   "90d":
-    pushes: 638
+    pushes: 624
     distinct_repos: 30
-    pushes_per_repo: 21.2667
-    active_days: 82
+    pushes_per_repo: 20.8000
+    active_days: 81
     repos_not_owned: 10
     not_owned_basenames: 10
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 82 active days in 90d — pass"
+  - "activity: 81 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "glimmer"
@@ -168,6 +168,6 @@ repos:
 
 # aryasaatvik
 
-638 pushes across 30 repositories on 82 active days in the last 90 days of public GitHub push activity.
+624 pushes across 30 repositories on 81 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/aryasaatvik

@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "541318303a272608"
-pushes_per_week: [13, 6, 4, 6, 2, 11, 9, 11, 19, 16, 10, 13, 2]
+pushes_per_week: [11, 6, 4, 6, 2, 11, 9, 11, 19, 16, 10, 13, 9]
 windows:
   "7d":
-    pushes: 4
+    pushes: 9
     distinct_repos: 2
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 47
+    pushes: 51
     distinct_repos: 2
     active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 122
-    distinct_repos: 4
+    pushes: 127
+    distinct_repos: 3
     active_days: 44
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 2.7727
-  repo_per_active_day: 0.0909
+  push_per_day: 2.8864
+  repo_per_active_day: 0.0682
   not_owned_ratio: 0.0000
-  basename_concentration: 0.2500
+  basename_concentration: 0.3333
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 4
+    pushes: 9
     distinct_repos: 2
-    pushes_per_repo: 2.0000
+    pushes_per_repo: 4.5000
     active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 47
+    pushes: 51
     distinct_repos: 2
-    pushes_per_repo: 23.5000
+    pushes_per_repo: 25.5000
     active_days: 16
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 122
-    distinct_repos: 4
-    pushes_per_repo: 30.5000
+    pushes: 127
+    distinct_repos: 3
+    pushes_per_repo: 42.3333
     active_days: 44
     repos_not_owned: 0
     not_owned_basenames: 0
@@ -105,6 +105,6 @@ repos:
 
 # BeiMu-new
 
-122 pushes across 4 repositories on 44 active days in the last 90 days of public GitHub push activity.
+127 pushes across 3 repositories on 44 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/BeiMu-new

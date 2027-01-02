@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [158, 29, 68, 79, 25, 52, 52, 50, 0, 7, 2, 0, 0]
+pushes_per_week: [104, 25, 72, 80, 22, 55, 47, 49, 0, 7, 2, 0, 1]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 9
+    pushes: 10
     distinct_repos: 4
-    active_days: 6
+    active_days: 7
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 522
+    pushes: 464
     distinct_repos: 19
     active_days: 55
     repos_not_owned: 17
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 9.4909
+  push_per_day: 8.4364
   repo_per_active_day: 0.3455
   not_owned_ratio: 0.8947
   basename_concentration: 0.1053
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 1
+    distinct_repos: 1
+    pushes_per_repo: 1.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 9
+    pushes: 10
     distinct_repos: 4
-    pushes_per_repo: 2.2500
-    active_days: 6
+    pushes_per_repo: 2.5000
+    active_days: 7
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 3
   "90d":
-    pushes: 522
+    pushes: 464
     distinct_repos: 19
-    pushes_per_repo: 27.4737
+    pushes_per_repo: 24.4211
     active_days: 55
     repos_not_owned: 17
     not_owned_basenames: 16
@@ -129,6 +129,6 @@ repos:
 
 # chilang
 
-522 pushes across 19 repositories on 55 active days in the last 90 days of public GitHub push activity.
+464 pushes across 19 repositories on 55 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/chilang

@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "876fe6c1edb8596c"
-pushes_per_week: [0, 44, 23, 62, 9, 23, 15, 36, 23, 49, 64, 30, 17]
+pushes_per_week: [0, 44, 23, 62, 9, 23, 15, 36, 23, 49, 64, 30, 20]
 windows:
   "7d":
     pushes: 20
     distinct_repos: 3
-    active_days: 5
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "30d":
-    pushes: 176
+    pushes: 170
     distinct_repos: 10
-    active_days: 22
+    active_days: 21
     repos_not_owned: 9
     not_owned_basenames: 1
     not_owned_owners: 9
   "90d":
-    pushes: 395
+    pushes: 398
     distinct_repos: 22
     active_days: 57
     repos_not_owned: 20
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 20
 automation:
   state: "clear"
-  push_per_day: 6.9298
+  push_per_day: 6.9825
   repo_per_active_day: 0.3860
   not_owned_ratio: 0.9091
   basename_concentration: 0.9545
@@ -68,22 +68,22 @@ facets:
     pushes: 20
     distinct_repos: 3
     pushes_per_repo: 6.6667
-    active_days: 5
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "30d":
-    pushes: 176
+    pushes: 170
     distinct_repos: 10
-    pushes_per_repo: 17.6000
-    active_days: 22
+    pushes_per_repo: 17.0000
+    active_days: 21
     repos_not_owned: 9
     not_owned_basenames: 1
     not_owned_owners: 9
   "90d":
-    pushes: 395
+    pushes: 398
     distinct_repos: 22
-    pushes_per_repo: 17.9545
+    pushes_per_repo: 18.0909
     active_days: 57
     repos_not_owned: 20
     not_owned_basenames: 1
@@ -129,6 +129,6 @@ repos:
 
 # qin-ctx
 
-395 pushes across 22 repositories on 57 active days in the last 90 days of public GitHub push activity.
+398 pushes across 22 repositories on 57 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/qin-ctx

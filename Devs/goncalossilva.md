@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "deec1081721e2a55"
-pushes_per_week: [6, 12, 12, 1, 0, 7, 13, 6, 2, 10, 42, 8, 2]
+pushes_per_week: [6, 13, 11, 1, 0, 7, 13, 7, 2, 11, 40, 8, 4]
 windows:
   "7d":
-    pushes: 2
+    pushes: 4
     distinct_repos: 2
-    active_days: 2
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 62
+    pushes: 64
     distinct_repos: 8
-    active_days: 17
+    active_days: 18
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 121
+    pushes: 123
     distinct_repos: 17
-    active_days: 43
+    active_days: 44
     repos_not_owned: 7
     not_owned_basenames: 5
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 2.8140
-  repo_per_active_day: 0.3953
+  push_per_day: 2.7955
+  repo_per_active_day: 0.3864
   not_owned_ratio: 0.4118
   basename_concentration: 0.1176
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
+    pushes: 4
     distinct_repos: 2
-    pushes_per_repo: 1.0000
-    active_days: 2
+    pushes_per_repo: 2.0000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 62
+    pushes: 64
     distinct_repos: 8
-    pushes_per_repo: 7.7500
-    active_days: 17
+    pushes_per_repo: 8.0000
+    active_days: 18
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "90d":
-    pushes: 121
+    pushes: 123
     distinct_repos: 17
-    pushes_per_repo: 7.1176
-    active_days: 43
+    pushes_per_repo: 7.2353
+    active_days: 44
     repos_not_owned: 7
     not_owned_basenames: 5
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 44 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "edid-generator"
@@ -137,6 +137,6 @@ repos:
 
 # goncalossilva
 
-121 pushes across 17 repositories on 43 active days in the last 90 days of public GitHub push activity.
+123 pushes across 17 repositories on 44 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/goncalossilva

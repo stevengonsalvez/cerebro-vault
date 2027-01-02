@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [2, 12, 14, 43, 5, 21, 25, 22, 13, 18, 15, 10, 3]
+pushes_per_week: [2, 12, 14, 43, 5, 21, 25, 22, 13, 18, 15, 10, 4]
 windows:
   "7d":
-    pushes: 3
-    distinct_repos: 3
-    active_days: 1
+    pushes: 4
+    distinct_repos: 4
+    active_days: 2
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 53
+    pushes: 48
     distinct_repos: 10
-    active_days: 17
+    active_days: 16
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
   "90d":
-    pushes: 203
+    pushes: 204
     distinct_repos: 31
-    active_days: 50
+    active_days: 51
     repos_not_owned: 21
     not_owned_basenames: 17
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 4.0600
-  repo_per_active_day: 0.6200
+  push_per_day: 4.0000
+  repo_per_active_day: 0.6078
   not_owned_ratio: 0.6774
   basename_concentration: 0.1290
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 3
-    distinct_repos: 3
+    pushes: 4
+    distinct_repos: 4
     pushes_per_repo: 1.0000
-    active_days: 1
+    active_days: 2
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 53
+    pushes: 48
     distinct_repos: 10
-    pushes_per_repo: 5.3000
-    active_days: 17
+    pushes_per_repo: 4.8000
+    active_days: 16
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 2
   "90d":
-    pushes: 203
+    pushes: 204
     distinct_repos: 31
-    pushes_per_repo: 6.5484
-    active_days: 50
+    pushes_per_repo: 6.5806
+    active_days: 51
     repos_not_owned: 21
     not_owned_basenames: 17
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 50 active days in 90d — pass"
+  - "activity: 51 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "python-workers-subdirectory"
@@ -137,6 +137,6 @@ repos:
 
 # ryanking13
 
-203 pushes across 31 repositories on 50 active days in the last 90 days of public GitHub push activity.
+204 pushes across 31 repositories on 51 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ryanking13

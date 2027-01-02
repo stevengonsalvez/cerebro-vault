@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [85, 19, 56, 13, 12, 49, 39, 21, 77, 27, 25, 23, 34]
+pushes_per_week: [83, 20, 51, 13, 15, 48, 39, 23, 73, 28, 25, 22, 37]
 windows:
   "7d":
-    pushes: 34
+    pushes: 37
     distinct_repos: 11
-    active_days: 5
+    active_days: 6
     repos_not_owned: 9
     not_owned_basenames: 8
     not_owned_owners: 5
   "30d":
-    pushes: 148
+    pushes: 119
     distinct_repos: 13
     active_days: 24
     repos_not_owned: 10
     not_owned_basenames: 9
     not_owned_owners: 6
   "90d":
-    pushes: 480
+    pushes: 477
     distinct_repos: 20
     active_days: 71
     repos_not_owned: 14
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 7
 automation:
   state: "clear"
-  push_per_day: 6.7606
+  push_per_day: 6.7183
   repo_per_active_day: 0.2817
   not_owned_ratio: 0.7000
   basename_concentration: 0.1000
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 34
+    pushes: 37
     distinct_repos: 11
-    pushes_per_repo: 3.0909
-    active_days: 5
+    pushes_per_repo: 3.3636
+    active_days: 6
     repos_not_owned: 9
     not_owned_basenames: 8
     not_owned_owners: 5
   "30d":
-    pushes: 148
+    pushes: 119
     distinct_repos: 13
-    pushes_per_repo: 11.3846
+    pushes_per_repo: 9.1538
     active_days: 24
     repos_not_owned: 10
     not_owned_basenames: 9
     not_owned_owners: 6
   "90d":
-    pushes: 480
+    pushes: 477
     distinct_repos: 20
-    pushes_per_repo: 24.0000
+    pushes_per_repo: 23.8500
     active_days: 71
     repos_not_owned: 14
     not_owned_basenames: 13
@@ -156,6 +156,6 @@ repos:
 
 # PsiACE
 
-480 pushes across 20 repositories on 71 active days in the last 90 days of public GitHub push activity.
+477 pushes across 20 repositories on 71 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/PsiACE

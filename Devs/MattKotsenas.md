@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "4a45ac7a449df20e"
-pushes_per_week: [11, 13, 6, 11, 5, 2, 7, 14, 49, 29, 8, 2, 6]
+pushes_per_week: [13, 13, 6, 9, 5, 2, 8, 16, 50, 26, 7, 6, 3]
 windows:
   "7d":
-    pushes: 6
+    pushes: 5
     distinct_repos: 2
-    active_days: 2
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 70
+    pushes: 57
     distinct_repos: 5
     active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 163
+    pushes: 164
     distinct_repos: 12
-    active_days: 53
+    active_days: 54
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 3.0755
-  repo_per_active_day: 0.2264
+  push_per_day: 3.0370
+  repo_per_active_day: 0.2222
   not_owned_ratio: 0.0000
   basename_concentration: 0.0833
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 6
+    pushes: 5
     distinct_repos: 2
-    pushes_per_repo: 3.0000
-    active_days: 2
+    pushes_per_repo: 2.5000
+    active_days: 3
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 70
+    pushes: 57
     distinct_repos: 5
-    pushes_per_repo: 14.0000
+    pushes_per_repo: 11.4000
     active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 163
+    pushes: 164
     distinct_repos: 12
-    pushes_per_repo: 13.5833
-    active_days: 53
+    pushes_per_repo: 13.6667
+    active_days: 54
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 53 active days in 90d — pass"
+  - "activity: 54 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "dotfiles"
@@ -135,6 +135,6 @@ repos:
 
 # MattKotsenas
 
-163 pushes across 12 repositories on 53 active days in the last 90 days of public GitHub push activity.
+164 pushes across 12 repositories on 54 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/MattKotsenas

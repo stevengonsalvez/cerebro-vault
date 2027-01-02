@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "78a5846a75cc0fbb"
-pushes_per_week: [36, 43, 40, 56, 6, 7, 13, 48, 81, 32, 230, 124, 242]
+pushes_per_week: [36, 33, 44, 51, 5, 9, 14, 51, 75, 34, 236, 158, 211]
 windows:
   "7d":
-    pushes: 255
-    distinct_repos: 9
+    pushes: 243
+    distinct_repos: 12
     active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 664
-    distinct_repos: 23
+    pushes: 657
+    distinct_repos: 22
     active_days: 28
-    repos_not_owned: 7
-    not_owned_basenames: 5
-    not_owned_owners: 6
+    repos_not_owned: 6
+    not_owned_basenames: 4
+    not_owned_owners: 5
   "90d":
-    pushes: 958
+    pushes: 957
     distinct_repos: 32
     active_days: 74
     repos_not_owned: 9
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 12.9459
+  push_per_day: 12.9324
   repo_per_active_day: 0.4324
   not_owned_ratio: 0.2812
   basename_concentration: 0.1250
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 255
-    distinct_repos: 9
-    pushes_per_repo: 28.3333
+    pushes: 243
+    distinct_repos: 12
+    pushes_per_repo: 20.2500
     active_days: 7
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 664
-    distinct_repos: 23
-    pushes_per_repo: 28.8696
+    pushes: 657
+    distinct_repos: 22
+    pushes_per_repo: 29.8636
     active_days: 28
-    repos_not_owned: 7
-    not_owned_basenames: 5
-    not_owned_owners: 6
+    repos_not_owned: 6
+    not_owned_basenames: 4
+    not_owned_owners: 5
   "90d":
-    pushes: 958
+    pushes: 957
     distinct_repos: 32
-    pushes_per_repo: 29.9375
+    pushes_per_repo: 29.9062
     active_days: 74
     repos_not_owned: 9
     not_owned_basenames: 5
@@ -145,6 +145,6 @@ repos:
 
 # SXP-Simon
 
-958 pushes across 32 repositories on 74 active days in the last 90 days of public GitHub push activity.
+957 pushes across 32 repositories on 74 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/SXP-Simon

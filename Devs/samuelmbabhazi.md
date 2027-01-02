@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [3, 11, 14, 22, 1, 23, 60, 202, 97, 53, 90, 176, 41]
+pushes_per_week: [3, 11, 15, 21, 1, 23, 81, 198, 93, 41, 163, 105, 41]
 windows:
   "7d":
-    pushes: 49
-    distinct_repos: 11
+    pushes: 44
+    distinct_repos: 12
     active_days: 6
-    repos_not_owned: 9
+    repos_not_owned: 10
     not_owned_basenames: 3
-    not_owned_owners: 8
+    not_owned_owners: 9
   "30d":
-    pushes: 423
-    distinct_repos: 15
+    pushes: 384
+    distinct_repos: 16
     active_days: 26
-    repos_not_owned: 9
+    repos_not_owned: 10
     not_owned_basenames: 3
-    not_owned_owners: 8
+    not_owned_owners: 9
   "90d":
-    pushes: 793
-    distinct_repos: 26
-    active_days: 64
-    repos_not_owned: 9
+    pushes: 796
+    distinct_repos: 27
+    active_days: 65
+    repos_not_owned: 10
     not_owned_basenames: 3
-    not_owned_owners: 8
+    not_owned_owners: 9
 automation:
   state: "clear"
-  push_per_day: 12.3906
-  repo_per_active_day: 0.4062
-  not_owned_ratio: 0.3462
-  basename_concentration: 0.2692
+  push_per_day: 12.2462
+  repo_per_active_day: 0.4154
+  not_owned_ratio: 0.3704
+  basename_concentration: 0.2963
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 49
-    distinct_repos: 11
-    pushes_per_repo: 4.4545
+    pushes: 44
+    distinct_repos: 12
+    pushes_per_repo: 3.6667
     active_days: 6
-    repos_not_owned: 9
+    repos_not_owned: 10
     not_owned_basenames: 3
-    not_owned_owners: 8
+    not_owned_owners: 9
   "30d":
-    pushes: 423
-    distinct_repos: 15
-    pushes_per_repo: 28.2000
+    pushes: 384
+    distinct_repos: 16
+    pushes_per_repo: 24.0000
     active_days: 26
-    repos_not_owned: 9
+    repos_not_owned: 10
     not_owned_basenames: 3
-    not_owned_owners: 8
+    not_owned_owners: 9
   "90d":
-    pushes: 793
-    distinct_repos: 26
-    pushes_per_repo: 30.5000
-    active_days: 64
-    repos_not_owned: 9
+    pushes: 796
+    distinct_repos: 27
+    pushes_per_repo: 29.4815
+    active_days: 65
+    repos_not_owned: 10
     not_owned_basenames: 3
-    not_owned_owners: 8
+    not_owned_owners: 9
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 64 active days in 90d — pass"
+  - "activity: 65 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "findit"
@@ -131,6 +131,6 @@ repos:
 
 # samuelmbabhazi
 
-793 pushes across 26 repositories on 64 active days in the last 90 days of public GitHub push activity.
+796 pushes across 27 repositories on 65 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/samuelmbabhazi

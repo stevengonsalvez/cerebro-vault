@@ -10,39 +10,39 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "4f795faf4eede06c"
   - "635453fe3b6ecc12"
-pushes_per_week: [128, 159, 151, 193, 59, 38, 26, 38, 64, 86, 82, 66, 67]
+pushes_per_week: [129, 177, 138, 189, 44, 39, 23, 43, 91, 65, 76, 83, 53]
 windows:
   "7d":
-    pushes: 77
-    distinct_repos: 12
+    pushes: 75
+    distinct_repos: 13
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 326
-    distinct_repos: 17
+    pushes: 321
+    distinct_repos: 18
     active_days: 30
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 1157
-    distinct_repos: 47
-    active_days: 90
+    pushes: 1150
+    distinct_repos: 48
+    active_days: 89
     repos_not_owned: 4
     not_owned_basenames: 2
     not_owned_owners: 4
 automation:
   state: "clear"
-  push_per_day: 12.8556
-  repo_per_active_day: 0.5222
-  not_owned_ratio: 0.0851
-  basename_concentration: 0.0851
+  push_per_day: 12.9213
+  repo_per_active_day: 0.5393
+  not_owned_ratio: 0.0833
+  basename_concentration: 0.0833
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -51,32 +51,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 77
-    distinct_repos: 12
-    pushes_per_repo: 6.4167
+    pushes: 75
+    distinct_repos: 13
+    pushes_per_repo: 5.7692
     active_days: 7
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 326
-    distinct_repos: 17
-    pushes_per_repo: 19.1765
+    pushes: 321
+    distinct_repos: 18
+    pushes_per_repo: 17.8333
     active_days: 30
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 1157
-    distinct_repos: 47
-    pushes_per_repo: 24.6170
-    active_days: 90
+    pushes: 1150
+    distinct_repos: 48
+    pushes_per_repo: 23.9583
+    active_days: 89
     repos_not_owned: 4
     not_owned_basenames: 2
     not_owned_owners: 4
 reasons:
   - "provenance: 2 vault signal(s) — pass"
-  - "activity: 90 active days in 90d — pass"
+  - "activity: 89 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "vmark"
@@ -131,6 +131,6 @@ repos:
 
 # xiaolai
 
-1157 pushes across 47 repositories on 90 active days in the last 90 days of public GitHub push activity.
+1150 pushes across 48 repositories on 89 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/xiaolai

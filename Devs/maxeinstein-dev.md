@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [24, 3, 5, 163, 14, 14, 5, 32, 28, 117, 54, 34, 9]
+pushes_per_week: [17, 3, 5, 163, 14, 15, 4, 32, 28, 117, 79, 10, 8]
 windows:
   "7d":
-    pushes: 9
+    pushes: 8
     distinct_repos: 2
-    active_days: 2
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 241
+    pushes: 222
     distinct_repos: 7
-    active_days: 15
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 502
+    pushes: 495
     distinct_repos: 12
-    active_days: 43
+    active_days: 41
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 11.6744
-  repo_per_active_day: 0.2791
+  push_per_day: 12.0732
+  repo_per_active_day: 0.2927
   not_owned_ratio: 0.0833
   basename_concentration: 0.0833
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 9
+    pushes: 8
     distinct_repos: 2
-    pushes_per_repo: 4.5000
-    active_days: 2
+    pushes_per_repo: 4.0000
+    active_days: 1
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 241
+    pushes: 222
     distinct_repos: 7
-    pushes_per_repo: 34.4286
-    active_days: 15
+    pushes_per_repo: 31.7143
+    active_days: 14
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 502
+    pushes: 495
     distinct_repos: 12
-    pushes_per_repo: 41.8333
-    active_days: 43
+    pushes_per_repo: 41.2500
+    active_days: 41
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 41 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "my-portfolio"
@@ -129,6 +129,6 @@ repos:
 
 # maxeinstein-dev
 
-502 pushes across 12 repositories on 43 active days in the last 90 days of public GitHub push activity.
+495 pushes across 12 repositories on 41 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/maxeinstein-dev

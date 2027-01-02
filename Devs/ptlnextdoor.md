@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "2a7f0fddd2dac162"
-pushes_per_week: [2, 3, 109, 182, 82, 85, 90, 57, 14, 13, 40, 17, 9]
+pushes_per_week: [2, 52, 95, 173, 70, 78, 96, 44, 15, 12, 44, 16, 8]
 windows:
   "7d":
-    pushes: 10
-    distinct_repos: 4
+    pushes: 11
+    distinct_repos: 5
     active_days: 5
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 84
-    distinct_repos: 15
-    active_days: 25
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
+  "30d":
+    pushes: 82
+    distinct_repos: 16
+    active_days: 25
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
   "90d":
-    pushes: 703
-    distinct_repos: 25
-    active_days: 64
-    repos_not_owned: 6
-    not_owned_basenames: 6
+    pushes: 705
+    distinct_repos: 26
+    active_days: 65
+    repos_not_owned: 7
+    not_owned_basenames: 7
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 10.9844
-  repo_per_active_day: 0.3906
-  not_owned_ratio: 0.2400
-  basename_concentration: 0.0400
+  push_per_day: 10.8462
+  repo_per_active_day: 0.4000
+  not_owned_ratio: 0.2692
+  basename_concentration: 0.0385
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 10
-    distinct_repos: 4
-    pushes_per_repo: 2.5000
+    pushes: 11
+    distinct_repos: 5
+    pushes_per_repo: 2.2000
     active_days: 5
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
-  "30d":
-    pushes: 84
-    distinct_repos: 15
-    pushes_per_repo: 5.6000
-    active_days: 25
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
+  "30d":
+    pushes: 82
+    distinct_repos: 16
+    pushes_per_repo: 5.1250
+    active_days: 25
+    repos_not_owned: 2
+    not_owned_basenames: 2
+    not_owned_owners: 1
   "90d":
-    pushes: 703
-    distinct_repos: 25
-    pushes_per_repo: 28.1200
-    active_days: 64
-    repos_not_owned: 6
-    not_owned_basenames: 6
+    pushes: 705
+    distinct_repos: 26
+    pushes_per_repo: 27.1154
+    active_days: 65
+    repos_not_owned: 7
+    not_owned_basenames: 7
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 64 active days in 90d — pass"
+  - "activity: 65 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "fpi-builders"
@@ -135,6 +135,6 @@ repos:
 
 # ptlnextdoor
 
-703 pushes across 25 repositories on 64 active days in the last 90 days of public GitHub push activity.
+705 pushes across 26 repositories on 65 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/ptlnextdoor

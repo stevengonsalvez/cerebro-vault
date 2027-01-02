@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "5b508e513b9bcb98"
-pushes_per_week: [7, 17, 10, 7, 5, 8, 11, 15, 6, 5, 15, 7, 16]
+pushes_per_week: [7, 18, 9, 8, 5, 8, 12, 13, 6, 5, 17, 6, 17]
 windows:
   "7d":
-    pushes: 16
+    pushes: 18
     distinct_repos: 3
-    active_days: 5
+    active_days: 6
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 47
+    pushes: 49
     distinct_repos: 6
-    active_days: 16
+    active_days: 17
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 129
+    pushes: 131
     distinct_repos: 8
-    active_days: 55
+    active_days: 56
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 2.3455
-  repo_per_active_day: 0.1455
+  push_per_day: 2.3393
+  repo_per_active_day: 0.1429
   not_owned_ratio: 0.3750
   basename_concentration: 0.1250
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 16
+    pushes: 18
     distinct_repos: 3
-    pushes_per_repo: 5.3333
-    active_days: 5
+    pushes_per_repo: 6.0000
+    active_days: 6
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 47
+    pushes: 49
     distinct_repos: 6
-    pushes_per_repo: 7.8333
-    active_days: 16
+    pushes_per_repo: 8.1667
+    active_days: 17
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
   "90d":
-    pushes: 129
+    pushes: 131
     distinct_repos: 8
-    pushes_per_repo: 16.1250
-    active_days: 55
+    pushes_per_repo: 16.3750
+    active_days: 56
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 55 active days in 90d — pass"
+  - "activity: 56 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "opentartarus"
@@ -170,6 +170,6 @@ repos:
 
 # PikkonMG
 
-129 pushes across 8 repositories on 55 active days in the last 90 days of public GitHub push activity.
+131 pushes across 8 repositories on 56 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/PikkonMG

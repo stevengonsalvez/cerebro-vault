@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "3cb7ff1cdcf97c6b"
-pushes_per_week: [4, 2, 3, 20, 17, 3, 1, 1, 18, 0, 0, 1, 0]
+pushes_per_week: [3, 2, 4, 19, 17, 3, 1, 1, 18, 0, 0, 1, 0]
 windows:
   "7d":
     pushes: 0
@@ -22,25 +22,25 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 18
-    distinct_repos: 6
+    pushes: 2
+    distinct_repos: 2
     active_days: 2
-    repos_not_owned: 6
+    repos_not_owned: 2
     not_owned_basenames: 2
-    not_owned_owners: 6
+    not_owned_owners: 2
   "90d":
-    pushes: 70
-    distinct_repos: 24
-    active_days: 21
+    pushes: 69
+    distinct_repos: 23
+    active_days: 20
     repos_not_owned: 16
     not_owned_basenames: 12
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 3.3333
-  repo_per_active_day: 1.1429
-  not_owned_ratio: 0.6667
-  basename_concentration: 0.2083
+  push_per_day: 3.4500
+  repo_per_active_day: 1.1500
+  not_owned_ratio: 0.6957
+  basename_concentration: 0.2174
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -57,24 +57,24 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 18
-    distinct_repos: 6
-    pushes_per_repo: 3.0000
+    pushes: 2
+    distinct_repos: 2
+    pushes_per_repo: 1.0000
     active_days: 2
-    repos_not_owned: 6
+    repos_not_owned: 2
     not_owned_basenames: 2
-    not_owned_owners: 6
+    not_owned_owners: 2
   "90d":
-    pushes: 70
-    distinct_repos: 24
-    pushes_per_repo: 2.9167
-    active_days: 21
+    pushes: 69
+    distinct_repos: 23
+    pushes_per_repo: 3.0000
+    active_days: 20
     repos_not_owned: 16
     not_owned_basenames: 12
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 21 active days in 90d — pass"
+  - "activity: 20 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "get-response-lite"
@@ -133,6 +133,6 @@ repos:
 
 # Swpn0neel
 
-70 pushes across 24 repositories on 21 active days in the last 90 days of public GitHub push activity.
+69 pushes across 23 repositories on 20 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Swpn0neel

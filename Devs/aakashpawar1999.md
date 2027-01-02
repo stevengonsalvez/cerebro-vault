@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "b3a86eabb5b1d17b"
-pushes_per_week: [44, 25, 21, 25, 5, 13, 3, 4, 2, 3, 5, 31, 0]
+pushes_per_week: [32, 29, 27, 15, 10, 8, 3, 4, 2, 3, 6, 30, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 6
     not_owned_owners: 5
   "90d":
-    pushes: 181
+    pushes: 169
     distinct_repos: 11
-    active_days: 43
+    active_days: 42
     repos_not_owned: 9
     not_owned_basenames: 7
     not_owned_owners: 5
 automation:
   state: "clear"
-  push_per_day: 4.2093
-  repo_per_active_day: 0.2558
+  push_per_day: 4.0238
+  repo_per_active_day: 0.2619
   not_owned_ratio: 0.8182
   basename_concentration: 0.2727
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 6
     not_owned_owners: 5
   "90d":
-    pushes: 181
+    pushes: 169
     distinct_repos: 11
-    pushes_per_repo: 16.4545
-    active_days: 43
+    pushes_per_repo: 15.3636
+    active_days: 42
     repos_not_owned: 9
     not_owned_basenames: 7
     not_owned_owners: 5
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 43 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "repo-memory"
@@ -138,6 +138,6 @@ repos:
 
 # aakashpawar1999
 
-181 pushes across 11 repositories on 43 active days in the last 90 days of public GitHub push activity.
+169 pushes across 11 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/aakashpawar1999

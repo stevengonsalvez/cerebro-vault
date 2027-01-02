@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [11, 9, 7, 25, 20, 15, 21, 34, 65, 51, 20, 31, 10]
+pushes_per_week: [15, 6, 8, 25, 25, 9, 20, 34, 69, 49, 21, 33, 8]
 windows:
   "7d":
-    pushes: 19
-    distinct_repos: 6
+    pushes: 13
+    distinct_repos: 4
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 147
+    pushes: 138
     distinct_repos: 14
     active_days: 28
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 319
+    pushes: 322
     distinct_repos: 24
-    active_days: 69
+    active_days: 70
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 4.6232
-  repo_per_active_day: 0.3478
+  push_per_day: 4.6000
+  repo_per_active_day: 0.3429
   not_owned_ratio: 0.1250
   basename_concentration: 0.0833
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 19
-    distinct_repos: 6
-    pushes_per_repo: 3.1667
+    pushes: 13
+    distinct_repos: 4
+    pushes_per_repo: 3.2500
     active_days: 6
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 147
+    pushes: 138
     distinct_repos: 14
-    pushes_per_repo: 10.5000
+    pushes_per_repo: 9.8571
     active_days: 28
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 319
+    pushes: 322
     distinct_repos: 24
-    pushes_per_repo: 13.2917
-    active_days: 69
+    pushes_per_repo: 13.4167
+    active_days: 70
     repos_not_owned: 3
     not_owned_basenames: 3
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 69 active days in 90d — pass"
+  - "activity: 70 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "amd-strix-halo-toolboxes"
@@ -129,6 +129,6 @@ repos:
 
 # kyuz0
 
-319 pushes across 24 repositories on 69 active days in the last 90 days of public GitHub push activity.
+322 pushes across 24 repositories on 70 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/kyuz0

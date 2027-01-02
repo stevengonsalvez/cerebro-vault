@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "3c90af76cbde0363"
-pushes_per_week: [31, 25, 4, 34, 2, 1, 1, 0, 11, 4, 0, 0, 0]
+pushes_per_week: [28, 25, 6, 32, 2, 1, 1, 0, 14, 1, 0, 0, 0]
 windows:
   "7d":
     pushes: 0
@@ -29,16 +29,16 @@ windows:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 113
+    pushes: 110
     distinct_repos: 8
-    active_days: 25
+    active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 4.5200
-  repo_per_active_day: 0.3200
+  push_per_day: 4.5833
+  repo_per_active_day: 0.3333
   not_owned_ratio: 0.0000
   basename_concentration: 0.1250
   shapes: []
@@ -65,16 +65,16 @@ facets:
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 113
+    pushes: 110
     distinct_repos: 8
-    pushes_per_repo: 14.1250
-    active_days: 25
+    pushes_per_repo: 13.7500
+    active_days: 24
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 25 active days in 90d — pass"
+  - "activity: 24 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "speech-trans"
@@ -129,6 +129,6 @@ repos:
 
 # rgb-vgx
 
-113 pushes across 8 repositories on 25 active days in the last 90 days of public GitHub push activity.
+110 pushes across 8 repositories on 24 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rgb-vgx

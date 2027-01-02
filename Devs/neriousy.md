@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [14, 55, 14, 59, 7, 7, 22, 27, 18, 37, 67, 56, 105]
+pushes_per_week: [10, 55, 14, 59, 9, 5, 22, 27, 21, 40, 61, 81, 83]
 windows:
   "7d":
-    pushes: 122
+    pushes: 103
     distinct_repos: 3
     active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 278
+    pushes: 279
     distinct_repos: 7
     active_days: 28
     repos_not_owned: 6
     not_owned_basenames: 2
     not_owned_owners: 5
   "90d":
-    pushes: 488
-    distinct_repos: 13
+    pushes: 487
+    distinct_repos: 12
     active_days: 61
     repos_not_owned: 9
     not_owned_basenames: 4
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 8.0000
-  repo_per_active_day: 0.2131
-  not_owned_ratio: 0.6923
-  basename_concentration: 0.5385
+  push_per_day: 7.9836
+  repo_per_active_day: 0.1967
+  not_owned_ratio: 0.7500
+  basename_concentration: 0.5833
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 122
+    pushes: 103
     distinct_repos: 3
-    pushes_per_repo: 40.6667
+    pushes_per_repo: 34.3333
     active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 2
   "30d":
-    pushes: 278
+    pushes: 279
     distinct_repos: 7
-    pushes_per_repo: 39.7143
+    pushes_per_repo: 39.8571
     active_days: 28
     repos_not_owned: 6
     not_owned_basenames: 2
     not_owned_owners: 5
   "90d":
-    pushes: 488
-    distinct_repos: 13
-    pushes_per_repo: 37.5385
+    pushes: 487
+    distinct_repos: 12
+    pushes_per_repo: 40.5833
     active_days: 61
     repos_not_owned: 9
     not_owned_basenames: 4
@@ -140,6 +140,6 @@ repos:
 
 # neriousy
 
-488 pushes across 13 repositories on 61 active days in the last 90 days of public GitHub push activity.
+487 pushes across 12 repositories on 61 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/neriousy

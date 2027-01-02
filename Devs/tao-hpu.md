@@ -9,7 +9,7 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "0eec722f11509f67"
   - "97c4e9cb8b163ddb"
@@ -17,33 +17,33 @@ provenance:
   - "c7515e0fa4368a55"
   - "d3abe74726b22711"
   - "e7c647c4d0689526"
-pushes_per_week: [10, 4, 7, 20, 1, 3, 6, 1, 6, 0, 15, 11, 9]
+pushes_per_week: [10, 3, 7, 20, 1, 4, 5, 5, 2, 0, 22, 8, 8]
 windows:
   "7d":
-    pushes: 9
-    distinct_repos: 3
-    active_days: 3
+    pushes: 12
+    distinct_repos: 4
+    active_days: 5
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "30d":
-    pushes: 35
-    distinct_repos: 5
-    active_days: 10
+    pushes: 38
+    distinct_repos: 6
+    active_days: 12
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "90d":
-    pushes: 93
+    pushes: 95
     distinct_repos: 11
-    active_days: 31
+    active_days: 32
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 3.0000
-  repo_per_active_day: 0.3548
+  push_per_day: 2.9688
+  repo_per_active_day: 0.3438
   not_owned_ratio: 0.1818
   basename_concentration: 0.1818
   shapes: []
@@ -54,32 +54,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 9
-    distinct_repos: 3
+    pushes: 12
+    distinct_repos: 4
     pushes_per_repo: 3.0000
-    active_days: 3
+    active_days: 5
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "30d":
-    pushes: 35
-    distinct_repos: 5
-    pushes_per_repo: 7.0000
-    active_days: 10
+    pushes: 38
+    distinct_repos: 6
+    pushes_per_repo: 6.3333
+    active_days: 12
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
   "90d":
-    pushes: 93
+    pushes: 95
     distinct_repos: 11
-    pushes_per_repo: 8.4545
-    active_days: 31
+    pushes_per_repo: 8.6364
+    active_days: 32
     repos_not_owned: 2
     not_owned_basenames: 1
     not_owned_owners: 2
 reasons:
   - "provenance: 6 vault signal(s) — pass"
-  - "activity: 31 active days in 90d — pass"
+  - "activity: 32 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "llm-from-scratch"
@@ -139,6 +139,6 @@ repos:
 
 # tao-hpu
 
-93 pushes across 11 repositories on 31 active days in the last 90 days of public GitHub push activity.
+95 pushes across 11 repositories on 32 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/tao-hpu

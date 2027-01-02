@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [34, 67, 64, 52, 46, 98, 59, 49, 52, 127, 159, 149, 135]
+pushes_per_week: [38, 62, 61, 61, 46, 100, 51, 60, 49, 144, 153, 160, 138]
 windows:
   "7d":
-    pushes: 148
+    pushes: 166
     distinct_repos: 8
     active_days: 7
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 1
   "30d":
-    pushes: 594
+    pushes: 628
     distinct_repos: 17
     active_days: 30
     repos_not_owned: 12
     not_owned_basenames: 12
     not_owned_owners: 2
   "90d":
-    pushes: 1091
+    pushes: 1123
     distinct_repos: 26
-    active_days: 85
+    active_days: 84
     repos_not_owned: 15
     not_owned_basenames: 15
     not_owned_owners: 2
 automation:
   state: "clear"
-  push_per_day: 12.8353
-  repo_per_active_day: 0.3059
+  push_per_day: 13.3690
+  repo_per_active_day: 0.3095
   not_owned_ratio: 0.5769
   basename_concentration: 0.0769
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 148
+    pushes: 166
     distinct_repos: 8
-    pushes_per_repo: 18.5000
+    pushes_per_repo: 20.7500
     active_days: 7
     repos_not_owned: 6
     not_owned_basenames: 6
     not_owned_owners: 1
   "30d":
-    pushes: 594
+    pushes: 628
     distinct_repos: 17
-    pushes_per_repo: 34.9412
+    pushes_per_repo: 36.9412
     active_days: 30
     repos_not_owned: 12
     not_owned_basenames: 12
     not_owned_owners: 2
   "90d":
-    pushes: 1091
+    pushes: 1123
     distinct_repos: 26
-    pushes_per_repo: 41.9615
-    active_days: 85
+    pushes_per_repo: 43.1923
+    active_days: 84
     repos_not_owned: 15
     not_owned_basenames: 15
     not_owned_owners: 2
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 85 active days in 90d — pass"
+  - "activity: 84 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "omp-stats-site"
@@ -130,6 +130,6 @@ repos:
 
 # athal7
 
-1091 pushes across 26 repositories on 85 active days in the last 90 days of public GitHub push activity.
+1123 pushes across 26 repositories on 84 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/athal7

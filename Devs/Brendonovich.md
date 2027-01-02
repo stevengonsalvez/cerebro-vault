@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [23, 42, 25, 14, 42, 0, 2, 9, 22, 13, 24, 2, 39]
+pushes_per_week: [34, 38, 18, 52, 4, 0, 2, 10, 21, 13, 24, 2, 42]
 windows:
   "7d":
-    pushes: 39
+    pushes: 42
     distinct_repos: 4
-    active_days: 2
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 91
+    pushes: 92
     distinct_repos: 8
-    active_days: 12
+    active_days: 14
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 257
+    pushes: 260
     distinct_repos: 13
-    active_days: 42
+    active_days: 44
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 automation:
   state: "clear"
-  push_per_day: 6.1190
-  repo_per_active_day: 0.3095
+  push_per_day: 5.9091
+  repo_per_active_day: 0.2955
   not_owned_ratio: 0.3077
   basename_concentration: 0.1538
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 39
+    pushes: 42
     distinct_repos: 4
-    pushes_per_repo: 9.7500
-    active_days: 2
+    pushes_per_repo: 10.5000
+    active_days: 4
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 1
   "30d":
-    pushes: 91
+    pushes: 92
     distinct_repos: 8
-    pushes_per_repo: 11.3750
-    active_days: 12
+    pushes_per_repo: 11.5000
+    active_days: 14
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
   "90d":
-    pushes: 257
+    pushes: 260
     distinct_repos: 13
-    pushes_per_repo: 19.7692
-    active_days: 42
+    pushes_per_repo: 20.0000
+    active_days: 44
     repos_not_owned: 4
     not_owned_basenames: 4
     not_owned_owners: 1
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 42 active days in 90d — pass"
+  - "activity: 44 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "sceneify"
@@ -143,6 +143,6 @@ repos:
 
 # Brendonovich
 
-257 pushes across 13 repositories on 42 active days in the last 90 days of public GitHub push activity.
+260 pushes across 13 repositories on 44 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Brendonovich

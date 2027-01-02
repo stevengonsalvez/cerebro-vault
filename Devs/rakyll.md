@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "a5ffcd0a46dd44fd"
-pushes_per_week: [1, 2, 2, 54, 44, 0, 6, 57, 15, 39, 27, 0, 36]
+pushes_per_week: [1, 2, 23, 42, 35, 0, 10, 53, 19, 41, 21, 0, 42]
 windows:
   "7d":
-    pushes: 36
-    distinct_repos: 3
-    active_days: 4
+    pushes: 42
+    distinct_repos: 5
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
     pushes: 108
     distinct_repos: 13
-    active_days: 16
+    active_days: 18
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 283
-    distinct_repos: 27
-    active_days: 44
+    pushes: 289
+    distinct_repos: 29
+    active_days: 47
     repos_not_owned: 8
     not_owned_basenames: 7
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 6.4318
-  repo_per_active_day: 0.6136
-  not_owned_ratio: 0.2963
-  basename_concentration: 0.0741
+  push_per_day: 6.1489
+  repo_per_active_day: 0.6170
+  not_owned_ratio: 0.2759
+  basename_concentration: 0.0690
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 36
-    distinct_repos: 3
-    pushes_per_repo: 12.0000
-    active_days: 4
+    pushes: 42
+    distinct_repos: 5
+    pushes_per_repo: 8.4000
+    active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
@@ -60,21 +60,21 @@ facets:
     pushes: 108
     distinct_repos: 13
     pushes_per_repo: 8.3077
-    active_days: 16
+    active_days: 18
     repos_not_owned: 2
     not_owned_basenames: 2
     not_owned_owners: 2
   "90d":
-    pushes: 283
-    distinct_repos: 27
-    pushes_per_repo: 10.4815
-    active_days: 44
+    pushes: 289
+    distinct_repos: 29
+    pushes_per_repo: 9.9655
+    active_days: 47
     repos_not_owned: 8
     not_owned_basenames: 7
     not_owned_owners: 6
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 44 active days in 90d — pass"
+  - "activity: 47 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "hey"
@@ -140,6 +140,6 @@ repos:
 
 # rakyll
 
-283 pushes across 27 repositories on 44 active days in the last 90 days of public GitHub push activity.
+289 pushes across 29 repositories on 47 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/rakyll

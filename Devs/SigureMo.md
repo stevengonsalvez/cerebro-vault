@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2026-12-31T07:07:24.367357+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [98, 37, 34, 34, 22, 10, 15, 23, 11, 62, 87, 84, 108]
+pushes_per_week: [50, 32, 23, 47, 7, 11, 19, 20, 15, 108, 42, 156, 48]
 windows:
   "7d":
-    pushes: 122
-    distinct_repos: 8
+    pushes: 69
+    distinct_repos: 6
     active_days: 7
-    repos_not_owned: 8
+    repos_not_owned: 6
     not_owned_basenames: 2
-    not_owned_owners: 8
+    not_owned_owners: 6
   "30d":
-    pushes: 346
+    pushes: 361
     distinct_repos: 27
     active_days: 29
     repos_not_owned: 25
     not_owned_basenames: 6
     not_owned_owners: 22
   "90d":
-    pushes: 625
-    distinct_repos: 39
+    pushes: 578
+    distinct_repos: 37
     active_days: 76
-    repos_not_owned: 34
+    repos_not_owned: 33
     not_owned_basenames: 11
-    not_owned_owners: 27
+    not_owned_owners: 26
 automation:
   state: "clear"
-  push_per_day: 8.2237
-  repo_per_active_day: 0.5132
-  not_owned_ratio: 0.8718
-  basename_concentration: 0.5897
+  push_per_day: 7.6053
+  repo_per_active_day: 0.4868
+  not_owned_ratio: 0.8919
+  basename_concentration: 0.5946
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,29 +49,29 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 122
-    distinct_repos: 8
-    pushes_per_repo: 15.2500
+    pushes: 69
+    distinct_repos: 6
+    pushes_per_repo: 11.5000
     active_days: 7
-    repos_not_owned: 8
+    repos_not_owned: 6
     not_owned_basenames: 2
-    not_owned_owners: 8
+    not_owned_owners: 6
   "30d":
-    pushes: 346
+    pushes: 361
     distinct_repos: 27
-    pushes_per_repo: 12.8148
+    pushes_per_repo: 13.3704
     active_days: 29
     repos_not_owned: 25
     not_owned_basenames: 6
     not_owned_owners: 22
   "90d":
-    pushes: 625
-    distinct_repos: 39
-    pushes_per_repo: 16.0256
+    pushes: 578
+    distinct_repos: 37
+    pushes_per_repo: 15.6216
     active_days: 76
-    repos_not_owned: 34
+    repos_not_owned: 33
     not_owned_basenames: 11
-    not_owned_owners: 27
+    not_owned_owners: 26
 reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 76 active days in 90d — pass"
@@ -136,6 +136,6 @@ repos:
 
 # SigureMo
 
-625 pushes across 39 repositories on 76 active days in the last 90 days of public GitHub push activity.
+578 pushes across 37 repositories on 76 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/SigureMo

@@ -9,10 +9,10 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "ffccace0ba14fd15"
-pushes_per_week: [102, 260, 89, 117, 60, 24, 40, 41, 28, 68, 112, 82, 50]
+pushes_per_week: [111, 247, 112, 100, 46, 24, 41, 41, 36, 86, 99, 70, 57]
 windows:
   "7d":
     pushes: 58
@@ -20,27 +20,27 @@ windows:
     active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 3
-    not_owned_owners: 2
+    not_owned_owners: 1
   "30d":
-    pushes: 319
+    pushes: 324
     distinct_repos: 57
-    active_days: 30
+    active_days: 29
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
   "90d":
-    pushes: 1073
-    distinct_repos: 135
+    pushes: 1070
+    distinct_repos: 134
     active_days: 86
-    repos_not_owned: 19
+    repos_not_owned: 18
     not_owned_basenames: 12
-    not_owned_owners: 9
+    not_owned_owners: 8
 automation:
   state: "clear"
-  push_per_day: 12.4767
-  repo_per_active_day: 1.5698
-  not_owned_ratio: 0.1407
-  basename_concentration: 0.0370
+  push_per_day: 12.4419
+  repo_per_active_day: 1.5581
+  not_owned_ratio: 0.1343
+  basename_concentration: 0.0299
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -55,23 +55,23 @@ facets:
     active_days: 7
     repos_not_owned: 3
     not_owned_basenames: 3
-    not_owned_owners: 2
+    not_owned_owners: 1
   "30d":
-    pushes: 319
+    pushes: 324
     distinct_repos: 57
-    pushes_per_repo: 5.5965
-    active_days: 30
+    pushes_per_repo: 5.6842
+    active_days: 29
     repos_not_owned: 5
     not_owned_basenames: 5
     not_owned_owners: 2
   "90d":
-    pushes: 1073
-    distinct_repos: 135
-    pushes_per_repo: 7.9481
+    pushes: 1070
+    distinct_repos: 134
+    pushes_per_repo: 7.9851
     active_days: 86
-    repos_not_owned: 19
+    repos_not_owned: 18
     not_owned_basenames: 12
-    not_owned_owners: 9
+    not_owned_owners: 8
 reasons:
   - "provenance: 1 vault signal(s) — pass"
   - "activity: 86 active days in 90d — pass"
@@ -136,6 +136,6 @@ repos:
 
 # monotykamary
 
-1073 pushes across 135 repositories on 86 active days in the last 90 days of public GitHub push activity.
+1070 pushes across 134 repositories on 86 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/monotykamary

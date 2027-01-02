@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "3eacb4655aba2497"
-pushes_per_week: [197, 141, 118, 78, 61, 72, 82, 124, 0, 70, 21, 9, 0]
+pushes_per_week: [213, 141, 102, 90, 49, 70, 98, 107, 0, 73, 18, 9, 2]
 windows:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 2
+    distinct_repos: 1
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 100
+    pushes: 102
     distinct_repos: 14
-    active_days: 14
+    active_days: 15
     repos_not_owned: 7
     not_owned_basenames: 1
     not_owned_owners: 7
   "90d":
-    pushes: 973
-    distinct_repos: 30
+    pushes: 972
+    distinct_repos: 29
     active_days: 67
     repos_not_owned: 13
     not_owned_basenames: 3
     not_owned_owners: 11
 automation:
   state: "clear"
-  push_per_day: 14.5224
-  repo_per_active_day: 0.4478
-  not_owned_ratio: 0.4333
-  basename_concentration: 0.3667
+  push_per_day: 14.5075
+  repo_per_active_day: 0.4328
+  not_owned_ratio: 0.4483
+  basename_concentration: 0.3793
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 0
-    distinct_repos: 0
-    pushes_per_repo: 0.0000
-    active_days: 0
-    repos_not_owned: 0
-    not_owned_basenames: 0
-    not_owned_owners: 0
+    pushes: 2
+    distinct_repos: 1
+    pushes_per_repo: 2.0000
+    active_days: 1
+    repos_not_owned: 1
+    not_owned_basenames: 1
+    not_owned_owners: 1
   "30d":
-    pushes: 100
+    pushes: 102
     distinct_repos: 14
-    pushes_per_repo: 7.1429
-    active_days: 14
+    pushes_per_repo: 7.2857
+    active_days: 15
     repos_not_owned: 7
     not_owned_basenames: 1
     not_owned_owners: 7
   "90d":
-    pushes: 973
-    distinct_repos: 30
-    pushes_per_repo: 32.4333
+    pushes: 972
+    distinct_repos: 29
+    pushes_per_repo: 33.5172
     active_days: 67
     repos_not_owned: 13
     not_owned_basenames: 3
@@ -139,6 +139,6 @@ repos:
 
 # cv
 
-973 pushes across 30 repositories on 67 active days in the last 90 days of public GitHub push activity.
+972 pushes across 29 repositories on 67 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/cv

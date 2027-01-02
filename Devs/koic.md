@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "48dbbdd8fd0d3029"
-pushes_per_week: [89, 76, 32, 39, 21, 30, 18, 16, 15, 16, 27, 52, 49]
+pushes_per_week: [88, 82, 33, 35, 24, 24, 23, 11, 14, 17, 39, 62, 36]
 windows:
   "7d":
-    pushes: 55
-    distinct_repos: 10
+    pushes: 53
+    distinct_repos: 8
     active_days: 7
-    repos_not_owned: 6
-    not_owned_basenames: 6
+    repos_not_owned: 5
+    not_owned_basenames: 5
     not_owned_owners: 2
   "30d":
-    pushes: 154
+    pushes: 160
     distinct_repos: 12
     active_days: 27
     repos_not_owned: 8
     not_owned_basenames: 6
     not_owned_owners: 4
   "90d":
-    pushes: 480
+    pushes: 488
     distinct_repos: 16
     active_days: 81
     repos_not_owned: 11
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 6
 automation:
   state: "clear"
-  push_per_day: 5.9259
+  push_per_day: 6.0247
   repo_per_active_day: 0.1975
   not_owned_ratio: 0.6875
   basename_concentration: 0.3125
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 55
-    distinct_repos: 10
-    pushes_per_repo: 5.5000
+    pushes: 53
+    distinct_repos: 8
+    pushes_per_repo: 6.6250
     active_days: 7
-    repos_not_owned: 6
-    not_owned_basenames: 6
+    repos_not_owned: 5
+    not_owned_basenames: 5
     not_owned_owners: 2
   "30d":
-    pushes: 154
+    pushes: 160
     distinct_repos: 12
-    pushes_per_repo: 12.8333
+    pushes_per_repo: 13.3333
     active_days: 27
     repos_not_owned: 8
     not_owned_basenames: 6
     not_owned_owners: 4
   "90d":
-    pushes: 480
+    pushes: 488
     distinct_repos: 16
-    pushes_per_repo: 30.0000
+    pushes_per_repo: 30.5000
     active_days: 81
     repos_not_owned: 11
     not_owned_basenames: 8
@@ -141,6 +141,6 @@ repos:
 
 # koic
 
-480 pushes across 16 repositories on 81 active days in the last 90 days of public GitHub push activity.
+488 pushes across 16 repositories on 81 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/koic

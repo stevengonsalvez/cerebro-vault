@@ -9,27 +9,27 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "90688bf127241ceb"
-pushes_per_week: [27, 37, 46, 63, 31, 38, 39, 18, 29, 74, 37, 41, 26]
+pushes_per_week: [30, 37, 42, 66, 33, 36, 41, 19, 32, 73, 30, 44, 32]
 windows:
   "7d":
-    pushes: 31
-    distinct_repos: 6
+    pushes: 36
+    distinct_repos: 5
     active_days: 7
-    repos_not_owned: 4
+    repos_not_owned: 3
     not_owned_basenames: 1
-    not_owned_owners: 4
+    not_owned_owners: 3
   "30d":
-    pushes: 197
+    pushes: 194
     distinct_repos: 19
     active_days: 29
     repos_not_owned: 9
     not_owned_basenames: 1
     not_owned_owners: 9
   "90d":
-    pushes: 506
+    pushes: 515
     distinct_repos: 28
     active_days: 84
     repos_not_owned: 15
@@ -37,7 +37,7 @@ windows:
     not_owned_owners: 15
 automation:
   state: "clear"
-  push_per_day: 6.0238
+  push_per_day: 6.1310
   repo_per_active_day: 0.3333
   not_owned_ratio: 0.5357
   basename_concentration: 0.5000
@@ -49,25 +49,25 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 31
-    distinct_repos: 6
-    pushes_per_repo: 5.1667
+    pushes: 36
+    distinct_repos: 5
+    pushes_per_repo: 7.2000
     active_days: 7
-    repos_not_owned: 4
+    repos_not_owned: 3
     not_owned_basenames: 1
-    not_owned_owners: 4
+    not_owned_owners: 3
   "30d":
-    pushes: 197
+    pushes: 194
     distinct_repos: 19
-    pushes_per_repo: 10.3684
+    pushes_per_repo: 10.2105
     active_days: 29
     repos_not_owned: 9
     not_owned_basenames: 1
     not_owned_owners: 9
   "90d":
-    pushes: 506
+    pushes: 515
     distinct_repos: 28
-    pushes_per_repo: 18.0714
+    pushes_per_repo: 18.3929
     active_days: 84
     repos_not_owned: 15
     not_owned_basenames: 2
@@ -134,6 +134,6 @@ repos:
 
 # BigPizzaV3
 
-506 pushes across 28 repositories on 84 active days in the last 90 days of public GitHub push activity.
+515 pushes across 28 repositories on 84 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/BigPizzaV3

@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "30e283a9b3f70e35"
-pushes_per_week: [2, 3, 15, 8, 12, 11, 18, 27, 15, 22, 9, 5, 2]
+pushes_per_week: [2, 3, 15, 16, 7, 9, 33, 11, 15, 24, 7, 5, 3]
 windows:
   "7d":
-    pushes: 2
-    distinct_repos: 1
-    active_days: 1
+    pushes: 3
+    distinct_repos: 2
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 44
+    pushes: 43
     distinct_repos: 6
     active_days: 14
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
   "90d":
-    pushes: 149
+    pushes: 150
     distinct_repos: 27
-    active_days: 41
+    active_days: 42
     repos_not_owned: 19
     not_owned_basenames: 4
     not_owned_owners: 19
 automation:
   state: "clear"
-  push_per_day: 3.6341
-  repo_per_active_day: 0.6585
+  push_per_day: 3.5714
+  repo_per_active_day: 0.6429
   not_owned_ratio: 0.7037
   basename_concentration: 0.4444
   shapes: []
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 2
-    distinct_repos: 1
-    pushes_per_repo: 2.0000
-    active_days: 1
+    pushes: 3
+    distinct_repos: 2
+    pushes_per_repo: 1.5000
+    active_days: 2
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
-    pushes: 44
+    pushes: 43
     distinct_repos: 6
-    pushes_per_repo: 7.3333
+    pushes_per_repo: 7.1667
     active_days: 14
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
   "90d":
-    pushes: 149
+    pushes: 150
     distinct_repos: 27
-    pushes_per_repo: 5.5185
-    active_days: 41
+    pushes_per_repo: 5.5556
+    active_days: 42
     repos_not_owned: 19
     not_owned_basenames: 4
     not_owned_owners: 19
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 41 active days in 90d — pass"
+  - "activity: 42 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "ripgrep"
@@ -171,6 +171,6 @@ repos:
 
 # BurntSushi
 
-149 pushes across 27 repositories on 41 active days in the last 90 days of public GitHub push activity.
+150 pushes across 27 repositories on 42 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/BurntSushi

@@ -9,36 +9,36 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "0b22ca37fd3884c9"
-pushes_per_week: [4, 6, 2, 3, 3, 0, 2, 0, 8, 0, 0, 52, 3]
+pushes_per_week: [2, 6, 2, 3, 3, 0, 2, 0, 8, 0, 0, 52, 6]
 windows:
   "7d":
-    pushes: 8
+    pushes: 6
     distinct_repos: 1
-    active_days: 3
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "30d":
     pushes: 63
     distinct_repos: 1
-    active_days: 7
+    active_days: 8
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 83
+    pushes: 84
     distinct_repos: 4
-    active_days: 17
+    active_days: 18
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
 automation:
   state: "clear"
-  push_per_day: 4.8824
-  repo_per_active_day: 0.2353
+  push_per_day: 4.6667
+  repo_per_active_day: 0.2222
   not_owned_ratio: 0.7500
   basename_concentration: 0.7500
   shapes: []
@@ -49,10 +49,10 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 8
+    pushes: 6
     distinct_repos: 1
-    pushes_per_repo: 8.0000
-    active_days: 3
+    pushes_per_repo: 6.0000
+    active_days: 4
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
@@ -60,21 +60,21 @@ facets:
     pushes: 63
     distinct_repos: 1
     pushes_per_repo: 63.0000
-    active_days: 7
+    active_days: 8
     repos_not_owned: 1
     not_owned_basenames: 1
     not_owned_owners: 1
   "90d":
-    pushes: 83
+    pushes: 84
     distinct_repos: 4
-    pushes_per_repo: 20.7500
-    active_days: 17
+    pushes_per_repo: 21.0000
+    active_days: 18
     repos_not_owned: 3
     not_owned_basenames: 2
     not_owned_owners: 3
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 17 active days in 90d — pass"
+  - "activity: 18 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "Pare"
@@ -116,6 +116,6 @@ repos:
 
 # Dave-London
 
-83 pushes across 4 repositories on 17 active days in the last 90 days of public GitHub push activity.
+84 pushes across 4 repositories on 18 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/Dave-London

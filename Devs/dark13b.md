@@ -9,38 +9,38 @@ provenance_repos:
 admitted: true
 low_n: false
 repos_populated: true
-generated_at: "2027-01-01T07:07:25.409207+00:00"
+generated_at: "2027-01-02T07:06:58.626645+00:00"
 provenance:
   - "4138778ebbc75ba6"
-pushes_per_week: [0, 0, 3, 26, 11, 4, 3, 4, 1, 6, 35, 60, 47]
+pushes_per_week: [0, 0, 4, 25, 11, 5, 4, 2, 1, 6, 62, 41, 45]
 windows:
   "7d":
-    pushes: 57
-    distinct_repos: 12
+    pushes: 53
+    distinct_repos: 13
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 148
-    distinct_repos: 15
-    active_days: 17
+    pushes: 154
+    distinct_repos: 16
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 200
-    distinct_repos: 17
-    active_days: 39
+    pushes: 206
+    distinct_repos: 18
+    active_days: 40
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 automation:
   state: "clear"
-  push_per_day: 5.1282
-  repo_per_active_day: 0.4359
+  push_per_day: 5.1500
+  repo_per_active_day: 0.4500
   not_owned_ratio: 0.0000
-  basename_concentration: 0.0588
+  basename_concentration: 0.0556
   shapes: []
   shape_evidence: []
   cleared_by: null
@@ -49,32 +49,32 @@ automation:
   prefilter: "rest_verified"
 facets:
   "7d":
-    pushes: 57
-    distinct_repos: 12
-    pushes_per_repo: 4.7500
+    pushes: 53
+    distinct_repos: 13
+    pushes_per_repo: 4.0769
     active_days: 7
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "30d":
-    pushes: 148
-    distinct_repos: 15
-    pushes_per_repo: 9.8667
-    active_days: 17
+    pushes: 154
+    distinct_repos: 16
+    pushes_per_repo: 9.6250
+    active_days: 18
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
   "90d":
-    pushes: 200
-    distinct_repos: 17
-    pushes_per_repo: 11.7647
-    active_days: 39
+    pushes: 206
+    distinct_repos: 18
+    pushes_per_repo: 11.4444
+    active_days: 40
     repos_not_owned: 0
     not_owned_basenames: 0
     not_owned_owners: 0
 reasons:
   - "provenance: 1 vault signal(s) — pass"
-  - "activity: 39 active days in 90d — pass"
+  - "activity: 40 active days in 90d — pass"
   - "automation: clear — pass"
 repos:
   - name: "felis-engine"
@@ -158,6 +158,6 @@ repos:
 
 # dark13b
 
-200 pushes across 17 repositories on 39 active days in the last 90 days of public GitHub push activity.
+206 pushes across 18 repositories on 40 active days in the last 90 days of public GitHub push activity.
 
 https://github.com/dark13b
